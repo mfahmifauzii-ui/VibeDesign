@@ -211,7 +211,7 @@ def scan_browser(target, out, shots=True):
         lg = d.get("logo") or {}
         src = lg.get("src") or (re.search(r'url\(["\']?([^"\')]+)', lg.get("bgimage") or "") or [None, None])[1]
         if src and src.startswith("file://"):
-            fp = Path(urllib.parse.unquote(urllib.parse.urlparse(src).path))
+            fp = Path(urllib.request.url2pathname(urllib.parse.urlparse(src).path))  # Windows: "/D:/x" harus jadi "D:\x"
             if fp.is_file():
                 logo_bytes = (fp.read_bytes(), "image/svg+xml" if fp.suffix == ".svg" else "image/" + fp.suffix.lstrip("."))
         elif src and not src.startswith("data:"):
