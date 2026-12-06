@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap');
+:root {
+  --color-primary: #111111;
+  --color-secondary: #DDE3FF;
+  --color-cta: #1F3BFF;
+  --color-background: #FAFAF7;
+  --color-surface: #FFFFFF;
+  --color-text: #111111;
+  --color-text-muted: #5A5A5A;
+  --color-border: #E4E4DF;
+  --color-success: #15803D;
+  --color-warning: #B45309;
+  --color-error: #B91C1C;
+  --color-on-primary: #FFFFFF;
+  --color-on-cta: #FFFFFF;
+  --font-heading: "Hanken Grotesk", system-ui, sans-serif;
+  --font-body: "Hanken Grotesk", system-ui, sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, monospace;
+  --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px; --space-6: 24px; --space-8: 32px; --space-12: 48px; --space-16: 64px; --space-24: 96px; --space-32: 128px;
+  --text-xs: 12px; --text-sm: 14px; --text-base: 16px; --text-lg: 20px; --text-xl: 24px; --text-2xl: 32px; --text-3xl: 40px; --text-4xl: 56px; --text-5xl: 80px; --text-6xl: 112px;
+  --radius-sm: 4px; --radius-control: 8px; --radius-card: 12px;
+  --tap-min: 44px; --content-max: 1200px; --app-max: 480px;
+  --shadow-1: 0 1px 2px color-mix(in srgb, var(--color-text) 8%, transparent);
+  --shadow-2: 0 2px 8px color-mix(in srgb, var(--color-text) 10%, transparent);
+  --border-w: 1px;
+  --text-display: clamp(2.75rem, 1.2rem + 7vw, 7rem); --text-display-app: clamp(2rem, 1rem + 6vw, 2.75rem);
+  --leading-display: 0.95; --tracking-display: -0.035em; --leading-body: 1.55;
+  --section-y: clamp(4rem, 2rem + 8vw, 9rem); --group-gap: var(--space-4); --block-gap: clamp(2rem, 1rem + 4vw, 4rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --dur-fast: 150ms; --dur-base: 250ms; --dur-slow: 500ms;
+}
