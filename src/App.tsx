@@ -5,7 +5,7 @@ import AskQuestion, { AskQuestionSpec, AskAnswer, extractAsk, summarize } from "
 import SettingsPanel, { BrainView, CLAUDE_MODELS } from "./SettingsPanel";
 import { FolderOpen, Search, Settings, Send, Monitor, Smartphone, ExternalLink, Download, Check, X, FileText, Folder, ChevronDown, Eye, Globe, Zap, BookOpen, Terminal, CircleDot, Lock, Copy, Sparkles, Code2, Palette, Type, LayoutTemplate, ShieldCheck, Layers, Sun, Moon, Plus, Mic, Square, Play, Trash2, RotateCcw, History, Volume2 } from "lucide-react";
 type Skill = { id:string; name:string; version:string; source:string; on:boolean; core:boolean; description:string; removable:boolean; stats:{file:string; rows:number}[] };
-type Msg = { id:string; role:"user"|"ai"; text:string; tools?:string[]; steps?:Step[]; ask?:{questions:AskQuestionSpec[]; answered?:string}; time:string; revisionNote?: string; refs?: string[] };
+type Msg = { id:string; role:"user"|"ai"; text:string; tools?:string[]; steps?:Step[]; ask?:{questions:AskQuestionSpec[]; answered?:string; done?:boolean}; time:string; revisionNote?: string; refs?: string[] };
 type LearningEntry = { id:string; time:string; source:"Uploaded Skill"|"Keputusan Diskusi"|"Desain Disetujui"; skill:string; summary:string; before:string; after:string; beforeVersion:string; afterVersion:string };
 type ChatMode = "auto"|"grill";
 // Fitur voice (mic, balasan audio, setelan) disembunyikan sementara. Ubah ke true untuk menyalakan lagi.
@@ -14,7 +14,7 @@ type VoiceState = "idle"|"listening"|"transcribing"|"speaking";
 type SlashItem = { key:string; title:string; desc:string; active?:boolean; run:()=>void };
 const EFFORT_HINT: Record<string,string> = { low:"Cepat dan hemat", medium:"Seimbang (default)", high:"Lebih teliti", xhigh:"Sangat teliti", max:"Maksimal, paling lambat" };
 const SLASH_COMMANDS = [
-  { name:"model", desc:"Ganti model (Claude atau Gemini)" },
+  { name:"model", desc:"Ganti model Claude" },
   { name:"effort", desc:"Ganti tingkat effort/berpikir" },
   { name:"new", desc:"Mulai sesi baru (lupakan konteks chat)" },
   { name:"usage", desc:"Pemakaian token & biaya (hari ini, 7 hari, 30 hari)" },
@@ -69,18 +69,15 @@ function Workspace({projectId, onHome}:{projectId:string; onHome:()=>void}){
   const [loginUrl, setLoginUrl] = useState("");
   const [connectErr, setConnectErr] = useState("");
   const [brain, setBrain] = useState<BrainView|null>(null);
-  const [geminiModels, setGeminiModels] = useState<{id:string; label:string}[]>([]);
   const [slashIdx, setSlashIdx] = useState(0);
   const resetNext = useRef(false);
   async function loadBrain(){ try{ setBrain(await api("brain.get",{})); }catch{} }
-  async function loadGeminiModels(){ try{ const r = await api("gemini.models",{}); setGeminiModels(r.models||[]); }catch(e:any){ setGeminiModels([]); } }
-  async function applyBrain(patch:{provider?:string; model?:string; effort?:string}, okMsg?:string){
+  async function applyBrain(patch:{model?:string; effort?:string}, okMsg?:string){
     try{ const v:BrainView = await api("brain.set",patch); setBrain(v); showToast(okMsg || `Brain: ${modelLabel(v.model)} • effort ${v.effort}`); return true; }
     catch(e:any){ showToast(e.message); return false; }
   }
-  function modelLabel(id:string){ return CLAUDE_MODELS.find(m=>m.id===id)?.label || geminiModels.find(m=>m.id===id)?.label || id || "—"; }
+  function modelLabel(id:string){ return CLAUDE_MODELS.find(m=>m.id===id)?.label || id || "—"; }
   useEffect(()=>{ loadBrain(); },[]);
-  useEffect(()=>{ if(brain?.gemini.hasKey && geminiModels.length===0) loadGeminiModels(); },[brain?.gemini.hasKey]);
 
   function slashItems(): SlashItem[] | null {
     const m = input.match(/^\/(\S*)(?:\s+([^\n]*))?$/); if(!m) return null;
@@ -88,12 +85,10 @@ function Workspace({projectId, onHome}:{projectId:string; onHome:()=>void}){
     const done = ()=>{ setInput(""); setSlashIdx(0); };
     if(hasArg && cmd==="model"){
       const all = [
-        ...CLAUDE_MODELS.map(x=>({provider:"claude", id:x.id, label:x.label})),
-        ...geminiModels.map(x=>({provider:"gemini", id:x.id, label:x.label})),
+        ...CLAUDE_MODELS.map(x=>({id:x.id, label:x.label})),
       ].filter(x=> !arg || (x.id+" "+x.label).toLowerCase().includes(arg));
-      const items:SlashItem[] = all.map(x=>({ key:x.provider+x.id, title:x.label, desc:`${x.provider==="claude"?"Claude":"Gemini"} • ${x.id}`, active: !!brain && brain.provider===x.provider && brain.model===x.id, run:()=>{ done(); applyBrain({provider:x.provider, model:x.id}); } }));
-      if(arg && /^[\w.:-]{1,80}$/.test(arg) && !all.some(x=>x.id.toLowerCase()===arg)) items.push({ key:"custom", title:`Pakai "${arg}"`, desc:`ID model kustom untuk ${brain?.provider==="gemini"?"Gemini":"Claude"}`, run:()=>{ done(); applyBrain({model:arg}); } });
-      if(!brain?.gemini.hasKey) items.push({ key:"gem-hint", title:"Tambah Gemini", desc:"Isi API key di Settings untuk memunculkan model Gemini", run:()=>{ done(); setSettingsOpen(true); } });
+      const items:SlashItem[] = all.map(x=>({ key:x.id, title:x.label, desc:`Claude • ${x.id}`, active: !!brain && brain.model===x.id, run:()=>{ done(); applyBrain({model:x.id}); } }));
+      if(arg && /^[\w.:-]{1,80}$/.test(arg) && !all.some(x=>x.id.toLowerCase()===arg)) items.push({ key:"custom", title:`Pakai "${arg}"`, desc:"ID model Claude kustom", run:()=>{ done(); applyBrain({model:arg}); } });
       return items;
     }
     if(hasArg && cmd==="effort"){
@@ -101,7 +96,7 @@ function Workspace({projectId, onHome}:{projectId:string; onHome:()=>void}){
     }
     if(hasArg) return [];
     return SLASH_COMMANDS.filter(c=>c.name.startsWith(cmd)).map(c=>({ key:c.name, title:`/${c.name}`, desc:c.desc, run:()=>{
-      if(c.name==="model"){ setInput("/model "); setSlashIdx(0); if(brain?.gemini.hasKey) loadGeminiModels(); }
+      if(c.name==="model"){ setInput("/model "); setSlashIdx(0); }
       else if(c.name==="effort"){ setInput("/effort "); setSlashIdx(0); }
       else { done(); runSlash(`/${c.name}`); }
     } }));
@@ -320,20 +315,26 @@ function Workspace({projectId, onHome}:{projectId:string; onHome:()=>void}){
   const refreshTimer = useRef<any>(null);
   // Saat brain bekerja: muat ulang tree, preview, dan spec strip (maks. sekali per 1,5 detik).
   function refreshSoon(){ if(refreshTimer.current) return; refreshTimer.current = setTimeout(()=>{ refreshTimer.current=null; loadTree(); loadPreview(); loadDesignInfo(); }, 1500); }
-  // Jawaban pertanyaan Grill dikirim ke sesi yang sama; mode kembali ke Auto supaya brain langsung mengerjakan.
-  function submitAsk(msgId:string, questions:AskQuestionSpec[], ans:Record<string,AskAnswer>){
+  // Grill berjalan per ronde (sistem pohon keputusan): jawaban satu ronde dikirim ke sesi yang sama dan brain menghitung ulang
+  // pohonnya, lalu bertanya ronde berikutnya. Mode baru kembali ke Auto setelah pengguna mengonfirmasi pemahaman bersama.
+  function submitAsk(msgId:string, questions:AskQuestionSpec[], ans:Record<string,AskAnswer>, done?:boolean){
     const summary = summarize(questions, ans);
     setMessages(prev=>prev.map(m=>{ if(m.id!==msgId || !m.ask) return m; const next={...m, ask:{...m.ask, answered:summary}}; persistMsg(next); return next; }));
-    setChatMode("auto");
-    runBrain(`Jawaban Grill:
-${summary}
-
-Konteks sudah cukup. Kerjakan sekarang sesuai jawaban ini.`, `Jawaban:
-${summary}`);
+    const confirmed = done && /^1\.[^:]*:\s*Ya/i.test(summary);
+    if(confirmed){
+      setChatMode("auto");
+      runBrain("Pemahaman bersama sudah saya konfirmasi. Kerjakan sekarang lewat Jalur Penuh: ikuti semua skill, riset kompetitor, motion wajib, dan semua gerbang audit.", "Ya, mulai bangun");
+      return;
+    }
+    setChatMode("grill");
+    runBrain(done
+      ? `Jawaban konfirmasi: ${summary}\n\nAda yang belum sesuai. Telusuri bagian yang saya ubah, hitung ulang pohon keputusan, dan tanya ronde berikutnya sampai frontier kosong.`
+      : `Jawaban ronde Grill:\n${summary}\n\nHitung ulang pohon keputusan: cabang yang sudah beres membuka pertanyaan turunan. Cari sendiri fakta yang kamu butuhkan. Tanyakan SELURUH frontier berikutnya dalam satu ronde, atau jika frontier sudah kosong tulis ringkasan pemahaman bersama dan minta konfirmasi.`,
+      `Jawaban:\n${summary}`, true);
   }
   async function runBrain(text:string, shown?:string, grill?:boolean){
     if(brainBusy){ showToast("Brain masih bekerja, tunggu sebentar."); return; }
-    if(brain?.provider!=="gemini" && claude && !claude.loggedIn){ setConnectOpen(true); return; }
+    if(claude && !claude.loggedIn){ setConnectOpen(true); return; }
     const now = nowTime(); const stamp = Date.now();
     const user:Msg = {id:`u-${stamp}`, role:"user", text: shown||text, time:now};
     const aiId = `a-${stamp+1}`;
@@ -360,7 +361,7 @@ ${summary}`);
       const answer = failed ? `Gagal: ${finalText}` : (finalText || lastText?.v || "");
       if(lastText && lastText.v.trim()===answer.trim()) steps.splice(steps.lastIndexOf(lastText),1);
       const ex = failed ? {text: answer, questions: []} : extractAsk(answer);
-      return {...m, steps, text: ex.text, ask: ex.questions.length ? {questions: ex.questions} : undefined};
+      return {...m, steps, text: ex.text, ask: ex.questions.length ? {questions: ex.questions, done: ex.done} : undefined};
     });
     setBrainBusy(false); setStreamingId(null);
     await Promise.all([loadPreview(), loadDesignInfo(), loadTree()]);
@@ -453,7 +454,7 @@ ${summary}`);
         <div className="px-3 sm:px-4 h-[56px] flex items-center gap-2 sm:gap-3">
           <button onClick={onHome} aria-label="Kembali ke Home" title="Kembali ke Home" className="brand-mark shrink-0">V/</button>
           <div className="min-w-0"><div className="font-semibold leading-none tracking-[-0.02em] text-[15px] truncate">{projectName}</div><div className="mono text-[10px] text-[var(--muted)] mt-1 truncate">{projectName}/landing.html</div></div>
-          <div className="hidden lg:block ml-3 mono text-[11px] text-[var(--muted)]">{`Brain: ${brain?.provider==="gemini" ? "Gemini API" : "Claude Code CLI"}`}</div>
+          <div className="hidden lg:block ml-3 mono text-[11px] text-[var(--muted)]">{"Brain: Claude Code CLI"}</div>
           <div className="ml-auto flex items-center gap-2">
             <button onClick={()=>setConnectOpen(true)} className="btn btn-ghost btn-sm" aria-label="Status koneksi Claude"><span aria-hidden="true" className="inline-block w-2 h-2 rounded-full" style={{background: claude?.loggedIn ? "var(--accent)" : "var(--muted2)"}}/> <span className="hidden sm:inline">{claude?.loggedIn ? "Claude terhubung" : "Hubungkan Claude"}</span></button>
             <button onClick={toggleTheme} aria-label={theme==="dark" ? "Ganti ke mode terang" : "Ganti ke mode gelap"} title={theme==="dark" ? "Ganti ke mode terang" : "Ganti ke mode gelap"} className="btn btn-ghost btn-sm">{theme==="dark" ? <Moon size={15}/> : <Sun size={15}/>} {theme==="dark" ? "Dark" : "Light"}</button>
@@ -528,10 +529,10 @@ ${summary}`);
             {messages.map(m=>(
               <div key={m.id} className={`flex ${m.role==="user"?"justify-end":"justify-start"}`}>
                 <div className={`max-w-[94%] sm:max-w-[86%] rounded-xl px-3.5 py-3 ${m.role==="user"?"bg-[var(--accent)] text-[var(--accent-ink)] rounded-br-sm":"glass rounded-bl-sm"}`}>
-                  <div className="flex items-center gap-2 mb-1"><span className="mono text-[10px] opacity-70">{m.role==="user"?"LO":`AI • ${brain?.provider==="gemini"?"GEMINI":"CLAUDE"}`}</span><span className="mono text-[10px] opacity-60">{m.time}</span></div>
+                  <div className="flex items-center gap-2 mb-1"><span className="mono text-[10px] opacity-70">{m.role==="user"?"LO":"AI • CLAUDE"}</span><span className="mono text-[10px] opacity-60">{m.time}</span></div>
                   {m.role==="ai" && <Steps steps={m.steps ?? (m.tools||[]).map(v=>({k:"tool" as const, v}))} running={m.id===streamingId} open={openSteps[m.id] ?? (m.id===streamingId)} onToggle={()=>setOpenSteps(prev=>({...prev,[m.id]: !(prev[m.id] ?? (m.id===streamingId))}))}/>}
                   {m.role==="ai" ? (m.text && <Md text={m.text}/>) : <p className="text-[13.5px] leading-[1.65] whitespace-pre-wrap [overflow-wrap:anywhere]">{m.text}</p>}
-                  {m.ask && <AskQuestion questions={m.ask.questions} answeredText={m.ask.answered} onSubmit={(ans)=>submitAsk(m.id, m.ask!.questions, ans)}/>}
+                  {m.ask && <AskQuestion questions={m.ask.questions} answeredText={m.ask.answered} onSubmit={(ans)=>submitAsk(m.id, m.ask!.questions, ans, m.ask!.done)}/>}
                   {VOICE_ENABLED && m.role==="ai" && voiceReply && (<button onClick={()=>playVoice(m.id)} className="btn btn-ghost btn-sm mt-2"><Volume2 size={13}/> {speakingId===m.id ? "Memutar…" : "Play audio"}</button>)}
                 </div>
               </div>
@@ -558,7 +559,7 @@ ${summary}`);
                     <button onClick={()=>{setModeOpen(v=>!v); setPlusOpen(false);}} aria-label={`Mode chat ${chatMode}`} className="h-9 px-3 rounded-full bg-[var(--glass-strong)] border border-[var(--border)] flex items-center gap-1.5 text-[13px] font-semibold">{chatMode==="auto" ? "Auto" : "Grill"}<ChevronDown size={14}/></button>
                     {modeOpen && <div className="absolute bottom-[calc(100%+8px)] left-0 w-[300px] max-w-[82vw] glass-strong p-2 z-20">
                       <button onClick={()=>{setChatMode("auto"); setModeOpen(false);}} className="w-full text-left p-3 rounded-xl flex items-start gap-2 hover:bg-[var(--glass)]"><span className="flex-1 min-w-0"><span className="block font-bold text-[13px]">Auto</span><span className="block text-[12px] text-[var(--muted)] leading-relaxed mt-0.5">AI mikir sendiri dari pesan lo, tanya konteks kalau kurang jelas</span></span>{chatMode==="auto" && <Check size={16} className="text-[var(--accent)] shrink-0 mt-0.5"/>}</button>
-                      <button onClick={()=>{setChatMode("grill"); setModeOpen(false);}} className="w-full text-left p-3 rounded-xl flex items-start gap-2 hover:bg-[var(--glass)]"><span className="flex-1 min-w-0"><span className="block font-bold text-[13px]">Grill</span><span className="block text-[12px] text-[var(--muted)] leading-relaxed mt-0.5">Tanya dulu sampai konteks tajem, pakai pertanyaan + opsi</span></span>{chatMode==="grill" && <Check size={16} className="text-[var(--accent)] shrink-0 mt-0.5"/>}</button>
+                      <button onClick={()=>{setChatMode("grill"); setModeOpen(false);}} className="w-full text-left p-3 rounded-xl flex items-start gap-2 hover:bg-[var(--glass)]"><span className="flex-1 min-w-0"><span className="block font-bold text-[13px]">Grill</span><span className="block text-[12px] text-[var(--muted)] leading-relaxed mt-0.5">Wawancara per ronde sampai semua keputusan beres, tiap pertanyaan ada rekomendasi. Baru membangun setelah kamu konfirmasi</span></span>{chatMode==="grill" && <Check size={16} className="text-[var(--accent)] shrink-0 mt-0.5"/>}</button>
                     </div>}
                   </div>
                   <div className="ml-auto flex items-center gap-2">
@@ -578,7 +579,7 @@ ${summary}`);
                   if(e.key==="Enter"&&!e.shiftKey){e.preventDefault();sendText();}}} rows={2} placeholder={chatMode==="grill" ? "Mode Grill: gue tanya dulu sampai konteks tajem…" : "Ceritain desain yang lo mau… coba: tambah pricing, ganti warna hijau, hero lebih besar"} className="w-full bg-transparent resize-none px-3 py-2 text-[14px] placeholder:text-[var(--muted2)]" />
               </div>
             </div>
-            <p className="mono text-[10px] text-[var(--muted)] mt-2">{brain ? `${brain.provider==="gemini"?"Gemini":"Claude"} • ${modelLabel(brain.model)} • effort ${brain.effort}` : "…"} • ketik / untuk perintah</p>
+            <p className="mono text-[10px] text-[var(--muted)] mt-2">{brain ? `Claude • ${modelLabel(brain.model)} • effort ${brain.effort}` : "…"} • ketik / untuk perintah</p>
           </div>
         </section>
 
@@ -594,7 +595,7 @@ ${summary}`);
               <div className="flex gap-2 mt-3"><button onClick={()=>setCodeOpen(true)} className="btn btn-ghost btn-flex"><Code2 size={14}/> Lihat Code</button><button onClick={downloadHtml} className="btn btn-ghost btn-flex"><Download size={14}/> Download HTML</button><button onClick={openInBrowser} className="btn btn-ghost btn-flex"><ExternalLink size={14}/> Buka di Browser</button></div>
               {(downloadMsg||copyMsg) && <p className="mt-2 text-[12px] text-[var(--accent)]">{downloadMsg || copyMsg}</p>}
             </div>
-            <div className="mt-3 glass p-3"><p className="mono text-[10px] text-[var(--muted)] tracking-widest flex gap-1 items-center"><Layers size={12}/> LOG • HARNESS</p><div className="mono text-[11px] space-y-1.5 mt-2 text-[var(--muted)]"><p><span className="text-[var(--accent)]">✓</span> {`Brain: ${brain?.provider==="gemini" ? "Gemini API" : "Claude Code CLI"}`}</p><p><span className="text-[var(--accent)]">✓</span> {skills.filter(x=>x.on && !x.core).length + (coreSkills.length?1:0)} skill aktif ({skills.filter(x=>!x.core).length + (coreSkills.length?1:0)} terpasang)</p><p><span className="text-[var(--accent)]">✓</span> {brainBusy ? "Brain bekerja…" : previewHtml ? "landing.html siap" : "Menunggu prompt"}</p><p><span className="text-[var(--accent)]">●</span> Watching project/</p></div></div>
+            <div className="mt-3 glass p-3"><p className="mono text-[10px] text-[var(--muted)] tracking-widest flex gap-1 items-center"><Layers size={12}/> LOG • HARNESS</p><div className="mono text-[11px] space-y-1.5 mt-2 text-[var(--muted)]"><p><span className="text-[var(--accent)]">✓</span> {"Brain: Claude Code CLI"}</p><p><span className="text-[var(--accent)]">✓</span> {skills.filter(x=>x.on && !x.core).length + (coreSkills.length?1:0)} skill aktif ({skills.filter(x=>!x.core).length + (coreSkills.length?1:0)} terpasang)</p><p><span className="text-[var(--accent)]">✓</span> {brainBusy ? "Brain bekerja…" : previewHtml ? "landing.html siap" : "Menunggu prompt"}</p><p><span className="text-[var(--accent)]">●</span> Watching project/</p></div></div>
           </div>
         </aside>
       </main>
@@ -616,7 +617,7 @@ ${summary}`);
         <div role="tablist" aria-label="Bagian settings" className="grid grid-cols-3 gap-1.5 mt-4 shrink-0">{([["brain","Brain"],["api","Koneksi"],["umum","Umum"]] as const).map(([k,l])=>(<button key={k} role="tab" aria-selected={settingsTab===k} onClick={()=>setSettingsTab(k)} className={`btn btn-sm ${settingsTab===k?"btn-active":"btn-ghost"}`}>{l}</button>))}</div>
         <div className="mt-4 flex-1 min-h-0 overflow-y-auto pr-1">
         {settingsTab==="brain" && <SettingsPanel api={api} onBrain={setBrain} parts={["brain"]}/>}
-        {settingsTab==="api" && <SettingsPanel api={api} onBrain={setBrain} parts={["claude","gemini"]}/>}
+        {settingsTab==="api" && <SettingsPanel api={api} onBrain={setBrain} parts={["claude"]}/>}
         {settingsTab==="umum" && <>
         <div className="flex items-center gap-2"><span className="text-[12px] font-semibold">Tampilan</span><button onClick={toggleTheme} className="btn btn-ghost btn-sm ml-auto">{theme==="dark" ? <Moon size={15}/> : <Sun size={15}/>} {theme==="dark" ? "Dark" : "Light"}</button></div>
         {VOICE_ENABLED && <div className="mt-5 glass p-3">

@@ -8,3 +8,4 @@ workspace/
 audit-scan.md
 .clippy/
 .claude/settings.local.json
+__pycache__/

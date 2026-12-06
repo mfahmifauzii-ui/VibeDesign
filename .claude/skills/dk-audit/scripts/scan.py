@@ -18,6 +18,8 @@ What it decides from source alone (no browser):
   S1   purple-blue default gradient      S2  emoji used as icons
   S3   one font family for everything    S4  lorem ipsum / placeholder copy
   HF8  (v15) heading serif in a segment whose rule forbids serif (MASTER.md Font-segment / Serif-policy)
+  HF9-HF12 (v16, only when MASTER.md sits in design-system/<slug>/): no motion / no reduced-motion block, MASTER.md placeholders left,
+       no data-signature element, RESEARCH.md missing or unfilled
   W12  (v15) serif in a conditional segment without Serif-reason; W13 heading font differs from MASTER.md
   W1-W11 (v14, warnings only) AI-slop patterns: buzzword copy, gradient text, blur blobs, glass
        everywhere, eyebrow on every heading, 100+ stat strip, icon tiles, fake window dots,
@@ -632,6 +634,7 @@ class Scan:
         self.dom()
         self.ai_slop()
         self.font_fit()
+        self.process_gates()
         return self.findings
 
     # ---------- v15: font fit vs the segment rule recorded in MASTER.md (font-context.csv)
@@ -697,6 +700,40 @@ class Scan:
                 self.add("W12", f, line, f"judul {fam} ({cls}) di segmen {seg} (serif bersyarat) tanpa Serif-reason di MASTER.md")
             if display and fam.lower() != display.lower() and fam.lower() not in allowed_fams and cls != "mono" and not change:
                 self.add("W13", f, line, f"judul {fam} menyimpang dari keputusan font MASTER.md ({display}) tanpa 'Font-change-reason:'")
+
+    # ---------- v16: process gates. Only for pages built through the full pipeline, i.e. a MASTER.md inside design-system/<slug>/.
+    # They make "I skipped the concept / research / motion step" a failure instead of a silent omission.
+    def process_gates(self):
+        m = self._master()
+        if not m or m.parent.parent.name != "design-system":
+            return
+        texts = [(f, f.read_text(encoding="utf-8", errors="replace")) for f in self.files if f.suffix.lower() in HTML_EXT | CSS_EXT | JS_EXT]
+        allt = "\n".join(t for _, t in texts)
+        first = next((f for f, _ in texts if f.suffix.lower() in HTML_EXT), self.files[0])
+        trans = len(re.findall(r"(?<![\w-])transition\s*:", allt))
+        entrance = re.search(r"@keyframes|(?<![\w-])animation(?:-name)?\s*:|IntersectionObserver|view-timeline|animation-timeline", allt)
+        if trans < 3 or not entrance:
+            self.add("HF9", first, 1, f"gerak kurang: {trans} transition (min 3) dan {'ada' if entrance else 'TIDAK ada'} animasi masuk (@keyframes / animation / IntersectionObserver). Terapkan preset motion dari MASTER.md bagian 9")
+        if (trans or entrance) and not re.search(r"prefers-reduced-motion", allt):
+            self.add("HF9", first, 1, "ada gerak tapi tidak ada @media (prefers-reduced-motion: reduce)")
+        for i, line in enumerate(m.read_text(encoding="utf-8", errors="ignore").splitlines(), 1):
+            if "(isi" in line:
+                self.add("HF10", m, i, f"MASTER.md masih berisi placeholder: {line.strip()[:90]}")
+        if "data-signature" not in allt:
+            self.add("HF11", first, 1, "tidak ada elemen data-signature (Signature Visual wajib, tampil di layar pertama)")
+        rs = m.parent / "RESEARCH.md"
+        if re.search(r"^- Research status:\s*skipped-by-user", m.read_text(encoding="utf-8", errors="ignore"), re.M):
+            return
+        if not rs.is_file():
+            self.add("HF12", m, 1, "RESEARCH.md tidak ada (riset kompetitor dk-competitor wajib, >= 3 kompetitor)")
+        else:
+            rt = rs.read_text(encoding="utf-8", errors="ignore")
+            for i, line in enumerate(rt.splitlines(), 1):
+                if "(isi" in line:
+                    self.add("HF12", rs, i, f"RESEARCH.md belum diisi: {line.strip()[:90]}")
+            lv = re.findall(r"Source level:\s*(observed|user-provided|memory-unverified)", rt)
+            if len(lv) < 3:
+                self.add("HF12", rs, 1, f"RESEARCH.md hanya punya {len(lv)} kompetitor bertingkat sumber valid (min 3)")
 
     # ---------- v14: AI-slop warnings W1-W11 (advice, like TK: do not fail the gate)
     # Each is a pattern seen in AI-generated pages. One hit is not a crime; several together = template look.
@@ -806,6 +843,10 @@ HF_NAMES = {
     "HF5": "Kontrol tanpa handler", "HF6": "Kontras < 4.5:1 / target < 44px (statis, sebagian)",
     "HF7": "Format angka + konfirmasi alur berisiko",
     "HF8": "Serif dipakai di segmen yang melarang serif (v15)",
+    "HF9": "Halaman tanpa gerak / tanpa prefers-reduced-motion (v16)",
+    "HF10": "MASTER.md masih berisi placeholder (v16)",
+    "HF11": "Tidak ada Signature Visual (data-signature) (v16)",
+    "HF12": "Riset kompetitor tidak ada / belum diisi (v16)",
 }
 AI_NAMES = {"W1": "Kata klise AI di copy", "W2": "Teks bergradasi", "W3": "Blob/orb buram sebagai dekorasi", "W4": "Glassmorphism di mana-mana",
             "W5": "Eyebrow/pill di atas hampir semua judul", "W6": "Pita angka bulat ber-plus (100+, 99%)", "W7": "Kotak ikon berulang",

@@ -1,0 +1,112 @@
+// Tes server: project, migrasi, file, pratinjau, brain, prompt sistem, gerbang proses. Tanpa jaringan dan tanpa biaya.
+// Jalankan: node server/test-server.mjs . Memakai .test-workspace/, tidak menyentuh workspace/ milik pengguna.
+import http from "node:http";
+import assert from "node:assert/strict";
+import fs from "node:fs";
+import path from "node:path";
+
+const WS = path.resolve(".test-workspace");
+fs.rmSync(WS, { recursive: true, force: true });
+process.env.VIBE_WORKSPACE = WS;
+process.env.CLAUDE_BIN = "claude-bin-yang-tidak-ada"; // tes tidak boleh memakai kuota Claude: hanya memeriksa penyusunan argumen dan jalur galat
+
+// Fixture workspace versi lama (satu project di root) untuk tes migrasi.
+fs.mkdirSync(path.join(WS, ".harness"), { recursive: true });
+fs.mkdirSync(path.join(WS, "design-system", "lama"), { recursive: true });
+fs.writeFileSync(path.join(WS, "landing.html"), "<html>lama</html>");
+fs.writeFileSync(path.join(WS, "design-system", "lama", "tokens.css"), ":root{--color-primary:#111;}");
+fs.writeFileSync(path.join(WS, "design-system", "lama", "MASTER.md"), "- Project: Kopi Lama\n");
+fs.writeFileSync(path.join(WS, ".harness", "records.json"), JSON.stringify({ "designharness-messages": [{ id: "r1", value: { id: "m1", text: "halo lama" } }], "designharness-settings": [{ id: "r2", value: { key: "theme" } }] }));
+
+const { handler, chatHandler, systemPrompt, allowedFor, REQUIRED_SKILLS, runScan } = await import("./handler.mjs");
+const act = (action, args = {}) => new Promise((resolve) => {
+  const req = { method: "POST", headers: { host: "x" }, on(e, f) { if (e === "data") f(JSON.stringify({ action, args })); if (e === "end") f(); } };
+  handler(req, { setHeader() {}, end(b) { resolve(JSON.parse(b)); } });
+});
+const chat = (payload) => new Promise((resolve) => {
+  const out = [];
+  const req = { method: "POST", headers: { host: "x" }, on(e, f) { if (e === "data") f(JSON.stringify(payload)); if (e === "end") f(); } };
+  chatHandler(req, { setHeader() {}, statusCode: 200, on() {}, write: (l) => out.push(JSON.parse(l)), end: () => resolve(out.length ? out : [{ t: "done", isError: true, text: "kosong" }]) });
+});
+
+// --- migrasi workspace lama
+const list0 = (await act("projects.list")).data.projects;
+assert.equal(list0.length, 1, "migrasi harus membuat satu project");
+const old = list0[0];
+assert.equal(old.id, "proyek-pertama"); assert.equal(old.name, "Kopi Lama"); assert.equal(old.hasLanding, true);
+assert.ok(!fs.existsSync(path.join(WS, "landing.html")), "file lama masih di root");
+assert.equal((await act("records.list", { collection: "designharness-messages", project: old.id })).data.records[0].value.text, "halo lama");
+assert.equal((await act("records.list", { collection: "designharness-settings" })).data.records.length, 1, "setting global ikut hilang");
+
+// --- project: buat, daftar, isolasi, rename, hapus
+const created = (await act("projects.create", { name: "Klinik Gigi Medan" })).data;
+assert.match(created.id, /^klinik-gigi-medan-[a-z0-9]{4}$/);
+assert.match((await act("projects.create", { name: "  " })).error, /wajib/);
+await act("records.create", { collection: "designharness-messages", project: created.id, value: { text: "pesan klinik" } });
+assert.equal((await act("records.list", { collection: "designharness-messages", project: created.id })).data.records.length, 1);
+assert.equal((await act("records.list", { collection: "designharness-messages", project: old.id })).data.records.length, 1, "pesan bocor antar project");
+assert.match((await act("files.read", { project: created.id, path: "../proyek-pertama/landing.html" })).error, /luar project/, "baca lintas project lolos");
+assert.match((await act("files.list", { project: "../etc" })).error, /tidak valid/);
+assert.match((await act("files.list", { project: "tidak-ada" })).error, /tidak ditemukan/);
+assert.equal((await act("projects.rename", { id: created.id, name: "Klinik Baru" })).data.name, "Klinik Baru");
+assert.match((await act("projects.delete", { id: created.id, confirm: "salah" })).error, /Konfirmasi/);
+assert.equal((await act("projects.delete", { id: created.id, confirm: created.id })).data.ok, true);
+assert.ok(!fs.existsSync(path.join(WS, created.id)), "folder project belum terhapus");
+
+const other = (await act("projects.create", { name: "Lain" })).data; process.env.OTHER_ID = other.id;
+// --- daftar berhalaman
+for (const n of ["A", "B", "C"]) await act("projects.create", { name: n });
+const pg1 = (await act("projects.list", { offset: 0, limit: 2 })).data, pg3 = (await act("projects.list", { offset: 4, limit: 2 })).data;
+assert.equal(pg1.total, 5); assert.equal(pg1.projects.length, 2); assert.equal(pg3.projects.length, 1);
+assert.notEqual(pg1.projects[0].id, pg3.projects[0].id);
+assert.equal((await act("projects.get", { id: other.id })).data.name, "Lain");
+// --- brain (hanya Claude)
+const bg = (await act("brain.get")).data;
+assert.equal(bg.model, "claude-sonnet-5-5"); assert.equal(bg.effort, "medium"); assert.equal(bg.provider, undefined, "provider lain masih ada");
+assert.equal((await act("brain.set", { effort: "high", model: "claude-opus-5-5" })).data.model, "claude-opus-5-5");
+assert.match((await act("brain.set", { effort: "ultra" })).error, /Effort/);
+assert.match((await act("brain.set", { model: "model dengan spasi" })).error, /tidak valid/);
+assert.match((await act("gemini.models")).error, /tidak dikenal/, "action Gemini masih hidup");
+assert.equal((await chat({ prompt: "x", project: "tidak-ada" })).at(-1).isError, true, "chat tanpa project valid harus ditolak");
+
+// --- chat: argumen build dan grill tersusun, galat spawn dilaporkan (tanpa memanggil Claude sungguhan)
+for (const mode of ["auto", "grill"]) {
+  const evc = await chat({ prompt: "tes", reset: true, project: old.id, mode });
+  assert.equal(evc.at(-1).isError, true); assert.match(evc.at(-1).text, /Tidak bisa menjalankan claude/, `jalur galat chat ${mode}`);
+}
+// --- upload file biner + pratinjau menyisipkan gambar lokal
+const png = Buffer.from([137, 80, 78, 71, 1, 2, 3]).toString("base64");
+assert.equal((await act("files.write", { project: old.id, path: "revamp/logo.png", content: png, encoding: "base64" })).data.ok, true);
+assert.equal(fs.readFileSync(path.join(WS, old.id, "revamp", "logo.png")).length, 7);
+assert.match((await act("files.write", { project: old.id, path: "../x.txt", content: "x" })).error, /luar project/);
+await act("files.write", { project: old.id, path: "landing.html", content: '<img src="revamp/logo.png"><div style="background:url(revamp/logo.png)"></div><img src="https://x.test/a.png">' });
+const pv = (await act("files.preview", { project: old.id })).data.content;
+assert.equal((pv.match(/data:image\/png;base64,/g) || []).length, 2, "gambar lokal tidak disisipkan");
+assert.ok(pv.includes("https://x.test/a.png"), "gambar remote ikut diubah");
+
+// --- prompt sistem: semua skill wajib, riset, motion, gerbang; grill = sistem Pocock tanpa tool tulis
+const sk = REQUIRED_SKILLS;
+const full = systemPrompt(sk, "workspace/p", false, true);
+for (const id of sk) assert.ok(full.includes(id), `skill ${id} tidak disebut di prompt build`);
+for (const w of ["RESEARCH.md", "WebSearch", "MOTION WAJIB", "prefers-reduced-motion", "HF9", "data-signature", "tastecheck.py", "sitescan.py"]) assert.ok(full.includes(w), `prompt build tidak memuat ${w}`);
+assert.ok(systemPrompt(sk, "workspace/p", false, false).includes("REVISI"));
+const gp = systemPrompt(sk, "workspace/p", true);
+for (const w of ["FRONTIER", "POHON KEPUTUSAN", "ronde", "recommended", "done", "tidak dibatasi 4"]) assert.ok(gp.includes(w), `prompt grill tidak memuat ${w}`);
+const ga = allowedFor("workspace/p", path.join(WS, "p"), true), ba = allowedFor("workspace/p", path.join(WS, "p"), false);
+assert.ok(!ga.some((x) => /^(Write|Edit)/.test(x)), "grill boleh menulis file");
+assert.ok(ga.includes("WebSearch") && ga.includes("WebFetch"), "grill tidak boleh meneliti");
+assert.ok(ba.some((x) => x.includes("sitescan.py")) && ba.includes("WebFetch") && ba.some((x) => x.includes("tastecheck.py")), "allowlist build kurang alat riset/audit");
+
+// --- gerbang proses: halaman statis tanpa riset gagal di scan
+const pj = (await act("projects.create", { name: "Warung Uji" })).data;
+const pdir = path.join(WS, pj.id);
+const { execFileSync } = await import("node:child_process");
+execFileSync("python", [".claude/skills/dk-core/scripts/search.py", "kasir umkm toko", "--design-system", "-p", "Warung Uji", "--persist", "--tokens", "both", "--out", path.relative(process.cwd(), pdir)], { stdio: "ignore" });
+fs.writeFileSync(path.join(pdir, "landing.html"), "<!doctype html><html lang=id><head><title>x</title></head><body><main><h1>Halo</h1></main></body></html>");
+const sc = await runScan(path.relative(process.cwd(), pdir).split(path.sep).join("/"));
+assert.equal(sc.ok, true);
+const joined = sc.lines.join(" ");
+for (const c of ["HF9", "HF10", "HF11", "HF12"]) assert.ok(joined.includes(c), `scan server tidak menandai ${c}`);
+
+console.log("OK semua tes lolos");
+fs.rmSync(WS, { recursive: true, force: true });

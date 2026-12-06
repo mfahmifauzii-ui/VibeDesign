@@ -44,7 +44,7 @@ Harness lokal: prompt masuk, otak (LLM) membaca skill `dk-*`, menjalankan skrip 
 
 - **Biaya otak**: LLM berbayar atau memakai login yang sudah ada. Harus diputuskan sebelum tahap 3.
 - **Keamanan**: server menjalankan skrip dan menulis file. Hanya skrip daftar-putih, path dikunci ke `workspace/`, server hanya bind ke localhost. Install skill dari GitHub berarti kode asing, jadi hanya baca data dan tidak pernah eksekusi otomatis.
-- **Ruang lingkup**: 9 industri hardcoded sekarang akan hilang. Pindah ke data `dk-industry` (105 produk) sehingga tampilan "Design.md" berubah.
+- **Ruang lingkup**: 9 industri hardcoded sekarang akan hilang. Pindah ke data `dk-industry` (177 produk) sehingga tampilan "Design.md" berubah.
 
 ## 6. Yang perlu diputuskan
 

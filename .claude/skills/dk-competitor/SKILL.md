@@ -28,6 +28,13 @@ This skill has NO competitor data files. Every finding must carry one source lev
 - user-provided: from screenshots, links or notes the user gave.
 - memory-unverified: from model knowledge only. May be outdated or wrong.
 
+## Kedalaman minimum (v16, diperiksa scan.py HF12)
+- Minimal **3 kompetitor** di industri yang sama (sub-jenis yang sama bila ada; 1 rujukan lintas industri boleh sebagai tambahan, bukan pengganti). Tulis di `RESEARCH.md` (dibuat oleh `search.py --persist`), satu blok per kompetitor dengan baris `Source level:`.
+- Pain Point harus spesifik dan dapat dicek ("biaya admin baru muncul di langkah 4"), bukan "pengguna bingung". User Flow minimal 5 langkah termasuk cabang batal. UI Craft menyebut radius, kerapatan, permukaan, ikon, dan ukuran judul. Micro-Mechanics menyebut format input, picker, validasi, dan state.
+- Cari kompetitor lewat WebSearch (kueri industri + "Indonesia" bila pasar lokal), buka tiap situs lewat WebFetch dan, untuk font + warna, `sitescan.py URL --fonts-only`. Catat URL dan tanggal untuk tingkat `observed`.
+- Tutup dengan peta pembeda: 3 klise, 2 celah, peta tipografi. 3 klise + 2 celah itulah yang masuk MASTER.md bagian 2 dan menentukan Signature Move.
+- Jalur Ringkas tetap boleh melewatkan skill ini; Jalur Penuh tidak.
+
 ## How To Research (Pick The First That Applies)
 1. Browsing/fetch tool available: open 3-5 real products. Level = observed.
 2. No browsing, user can help: ask once for 3 competitor names/links/screenshots. Level = user-provided.

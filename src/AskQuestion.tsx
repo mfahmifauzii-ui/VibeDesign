@@ -8,12 +8,12 @@ export type AskAnswer = { choices: string[]; other: string };
 const OTHER = "__lainnya__";
 
 // Ambil blok ```vibe-questions {json}``` dari jawaban brain. Opsi rekomendasi: tepat satu per pertanyaan, selalu di urutan pertama.
-export function extractAsk(text: string): { text: string; questions: AskQuestionSpec[] } {
+export function extractAsk(text: string): { text: string; questions: AskQuestionSpec[]; done?: boolean } {
   const m = text.match(/```vibe-questions\s*([\s\S]*?)```/i);
   if (!m) return { text, questions: [] };
   try {
     const j = JSON.parse(m[1]);
-    const questions: AskQuestionSpec[] = (j.questions || []).slice(0, 4).map((q: any, i: number): AskQuestionSpec => {
+    const questions: AskQuestionSpec[] = (j.questions || []).slice(0, 12).map((q: any, i: number): AskQuestionSpec => {
       let seen = false;
       const options: AskOption[] = (q.options || []).slice(0, 5).filter((o: any) => o && o.label).map((o: any) => {
         const recommended = !!o.recommended && !seen; seen = seen || recommended;
@@ -21,7 +21,7 @@ export function extractAsk(text: string): { text: string; questions: AskQuestion
       }).sort((a: AskOption, b: AskOption) => Number(!!b.recommended) - Number(!!a.recommended));
       return { id: String(q.id || `q${i + 1}`), header: String(q.header || `Pertanyaan ${i + 1}`).slice(0, 16), question: String(q.question || ""), multiSelect: !!q.multiSelect, options };
     }).filter((q: AskQuestionSpec) => q.question && q.options.length >= 2);
-    return { text: text.replace(m[0], "").trim(), questions };
+    return { text: text.replace(m[0], "").trim(), questions, done: !!j.done };
   } catch { return { text, questions: [] }; }
 }
 

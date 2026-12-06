@@ -6,7 +6,7 @@ description: Stack-specific implementation guidelines. Use when user names a sta
 # DK Stack - Implementation Guidelines
 
 ## Data
-- data/stacks.csv - 22 stacks, ONE row per stack. Columns: id, stack, key, guidelines, token_format, component_notes, version_note. Only uwp is marked Legacy; there are no per-version rows. If the user is on an older major (e.g. Svelte 4), say the row describes the current version.
+- data/stacks.csv - 24 stacks, ONE row per stack. Columns: id, stack, key, guidelines, token_format, component_notes, version_note. Only uwp is marked Legacy; there are no per-version rows. If the user is on an older major (e.g. Svelte 4), say the row describes the current version.
 
 ## How To Use
 python3 SKILLS/dk-core/scripts/search.py "form validation" --stack react

@@ -88,3 +88,70 @@ syn,jamu;herbal,
 syn,tradisional;traditional,
 syn,wisata;tourism;tour;travel,
 syn,software house;softwarehouse;konsultan it;it consulting;it consultant;konsultan teknologi;jasa pembuatan aplikasi;jasa aplikasi;pengembang aplikasi;app development;custom software;software custom;sistem custom;transformasi digital;digital transformation;erp ringan;vendor it,v14: software house / IT consulting -> agency-software-house
+syn,media sosial;social media;sosmed;social network;jejaring sosial,v16 industri baru
+syn,dating;kencan;cari jodoh;aplikasi jodoh;taaruf,v16 industri baru
+syn,streaming musik;music streaming;pemutar musik;playlist lagu,v16 industri baru
+syn,streaming video;ott;film online;video on demand;vod;nonton online,v16 industri baru
+syn,lowongan kerja;job board;rekrutmen;recruitment;karir;loker,v16 industri baru
+syn,marketplace p2p;jual beli antar pengguna;c2c;barang bekas,v16 industri baru
+syn,kontraktor;konstruksi;arsitek;arsitektur;renovasi;bangun rumah,v16 industri baru
+syn,studio foto;fotografer;photography;prewedding;photo studio,v16 industri baru
+syn,coworking;co working;ruang kerja bersama;shared office,v16 industri baru
+syn,daycare;penitipan anak;childcare;paud,v16 industri baru
+syn,lansia;panti jompo;senior care;perawatan orang tua;elderly,v16 industri baru
+syn,klinik hewan;veterinary;dokter hewan;pet clinic;pet care,v16 industri baru
+syn,florist;toko bunga;buket;tanaman hias;plant shop,v16 industri baru
+syn,maskapai;airline;penerbangan;tiket pesawat,v16 industri baru
+syn,newsletter;buletin;langganan email,v16 industri baru
+syn,produk digital;digital product;ebook;template download,v16 industri baru
+syn,gereja;rumah ibadah;komunitas keagamaan;religious organization,v16 industri baru
+syn,klub olahraga;sports club;tim sepak bola;pertandingan,v16 industri baru
+syn,museum;galeri seni;pameran;art gallery;exhibition,v16 industri baru
+syn,bioskop;cinema;teater;theater;tiket film,v16 industri baru
+syn,keamanan siber;cybersecurity;pentest;ransomware;soc,v16 industri baru
+syn,biotech;bioteknologi;life science;riset laboratorium,v16 industri baru
+syn,energi bersih;climate tech;panel surya;emisi karbon,v16 industri baru
+syn,chat;pesan instan;messaging;obrolan,v16 industri baru
+syn,catatan;notes;note taking;aplikasi menulis;writing app,v16 industri baru
+syn,habit tracker;kebiasaan;streak;pelacak kebiasaan,v16 industri baru
+syn,resep;cooking;aplikasi masak;recipe,v16 industri baru
+syn,meditasi;mindfulness;latihan napas,v16 industri baru
+syn,cuaca;weather;prakiraan;ramalan cuaca,v16 industri baru
+syn,jurnal harian;diary;journal;catatan harian,v16 industri baru
+syn,crm;kelola pelanggan;pipeline penjualan;prospek,v16 industri baru
+syn,inventori;manajemen stok;gudang;inventory,v16 industri baru
+syn,flashcard;kartu belajar;hafalan;study tool,v16 industri baru
+syn,janji temu;appointment;booking app;reservasi jadwal,v16 industri baru
+syn,tagihan;billing tool,v16 industri baru
+syn,kalender;penjadwalan;scheduling;agenda,v16 industri baru
+syn,password manager;pengelola kata sandi;vault password,v16 industri baru
+syn,patungan;bagi tagihan;split bill;expense splitter,v16 industri baru
+syn,pengingat obat;pill reminder;minum obat;medication reminder,v16 industri baru
+syn,sleep tracker;pelacak tidur;kualitas tidur,v16 industri baru
+syn,period tracker;siklus menstruasi;cycle tracker,v16 industri baru
+syn,lms;learning management;kelas online;e learning,v16 industri baru
+syn,form builder;survei;survey;kuesioner,v16 industri baru
+syn,resume builder;pembuat cv;curriculum vitae;surat lamaran,v16 industri baru
+syn,crowdfunding;galang dana;penggalangan dana,v16 industri baru
+syn,tanda tangan elektronik;e sign;esign;kontrak digital,v16 industri baru
+syn,portal developer;dokumentasi api;sdk;developer experience,v16 industri baru
+syn,status page;halaman status;uptime;incident,v16 industri baru
+syn,forum;papan diskusi;komunitas tanya jawab;board,v16 industri baru
+syn,lelang;auction;bid;penawaran harga,v16 industri baru
+syn,portal pasien;rekam medis;hasil lab;patient portal,v16 industri baru
+syn,cari parkir;parking finder;lahan parkir,v16 industri baru
+syn,transportasi umum;transit;rute bus;kereta;mrt,v16 industri baru
+syn,vpn;privasi online;proxy,v16 industri baru
+syn,sos;tombol darurat;emergency;keselamatan pribadi,v16 industri baru
+syn,editor foto;photo editor;filter foto,v16 industri baru
+syn,link in bio;linktree;halaman link,v16 industri baru
+syn,perawatan tanaman;plant care;siram tanaman,v16 industri baru
+syn,kalori;nutrisi;diet;calorie counter,v16 industri baru
+syn,puzzle;game kasual;teka teki,v16 industri baru
+syn,belajar musik;alat musik;kursus gitar;kursus piano,v16 industri baru
+syn,latihan coding;coding challenge;belajar ngoding,v16 industri baru
+syn,analitik;analytics;dashboard analitik;metrik,v16 industri baru
+syn,wiki;ensiklopedia;knowledge base,v16 industri baru
+syn,open source;oss;proyek sumber terbuka,v16 industri baru
+syn,ulasan;review platform;rating produk,v16 industri baru
+syn,direktori;listing;daftar bisnis;yellow pages,v16 industri baru

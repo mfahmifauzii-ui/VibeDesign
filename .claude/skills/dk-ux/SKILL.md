@@ -6,7 +6,7 @@ description: UX guidelines, micro-mechanics, forms, states, and app completeness
 # DK UX - Guidelines + Micro-Mechanics
 
 ## Data
-- data/ux-guidelines.csv - 66 guidelines (v14: 60 placeholder rows "Guideline 21-80" removed, 46 real rows added). Columns: id, category, issue, platform, description, do, dont, code_good, code_bad, severity. Severity: P0 (blocker), P1 (major), P2 (polish). Each row has good/bad code example. Use those examples, do NOT paraphrase into vague advice.
+- data/ux-guidelines.csv - 135 guidelines (66 from v14 + 69 added in v16 from ui-ux-pro-max: z-index/stacking, gestures, pull-to-refresh, haptics, WCAG 2.2 focus appearance / accessible authentication / redundant entry, AI interaction, spatial UI, 9 map rules, performance, error recovery). `search.py --design-system` picks the rows relevant to the product (MASTER.md section 7); map, spatial, AI and sustainability rows are only picked when the product touches that topic. Columns: id, category, issue, platform, description, do, dont, code_good, code_bad, severity. Severity: P0 (blocker), P1 (major), P2 (polish). Each row has good/bad code example. Use those examples, do NOT paraphrase into vague advice.
 
 ## How To Use
 python3 SKILLS/dk-core/scripts/search.py "thousand separator input" --domain ux

@@ -6,7 +6,8 @@ description: Visual styles, elevation, radius, icon style, mesh gradient rules. 
 # DK Style - Visual System
 
 ## Data
-- data/styles.csv - 80 styles. Columns: id, name, keywords, best_for, avoid_for, radius, shadow, icon_style, rtl_level, status, description. Status: active (default), supplemental (only for explicit variant intent), deprecated (never use, redirect to canonical).
+- data/styles.csv - 80 styles. Columns: id, name, keywords, best_for, avoid_for, radius, shadow, icon_style, rtl_level, status, description, css_cues, goes_generic_when. `radius` must read `N-Mpx` and `shadow` must contain a word the token builder knows (hard / soft / minimal / border / print); selftest enforces both for active styles, otherwise the style silently falls back to 8-12px.
+- data/objects.csv - per product category: signature objects to draw in SVG, pattern, texture, photo placeholder style (`--domain object`). Status: active (default), supplemental (only for explicit variant intent), deprecated (never use, redirect to canonical).
 
 ## How To Use
 python3 SKILLS/dk-core/scripts/search.py "editorial" --domain style
@@ -46,5 +47,5 @@ Every style row has rtl_level: full (mirrors clean), partial (needs component/mo
 If style query returns 0 rows, retry with broader term (minimal instead of minimalist luxury editorial). Never invent a new style name.
 
 ## v14 data
-- `data/palettes.csv`: 16 palette archetypes (light, dark, saturated, warm-bright grounds) with contrast-checked roles; `auto=0` rows (cream-terracotta) are never picked automatically. `search.py --domain palette`, `--design-system --palette <id>`.
+- `data/palettes.csv`: 32 palette archetypes (light, dark, saturated, warm-bright grounds) with contrast-checked roles; `auto=0` rows (cream-terracotta) are never picked automatically. `search.py --domain palette`, `--design-system --palette <id>`.
 - `styles.csv` columns `css_cues` (what the style looks like in CSS) and `goes_generic_when` (how it turns into a template).

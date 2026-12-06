@@ -1,0 +1,22 @@
+category,objects,pattern,texture,photo_placeholder
+Fintech,kartu bayar bergerigi;struk transaksi;kalkulator cicilan;koin dan grafik harga,guilloche tipis di kartu; garis cetak biru,grain halus di latar kartu,avatar inisial; tanpa foto orang palsu
+E-commerce,produk dalam bingkai rasio 4:5;label harga;kantong belanja kertas;kotak kirim terbuka,arsir diagonal tipis; grid titik,kertas bertekstur untuk label,bingkai duotone dengan siluet produk
+Hospitality,kunci kamar;label museum;denah unit;menu cetak,motif lokal tumpal atau kawung disederhanakan,kertas bergaris dan grain hangat,kolase foto placeholder dengan keterangan ruang
+Edtech,lembar jawaban;buku catatan bergaris;papan skor;kartu progres,grid titik; garis margin merah,kertas bergaris,bingkai duotone suasana kelas
+Healthcare,kartu antrean;botol dan label obat;jadwal praktik;stetoskop sederhana,garis kontur lembut,grain sangat tipis,bingkai duotone dengan siluet tenaga medis
+SaaS,layar produk digambar ulang;diagram alur kerja;log build;papan tugas,grid garis cetak biru,noise 5%,tidak perlu foto; pakai layar produk
+Automotive,kunci pas dan busi;nota servis bergerigi;panel indikator;pelat nomor,garis bahaya 45 derajat dua warna,grain logam tipis,bingkai duotone siluet kendaraan
+Local Service,nota estimasi;kartu antre;peta area layanan;seragam atau alat kerja,arsir diagonal; grid titik,kertas struk,kolase bingkai hasil kerja berketerangan
+Real Estate,denah unit;kunci rumah;peta kawasan;brosur lipat,kontur topografi,grain beton halus,bingkai duotone siluet bangunan
+Editorial,sampul majalah;kolom teks bernomor;label edisi;stempel tanggal,garis tipis dan nomor edisi,kertas koran grain,bingkai 3:4 duotone
+Consumer App,kartu angka besar;ponsel berisi layar produk;stiker status;kartu anggota,pola titik pada header,grain halus,avatar inisial berwarna dari palet
+Agency,papan moodboard;layar proyek;garis waktu minggu per minggu;kartu studi kasus,grid garis teknis,noise 6%,kolase bingkai proyek dengan keterangan
+Nonprofit,bilah progres dana;kartu penerima manfaat;peta wilayah program;laporan cetak,kontur topografi; motif lokal,kertas daur ulang grain,bingkai duotone kegiatan berketerangan
+Crypto,kartu aset dengan sparkline;diagram jaringan;kartu risiko;log transaksi,grid garis halus,noise tipis,tanpa foto; pakai grafik dari angka di halaman
+Gaming,papan skor;kartu karakter;tiket turnamen;bar energi,arsir diagonal berani,grain tebal bertema,bingkai duotone siluet karakter
+Manufacturing,diagram proses produksi;label spesifikasi;sertifikat mutu;palet dan kotak,garis bahaya; grid teknis,grain logam,bingkai duotone fasilitas dengan keterangan
+Legal,dokumen bertumpuk;stempel dan tanda tangan;timeline perkara;kartu konsultasi,garis tipis rangkap,kertas bergrain,inisial profesional; tanpa foto palu hakim
+Public Service,tiket antre;daftar persyaratan;peta kantor;formulir bernomor,garis tegas dan nomor,kertas formulir,bingkai duotone loket dan warga berketerangan
+Agritech,karung hasil panen;tabel harga komoditas;peta lahan;timbangan,kontur topografi,grain tanah,bingkai duotone siluet tanaman
+Events,tiket bergerigi;denah kursi;poster jadwal;gelang akses,arsir diagonal; pita ticker,grain poster,kolase bingkai suasana acara
+Logistics,label resi;peta rute;kotak paket;stepper status,garis rute dan grid,kertas resi,bingkai duotone gudang dan armada

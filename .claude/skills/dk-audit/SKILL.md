@@ -33,6 +33,12 @@ python3 SKILLS/dk-audit/scripts/tastecheck.py build/ --out taste/           # ta
 Report each as TRUE / FALSE / UNVERIFIED with file:line or what was clicked. Mockup sample data (numbers, reviews, BPOM/NIB/halal numbers) is fine when labelled "contoh" nearby or by one visible "data contoh" note.
 
 | HF8 | (v15) Heading font in a serif class while MASTER.md `Serif-policy: forbidden` (segment from dk-typography/data/font-context.csv) | scan.py HF8; fix with a voice from fontpick.py |
+| HF9 | (v16) Page has no motion: < 3 `transition`, no entrance animation (`@keyframes` / `animation` / IntersectionObserver), or no `prefers-reduced-motion` block | scan.py HF9; apply MASTER.md section 9 |
+| HF10 | (v16) MASTER.md still contains `(isi ...)` placeholders | scan.py HF10 |
+| HF11 | (v16) No element with `data-signature` | scan.py HF11 |
+| HF12 | (v16) RESEARCH.md missing, unfilled, or fewer than 3 competitors with a valid `Source level:` | scan.py HF12 |
+
+HF9-HF12 apply only to pages built through the full pipeline (a MASTER.md inside `design-system/<slug>/`).
 
 Font fit warnings (v15): W12 serif in a `conditional` segment without `Serif-reason`; W13 heading font differs from MASTER.md Display without `Font-change-reason`.
 

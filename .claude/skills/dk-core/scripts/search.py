@@ -41,8 +41,11 @@ DOMAINS = {
     "palette":    ("dk-style", "palettes.csv", ["id", "name", "ground", "fits", "mood"]),
     "voice":      ("dk-typography", "voices.csv", ["id", "name", "voice", "class", "heading_font", "body_font", "fits", "tone", "styles", "notes"]),
     "fontcontext": ("dk-typography", "font-context.csv", ["id", "name", "keywords", "serif", "tone", "competitor_pattern", "reason"]),
+    "recipe":     ("dk-core", "recipes.csv", ["id", "kind", "name", "shape", "fits", "description"]),
+    "object":     ("dk-style", "objects.csv", ["category", "objects", "pattern", "texture", "photo_placeholder"]),
+    "motionset":  ("dk-motion-charts-icons", "motion-sets.csv", ["tier", "role", "keywords", "ids", "note"]),
 }
-ALIASES = {"gsap": "motion", "icon": "icons", "font": "fonts", "colors": "color", "products": "product", "styles": "style", "charts": "chart", "stacks": "stack", "lp": "landing", "landing-page": "landing", "palettes": "palette", "voices": "voice", "type-voice": "voice", "font-context": "fontcontext", "segment": "fontcontext"}
+ALIASES = {"gsap": "motion", "icon": "icons", "font": "fonts", "colors": "color", "products": "product", "styles": "style", "charts": "chart", "stacks": "stack", "lp": "landing", "landing-page": "landing", "palettes": "palette", "voices": "voice", "type-voice": "voice", "font-context": "fontcontext", "segment": "fontcontext", "recipes": "recipe", "objects": "object", "motion-sets": "motionset"}
 DIRECTIONS = ["aman", "beda", "berani"]
 
 
@@ -225,6 +228,137 @@ def pick_landing(prod):
     return (res[0][1], "category + BM25") if res else (pool[0], "category match (first row)")
 
 
+
+# ---------- v16: recipes, motion, ux, objects are picked by script (steps 5, 6, 7 are no longer left to memory) ----------
+def _rot(xs, k):
+    return xs[k % len(xs):] + xs[:k % len(xs)] if xs else []
+
+
+def pick_recipes(prod, seed):
+    rows, _ = load("recipe")
+    cat = prod.get("category", "")
+    ok = lambda r: (r["fits"] == "*" or cat in r["fits"].split(";")) and cat not in r["avoid"].split(";")
+    pool = lambda kind: [r for r in rows if r["kind"] == kind and r["id"] != "S8" and ok(r)] or [r for r in rows if r["kind"] == kind and r["id"] != "S8" and cat not in r["avoid"].split(";")]
+    hero = _rot(pool("hero"), seed)[0]
+    secs = _distinct(_rot(pool("section"), seed // 5), 3, {hero["shape"]})
+    out = {"hero": hero, "sections": secs, "close": next(r for r in rows if r["id"] == "S8"), "app": None}
+    if "profile" in prod.get("completeness_required", "").lower() or cat == "Consumer App":
+        home = _rot(pool("app-home"), seed // 3)[0]
+        out["app"] = {"home": home, "screens": _distinct(_rot(pool("app-screen"), seed // 11), 3, set())}
+    return out
+
+
+def _distinct(xs, n, used):
+    out = []
+    for r in xs:
+        if r["shape"] not in used and len(out) < n:
+            out.append(r); used.add(r["shape"])
+    return out
+
+
+def pick_motion(prod, seed):
+    sets, _ = load("motionset")
+    mrows, _ = load("motion")
+    by = {r["id"]: r for r in mrows}
+    cat = prod.get("category", "")
+    tier = next((r["tier"] for r in sets if r["role"] == "tier" and cat in r["keywords"].split(";")), "standard")
+    items = []
+    for r in sets:
+        if r["role"] in ("tier", "signature", "reduced") or r["tier"] != tier:
+            continue
+        ids = [i for i in r["ids"].split(";") if i in by]
+        if ids:
+            items.append((r["role"], by[_rot(ids, seed)[0]], r["note"]))
+    blob = " ".join([prod.get("signature_move_type", ""), prod.get("primary_action", ""), prod.get("name", "")]).lower()
+    sig = next((r for r in sets if r["role"] == "signature" and any(k and k in blob for k in r["keywords"].split(";"))), None)
+    if sig:
+        have = {r["id"] for _, r, _ in items}
+        cand = [i for i in sig["ids"].split(";") if i in by and i not in have]
+        if cand:
+            items.append(("signature", by[cand[0]], sig["note"]))
+    red = next(r for r in sets if r["role"] == "reduced")
+    items.append(("reduced", by[red["ids"]], red["note"]))
+    return {"tier": tier, "items": items}
+
+
+UX_CORE = ["ux-reduced-motion", "ux-touch-44", "ux-focus-visible", "ux-contrast", "ux-empty-action", "ux-error-specific", "ux-btn-loading", "ux-label-visible"]
+
+
+def pick_ux(prod):
+    rows, fields = load("ux")
+    blob = " ".join([prod.get("name", ""), prod.get("primary_action", ""), prod.get("signature_move_type", ""), prod.get("regulation_trust", "")]).lower()
+    # kategori khusus hanya relevan bila produknya memang menyentuh topik itu
+    gate = {"Map": ("peta", "map", "lokasi", "rute", "gis"), "Spatial UI": ("spatial", "vr", "ar "), "AI Interaction": (" ai", "ai ", "chatbot", "asisten", "prompt"), "Sustainability": ("video", "streaming", "ott")}
+    rows = [r for r in rows if r["category"] not in gate or any(k in " " + blob + " " for k in gate[r["category"]])]
+    q = " ".join([prod.get("category", ""), prod.get("primary_action", ""), prod.get("signature_move_type", ""), prod.get("regulation_trust", ""), "form state input validation"])
+    got = [r for _, r in bm25(rows, q, fields, 10)]
+    ids = {r["id"] for r in got}
+    by = {r["id"]: r for r in rows}
+    return got + [by[i] for i in UX_CORE if i in by and i not in ids]
+
+
+def pick_objects(prod):
+    rows, _ = load("object")
+    return next((r for r in rows if r["category"] == prod.get("category", "")), rows[0])
+
+
+def recipes_md(rc):
+    def line(r):
+        return f"  - {r['id']} {r['name']} ({r['shape']}): {r['description']}"
+    out = [f"- Resep komposisi (dipilih script dari dk-core/data/recipes.csv; boleh diganti dengan alasan tertulis, tidak boleh dikosongkan): hero {rc['hero']['id']} + bagian {', '.join(r['id'] for r in rc['sections'])} + penutup S8", line(rc["hero"])]
+    out += [line(r) for r in rc["sections"]] + [line(rc["close"])]
+    if rc["app"]:
+        out.append(f"- Resep app 390: beranda {rc['app']['home']['id']} + layar {', '.join(r['id'] for r in rc['app']['screens'])}")
+        out += [line(rc["app"]["home"])] + [line(r) for r in rc["app"]["screens"]]
+    return "\n".join(out)
+
+
+def motion_md(mo):
+    out = [f"- Motion tier: {mo['tier']}. Semua gerak WAJIB ada di halaman (CSS transition/@keyframes + IntersectionObserver kecil, tanpa pustaka eksternal), hanya transform/opacity, dan satu blok `@media (prefers-reduced-motion: reduce)`. scan.py HF9 gagal bila tidak ada."]
+    for role, r, note in mo["items"]:
+        out.append(f"  - [{role}] {r['id']} ({r['tier']}): {note} | CSS: {r['css_fallback']} | GSAP rujukan: {r['gsap_code'][:160]} | Do: {r['do'][:110]} | Don't: {r['dont'][:110]}")
+    out.append("- Token gerak di tokens.css: --ease-out, --dur-fast, --dur-base, --dur-slow. Pakai token, bukan angka mentah.")
+    return "\n".join(out)
+
+
+def ux_md(rows):
+    return "\n".join(f"  - {r['id']} [{r['severity']}] {r['issue']}: {r['do'][:140]}" for r in rows)
+
+
+def objects_md(o):
+    return (f"- Objek SVG khas kategori {o['category']} (pilih 2-3, gambar dengan data nyata dari halaman): {o['objects']}\n"
+            f"- Pola: {o['pattern']} | Tekstur: {o['texture']} | Foto placeholder: {o['photo_placeholder']}")
+
+
+def research_md(ds, proj):
+    p = ds["product"]
+    blocks = "\n".join(f"""
+### Kompetitor {i}: (isi nama + URL)
+- Source level: (isi: observed | user-provided | memory-unverified) | Tanggal cek: (isi)
+- Pain Point: (isi: hambatan emosional/biaya/waktu/risiko yang spesifik)
+- User Flow: (isi: langkah nyata dari masuk sampai tujuan, termasuk cabang dan batal)
+- UI Craft: (isi: layout, hierarki, permukaan, radius, tipografi, ikon)
+- UX Micro-Mechanics: (isi: format input, picker, validasi, state loading/empty/error, struk)
+- Typography: (isi: font judul + body, kelas, rasio h1/body)""" for i in (1, 2, 3))
+    return f"""# RESEARCH.md - {proj}
+
+> Protokol dk-competitor. Minimal 3 kompetitor nyata di industri {p.get('name')}. Setiap temuan memakai tingkat sumber: observed (kamu membuka situsnya sesi ini, catat URL + tanggal), user-provided, memory-unverified. Jangan mengarang angka kompetitor. Hapus semua teks `(isi ...)` setelah diisi. Tambahkan kompetitor ke-4/5 bila perlu.
+
+## Konteks industri
+- Pertanyaan 3 detik pengguna: {p.get('three_second_question')}
+- Keraguan utama pengguna (isi dari riset, bukan tebakan): (isi)
+{blocks}
+
+## Peta pembeda
+- 3 klise yang dihindari: (isi)
+- 2 celah yang diisi (jadi Signature Move atau alur UX): (isi)
+- Peta tipografi: kelas font yang sudah dimiliki segmen vs kelas yang belum dipakai siapa pun: (isi)
+
+## Status riset
+Research status: (isi: observed | user-provided | memory-unverified | skipped-by-user)
+"""
+
+
 # ---------- v14 variety: palette archetype + type voice ----------
 # v9-v13 data leaned on one look: 64/104 CTA colours red-orange, Fraunces as heading in 14 products,
 # editorial/warm-organic first in 45 products -> "krem + serif + terakota" on every brief.
@@ -392,7 +526,8 @@ def tokens_css(ds):
     # v13: dramatic display scale + rhythm (dk-core references/recipes.md). Suggestions, not limits.
     lines += ["  --text-display: clamp(2.75rem, 1.2rem + 7vw, 7rem); --text-display-app: clamp(2rem, 1rem + 6vw, 2.75rem);",
               "  --leading-display: 0.95; --tracking-display: -0.035em; --leading-body: 1.55;",
-              "  --section-y: clamp(4rem, 2rem + 8vw, 9rem); --group-gap: var(--space-4); --block-gap: clamp(2rem, 1rem + 4vw, 4rem);"]
+              "  --section-y: clamp(4rem, 2rem + 8vw, 9rem); --group-gap: var(--space-4); --block-gap: clamp(2rem, 1rem + 4vw, 4rem);",
+              "  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --dur-fast: 150ms; --dur-base: 250ms; --dur-slow: 500ms;"]
     imp = t.get("css_import", "")
     return (imp + "\n" if imp else "") + ":root {\n" + "\n".join(lines) + "\n}\n"
 
@@ -518,12 +653,12 @@ def master_md(ds, proj, seed):
 
 ## 2. Konsep + Riset 4D + Signature Move
 - Thesis: (1 kalimat)
-- Research status: (observed | user-provided | memory-unverified | skipped-by-user) - see dk-competitor
+- Research status: (isi: observed | user-provided | memory-unverified | skipped-by-user) - rincian ada di RESEARCH.md di folder ini (wajib >= 3 kompetitor, 4D + tipografi, tingkat sumber)
 - 3 Cliches to avoid: (isi)
 - 2 Gaps: (isi)
 - Signature Move type: {p.get('signature_move_type')}
-- Signature visual (v13, wajib 1): (isi: elemen khas yang diingat, dibuat dengan SVG/CSS, tampil di layar pertama, beri atribut data-signature)
-- Resep komposisi (v13, references/recipes.md): hero (isi kode resep) + bagian (isi 2-4 kode)
+- Signature visual (wajib 1): (isi: elemen khas yang diingat, dibuat dengan SVG/CSS, tampil di layar pertama, beri atribut data-signature; ambil bahan dari objek di bagian 8)
+{recipes_md(ds['recipes'])}
 - Anti-scope: (isi)
 
 ## 3. Kontrak Token 4 Lapis
@@ -562,15 +697,18 @@ def master_md(ds, proj, seed):
   - Pasar Indonesia: {ds['landing'].get('id_market_notes')}
 
 ## 7. UX Micro-Mechanics + State Map
-- (isi dari dk-ux: input format, picker, validation, loading/empty/error/success)
+- Aturan dk-ux yang berlaku untuk produk ini (dipilih script; terapkan semuanya, tiap baris punya contoh kode di `search.py --domain ux`):
+{ux_md(ds['ux'])}
+- State map yang harus bisa dicapai: loading, empty, error, success (isi: sebutkan layar/komponen tempat tiap state muncul)
 
 ## 8. Copy + Aset
 - Headline / CTA ({p.get('primary_action')}) / micro-reassurance: (isi)
 - Icons: {s.get('icon_style')}, one family, no emoji
-- Aset visual (v13, dk-style references/assets.md): pola/tekstur (isi), ilustrasi/objek SVG (isi), placeholder foto (isi)
+{objects_md(ds['objects'])}
+- Keluarga aset yang dipilih untuk halaman ini: (isi: satu keluarga, mis. garis teknis + grid, atau organik + kertas)
 
 ## 9. Motion + Verifikasi
-- Motion tier: Subtle for fintech/healthcare/legal, Standard for SaaS/e-commerce
+{motion_md(ds['motion'])}
 - Audit: dk-audit (0 Hard-Fail, rubrik >= 8.5, kritik visual taste >= 9/12 setelah >= 1 putaran)
 - Anti-patterns: {p.get('anti_patterns')}
 """
@@ -712,6 +850,7 @@ def main():
         vo = {"id": w["id"], "name": w["name"], "voice": w.get("class"), "heading_font": w["heading"], "body_font": w["body"],
               "mono_font": w.get("mono") or "IBM Plex Mono", "notes": "dari FONT-DECISION", "css_import": w.get("css_import") or css_import_for(w["heading"], w["body"], w.get("mono") or "IBM Plex Mono")}
     ds["font_decision"] = font
+    ds["recipes"], ds["motion"], ds["ux"], ds["objects"] = pick_recipes(p, vseed), pick_motion(p, vseed), pick_ux(p), pick_objects(p)
     ds["revamp"] = a.revamp
     ds["industry_color"], ds["industry_typography"] = ds["color"], ds["typography"]
     ds["variety"] = {"palette": pal, "voice": vo, "alts": alts, "notes": vnotes,
@@ -750,6 +889,7 @@ def main():
                        f"# {name} - Page: {a.page}\n\n> Overrides MASTER.md only where stated below.\n\n## Deviations\n- (isi hanya perbedaan dari MASTER.md)\n", a.force)
         else:
             write_once(base / "MASTER.md", master_md(ds, name, sd if sd is not None else "-"), a.force)
+            write_once(base / "RESEARCH.md", research_md(ds, name), a.force)
             if a.tokens in ("dtcg", "both"):
                 write_once(base / "tokens.json", json.dumps(tokens_dtcg(ds), indent=2, ensure_ascii=False), a.force)
             if a.tokens in ("css", "both"):
@@ -782,6 +922,12 @@ def main():
     print(f"Style: {json.dumps(ds['style'], ensure_ascii=False)}")
     print(f"Typography ({ds['typography_note']}): {json.dumps(ds['typography'], ensure_ascii=False)}")
     print(f"Landing ({ds['landing_note']}): {json.dumps(ds['landing'], ensure_ascii=False)}")
+    rc = ds["recipes"]
+    print(f"Recipes (v16, script-picked): hero {rc['hero']['id']} {rc['hero']['name']} + " + ", ".join(f"{r['id']} {r['name']}" for r in rc["sections"]) + f" + {rc['close']['id']}" + (f" | app: {rc['app']['home']['id']} + " + ", ".join(r['id'] for r in rc['app']['screens']) if rc["app"] else ""))
+    mo = ds["motion"]
+    print(f"Motion (v16, tier {mo['tier']}): " + "; ".join(f"{role}={r['id']}" for role, r, _ in mo["items"]))
+    print("UX rules (v16): " + ", ".join(r["id"] for r in ds["ux"]))
+    print(f"Assets (v16): {ds['objects']['objects']} | pola {ds['objects']['pattern']}")
     if ds["color"]:
         print("Contrast: " + "; ".join(f"{n} {v} {ok}" for n, v, ok in contrast_report(ds["color"])))
     if a.tokens in ("dtcg", "both"):

@@ -21,3 +21,5 @@ uno,Uno Platform,uno,"XAML + WinUI tokens, cross-platform",XAML,Uno,Current
 uwp,UWP,uwp,"UWP tokens, Windows 10",UWP tokens,UWP - Legacy,Legacy - UWP
 threejs,Three.js,threejs,WebGL + CSS overlay tokens must match,CSS vars + WebGL,WebGL,Current
 livewire,Livewire,livewire,"Livewire + Blade + Tailwind, server-driven",Blade + Tailwind,Livewire,Current
+nuxt-ui,Nuxt UI,nuxt-ui,"Theme through app.config.ts (ui.colors, per-component ui slots) + CSS variables; keep Tailwind utilities for layout only; components are accessible Reka UI primitives, so never replace them with raw div buttons",app.config.ts + CSS vars (@theme),"UButton, UCard, UForm + UFormField with schema validation, UModal/USlideover, UTable",Current
+pyside6-qss,PySide6 + Qt Style Sheets,pyside6,"Build one QSS string from a token dict (colors, radius, font) and apply once on QApplication; palette roles for text/background; minimum control height 44px on touch screens, keyboard focus ring via :focus, High-DPI scaling on",Python dict -> QSS template,"QPushButton, QLineEdit, QTableView, QDialog; avoid per-widget setStyleSheet",Current

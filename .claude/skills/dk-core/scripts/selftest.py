@@ -11,6 +11,7 @@ SKILLS = HERE.parent.parent
 SEARCH = HERE / "search.py"
 sys.path.insert(0, str(HERE))
 import search as S  # noqa: E402
+AUDIT = SKILLS / "dk-audit"
 
 fails = []
 
@@ -224,9 +225,8 @@ else:
 
 # 8. v13: taste references exist and are linked from dk-core; recipes count 15-20
 import re as _re
-rec = (SKILLS / "dk-core" / "references" / "recipes.md").read_text(encoding="utf-8")
-n_rec = len(_re.findall(r"^\*\*[HSM]\d+ ", rec, _re.M))
-check(15 <= n_rec <= 22, f"recipes.md has 15-22 recipes ({n_rec})")
+rcp = list(csv.DictReader(open(SKILLS / "dk-core" / "data" / "recipes.csv", encoding="utf-8")))
+check(len(rcp) >= 35 and len({r["id"] for r in rcp}) == len(rcp) and {r["kind"] for r in rcp} == {"hero", "section", "app-home", "app-screen"}, f"recipes.csv has >= 35 unique recipes of 4 kinds ({len(rcp)})")
 core = (SKILLS / "dk-core" / "SKILL.md").read_text(encoding="utf-8")
 for ref in ("references/recipes.md", "dk-style/references/assets.md", "dk-audit/references/critique.md"):
     check(ref.split("/")[-1] in core and (SKILLS / (ref if ref.startswith("dk-") else "dk-core/" + ref)).exists(), f"dk-core links existing {ref}")
@@ -395,6 +395,75 @@ for d_ in [TY / "SKILL.md"]:
             argv = shlex.split(line)[2:]
             r = subprocess.run([sys.executable, "-I", str(TY / "scripts" / "fontpick.py"), *argv], capture_output=True, text=True)
             check(r.returncode == 0 and ("Dipilih" in r.stdout or "serif=" in r.stdout), f"dk-typography doc: fontpick.py {' '.join(argv)[:60]}")
+
+
+# 11. v16: recipes, motion, objects, style tokens, doc counts, process gates
+cats = sorted({r["category"] for r in rows["product"]})
+rcp_ok = lambda r, c: (r["fits"] == "*" or c in r["fits"].split(";")) and c not in r["avoid"].split(";")
+bad_cat = [c for c in cats if not [r for r in rcp if r["kind"] == "hero" and rcp_ok(r, c)] or len({r["shape"] for r in rcp if r["kind"] == "section" and r["id"] != "S8" and rcp_ok(r, c)}) < 4]
+check(not bad_cat, f"every product category has >= 1 hero and >= 4 distinct section shapes in recipes.csv ({', '.join(bad_cat) or 'ok'})")
+bad_pick = []
+for pr in rows["product"]:
+    rc = S.pick_recipes(pr, S.seed_of(pr["name"]))
+    shapes = [rc["hero"]["shape"]] + [r["shape"] for r in rc["sections"]]
+    if len(rc["sections"]) != 3 or len(set(shapes)) != len(shapes) or not rcp_ok(rc["hero"], pr["category"]):
+        bad_pick.append(pr["slug"])
+check(not bad_pick, f"pick_recipes gives a fitting hero + 3 sections of distinct shape for all products ({', '.join(bad_pick[:4]) or 'ok'})")
+mrows = list(csv.DictReader(open(SKILLS / "dk-motion-charts-icons" / "data" / "motion.csv", encoding="utf-8")))
+msets = list(csv.DictReader(open(SKILLS / "dk-motion-charts-icons" / "data" / "motion-sets.csv", encoding="utf-8")))
+mids = {r["id"] for r in mrows}
+check(len(mids) == len(mrows) and not [i for r in msets for i in r["ids"].split(";") if i and i not in mids], f"motion-sets.csv only references real motion ids ({len(mrows)} presets)")
+tier_cats = {c for r in msets if r["role"] == "tier" for c in r["keywords"].split(";")}
+bad_mo = []
+for pr in rows["product"]:
+    mo = S.pick_motion(pr, S.seed_of(pr["name"]))
+    roles = {r for r, _, _ in mo["items"]}
+    if not {"reveal", "hover", "press", "state", "reduced"} <= roles:
+        bad_mo.append(pr["slug"])
+check(not bad_mo, f"pick_motion gives reveal/hover/press/state/reduced for all products ({', '.join(bad_mo[:4]) or 'ok'}); categories without explicit tier use standard")
+objs = {r["category"] for r in csv.DictReader(open(SKILLS / "dk-style" / "data" / "objects.csv", encoding="utf-8"))}
+check(set(cats) <= objs, f"objects.csv covers every product category ({', '.join(sorted(set(cats) - objs)) or 'ok'})")
+badst = [r["id"] for r in rows["style"] if r.get("status") == "active" and (not re.match(r"^\d+-\d+px$", r["radius"]) or r["shadow"].strip().lower() in ("", "per css_cues"))]
+check(not badst, f"every active style has a readable radius (N-Mpx) and shadow word ({', '.join(badst[:5]) or 'ok'})")
+ux_ids = {r["id"] for r in rows["ux"]}
+check(set(S.UX_CORE) <= ux_ids, "UX_CORE ids all exist in ux-guidelines.csv")
+# doc counts must match the data they describe (v16: docs drifted after data grew)
+def doc_has(f, pat, n):
+    t = (SKILLS / f).read_text(encoding="utf-8") if not f.startswith("..") else (SKILLS.parent.parent / f[3:]).read_text(encoding="utf-8")
+    m = re.search(pat, t)
+    return bool(m) and int(m.group(1)) == n, (m.group(1) if m else "none")
+pal_n = len(list(csv.DictReader(open(SKILLS / "dk-style" / "data" / "palettes.csv", encoding="utf-8"))))
+icon_n = len(list(csv.DictReader(open(SKILLS / "dk-motion-charts-icons" / "data" / "icons.csv", encoding="utf-8"))))
+stack_n = len(list(csv.DictReader(open(SKILLS / "dk-stack" / "data" / "stacks.csv", encoding="utf-8"))))
+cnt = [("dk-industry/SKILL.md", r"products\.csv \((\d+) products", len(rows["product"])), ("dk-ux/SKILL.md", r"ux-guidelines\.csv - (\d+) guidelines", len(rows["ux"])),
+       ("dk-motion-charts-icons/SKILL.md", r"motion\.csv - (\d+) GSAP presets", len(mrows)), ("dk-motion-charts-icons/SKILL.md", r"icons\.csv - (\d+) curated icons", icon_n),
+       ("dk-style/SKILL.md", r"styles\.csv - (\d+) styles", len(rows["style"])), ("dk-style/SKILL.md", r"(\d+) palette archetypes", pal_n),
+       ("dk-stack/SKILL.md", r"stacks\.csv - (\d+) stacks", stack_n), ("dk-core/SKILL.md", r"recipes\.csv`? \((\d+) recipes", len(rcp)),
+       ("../README.md", r"(\d+) produk,", len(rows["product"])), ("../README.md", r"\| (\d+) panduan UX", len(rows["ux"])), ("../README.md", r"\| (\d+) gaya,", len(rows["style"])),
+       ("../README.md", r"(\d+) arketipe palet", pal_n), ("../README.md", r"(\d+) motion, \d+ grafik", len(mrows)), ("../README.md", r"(\d+) ikon", icon_n), ("../README.md", r"\| (\d+) stack \|", stack_n),
+       ("../README.md", r"(\d+) resep komposisi", len(rcp))]
+drift = []
+for f, pat, n in cnt:
+    ok, got = doc_has(f, pat, n)
+    if not ok:
+        drift.append(f"{f}: docs say {got}, data has {n}")
+check(not drift, "doc counts match the CSVs (" + ("; ".join(drift) or "ok") + ")")
+# process gates: a full-pipeline project with placeholders / no motion / no research must fail; a filled one passes
+with tempfile.TemporaryDirectory() as tmp:
+    subprocess.run([sys.executable, "-I", str(SEARCH), "kasir umkm toko", "--design-system", "-p", "Toko Uji", "--persist", "--tokens", "both", "--out", tmp], capture_output=True, text=True)
+    proj = Path(tmp) / "design-system" / "toko-uji"
+    page = Path(tmp) / "landing.html"
+    page.write_text("<!doctype html><html lang=id><head><title>x</title></head><body><main><h1>Halo</h1><p>Teks</p></main></body></html>", encoding="utf-8")
+    scan = lambda: set(json.loads(subprocess.run([sys.executable, "-I", str(AUDIT / "scripts" / "scan.py"), str(page), "--master", str(proj / "MASTER.md"), "--json"], capture_output=True, text=True).stdout or '{"codes":["crash"]}')["codes"])
+    c0 = scan()
+    check({"HF9", "HF10", "HF11", "HF12"} <= c0, f"process gates fire on an empty page + unfilled MASTER/RESEARCH ({sorted(c for c in c0 if c.startswith('HF') and int(c[2:]) >= 9)})")
+    mt = (proj / "MASTER.md").read_text(encoding="utf-8")
+    (proj / "MASTER.md").write_text(re.sub(r"\(isi[^)\n]*\)", "terisi", mt), encoding="utf-8")
+    lv = "\n".join(f"Source level: observed | Tanggal cek: 2026-12-07" for _ in range(3))
+    (proj / "RESEARCH.md").write_text("# R\n" + lv + "\nResearch status: observed\n", encoding="utf-8")
+    page.write_text("<!doctype html><html lang=id><head><title>x</title><style>a{transition:opacity .2s}b{transition:transform .2s}i{transition:color .2s}.r{animation:u .5s both}@keyframes u{from{opacity:0}}@media (prefers-reduced-motion:reduce){*{animation:none;transition:none}}</style></head><body><main><h1 data-signature=\"x\">Halo</h1><p>Teks</p></main></body></html>", encoding="utf-8")
+    c1 = scan()
+    check(not ({"HF9", "HF10", "HF11", "HF12"} & c1), f"process gates pass once motion, signature, MASTER and RESEARCH are filled ({sorted(c1 & {'HF9', 'HF10', 'HF11', 'HF12'})})")
 
 print(f"\n{len(fails)} failure(s)")
 sys.exit(1 if fails else 0)

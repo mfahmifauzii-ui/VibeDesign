@@ -59,3 +59,55 @@ icon-book,book,Book,book,linear,Use for book
 icon-game,game,GameController,gamepad-2,linear,Use for game
 icon-qr,qr,QrCode,qr-code,linear,Use for QR scan
 icon-support,support,Headset,headphones,linear,Use for support / help
+icon-list,list,List,list,linear,Mobile navigation drawer toggle sidebar
+icon-arrow-left,arrow-left,ArrowLeft,arrow-left,linear,Back button breadcrumb navigation
+icon-arrow-right,arrow-right,ArrowRight,arrow-right,linear,Forward button next step CTA
+icon-caret-down,caret-down,CaretDown,caret-down,linear,Dropdown toggle accordion header
+icon-caret-up,caret-up,CaretUp,caret-up,linear,Accordion collapse minimize
+icon-arrow-square-out,arrow-square-out,ArrowSquareOut,arrow-square-out,linear,External link indicator
+icon-pencil-simple,pencil-simple,PencilSimple,pencil-simple,linear,Edit button modify content
+icon-floppy-disk,floppy-disk,FloppyDisk,floppy-disk,linear,Save button persist changes
+icon-download-simple,download-simple,DownloadSimple,download-simple,linear,Download file export
+icon-upload-simple,upload-simple,UploadSimple,upload-simple,linear,Upload file import
+icon-copy,copy,Copy,copy,linear,Copy to clipboard
+icon-share,share,Share,share,linear,Share button social
+icon-warning-circle,warning-circle,WarningCircle,warning-circle,linear,Info notice alert
+icon-circle-notch,circle-notch,CircleNotch,circle-notch,linear,Loading state spinner
+icon-paper-plane-tilt,paper-plane-tilt,PaperPlaneTilt,paper-plane-tilt,linear,Send message submit
+icon-users,users,Users,users,linear,Team group members
+icon-user-plus,user-plus,UserPlus,user-plus,linear,Add user invite
+icon-sign-in,sign-in,SignIn,sign-in,linear,Login signin
+icon-sign-out,sign-out,SignOut,sign-out,linear,Logout signout
+icon-play,play,Play,play,linear,Play button video audio
+icon-pause,pause,Pause,pause,linear,Pause button media
+icon-speaker-high,speaker-high,SpeakerHigh,speaker-high,linear,Volume audio sound
+icon-microphone,microphone,Microphone,microphone,linear,Microphone voice record
+icon-camera,camera,Camera,camera,linear,Camera photo capture
+icon-currency-dollar,currency-dollar,CurrencyDollar,currency-dollar,linear,Price money currency
+icon-percent,percent,Percent,percent,linear,Discount percentage sale
+icon-chart-pie,chart-pie,ChartPie,chart-pie,linear,Pie chart distribution
+icon-trend-up,trend-up,TrendUp,trend-up,linear,Growth trend positive
+icon-trend-down,trend-down,TrendDown,trend-down,linear,Decline trend negative
+icon-pulse,pulse,Pulse,pulse,linear,Activity monitor pulse
+icon-database,database,Database,database,linear,Database storage
+icon-file-text,file-text,FileText,file-text,linear,Text document article
+icon-folder-open,folder-open,FolderOpen,folder-open,linear,Open folder browse
+icon-paperclip,paperclip,Paperclip,paperclip,linear,Attachment paperclip
+icon-link,link,Link,link,linear,Link URL hyperlink
+icon-clipboard,clipboard,Clipboard,clipboard,linear,Clipboard paste
+icon-thumbs-up,thumbs-up,ThumbsUp,thumbs-up,linear,Like approve thumb
+icon-thumbs-down,thumbs-down,ThumbsDown,thumbs-down,linear,Dislike disapprove
+icon-flag,flag,Flag,flag,linear,Flag report
+icon-device-mobile,device-mobile,DeviceMobile,device-mobile,linear,Mobile smartphone
+icon-device-tablet,device-tablet,DeviceTablet,device-tablet,linear,Tablet device
+icon-monitor,monitor,Monitor,monitor,linear,Desktop monitor
+icon-laptop,laptop,Laptop,laptop,linear,Laptop computer
+icon-printer,printer,Printer,printer,linear,Printer print
+icon-lock-open,lock-open,LockOpen,lock-open,linear,Unlock open
+icon-shield,shield,Shield,shield,linear,Shield protection
+icon-map-trifold,map-trifold,MapTrifold,map-trifold,linear,Map directions
+icon-compass,compass,Compass,compass,linear,Navigation compass
+icon-globe,globe,Globe,globe,linear,Globe world
+icon-arrows-clockwise,arrows-clockwise,ArrowsClockwise,arrows-clockwise,linear,Refresh reload
+icon-arrow-counter-clockwise,arrow-counter-clockwise,ArrowCounterClockwise,arrow-counter-clockwise,linear,Undo revert
+icon-arrow-clockwise,arrow-clockwise,ArrowClockwise,arrow-clockwise,linear,Redo forward

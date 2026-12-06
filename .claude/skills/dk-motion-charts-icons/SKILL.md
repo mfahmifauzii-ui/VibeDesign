@@ -6,9 +6,10 @@ description: Motion presets, chart types, and icon system. Use when user asks fo
 # DK Motion + Charts + Icons
 
 ## Data
-- data/motion.csv - 20 GSAP presets. Columns: id, name, tier, gsap_code, css_fallback, do, dont, performance_note. Tier: Subtle / Standard / Complex.
+- data/motion.csv - 48 GSAP presets (20 v14 + 15 from ui-ux-pro-max + 13 written for VibeDesign: press, error shake, check draw, pull-to-refresh, swipe-dismiss, FLIP, text reveal, marquee, magnetic, dropdown, switch, reorder, scroll progress). Columns: id, name, tier, gsap_code, css_fallback, do, dont, performance_note. Tier: Subtle / Standard / Complex.
+- data/motion-sets.csv - which presets each tier uses per role (reveal, list, hover, press, page, state, ambient, signature, reduced) and which product categories belong to which tier. `search.py --design-system` reads it and writes the chosen set to MASTER.md section 9; `--domain motionset` lists it.
 - data/charts.csv - 25 chart types. Columns: id, chart_type, best_for, avoid_for, encoding_rules, interaction.
-- data/icons.csv - 60 curated icons. Columns: id, name, phosphor_name, lucide_name, style, use_for. Style must match style row (linear/duotone/broken/filled).
+- data/icons.csv - 112 curated icons. Columns: id, name, phosphor_name, lucide_name, style, use_for. Style must match style row (linear/duotone/broken/filled).
 
 ## Motion
 python3 SKILLS/dk-core/scripts/search.py "fade slide" --domain motion
@@ -16,7 +17,8 @@ python3 SKILLS/dk-core/scripts/search.py "fade slide" --domain motion
 python3 SKILLS/dk-core/scripts/search.py "card hover" --domain motion
 
 ### Rules
-- Use --motion tier from dk-core: Subtle for fintech/healthcare/legal (motion 1-3), Standard for SaaS/e-commerce (4-6), Complex only for gaming/consumer playful (7-10) AND user explicitly wants it.
+- The tier comes from motion-sets.csv by product category (design-system prints it): Subtle for fintech/healthcare/legal and similar, Standard for SaaS/e-commerce/edtech and the rest, Complex for gaming/events/agency (one cinematic moment per page).
+- **Motion is mandatory in every generated page** (v16): every preset in MASTER.md section 9 must exist in the page. A single HTML file has no GSAP, so implement with CSS `transition`/`@keyframes` + a small `IntersectionObserver`, using `css_fallback` as the guide and `gsap_code` as the reference for values. scan.py HF9 fails a page with fewer than 3 transitions, no entrance animation, or no `prefers-reduced-motion` block.
 - Animate transform / opacity ONLY. Never animate layout props (width/height/top/left) for performance.
 - Respect prefers-reduced-motion: provide reduced version, no parallax / no auto-play heavy motion.
 - Duration: 150-300ms for UI feedback, 300-500ms for view transitions. Never 1000ms+ for button feedback.

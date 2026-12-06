@@ -8,7 +8,7 @@
 ![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)
 ![Vite](https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white)
 ![Tailwind](https://img.shields.io/badge/Tailwind-3-38BDF8?logo=tailwindcss&logoColor=white)
-![Brain](https://img.shields.io/badge/brain-Claude%20CLI%20%7C%20Gemini%20API-D4FF3A?labelColor=111312)
+![Brain](https://img.shields.io/badge/brain-Claude%20Code%20CLI-D4FF3A?labelColor=111312)
 ![Local first](https://img.shields.io/badge/local--first-data%20di%20PC%20kamu-111312)
 
 <img src="docs/percobaan-2-grill/08.jpg" alt="Workspace VibeDesign dengan kartu pertanyaan mode Grill" width="880">
@@ -19,13 +19,15 @@
 
 ## Apa ini?
 
-VibeDesign adalah **harness desain lokal**. Kamu menulis satu kalimat ("buatin mockup aplikasi semacam RT Pintar"), lalu sebuah *brain* (Claude Code CLI atau Gemini API) bekerja di balik layar:
+VibeDesign adalah **harness desain lokal**. Kamu menulis satu kalimat ("buatin mockup aplikasi semacam RT Pintar"), lalu sebuah *brain* (Claude Code CLI) bekerja di balik layar:
 
-1. membaca skill **Design Knowledge** (`dk-*`) yang berisi 177 produk, 80 gaya, 206 font, dan aturan UX,
-2. mengambil palet, font, dan pola halaman dari **data**, bukan dari ingatan model,
-3. menulis satu file HTML mandiri ke folder project,
-4. **mengukur hasilnya di browser asli** (overflow, kontras, tap target, kontrol mati) dan memperbaikinya,
-5. melaporkan apa yang sudah dan belum dicek, tanpa mengarang.
+1. memanggil **semua skill** Design Knowledge (`dk-*`: 177 produk, 80 gaya, 32 palet, 43 resep komposisi, 48 preset motion, 135 aturan UX, 206 font),
+2. **meriset 3 kompetitor atau lebih** (WebSearch, WebFetch, `sitescan.py`) dan menulis `RESEARCH.md`,
+3. mengambil palet, font, resep komposisi, motion, dan aturan UX dari **data** lewat `search.py`, bukan dari ingatan model,
+4. menulis satu file HTML mandiri ke folder project, lengkap dengan **motion** dan blok `prefers-reduced-motion`,
+5. **mengukur hasilnya di browser asli** (overflow, kontras, tap target, kontrol mati) dan memperbaikinya,
+6. **diperiksa otomatis oleh server**: skill yang terlewat, referensi yang tidak dibaca, atau gerbang `scan.py` yang gagal membuat brain disuruh memperbaiki (sampai 2 putaran),
+7. melaporkan apa yang sudah dan belum dicek, tanpa mengarang.
 
 Semuanya berjalan di PC-mu. Tidak ada akun, tidak ada cloud milik VibeDesign.
 
@@ -34,13 +36,13 @@ Semuanya berjalan di PC-mu. Tidak ada akun, tidak ada cloud milik VibeDesign.
 | | |
 |---|---|
 | **Home berisi daftar project** | Grid kartu dengan thumbnail `landing.html` asli, dimuat **lazy** (berhalaman 12 project, thumbnail baru diambil saat mendekati layar). |
-| **Workspace per project** | Tiap project punya folder, riwayat chat, dan sesi brain sendiri. Tree file bisa dilipat, **Open Folder** membuka Explorer (di HP: unduh `.zip`). |
+| **Workspace per project** | Tiap project punya folder, riwayat chat, dan sesi brain sendiri. Tree file bisa dilipat, **Upload Folder** mengunggah folder dari komputermu ke project (di HP: tombol **Simpan ke HP** mengunduh `.zip`). |
 | **Chat yang rapi** | Markdown (paragraf, daftar, **tebal**, `kode`), plus bagian **Proses** yang bisa dilipat seperti Claude: terbuka saat bekerja, ringkas saat selesai. |
-| **Mode Grill** | Brain bertanya dulu lewat kartu pilihan. Hanya satu opsi yang berlabel **"Pilihan gue"**, tidak ada label negatif. Ada "Lainnya" untuk jawaban sendiri. |
-| **Perintah `/`** | `/model`, `/effort`, `/new`, `/help` dengan palet yang bisa dinavigasi keyboard. |
-| **Dua brain** | **Claude Code CLI** (login akun Claude, tanpa API key) atau **Gemini API** (API key sendiri). Default: Sonnet 5.5, effort medium. |
+| **Mode Grill** | Wawancara **per ronde** memakai sistem pohon keputusan (skill grilling Matt Pocock): tiap ronde menanyakan seluruh frontier keputusan, tiap pertanyaan punya rekomendasi (**"Pilihan gue"**), fakta dicari brain sendiri (web, `sitescan`), dan baru membangun setelah kamu mengonfirmasi pemahaman bersama. Tidak dibatasi 4 pertanyaan. |
+| **Perintah `/`** | `/model`, `/effort`, `/new`, `/usage`, `/help` dengan palet yang bisa dinavigasi keyboard. `/usage` menampilkan kuota paket Claude (5 jam, mingguan) dan token per model. |
+| **Brain Claude Code CLI** | Login akun Claude, tanpa API key. Default: Sonnet 5.5, effort medium. Settings dibagi tab Brain, Koneksi, dan Umum. |
 | **Skill VibeDesign selalu aktif** | 11 modul `dk-*` jadi satu kartu yang tidak bisa dimatikan. Skill tambahan bisa dipasang dari GitHub dengan validasi. |
-| **Audit nyata** | `scan.py` + `shotcheck.py` (Playwright dengan Chrome yang sudah terpasang) mengukur halaman di 1280px dan 390px. |
+| **Audit nyata** | `scan.py` (Hard-Fail HF1-HF12, termasuk gerbang **gerak**, placeholder, Signature Visual, riset) + `shotcheck.py` (Playwright dengan Chrome yang sudah terpasang) mengukur halaman di 1280px dan 390px. |
 | **Dark dan light** | Graphite + lime, font Geist. Fokus hanya satu ring di wadah input. |
 
 ## Cara kerja
@@ -48,14 +50,18 @@ Semuanya berjalan di PC-mu. Tidak ada akun, tidak ada cloud milik VibeDesign.
 ```mermaid
 flowchart LR
   U[Kamu: satu kalimat] --> G{Mode}
-  G -- Grill --> Q[Brain mengajukan 3-4 pertanyaan]
-  Q --> A[Kamu memilih jawaban]
-  G -- Auto --> B
-  A --> B[Brain membaca skill dk-*]
-  B --> S[search.py: palet, font, pola dari data]
-  S --> W[Tulis landing.html di folder project]
-  W --> C[scan.py + shotcheck.py di Chrome]
-  C --> F[Perbaiki lalu laporkan hasil ukur]
+  G -- Grill --> Q[Ronde pertanyaan: seluruh frontier + rekomendasi]
+  Q --> A[Kamu menjawab, pohon dihitung ulang, ronde berikutnya]
+  A --> K[Konfirmasi pemahaman bersama]
+  K --> B
+  G -- Auto --> B[Panggil semua skill dk-*]
+  B --> R[Riset 3+ kompetitor: RESEARCH.md]
+  R --> S[search.py: resep, motion, UX, palet, font dari data]
+  S --> W[Tulis landing.html + motion]
+  W --> C[scan.py HF1-HF12 + shotcheck.py di Chrome]
+  C --> V{Server memeriksa}
+  V -- gagal --> B
+  V -- lolos --> F[Laporkan hasil ukur]
 ```
 
 ## Tampilan
@@ -78,7 +84,7 @@ flowchart LR
 - Node.js 22 atau lebih baru
 - Python 3 (menjalankan skrip skill `dk-*`)
 - Google Chrome (dipakai audit `shotcheck.py`, tidak perlu mengunduh Chromium)
-- Salah satu brain: [Claude Code CLI](https://claude.com/claude-code) dengan akun Claude, atau API key Gemini dari [AI Studio](https://aistudio.google.com/api-keys)
+- [Claude Code CLI](https://claude.com/claude-code) dengan akun Claude
 
 ```bash
 git clone https://github.com/mfahmifauzii-ui/VibeDesign.git
@@ -93,33 +99,38 @@ Buka `http://localhost:5173`. Satu perintah menjalankan UI dan server lokal.
 **Menghubungkan brain**
 
 - **Claude:** klik **Hubungkan Claude** di header (atau Settings). Server menjalankan `claude auth login`, kamu login lewat browser, dan aplikasi tidak pernah memegang token.
-- **Gemini:** Settings, tempel API key, **Uji & simpan**. Pengujian hanya meminta daftar model, tanpa biaya generate. Pilih model dari dropdown atau `/model`.
 
 **Tes**
 
 ```bash
-npm test      # server Gemini palsu: brain, project, migrasi, izin path, retry. Tanpa jaringan dan tanpa biaya.
+npm test      # server: project, migrasi, izin path, upload, pratinjau, prompt sistem, gerbang proses. Tanpa jaringan dan tanpa biaya.
+python .claude/skills/dk-core/scripts/selftest.py   # data dan skill (set DK_CHROME ke chrome.exe agar tes browser ikut jalan)
 ```
 
 ## Perintah di chat
 
 | Perintah | Fungsi |
 |---|---|
-| `/model` | Ganti model (Claude, atau Gemini kalau key sudah ada) |
+| `/model` | Ganti model Claude |
 | `/effort` | `low`, `medium`, `high`, `xhigh`, `max` |
 | `/new` | Mulai sesi baru, lupakan konteks chat |
+| `/usage` | Kuota paket Claude + pemakaian token per model (hari ini, 7 hari, 30 hari) |
 | `/help` | Daftar perintah |
 
-## Pilihan brain
+## Cara brain dipaksa mengikuti semua skill
 
-| | Claude Code CLI | Gemini API |
+Aturan yang hanya tertulis di dokumen gampang dilewati, jadi tiap langkah punya keluaran yang diperiksa:
+
+| Langkah | Keluaran | Yang memeriksa |
 |---|---|---|
-| Akses | Login akun Claude lewat browser | API key sendiri |
-| Biaya | Memakai kuota langganan | Ditagih per pemakaian di akun Google |
-| Loop agen | Dikerjakan CLI (cache, streaming) | Disusun VibeDesign (function calling, retry 429/500/503/504, timeout 120 detik) |
-| Kecepatan | Cepat | Bergantung model; `gemini-3.5-flash-lite` cepat, `gemini-3.5-flash` terasa lambat |
+| Skill trace | Tool Skill dipanggil untuk 10 skill `dk-*` + 4 referensi dibaca | server (dari aliran tool_use) |
+| Riset | `RESEARCH.md` berisi >= 3 kompetitor, 4D + tipografi, tingkat sumber | `scan.py` HF12 |
+| Konsep | Semua `(isi ...)` di `MASTER.md` terisi | `scan.py` HF10 |
+| Signature Visual | Elemen `data-signature` di layar pertama | `scan.py` HF11 |
+| Motion | >= 3 transition, animasi masuk, blok `prefers-reduced-motion` | `scan.py` HF9 |
+| Komposisi, UX, aset | Dipilih script dari `recipes.csv`, `ux-guidelines.csv`, `objects.csv`, `motion-sets.csv` | `search.py --design-system` |
 
-> Gemini CLI tidak lagi bisa dipakai akun individu sejak 18 Juni 2026 (diganti Antigravity), jadi Gemini hanya lewat API key.
+Setelah brain selesai, server menjalankan `scan.py` dan memeriksa skill trace. Bila ada yang gagal, brain disuruh memperbaiki (maksimal 2 putaran); sisa masalah dilaporkan apa adanya.
 
 ## Skill Design Knowledge (`dk-*`)
 
@@ -128,13 +139,13 @@ Otak desainnya ada di `.claude/skills/` dan dihitung langsung dari file CSV, buk
 | Modul | Isi |
 |---|---|
 | `dk-industry` | 177 produk, palet, penalaran, dan 35 pola landing page |
-| `dk-style` | 42 gaya + 16 arketipe palet |
+| `dk-style` | 80 gaya, 32 arketipe palet, objek aset per kategori |
 | `dk-typography` | 206 Google Fonts, aturan serif per segmen, `fontpick.py` |
-| `dk-ux` | 66 panduan UX |
-| `dk-motion-charts-icons` | 46 motion, 25 grafik, 60 ikon |
-| `dk-stack` | 22 stack |
+| `dk-ux` | 135 panduan UX |
+| `dk-motion-charts-icons` | 48 motion, 25 grafik, 112 ikon |
+| `dk-stack` | 24 stack |
 | `dk-audit` | Hard-Fail, rubrik, `scan.py`, `shotcheck.py`, `tastecheck.py` |
-| `dk-core` `dk-tokens` `dk-competitor` `dk-revamp` | Orkestrasi, token, riset kompetitor, revamp situs lama |
+| `dk-core` `dk-tokens` `dk-competitor` `dk-revamp` | Orkestrasi + 43 resep komposisi, token, riset kompetitor 4D, revamp situs lama |
 
 ## Struktur
 
@@ -143,8 +154,7 @@ VibeDesign/
 ├─ src/                 UI React: Home, Workspace, Chat, AskQuestion, SettingsPanel
 ├─ server/
 │  ├─ handler.mjs       Server lokal: project, file, skill, brain, chat (stream)
-│  ├─ gemini.mjs        Agent loop Gemini (function calling)
-│  └─ test-gemini.mjs   Tes server (npm test)
+│  └─ test-server.mjs   Tes server (npm test)
 ├─ .claude/skills/      Skill dk-* (Design Knowledge)
 ├─ design-system/       Design system aplikasi ini (graphite + lime, Geist)
 ├─ docs/                Screenshot hasil uji end to end
@@ -153,10 +163,10 @@ VibeDesign/
 
 ## Keamanan dan privasi
 
-- **Local-first.** Project, riwayat chat, dan API key tersimpan di `workspace/` di PC-mu. Folder itu ada di `.gitignore`.
+- **Local-first.** Project dan riwayat chat tersimpan di `workspace/` di PC-mu. Folder itu ada di `.gitignore`.
 - Server hanya bind ke `127.0.0.1` dan menolak request lintas-origin.
-- Semua path dikunci ke folder project. Brain hanya boleh menulis di folder project aktif, dan hanya menjalankan skrip dari daftar-putih (`search`, `fontpick`, `scan`, `shotcheck`, `tastecheck`).
-- API key Gemini tidak pernah dikirim balik ke browser. File `secrets.json` **tidak terenkripsi**, jadi jangan membagikan folder `workspace/`.
+- Semua path dikunci ke folder project. Brain hanya boleh menulis di folder project aktif, dan hanya menjalankan skrip dari daftar-putih (`search`, `fontpick`, `sitescan`, `scan`, `shotcheck`, `tastecheck`). Untuk riset ia boleh memakai WebSearch dan WebFetch (hanya membaca). Mode Grill tidak diberi izin tulis sama sekali.
+- Kuota paket Claude di `/usage` dibaca server memakai token login Claude di komputermu lewat endpoint internal Anthropic yang tidak terdokumentasi. Token tidak dikirim ke browser atau ditulis ke log; bila endpoint berubah, tampilannya turun ke "tidak tersedia".
 - Install skill dari GitHub hanya menerima `https://github.com/pemilik/repo`, menolak symlink dan repo terlalu besar, dan tidak pernah mengeksekusi kodenya.
 
 ## Batasan yang jujur
@@ -175,6 +185,6 @@ Lihat [PLAN.md](PLAN.md) untuk tahapan build dan keputusan arsitekturnya.
 
 <div align="center">
 
-Dibuat dengan Claude Code. Skill Design Knowledge v15.
+Dibuat dengan Claude Code. Skill Design Knowledge v16.
 
 </div>

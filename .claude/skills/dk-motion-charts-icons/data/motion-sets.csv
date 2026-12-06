@@ -1,0 +1,28 @@
+tier,role,keywords,ids,note
+subtle,tier,Fintech;Healthcare;Legal;Public Service;Manufacturing;Logistics;Real Estate;Nonprofit,,"Gerak tenang. Tanpa pantulan pada uang, kesehatan, hukum."
+standard,tier,SaaS;E-commerce;Edtech;Consumer App;Hospitality;Automotive;Local Service;Editorial;Agritech;Crypto,,Default produk modern.
+complex,tier,Gaming;Events;Agency,,Boleh satu momen kompleks per halaman.
+subtle,reveal,,motion-scroll-reveal-subtle;motion-slide-up;motion-fade,"Masuk saat scroll, 300-400ms."
+subtle,list,,motion-stagger-cards,Jeda stagger 30-40ms saja.
+subtle,hover,,motion-hover-lift;motion-hover-micro-interaction-subtle,"Naik 2px, 150-200ms."
+subtle,press,,motion-press-feedback,"Tekan 0,97."
+subtle,state,,motion-skeleton;motion-progress;motion-toast,"Loading, progres, toast."
+standard,reveal,,motion-scroll-reveal-standard;motion-slide-up,"Masuk saat scroll, 400-600ms."
+standard,list,,motion-stagger-cards;motion-list-reorder,Stagger 50-60ms.
+standard,hover,,motion-hover-lift;motion-hover-micro-interaction-standard,"Naik 2-4px, 200-300ms."
+standard,press,,motion-press-feedback,"Tekan 0,97."
+standard,page,,motion-page-transition;motion-tab-slide,Transisi 400-600ms.
+standard,state,,motion-skeleton;motion-progress;motion-toast;motion-error-shake;motion-success-check,Semua state punya gerak.
+complex,reveal,,motion-scroll-reveal-complex;motion-text-reveal,Satu momen sinematik.
+complex,list,,motion-stagger-list-complex;motion-stagger-cards,Stagger ekspresif.
+complex,hover,,motion-hover-micro-interaction-complex;motion-magnetic-hover;motion-3d-tilt,Satu CTA saja.
+complex,press,,motion-press-feedback,"Tekan 0,95 boleh."
+complex,ambient,,motion-ambient-continuous-decoration-standard;motion-hero-parallax,Maks 1-2 animasi berulang per layar.
+complex,state,,motion-skeleton;motion-success-check;motion-error-shake;motion-playful-bounce,State bermain tapi jelas.
+*,signature,kalkulator;calculator;estimator;simulasi;hitung;harga;biaya;cicilan;portfolio;saldo,motion-count-up,Angka berhitung naik saat input berubah.
+*,signature,tab;switcher;koleksi;collection;varian;pilih;navigator,motion-tab-slide,Panel bergeser 8px + fade.
+*,signature,progress;streak;progres;syllabus;kurikulum;kuota,motion-progress,Bar progres terisi.
+*,signature,feed;daftar;list;katalog;etalase;filter,motion-list-reorder;motion-filter-fade,Daftar mengatur ulang dengan FLIP.
+*,signature,booking;slot;jadwal;ketersediaan;kasir;antrean;nota;struk,motion-success-check,Check digambar setelah server konfirmasi.
+*,signature,comparator;perbandingan;sebelum;sesudah,motion-shared-element,Transisi elemen bersama.
+*,reduced,,motion-reduced,Wajib: satu blok prefers-reduced-motion.

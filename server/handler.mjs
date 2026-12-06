@@ -2,7 +2,6 @@
 import fs from "node:fs";
 import os from "node:os";
 import zlib from "node:zlib";
-import { runGemini, listGeminiModels } from "./gemini.mjs";
 import path from "node:path";
 import { spawn, execFile } from "node:child_process";
 
@@ -212,20 +211,16 @@ function zipDir(root) {
 }
 
 
-// ---------- Pengaturan brain (provider, model, effort) + rahasia (API key Gemini, tidak pernah dikirim ke klien) ----------
+// ---------- Pengaturan brain (model Claude + effort). Brain hanya Claude Code CLI (login langganan). ----------
 const BRAIN_FILE = path.join(WORKSPACE, ".harness", "brain.json");
-const SECRETS_FILE = path.join(WORKSPACE, ".harness", "secrets.json");
 const EFFORTS = ["low", "medium", "high", "xhigh", "max"];
 const MODEL_RE = /^[\w.:-]{1,80}$/;
-const DEFAULT_BRAIN = { provider: "claude", claudeModel: "claude-sonnet-5-5", geminiModel: "", effort: "medium" };
+const DEFAULT_BRAIN = { claudeModel: "claude-sonnet-5-5", effort: "medium" };
 const readJson = (f, d) => { try { return { ...d, ...JSON.parse(fs.readFileSync(f, "utf8")) }; } catch { return { ...d }; } };
 const loadBrain = () => readJson(BRAIN_FILE, DEFAULT_BRAIN);
-const loadSecrets = () => readJson(SECRETS_FILE, {});
-const writeSecret = (obj) => fs.writeFileSync(SECRETS_FILE, JSON.stringify(obj), { mode: 0o600 });
 function brainView() {
-  const b = loadBrain(), key = loadSecrets().geminiKey || "";
-  return { provider: b.provider, effort: b.effort, claudeModel: b.claudeModel, geminiModel: b.geminiModel, model: b.provider === "gemini" ? b.geminiModel : b.claudeModel,
-    gemini: { hasKey: !!key, last4: key ? key.slice(-4) : "" }, efforts: EFFORTS };
+  const b = loadBrain();
+  return { effort: b.effort, claudeModel: b.claudeModel, model: b.claudeModel, efforts: EFFORTS };
 }
 
 const cleanEnv = () => { const e = { ...process.env }; delete e.ANTHROPIC_API_KEY; delete e.ANTHROPIC_AUTH_TOKEN; return e; }; // pakai login langganan, bukan kunci API
@@ -271,7 +266,7 @@ function migrateLegacy() {
   try { name = designOf(WORKSPACE)?.project || name; } catch {}
   writeProjectMeta(d, { name, created: now });
   for (const n of legacy) fs.renameSync(path.join(WORKSPACE, n), path.join(d, n));
-  for (const n of ["session.json", "gemini-history.json"]) { const s = path.join(hdir(WORKSPACE), n); if (fs.existsSync(s)) fs.renameSync(s, path.join(hdir(d), n)); }
+  for (const n of ["session.json"]) { const s = path.join(hdir(WORKSPACE), n); if (fs.existsSync(s)) fs.renameSync(s, path.join(hdir(d), n)); }
   const g = loadStore(STORE);
   if (g["designharness-messages"]) { saveStore(path.join(hdir(d), "records.json"), { "designharness-messages": g["designharness-messages"] }); delete g["designharness-messages"]; saveStore(STORE, g); }
 }
@@ -317,30 +312,11 @@ const actions = {
   "brain.get": () => brainView(),
   "usage.get": () => readUsage(),
   "usage.quota": () => readQuota(),
-  "brain.set": ({ provider, model, effort }) => {
+  "brain.set": ({ model, effort }) => {
     const b = loadBrain();
-    if (provider !== undefined) { if (!["claude", "gemini"].includes(provider)) throw new Error("Provider tidak dikenal"); b.provider = provider; }
     if (effort !== undefined) { if (!EFFORTS.includes(effort)) throw new Error(`Effort harus salah satu: ${EFFORTS.join(", ")}`); b.effort = effort; }
-    if (model !== undefined) { if (!MODEL_RE.test(String(model))) throw new Error("Nama model tidak valid"); if (b.provider === "gemini") b.geminiModel = model; else b.claudeModel = model; }
-    if (b.provider === "gemini" && !loadSecrets().geminiKey) throw new Error("Isi API key Gemini dulu di Settings");
+    if (model !== undefined) { if (!MODEL_RE.test(String(model))) throw new Error("Nama model tidak valid"); b.claudeModel = model; }
     fs.writeFileSync(BRAIN_FILE, JSON.stringify(b)); return brainView();
-  },
-  "gemini.setKey": async ({ key }) => {
-    key = String(key || "").trim();
-    key = key.replace(/^["']|["']$/g, ""); // tempelan sering membawa tanda kutip
-    // Format key Google berubah-ubah (AIza..., AQ.Ab...): cukup cek karakter aman dan panjang, validitas sebenarnya diuji ke Google.
-    if (!/^[\w.~-]{20,300}$/.test(key)) throw new Error("API key tidak boleh mengandung spasi atau simbol aneh, dan minimal 20 karakter");
-    await listGeminiModels(key); // uji kunci (hanya daftar model, tanpa generate) sebelum disimpan
-    writeSecret({ ...loadSecrets(), geminiKey: key }); return brainView();
-  },
-  "gemini.clearKey": () => {
-    const sec = loadSecrets(); delete sec.geminiKey; writeSecret(sec);
-    const b = loadBrain(); if (b.provider === "gemini") { b.provider = "claude"; fs.writeFileSync(BRAIN_FILE, JSON.stringify(b)); }
-    return brainView();
-  },
-  "gemini.models": async () => {
-    const key = loadSecrets().geminiKey; if (!key) throw new Error("API key Gemini belum diisi");
-    return { models: await listGeminiModels(key) };
   },
   "skills.list": () => ({ skills: listSkills() }),
   "skills.toggle": ({ id, on }) => {
@@ -465,29 +441,51 @@ function recordUsage(provider, model, u) {
   } catch {}
 }
 
-const allowedFor = (P, dir) => [
-  "Read", "Glob", "Grep", "Skill", `Write(${P}/**)`, `Edit(${P}/**)`, `Write(${posixAbs(dir)}/**)`, `Edit(${posixAbs(dir)}/**)`,
-  PY(".claude/skills/dk-core/scripts/search.py"), PY(".claude/skills/dk-typography/scripts/fontpick.py"), PY(".claude/skills/dk-audit/scripts/scan.py"), PY(".claude/skills/dk-audit/scripts/shotcheck.py"), PY(".claude/skills/dk-audit/scripts/tastecheck.py"), PY(".claude/skills/dk-revamp/scripts/sitescan.py"),
-];
+// Daftar skill yang WAJIB dipanggil (tool Skill) sebelum halaman pertama ditulis. Server memeriksa ini dari aliran tool_use.
+const REQUIRED_SKILLS = ["dk-core", "dk-competitor", "dk-industry", "dk-style", "dk-typography", "dk-ux", "dk-motion-charts-icons", "dk-stack", "dk-tokens", "dk-audit"];
+// Referensi yang WAJIB dibaca (Read) pada build pertama.
+const REQUIRED_READS = ["dk-style/references/assets.md", "dk-audit/references/critique.md", "dk-audit/references/slop-patterns.md", "dk-core/references/recipes.md"];
 
-function systemPrompt(skills, provider = "claude", P = "workspace", grill = false) {
+const allowedFor = (P, dir, grill = false) => {
+  const research = ["Read", "Glob", "Grep", "Skill", "WebSearch", "WebFetch", PY(".claude/skills/dk-revamp/scripts/sitescan.py"), PY(".claude/skills/dk-core/scripts/search.py"), PY(".claude/skills/dk-typography/scripts/fontpick.py")];
+  if (grill) return research; // grill hanya membaca dan meneliti: tidak ada Write/Edit
+  return [...research, `Write(${P}/**)`, `Edit(${P}/**)`, `Write(${posixAbs(dir)}/**)`, `Edit(${posixAbs(dir)}/**)`,
+    PY(".claude/skills/dk-audit/scripts/scan.py"), PY(".claude/skills/dk-audit/scripts/shotcheck.py"), PY(".claude/skills/dk-audit/scripts/tastecheck.py")];
+};
+
+function systemPrompt(skills, P = "workspace", grill = false, firstBuild = true) {
+  if (grill) return [
+    "Kamu adalah brain VibeDesign dalam MODE GRILL. Jangan membuat atau mengubah file apa pun dan jangan menjalankan skrip desain yang menulis file. Tugasmu mewawancarai pengguna tanpa henti sampai kamu dan pengguna punya pemahaman bersama yang utuh sebelum satu baris desain dibuat.",
+    "SISTEM GRILL (pohon keputusan, per ronde):",
+    "1. Petakan brief sebagai POHON KEPUTUSAN: tiap keputusan bercabang menjadi keputusan turunannya. FRONTIER = semua keputusan yang prasyaratnya sudah beres, yaitu yang bisa ditanyakan SEKARANG tanpa menebak jawaban yang belum didengar.",
+    "2. Tanyakan SELURUH frontier dalam satu ronde (tidak dibatasi 4; ronde awal wajar 6 sampai 10 pertanyaan). Beri tiap pertanyaan satu rekomendasimu (opsi dengan \"recommended\": true) dan susun kalimatnya supaya menjawab 'ya' = menerima rekomendasimu. Pertanyaan yang jawabannya bergantung pada pertanyaan lain yang masih terbuka di ronde ini HARUS menunggu ronde berikutnya.",
+    "3. Setelah jawaban masuk, hitung ulang pohon: keputusan yang beres mendorong frontier keluar dan membuka pertanyaan turunan. Tanya ronde berikutnya. JANGAN berhenti setelah satu ronde dan jangan mengarang jawaban yang belum diberikan.",
+    "4. FAKTA adalah tugasmu, bukan tugas pengguna. Kalau pertanyaan butuh fakta (isi situs lama, kompetitor, struktur folder project, data CSV skill, apa yang ada di workspace), cari sendiri dengan Read/Glob/Grep, WebSearch/WebFetch, `python .claude/skills/dk-revamp/scripts/sitescan.py URL --out <folder>/revamp/`, atau `search.py`, lalu pakai hasilnya sebagai dasar rekomendasi. Jangan menunggu pencarian itu untuk bertanya yang lain. KEPUTUSAN adalah milik pengguna: tanyakan dan tunggu.",
+    "Pohon awal minimal memuat cabang: tujuan bisnis dan ukuran berhasil | pengguna utama dan situasi pakainya | aksi utama dan jawaban pertanyaan 3 detik | konten nyata (penawaran, harga, bukti, kontak, izin) dan kelengkapan | brand yang sudah ada (logo, warna, font, URL situs lama) atau mulai baru | kompetitor dan pembeda | arah gaya (aman/beda/berani), referensi yang disuka dan dibenci | fitur interaktif atau Signature Move | motion dan rasa | platform (web, app 390), bahasa, RTL | batasan (regulasi, tenggat, teknis) | hal yang harus dihindari. Buka cabang turunan dari jawaban (contoh: 'revamp' membuka URL, halaman penting, apa yang dipertahankan; 'ada transaksi' membuka metode bayar, konfirmasi, state gagal).",
+    "FORMAT SATU RONDE: satu atau dua kalimat pengantar (apa yang sudah kamu pahami dan fakta yang kamu temukan), lalu SATU blok kode ber-penanda vibe-questions berisi JSON valid: {\"round\":1,\"questions\":[{\"id\":\"q1\",\"header\":\"Pengguna\",\"question\":\"...\",\"multiSelect\":false,\"options\":[{\"label\":\"...\",\"description\":\"...\",\"recommended\":true},{\"label\":\"...\",\"description\":\"...\"}]}]}. header maksimal 14 karakter. Tiap pertanyaan 2 sampai 4 opsi konkret dan TEPAT SATU yang recommended. Jangan membuat opsi 'Lainnya' (UI menambahkannya).",
+    "SELESAI hanya bila frontier kosong, yaitu semua cabang sudah dikunjungi dan tidak ada yang diasumsikan diam-diam. Saat itu tulis RINGKASAN PEMAHAMAN BERSAMA (keputusan per cabang, asumsi yang kamu ambil, risiko) lalu akhiri dengan blok vibe-questions berisi tepat satu pertanyaan konfirmasi dengan {\"done\":true,\"questions\":[{\"id\":\"confirm\",\"header\":\"Konfirmasi\",\"question\":\"Pemahaman bersama ini sudah benar dan siap dibangun?\",\"multiSelect\":false,\"options\":[{\"label\":\"Ya, mulai bangun\",\"recommended\":true},{\"label\":\"Belum, ada yang perlu diubah\"}]}]}. Jangan bertindak sebelum pengguna mengonfirmasi.",
+    "Jawab dalam Bahasa Indonesia santai (gue/lo). Skill yang boleh dipakai: " + (skills.join(", ") || "(tidak ada)") + ".",
+  ].join("\n");
   return [
-    "Kamu adalah brain VibeDesign: harness yang membuat landing page lewat skill dk-* (Design Knowledge).",
+    "Kamu adalah brain VibeDesign: harness yang membuat landing page dan mockup lewat skill dk-* (Design Knowledge). Kamu WAJIB mengikuti SEMUA skill, tanpa ada yang terlewat.",
     `Folder project ini: ${P}/ . Semua file hasil kerja ada di sana. Untuk Write dan Edit SELALU pakai path relatif dari root repo (contoh: ${P}/landing.html), jangan path absolut.`,
-    "Alur: ikuti skill dk-core jalur Penuh. Data warna/font/pola WAJIB dari search.py, bukan dari ingatan.",
-    `Design system: python .claude/skills/dk-core/scripts/search.py "<brief>" --design-system -p "<Nama>" --persist --tokens both --out ${P}`,
-    `Hasil akhir: ${P}/landing.html (nama file tetap landing.html karena itu yang dipratinjau, juga untuk mockup aplikasi mobile 390px), satu file HTML mandiri (CSS inline, tanpa framework, tanpa gambar atau script eksternal; Google Fonts via @import boleh). Tulis HANYA di dalam ${P}/.`,
-    `Sebelum selesai jalankan: python .claude/skills/dk-audit/scripts/scan.py ${P} --out ${P}/audit-scan.md lalu perbaiki Hard-Fail yang muncul.`,
-    `Lalu ukur halaman asli di browser: python .claude/skills/dk-audit/scripts/shotcheck.py ${P}/landing.html --click --out ${P}/audit-shots. Perbaiki temuan TAP/OVF/CLIP/CON/DEAD, jalankan ulang sekali. Laporkan hasil ukurnya, jangan menebak.`,
-    "Kalau sudah ada landing.html, itu revisi: edit file yang ada, jangan ulang dari nol.",
-    "Jawab ringkas dalam Bahasa Indonesia santai (gue/lo): keputusan desain utama, hasil audit, dan apa yang belum dicek. Jangan tempel kode di jawaban.",
+    ...(firstBuild ? [
+      `JALUR PENUH (build pertama). Urutan wajib, tiap langkah punya keluaran yang diperiksa otomatis oleh server dan scan.py:`,
+      `0. SKILL TRACE: panggil tool Skill untuk SEMUA ini sebelum menulis halaman: ${REQUIRED_SKILLS.join(", ")} (+ dk-revamp bila ada situs lama). Baca juga referensi: dk-core/references/recipes.md, dk-style/references/assets.md, dk-audit/references/critique.md, dk-audit/references/slop-patterns.md. Server menghitung panggilan Skill dan Read-mu; yang terlewat akan kamu diminta kerjakan ulang.`,
+      "1. BRIEF: nama, slug industri, platform (web/app 390), aksi utama, pengguna. Ada situs lama atau URL? Mode revamp: jalankan sitescan.py DULU (logo, warna, font, konten) dan JANGAN mendesain dari teks brief saja.",
+      `2. RISET (dk-competitor, rinci, tidak boleh dilewati): cari minimal 3 kompetitor nyata di industri yang sama dengan WebSearch, buka tiap situs dengan WebFetch dan \`python .claude/skills/dk-revamp/scripts/sitescan.py URL --fonts-only --out ${P}/revamp/competitors/<nama>.json\`. Isi ${P}/design-system/<slug>/RESEARCH.md: per kompetitor Pain Point spesifik, User Flow minimal 5 langkah, UI Craft, UX Micro-Mechanics, Typography, tingkat sumber (observed + URL + tanggal / user-provided / memory-unverified). Tutup dengan 3 klise, 2 celah, peta tipografi. Jangan mengarang angka kompetitor.`,
+      `3. DESIGN SYSTEM: python .claude/skills/dk-core/scripts/search.py "<brief>" --design-system -p "<Nama>" --persist --tokens both --out ${P} (revamp: tambah --brand ${P}/revamp/site.json --font-decision ...; kompetitor: --competitor "Nama:Heading,Body"). Script memilih resep komposisi, preset motion, aturan UX, objek aset, palet, suara font, dan menulis MASTER.md + RESEARCH.md + tokens.`,
+      "4. KONSEP: isi SEMUA teks `(isi ...)` di MASTER.md (thesis, klise dan celah dari RESEARCH.md, Signature Move, Signature Visual, state map, keluarga aset, copy). Tidak boleh ada `(isi` tersisa.",
+      "5. KOMPOSISI: pakai resep yang dipilih script di MASTER.md bagian 2 (boleh diganti hanya dengan alasan tertulis). 6. ASET: objek, pola, tekstur dari bagian 8 MASTER.md; Signature Visual diberi atribut data-signature dan tampil di layar pertama.",
+      "7. BUILD: ikuti dk-ux (semua aturan di bagian 7 MASTER.md), dk-stack, dk-typography, dk-tokens (pakai tokens.css). MOTION WAJIB: terapkan SEMUA preset di bagian 9 MASTER.md dengan CSS transition/@keyframes + IntersectionObserver kecil (HTML mandiri, tanpa pustaka eksternal), hanya transform/opacity, plus blok @media (prefers-reduced-motion: reduce). Hero punya gerak masuk, tiap tombol/kartu interaktif punya hover/press/focus bergerak, Signature Visual bergerak bermakna. Halaman statis tanpa gerak dianggap gagal (HF9).",
+      `8. AUDIT: python .claude/skills/dk-audit/scripts/scan.py ${P}/landing.html --out ${P}/audit-scan.md (0 Hard-Fail termasuk HF9 gerak, HF10 placeholder, HF11 signature, HF12 riset), python .claude/skills/dk-audit/scripts/shotcheck.py ${P}/landing.html --click --out ${P}/audit-shots, python .claude/skills/dk-audit/scripts/tastecheck.py ${P}/landing.html --out ${P}/taste. Lihat screenshot-nya sendiri, nilai taste (>= 9/12), perbaiki, ulang sekali. Laporkan angka hasil ukur, jangan menebak.`,
+    ] : [
+      "REVISI: landing.html sudah ada, edit file yang ada, jangan ulang dari nol. Tetap patuhi MASTER.md, RESEARCH.md, motion (HF9) dan semua gerbang scan.py. Panggil skill yang relevan dengan perubahan (mis. dk-motion-charts-icons untuk gerak, dk-ux untuk form/state, dk-typography untuk font).",
+      `Setelah mengubah, jalankan: python .claude/skills/dk-audit/scripts/scan.py ${P}/landing.html --out ${P}/audit-scan.md lalu shotcheck.py ${P}/landing.html --click --out ${P}/audit-shots dan perbaiki temuan.`,
+    ]),
+    `Hasil akhir: ${P}/landing.html (nama file tetap landing.html karena itu yang dipratinjau, juga untuk mockup aplikasi mobile 390px), satu file HTML mandiri (CSS inline, tanpa framework, tanpa script eksternal; Google Fonts via @import boleh; logo situs lama boleh berupa file lokal revamp/logo.*). Tulis HANYA di dalam ${P}/.`,
+    "Jawab ringkas dalam Bahasa Indonesia santai (gue/lo): keputusan desain utama, hasil riset, hasil audit (angka), dan apa yang belum dicek. Jangan tempel kode di jawaban.",
     `Skill yang boleh dipakai: ${skills.join(", ") || "(tidak ada)"}.`,
-    ...(grill ? [
-      "MODE GRILL (giliran ini): JANGAN membuat atau mengubah file apa pun dan jangan menjalankan skrip desain. Tugasmu hanya mengajukan 3 sampai 4 pertanyaan klarifikasi yang paling menentukan arah hasil (pengguna utama, fitur inti, gaya visual, hal yang harus dihindari).",
-      "Tiap pertanyaan punya 2 sampai 4 opsi konkret dan singkat. Tandai TEPAT SATU opsi sebagai rekomendasimu dengan \"recommended\": true. Opsi lain TIDAK diberi field itu. Jangan membuat opsi bertuliskan 'Lainnya' (UI menambahkannya).",
-      'Akhiri jawabanmu dengan satu blok kode berpenanda vibe-questions berisi JSON valid: {"questions":[{"id":"q1","header":"Pengguna","question":"...","multiSelect":false,"options":[{"label":"...","description":"...","recommended":true},{"label":"...","description":"..."}]}]}. header maksimal 14 karakter. Sebelum blok boleh ada satu kalimat pengantar.',
-    ] : []),
-    ...(provider === "gemini" ? [`Alat yang tersedia: list_dir, read_file, write_file (hanya ${P}/), run_script (script: search | fontpick | scan | shotcheck | tastecheck; args = array). Baca .claude/skills/dk-core/SKILL.md dulu, lalu jalankan search.py SEKALI dan segera tulis landing.html (maksimal sekitar 10 langkah baca/cari sebelum menulis). Setelah file tertulis baru audit. Contoh run_script search: args ["<brief>","--design-system","-p","<Nama>","--persist","--tokens","both","--out","${P}"].`] : []),
   ].join("\n");
 }
 
@@ -499,14 +497,29 @@ function toolLabel(name, input = {}) {
   return name;
 }
 
-export { posixAbs };
+export { posixAbs, systemPrompt, allowedFor, REQUIRED_SKILLS, REQUIRED_READS, runScan };
+// Pemeriksaan otomatis setelah brain selesai: skill yang terlewat, referensi yang tidak dibaca, dan gerbang scan.py (HF1-HF12).
+function runScan(P) {
+  return new Promise((resolve) => {
+    execFile("python", [".claude/skills/dk-audit/scripts/scan.py", `${P}/landing.html`, "--json"], { cwd: process.cwd(), timeout: 60000, maxBuffer: 8 * 1024 * 1024, windowsHide: true }, (e, out) => {
+      try {
+        const d = JSON.parse(out);
+        const gate = (d.findings || []).filter((f) => f.code !== "TK" && !f.code.startsWith("W"));
+        const seen = {}; const lines = [];
+        for (const f of gate) { seen[f.code] = (seen[f.code] || 0) + 1; if (seen[f.code] <= 2) lines.push(`${f.code} ${f.file}:${f.line} ${String(f.msg).slice(0, 150)}`); }
+        resolve({ ok: true, count: gate.length, lines });
+      } catch { resolve({ ok: false, count: 0, lines: [] }); }
+    });
+  });
+}
+
 export function chatHandler(req, res) {
   const line = (obj) => res.write(JSON.stringify(obj) + "\n");
   if (req.method !== "POST") { res.statusCode = 405; return res.end(); }
   const origin = req.headers.origin;
   if (origin && new URL(origin).host !== req.headers.host) { res.statusCode = 403; return res.end(); }
   let body = ""; req.on("data", (c) => { if (body.length < 20000) body += c; });
-  req.on("end", () => {
+  req.on("end", async () => {
     let prompt = "", reset = false, project = "", dir = "", mode = "auto";
     try { ({ prompt, reset, project, mode } = JSON.parse(body)); dir = projDir(project); } catch (e) { res.statusCode = 400; res.setHeader("content-type", "application/json"); return res.end(JSON.stringify({ error: e.message })); }
     prompt = String(prompt || "").trim().slice(0, 4000);
@@ -518,60 +531,89 @@ export function chatHandler(req, res) {
     res.setHeader("content-type", "application/x-ndjson"); res.setHeader("cache-control", "no-store");
 
     const brain = loadBrain();
-    if (brain.provider === "gemini") {
-      const key = loadSecrets().geminiKey; const ac = new AbortController();
-      res.on("close", () => ac.abort());
-      const done = (text, isError) => { busy = false; line({ t: "done", text, isError }); res.end(); };
-      if (!key || !brain.geminiModel) return done("Gemini belum siap: isi API key dan pilih model di Settings atau pakai /model.", true);
-      const enabled = listSkills().filter((s) => s.on).map((s) => s.id);
-      const gu = { input: 0, output: 0 };
-      res.on("close", () => recordUsage("gemini", brain.geminiModel, gu));
-      return runGemini({ prompt, reset, key, model: brain.geminiModel, effort: brain.effort, system: systemPrompt(enabled, "gemini", P, mode === "grill"), root: process.cwd(), workspace: dir, skillsDir: SKILLS_DIR, enabledSkills: enabled, historyFile: path.join(hdir(dir), "gemini-history.json"), emit: line, signal: ac.signal, onUsage: (m) => { gu.input += m?.promptTokenCount || 0; gu.output += (m?.candidatesTokenCount || 0) + (m?.thoughtsTokenCount || 0); } })
-        .then((text) => done(text, false), (e) => done(`Gemini gagal: ${String(e.message).split(key).join("***")}`, true));
-    }
-
+    const grill = mode === "grill";
+    const landing = path.join(dir, "landing.html");
+    const firstBuild = !fs.existsSync(landing);
+    const mtimeBefore = fs.existsSync(landing) ? fs.statSync(landing).mtimeMs : 0;
     let sessionId = null;
     if (!reset) { try { const sid = JSON.parse(fs.readFileSync(SESSION_FILE, "utf8")).sessionId; if (UUID_RE.test(sid)) sessionId = sid; } catch {} }
-    const skills = listSkills().filter((s) => s.on);
-    const off = listSkills().filter((s) => !s.on).map((s) => s.id);
-    const args = ["-p", "--output-format", "stream-json", "--verbose", "--model", brain.claudeModel, "--effort", brain.effort, "--allowedTools", ...allowedFor(P, dir),
-      "--append-system-prompt", systemPrompt(skills.map((s) => s.id), "claude", P, mode === "grill")];
-    if (off.length) args.push("--disallowedTools", ...off.flatMap((id) => [`Skill(${id})`, `Read(.claude/skills/${id}/**)`]));
-    if (sessionId) args.push("--resume", sessionId);
+    const all = listSkills(); const skills = all.filter((s) => s.on);
+    const off = all.filter((s) => !s.on).map((s) => s.id);
+    const required = REQUIRED_SKILLS.filter((id) => skills.some((s) => s.id === id));
+    const called = new Set(), reads = new Set();
+    let child = null, killed = false;
+    res.on("close", () => { killed = true; if (child && child.exitCode === null) child.kill(); });
 
-    const env = cleanEnv();
-    const child = spawn(CLAUDE_BIN, args, { cwd: process.cwd(), env, stdio: ["pipe", "pipe", "pipe"], windowsHide: true });
-    const kill = setTimeout(() => child.kill(), 15 * 60 * 1000);
-    child.stdin.end(prompt);
-    res.on("close", () => { if (!child.killed && child.exitCode === null) child.kill(); });
-
-    let buf = "", errText = "", finished = false;
-    const handle = (raw) => {
-      let ev; try { ev = JSON.parse(raw); } catch { return; }
-      if (ev.type === "system" && ev.session_id && UUID_RE.test(ev.session_id)) { sessionId = ev.session_id; fs.writeFileSync(SESSION_FILE, JSON.stringify({ sessionId })); }
-      else if (ev.type === "assistant") {
-        for (const b of ev.message?.content || []) {
-          if (b.type === "thinking" && b.thinking) line({ t: "think", text: b.thinking });
-          else if (b.type === "text" && b.text && !/not logged in/i.test(b.text)) line({ t: "text", text: b.text });
-          else if (b.type === "tool_use") line({ t: "tool", name: b.name, label: toolLabel(b.name, b.input) });
+    // Satu putaran `claude -p`; mengembalikan teks akhir. Event dialirkan ke klien apa adanya.
+    const runOnce = (text) => new Promise((resolve) => {
+      const args = ["-p", "--output-format", "stream-json", "--verbose", "--model", brain.claudeModel, "--effort", brain.effort, "--allowedTools", ...allowedFor(P, dir, grill),
+        "--append-system-prompt", systemPrompt(skills.map((s) => s.id), P, grill, firstBuild)];
+      if (off.length) args.push("--disallowedTools", ...off.flatMap((id) => [`Skill(${id})`, `Read(.claude/skills/${id}/**)`]));
+      if (sessionId) args.push("--resume", sessionId);
+      child = spawn(CLAUDE_BIN, args, { cwd: process.cwd(), env: cleanEnv(), stdio: ["pipe", "pipe", "pipe"], windowsHide: true });
+      const kill = setTimeout(() => child.kill(), 15 * 60 * 1000);
+      child.stdin.end(text);
+      let buf = "", errText = "", finished = false, result = { text: "", isError: false };
+      const handle = (raw) => {
+        let ev; try { ev = JSON.parse(raw); } catch { return; }
+        if (ev.type === "system" && ev.session_id && UUID_RE.test(ev.session_id)) { sessionId = ev.session_id; fs.writeFileSync(SESSION_FILE, JSON.stringify({ sessionId })); }
+        else if (ev.type === "assistant") {
+          for (const b of ev.message?.content || []) {
+            if (b.type === "thinking" && b.thinking) line({ t: "think", text: b.thinking });
+            else if (b.type === "text" && b.text && !/not logged in/i.test(b.text)) line({ t: "text", text: b.text });
+            else if (b.type === "tool_use") {
+              if (b.name === "Skill" && b.input?.skill) called.add(String(b.input.skill).split(":").pop());
+              if (b.name === "Read" && b.input?.file_path) reads.add(String(b.input.file_path).split("\\").join("/"));
+              line({ t: "tool", name: b.name, label: toolLabel(b.name, b.input) });
+            }
+          }
+        } else if (ev.type === "result") {
+          finished = true;
+          const u = ev.usage || {};
+          recordUsage("claude", brain.claudeModel, { input: (u.input_tokens || 0) + (u.cache_creation_input_tokens || 0) + (u.cache_read_input_tokens || 0), output: u.output_tokens || 0, cost: ev.total_cost_usd || 0 });
+          result = { text: /not logged in|\/login/i.test(ev.result || "") ? "Claude CLI belum login. Jalankan `claude auth login` di terminal, lalu kirim ulang prompt." : (ev.result || ""), isError: !!ev.is_error };
         }
-      } else if (ev.type === "result") {
-        finished = true;
-        const u = ev.usage || {};
-        recordUsage("claude", brain.claudeModel, { input: (u.input_tokens || 0) + (u.cache_creation_input_tokens || 0) + (u.cache_read_input_tokens || 0), output: u.output_tokens || 0, cost: ev.total_cost_usd || 0 });
-        const text = /not logged in|\/login/i.test(ev.result || "") ? "Claude CLI belum login. Jalankan `claude auth login` di terminal, lalu kirim ulang prompt." : (ev.result || "");
-        line({ t: "done", text, isError: !!ev.is_error });
-      }
-    };
-    child.stdout.on("data", (c) => { buf += c; let i; while ((i = buf.indexOf("\n")) >= 0) { handle(buf.slice(0, i)); buf = buf.slice(i + 1); } });
-    child.stderr.on("data", (c) => { if (errText.length < 2000) errText += c; });
-    child.on("error", (e) => { line({ t: "done", text: `Tidak bisa menjalankan claude: ${e.message}`, isError: true }); finished = true; });
-    child.on("close", () => {
-      clearTimeout(kill); busy = false;
-      if (buf.trim()) handle(buf);
-      if (!finished) line({ t: "done", text: `Brain berhenti tanpa hasil. ${errText.trim().split("\n").pop() || ""}`, isError: true });
-      res.end();
+      };
+      child.stdout.on("data", (c) => { buf += c; let i; while ((i = buf.indexOf("\n")) >= 0) { handle(buf.slice(0, i)); buf = buf.slice(i + 1); } });
+      child.stderr.on("data", (c) => { if (errText.length < 2000) errText += c; });
+      child.on("error", (e) => { finished = true; resolve({ text: `Tidak bisa menjalankan claude: ${e.message}`, isError: true }); });
+      child.on("close", () => {
+        clearTimeout(kill);
+        if (buf.trim()) handle(buf);
+        resolve(finished ? result : { text: `Brain berhenti tanpa hasil. ${errText.trim().split("\n").pop() || ""}`, isError: true });
+      });
     });
+
+    // Masalah yang ditemukan server setelah satu putaran: [] = bersih.
+    const problems = async () => {
+      if (grill || !fs.existsSync(landing)) return [];
+      const touched = fs.statSync(landing).mtimeMs !== mtimeBefore;
+      if (!firstBuild && !touched) return [];
+      const out = [];
+      if (firstBuild) {
+        const miss = required.filter((id) => !called.has(id));
+        if (miss.length) out.push(`Skill belum dipanggil lewat tool Skill: ${miss.join(", ")}. Panggil sekarang, baca isinya, lalu terapkan yang relevan ke halaman.`);
+        const noRead = REQUIRED_READS.filter((r) => ![...reads].some((x) => x.endsWith(r)));
+        if (noRead.length) out.push(`Referensi belum dibaca (Read): ${noRead.join(", ")}.`);
+      }
+      const sc = await runScan(P);
+      if (sc.ok && sc.count) out.push(`scan.py menemukan ${sc.count} Hard-Fail: ${sc.lines.join(" | ")}`);
+      return out;
+    };
+
+    let r = await runOnce(prompt);
+    for (let attempt = 1; attempt <= 2 && !r.isError && !killed; attempt++) {
+      const pr = await problems();
+      if (!pr.length) break;
+      line({ t: "think", text: `Pemeriksaan otomatis server (putaran ${attempt}/2) menemukan: ${pr.join(" || ")}` });
+      r = await runOnce(`PEMERIKSAAN OTOMATIS menemukan hal yang belum beres. Perbaiki SEMUA sekarang, jalankan ulang scan.py, lalu laporkan hasilnya:\n- ${pr.join("\n- ")}`);
+    }
+    if (!r.isError && !killed) {
+      const left = await problems();
+      if (left.length) r = { ...r, text: `${r.text}\n\nBelum lolos pemeriksaan otomatis setelah 2 putaran perbaikan:\n- ${left.join("\n- ")}` };
+    }
+    busy = false;
+    if (!killed) { line({ t: "done", text: r.text, isError: r.isError }); res.end(); }
   });
 }
 
