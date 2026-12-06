@@ -456,14 +456,27 @@ with tempfile.TemporaryDirectory() as tmp:
     page.write_text("<!doctype html><html lang=id><head><title>x</title></head><body><main><h1>Halo</h1><p>Teks</p></main></body></html>", encoding="utf-8")
     scan = lambda: set(json.loads(subprocess.run([sys.executable, "-I", str(AUDIT / "scripts" / "scan.py"), str(page), "--master", str(proj / "MASTER.md"), "--json"], capture_output=True, text=True).stdout or '{"codes":["crash"]}')["codes"])
     c0 = scan()
-    check({"HF9", "HF10", "HF11", "HF12"} <= c0, f"process gates fire on an empty page + unfilled MASTER/RESEARCH ({sorted(c for c in c0 if c.startswith('HF') and int(c[2:]) >= 9)})")
+    check({"HF9", "HF10", "HF11", "HF12", "HF13", "HF14"} <= c0, f"process gates fire on an empty page + unfilled MASTER/RESEARCH ({sorted(c for c in c0 if c.startswith('HF') and int(c[2:]) >= 9)})")
     mt = (proj / "MASTER.md").read_text(encoding="utf-8")
     (proj / "MASTER.md").write_text(re.sub(r"\(isi[^)\n]*\)", "terisi", mt), encoding="utf-8")
-    lv = "\n".join(f"Source level: observed | Tanggal cek: 2026-12-07" for _ in range(3))
-    (proj / "RESEARCH.md").write_text("# R\n" + lv + "\nResearch status: observed\n", encoding="utf-8")
-    page.write_text("<!doctype html><html lang=id><head><title>x</title><style>a{transition:opacity .2s}b{transition:transform .2s}i{transition:color .2s}.r{animation:u .5s both}@keyframes u{from{opacity:0}}@media (prefers-reduced-motion:reduce){*{animation:none;transition:none}}</style></head><body><main><h1 data-signature=\"x\">Halo</h1><p>Teks</p></main></body></html>", encoding="utf-8")
+    for nm in ("a", "b"):
+        ev = proj / "research" / nm
+        ev.mkdir(parents=True)
+        (ev / "evidence.json").write_text(json.dumps({"status": "ok"}), encoding="utf-8")
+        (ev / "desktop-fold.png").write_bytes(b"\x89PNG")
+    blk = lambda n, extra: f"\n### Kompetitor {n}: K{n}\n- Source level: {extra}\n- Motion & micro-animation: hover naik 2px\n"
+    rt = ("# R\n" + blk(1, "observed | Tanggal cek: 2026-12-07\n- Evidence: research/a") + blk(2, "observed | Tanggal cek: 2026-12-07\n- Evidence: research/b")
+          + blk(3, "memory-unverified | Tanggal cek: 2026-12-07\n- Blocked-reason: ERR_TUNNEL_CONNECTION_FAILED") + "\n" + "\n".join(f"- Keluhan: x{i} | Sumber: https://example.com/{i} | Dampak ke desain: y" for i in range(3)) + "\nResearch status: observed\n")
+    (proj / "RESEARCH.md").write_text(rt, encoding="utf-8")
+    (page.parent / "f1.png").write_bytes(b"\x89PNG"); (page.parent / "f2.png").write_bytes(b"\x89PNG")
+    page.write_text("<!doctype html><html lang=id><head><title>x</title><style>a{transition:opacity .2s}b{transition:transform .2s}i{transition:color .2s}.r{animation:u .5s both}@keyframes u{from{opacity:0}}@media (prefers-reduced-motion:reduce){*{animation:none;transition:none}}</style></head><body><main><h1 data-signature=\"x\">Halo</h1><p>Teks</p><img src=\"f1.png\" alt=\"a\"><img src=\"f2.png\" alt=\"b\"></main></body></html>", encoding="utf-8")
     c1 = scan()
-    check(not ({"HF9", "HF10", "HF11", "HF12"} & c1), f"process gates pass once motion, signature, MASTER and RESEARCH are filled ({sorted(c1 & {'HF9', 'HF10', 'HF11', 'HF12'})})")
+    G = {"HF9", "HF10", "HF11", "HF12", "HF13", "HF14"}
+    check(not (G & c1), f"process gates pass once motion, signature, MASTER, RESEARCH evidence and images are filled ({sorted(c1 & G)})")
+    (proj / "RESEARCH.md").write_text(rt.replace("- Evidence: research/b", "- Evidence: research/nope"), encoding="utf-8")
+    check("HF12" in scan(), "HF12 fires when an 'observed' competitor points at a missing evidence folder")
+    (proj / "RESEARCH.md").write_text(rt, encoding="utf-8"); page.write_text(page.read_text(encoding="utf-8").replace('<img src="f1.png" alt="a"><img src="f2.png" alt="b">', ""), encoding="utf-8")
+    check("HF14" in scan(), "HF14 fires on a page without real images")
 
 print(f"\n{len(fails)} failure(s)")
 sys.exit(1 if fails else 0)

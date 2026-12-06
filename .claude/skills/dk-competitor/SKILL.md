@@ -35,8 +35,19 @@ This skill has NO competitor data files. Every finding must carry one source lev
 - Tutup dengan peta pembeda: 3 klise, 2 celah, peta tipografi. 3 klise + 2 celah itulah yang masuk MASTER.md bagian 2 dan menentukan Signature Move.
 - Jalur Ringkas tetap boleh melewatkan skill ini; Jalur Penuh tidak.
 
+## v17: Observe, do not recall
+Research means looking at the real site, with evidence on disk. Reading search snippets or recalling from memory is NOT observed.
+```
+python3 SKILLS/dk-competitor/scripts/observe.py URL1 URL2 URL3 --out research/ --video
+```
+Per site it writes `research/<slug>/`: desktop + mobile screenshots (fold and full), `evidence.json`, `observed.md` and optional `scroll.webm`. It measures: section order and height with heading, images/svg/cards/buttons per section; headline, CTA texts, nav, prices shown; fonts, h1/body ratio, colours, radius and shadow vocabulary; motion (CSS transition/animation rules, keyframe names, GSAP/Lottie/Framer/AOS/Lenis detected, elements revealed on scroll) and **hover micro-interactions** (which computed properties change on hover, with the transition used); mobile overflow, h1 size, sticky bottom bars. Open the PNGs and LOOK at them, then copy facts from `observed.md` into RESEARCH.md (`Evidence:`, `Konten & urutan section`, `Motion & micro-animation`).
+- Blocked site (exit 2, status blocked): write `Source level: memory-unverified` + `Blocked-reason: <the real error>`; never present it as observed.
+- Voice of user: RESEARCH.md `## Suara pengguna` needs >= 3 real complaints with source URLs (App Store / Play Store / G2 / Google Maps / forums, via WebSearch + WebFetch). Each complaint says how it changes the design.
+- Decisions: MASTER.md section 2 `Keputusan konten / layout / motion: ... <- bukti: <kompetitor + file or URL>` (>= 3). Layout and content come from here; dk-core recipes are only the fallback.
+- Gates: scan.py HF12 fails when fewer than 2 competitors are observed with evidence on disk, or the voice section has < 3 sourced complaints; HF13 fails without the 3 decision lines.
+
 ## How To Research (Pick The First That Applies)
-1. Browsing/fetch tool available: open 3-5 real products. Level = observed.
+1. Browser available: run observe.py on 3-5 real products. Level = observed (only with Evidence folder).
 2. No browsing, user can help: ask once for 3 competitor names/links/screenshots. Level = user-provided.
 3. Neither: write at most 3 competitors from memory, level = memory-unverified, and say so to the user in one line. Treat the 3 cliches + 2 gaps as hypotheses to validate, not facts.
 4. Jalur Ringkas (dk-core): skip this skill entirely.

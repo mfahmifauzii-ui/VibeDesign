@@ -2,6 +2,9 @@
 
 Tujuan: tidak ada bagian yang hanya berisi teks di atas latar polos, tanpa bergantung pada gambar dari internet. Semua aset di bawah dibuat dengan SVG inline atau CSS, warnanya dari token (`currentColor`, `var(--color-*)`, `color-mix`).
 
+## 0. Gambar nyata (v17)
+Halaman tanpa gambar nyata terasa kosong dan gagal HF14 (min 2). Urutan pilihan: (1) screenshot produk dari halamanmu sendiri: `python3 SKILLS/dk-style/scripts/assets.py shot page.html --selector "#hero-app" --out assets/app.png`; (2) foto berlisensi CC0/CC-BY: `assets.py photo "<kueri>" --out assets/ --count 3` (Openverse, kredit otomatis di assets/CREDITS.md; butuh internet); (3) tidak ada internet: `assets.py brief "<topik>" --sections hero,harga,...` menghasilkan brief + prompt, minta pengguna menaruh foto di assets/ lalu `assets.py check`. Foto mendukung Signature Visual, tidak menggantikannya. Selalu beri alt text. Foto bukan stok generik: tangan, alat, tempat nyata di dunia produk.
+
 ## Aturan pakai
 1. Setiap bagian lebih tinggi dari 320px punya satu jangkar visual yang lebih besar dari ikon: objek SVG, pola, tekstur, angka display, foto placeholder, atau grafik. Pengecualian: FAQ, teks hukum, footer. (`tastecheck.py` T4)
 2. Pilih satu keluarga aset per halaman: misalnya "garis teknis + pola grid" atau "organik + tekstur kertas". Jangan campur clip-art, emoji, dan 3D.

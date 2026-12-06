@@ -38,7 +38,12 @@ Report each as TRUE / FALSE / UNVERIFIED with file:line or what was clicked. Moc
 | HF11 | (v16) No element with `data-signature` | scan.py HF11 |
 | HF12 | (v16) RESEARCH.md missing, unfilled, or fewer than 3 competitors with a valid `Source level:` | scan.py HF12 |
 
-HF9-HF12 apply only to pages built through the full pipeline (a MASTER.md inside `design-system/<slug>/`).
+| HF13 | (v17) MASTER.md section 2 has fewer than 3 `Keputusan konten/layout/motion: ... <- bukti: ...` lines | scan.py HF13 |
+| HF14 | (v17) Fewer than 2 real images (`<img>`, `<video>`, background url), broken image path, or `<img>` without alt; waived only by `Foto: tidak diperlukan - <reason>` in MASTER.md section 8 | scan.py HF14; `assets.py check` |
+
+HF12 (v17) also fails when fewer than 2 competitors are `observed` with an `Evidence:` folder (evidence.json status ok + screenshot) or RESEARCH.md has < 3 sourced user complaints.
+
+HF9-HF14 apply only to pages built through the full pipeline (a MASTER.md inside `design-system/<slug>/`).
 
 Font fit warnings (v15): W12 serif in a `conditional` segment without `Serif-reason`; W13 heading font differs from MASTER.md Display without `Font-change-reason`.
 

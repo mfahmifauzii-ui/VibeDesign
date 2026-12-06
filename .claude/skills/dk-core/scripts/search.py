@@ -44,8 +44,11 @@ DOMAINS = {
     "recipe":     ("dk-core", "recipes.csv", ["id", "kind", "name", "shape", "fits", "description"]),
     "object":     ("dk-style", "objects.csv", ["category", "objects", "pattern", "texture", "photo_placeholder"]),
     "motionset":  ("dk-motion-charts-icons", "motion-sets.csv", ["tier", "role", "keywords", "ids", "note"]),
+    # v17: imported from ui-ux-pro-max (MIT) by dk-core/scripts/import_upm.py
+    "react":      ("dk-stack", "react-performance.csv", ["No", "Category", "Issue", "Keywords", "Description", "Do", "Don't"]),
+    "web":        ("dk-stack", "app-interface.csv", ["No", "Category", "Issue", "Keywords", "Platform", "Description", "Do", "Don't"]),
 }
-ALIASES = {"gsap": "motion", "icon": "icons", "font": "fonts", "colors": "color", "products": "product", "styles": "style", "charts": "chart", "stacks": "stack", "lp": "landing", "landing-page": "landing", "palettes": "palette", "voices": "voice", "type-voice": "voice", "font-context": "fontcontext", "segment": "fontcontext", "recipes": "recipe", "objects": "object", "motion-sets": "motionset"}
+ALIASES = {"gsap": "motion", "icon": "icons", "font": "fonts", "colors": "color", "products": "product", "styles": "style", "charts": "chart", "stacks": "stack", "lp": "landing", "landing-page": "landing", "palettes": "palette", "voices": "voice", "type-voice": "voice", "font-context": "fontcontext", "segment": "fontcontext", "recipes": "recipe", "objects": "object", "motion-sets": "motionset", "react-performance": "react", "app-interface": "web", "app": "web"}
 DIRECTIONS = ["aman", "beda", "berani"]
 
 
@@ -335,10 +338,13 @@ def research_md(ds, proj):
     blocks = "\n".join(f"""
 ### Kompetitor {i}: (isi nama + URL)
 - Source level: (isi: observed | user-provided | memory-unverified) | Tanggal cek: (isi)
+- Evidence: (isi: folder hasil `observe.py`, mis. research/nama-situs; wajib bila observed. Situs tidak bisa dibuka: ganti dengan `Blocked-reason: <pesan error>`)
+- Konten & urutan section: (isi: salin dari observed.md; headline, CTA, harga, urutan section, apa yang kurang)
 - Pain Point: (isi: hambatan emosional/biaya/waktu/risiko yang spesifik)
 - User Flow: (isi: langkah nyata dari masuk sampai tujuan, termasuk cabang dan batal)
 - UI Craft: (isi: layout, hierarki, permukaan, radius, tipografi, ikon)
 - UX Micro-Mechanics: (isi: format input, picker, validasi, state loading/empty/error, struk)
+- Motion & micro-animation: (isi: salin hover/transition/keyframes/pustaka terukur dari observed.md; apa yang terasa hidup dan apa yang mati)
 - Typography: (isi: font judul + body, kelas, rasio h1/body)""" for i in (1, 2, 3))
     return f"""# RESEARCH.md - {proj}
 
@@ -348,6 +354,12 @@ def research_md(ds, proj):
 - Pertanyaan 3 detik pengguna: {p.get('three_second_question')}
 - Keraguan utama pengguna (isi dari riset, bukan tebakan): (isi)
 {blocks}
+
+## Suara pengguna (pain point dari sumber nyata)
+Ambil dari ulasan App Store / Play Store / G2 / Google Maps / forum (WebSearch + WebFetch). Minimal 3 baris, tiap baris memakai URL sumber. Jangan menulis keluhan yang tidak kamu lihat.
+- Keluhan: (isi) | Sumber: (isi URL) | Dampak ke desain: (isi)
+- Keluhan: (isi) | Sumber: (isi URL) | Dampak ke desain: (isi)
+- Keluhan: (isi) | Sumber: (isi URL) | Dampak ke desain: (isi)
 
 ## Peta pembeda
 - 3 klise yang dihindari: (isi)
@@ -658,7 +670,12 @@ def master_md(ds, proj, seed):
 - 2 Gaps: (isi)
 - Signature Move type: {p.get('signature_move_type')}
 - Signature visual (wajib 1): (isi: elemen khas yang diingat, dibuat dengan SVG/CSS, tampil di layar pertama, beri atribut data-signature; ambil bahan dari objek di bagian 8)
+- Keputusan dari riset (v17, wajib >= 3; layout dan konten diturunkan dari kompetitor + pain point, resep di bawah hanya cadangan):
+  - Keputusan konten: (isi) <- bukti: (isi nama kompetitor + file evidence atau URL keluhan)
+  - Keputusan layout: (isi) <- bukti: (isi nama kompetitor + file evidence atau URL keluhan)
+  - Keputusan motion: (isi) <- bukti: (isi hover/transition terukur dari observed.md)
 {recipes_md(ds['recipes'])}
+- Alasan bila resep di atas diganti atau dibuang: (isi: tulis `tetap dipakai` atau alasannya)
 - Anti-scope: (isi)
 
 ## 3. Kontrak Token 4 Lapis
@@ -706,6 +723,7 @@ def master_md(ds, proj, seed):
 - Icons: {s.get('icon_style')}, one family, no emoji
 {objects_md(ds['objects'])}
 - Keluarga aset yang dipilih untuk halaman ini: (isi: satu keluarga, mis. garis teknis + grid, atau organik + kertas)
+- Foto & gambar (v17, wajib): (isi: daftar gambar per section + sumbernya (assets.py photo / shot / buatan sendiri), atau `Foto: tidak diperlukan - <alasan>`)
 
 ## 9. Motion + Verifikasi
 {motion_md(ds['motion'])}

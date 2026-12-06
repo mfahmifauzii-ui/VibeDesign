@@ -734,6 +734,77 @@ class Scan:
             lv = re.findall(r"Source level:\s*(observed|user-provided|memory-unverified)", rt)
             if len(lv) < 3:
                 self.add("HF12", rs, 1, f"RESEARCH.md hanya punya {len(lv)} kompetitor bertingkat sumber valid (min 3)")
+            self.research_evidence(rs, rt)
+        self.research_decisions(m)
+        self.visual_gate(m, texts, first)
+
+    # ---------- v17: evidence gates. Research must come from observation, layout must follow research, pages need real imagery.
+    def research_evidence(self, rs, rt):
+        blocks = re.split(r"(?m)^###\s+Kompetitor\s*\d*[:\s]", rt)[1:]
+        ok = 0
+        for b in blocks:
+            name = b.splitlines()[0].strip()[:50] if b.strip() else "?"
+            lvl = re.search(r"Source level:\s*(observed|user-provided|memory-unverified)", b)
+            if not lvl:
+                continue
+            ev = re.search(r"^- Evidence:\s*(.+)$", b, re.M)
+            if lvl.group(1) == "observed":
+                if not ev:
+                    self.add("HF12", rs, 1, f"{name}: 'observed' tanpa baris 'Evidence:' (jalankan dk-competitor/scripts/observe.py dan tulis foldernya)")
+                    continue
+                folder = (rs.parent / ev.group(1).strip().strip("`").split()[0]).resolve()
+                ej = folder / "evidence.json"
+                if not ej.is_file() or not list(folder.glob("*.png")):
+                    self.add("HF12", rs, 1, f"{name}: folder Evidence '{ev.group(1).strip()[:60]}' tidak berisi evidence.json + screenshot")
+                    continue
+                try:
+                    st = json.loads(ej.read_text(encoding="utf-8")).get("status")
+                except Exception:
+                    st = None
+                if st != "ok":
+                    self.add("HF12", rs, 1, f"{name}: evidence.json status '{st}', bukan ok (situs diblokir: turunkan ke memory-unverified + Blocked-reason)")
+                    continue
+                if not re.search(r"^- Motion & micro-animation:\s*\S", b, re.M) or re.search(r"^- Motion & micro-animation:\s*\(isi", b, re.M):
+                    self.add("HF12", rs, 1, f"{name}: baris 'Motion & micro-animation' belum diisi dari observed.md")
+                    continue
+                ok += 1
+            elif not re.search(r"Blocked-reason:\s*\S", b):
+                self.add("HF12", rs, 1, f"{name}: bukan observed dan tanpa 'Blocked-reason:' (kenapa situs tidak dibuka? tulis pesan error nyata)")
+        if ok < 2:
+            self.add("HF12", rs, 1, f"hanya {ok} kompetitor observed dengan bukti (min 2 dari 3). Jalankan observe.py; bila semua situs diblokir, tulis Blocked-reason di tiap kompetitor dan Research status: memory-unverified")
+        voices = [l for l in rt.splitlines() if l.startswith("- Keluhan:") and "(isi" not in l and re.search(r"Sumber:\s*https?://", l)]
+        if len(voices) < 3:
+            self.add("HF12", rs, 1, f"bagian 'Suara pengguna' hanya punya {len(voices)} keluhan bersumber URL (min 3)")
+
+    def research_decisions(self, m):
+        mt = m.read_text(encoding="utf-8", errors="ignore")
+        dec = [l for l in mt.splitlines() if re.match(r"\s*- Keputusan (konten|layout|motion):", l) and "(isi" not in l and re.search(r"<-\s*bukti:\s*\S{6,}", l)]
+        if len(dec) < 3:
+            self.add("HF13", m, 1, f"MASTER.md bagian 2 hanya punya {len(dec)} 'Keputusan ... <- bukti: ...' (min 3: konten, layout, motion; tiap baris menyebut kompetitor/URL sumbernya)")
+
+    def visual_gate(self, m, texts, first):
+        mt = m.read_text(encoding="utf-8", errors="ignore")
+        if re.search(r"(?m)^\s*-\s*Foto[^\n:]*:\s*(?:Foto:\s*)?tidak diperlukan\s*-\s*(?!<)\S{10,}", mt):
+            return
+        pages = [(f, t) for f, t in texts if f.suffix.lower() in HTML_EXT]
+        css_all = "\n".join(t for f, t in texts if f.suffix.lower() in CSS_EXT | HTML_EXT)
+        imgs = []
+        for f, t in pages:
+            for mm in re.finditer(r"<img\b[^>]*>", t, re.I):
+                tag = mm.group(0)
+                src = re.search(r"""src=["']([^"']+)""", tag)
+                alt = re.search(r"""alt=["']([^"']*)""", tag)
+                imgs.append((f, src.group(1) if src else "", alt.group(1) if alt else None))
+            imgs += [(f, "video", "-") for _ in re.finditer(r"<video\b|<picture\b", t, re.I)]
+        bgs = re.findall(r"background(?:-image)?\s*:[^;{}]*url\(\s*['\"]?(?!data:image/svg)([^)'\"]+)", css_all, re.I)
+        count = len(imgs) + len(bgs)
+        for f, src, alt in imgs:
+            if src and not src.startswith(("http", "data:", "//", "video")) and not (f.parent / src.split("?")[0]).exists():
+                self.add("HF14", f, 1, f"gambar '{src[:60]}' tidak ada di disk")
+            if alt is None:
+                self.add("HF14", f, 1, f"<img src='{src[:50]}'> tanpa atribut alt (kosongkan alt=\"\" bila dekoratif)")
+        if count < 2:
+            self.add("HF14", first, 1, f"hanya {count} gambar nyata (<img>/<video>/background url). Min 2: foto, screenshot produk (assets.py shot), atau tulis 'Foto: tidak diperlukan - alasan >= 10 huruf' di MASTER.md bagian 8")
 
     # ---------- v14: AI-slop warnings W1-W11 (advice, like TK: do not fail the gate)
     # Each is a pattern seen in AI-generated pages. One hit is not a crime; several together = template look.
@@ -846,7 +917,9 @@ HF_NAMES = {
     "HF9": "Halaman tanpa gerak / tanpa prefers-reduced-motion (v16)",
     "HF10": "MASTER.md masih berisi placeholder (v16)",
     "HF11": "Tidak ada Signature Visual (data-signature) (v16)",
-    "HF12": "Riset kompetitor tidak ada / belum diisi (v16)",
+    "HF12": "Riset kompetitor tidak ada / tanpa bukti observasi (v16/v17)",
+    "HF13": "Layout/konten tidak diturunkan dari riset (v17)",
+    "HF14": "Halaman tanpa gambar nyata / gambar rusak (v17)",
 }
 AI_NAMES = {"W1": "Kata klise AI di copy", "W2": "Teks bergradasi", "W3": "Blob/orb buram sebagai dekorasi", "W4": "Glassmorphism di mana-mana",
             "W5": "Eyebrow/pill di atas hampir semua judul", "W6": "Pita angka bulat ber-plus (100+, 99%)", "W7": "Kotak ikon berulang",
