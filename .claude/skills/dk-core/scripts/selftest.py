@@ -246,14 +246,39 @@ check(len(vos) >= 12 and not miss, f"voices.csv: {len(vos)} voices, every font i
 cats = sorted({p["category"] for p in rows["product"]})
 thin = [c for c in cats if sum(c in r["fits"].split(";") for r in pals if r["auto"] == "1") < 3]
 check(not thin, f"every product category fits >= 3 auto palettes ({', '.join(thin) or 'ok'})")
-picked, combos, bad_combo = set(), set(), []
+picked, combos, bad_combo, bad_coh = set(), set(), [], []
 for p in rows["product"]:
     for i in range(6):
-        pal, vo, _, _ = S.pick_variety(p, S.seed_of(f"proj {p['slug']} {i}"), {"palette": set(), "voice": set()})
+        st = (S.pick_style(p, S.DIRECTIONS[i % 3])[1] or (None, None, None))[2] or {}
+        pal, vo, _, _ = S.pick_variety(p, S.seed_of(f"proj {p['slug']} {i}"), {"palette": set(), "voice": set()}, style=st)
+        sc, why = S.coherence.score(p, st, pal, vo)
+        if sc < 0:
+            bad_coh.append(f"{p['slug']}:{st.get('id')}+{pal['id']}+{vo['id']}={sc}")
         picked.add(pal["id"]); combos.add((pal["id"], vo["id"]))
         if pal["auto"] != "1" or vo["auto"] != "1" or (pal["ground"] in S.WARM_GROUNDS and vo["voice"] == "serif"):
             bad_combo.append(f"{p['slug']}:{pal['id']}+{vo['id']}")
 check(not bad_combo and len(picked) >= 12, f"pick_variety: {len(picked)} palettes / {len(combos)} combos over {len(rows['product'])}x6 projects; never default or warm+serif ({', '.join(bad_combo[:3]) or 'ok'})")
+check(not bad_coh, f"pick_variety: setiap kombinasi gaya x palet x suara koheren (skor >= 0) ({', '.join(bad_coh[:3]) or 'ok'})")
+C = S.coherence
+_prod = {"category": "SaaS", "color_mood": "Professional navy + green"}
+_pal = {r["id"]: r for r in pals}
+check(C.score(_prod, {"id": "swiss-grid"}, _pal["sky-tomato"], None)[0] < C.score(_prod, {"id": "swiss-grid"}, _pal["sky-graphite"], None)[0],
+      "coherence: palet riang kalah dari palet tepercaya untuk SaaS")
+check(C.score({"category": "Automotive", "color_mood": "orange"}, {"id": "warm-organic"}, _pal["ocean-night"], None)[0] < 0,
+      "coherence: gaya hangat + palet gelap-dingin bernilai negatif")
+_fp = S.fontpick.pick("kopi susu cafe", project="Kopi Kita")
+check(_fp and "arabic-latin" not in [r["id"] for r in _fp["ranked"]] and "arabic-latin" in [r["id"] for r in S.fontpick.pick("bank syariah", project="x")["ranked"]],
+      "fontpick: suara arabic-latin hanya untuk segmen syariah / aksara Arab")
+# diversity.py: monoton lintas proyek terukur (halaman sama = MIRIP, contoh berbeda = beda; 5 brief demo beragam)
+_ex = SKILLS / "dk-core" / "references" / "examples"
+r = subprocess.run([sys.executable, "-I", str(AUD / "scripts" / "diversity.py"), str(_ex / "kucek-app"), str(_ex / "pekan-musik"), str(_ex / "kucek-app" / "index.html"), "--json", "--no-shots"], capture_output=True, text=True)
+_d = json.loads(r.stdout) if r.stdout.strip().startswith("{") else {}
+_pairs = {(Path(x["a"]).parent.name, Path(x["b"]).parent.name): x["score"] for x in _d.get("pairs", [])}
+check(_d.get("similar") == 1 and _pairs.get(("kucek-app", "pekan-musik"), 1) < 0.75, f"diversity.py halaman: sama = MIRIP, contoh berbeda = beda ({_pairs or r.stderr[-150:]})")
+r = subprocess.run([sys.executable, "-I", str(AUD / "scripts" / "diversity.py"), "--demo", "--json"], capture_output=True, text=True)
+_d = json.loads(r.stdout) if r.stdout.strip().startswith("{") else {}
+_pal = {x["palette"] for x in _d.get("designs", [])}
+check(r.returncode == 0 and len(_pal) >= 4 and all((x["coherence"] or 0) >= 0 for x in _d.get("designs", [])), f"diversity.py --demo: 0 pasangan mirip, {len(_pal)}/5 palet berbeda, koherensi >= 0")
 r = subprocess.run([sys.executable, "-I", str(AUD / "scripts" / "scan.py"), str(AUD / "tests" / "ai-slop"), "--json"], capture_output=True, text=True)
 w = set(json.loads(r.stdout).get("ai_slop_warnings", [])) if r.stdout.strip().startswith("{") else {"crash"}
 want = {"W1", "W2", "W3", "W4", "W5", "W6", "W8", "W9"}
@@ -435,10 +460,10 @@ def doc_has(f, pat, n):
 pal_n = len(list(csv.DictReader(open(SKILLS / "dk-style" / "data" / "palettes.csv", encoding="utf-8"))))
 icon_n = len(list(csv.DictReader(open(SKILLS / "dk-motion-charts-icons" / "data" / "icons.csv", encoding="utf-8"))))
 stack_n = len(list(csv.DictReader(open(SKILLS / "dk-stack" / "data" / "stacks.csv", encoding="utf-8"))))
-cnt = [("dk-industry/SKILL.md", r"products\.csv \((\d+) products", len(rows["product"])), ("dk-ux/SKILL.md", r"ux-guidelines\.csv - (\d+) guidelines", len(rows["ux"])),
-       ("dk-motion-charts-icons/SKILL.md", r"motion\.csv - (\d+) GSAP presets", len(mrows)), ("dk-motion-charts-icons/SKILL.md", r"icons\.csv - (\d+) curated icons", icon_n),
-       ("dk-style/SKILL.md", r"styles\.csv - (\d+) styles", len(rows["style"])), ("dk-style/SKILL.md", r"(\d+) palette archetypes", pal_n),
-       ("dk-stack/SKILL.md", r"stacks\.csv - (\d+) stacks", stack_n), ("dk-core/SKILL.md", r"recipes\.csv`? \((\d+) recipes", len(rcp)),
+cnt = [("dk-industry/SKILL.md", r"products\.csv \((\d+) produk", len(rows["product"])), ("dk-ux/SKILL.md", r"ux-guidelines\.csv - (\d+) panduan", len(rows["ux"])),
+       ("dk-motion-charts-icons/SKILL.md", r"motion\.csv - (\d+) preset GSAP", len(mrows)), ("dk-motion-charts-icons/SKILL.md", r"icons\.csv - (\d+) ikon terkurasi", icon_n),
+       ("dk-style/SKILL.md", r"styles\.csv - (\d+) gaya", len(rows["style"])), ("dk-style/SKILL.md", r"(\d+) arketipe palet", pal_n),
+       ("dk-stack/SKILL.md", r"stacks\.csv - (\d+) stack", stack_n), ("dk-core/SKILL.md", r"recipes\.csv`? \((\d+) resep", len(rcp)),
        ("../README.md", r"(\d+) produk,", len(rows["product"])), ("../README.md", r"\| (\d+) panduan UX", len(rows["ux"])), ("../README.md", r"\| (\d+) gaya,", len(rows["style"])),
        ("../README.md", r"(\d+) arketipe palet", pal_n), ("../README.md", r"(\d+) motion, \d+ grafik", len(mrows)), ("../README.md", r"(\d+) ikon", icon_n), ("../README.md", r"\| (\d+) stack \|", stack_n),
        ("../README.md", r"(\d+) resep komposisi", len(rcp))]

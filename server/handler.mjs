@@ -215,12 +215,13 @@ function zipDir(root) {
 const BRAIN_FILE = path.join(WORKSPACE, ".harness", "brain.json");
 const EFFORTS = ["low", "medium", "high", "xhigh", "max"];
 const MODEL_RE = /^[\w.:-]{1,80}$/;
-const DEFAULT_BRAIN = { claudeModel: "claude-sonnet-5-5", effort: "medium" };
+const JALURS = ["penuh", "menengah"];
+const DEFAULT_BRAIN = { claudeModel: "claude-sonnet-5-5", effort: "medium", jalur: "penuh" };
 const readJson = (f, d) => { try { return { ...d, ...JSON.parse(fs.readFileSync(f, "utf8")) }; } catch { return { ...d }; } };
 const loadBrain = () => readJson(BRAIN_FILE, DEFAULT_BRAIN);
 function brainView() {
   const b = loadBrain();
-  return { effort: b.effort, claudeModel: b.claudeModel, model: b.claudeModel, efforts: EFFORTS };
+  return { effort: b.effort, claudeModel: b.claudeModel, model: b.claudeModel, efforts: EFFORTS, jalur: JALURS.includes(b.jalur) ? b.jalur : "penuh", jalurs: JALURS };
 }
 
 const cleanEnv = () => { const e = { ...process.env }; delete e.ANTHROPIC_API_KEY; delete e.ANTHROPIC_AUTH_TOKEN; return e; }; // pakai login langganan, bukan kunci API
@@ -312,8 +313,9 @@ const actions = {
   "brain.get": () => brainView(),
   "usage.get": () => readUsage(),
   "usage.quota": () => readQuota(),
-  "brain.set": ({ model, effort }) => {
+  "brain.set": ({ model, effort, jalur }) => {
     const b = loadBrain();
+    if (jalur !== undefined) { if (!JALURS.includes(jalur)) throw new Error(`Jalur harus salah satu: ${JALURS.join(", ")}`); b.jalur = jalur; }
     if (effort !== undefined) { if (!EFFORTS.includes(effort)) throw new Error(`Effort harus salah satu: ${EFFORTS.join(", ")}`); b.effort = effort; }
     if (model !== undefined) { if (!MODEL_RE.test(String(model))) throw new Error("Nama model tidak valid"); b.claudeModel = model; }
     fs.writeFileSync(BRAIN_FILE, JSON.stringify(b)); return brainView();
@@ -443,8 +445,13 @@ function recordUsage(provider, model, u) {
 
 // Daftar skill yang WAJIB dipanggil (tool Skill) sebelum halaman pertama ditulis. Server memeriksa ini dari aliran tool_use.
 const REQUIRED_SKILLS = ["dk-core", "dk-competitor", "dk-industry", "dk-style", "dk-typography", "dk-ux", "dk-motion-charts-icons", "dk-stack", "dk-tokens", "dk-audit"];
+// Jalur menengah: riset ringan (1-2 kompetitor, tanpa observe.py), gerbang anti-monoton tetap penuh.
+const REQUIRED_SKILLS_MENENGAH = ["dk-core", "dk-industry", "dk-style", "dk-typography", "dk-ux", "dk-motion-charts-icons", "dk-audit"];
+const requiredSkills = (jalur) => (jalur === "menengah" ? REQUIRED_SKILLS_MENENGAH : REQUIRED_SKILLS);
 // Referensi yang WAJIB dibaca (Read) pada build pertama.
 const REQUIRED_READS = ["dk-style/references/assets.md", "dk-audit/references/critique.md", "dk-audit/references/slop-patterns.md", "dk-core/references/recipes.md"];
+const REQUIRED_READS_MENENGAH = ["dk-audit/references/slop-patterns.md", "dk-core/references/recipes.md"];
+const requiredReads = (jalur) => (jalur === "menengah" ? REQUIRED_READS_MENENGAH : REQUIRED_READS);
 
 const allowedFor = (P, dir, grill = false) => {
   const research = ["Read", "Glob", "Grep", "Skill", "WebSearch", "WebFetch", PY(".claude/skills/dk-revamp/scripts/sitescan.py"), PY(".claude/skills/dk-core/scripts/search.py"), PY(".claude/skills/dk-typography/scripts/fontpick.py")];
@@ -453,7 +460,7 @@ const allowedFor = (P, dir, grill = false) => {
     PY(".claude/skills/dk-audit/scripts/scan.py"), PY(".claude/skills/dk-audit/scripts/shotcheck.py"), PY(".claude/skills/dk-audit/scripts/tastecheck.py")];
 };
 
-function systemPrompt(skills, P = "workspace", grill = false, firstBuild = true) {
+function systemPrompt(skills, P = "workspace", grill = false, firstBuild = true, jalur = "penuh") {
   if (grill) return [
     "Kamu adalah brain VibeDesign dalam MODE GRILL. Jangan membuat atau mengubah file apa pun dan jangan menjalankan skrip desain yang menulis file. Tugasmu mewawancarai pengguna tanpa henti sampai kamu dan pengguna punya pemahaman bersama yang utuh sebelum satu baris desain dibuat.",
     "SISTEM GRILL (pohon keputusan, per ronde):",
@@ -469,7 +476,16 @@ function systemPrompt(skills, P = "workspace", grill = false, firstBuild = true)
   return [
     "Kamu adalah brain VibeDesign: harness yang membuat landing page dan mockup lewat skill dk-* (Design Knowledge). Kamu WAJIB mengikuti SEMUA skill, tanpa ada yang terlewat.",
     `Folder project ini: ${P}/ . Semua file hasil kerja ada di sana. Untuk Write dan Edit SELALU pakai path relatif dari root repo (contoh: ${P}/landing.html), jangan path absolut.`,
-    ...(firstBuild ? [
+    ...(firstBuild && jalur === "menengah" ? [
+      `JALUR MENENGAH (build pertama, dipilih pengguna). Riset ringan, tetapi gerbang anti-monoton (gerak, Signature Visual, ritme, gambar) tetap berlaku:`,
+      `0. SKILL TRACE: panggil tool Skill untuk: ${REQUIRED_SKILLS_MENENGAH.join(", ")} (+ dk-revamp bila ada situs lama). Baca dk-core/references/recipes.md dan dk-audit/references/slop-patterns.md.`,
+      "1. BRIEF: nama, slug industri, platform, aksi utama, pengguna. Ada situs lama? jalankan sitescan.py dulu.",
+      `2. RISET RINGAN: 1-2 kompetitor nyata (WebSearch + WebFetch, atau sitescan.py --fonts-only). observe.py dan bagian Suara pengguna boleh dilewati. Tulis di ${P}/design-system/<slug>/RESEARCH.md dengan Source level jujur, lalu 3 klise + 2 celah.`,
+      `3. DESIGN SYSTEM: python .claude/skills/dk-core/scripts/search.py "<brief>" --design-system -p "<Nama>" --persist --tokens both --jalur menengah --out ${P}.`,
+      "4. KONSEP: isi semua `(isi ...)` di MASTER.md; minimal 1 baris `Keputusan konten/layout/motion: ... <- bukti: ...`.",
+      "5. BUILD: ikuti MASTER.md bagian 2, 7, 8, 9. Signature Visual dengan data-signature di layar pertama, motion (transition, animasi masuk, prefers-reduced-motion), min 1 gambar nyata, tidak ada tiga section berbentuk sama berturut-turut.",
+      `6. AUDIT: python .claude/skills/dk-audit/scripts/scan.py ${P}/landing.html --out ${P}/audit-scan.md (0 Hard-Fail) dan tastecheck.py ${P}/landing.html --out ${P}/taste. Lihat screenshot, perbaiki satu putaran.`,
+    ] : firstBuild ? [
       `JALUR PENUH (build pertama). Urutan wajib, tiap langkah punya keluaran yang diperiksa otomatis oleh server dan scan.py:`,
       `0. SKILL TRACE: panggil tool Skill untuk SEMUA ini sebelum menulis halaman: ${REQUIRED_SKILLS.join(", ")} (+ dk-revamp bila ada situs lama). Baca juga referensi: dk-core/references/recipes.md, dk-style/references/assets.md, dk-audit/references/critique.md, dk-audit/references/slop-patterns.md. Server menghitung panggilan Skill dan Read-mu; yang terlewat akan kamu diminta kerjakan ulang.`,
       "1. BRIEF: nama, slug industri, platform (web/app 390), aksi utama, pengguna. Ada situs lama atau URL? Mode revamp: jalankan sitescan.py DULU (logo, warna, font, konten) dan JANGAN mendesain dari teks brief saja.",
@@ -497,7 +513,7 @@ function toolLabel(name, input = {}) {
   return name;
 }
 
-export { posixAbs, systemPrompt, allowedFor, REQUIRED_SKILLS, REQUIRED_READS, runScan };
+export { posixAbs, systemPrompt, allowedFor, REQUIRED_SKILLS, REQUIRED_SKILLS_MENENGAH, REQUIRED_READS, requiredSkills, requiredReads, runScan };
 // Pemeriksaan otomatis setelah brain selesai: skill yang terlewat, referensi yang tidak dibaca, dan gerbang scan.py (HF1-HF14).
 function runScan(P) {
   return new Promise((resolve) => {
@@ -539,7 +555,8 @@ export function chatHandler(req, res) {
     if (!reset) { try { const sid = JSON.parse(fs.readFileSync(SESSION_FILE, "utf8")).sessionId; if (UUID_RE.test(sid)) sessionId = sid; } catch {} }
     const all = listSkills(); const skills = all.filter((s) => s.on);
     const off = all.filter((s) => !s.on).map((s) => s.id);
-    const required = REQUIRED_SKILLS.filter((id) => skills.some((s) => s.id === id));
+    const jalur = brain.jalur === "menengah" ? "menengah" : "penuh";
+    const required = requiredSkills(jalur).filter((id) => skills.some((s) => s.id === id));
     const called = new Set(), reads = new Set();
     let child = null, killed = false;
     res.on("close", () => { killed = true; if (child && child.exitCode === null) child.kill(); });
@@ -547,7 +564,7 @@ export function chatHandler(req, res) {
     // Satu putaran `claude -p`; mengembalikan teks akhir. Event dialirkan ke klien apa adanya.
     const runOnce = (text) => new Promise((resolve) => {
       const args = ["-p", "--output-format", "stream-json", "--verbose", "--model", brain.claudeModel, "--effort", brain.effort, "--allowedTools", ...allowedFor(P, dir, grill),
-        "--append-system-prompt", systemPrompt(skills.map((s) => s.id), P, grill, firstBuild)];
+        "--append-system-prompt", systemPrompt(skills.map((s) => s.id), P, grill, firstBuild, jalur)];
       if (off.length) args.push("--disallowedTools", ...off.flatMap((id) => [`Skill(${id})`, `Read(.claude/skills/${id}/**)`]));
       if (sessionId) args.push("--resume", sessionId);
       child = spawn(CLAUDE_BIN, args, { cwd: process.cwd(), env: cleanEnv(), stdio: ["pipe", "pipe", "pipe"], windowsHide: true });
@@ -593,7 +610,7 @@ export function chatHandler(req, res) {
       if (firstBuild) {
         const miss = required.filter((id) => !called.has(id));
         if (miss.length) out.push(`Skill belum dipanggil lewat tool Skill: ${miss.join(", ")}. Panggil sekarang, baca isinya, lalu terapkan yang relevan ke halaman.`);
-        const noRead = REQUIRED_READS.filter((r) => ![...reads].some((x) => x.endsWith(r)));
+        const noRead = requiredReads(jalur).filter((r) => ![...reads].some((x) => x.endsWith(r)));
         if (noRead.length) out.push(`Referensi belum dibaca (Read): ${noRead.join(", ")}.`);
       }
       const sc = await runScan(P);

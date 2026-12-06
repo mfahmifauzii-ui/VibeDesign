@@ -18,7 +18,7 @@ fs.writeFileSync(path.join(WS, "design-system", "lama", "tokens.css"), ":root{--
 fs.writeFileSync(path.join(WS, "design-system", "lama", "MASTER.md"), "- Project: Kopi Lama\n");
 fs.writeFileSync(path.join(WS, ".harness", "records.json"), JSON.stringify({ "designharness-messages": [{ id: "r1", value: { id: "m1", text: "halo lama" } }], "designharness-settings": [{ id: "r2", value: { key: "theme" } }] }));
 
-const { handler, chatHandler, systemPrompt, allowedFor, REQUIRED_SKILLS, runScan } = await import("./handler.mjs");
+const { handler, chatHandler, systemPrompt, allowedFor, REQUIRED_SKILLS, REQUIRED_SKILLS_MENENGAH, requiredReads, runScan } = await import("./handler.mjs");
 const act = (action, args = {}) => new Promise((resolve) => {
   const req = { method: "POST", headers: { host: "x" }, on(e, f) { if (e === "data") f(JSON.stringify({ action, args })); if (e === "end") f(); } };
   handler(req, { setHeader() {}, end(b) { resolve(JSON.parse(b)); } });
@@ -66,6 +66,9 @@ assert.equal(bg.model, "claude-sonnet-5-5"); assert.equal(bg.effort, "medium"); 
 assert.equal((await act("brain.set", { effort: "high", model: "claude-opus-5-5" })).data.model, "claude-opus-5-5");
 assert.match((await act("brain.set", { effort: "ultra" })).error, /Effort/);
 assert.match((await act("brain.set", { model: "model dengan spasi" })).error, /tidak valid/);
+assert.equal((await act("brain.set", { jalur: "menengah" })).data.jalur, "menengah");
+assert.match((await act("brain.set", { jalur: "kilat" })).error, /Jalur/);
+assert.equal((await act("brain.set", { jalur: "penuh" })).data.jalur, "penuh");
 assert.match((await act("gemini.models")).error, /tidak dikenal/, "action Gemini masih hidup");
 assert.equal((await chat({ prompt: "x", project: "tidak-ada" })).at(-1).isError, true, "chat tanpa project valid harus ditolak");
 
@@ -90,6 +93,11 @@ const full = systemPrompt(sk, "workspace/p", false, true);
 for (const id of sk) assert.ok(full.includes(id), `skill ${id} tidak disebut di prompt build`);
 for (const w of ["RESEARCH.md", "WebSearch", "MOTION WAJIB", "prefers-reduced-motion", "HF9", "data-signature", "tastecheck.py", "sitescan.py"]) assert.ok(full.includes(w), `prompt build tidak memuat ${w}`);
 assert.ok(systemPrompt(sk, "workspace/p", false, false).includes("REVISI"));
+const mid = systemPrompt(sk, "workspace/p", false, true, "menengah");
+assert.ok(mid.includes("JALUR MENENGAH") && mid.includes("--jalur menengah") && !mid.includes("observe.py URL1"), "prompt jalur menengah salah");
+for (const w of ["data-signature", "prefers-reduced-motion", "scan.py"]) assert.ok(mid.includes(w), `prompt menengah tidak memuat ${w}`);
+assert.ok(REQUIRED_SKILLS_MENENGAH.length < REQUIRED_SKILLS.length && !REQUIRED_SKILLS_MENENGAH.includes("dk-competitor"));
+assert.ok(requiredReads("menengah").length < requiredReads("penuh").length);
 const gp = systemPrompt(sk, "workspace/p", true);
 for (const w of ["FRONTIER", "POHON KEPUTUSAN", "ronde", "recommended", "done", "tidak dibatasi 4"]) assert.ok(gp.includes(w), `prompt grill tidak memuat ${w}`);
 const ga = allowedFor("workspace/p", path.join(WS, "p"), true), ba = allowedFor("workspace/p", path.join(WS, "p"), false);
@@ -107,6 +115,20 @@ const sc = await runScan(path.relative(process.cwd(), pdir).split(path.sep).join
 assert.equal(sc.ok, true);
 const joined = sc.lines.join(" ");
 for (const c of ["HF9", "HF10", "HF11", "HF12"]) assert.ok(joined.includes(c), `scan server tidak menandai ${c}`);
+
+// --- jalur menengah: 1 kompetitor tanpa bukti observe.py cukup untuk HF12; anti-monoton (HF9/HF11) tetap
+const pm = (await act("projects.create", { name: "Warung Tengah" })).data;
+const mdir = path.join(WS, pm.id);
+execFileSync("python", [".claude/skills/dk-core/scripts/search.py", "kasir umkm toko", "--design-system", "-p", "Warung Tengah", "--persist", "--jalur", "menengah", "--out", path.relative(process.cwd(), mdir)], { stdio: "ignore" });
+const ms = fs.readdirSync(path.join(mdir, "design-system")).find((d) => fs.existsSync(path.join(mdir, "design-system", d, "MASTER.md")));
+const mfile = path.join(mdir, "design-system", ms, "MASTER.md");
+assert.match(fs.readFileSync(mfile, "utf8"), /^- Jalur: menengah/m);
+fs.writeFileSync(path.join(mdir, "design-system", ms, "RESEARCH.md"), "# Riset\n\n### Kompetitor 1: Moka\n- Source level: memory-unverified\n- Blocked-reason: jalur menengah, tanpa observe.py\n");
+fs.writeFileSync(path.join(mdir, "landing.html"), "<!doctype html><html lang=id><head><title>x</title></head><body><main><h1>Halo</h1></main></body></html>");
+const msc = await runScan(path.relative(process.cwd(), mdir).split(path.sep).join("/"));
+const mj = msc.lines.join(" ");
+assert.ok(!mj.includes("HF12"), `jalur menengah masih menuntut riset penuh: ${mj}`);
+for (const c of ["HF9", "HF11"]) assert.ok(mj.includes(c), `jalur menengah melonggarkan ${c}`);
 
 console.log("OK semua tes lolos");
 fs.rmSync(WS, { recursive: true, force: true });

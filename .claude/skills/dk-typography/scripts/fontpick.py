@@ -116,7 +116,8 @@ def candidates(fonts, voices, existing):
             continue
         out.append({"id": v["id"], "name": v["name"], "heading": v["heading_font"], "body": v["body_font"], "mono": v["mono_font"],
                     "tone": set(split(v["tone"])), "fits": set(split(v["fits"])), "avoid": set(split(v["avoid"])),
-                    "rtl": v.get("rtl_font", ""), "alt": split(v.get("alt_heading")), "css_import": v["css_import"], "source": "voices.csv"})
+                    "rtl": v.get("rtl_font", ""), "alt": split(v.get("alt_heading")), "css_import": v["css_import"], "source": "voices.csv",
+                    "only_for": split(v.get("only_for"))})
     if existing and existing.get("heading"):
         h, b = existing["heading"], existing.get("body") or existing["heading"]
         known = h in fonts
@@ -136,6 +137,11 @@ def score(c, seg, fonts, prods, comps, existing, logo_class, audience, script, s
     allowed, forbidden = set(split(seg["allowed_classes"])), set(split(seg["forbidden_classes"]))
     why, pts = {}, {}
     # ---- gates
+    if c.get("only_for"):
+        need = c["only_for"]
+        ok = (script and f"script:{script}" in need) or f"segment:{seg['id']}" in need
+        if not ok:
+            return None, f"suara khusus ({', '.join(need)}): bukan untuk segmen {seg['id']} tanpa aksara yang diminta"
     if hc is None:
         return None, f"{c['heading']} tidak ada di google-fonts.csv (tidak terverifikasi)"
     if hc in forbidden or (bc and bc in forbidden):

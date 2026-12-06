@@ -22,7 +22,9 @@ from pathlib import Path
 
 SKILLS_BASE = Path(__file__).resolve().parent.parent.parent
 sys.path.insert(0, str(SKILLS_BASE / "dk-typography" / "scripts"))
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 import fontpick  # noqa: E402  v15 font decision (segment gate + scoring)
+import coherence  # noqa: E402  skor koherensi gaya x palet x suara
 
 # domain -> (skill folder, csv, searchable fields)
 DOMAINS = {
@@ -399,7 +401,9 @@ def _fit(rows, cat):
     return ok
 
 
-def pick_variety(prod, seed, used, want_palette=None, want_voice=None, font=None):
+def pick_variety(prod, seed, used, want_palette=None, want_voice=None, font=None, style=None):
+    """Palet + suara tipe untuk satu proyek. Seed berputar hanya di antara pasangan yang koheren
+    (coherence.score >= skor terbaik - 3 dan >= 0), jadi variasi tidak pernah keluar dari kecocokan."""
     pals, _ = load("palette")
     vos, _ = load("voice")
     cat = prod.get("category", "")
@@ -415,8 +419,6 @@ def pick_variety(prod, seed, used, want_palette=None, want_voice=None, font=None
         if fresh and len(fresh) < len(pcands):
             notes.append(f"skipped palettes already used in this folder: {', '.join(sorted(used['palette']))}")
         pcands = fresh or pcands
-        k = seed % len(pcands)
-        pcands = pcands[k:] + pcands[:k]
     if want_voice and want_voice != "industry":
         vo = next((r for r in vos if r["id"] == want_voice), None)
         if not vo:
@@ -425,32 +427,31 @@ def pick_variety(prod, seed, used, want_palette=None, want_voice=None, font=None
         if font and font.get("excluded_ids") and want_voice in font["excluded_ids"]:
             notes.append(f"WARNING: --voice {want_voice} is excluded for segment {font['segment']['id']}: {font['excluded_ids'][want_voice]}")
     elif font and font.get("ranked"):
-        # v15: voices come from fontpick (segment gate + industry/audience/competitor/brand scoring);
-        # the seed rotates only among the top 4 so variety never leaves the target.
+        # voices come from fontpick (segment gate + scoring); only its top 4 may be paired
         by_id = {r["id"]: r for r in vos}
-        ranked = [by_id[r["id"]] for r in font["ranked"] if r["id"] in by_id][:4]
-        fresh = [r for r in ranked if r["id"] not in used["voice"]]
-        if fresh and len(fresh) < len(ranked):
-            notes.append(f"skipped voices already used in this folder: {', '.join(sorted(used['voice']))}")
-        vcands = fresh or ranked
-        k = (seed // 7) % len(vcands)
-        vcands = vcands[k:] + vcands[:k]
+        vcands = [by_id[r["id"]] for r in font["ranked"] if r["id"] in by_id][:4]
     else:
         vcands = _fit(vos, cat)
-        fresh = [r for r in vcands if r["id"] not in used["voice"]]
-        if fresh and len(fresh) < len(vcands):
-            notes.append(f"skipped voices already used in this folder: {', '.join(sorted(used['voice']))}")
-        vcands = fresh or vcands
-        k = (seed // 7) % len(vcands)
-        vcands = vcands[k:] + vcands[:k]
-    pal = pcands[0]
-    # never auto-combine a warm ground with a serif voice (the v13 default look)
-    vo = next((v for v in vcands if not (pal["ground"] in WARM_GROUNDS and v["voice"] == "serif")), vcands[0])
-    alts = []
-    for i in range(1, 3):
-        if len(pcands) > i and len(vcands) > i:
-            alts.append((pcands[i]["id"], vcands[i]["id"]))
-    return pal, vo, alts, notes
+    fresh_v = [r for r in vcands if r["id"] not in used["voice"]]
+    if fresh_v and len(fresh_v) < len(vcands):
+        notes.append(f"skipped voices already used in this folder: {', '.join(sorted(used['voice']))}")
+    vcands = fresh_v or vcands
+    ranked = coherence.rank_pairs(prod, style, pcands, vcands)
+    best = ranked[0][0]
+    top = [r for r in ranked if r[0] >= max(best - 3, 0)] or ranked[:1]
+    # one entry per palette so the seed really changes the look
+    seen, pool = set(), []
+    for r in top:
+        if r[1]["id"] not in seen:
+            seen.add(r[1]["id"]); pool.append(r)
+    pool = pool[:6]
+    k = seed % len(pool)
+    pool = pool[k:] + pool[:k]
+    sc, pal, vo, why = pool[0]
+    if sc < 0:
+        notes.append(f"WARNING: koherensi {sc} (< 0): {'; '.join(why)}. Pilih --palette/--voice lain atau --direction lain.")
+    alts = [(r[1]["id"], r[2]["id"]) for r in pool[1:3]]
+    return pal, vo, alts, notes + [f"koherensi {sc} (terbaik {best}, {len(pool)} kandidat koheren): {'; '.join(why) or 'tanpa benturan'}"]
 
 
 def build(query, direction):
@@ -655,9 +656,11 @@ def master_md(ds, proj, seed):
 - Seed: {seed} (sha256 of project name)
 - Variety-palette: {ds['variety']['palette']['id'] if ds['variety']['palette_on'] else 'industry'}
 - Variety-voice: {ds['variety']['voice']['id'] if ds['variety']['voice_on'] else 'industry'}
+- Coherence: {next((n for n in ds['variety']['notes'] if n.startswith('koherensi')), '-')}
 - Font-segment: {(ds.get('font_decision') or {}).get('segment', {}).get('id', '-')}
 - Serif-policy: {(ds.get('font_decision') or {}).get('segment', {}).get('serif', '-')}
 - Serif-reason: {((ds.get('font_decision') or {}).get('inputs') or {}).get('serif_reason') or '-'}
+- Jalur: {ds.get('jalur', 'penuh')}
 - Mode: {'revamp (brand: ' + ds['brand'].get('source', '') + ')' if ds.get('brand') else ('revamp (warna/font lama tidak terbaca)' if ds.get('revamp') else 'baru')}
 - 3 directions (from style_priority):
 {dirs}
@@ -791,6 +794,7 @@ def main():
     ap.add_argument("--force", action="store_true", help="overwrite existing persisted files - ONLY with explicit user approval")
     ap.add_argument("--palette", default=None, help="v14: palette archetype id from dk-style/data/palettes.csv, or 'industry' for the product palette (default: seed-picked archetype)")
     ap.add_argument("--voice", default=None, help="v14: type voice id from dk-typography/data/voices.csv, or 'industry' for the product font_mood (default: seed-picked voice)")
+    ap.add_argument("--jalur", choices=["penuh", "menengah"], default="penuh", help="penuh: riset 3 kompetitor ber-bukti; menengah: riset ringan, gerbang anti-monoton tetap (scan.py membaca baris Jalur di MASTER.md)")
     ap.add_argument("--revamp", action="store_true", help="v15: mark MASTER.md Mode: revamp even without --brand (old colours unknown)")
     ap.add_argument("--brand", default=None, help="v15 revamp: sitescan site.json or '#primary,#accent,#bg,#text'; palette follows the existing brand")
     ap.add_argument("--font-decision", default=None, help="v15: FONT-DECISION.json from fontpick.py --write; its winner becomes the typography")
@@ -862,7 +866,7 @@ def main():
                              serif_reason=a.serif_reason, project=proj or q)
     if font:
         font["excluded_ids"] = {e["id"]: e["why"] for e in font.get("excluded", [])}
-    pal, vo, alts, vnotes = pick_variety(p, vseed, used_variety(a.out), a.palette, a.voice, None if a.font_decision else font)
+    pal, vo, alts, vnotes = pick_variety(p, vseed, used_variety(a.out), a.palette, a.voice, None if a.font_decision else font, ds.get("style"))
     if a.font_decision and font and font.get("ranked"):
         w = font["ranked"][0]
         vo = {"id": w["id"], "name": w["name"], "voice": w.get("class"), "heading_font": w["heading"], "body_font": w["body"],
@@ -870,6 +874,7 @@ def main():
     ds["font_decision"] = font
     ds["recipes"], ds["motion"], ds["ux"], ds["objects"] = pick_recipes(p, vseed), pick_motion(p, vseed), pick_ux(p), pick_objects(p)
     ds["revamp"] = a.revamp
+    ds["jalur"] = a.jalur
     ds["industry_color"], ds["industry_typography"] = ds["color"], ds["typography"]
     ds["variety"] = {"palette": pal, "voice": vo, "alts": alts, "notes": vnotes,
                      "palette_on": a.palette != "industry", "voice_on": a.voice != "industry"}

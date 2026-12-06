@@ -39,7 +39,7 @@ Semuanya berjalan di PC-mu. Tidak ada akun, tidak ada cloud milik VibeDesign.
 | **Workspace per project** | Tiap project punya folder, riwayat chat, dan sesi brain sendiri. Tree file bisa dilipat, **Upload Folder** mengunggah folder dari komputermu ke project (di HP: tombol **Simpan ke HP** mengunduh `.zip`). |
 | **Chat yang rapi** | Markdown (paragraf, daftar, **tebal**, `kode`), plus bagian **Proses** yang bisa dilipat seperti Claude: terbuka saat bekerja, ringkas saat selesai. |
 | **Mode Grill** | Wawancara **per ronde** memakai sistem pohon keputusan (skill grilling Matt Pocock): tiap ronde menanyakan seluruh frontier keputusan, tiap pertanyaan punya rekomendasi (**"Pilihan gue"**), fakta dicari brain sendiri (web, `sitescan`), dan baru membangun setelah kamu mengonfirmasi pemahaman bersama. Tidak dibatasi 4 pertanyaan. |
-| **Perintah `/`** | `/model`, `/effort`, `/new`, `/usage`, `/help` dengan palet yang bisa dinavigasi keyboard. `/usage` menampilkan kuota paket Claude (5 jam, mingguan) dan token per model. |
+| **Perintah `/`** | `/model`, `/effort`, `/jalur`, `/new`, `/usage`, `/help` dengan palet yang bisa dinavigasi keyboard. `/usage` menampilkan kuota paket Claude (5 jam, mingguan) dan token per model. |
 | **Brain Claude Code CLI** | Login akun Claude, tanpa API key. Default: Sonnet 5.5, effort medium. Settings dibagi tab Brain, Koneksi, dan Umum. |
 | **Skill VibeDesign selalu aktif** | 11 modul `dk-*` jadi satu kartu yang tidak bisa dimatikan. Skill tambahan bisa dipasang dari GitHub dengan validasi. |
 | **Audit nyata** | `scan.py` (Hard-Fail HF1-HF12, termasuk gerbang **gerak**, placeholder, Signature Visual, riset) + `shotcheck.py` (Playwright dengan Chrome yang sudah terpasang) mengukur halaman di 1280px dan 390px. |
@@ -113,6 +113,7 @@ python .claude/skills/dk-core/scripts/selftest.py   # data dan skill (set DK_CHR
 |---|---|
 | `/model` | Ganti model Claude |
 | `/effort` | `low`, `medium`, `high`, `xhigh`, `max` |
+| `/jalur` | `penuh` (riset 3 kompetitor ber-bukti, default) atau `menengah` (riset 1-2 kompetitor, 7 skill wajib; gerbang anti-monoton tetap) |
 | `/new` | Mulai sesi baru, lupakan konteks chat |
 | `/usage` | Kuota paket Claude + pemakaian token per model (hari ini, 7 hari, 30 hari) |
 | `/help` | Daftar perintah |
@@ -129,6 +130,10 @@ Aturan yang hanya tertulis di dokumen gampang dilewati, jadi tiap langkah punya 
 | Signature Visual | Elemen `data-signature` di layar pertama | `scan.py` HF11 |
 | Motion | >= 3 transition, animasi masuk, blok `prefers-reduced-motion` | `scan.py` HF9 |
 | Komposisi, UX, aset | Dipilih script dari `recipes.csv`, `ux-guidelines.csv`, `objects.csv`, `motion-sets.csv` | `search.py --design-system` |
+
+Jalur menengah menurunkan ambang riset saja (HF12 >= 1 kompetitor, HF13 >= 1 keputusan, HF14 >= 1 gambar, 7 skill wajib); HF9-HF11 tetap penuh.
+
+Variasi tidak boleh mengorbankan kecocokan: `dk-core/scripts/coherence.py` memberi skor tiap pasangan palet x suara tipe terhadap gaya terpilih (kecocokan industri, warna utama `color_mood`, nada palet vs keseriusan produk, suhu gaya vs palet, suara yang memang untuk gaya itu). Seed hanya berputar di antara pasangan yang koheren. `dk-audit/scripts/diversity.py` mengukur kemiripan antarhalaman (warna, font, bentuk section, radius, screenshot) atau antarbrief (`--demo`), supaya monoton lintas proyek bisa diukur.
 
 Setelah brain selesai, server menjalankan `scan.py` dan memeriksa skill trace. Bila ada yang gagal, brain disuruh memperbaiki (maksimal 2 putaran); sisa masalah dilaporkan apa adanya.
 

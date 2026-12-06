@@ -2,7 +2,7 @@ import React, { useEffect, useMemo, useRef, useState } from "react";
 import { Md, Steps, Step } from "./Chat";
 import Home from "./Home";
 import AskQuestion, { AskQuestionSpec, AskAnswer, extractAsk, summarize } from "./AskQuestion";
-import SettingsPanel, { BrainView, CLAUDE_MODELS } from "./SettingsPanel";
+import SettingsPanel, { BrainView, CLAUDE_MODELS, JALUR_HINT } from "./SettingsPanel";
 import { FolderOpen, Search, Settings, Send, Monitor, Smartphone, ExternalLink, Download, Check, X, FileText, Folder, ChevronDown, Eye, Globe, Zap, BookOpen, Terminal, CircleDot, Lock, Copy, Sparkles, Code2, Palette, Type, LayoutTemplate, ShieldCheck, Layers, Sun, Moon, Plus, Mic, Square, Play, Trash2, RotateCcw, History, Volume2 } from "lucide-react";
 type Skill = { id:string; name:string; version:string; source:string; on:boolean; core:boolean; description:string; removable:boolean; stats:{file:string; rows:number}[] };
 type Msg = { id:string; role:"user"|"ai"; text:string; tools?:string[]; steps?:Step[]; ask?:{questions:AskQuestionSpec[]; answered?:string; done?:boolean}; time:string; revisionNote?: string; refs?: string[] };
@@ -16,6 +16,7 @@ const EFFORT_HINT: Record<string,string> = { low:"Cepat dan hemat", medium:"Seim
 const SLASH_COMMANDS = [
   { name:"model", desc:"Ganti model Claude" },
   { name:"effort", desc:"Ganti tingkat effort/berpikir" },
+  { name:"jalur", desc:"Jalur build: penuh atau menengah (riset ringan)" },
   { name:"new", desc:"Mulai sesi baru (lupakan konteks chat)" },
   { name:"usage", desc:"Pemakaian token & biaya (hari ini, 7 hari, 30 hari)" },
   { name:"help", desc:"Daftar perintah" },
@@ -72,8 +73,8 @@ function Workspace({projectId, onHome}:{projectId:string; onHome:()=>void}){
   const [slashIdx, setSlashIdx] = useState(0);
   const resetNext = useRef(false);
   async function loadBrain(){ try{ setBrain(await api("brain.get",{})); }catch{} }
-  async function applyBrain(patch:{model?:string; effort?:string}, okMsg?:string){
-    try{ const v:BrainView = await api("brain.set",patch); setBrain(v); showToast(okMsg || `Brain: ${modelLabel(v.model)} • effort ${v.effort}`); return true; }
+  async function applyBrain(patch:{model?:string; effort?:string; jalur?:string}, okMsg?:string){
+    try{ const v:BrainView = await api("brain.set",patch); setBrain(v); showToast(okMsg || `Brain: ${modelLabel(v.model)} • effort ${v.effort} • jalur ${v.jalur||"penuh"}`); return true; }
     catch(e:any){ showToast(e.message); return false; }
   }
   function modelLabel(id:string){ return CLAUDE_MODELS.find(m=>m.id===id)?.label || id || "—"; }
@@ -94,17 +95,21 @@ function Workspace({projectId, onHome}:{projectId:string; onHome:()=>void}){
     if(hasArg && cmd==="effort"){
       return (brain?.efforts||["low","medium","high","xhigh","max"]).filter(e=>!arg||e.startsWith(arg)).map(e=>({ key:e, title:e, desc:EFFORT_HINT[e]||"", active: brain?.effort===e, run:()=>{ done(); applyBrain({effort:e}); } }));
     }
+    if(hasArg && cmd==="jalur"){
+      return (brain?.jalurs||["penuh","menengah"]).filter(j=>!arg||j.startsWith(arg)).map(j=>({ key:j, title:j, desc:JALUR_HINT[j]||"", active: (brain?.jalur||"penuh")===j, run:()=>{ done(); applyBrain({jalur:j}); } }));
+    }
     if(hasArg) return [];
     return SLASH_COMMANDS.filter(c=>c.name.startsWith(cmd)).map(c=>({ key:c.name, title:`/${c.name}`, desc:c.desc, run:()=>{
       if(c.name==="model"){ setInput("/model "); setSlashIdx(0); }
       else if(c.name==="effort"){ setInput("/effort "); setSlashIdx(0); }
+      else if(c.name==="jalur"){ setInput("/jalur "); setSlashIdx(0); }
       else { done(); runSlash(`/${c.name}`); }
     } }));
   }
   async function runSlash(text:string){
     const [cmd, ...rest] = text.slice(1).trim().split(/\s+/); const arg = rest.join(" ");
     if(cmd==="new"){ resetNext.current = true; showToast("Sesi baru. Prompt berikutnya mulai tanpa konteks lama."); return; }
-    if(cmd==="help"){ const now=nowTime(); setMessages(prev=>[...prev,{id:`h-${Date.now()}`, role:"ai", time:now, text:"Perintah: /model [nama], /effort [low|medium|high|xhigh|max], /new, /usage, /help. Ketik / untuk daftar pilihan."}]); return; }
+    if(cmd==="help"){ const now=nowTime(); setMessages(prev=>[...prev,{id:`h-${Date.now()}`, role:"ai", time:now, text:"Perintah: /model [nama], /effort [low|medium|high|xhigh|max], /jalur [penuh|menengah], /new, /usage, /help. Ketik / untuk daftar pilihan."}]); return; }
     if(cmd==="usage"){
       let text:string;
       try{
@@ -128,7 +133,8 @@ function Workspace({projectId, onHome}:{projectId:string; onHome:()=>void}){
     }
     if(cmd==="model" && arg){ await applyBrain({model:arg}); return; }
     if(cmd==="effort" && arg){ await applyBrain({effort:arg.toLowerCase()}); return; }
-    if(cmd==="model" || cmd==="effort"){ setInput(`/${cmd} `); return; }
+    if(cmd==="jalur" && arg){ await applyBrain({jalur:arg.toLowerCase()}); return; }
+    if(cmd==="model" || cmd==="effort" || cmd==="jalur"){ setInput(`/${cmd} `); return; }
     showToast(`Perintah /${cmd} tidak dikenal. Ketik /help.`);
   }
   async function checkClaude(){ try{ const r = await api("claude.status",{}); setClaude(r); return r; }catch{ setClaude({loggedIn:false, error:"Server tidak merespons"}); return null; } }
@@ -579,7 +585,7 @@ function Workspace({projectId, onHome}:{projectId:string; onHome:()=>void}){
                   if(e.key==="Enter"&&!e.shiftKey){e.preventDefault();sendText();}}} rows={2} placeholder={chatMode==="grill" ? "Mode Grill: gue tanya dulu sampai konteks tajem…" : "Ceritain desain yang lo mau… coba: tambah pricing, ganti warna hijau, hero lebih besar"} className="w-full bg-transparent resize-none px-3 py-2 text-[14px] placeholder:text-[var(--muted2)]" />
               </div>
             </div>
-            <p className="mono text-[10px] text-[var(--muted)] mt-2">{brain ? `Claude • ${modelLabel(brain.model)} • effort ${brain.effort}` : "…"} • ketik / untuk perintah</p>
+            <p className="mono text-[10px] text-[var(--muted)] mt-2">{brain ? `Claude • ${modelLabel(brain.model)} • effort ${brain.effort} • jalur ${brain.jalur||"penuh"}` : "…"} • ketik / untuk perintah</p>
           </div>
         </section>
 

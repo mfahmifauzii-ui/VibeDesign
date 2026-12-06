@@ -1,7 +1,8 @@
 import React, { useEffect, useState } from "react";
 
 type Api = (action: string, args: any) => Promise<any>;
-export type BrainView = { model: string; effort: string; claudeModel: string; efforts: string[] };
+export type BrainView = { model: string; effort: string; claudeModel: string; efforts: string[]; jalur?: string; jalurs?: string[] };
+export const JALUR_HINT: Record<string, string> = { penuh: "Riset 3 kompetitor ber-bukti, semua gerbang (default)", menengah: "Riset ringan 1-2 kompetitor, gerbang anti-monoton tetap" };
 export const CLAUDE_MODELS = [{ id: "claude-sonnet-5-5", label: "Sonnet 5.5" }, { id: "claude-opus-5-5", label: "Opus 5.5" }, { id: "claude-fable-5-2", label: "Fable 5.2" }, { id: "claude-haiku-5-5", label: "Haiku 5.5" }];
 
 // Pengaturan brain yang dipakai di Home dan di dalam workspace: model, effort, koneksi Claude. Brain hanya Claude Code CLI.
@@ -24,7 +25,7 @@ export default function SettingsPanel({ api, onBrain, parts = ["brain", "claude"
     return () => clearInterval(t);
   }, [connecting]);
 
-  async function apply(patch: { model?: string; effort?: string }) {
+  async function apply(patch: { model?: string; effort?: string; jalur?: string }) {
     try { put(await api("brain.set", patch)); setMsg(""); } catch (e: any) { setMsg(e.message); }
   }
   async function connect() {
@@ -48,7 +49,11 @@ export default function SettingsPanel({ api, onBrain, parts = ["brain", "claude"
         <label className="flex items-center gap-2 mt-3"><span className="text-[12.5px]">Effort</span>
           <select value={brain?.effort || "medium"} onChange={(e) => apply({ effort: e.target.value })} className="ml-auto glass-input px-2 mono text-[12px]" style={{ height: 44 }}>{(brain?.efforts || ["low", "medium", "high", "xhigh", "max"]).map((e) => <option key={e} value={e}>{e}</option>)}</select>
         </label>
-        <p className="text-[11.5px] text-[var(--muted)] leading-relaxed mt-2">Di chat bisa juga lewat <span className="mono">/model</span> dan <span className="mono">/effort</span>.</p>
+        <label className="flex items-center gap-2 mt-3"><span className="text-[12.5px]">Jalur</span>
+          <select value={brain?.jalur || "penuh"} onChange={(e) => apply({ jalur: e.target.value })} className="ml-auto glass-input px-2 mono text-[12px]" style={{ height: 44 }}>{(brain?.jalurs || ["penuh", "menengah"]).map((j) => <option key={j} value={j}>{j}</option>)}</select>
+        </label>
+        <p className="text-[11.5px] text-[var(--muted)] leading-relaxed mt-1">{JALUR_HINT[brain?.jalur || "penuh"]}</p>
+        <p className="text-[11.5px] text-[var(--muted)] leading-relaxed mt-2">Di chat bisa juga lewat <span className="mono">/model</span>, <span className="mono">/effort</span>, dan <span className="mono">/jalur</span>.</p>
       </section>}
 
       {show("claude") && <section className="glass p-3" aria-labelledby="sp-claude">

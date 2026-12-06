@@ -3,68 +3,69 @@ name: dk-audit
 description: Anti-slop audit, hard-fail check, rubric scoring, and visual taste critique. Use when user asks for audit, review, critique, cek, audit, nilai, kurang apa, kenapa jelek, kurang menarik, datar, anti-slop, hard-fail, or at the end of any build before handoff. Use when validating a design against accessibility, completeness, and visual quality. Do NOT trigger for starting a new design.
 ---
 
-# DK Audit - Hard-Fail + Rubric + Taste Critique (v14)
+# DK Audit - Hard-Fail + Rubrik + Kritik Taste
 
-Three gates, all must pass before handoff:
-1. **Hard-Fail** = 0 TRUE (correctness: things users hit).
-2. **Rubric** 12 criteria >= 8.5/10 (completeness + quality, with evidence).
-3. **Taste** >= 9/12 after at least one visual critique round (does it look designed, not just correct).
+Tiga gerbang, semuanya wajib lolos sebelum serah terima:
+1. **Hard-Fail** = 0 TRUE (kebenaran: hal yang akan ditabrak pengguna).
+2. **Rubrik** 12 kriteria >= 8,5/10 (kelengkapan + kualitas, dengan bukti).
+3. **Taste** >= 9/12 setelah minimal satu putaran kritik visual (terlihat dirancang, bukan sekadar benar).
 
-## Run the tools
+## Jalankan alatnya
 ```
-python3 SKILLS/dk-audit/scripts/scan.py build/ --out audit-scan.md          # static: HF1-3, HF5, HF6 (partial), slop S1-S4, TK advice, AI-slop warnings W1-W11 (v14), font fit HF8/W12/W13 (v15, reads MASTER.md)
+python3 SKILLS/dk-audit/scripts/scan.py build/ --out audit-scan.md          # statis: HF1-3, HF5, HF6 (sebagian), slop S1-S4, saran TK, peringatan AI-slop W1-W11, kecocokan font HF8/W12/W13 (membaca MASTER.md), gerbang proses HF9-HF14
 python3 SKILLS/dk-audit/scripts/shotcheck.py build/ --click --out shots/    # browser 1280+390: OVF CLIP REP CON TAP DEAD
-python3 SKILLS/dk-audit/scripts/shotcheck.py build/ --stress --out shots/   # v15: long text (LONG) + dir=rtl (RTL, RTL-ADVICE), *-long.png / *-rtl.png
-python3 SKILLS/dk-audit/scripts/tastecheck.py build/ --out taste/           # taste signals T1-T7 + screenshots (app: --app); T7 = repeated rhythm (v14)
+python3 SKILLS/dk-audit/scripts/shotcheck.py build/ --stress --out shots/   # teks panjang (LONG) + dir=rtl (RTL, RTL-ADVICE), *-long.png / *-rtl.png
+python3 SKILLS/dk-audit/scripts/tastecheck.py build/ --out taste/           # sinyal taste T1-T7 + screenshot (app: --app); T7 = ritme berulang
+python3 SKILLS/dk-audit/scripts/diversity.py projA/landing.html projB/landing.html projC/landing.html   # kemiripan antarhalaman (monoton lintas proyek)
 ```
-- Exit 2 from a browser script = Playwright/browser missing: those checks are UNVERIFIED, never PASS.
-- Scanners cannot see everything: HF7 is always manual; contrast on images/gradients is UNVERIFIED; closed panels are not clicked.
-- TK (raw hex/px outside tokens) is advice since v13, not a Hard-Fail. Fix repeated values; leave one-off art/composition values.
+- Exit 2 dari script browser = Playwright/browser tidak ada: cek itu UNVERIFIED, bukan PASS.
+- Scanner tidak melihat semuanya: HF7 selalu manual; kontras di atas gambar/gradien UNVERIFIED; panel tertutup tidak diklik.
+- TK (hex/px mentah di luar token) adalah saran, bukan Hard-Fail. Perbaiki nilai yang berulang; biarkan nilai art/komposisi sekali pakai.
 
 ## Hard-Fail
-| ID | Fail when | Verify |
+| ID | Gagal bila | Verifikasi |
 |----|-----------|--------|
-| HF1 | Main section under the hero is 3+ identical icon cards and nothing else | scan HF1 / shot REP |
-| HF2 | Two consecutive sections with the same grid + card + CTA pattern | scan HF2 / shot REP |
-| HF3 | A metric, testimonial, rating, balance or registration number looks real but has no source and no "contoh" label | scan HF3 + read copy |
-| HF5 | A button, filter, tab or cart control does nothing | scan HF5 + shot DEAD |
-| HF6 | Contrast < 4.5:1 (3:1 large), or touch target < 44x44 on touch screens | shot CON/TAP |
-| HF7 | Money input without thousand separator, or risky flow (pay, transfer, checkout) without confirmation + total | type 1000000; walk the flow |
-Report each as TRUE / FALSE / UNVERIFIED with file:line or what was clicked. Mockup sample data (numbers, reviews, BPOM/NIB/halal numbers) is fine when labelled "contoh" nearby or by one visible "data contoh" note.
+| HF1 | Section utama di bawah hero berisi 3+ kartu ikon identik dan tidak ada yang lain | scan HF1 / shot REP |
+| HF2 | Dua section berturut-turut dengan pola grid + kartu + CTA yang sama | scan HF2 / shot REP |
+| HF3 | Metrik, testimoni, rating, saldo, atau nomor registrasi terlihat nyata tapi tanpa sumber dan tanpa label "contoh" | scan HF3 + baca copy |
+| HF5 | Tombol, filter, tab, atau kontrol keranjang tidak melakukan apa-apa | scan HF5 + shot DEAD |
+| HF6 | Kontras < 4,5:1 (3:1 teks besar), atau target sentuh < 44x44 di layar sentuh | shot CON/TAP |
+| HF7 | Input uang tanpa pemisah ribuan, atau alur berisiko (bayar, transfer, checkout) tanpa konfirmasi + total | ketik 1000000; jalani alurnya |
+| HF8 | Font judul berkelas serif padahal MASTER.md `Serif-policy: forbidden` (segmen dari dk-typography/data/font-context.csv) | scan.py HF8; perbaiki dengan suara dari fontpick.py |
+| HF9 | Halaman tanpa gerak: < 3 `transition`, tanpa animasi masuk (`@keyframes` / `animation` / IntersectionObserver), atau tanpa blok `prefers-reduced-motion` | scan.py HF9; terapkan MASTER.md bagian 9 |
+| HF10 | MASTER.md masih berisi placeholder `(isi ...)` | scan.py HF10 |
+| HF11 | Tidak ada elemen dengan `data-signature` | scan.py HF11 |
+| HF12 | RESEARCH.md tidak ada, belum diisi, atau kompetitor bertingkat sumber valid kurang dari 3 (jalur menengah: 1) | scan.py HF12 |
+| HF13 | MASTER.md bagian 2 punya kurang dari 3 baris `Keputusan konten/layout/motion: ... <- bukti: ...` (jalur menengah: 1) | scan.py HF13 |
+| HF14 | Kurang dari 2 gambar nyata (`<img>`, `<video>`, background url; jalur menengah: 1), path gambar rusak, atau `<img>` tanpa alt; dibebaskan hanya oleh `Foto: tidak diperlukan - <alasan>` di MASTER.md bagian 8 | scan.py HF14; `assets.py check` |
 
-| HF8 | (v15) Heading font in a serif class while MASTER.md `Serif-policy: forbidden` (segment from dk-typography/data/font-context.csv) | scan.py HF8; fix with a voice from fontpick.py |
-| HF9 | (v16) Page has no motion: < 3 `transition`, no entrance animation (`@keyframes` / `animation` / IntersectionObserver), or no `prefers-reduced-motion` block | scan.py HF9; apply MASTER.md section 9 |
-| HF10 | (v16) MASTER.md still contains `(isi ...)` placeholders | scan.py HF10 |
-| HF11 | (v16) No element with `data-signature` | scan.py HF11 |
-| HF12 | (v16) RESEARCH.md missing, unfilled, or fewer than 3 competitors with a valid `Source level:` | scan.py HF12 |
+Laporkan tiap HF sebagai TRUE / FALSE / UNVERIFIED dengan file:line atau apa yang diklik. Data contoh mockup (angka, ulasan, nomor BPOM/NIB/halal) boleh bila diberi label "contoh" di dekatnya atau satu catatan "data contoh" yang terlihat.
 
-| HF13 | (v17) MASTER.md section 2 has fewer than 3 `Keputusan konten/layout/motion: ... <- bukti: ...` lines | scan.py HF13 |
-| HF14 | (v17) Fewer than 2 real images (`<img>`, `<video>`, background url), broken image path, or `<img>` without alt; waived only by `Foto: tidak diperlukan - <reason>` in MASTER.md section 8 | scan.py HF14; `assets.py check` |
+Jalur penuh: HF12 juga gagal bila kurang dari 2 kompetitor berstatus `observed` dengan folder `Evidence:` (evidence.json status ok + screenshot) atau RESEARCH.md punya < 3 keluhan pengguna bersumber. HF9-HF14 hanya berlaku untuk halaman yang dibangun lewat pipeline (MASTER.md di dalam `design-system/<slug>/`); baris `- Jalur: menengah` di MASTER.md menurunkan ambang HF12-HF14 seperti di tabel.
 
-HF12 (v17) also fails when fewer than 2 competitors are `observed` with an `Evidence:` folder (evidence.json status ok + screenshot) or RESEARCH.md has < 3 sourced user complaints.
+Peringatan kecocokan font: W12 serif di segmen `conditional` tanpa `Serif-reason`; W13 font judul berbeda dari Display MASTER.md tanpa `Font-change-reason`.
 
-HF9-HF14 apply only to pages built through the full pipeline (a MASTER.md inside `design-system/<slug>/`).
-
-Font fit warnings (v15): W12 serif in a `conditional` segment without `Serif-reason`; W13 heading font differs from MASTER.md Display without `Font-change-reason`.
-
-## Rubric (12 x 0 / 0.5 / 1; pass >= 10.5 = 8.5/10)
+## Rubrik (12 x 0 / 0,5 / 1; lulus >= 10,5 = 8,5/10)
 1 Kekhasan industri - 2 Jawaban pertanyaan 3 detik - 3 Kejujuran bukti - 4 Warna, permukaan, kedalaman - 5 Tipografi (skala dramatis, tabular-nums) - 6 Ritme + komposisi (resep, anti-monoton) - 7 Copy + mikroteks - 8 Aset visual (tidak ada bagian kosong, satu keluarga aset) - 9 Gerak bermakna + reduced motion - 10 Responsif, target sentuh, aksesibilitas - 11 Konsistensi token - 12 Fungsi nyata, state, kelengkapan layar.
-An HF that is TRUE caps its criterion at 0 (HF1/2->6, HF3->3, HF5/7->12, HF6->10). Slop S1->4, S2->8, S3->5, S4->7. Never give 1 without evidence.
+HF yang TRUE membatasi kriterianya di 0 (HF1/2->6, HF3->3, HF5/7->12, HF6->10). Slop S1->4, S2->8, S3->5, S4->7. Jangan beri 1 tanpa bukti.
 
-## AI-slop warnings (v14)
-`references/slop-patterns.md` lists 22 patterns that make AI pages look alike (cream+serif+terracotta, blobs, gradient text, eyebrow on every heading, 100+ stat strip, icon tiles, fake 3-dot windows, buzzwords, same-shaped sections...). scan.py flags 11 (W1-W11), tastecheck flags rhythm (T7), the rest are manual. Warnings do not fail the gate, but handoff target is <= 2 W codes and 0 T7; name any that remain and why.
+## Peringatan AI-slop
+`references/slop-patterns.md` memuat 22 pola yang membuat halaman AI terlihat sama (krem+serif+terakota, blob, teks bergradasi, eyebrow di setiap judul, pita stat 100+, kotak ikon, jendela 3-titik palsu, kata klise, section berbentuk sama...). scan.py menandai 11 (W1-W11), tastecheck menandai ritme (T7), sisanya manual. Peringatan tidak menggagalkan gerbang, tetapi target serah terima <= 2 kode W dan 0 T7; sebutkan yang tersisa dan alasannya.
 
-## Visual critique round (wajib, >= 1)
-Read `references/critique.md`. Short version: run tastecheck.py, **open the screenshots as images and look at them**, score K1 Hierarki, K2 Kontras ukuran, K3 Kepadatan + ritme, K4 Kekhasan (signature), K5 Aset + kedalaman, K6 Rasa akhir (0/1/2 each), write the 3 highest-impact fixes, apply, re-shoot, re-score. Report before/after scores.
+## Kemiripan lintas proyek
+`scripts/diversity.py` membandingkan beberapa halaman jadi (atau keluaran `search.py --design-system` untuk beberapa brief dengan `--briefs`): palet, font, bentuk/urutan section, radius, dan (bila Playwright ada) screenshot. Pasangan dengan kemiripan >= 0,75 ditandai MIRIP; exit 1 bila ada. Pakai sebelum serah terima beberapa proyek atau setelah mengubah data variasi.
 
-## Report format
-Hard-Fail: HF1 FALSE, HF3 FALSE, HF5 FALSE (shot --click 0 DEAD), HF7 FALSE (typed 1000000 -> 1.000.000; confirm dialog shows total) ...
-Rubric: 1=1, 2=1, 3=1, ... sum 11/12 = 9.2/10
-Taste: round 1 = 7/12 (K2=0: h1 40px; K5=1) -> fixes: ... -> round 2 = 10/12
-Verdict: PASS / FAIL (reasons) + fix list.
+## Putaran kritik visual (wajib, >= 1)
+Baca `references/critique.md`. Versi singkat: jalankan tastecheck.py, **buka screenshot sebagai gambar dan lihat**, nilai K1 Hierarki, K2 Kontras ukuran, K3 Kepadatan + ritme, K4 Kekhasan (signature), K5 Aset + kedalaman, K6 Rasa akhir (masing-masing 0/1/2), tulis 3 perbaikan berdampak terbesar, terapkan, foto ulang, nilai ulang. Laporkan skor sebelum/sesudah.
 
-## Checklist before handoff
-[ ] scan.py exit 0, shotcheck.py exit 0 (or every finding explained)  [ ] HF7 walked by hand  [ ] v15: no HF8; `--stress` clean when the page is translated or RTL
-[ ] taste >= 9/12 with screenshot evidence; signature visible in first screen at 1280 and 390
-[ ] states loading/empty/error/success reachable  [ ] sample data labelled
-Never claim a check you did not run.
+## Format laporan
+Hard-Fail: HF1 FALSE, HF3 FALSE, HF5 FALSE (shot --click 0 DEAD), HF7 FALSE (ketik 1000000 -> 1.000.000; dialog konfirmasi menampilkan total) ...
+Rubrik: 1=1, 2=1, 3=1, ... jumlah 11/12 = 9,2/10
+Taste: putaran 1 = 7/12 (K2=0: h1 40px; K5=1) -> perbaikan: ... -> putaran 2 = 10/12
+Putusan: PASS / FAIL (alasan) + daftar perbaikan.
+
+## Checklist sebelum serah terima
+[ ] scan.py exit 0, shotcheck.py exit 0 (atau setiap temuan dijelaskan)  [ ] HF7 dijalani manual  [ ] tidak ada HF8; `--stress` bersih bila halaman diterjemahkan atau RTL
+[ ] taste >= 9/12 dengan bukti screenshot; signature terlihat di layar pertama pada 1280 dan 390
+[ ] state loading/empty/error/success bisa dicapai  [ ] data contoh diberi label
+Jangan mengklaim cek yang tidak dijalankan.

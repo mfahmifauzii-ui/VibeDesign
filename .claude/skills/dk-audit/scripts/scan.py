@@ -722,8 +722,13 @@ class Scan:
         if "data-signature" not in allt:
             self.add("HF11", first, 1, "tidak ada elemen data-signature (Signature Visual wajib, tampil di layar pertama)")
         rs = m.parent / "RESEARCH.md"
-        if re.search(r"^- Research status:\s*skipped-by-user", m.read_text(encoding="utf-8", errors="ignore"), re.M):
+        mt = m.read_text(encoding="utf-8", errors="ignore")
+        if re.search(r"^- Research status:\s*skipped-by-user", mt, re.M):
             return
+        # Jalur menengah: riset ringan (>= 1 kompetitor bertingkat sumber, tanpa bukti observe.py dan suara pengguna),
+        # >= 1 keputusan ber-bukti, >= 1 gambar nyata. Gerbang anti-monoton HF9-HF11 tetap sama.
+        self.menengah = bool(re.search(r"^- Jalur:\s*menengah", mt, re.M))
+        need = 1 if self.menengah else 3
         if not rs.is_file():
             self.add("HF12", m, 1, "RESEARCH.md tidak ada (riset kompetitor dk-competitor wajib, >= 3 kompetitor)")
         else:
@@ -732,9 +737,10 @@ class Scan:
                 if "(isi" in line:
                     self.add("HF12", rs, i, f"RESEARCH.md belum diisi: {line.strip()[:90]}")
             lv = re.findall(r"Source level:\s*(observed|user-provided|memory-unverified)", rt)
-            if len(lv) < 3:
-                self.add("HF12", rs, 1, f"RESEARCH.md hanya punya {len(lv)} kompetitor bertingkat sumber valid (min 3)")
-            self.research_evidence(rs, rt)
+            if len(lv) < need:
+                self.add("HF12", rs, 1, f"RESEARCH.md hanya punya {len(lv)} kompetitor bertingkat sumber valid (min {need})")
+            if not self.menengah:
+                self.research_evidence(rs, rt)
         self.research_decisions(m)
         self.visual_gate(m, texts, first)
 
@@ -779,8 +785,9 @@ class Scan:
     def research_decisions(self, m):
         mt = m.read_text(encoding="utf-8", errors="ignore")
         dec = [l for l in mt.splitlines() if re.match(r"\s*- Keputusan (konten|layout|motion):", l) and "(isi" not in l and re.search(r"<-\s*bukti:\s*\S{6,}", l)]
-        if len(dec) < 3:
-            self.add("HF13", m, 1, f"MASTER.md bagian 2 hanya punya {len(dec)} 'Keputusan ... <- bukti: ...' (min 3: konten, layout, motion; tiap baris menyebut kompetitor/URL sumbernya)")
+        need = 1 if getattr(self, "menengah", False) else 3
+        if len(dec) < need:
+            self.add("HF13", m, 1, f"MASTER.md bagian 2 hanya punya {len(dec)} (min {need}) 'Keputusan ... <- bukti: ...' (konten, layout, motion; tiap baris menyebut kompetitor/URL sumbernya)")
 
     def visual_gate(self, m, texts, first):
         mt = m.read_text(encoding="utf-8", errors="ignore")
@@ -803,8 +810,9 @@ class Scan:
                 self.add("HF14", f, 1, f"gambar '{src[:60]}' tidak ada di disk")
             if alt is None:
                 self.add("HF14", f, 1, f"<img src='{src[:50]}'> tanpa atribut alt (kosongkan alt=\"\" bila dekoratif)")
-        if count < 2:
-            self.add("HF14", first, 1, f"hanya {count} gambar nyata (<img>/<video>/background url). Min 2: foto, screenshot produk (assets.py shot), atau tulis 'Foto: tidak diperlukan - alasan >= 10 huruf' di MASTER.md bagian 8")
+        need = 1 if getattr(self, "menengah", False) else 2
+        if count < need:
+            self.add("HF14", first, 1, f"hanya {count} gambar nyata (min {need}) (<img>/<video>/background url): foto, screenshot produk (assets.py shot), atau tulis 'Foto: tidak diperlukan - alasan >= 10 huruf' di MASTER.md bagian 8")
 
     # ---------- v14: AI-slop warnings W1-W11 (advice, like TK: do not fail the gate)
     # Each is a pattern seen in AI-generated pages. One hit is not a crime; several together = template look.
