@@ -315,6 +315,8 @@ const actions = {
     fs.rmSync(d, { recursive: true, force: true }); return { ok: true };
   },
   "brain.get": () => brainView(),
+  "usage.get": () => readUsage(),
+  "usage.quota": () => readQuota(),
   "brain.set": ({ provider, model, effort }) => {
     const b = loadBrain();
     if (provider !== undefined) { if (!["claude", "gemini"].includes(provider)) throw new Error("Provider tidak dikenal"); b.provider = provider; }
@@ -387,10 +389,27 @@ const actions = {
     if (!st.isFile() || st.size > MAX_READ) throw new Error("Bukan file teks yang bisa dibaca (maks 1 MB)");
     return { path: p, content: fs.readFileSync(abs, "utf8") };
   },
-  "files.write": ({ project, path: p, content }) => {
+  // Pratinjau tampil di iframe srcDoc, jadi path relatif (revamp/logo.png) tidak bisa dimuat. Gambar lokal diubah jadi data URI di sini.
+  "files.preview": ({ project }) => {
+    const dir = projDir(project), abs = safe(dir, "landing.html");
+    const MIME = { png: "image/png", jpg: "image/jpeg", jpeg: "image/jpeg", gif: "image/gif", webp: "image/webp", svg: "image/svg+xml", ico: "image/x-icon" };
+    const inline = (rel) => {
+      try {
+        const f = safe(dir, decodeURIComponent(rel.split(/[?#]/)[0])), st = fs.statSync(f);
+        if (!st.isFile() || st.size > 1024 * 1024) return null;
+        return `data:${MIME[path.extname(f).slice(1).toLowerCase()]};base64,${fs.readFileSync(f).toString("base64")}`;
+      } catch { return null; }
+    };
+    const ext = "(?:png|jpe?g|gif|webp|svg|ico)";
+    const html = fs.readFileSync(abs, "utf8")
+      .replace(new RegExp(`(\\bsrc=["'])(?!https?:|data:|//)([^"']+\\.${ext}(?:[?#][^"']*)?)(["'])`, "gi"), (m, a, rel, q) => a + (inline(rel) || rel) + q)
+      .replace(new RegExp(`(url\\(["']?)(?!https?:|data:|//)([^"')]+\\.${ext}(?:[?#][^"')]*)?)(["']?\\))`, "gi"), (m, a, rel, q) => a + (inline(rel) || rel) + q);
+    return { path: "landing.html", content: html };
+  },
+  "files.write": ({ project, path: p, content, encoding }) => {
     if (typeof content !== "string" || content.length > MAX_WRITE) throw new Error("Konten tidak valid atau terlalu besar");
     const dir = projDir(project), abs = safe(dir, p); if (abs === dir) throw new Error("Path tidak valid");
-    fs.mkdirSync(path.dirname(abs), { recursive: true }); fs.writeFileSync(abs, content); return { ok: true };
+    fs.mkdirSync(path.dirname(abs), { recursive: true }); fs.writeFileSync(abs, encoding === "base64" ? Buffer.from(content, "base64") : content); return { ok: true };
   },
   "workspace.zip": ({ project }) => {
     const d = projDir(project), { buf, count } = zipDir(d);
@@ -414,9 +433,41 @@ const PY = (rel) => `Bash(python ${rel}:*)`;
 // Aturan izin tulis untuk folder project. Model kadang memakai path absolut (Haiku di Windows), jadi bentuk absolutnya
 // (POSIX: D:\x -> //d/x) ikut diizinkan, tetap hanya untuk folder project ini.
 function posixAbs(p) { const a = path.resolve(p).split(path.sep).join("/"); const m = a.match(/^([A-Za-z]):(.*)$/); return "//" + (m ? m[1].toLowerCase() + m[2] : a.replace(/^\//, "")); }
+// Kuota paket Claude: endpoint internal Anthropic (tak terdokumentasi, bisa berubah). Token login dibaca di server saja,
+// tidak pernah dikirim ke browser atau ditulis ke log; yang keluar hanya persentase dan jam reset. Gagal -> { error }.
+let quotaCache = { at: 0, data: null };
+async function readQuota() {
+  if (Date.now() - quotaCache.at < 30000 && quotaCache.data) return quotaCache.data;
+  let data;
+  try {
+    const tok = JSON.parse(fs.readFileSync(path.join(os.homedir(), ".claude", ".credentials.json"), "utf8")).claudeAiOauth?.accessToken;
+    if (!tok) throw new Error("Belum login Claude");
+    const r = await fetch("https://api.anthropic.com/api/oauth/usage", { headers: { authorization: `Bearer ${tok}`, "anthropic-beta": "oauth-2025-04-20" }, signal: AbortSignal.timeout(8000) });
+    if (!r.ok) throw new Error(`Anthropic menjawab ${r.status}`);
+    const j = await r.json();
+    const pick = (x) => (x && typeof x.utilization === "number" ? { used: x.utilization, resets: x.resets_at || null } : null);
+    data = { fiveHour: pick(j.five_hour), sevenDay: pick(j.seven_day), sevenDayOpus: pick(j.seven_day_opus), sevenDaySonnet: pick(j.seven_day_sonnet) };
+  } catch (e) { data = { error: e.code === "ENOENT" ? "File login Claude tidak ditemukan" : e.message }; }
+  quotaCache = { at: Date.now(), data };
+  return data;
+}
+
+// Catatan pemakaian per hari dan per model, lokal di workspace/.harness/usage.json (hanya angka, tanpa isi chat).
+const USAGE_FILE = () => path.join(hdir(WORKSPACE), "usage.json");
+const readUsage = () => { try { return JSON.parse(fs.readFileSync(USAGE_FILE(), "utf8")); } catch { return {}; } };
+function recordUsage(provider, model, u) {
+  try {
+    const all = readUsage(), day = new Date().toISOString().slice(0, 10), k = `${provider}:${model}`;
+    const e = ((all[day] ||= {})[k] ||= { runs: 0, input: 0, output: 0, cost: 0 });
+    e.runs += 1; e.input += u.input || 0; e.output += u.output || 0; e.cost += u.cost || 0;
+    const keep = Object.fromEntries(Object.entries(all).sort(([a], [b]) => (a < b ? -1 : 1)).slice(-60));
+    fs.mkdirSync(hdir(WORKSPACE), { recursive: true }); fs.writeFileSync(USAGE_FILE(), JSON.stringify(keep));
+  } catch {}
+}
+
 const allowedFor = (P, dir) => [
   "Read", "Glob", "Grep", "Skill", `Write(${P}/**)`, `Edit(${P}/**)`, `Write(${posixAbs(dir)}/**)`, `Edit(${posixAbs(dir)}/**)`,
-  PY(".claude/skills/dk-core/scripts/search.py"), PY(".claude/skills/dk-typography/scripts/fontpick.py"), PY(".claude/skills/dk-audit/scripts/scan.py"), PY(".claude/skills/dk-audit/scripts/shotcheck.py"), PY(".claude/skills/dk-audit/scripts/tastecheck.py"),
+  PY(".claude/skills/dk-core/scripts/search.py"), PY(".claude/skills/dk-typography/scripts/fontpick.py"), PY(".claude/skills/dk-audit/scripts/scan.py"), PY(".claude/skills/dk-audit/scripts/shotcheck.py"), PY(".claude/skills/dk-audit/scripts/tastecheck.py"), PY(".claude/skills/dk-revamp/scripts/sitescan.py"),
 ];
 
 function systemPrompt(skills, provider = "claude", P = "workspace", grill = false) {
@@ -473,7 +524,9 @@ export function chatHandler(req, res) {
       const done = (text, isError) => { busy = false; line({ t: "done", text, isError }); res.end(); };
       if (!key || !brain.geminiModel) return done("Gemini belum siap: isi API key dan pilih model di Settings atau pakai /model.", true);
       const enabled = listSkills().filter((s) => s.on).map((s) => s.id);
-      return runGemini({ prompt, reset, key, model: brain.geminiModel, effort: brain.effort, system: systemPrompt(enabled, "gemini", P, mode === "grill"), root: process.cwd(), workspace: dir, skillsDir: SKILLS_DIR, enabledSkills: enabled, historyFile: path.join(hdir(dir), "gemini-history.json"), emit: line, signal: ac.signal })
+      const gu = { input: 0, output: 0 };
+      res.on("close", () => recordUsage("gemini", brain.geminiModel, gu));
+      return runGemini({ prompt, reset, key, model: brain.geminiModel, effort: brain.effort, system: systemPrompt(enabled, "gemini", P, mode === "grill"), root: process.cwd(), workspace: dir, skillsDir: SKILLS_DIR, enabledSkills: enabled, historyFile: path.join(hdir(dir), "gemini-history.json"), emit: line, signal: ac.signal, onUsage: (m) => { gu.input += m?.promptTokenCount || 0; gu.output += (m?.candidatesTokenCount || 0) + (m?.thoughtsTokenCount || 0); } })
         .then((text) => done(text, false), (e) => done(`Gemini gagal: ${String(e.message).split(key).join("***")}`, true));
     }
 
@@ -504,6 +557,8 @@ export function chatHandler(req, res) {
         }
       } else if (ev.type === "result") {
         finished = true;
+        const u = ev.usage || {};
+        recordUsage("claude", brain.claudeModel, { input: (u.input_tokens || 0) + (u.cache_creation_input_tokens || 0) + (u.cache_read_input_tokens || 0), output: u.output_tokens || 0, cost: ev.total_cost_usd || 0 });
         const text = /not logged in|\/login/i.test(ev.result || "") ? "Claude CLI belum login. Jalankan `claude auth login` di terminal, lalu kirim ulang prompt." : (ev.result || "");
         line({ t: "done", text, isError: !!ev.is_error });
       }

@@ -6,7 +6,9 @@ export type BrainView = { provider: "claude" | "gemini"; model: string; effort: 
 export const CLAUDE_MODELS = [{ id: "claude-sonnet-5-5", label: "Sonnet 5.5" }, { id: "claude-opus-5-5", label: "Opus 5.5" }, { id: "claude-fable-5-2", label: "Fable 5.2" }, { id: "claude-haiku-5-5", label: "Haiku 5.5" }];
 
 // Pengaturan brain yang dipakai di Home dan di dalam workspace: provider, model, effort, API key Gemini, koneksi Claude.
-export default function SettingsPanel({ api, onBrain }: { api: Api; onBrain?: (b: BrainView) => void }) {
+type Part = "brain" | "claude" | "gemini";
+export default function SettingsPanel({ api, onBrain, parts = ["brain", "claude", "gemini"] }: { api: Api; onBrain?: (b: BrainView) => void; parts?: Part[] }) {
+  const show = (p: Part) => parts.includes(p);
   const [brain, setBrain] = useState<BrainView | null>(null);
   const [gm, setGm] = useState<{ id: string; label: string }[]>([]);
   const [keyInput, setKeyInput] = useState("");
@@ -49,7 +51,7 @@ export default function SettingsPanel({ api, onBrain }: { api: Api; onBrain?: (b
 
   return (
     <div className="space-y-4">
-      <section className="glass p-3" aria-labelledby="sp-brain">
+      {show("brain") && <section className="glass p-3" aria-labelledby="sp-brain">
         <p id="sp-brain" className="font-bold text-[14px]">Brain</p>
         <div className="grid grid-cols-2 gap-2 mt-3">
           <button onClick={() => apply({ provider: "claude" })} aria-pressed={brain?.provider !== "gemini"} className={`btn btn-sm btn-flex ${brain?.provider !== "gemini" ? "btn-active" : "btn-ghost"}`}>Claude Code CLI</button>
@@ -66,17 +68,17 @@ export default function SettingsPanel({ api, onBrain }: { api: Api; onBrain?: (b
           <select value={brain?.effort || "medium"} onChange={(e) => apply({ effort: e.target.value })} className="ml-auto glass-input px-2 mono text-[12px]" style={{ height: 44 }}>{(brain?.efforts || ["low", "medium", "high", "xhigh", "max"]).map((e) => <option key={e} value={e}>{e}</option>)}</select>
         </label>
         <p className="text-[11.5px] text-[var(--muted)] leading-relaxed mt-2">Di chat bisa juga lewat <span className="mono">/model</span> dan <span className="mono">/effort</span>. Untuk Gemini, effort hanya berlaku di keluarga 2.5.</p>
-      </section>
+      </section>}
 
-      <section className="glass p-3" aria-labelledby="sp-claude">
+      {show("claude") && <section className="glass p-3" aria-labelledby="sp-claude">
         <p id="sp-claude" className="font-bold text-[14px]">Koneksi Claude</p>
         <p className="mono text-[11.5px] text-[var(--muted)] mt-1">{claude == null ? "memeriksa…" : claude.loggedIn ? `Terhubung${claude.email ? ` • ${claude.email}` : ""}` : "Belum terhubung"}</p>
         {!claude?.loggedIn && (connecting
           ? <p className="text-[12px] mt-2">Menunggu login di browser… {loginUrl && <a href={loginUrl} target="_blank" rel="noopener noreferrer" className="underline">Buka halaman login</a>}</p>
           : <button onClick={connect} className="btn btn-primary btn-sm w-full mt-2">Hubungkan dengan Claude</button>)}
-      </section>
+      </section>}
 
-      <section className="glass p-3" aria-labelledby="sp-gemini">
+      {show("gemini") && <section className="glass p-3" aria-labelledby="sp-gemini">
         <p id="sp-gemini" className="font-bold text-[14px]">Gemini API</p>
         <p className="mono text-[11.5px] text-[var(--muted)] mt-1">{brain?.gemini.hasKey ? `Key tersimpan •••• ${brain.gemini.last4}` : "Belum ada key"}</p>
         <input type="password" autoComplete="off" spellCheck={false} value={keyInput} onChange={(e) => setKeyInput(e.target.value)} onKeyDown={(e) => { if (e.key === "Enter" && keyInput.trim() && !busy) saveKey(); }} aria-label="API key Gemini" placeholder={brain?.gemini.hasKey ? "Tempel key baru untuk mengganti" : "Tempel API key Gemini"} className="w-full mt-2 glass-input px-3 mono text-[13px] placeholder:text-[var(--muted2)]" style={{ height: 44 }} />
@@ -85,7 +87,7 @@ export default function SettingsPanel({ api, onBrain }: { api: Api; onBrain?: (b
           {brain?.gemini.hasKey && <button onClick={removeKey} className="btn btn-ghost btn-sm btn-flex"><Trash2 size={14} /> Hapus key</button>}
         </div>
         <p className="mt-3 flex gap-1.5 text-[11.5px] leading-relaxed text-[var(--muted)]"><Lock size={13} className="shrink-0 mt-0.5" /> Key disimpan di file lokal proyek (workspace/.harness, tidak terenkripsi) dan tidak pernah dikirim balik ke browser. "Uji" hanya memanggil daftar model, tanpa generate.</p>
-      </section>
+      </section>}
 
       {msg && <p role="status" className="text-[12px] [overflow-wrap:anywhere]">{msg}</p>}
     </div>

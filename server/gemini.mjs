@@ -32,7 +32,7 @@ function thinkingConfig(model, effort) {
   return { thinkingBudget: Math.min(budget, /flash/.test(model) ? 24576 : 32768) };
 }
 
-export async function runGemini({ prompt, reset, key, model, effort, system, root, workspace, skillsDir, enabledSkills, historyFile, emit, signal }) {
+export async function runGemini({ onUsage, prompt, reset, key, model, effort, system, root, workspace, skillsDir, enabledSkills, historyFile, emit, signal }) {
   const inside = (base, abs) => { const r = path.relative(base, abs); return !r.startsWith("..") && !path.isAbsolute(r); };
   const resolve = (rel, write) => {
     const abs = path.resolve(root, String(rel || ""));
@@ -83,7 +83,7 @@ export async function runGemini({ prompt, reset, key, model, effort, system, roo
     for (let attempt = 0; ; attempt++) {
       const res = await fetch(`${BASE}/v1beta/models/${encodeURIComponent(model)}:generateContent`, { method: "POST", headers: { "content-type": "application/json", "x-goog-api-key": key }, body: JSON.stringify(body), signal: AbortSignal.any([signal, AbortSignal.timeout(Number(process.env.GEMINI_TIMEOUT_MS) || 120000)]) }); // satu permintaan yang menggantung tidak boleh menahan run selamanya
       const j = await res.json().catch(() => ({}));
-      if (res.ok) return j;
+      if (res.ok) { onUsage?.(j.usageMetadata); return j; }
       if (![429, 500, 503, 504].includes(res.status) || attempt >= 3) throw new Error(j.error?.message || `Gemini menolak (${res.status})`);
       const wait = (Number(process.env.GEMINI_RETRY_MS) || 3000) * 2 ** attempt;
       emit({ t: "think", text: `Google sibuk (${res.status}), coba lagi dalam ${Math.round(wait / 100) / 10} detik…` });

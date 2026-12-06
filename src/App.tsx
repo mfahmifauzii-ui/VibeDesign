@@ -8,6 +8,8 @@ type Skill = { id:string; name:string; version:string; source:string; on:boolean
 type Msg = { id:string; role:"user"|"ai"; text:string; tools?:string[]; steps?:Step[]; ask?:{questions:AskQuestionSpec[]; answered?:string}; time:string; revisionNote?: string; refs?: string[] };
 type LearningEntry = { id:string; time:string; source:"Uploaded Skill"|"Keputusan Diskusi"|"Desain Disetujui"; skill:string; summary:string; before:string; after:string; beforeVersion:string; afterVersion:string };
 type ChatMode = "auto"|"grill";
+// Fitur voice (mic, balasan audio, setelan) disembunyikan sementara. Ubah ke true untuk menyalakan lagi.
+const VOICE_ENABLED = false;
 type VoiceState = "idle"|"listening"|"transcribing"|"speaking";
 type SlashItem = { key:string; title:string; desc:string; active?:boolean; run:()=>void };
 const EFFORT_HINT: Record<string,string> = { low:"Cepat dan hemat", medium:"Seimbang (default)", high:"Lebih teliti", xhigh:"Sangat teliti", max:"Maksimal, paling lambat" };
@@ -15,6 +17,7 @@ const SLASH_COMMANDS = [
   { name:"model", desc:"Ganti model (Claude atau Gemini)" },
   { name:"effort", desc:"Ganti tingkat effort/berpikir" },
   { name:"new", desc:"Mulai sesi baru (lupakan konteks chat)" },
+  { name:"usage", desc:"Pemakaian token & biaya (hari ini, 7 hari, 30 hari)" },
   { name:"help", desc:"Daftar perintah" },
 ];
 type FileNode = { name:string; type:"dir"|"file"; size?:number; children?:FileNode[] };
@@ -50,6 +53,7 @@ function Workspace({projectId, onHome}:{projectId:string; onHome:()=>void}){
   const [installing, setInstalling] = useState(false);
   const [device, setDevice] = useState<"desktop"|"mobile">("desktop");
   const [settingsOpen, setSettingsOpen] = useState(false);
+  const [settingsTab, setSettingsTab] = useState<"brain"|"api"|"umum">("brain");
   const [codeOpen, setCodeOpen] = useState(false);
   const [copyMsg, setCopyMsg] = useState("");
   const [downloadMsg, setDownloadMsg] = useState("");
@@ -105,7 +109,28 @@ function Workspace({projectId, onHome}:{projectId:string; onHome:()=>void}){
   async function runSlash(text:string){
     const [cmd, ...rest] = text.slice(1).trim().split(/\s+/); const arg = rest.join(" ");
     if(cmd==="new"){ resetNext.current = true; showToast("Sesi baru. Prompt berikutnya mulai tanpa konteks lama."); return; }
-    if(cmd==="help"){ const now=nowTime(); setMessages(prev=>[...prev,{id:`h-${Date.now()}`, role:"ai", time:now, text:"Perintah: /model [nama], /effort [low|medium|high|xhigh|max], /new, /help. Ketik / untuk daftar pilihan."}]); return; }
+    if(cmd==="help"){ const now=nowTime(); setMessages(prev=>[...prev,{id:`h-${Date.now()}`, role:"ai", time:now, text:"Perintah: /model [nama], /effort [low|medium|high|xhigh|max], /new, /usage, /help. Ketik / untuk daftar pilihan."}]); return; }
+    if(cmd==="usage"){
+      let text:string;
+      try{
+        type U = {runs:number;input:number;output:number;cost:number};
+        const all:Record<string,Record<string,U>> = await api("usage.get",{});
+        const days = Object.keys(all).sort(); const today = new Date().toISOString().slice(0,10);
+        const sum = (n:number)=>{ const from = new Date(Date.now()-(n-1)*864e5).toISOString().slice(0,10); const t:Record<string,U> = {}; for(const d of days) if(d>=from) for(const [k,v] of Object.entries(all[d])){ const e = (t[k] ||= {runs:0,input:0,output:0,cost:0}); e.runs+=v.runs; e.input+=v.input; e.output+=v.output; e.cost+=v.cost; } return t; };
+        const fmt = (n:number)=> n>=1e6 ? `${(n/1e6).toFixed(2)}M` : n>=1e3 ? `${(n/1e3).toFixed(1)}k` : String(n);
+        const block = (label:string, t:Record<string,U>)=>{ const rows = Object.entries(t); if(!rows.length) return ""; return `${label}\n`+rows.map(([k,v])=>`- ${k.replace(":"," • ")}: ${v.runs} run, ${fmt(v.input)} masuk, ${fmt(v.output)} keluar${v.cost?`, ≈ $${v.cost.toFixed(2)}`:""}`).join("\n"); };
+        let quota = "";
+        try{
+          const q:any = await api("usage.quota",{});
+          const when = (iso:string|null)=> iso ? new Date(iso).toLocaleString("id-ID",{weekday:"short",hour:"2-digit",minute:"2-digit"}) : "-";
+          const row = (l:string, x:any)=> x ? `- ${l}: ${Math.round(x.used)}% terpakai, reset ${when(x.resets)}` : "";
+          quota = q.error ? `Kuota paket Claude: tidak tersedia (${q.error}).` : ["Kuota paket Claude", row("Sesi 5 jam",q.fiveHour), row("Mingguan",q.sevenDay), row("Mingguan Opus",q.sevenDayOpus), row("Mingguan Sonnet",q.sevenDaySonnet)].filter(Boolean).join("\n");
+        }catch{ quota = "Kuota paket Claude: tidak tersedia."; }
+        text = [quota, block("Hari ini ("+today+")",sum(1)), block("7 hari",sum(7)), block("30 hari",sum(30))].filter(Boolean).join("\n\n");
+        if(!days.length) text += "\n\nBelum ada pemakaian token tercatat. Pencatatan mulai dari run berikutnya.";
+      }catch(e:any){ text = `Gagal membaca usage: ${e.message}`; }
+      const now=nowTime(); setMessages(prev=>[...prev,{id:`u-${Date.now()}`, role:"ai", time:now, text}]); return;
+    }
     if(cmd==="model" && arg){ await applyBrain({model:arg}); return; }
     if(cmd==="effort" && arg){ await applyBrain({effort:arg.toLowerCase()}); return; }
     if(cmd==="model" || cmd==="effort"){ setInput(`/${cmd} `); return; }
@@ -131,6 +156,25 @@ function Workspace({projectId, onHome}:{projectId:string; onHome:()=>void}){
   const toggleNode = (key:string)=>setCollapsed(prev=>{ const n=new Set(prev); if(n.has(key)) n.delete(key); else n.add(key); return n; });
   const isPhone = typeof navigator!=="undefined" && /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
   const fmtSize = (b?:number)=> b==null ? "" : b<1024 ? `${b} B` : `${(b/1024).toFixed(1)} KB`;
+  const folderInput = useRef<HTMLInputElement>(null);
+  // Upload folder dari komputer ke project ini (disimpan di bawah nama foldernya, tidak menimpa file lain).
+  async function uploadFolder(files:FileList|null){
+    const all = Array.from(files||[]); if(!all.length) return;
+    const skip = /(^|\/)(node_modules|\.git|\.next|dist|build|\.DS_Store)(\/|$)/;
+    const list = all.filter(f=>!skip.test((f as any).webkitRelativePath||f.name));
+    const MAX_FILES = 300, MAX_BYTES = 3.5*1024*1024;
+    const ok = list.filter(f=>f.size<=MAX_BYTES).slice(0,MAX_FILES); let sent = 0, failed = 0;
+    const tooBig = list.filter(f=>f.size>MAX_BYTES).length, over = Math.max(0, list.filter(f=>f.size<=MAX_BYTES).length-MAX_FILES);
+    try{
+      for(const f of ok){
+        setOpenFolderMsg(`Mengunggah ${sent+failed+1}/${ok.length}…`);
+        const bytes = new Uint8Array(await f.arrayBuffer()); let bin = ""; for(let i=0;i<bytes.length;i+=0x8000) bin += String.fromCharCode(...bytes.subarray(i,i+0x8000));
+        try{ await api("files.write",{ path:(f as any).webkitRelativePath||f.name, content:btoa(bin), encoding:"base64" }); sent++; }catch{ failed++; }
+      }
+    } finally { if(folderInput.current) folderInput.current.value = ""; }
+    const notes = [failed&&`${failed} gagal`, tooBig&&`${tooBig} dilewati (>3,5 MB)`, over&&`${over} dilewati (batas ${MAX_FILES} file)`].filter(Boolean).join(", ");
+    setOpenFolderMsg(`${sent} file diunggah ke project${notes?` (${notes})`:""}.`); loadTree();
+  }
   async function openOrSaveFolder(){
     try{
       if(isPhone){
@@ -138,11 +182,11 @@ function Workspace({projectId, onHome}:{projectId:string; onHome:()=>void}){
         const bin = atob(r.base64); const bytes = new Uint8Array(bin.length); for(let i=0;i<bin.length;i++) bytes[i]=bin.charCodeAt(i);
         const url = URL.createObjectURL(new Blob([bytes],{type:"application/zip"})); const a = document.createElement("a"); a.href=url; a.download=r.name; a.click(); URL.revokeObjectURL(url);
         setOpenFolderMsg(`${r.count} file disimpan sebagai ${r.name} (cek folder Download di HP).`);
-      } else { await api("workspace.open",{}); setOpenFolderMsg("Folder proyek dibuka di file manager."); }
+      } else { folderInput.current?.click(); }
     }catch(e:any){ setOpenFolderMsg(e.message); }
   }
   async function loadTree(){ try{ const r = await api("files.list",{}); setFileTree(r.tree||[]); }catch{ setFileTree([]); } }
-  async function loadPreview(){ try{ const r = await api("files.read",{path:"landing.html"}); setPreviewHtml(r.content||""); }catch{ setPreviewHtml(""); } }
+  async function loadPreview(){ try{ const r = await api("files.preview",{}); setPreviewHtml(r.content||""); }catch{ setPreviewHtml(""); } }
   async function loadDesignInfo(){ try{ const r = await api("design.current",{}); setDesignInfo(r.design||null); }catch{ setDesignInfo(null); } }
   useEffect(()=>{ loadTree(); loadPreview(); loadDesignInfo(); },[]);
   const chatRef = useRef<HTMLDivElement>(null);
@@ -436,7 +480,8 @@ ${summary}`);
                   </div>); }); })(fileTree, 1, ""))}
             </div>
             <div className="mt-4 glass p-3"><p className="mono text-[11px] text-[var(--accent)]">MASTER.md</p><p className="text-[13px] leading-relaxed mt-1">{designInfo ? `${designInfo.project || "Design system"} • ${designInfo.style || "—"} • ${designInfo.heading}` : "Belum digenerate. Kirim prompt di chat untuk membuat MASTER.md."}</p></div>
-            <button onClick={openOrSaveFolder} className="btn btn-main btn-ghost w-full mt-4">{isPhone ? <><Download size={16}/> Simpan ke HP</> : <><FolderOpen size={16}/> Open Folder</>}</button>
+            <button onClick={openOrSaveFolder} className="btn btn-main btn-ghost w-full mt-4">{isPhone ? <><Download size={16}/> Simpan ke HP</> : <><FolderOpen size={16}/> Upload Folder</>}</button>
+            <input ref={folderInput} type="file" multiple {...({webkitdirectory:"", directory:""} as any)} hidden aria-hidden="true" tabIndex={-1} onChange={e=>uploadFolder(e.target.files)} />
             {openFolderMsg && <p className="mt-2 text-[12px] text-[var(--accent)]">{openFolderMsg}</p>}
           </div>)}
           {tab==="skills" && (<div className="p-3 overflow-y-auto flex-1 min-h-0">
@@ -487,7 +532,7 @@ ${summary}`);
                   {m.role==="ai" && <Steps steps={m.steps ?? (m.tools||[]).map(v=>({k:"tool" as const, v}))} running={m.id===streamingId} open={openSteps[m.id] ?? (m.id===streamingId)} onToggle={()=>setOpenSteps(prev=>({...prev,[m.id]: !(prev[m.id] ?? (m.id===streamingId))}))}/>}
                   {m.role==="ai" ? (m.text && <Md text={m.text}/>) : <p className="text-[13.5px] leading-[1.65] whitespace-pre-wrap [overflow-wrap:anywhere]">{m.text}</p>}
                   {m.ask && <AskQuestion questions={m.ask.questions} answeredText={m.ask.answered} onSubmit={(ans)=>submitAsk(m.id, m.ask!.questions, ans)}/>}
-                  {m.role==="ai" && voiceReply && (<button onClick={()=>playVoice(m.id)} className="btn btn-ghost btn-sm mt-2"><Volume2 size={13}/> {speakingId===m.id ? "Memutar…" : "Play audio"}</button>)}
+                  {VOICE_ENABLED && m.role==="ai" && voiceReply && (<button onClick={()=>playVoice(m.id)} className="btn btn-ghost btn-sm mt-2"><Volume2 size={13}/> {speakingId===m.id ? "Memutar…" : "Play audio"}</button>)}
                 </div>
               </div>
             ))}
@@ -517,7 +562,7 @@ ${summary}`);
                     </div>}
                   </div>
                   <div className="ml-auto flex items-center gap-2">
-                    <button onClick={startVoice} aria-label="Voice chat" title="Voice chat" className={`btn btn-ghost btn-icon-sm !rounded-full ${voiceState==="listening"?"!border-[var(--accent)]":""}`}><Mic size={16}/></button>
+                    {VOICE_ENABLED && <button onClick={startVoice} aria-label="Voice chat" title="Voice chat" className={`btn btn-ghost btn-icon-sm !rounded-full ${voiceState==="listening"?"!border-[var(--accent)]":""}`}><Mic size={16}/></button>}
                     <button onClick={()=>sendText()} aria-label="Kirim" className="btn btn-primary btn-icon-sm !rounded-full"><Send size={16}/></button>
                   </div>
                 </div>
@@ -567,14 +612,18 @@ ${summary}`);
 
       {codeOpen && (<div className="fixed inset-0 z-50 overflow-y-auto bg-black/60 pt-[max(1rem,var(--safe-area-inset-top))] pb-6 px-3"><div className="min-h-full flex items-center justify-center"><div className="w-full max-w-[720px] glass-strong p-5 shadow-2xl"><div className="flex items-start"><div><h2 className="text-[18px] font-bold">landing.html</h2><p className="text-[13px] text-[var(--muted)] mt-1">Kode yang digenerate dari chat terakhir.</p></div><button onClick={()=>setCodeOpen(false)} aria-label="Tutup code" className="btn btn-ghost btn-icon-sm ml-auto"><X size={16}/></button></div><textarea ref={codeRef} readOnly value={previewHtml} rows={16} className="w-full mt-4 glass-input p-3 mono text-[11px] leading-relaxed resize-y [overflow-wrap:anywhere]" /><div className="flex gap-2 mt-3"><button onClick={copyCode} className="btn btn-main btn-primary btn-flex"><Copy size={15}/> Copy Code</button><button onClick={downloadHtml} className="btn btn-main btn-ghost btn-flex"><Download size={15}/> Download HTML</button></div>{copyMsg && <p className="mt-2 text-[12px] text-[var(--accent)]">{copyMsg}</p>}</div></div></div>)}
 
-      {settingsOpen && (<div className="fixed inset-0 z-50 overflow-y-auto bg-black/60 pt-[max(1rem,var(--safe-area-inset-top))] pb-6 px-3"><div className="min-h-full flex items-center justify-center"><div className="w-full max-w-[480px] glass-strong p-5 shadow-2xl"><div className="flex items-start"><div><h2 className="text-[18px] font-bold">Settings • Brain</h2><p className="text-[13px] text-[var(--muted)] mt-1">Pilih brain, model, dan koneksi API.</p></div><button onClick={()=>setSettingsOpen(false)} aria-label="Tutup settings" className="btn btn-ghost btn-icon-sm ml-auto"><X size={16}/></button></div>
-        <div className="mt-5"><SettingsPanel api={api} onBrain={setBrain}/></div>
-        <div className="mt-4 flex items-center gap-2"><span className="text-[12px] font-semibold">Tampilan</span><button onClick={toggleTheme} className="btn btn-ghost btn-sm ml-auto">{theme==="dark" ? <Moon size={15}/> : <Sun size={15}/>} {theme==="dark" ? "Dark" : "Light"}</button></div>
-        <div className="mt-5 glass p-3">
+      {settingsOpen && (<div className="fixed inset-0 z-50 overflow-y-auto bg-black/60 pt-[max(1rem,var(--safe-area-inset-top))] pb-6 px-3"><div className="min-h-full flex items-center justify-center"><div className="w-full max-w-[480px] glass-strong p-5 shadow-2xl flex flex-col max-h-[min(680px,88vh)]"><div className="flex items-start"><div><h2 className="text-[18px] font-bold">Settings</h2><p className="text-[13px] text-[var(--muted)] mt-1">Brain, koneksi API, dan preferensi.</p></div><button onClick={()=>setSettingsOpen(false)} aria-label="Tutup settings" className="btn btn-ghost btn-icon-sm ml-auto"><X size={16}/></button></div>
+        <div role="tablist" aria-label="Bagian settings" className="grid grid-cols-3 gap-1.5 mt-4 shrink-0">{([["brain","Brain"],["api","Koneksi"],["umum","Umum"]] as const).map(([k,l])=>(<button key={k} role="tab" aria-selected={settingsTab===k} onClick={()=>setSettingsTab(k)} className={`btn btn-sm ${settingsTab===k?"btn-active":"btn-ghost"}`}>{l}</button>))}</div>
+        <div className="mt-4 flex-1 min-h-0 overflow-y-auto pr-1">
+        {settingsTab==="brain" && <SettingsPanel api={api} onBrain={setBrain} parts={["brain"]}/>}
+        {settingsTab==="api" && <SettingsPanel api={api} onBrain={setBrain} parts={["claude","gemini"]}/>}
+        {settingsTab==="umum" && <>
+        <div className="flex items-center gap-2"><span className="text-[12px] font-semibold">Tampilan</span><button onClick={toggleTheme} className="btn btn-ghost btn-sm ml-auto">{theme==="dark" ? <Moon size={15}/> : <Sun size={15}/>} {theme==="dark" ? "Dark" : "Light"}</button></div>
+        {VOICE_ENABLED && <div className="mt-5 glass p-3">
           <p className="font-bold text-[14px]">Voice</p>
           <div className="flex items-center justify-between mt-3"><span className="text-[12.5px]">Voice Reply — AI balas dengan tombol Play audio</span><button onClick={()=>updateLearningSettings({voiceReply:!voiceReply})} aria-label="Toggle voice reply" className={`w-10 h-6 rounded-full relative shrink-0 ${voiceReply?"bg-[var(--accent)]":"bg-[var(--border2)]"}`}><span className={`absolute top-0.5 w-5 h-5 bg-white rounded-full shadow ${voiceReply?"left-[18px]":"left-0.5"}`} /></button></div>
           <p className="text-[11.5px] text-[var(--muted)] mt-1">State voice: idle • listening • transcribing • speaking.</p>
-        </div>
+        </div>}
         <div className="mt-4 glass p-3">
           <p className="font-bold text-[14px]">Memory / Learning</p>
           <div className="space-y-3 mt-3">
@@ -586,7 +635,8 @@ ${summary}`);
           <button onClick={resetLearning} className="btn btn-ghost btn-sm w-full mt-4"><Trash2 size={14}/> Reset learning</button>
         </div>
         
-        <button onClick={()=>setSettingsOpen(false)} className="btn btn-main btn-ghost w-full mt-4">Selesai</button></div></div></div>)}
+        </>}</div>
+        <button onClick={()=>setSettingsOpen(false)} className="btn btn-main btn-ghost w-full mt-4 shrink-0">Selesai</button></div></div></div>)}
 
       {approveOpen && (<div className="fixed inset-0 z-50 overflow-y-auto bg-black/60 pt-[max(1rem,var(--safe-area-inset-top))] pb-6 px-3"><div className="min-h-full flex items-center justify-center"><div className="w-full max-w-[480px] glass-strong p-5 shadow-2xl"><div className="flex items-start"><div><h2 className="text-[18px] font-bold">Simpan sebagai Learning?</h2><p className="text-[13px] text-[var(--muted)] mt-1">Pola dari desain ini bisa dipakai lagi oleh skill.</p></div><button onClick={()=>setApproveOpen(false)} aria-label="Tutup approve" className="btn btn-ghost btn-icon-sm ml-auto"><X size={16}/></button></div>
         <label className="block mt-4"><span className="text-[13px] font-semibold">Ya, simpan pola ini ke skill</span></label>
