@@ -1,0 +1,26 @@
+id,chart_type,best_for,avoid_for,encoding_rules,interaction
+chart-line,Line Chart,Trend over time,Pie for trend,"X=time, Y=value, label values",Hover tooltip value+date
+chart-area,Area Chart,Trend + volume,Pie for trend,"Fill under line, show values",Tooltip
+chart-bar-vertical,Bar Vertical,Comparison few categories,3D bar,Horizontal if labels long,Tooltip + filter sync
+chart-bar-horizontal,Bar Horizontal,Comparison long labels,Pie,"Labels left, values right",Tooltip
+chart-donut,Donut,Part-to-whole max 5 slices,Pie 8+ slices,"Legend + values, not color only",Tooltip + table alt
+chart-pie,Pie,Part-to-whole max 4,8+ slices,Use donut instead,Tooltip
+chart-histogram,Histogram,Distribution,Donut for distribution,Bins + counts,Tooltip
+chart-box,Box Plot,Distribution + outliers,Donut,Quartiles + outliers,Tooltip
+chart-scatter,Scatter,Correlation,Line for correlation,X/Y + trend,Tooltip
+chart-heatmap,Heatmap,Matrix intensity,Pie,Legend + values,Tooltip
+chart-choropleth,Choropleth,Geo distribution,Color only,"Legend + values, not color only",Table alt
+chart-funnel,Funnel,Conversion steps,Bar for trend,Step + conversion %,Tooltip
+chart-gauge,Gauge,Single KPI vs target,Multiple KPIs,Value + target,Tooltip
+chart-sparkline,Sparkline,Mini trend in table,Full chart in cell,"Line mini, no axes",Tooltip on row
+chart-combo,Combo Bar+Line,Comparison + trend,2 axes confusing,"Bar + line, one axis",Tooltip
+chart-stacked-bar,Stacked Bar,Composition over time,Too many segments,Max 4 segments + legend,Tooltip
+chart-stacked-area,Stacked Area,Composition trend,Many layers,Max 4 layers,Tooltip
+chart-bubble,Bubble,3 vars: X Y size,Pie,"Size = 3rd var, label",Tooltip
+chart-radar,Radar,Multi-dim compare,Many axes,Max 6 axes,Tooltip
+chart-waterfall,Waterfall,Bridge / P&L,Bar simple,Start + deltas + end,Tooltip
+chart-candlestick,Candlestick,Price OHLC,Line for price,OHLC + volume,Tooltip
+chart-treemap,Treemap,Hierarchical part-to-whole,Pie,Rect + label + value,Tooltip
+chart-sankey,Sankey,Flow,Bar,Flow width = value,Tooltip
+chart-gantt,Gantt,Timeline tasks,Bar,Task + start/end,Tooltip
+chart-calendar-heat,Calendar Heat,Activity over time,Bar,Day + intensity + legend,Tooltip

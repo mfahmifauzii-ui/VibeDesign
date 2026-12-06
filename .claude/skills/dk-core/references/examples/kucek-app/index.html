@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kucek · Laundry kiloan antar-jemput</title>
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+  <!-- BERANDA -->
+  <section class="screen" data-screen="beranda" id="s-beranda">
+    <header class="hello">
+      <svg class="bubbles" viewBox="0 0 390 220" aria-hidden="true"><circle cx="330" cy="40" r="60"/><circle cx="380" cy="150" r="34"/><circle cx="40" cy="190" r="22"/><circle cx="250" cy="120" r="10"/></svg>
+      <p class="small">Selamat pagi,</p>
+      <h1>Rina</h1>
+      <p class="small">Jemput di Jl. Kenanga 12, Sleman</p>
+    </header>
+    <article class="nota" data-signature="nota cucian dengan status" aria-label="Status cucian aktif">
+      <div class="nota-top">
+        <span class="mono">NOTA KCK-2291 · contoh</span>
+        <span class="chip chip-go">Dicuci</span>
+      </div>
+      <p class="nota-kg"><span class="big">4,6</span> kg</p>
+      <p class="nota-eta">Selesai <b>besok 14.00</b> · diantar 15.00–17.00</p>
+      <ol class="track" aria-label="Tahap cucian">
+        <li class="done">Dijemput</li><li class="done">Ditimbang</li><li class="now">Dicuci</li><li>Disetrika</li><li>Diantar</li>
+      </ol>
+      <div class="nota-edge" aria-hidden="true"></div>
+    </article>
+    <div class="quick">
+      <button class="q" data-go="pesan"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h13l5 5v5H3z"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>Jemput</button>
+      <button class="q" data-go="riwayat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4zM8 9h8M8 13h8M8 17h5"/></svg>Nota</button>
+      <button class="q" data-go="harga"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M7 8h7a3 3 0 010 6H8a3 3 0 000 6h9"/></svg>Harga</button>
+    </div>
+    <h2 class="sec">Tarif per kilo</h2>
+    <ul class="rates" id="harga">
+      <li><span>Cuci + setrika</span><b>Rp8.000/kg</b><em>2 hari</em></li>
+      <li><span>Kilat</span><b>Rp14.000/kg</b><em>8 jam</em></li>
+      <li><span>Cuci saja (lipat)</span><b>Rp6.000/kg</b><em>2 hari</em></li>
+    </ul>
+    <p class="note">Minimal 3 kg. Ongkir gratis dalam 3 km. Tarif contoh.</p>
+  </section>
+
+  <!-- PESAN -->
+  <section class="screen" data-screen="pesan" id="s-pesan" hidden>
+    <header class="bar"><h1>Jemput cucian</h1></header>
+    <div class="pad">
+      <fieldset class="seg" aria-label="Layanan">
+        <label><input type="radio" name="svc" value="8000" checked><span>Reguler</span></label>
+        <label><input type="radio" name="svc" value="14000"><span>Kilat</span></label>
+        <label><input type="radio" name="svc" value="6000"><span>Cuci saja</span></label>
+      </fieldset>
+      <p class="lbl" id="kg-l">Perkiraan berat</p>
+      <div class="scale" aria-labelledby="kg-l">
+        <button type="button" class="step" id="kg-minus" aria-label="Kurangi 1 kg">−</button>
+        <output id="kg"><span class="big">5</span> kg</output>
+        <button type="button" class="step" id="kg-plus" aria-label="Tambah 1 kg">+</button>
+      </div>
+      <p class="hint">Patokan: 1 kg ≈ 4 kaos. Berat pasti ditimbang di depanmu saat jemput.</p>
+      <p class="lbl">Waktu jemput</p>
+      <div class="slots" role="radiogroup" aria-label="Waktu jemput">
+        <label><input type="radio" name="slot" value="Hari ini 16.00–18.00"><span>Hari ini<br><b>16–18</b></span></label>
+        <label><input type="radio" name="slot" value="Besok 08.00–10.00"><span>Besok<br><b>08–10</b></span></label>
+        <label class="full"><input type="radio" name="slot" value="Besok 10.00–12.00" disabled><span>Besok<br><b>Penuh</b></span></label>
+      </div>
+      <div class="total"><span>Perkiraan biaya</span><b id="est">Rp40.000</b></div>
+      <p class="err" id="p-err" role="alert"></p>
+      <button class="btn" id="p-go">Pesan jemput</button>
+    </div>
+    <div class="sheet" id="sheet" hidden>
+      <div class="sheet-card" role="dialog" aria-modal="true" aria-labelledby="sh-t">
+        <h2 id="sh-t">Konfirmasi jemput</h2>
+        <p id="sh-sum"></p>
+        <div class="row"><button class="btn ghost" id="sh-no">Ubah</button><button class="btn" id="sh-yes">Ya, jemput</button></div>
+      </div>
+    </div>
+    <div class="ok" id="ok" hidden>
+      <svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="54"/><path d="M38 62l15 15 30-34"/></svg>
+      <h2>Kurir dijadwalkan</h2>
+      <p id="ok-t"></p>
+      <button class="btn" data-go="beranda">Kembali ke beranda</button>
+    </div>
+  </section>
+
+  <!-- RIWAYAT -->
+  <section class="screen" data-screen="riwayat" id="s-riwayat" hidden>
+    <header class="bar"><h1>Nota</h1></header>
+    <div class="pad">
+      <div class="filters" role="group" aria-label="Filter nota">
+        <button class="f" aria-pressed="true" data-f="semua">Semua</button>
+        <button class="f" aria-pressed="false" data-f="proses">Diproses</button>
+        <button class="f" aria-pressed="false" data-f="selesai">Selesai</button>
+      </div>
+      <ul class="list" id="list">
+        <li data-st="proses"><span class="d">6 Des</span><div><b>KCK-2291 · 4,6 kg</b><small>Reguler · Dicuci</small></div><span class="amt">Rp36.800</span></li>
+        <li data-st="selesai"><span class="d">28 Nov</span><div><b>KCK-2177 · 3,2 kg</b><small>Kilat · Diantar</small></div><span class="amt">Rp44.800</span></li>
+        <li data-st="selesai"><span class="d">19 Nov</span><div><b>KCK-2050 · 5,0 kg</b><small>Reguler · Diantar</small></div><span class="amt">Rp40.000</span></li>
+      </ul>
+      <p class="empty" id="empty" hidden>Tidak ada nota di filter ini.</p>
+      <p class="note">Data contoh.</p>
+    </div>
+  </section>
+
+  <!-- PROFIL -->
+  <section class="screen" data-screen="profil" id="s-profil" hidden>
+    <header class="bar"><h1>Profil</h1></header>
+    <div class="pad">
+      <div class="me"><span class="av" aria-hidden="true">R</span><div><b>Rina Pratiwi</b><small>0812-xxxx-2210 (contoh)</small></div></div>
+      <ul class="menu">
+        <li><button data-msg="Alamat: Jl. Kenanga 12, Sleman">Alamat jemput</button></li>
+        <li><button data-msg="Ubah PIN: kode OTP dikirim ke WhatsApp">Ubah PIN</button></li>
+        <li><button data-msg="FAQ: barang hilang diganti maks. 10x tarif per kg">Bantuan &amp; FAQ</button></li>
+        <li><button data-msg="Syarat & ketentuan dan kebijakan privasi">S&amp;K dan privasi</button></li>
+        <li><button class="danger" id="logout">Keluar</button></li>
+      </ul>
+      <p class="toast" id="toast" role="status"></p>
+    </div>
+  </section>
+
+  <nav class="tabbar" aria-label="Navigasi utama">
+    <button data-nav="beranda" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7v9h-6v-6H9v6H3z"/></svg>Beranda</button>
+    <button data-nav="pesan"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h13l5 5v5H3z"/></svg>Jemput</button>
+    <button data-nav="riwayat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4zM8 9h8M8 13h8"/></svg>Nota</button>
+    <button data-nav="profil"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 15-5 16 0"/></svg>Profil</button>
+  </nav>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

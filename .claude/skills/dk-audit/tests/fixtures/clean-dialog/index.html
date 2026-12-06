@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Fixture v12: dialog, disabled, sr-only</title>
+<link rel="stylesheet" href="tokens.css"><link rel="stylesheet" href="styles.css"></head>
+<body><main class="wrap">
+<h1>Daftar kelas</h1>
+<section><h2>Dua tombol, satu dialog</h2>
+<p><button class="btn open-dlg" type="button" data-kelas="Pagi">Pesan kelas pagi</button> <button class="btn open-dlg" type="button" data-kelas="Sore">Pesan kelas sore</button></p></section>
+<section><h2>Syarat</h2>
+<label class="row"><input type="checkbox" id="setuju"> Saya setuju dengan jadwal</label>
+<button class="btn" id="lanjut" type="button" disabled>Lanjut</button><p id="msg" role="status"></p>
+<label for="cari" class="sr">Cari kelas</label><input id="cari" class="field" type="search" placeholder="Cari kelas"></section>
+</main>
+<dialog id="dlg"><p id="dlg-t"></p><button class="btn" id="tutup" type="button">Tutup</button></dialog>
+<script src="app.js"></script></body></html>

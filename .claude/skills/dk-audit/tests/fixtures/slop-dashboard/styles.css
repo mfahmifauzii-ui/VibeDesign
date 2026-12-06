@@ -1,0 +1,11 @@
+body { margin: 0; font-family: "Poppins", sans-serif; background: var(--color-bg); color: var(--color-text); }
+.topbar { display: flex; justify-content: space-between; align-items: center; padding: 0 1rem; }
+.icon-btn { width: 32px; height: 32px; border: 1px solid #e5e7eb; background: #fff; border-radius: 8px; }
+.muted { color: #b0b7c3; }
+.promo { width: 640px; padding: 1rem; background: #f0fdfa; }
+.label { display: block; width: 7rem; white-space: nowrap; overflow: hidden; }
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; padding: 1rem; }
+.tile { border: 1px solid #e5e7eb; border-radius: var(--radius); padding: 1rem; }
+.tile a { color: var(--color-primary); }
+.tabs { display: flex; gap: .5rem; padding: 1rem; }
+.tabs [role=tab] { padding: .5rem 1rem; border: 0; background: #f3f4f6; }

@@ -1,0 +1,10 @@
+node_modules/
+dist/
+*.log
+# Data pengguna lokal: semua project hasil generate, riwayat chat, dan rahasia (API key) ada di sini. Jangan pernah di-commit.
+workspace/
+.backup-workspace/
+.test-workspace/
+audit-scan.md
+.clippy/
+.claude/settings.local.json

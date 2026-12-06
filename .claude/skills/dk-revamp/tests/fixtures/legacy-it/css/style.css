@@ -1,0 +1,11 @@
+:root{--brand-primary:#1E5EFF;--brand-accent:#FFB020;--ink:#16213A}
+body{font-family:'Poppins',sans-serif;color:#16213A;background:#FFFFFF;margin:0}
+h1,h2,h3{font-family:'Poppins',sans-serif;font-weight:700}
+h1{font-size:44px}h2{font-size:32px}p{font-size:16px}
+.top{display:flex;justify-content:space-between;padding:16px 32px;background:#FFFFFF}
+.top nav a{margin-left:20px;color:#16213A}
+.hero{background:#EEF3FF;padding:80px 32px}
+.btn{display:inline-block;padding:12px 24px;border-radius:999px;background:#1E5EFF;color:#FFFFFF;text-decoration:none;border:0}
+.card{background:#FFFFFF;border:1px solid #DDE4F5;padding:24px;margin:12px 32px}
+.dark{background:#16213A;color:#FFFFFF;padding:48px 32px}.dark a{color:#FFB020}
+section{padding:48px 32px}

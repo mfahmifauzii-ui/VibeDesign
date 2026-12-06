@@ -1,0 +1,106 @@
+product_slug,primary,secondary,cta,background,surface,text,text_muted,border,success,warning,error,notes
+fintech-banking-consumer,#0F3D2E,#D9C89A,#C9A24B,#FAF7EF,#FFFFFF,#101828,#667085,#E4E7EC,#12B76A,#F79009,#F04438,"Deep forest + warm cream + gold CTA, trust"
+fintech-bpr,#0E3A3A,#E8DDC8,#D97706,#FAF8F2,#FFFFFF,#101828,#667085,#E4E7EC,#12B76A,#F79009,#F04438,"Deep teal + cream + amber, local trust"
+fintech-investment,#0B1F3A,#D1FADF,#F79009,#F8FAFC,#FFFFFF,#101828,#667085,#E4E7EC,#12B76A,#F79009,#F04438,"Navy + mint + amber, risk clarity"
+fintech-payment,#312E81,#A7F3D0,#84CC16,#FFFFFF,#F8FAFC,#101828,#667085,#E4E7EC,#12B76A,#F79009,#F04438,"Indigo + lime, speed"
+saas-b2b-dashboard,#1E293B,#BFDBFE,#84CC16,#F8FAFC,#FFFFFF,#0F172A,#475569,#E2E8F0,#12B76A,#F79009,#F04438,"Slate + blue + lime, density"
+saas-ai-tool,#1C1917,#DDD6FE,#7C3AED,#FAF7F2,#FFFFFF,#1C1917,#57534E,#E7E5E4,#12B76A,#F79009,#F04438,"Warm off-white + violet, AI clarity"
+saas-devtools,#0F172A,#A3E635,#A3E635,#0B1220,#1E293B,#F8FAFC,#94A3B8,#334155,#12B76A,#F79009,#F04438,"Dark + lime, docs precision"
+ecom-fashion,#1C1917,#E7D9C9,#C2410C,#FAF6F0,#FFFFFF,#1C1917,#57534E,#E7E5E4,#12B76A,#F79009,#F04438,"Warm cream + terracotta, curation"
+ecom-food,#7F1D1D,#FEF3C7,#DC2626,#FFFBEB,#FFFFFF,#1C1917,#57534E,#E7E5E4,#12B76A,#F79009,#F04438,"Tomato + cream, appetite"
+ecom-general,#1E3A8A,#FDBA74,#EA580C,#FFFFFF,#F8FAFC,#0F172A,#475569,#E2E8F0,#12B76A,#F79009,#F04438,"Navy + orange, marketplace trust"
+health-clinic,#2F5D50,#D1FADF,#0E9384,#F6F7F4,#FFFFFF,#101828,#475467,#EAECF0,#12B76A,#F79009,#F04438,"Sage + warm white, calm"
+health-pharmacy,#0E7490,#FEF3C7,#D97706,#FFFFFF,#F8FAFC,#0F172A,#475569,#E2E8F0,#12B76A,#F79009,#F04438,"Teal + amber, safety"
+health-mental,#6D5A9E,#EDE9FE,#84A98C,#FAF7F2,#FFFFFF,#1C1917,#57534E,#E7E5E4,#12B76A,#F79009,#F04438,"Soft lavender + sage, calm"
+edu-online-course,#312E81,#FEF3C7,#F59E0B,#FFFBEB,#FFFFFF,#1C1917,#57534E,#E7E5E4,#12B76A,#F79009,#F04438,"Indigo + amber, progress"
+edu-school,#1E3A5F,#E8DDC8,#C9A24B,#FAF7EF,#FFFFFF,#101828,#475467,#EAECF0,#12B76A,#F79009,#F04438,"Navy + gold, trust"
+edu-kids,#0E7490,#FED7AA,#F97316,#FFFBEB,#FFFFFF,#1C1917,#57534E,#E7E5E4,#12B76A,#F79009,#F04438,"Coral + sky, playful safe"
+hosp-hotel-luxury,#1A1A1A,#D9C89A,#C9A24B,#0F0F0F,#1F1F1F,#FAF7EF,#A6A6A6,#2A2A2A,#12B76A,#F79009,#F04438,"Charcoal + champagne, luxury"
+hosp-villa,#2F3E2E,#E8DDC8,#C9A24B,#FAF6EF,#FFFFFF,#1C1917,#57534E,#E7E5E4,#12B76A,#F79009,#F04438,"Forest + sand, escape"
+hosp-restaurant,#1C1917,#F5EFE6,#DC2626,#FAF6F0,#FFFFFF,#1C1917,#57534E,#E7E5E4,#12B76A,#F79009,#F04438,"Charcoal + tomato, taste"
+realestate-residential,#1E3A5F,#E8DDC8,#C9A24B,#FAF7EF,#FFFFFF,#101828,#475467,#EAECF0,#12B76A,#F79009,#F04438,"Navy + gold, trust"
+realestate-commercial,#0F172A,#99F6E4,#F59E0B,#F8FAFC,#FFFFFF,#0F172A,#475569,#E2E8F0,#12B76A,#F79009,#F04438,"Slate + teal + amber, ROI"
+realestate-agent,#1E3A8A,#FDBA74,#EA580C,#FFFFFF,#F8FAFC,#0F172A,#475569,#E2E8F0,#12B76A,#F79009,#F04438,"Navy + orange, search"
+auto-dealer,#111827,#D1D5DB,#DC2626,#F9FAFB,#FFFFFF,#111827,#6B7280,#E5E7EB,#12B76A,#F79009,#F04438,"Charcoal + silver + red, specs"
+auto-rental,#1E3A8A,#D9F99D,#84CC16,#FFFFFF,#F8FAFC,#0F172A,#475569,#E2E8F0,#12B76A,#F79009,#F04438,"Navy + lime, availability"
+auto-service,#0F766E,#FEF3C7,#F59E0B,#FFFFFF,#F8FAFC,#0F172A,#475569,#E2E8F0,#12B76A,#F79009,#F04438,"Teal + amber, service trust"
+agency-creative,#1C1917,#F5EFE6,#EA580C,#FAF6F0,#FFFFFF,#1C1917,#57534E,#E7E5E4,#12B76A,#F79009,#F04438,"Charcoal + orange, portfolio"
+agency-digital,#0F172A,#BFDBFE,#84CC16,#F8FAFC,#FFFFFF,#0F172A,#475569,#E2E8F0,#12B76A,#F79009,#F04438,"Slate + blue + lime, tech proof"
+agency-branding,#1C1917,#E8DDC8,#C9A24B,#FAF7EF,#FFFFFF,#1C1917,#57534E,#E7E5E4,#12B76A,#F79009,#F04438,"Cream + gold, branding"
+media-news,#111827,#FEE2E2,#DC2626,#FFFFFF,#F9FAFB,#111827,#6B7280,#E5E7EB,#12B76A,#F79009,#F04438,"Charcoal + red, truth"
+media-magazine,#1C1917,#E7D9C9,#C2410C,#FAF6F0,#FFFFFF,#1C1917,#57534E,#E7E5E4,#12B76A,#F79009,#F04438,"Cream + terracotta, curation"
+media-podcast,#1C1917,#F5EFE6,#EA580C,#FAF6F0,#FFFFFF,#1C1917,#57534E,#E7E5E4,#12B76A,#F79009,#F04438,"Charcoal + orange, listen"
+nonprofit-donation,#1E3A2E,#FEF3C7,#D97706,#FAF7EF,#FFFFFF,#101828,#475467,#EAECF0,#12B76A,#F79009,#F04438,"Forest + amber, impact trust"
+nonprofit-community,#0F766E,#FED7AA,#F97316,#FFFBEB,#FFFFFF,#1C1917,#57534E,#E7E5E4,#12B76A,#F79009,#F04438,"Teal + coral, belonging"
+nonprofit-foundation,#1E3A5F,#E8DDC8,#C9A24B,#FAF7EF,#FFFFFF,#101828,#475467,#EAECF0,#12B76A,#F79009,#F04438,"Navy + gold, credibility"
+app-fitness,#111827,#D9F99D,#84CC16,#F9FAFB,#FFFFFF,#111827,#6B7280,#E5E7EB,#12B76A,#F79009,#F04438,"Charcoal + lime, habit"
+app-finance-personal,#0F172A,#99F6E4,#F59E0B,#F8FAFC,#FFFFFF,#0F172A,#475569,#E2E8F0,#12B76A,#F79009,#F04438,"Slate + teal + amber, control"
+app-travel,#0F766E,#FED7AA,#F97316,#FFFBEB,#FFFFFF,#1C1917,#57534E,#E7E5E4,#12B76A,#F79009,#F04438,"Teal + coral, discovery"
+crypto-exchange,#111827,#D9F99D,#84CC16,#0B0B0B,#1A1A1A,#F8FAFC,#94A3B8,#334155,#12B76A,#F79009,#F04438,"Charcoal + lime, risk clarity"
+crypto-wallet,#111827,#FEF3C7,#F59E0B,#0B0B0B,#1A1A1A,#F8FAFC,#94A3B8,#334155,#12B76A,#F79009,#F04438,"Charcoal + amber, security"
+crypto-defi,#111827,#DDD6FE,#7C3AED,#0B0B0B,#1A1A1A,#F8FAFC,#94A3B8,#334155,#12B76A,#F79009,#F04438,"Charcoal + violet, DeFi risk"
+gaming-casual,#0E7490,#FED7AA,#F97316,#FFFBEB,#FFFFFF,#1C1917,#57534E,#E7E5E4,#12B76A,#F79009,#F04438,"Coral + sky, playful"
+gaming-esports,#111827,#FEE2E2,#DC2626,#0B0B0B,#1A1A1A,#F8FAFC,#94A3B8,#334155,#12B76A,#F79009,#F04438,"Charcoal + red, competition"
+gaming-rpg,#1E3A2E,#E8DDC8,#C9A24B,#FAF7EF,#FFFFFF,#1C1917,#57534E,#E7E5E4,#12B76A,#F79009,#F04438,"Forest + gold, cozy world"
+mfg-b2b,#0F172A,#FDE68A,#F59E0B,#F8FAFC,#FFFFFF,#0F172A,#475569,#E2E8F0,#12B76A,#F79009,#F04438,"Slate + amber, capability"
+mfg-logistics,#1E3A8A,#D9F99D,#84CC16,#FFFFFF,#F8FAFC,#0F172A,#475569,#E2E8F0,#12B76A,#F79009,#F04438,"Navy + lime, tracking"
+mfg-energy,#1E3A2E,#FEF3C7,#F59E0B,#FAF7EF,#FFFFFF,#101828,#475467,#EAECF0,#12B76A,#F79009,#F04438,"Forest + amber, ESG honesty"
+legal-lawfirm,#1E3A5F,#E8DDC8,#C9A24B,#FAF7EF,#FFFFFF,#101828,#475467,#EAECF0,#12B76A,#F79009,#F04438,"Navy + gold, trust"
+legal-notary,#1C1917,#E8DDC8,#C9A24B,#FAF7EF,#FFFFFF,#1C1917,#57534E,#E7E5E4,#12B76A,#F79009,#F04438,"Charcoal + gold, process"
+legal-legaltech,#0F172A,#BFDBFE,#F59E0B,#F8FAFC,#FFFFFF,#0F172A,#475569,#E2E8F0,#12B76A,#F79009,#F04438,"Slate + blue + amber, efficiency"
+local-home-service,#0F766E,#FEF3C7,#F59E0B,#FFFBEB,#FFFFFF,#1C1917,#57534E,#E7E5E4,#12B76A,#F79009,#F04438,"Teal + amber, booking trust"
+local-beauty,#9D174D,#FCE7F3,#EC4899,#FFF5F7,#FFFFFF,#1C1917,#57534E,#E7E5E4,#12B76A,#F79009,#F04438,"Blush + charcoal, experience"
+local-education-service,#312E81,#FEF3C7,#F59E0B,#FFFBEB,#FFFFFF,#1C1917,#57534E,#E7E5E4,#12B76A,#F79009,#F04438,"Indigo + amber, progress"
+fintech-insurance,#0B1F3A,#D1FADF,#F79009,#F8FAFC,#FFFFFF,#101828,#667085,#E4E7EC,#12B76A,#F79009,#F04438,"Navy + mint + amber, insurance trust"
+saas-hr,#0F172A,#99F6E4,#F59E0B,#F8FAFC,#FFFFFF,#0F172A,#475569,#E2E8F0,#12B76A,#F79009,#F04438,"Slate + teal + amber, people"
+ecom-grocery,#1E3A2E,#FEF3C7,#EA580C,#FFFBEB,#FFFFFF,#1C1917,#57534E,#E7E5E4,#12B76A,#F79009,#F04438,"Forest + orange, fresh"
+health-dental,#0E7490,#FEF3C7,#F59E0B,#FFFFFF,#F8FAFC,#0F172A,#475569,#E2E8F0,#12B76A,#F79009,#F04438,"Teal + amber, dental calm"
+edu-bootcamp,#111827,#D9F99D,#84CC16,#F9FAFB,#FFFFFF,#111827,#6B7280,#E5E7EB,#12B76A,#F79009,#F04438,"Charcoal + lime, outcome"
+hosp-cafe,#3E2A1E,#E8DDC8,#C2410C,#FAF6F0,#FFFFFF,#1C1917,#57534E,#E7E5E4,#12B76A,#F79009,#F04438,"Brown + terracotta, coffee"
+realestate-kost,#0F766E,#FEF3C7,#F59E0B,#FFFBEB,#FFFFFF,#1C1917,#57534E,#E7E5E4,#12B76A,#F79009,#F04438,"Teal + amber, kost trust"
+auto-ev,#111827,#D9F99D,#84CC16,#F9FAFB,#FFFFFF,#111827,#6B7280,#E5E7EB,#12B76A,#F79009,#F04438,"Charcoal + lime, EV"
+fintech-ewallet,#0B3B8C,#E6F0FF,#0F766E,#F7F9FC,#FFFFFF,#0F172A,#556070,#E2E8F0,#15803D,#B45309,#B91C1C,"Deep blue = trust, teal CTA beda dari biru brand agar tombol bayar menonjol"
+fintech-paylater,#1E2A44,#F1E9DA,#F59E0B,#FBFAF7,#FFFFFF,#111827,#5B6270,#E7E3DA,#15803D,#B45309,#B91C1C,Navy tenang + sand; amber CTA pakai teks gelap (bukan putih) untuk kontras
+fintech-p2p-lending,#12355B,#E3EEF9,#166534,#F8FAFC,#FFFFFF,#0F172A,#526070,#E2E8F0,#15803D,#B45309,#B91C1C,"Navy + sky muda; hijau CTA gelap, risiko pakai warning/error terpisah"
+fintech-syariah-bank,#065F46,#F3EBD3,#B7791F,#FBF8F1,#FFFFFF,#1C1917,#5E5A55,#E7E0D2,#15803D,#B45309,#B91C1C,Emerald + ivory + emas; emas CTA pakai teks gelap
+fintech-emas-digital,#1C1A17,#F4E8C1,#D4A72C,#FAF9F6,#FFFFFF,#161513,#5C5850,#E6E1D6,#15803D,#B45309,#B91C1C,"Charcoal + gold muda; CTA gold teks gelap, hindari kesan 'judi'"
+fintech-ppob,#1D4ED8,#FEF3C7,#15803D,#F8FAFC,#FFFFFF,#0F172A,#526070,#E2E8F0,#15803D,#B45309,#B91C1C,"Biru royal familiar untuk agen, kuning muda highlight promo, hijau = bayar"
+nonprofit-zakat,#14532D,#F5EFE0,#D97706,#FCFAF5,#FFFFFF,#1C1917,#5F5A52,#E8E1D2,#15803D,#B45309,#B91C1C,Hijau tua amanah + ivory; amber CTA teks gelap
+hosp-umrah,#134E4A,#EFE6D2,#8A5A1F,#FBF8F2,#FFFFFF,#1C1917,#5E5A55,#E7DFCF,#15803D,#B45309,#B91C1C,Teal tua + pasir gurun + perunggu; CTA perunggu gelap teks putih
+hosp-catering,#B42318,#FBF3E4,#166534,#FFFBF5,#FFFFFF,#1F1A17,#5F5750,#EDE3D3,#15803D,#B45309,#B42318,Merah cabai appetite + cream; CTA hijau daun agar beda dari error
+hosp-cloud-kitchen,#C2410C,#FFF1E0,#1F2937,#FFFAF3,#FFFFFF,#111827,#5B5550,#F0E2CF,#15803D,#B45309,#B91C1C,Oranye sambal + cream; CTA charcoal teks putih supaya tidak tabrakan dengan oranye
+hosp-bakery,#5B3A29,#F8EBD3,#9F1239,#FFFAF2,#FFFFFF,#2B1D16,#665548,#EEDFC8,#15803D,#B45309,#B91C1C,Cokelat cocoa + butter cream; CTA berry gelap
+hosp-wisata-desa,#3F6212,#F3EAD7,#B45309,#FBF8F1,#FFFFFF,#1C1917,#5E5A52,#E6DECB,#15803D,#B45309,#B91C1C,Hijau sawah + pasir; terracotta CTA teks putih
+hosp-wedding,#3B1F3A,#F1E6D2,#6B2149,#FDFAF5,#FFFFFF,#1F1720,#625861,#ECE3D6,#15803D,#B45309,#B91C1C,Plum tua + champagne + ivory; elegan tanpa emas norak
+edu-pesantren,#166534,#F6EFDF,#B45309,#FCFAF4,#FFFFFF,#1C1917,#5E5A52,#E8E0CE,#15803D,#B45309,#B91C1C,"Hijau + cream + terracotta, hangat dan serius"
+edu-bimbel,#1E40AF,#FEF9C3,#EA580C,#F8FAFC,#FFFFFF,#0F172A,#526070,#E2E8F0,#15803D,#B45309,#B91C1C,Biru fokus + kuning semangat; oranye CTA teks gelap
+edu-kampus,#7F1D1D,#F5EEE1,#1E3A8A,#FCFAF6,#FFFFFF,#1C1917,#5E5852,#E8E0D2,#15803D,#B45309,#B91C1C,Maroon akademik + cream; navy CTA
+edu-kursus-bahasa,#0369A1,#E0F2FE,#E8574A,#F8FBFD,#FFFFFF,#0F172A,#4F5D6E,#DCE7F0,#15803D,#B45309,#B91C1C,"Sky blue + coral CTA teks gelap, ramah tapi tidak kekanakan"
+ecom-umkm-store,#9A3412,#FBEFE3,#15803D,#FFFBF6,#FFFFFF,#1C1917,#5F5650,#EEE1D2,#15803D,#B45309,#B91C1C,Terracotta lokal + cream; hijau CTA = beli
+ecom-batik,#4A2C17,#E8DCC6,#1E3A5F,#FBF7F0,#FFFFFF,#22170F,#61564B,#E5D9C6,#15803D,#B45309,#B91C1C,Sogan (cokelat batik klasik) + indigo wedel + ivory
+ecom-modest-fashion,#7A4E5A,#EFE4DF,#5B2245,#FCF9F7,#FFFFFF,#231A1D,#665A5E,#EADDD8,#15803D,#B45309,#B91C1C,Dusty rose + taupe; plum CTA teks putih
+ecom-skincare-local,#8C5A46,#F6EEE8,#14532D,#FDFAF7,#FFFFFF,#1F1A17,#625852,#ECE2DA,#15803D,#B45309,#B91C1C,Clay lembut + putih; hijau tua CTA = aman/natural
+ecom-grosir-b2b,#1E3A5F,#EEF2F6,#C2410C,#F8FAFC,#FFFFFF,#0F172A,#526070,#E2E8F0,#15803D,#B45309,#B91C1C,Navy operasional + abu muda; oranye CTA order ulang
+ecom-toko-bangunan,#27272A,#F4F4F5,#FACC15,#FAFAFA,#FFFFFF,#18181B,#57575E,#E4E4E7,#15803D,#B45309,#B91C1C,Charcoal beton + kuning safety; CTA kuning teks gelap
+events-ticketing,#111111,#D9F99D,#BEF264,#0B0B0C,#18181B,#F4F4F5,#A1A1AA,#27272A,#22C55E,#F59E0B,#F87171,Dark mode panggung + lime elektrik; teks terang di latar gelap
+app-undangan-digital,#3F4A2E,#E9EDE0,#4D5B35,#FBFAF5,#FFFFFF,#1D2116,#5A6050,#E3E6D8,#15803D,#B45309,#B91C1C,"Sage + olive + ivory, tenang dan tidak norak"
+app-ride-hailing,#0B5D3B,#E7F6EE,#15803D,#F8FAF9,#FFFFFF,#0F172A,#4F5B57,#E1E8E4,#15803D,#B45309,#B91C1C,Hijau mobilitas; SOS pakai error merah terpisah
+local-laundry,#0E7490,#E0F7FA,#1E3A8A,#F7FCFD,#FFFFFF,#0F172A,#4E5E66,#DCECEF,#15803D,#B45309,#B91C1C,Aqua bersih + navy CTA
+local-gym,#0A0A0A,#F5F5F4,#B91C1C,#FAFAF9,#FFFFFF,#0A0A0A,#57534E,#E7E5E4,#15803D,#B45309,#991B1B,"Hitam + off-white; merah sinyal CTA, error dibedakan lebih gelap"
+local-sport-venue,#166534,#ECFDF3,#FACC15,#F8FBF9,#FFFFFF,#0F172A,#4F5B55,#DFE9E3,#15803D,#B45309,#B91C1C,Hijau lapangan; kuning CTA teks gelap
+auto-bengkel-motor,#1F2937,#F3F4F6,#D97706,#F9FAFB,#FFFFFF,#111827,#4B5563,#E5E7EB,#15803D,#B45309,#B91C1C,Graphite + amber oli; CTA amber teks gelap
+auto-motor-listrik,#115E59,#CCFBF1,#0F766E,#F7FBFA,#FFFFFF,#0F172A,#4B5B58,#DDEBE8,#15803D,#B45309,#B91C1C,Teal tua + mint = listrik bersih tanpa neon
+log-ekspedisi,#1E3A8A,#EFF4FF,#EA580C,#F8FAFC,#FFFFFF,#0F172A,#526070,#E2E8F0,#15803D,#B45309,#B91C1C,Navy + oranye sinyal; CTA oranye teks gelap
+gov-layanan-desa,#1D4ED8,#EFF6FF,#15803D,#F8FAFC,#FFFFFF,#0F172A,#4B5563,#E2E8F0,#15803D,#B45309,#B91C1C,Biru pemerintahan netral + hijau aksi; kontras tinggi untuk semua usia
+gov-pajak-daerah,#1E3A5F,#E8F1FA,#0F766E,#F8FAFC,#FFFFFF,#0F172A,#4B5563,#E2E8F0,#15803D,#B45309,#B91C1C,Navy resmi + biru muda; teal CTA bayar
+health-posyandu,#0F766E,#FDF6EC,#E8574A,#FFFCF7,#FFFFFF,#111827,#5B6270,#EDE6DA,#15803D,#B45309,#B91C1C,"Teal lembut + cream; coral CTA teks gelap, ramah ibu"
+health-telemedicine,#1D4E89,#EAF2FB,#15803D,#F8FAFC,#FFFFFF,#0F172A,#4F5D6E,#E2E8F0,#15803D,#B45309,#B91C1C,Biru klinis + hijau konsultasi
+health-jamu-herbal,#3F5F2A,#F7EBC8,#B7791F,#FDFAF2,#FFFFFF,#1F1B14,#5F5848,#EAE1CB,#15803D,#B45309,#B91C1C,Kunyit + hijau tua + cream; CTA kunyit teks gelap
+agri-marketplace,#5B3A1E,#EEF5E6,#3F6212,#FBF9F4,#FFFFFF,#1C1917,#5E5850,#E6E0D3,#15803D,#B45309,#B91C1C,Cokelat tanah + hijau daun; kuning panen sebagai aksen (warning)
+agri-aquaculture,#0C4A6E,#E0F2FE,#0E7490,#F7FAFC,#FFFFFF,#0F172A,#4E5D6B,#DFE8EF,#15803D,#B45309,#B91C1C,Biru air dalam + aqua; status pakai success/warning/error
+saas-pos-umkm,#3730A3,#EEF0FF,#15803D,#F8F9FC,#FFFFFF,#0F172A,#525A6E,#E3E6EF,#15803D,#B45309,#B91C1C,Indigo + lavender muda; hijau = transaksi sukses
+saas-akuntansi-umkm,#14532D,#E8F5EC,#1E3A8A,#F8FAF9,#FFFFFF,#0F172A,#4F5B55,#E1E8E4,#15803D,#B45309,#B91C1C,Hijau 'untung' + mint; navy CTA
+media-creator,#18181B,#FAF7F2,#BE185D,#FFFDF9,#FFFFFF,#18181B,#5C5A57,#ECE8E1,#15803D,#B45309,#B91C1C,"Off-white + tinta + hot pink CTA (tua, kontras putih)"
+media-berita-lokal,#111827,#F3F4F6,#B91C1C,#FFFFFF,#FFFFFF,#111827,#4B5563,#E5E7EB,#15803D,#B45309,#991B1B,Newsprint putih + tinta + merah breaking
+realestate-perumahan,#1F4D3A,#F1E9DA,#B45309,#FBF9F4,#FFFFFF,#1C1917,#5E5850,#E6DFD1,#15803D,#B45309,#B91C1C,Hijau tua hunian + pasir; terracotta CTA teks putih
+agency-software-house,#111111,#DDE3FF,#1F3BFF,#FAFAF7,#FFFFFF,#111111,#5A5A5A,#E4E4DF,#12B76A,#F79009,#F04438,"Ink + cobalt, engineering clarity"

@@ -1,0 +1,22 @@
+/* tokens from search.py --design-system "BPR" (fintech-bpr) */
+:root {
+  --color-primary: #0E3A3A;
+  --color-on-primary: #FFFFFF;
+  --color-secondary: #E8DDC8;
+  --color-cta: #D97706;
+  --color-on-cta: #101828;
+  --color-bg: #FAF8F2;
+  --color-surface: #FFFFFF;
+  --color-text: #101828;
+  --color-muted: #667085;
+  --color-border: #E4E7EC;
+  --color-error-text: #B42318;
+  --font-heading: "Fraunces", serif;
+  --font-body: "Plus Jakarta Sans", sans-serif;
+  --font-mono: "IBM Plex Mono", monospace;
+  --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px; --space-6: 24px; --space-8: 32px;
+  --radius: 4px;
+  --tap: 44px;
+  --max-app: 480px;
+  --fs-small: 14px; --fs-body: 16px; --fs-lg: 20px; --fs-xl: 32px;
+}

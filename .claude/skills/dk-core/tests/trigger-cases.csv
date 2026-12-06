@@ -1,0 +1,37 @@
+id,lang,prompt,expected,note
+t01,id,Buatkan landing page untuk BPR di Bandung,dk-core,build request + industry
+t02,en,Design a landing page for a coffee shop in Jakarta,dk-core,build request
+t03,id,Redesign aplikasi e-wallet kami biar lebih dipercaya,dk-core,redesign app
+t04,en,Build a dashboard UI for a POS app for small shops,dk-core,build dashboard
+t05,id,Font apa yang cocok untuk brand batik premium?,dk-typography,font question
+t06,en,Suggest a font pairing for a law firm website,dk-typography,font pairing
+t07,id,Palet warna untuk aplikasi zakat apa ya?,dk-industry,palette by industry
+t08,en,What color palette fits a halal catering business?,dk-industry,palette by industry
+t09,id,"Gaya visual apa yang cocok, minimalis atau brutalist?",dk-style,style choice
+t10,en,Should this look be editorial or swiss grid?,dk-style,style choice
+t11,id,Buatkan design system dan token CSS untuk proyek Kopi Kita,dk-tokens,tokens + persist
+t12,en,Export design tokens as DTCG JSON,dk-tokens,token export
+t13,id,Gimana validasi form dan empty state yang benar?,dk-ux,UX states
+t14,en,How should the bottom sheet and loading state behave?,dk-ux,UX states
+t15,id,"Animasi GSAP untuk kartu produk, bagusnya gimana?",dk-motion-charts-icons,motion
+t16,en,Which chart should I use for monthly revenue?,dk-motion-charts-icons,chart
+t17,id,Riset kompetitor untuk aplikasi bimbel,dk-competitor,research
+t18,en,Find competitor references on awwwards for a hotel site,dk-competitor,research
+t19,id,"Tolong audit desain halaman checkout ini, kurang apa?",dk-audit,audit
+t20,en,Critique this landing page for anti-slop issues,dk-audit,audit (dk-core may also fire)
+t21,id,Implementasi komponen ini di Flutter,dk-stack,stack
+t22,en,Set up this screen in Next.js with shadcn/ui,dk-stack,stack
+t23,id,Pola landing page apa yang cocok untuk travel umrah?,dk-industry,landing pattern by industry
+t24,en,Which landing page pattern converts best for a property developer?,dk-industry,landing pattern by industry
+n01,id,Buatkan logo untuk warung saya,none,logo-only
+n02,en,Fix this Python KeyError in my data script,none,generic coding
+n03,id,Tulis caption Instagram untuk promo Ramadan,none,copywriting only
+n04,en,Make a slide deck about Q3 sales,none,slide-only
+n05,id,Terjemahkan email ini ke bahasa Inggris,none,translation
+n06,en,Write a SQL query to count orders per day,none,generic coding
+n07,id,Buatkan banner promo 17 Agustus,none,banner-only
+n08,en,What is the capital of Indonesia?,none,general knowledge
+t60,id,Tolong revamp website perusahaan kami nefatech.id biar lebih modern,dk-revamp,v15 revamp with URL
+t61,en,Redesign our existing website at example.co.id but keep our brand colours,dk-revamp,v15 redesign existing site
+t62,id,Rombak tampilan situs lama toko kami tanpa ganti logo,dk-revamp,v15 rombak situs lama
+t63,id,Font apa yang pas untuk software house? jangan serif,dk-typography,v15 font decision

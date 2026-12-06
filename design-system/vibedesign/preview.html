@@ -1,0 +1,74 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>VibeDesign - Pratinjau token</title>
+<style>@import url('https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap');
+:root {
+  --color-primary: #D4FF3A;
+  --color-secondary: #2A2F2B;
+  --color-cta: #D4FF3A;
+  --color-background: #111312;
+  --color-surface: #1B1E1C;
+  --color-text: #F2F5F0;
+  --color-text-muted: #A3ABA5;
+  --color-border: #2E3330;
+  --color-success: #12B76A;
+  --color-warning: #F79009;
+  --color-error: #F04438;
+  --color-on-primary: #111312;
+  --color-on-cta: #111312;
+  --font-heading: "Geist", system-ui, sans-serif;
+  --font-body: "Geist", system-ui, sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, monospace;
+  --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px; --space-6: 24px; --space-8: 32px; --space-12: 48px; --space-16: 64px; --space-24: 96px; --space-32: 128px;
+  --text-xs: 12px; --text-sm: 14px; --text-base: 16px; --text-lg: 20px; --text-xl: 24px; --text-2xl: 32px; --text-3xl: 40px; --text-4xl: 56px; --text-5xl: 80px; --text-6xl: 112px;
+  --radius-sm: 4px; --radius-control: 8px; --radius-card: 12px;
+  --tap-min: 44px; --content-max: 1200px; --app-max: 480px;
+  --shadow-1: 0 1px 2px color-mix(in srgb, var(--color-text) 8%, transparent);
+  --shadow-2: 0 2px 8px color-mix(in srgb, var(--color-text) 10%, transparent);
+  --border-w: 1px;
+  --text-display: clamp(2.75rem, 1.2rem + 7vw, 7rem); --text-display-app: clamp(2rem, 1rem + 6vw, 2.75rem);
+  --leading-display: 0.95; --tracking-display: -0.035em; --leading-body: 1.55;
+  --section-y: clamp(4rem, 2rem + 8vw, 9rem); --group-gap: var(--space-4); --block-gap: clamp(2rem, 1rem + 4vw, 4rem);
+}
+
+*{box-sizing:border-box}body{margin:0;font-family:var(--font-body);font-size:var(--text-base);background:var(--color-background);color:var(--color-text)}
+main{max-width:var(--content-max);margin:0 auto;padding:var(--space-6) var(--space-4)}h1{font-family:var(--font-heading);font-size:var(--text-2xl);margin:0 0 var(--space-2)}
+.muted{color:var(--color-text-muted)}.sws{list-style:none;padding:0;margin:var(--space-6) 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(var(--space-16),1fr));gap:var(--space-3)}
+.sw{display:grid;gap:var(--space-1);font-size:var(--text-xs)}.sw code{font-family:var(--font-mono);overflow-wrap:anywhere}
+.chip{display:block;aspect-ratio:1;border:var(--border-w) solid var(--color-border);border-radius:var(--radius-card);box-shadow:var(--shadow-1)}
+.cta{min-height:var(--tap-min);padding:0 var(--space-6);border:0;border-radius:var(--radius-control);background:var(--color-cta);color:var(--color-on-cta);font:inherit;font-weight:600;cursor:pointer}
+.status{min-height:var(--space-6);font-size:var(--text-sm)}</style></head>
+<body><main><h1>VibeDesign</h1><p class="muted">Apa yang AI ini bisa lakukan untuk gue?</p>
+<p>Gaya: Neo Grotesque &middot; Tipografi: Geist presisi &middot; Aksi utama: Coba prompt + lihat output</p>
+<ul class="sws" aria-label="Warna token"><li class="sw"><span class="chip" style="background:var(--color-primary)"></span><code>--color-primary</code></li><li class="sw"><span class="chip" style="background:var(--color-secondary)"></span><code>--color-secondary</code></li><li class="sw"><span class="chip" style="background:var(--color-cta)"></span><code>--color-cta</code></li><li class="sw"><span class="chip" style="background:var(--color-background)"></span><code>--color-background</code></li><li class="sw"><span class="chip" style="background:var(--color-surface)"></span><code>--color-surface</code></li><li class="sw"><span class="chip" style="background:var(--color-text)"></span><code>--color-text</code></li><li class="sw"><span class="chip" style="background:var(--color-text-muted)"></span><code>--color-text-muted</code></li><li class="sw"><span class="chip" style="background:var(--color-border)"></span><code>--color-border</code></li></ul>
+<button class="cta" id="copy" type="button">Salin tokens.css</button><p class="status" id="status" role="status"></p>
+<textarea id="src" hidden>@import url('https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;family=Geist+Mono:wght@400;500&amp;display=swap');
+:root {
+  --color-primary: #D4FF3A;
+  --color-secondary: #2A2F2B;
+  --color-cta: #D4FF3A;
+  --color-background: #111312;
+  --color-surface: #1B1E1C;
+  --color-text: #F2F5F0;
+  --color-text-muted: #A3ABA5;
+  --color-border: #2E3330;
+  --color-success: #12B76A;
+  --color-warning: #F79009;
+  --color-error: #F04438;
+  --color-on-primary: #111312;
+  --color-on-cta: #111312;
+  --font-heading: "Geist", system-ui, sans-serif;
+  --font-body: "Geist", system-ui, sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, monospace;
+  --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px; --space-6: 24px; --space-8: 32px; --space-12: 48px; --space-16: 64px; --space-24: 96px; --space-32: 128px;
+  --text-xs: 12px; --text-sm: 14px; --text-base: 16px; --text-lg: 20px; --text-xl: 24px; --text-2xl: 32px; --text-3xl: 40px; --text-4xl: 56px; --text-5xl: 80px; --text-6xl: 112px;
+  --radius-sm: 4px; --radius-control: 8px; --radius-card: 12px;
+  --tap-min: 44px; --content-max: 1200px; --app-max: 480px;
+  --shadow-1: 0 1px 2px color-mix(in srgb, var(--color-text) 8%, transparent);
+  --shadow-2: 0 2px 8px color-mix(in srgb, var(--color-text) 10%, transparent);
+  --border-w: 1px;
+  --text-display: clamp(2.75rem, 1.2rem + 7vw, 7rem); --text-display-app: clamp(2rem, 1rem + 6vw, 2.75rem);
+  --leading-display: 0.95; --tracking-display: -0.035em; --leading-body: 1.55;
+  --section-y: clamp(4rem, 2rem + 8vw, 9rem); --group-gap: var(--space-4); --block-gap: clamp(2rem, 1rem + 4vw, 4rem);
+}
+</textarea></main>
+<script>document.getElementById('copy').addEventListener('click',async()=>{const st=document.getElementById('status');const txt=document.getElementById('src').value;
+try{await navigator.clipboard.writeText(txt);st.textContent='tokens.css tersalin ('+txt.length+' karakter).';}catch(e){st.textContent='Browser menolak akses clipboard. Buka tokens.css di folder yang sama.';}});</script></body></html>

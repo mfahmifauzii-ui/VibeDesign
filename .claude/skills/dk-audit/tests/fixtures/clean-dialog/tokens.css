@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap');
+:root {
+  --color-primary: #1D4ED8;
+  --color-secondary: #EFF6FF;
+  --color-cta: #15803D;
+  --color-background: #F8FAFC;
+  --color-surface: #FFFFFF;
+  --color-text: #0F172A;
+  --color-text-muted: #4B5563;
+  --color-border: #E2E8F0;
+  --color-success: #15803D;
+  --color-warning: #B45309;
+  --color-error: #B91C1C;
+  --color-on-primary: #FFFFFF;
+  --color-on-cta: #FFFFFF;
+  --font-heading: "Public Sans", system-ui, sans-serif;
+  --font-body: "Public Sans", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+  --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px; --space-6: 24px; --space-8: 32px; --space-12: 48px; --space-16: 64px;
+  --text-xs: 12px; --text-sm: 14px; --text-base: 16px; --text-lg: 20px; --text-xl: 24px; --text-2xl: 32px; --text-3xl: 40px; --text-4xl: 56px;
+  --radius-sm: 8px; --radius-control: 12px; --radius-card: 16px;
+  --tap-min: 44px; --content-max: 1200px; --app-max: 480px;
+  --shadow-1: 0 1px 3px color-mix(in srgb, var(--color-text) 10%, transparent);
+  --shadow-2: 0 8px 24px color-mix(in srgb, var(--color-text) 12%, transparent);
+  --border-w: 1px;
+}

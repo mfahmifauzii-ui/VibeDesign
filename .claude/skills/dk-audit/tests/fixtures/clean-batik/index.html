@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Batik Sekar - Batik tulis Lasem</title>
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="nav">
+    <strong>Batik Sekar</strong>
+    <div><a href="#koleksi">Koleksi</a><a href="#cerita">Cerita motif</a><a href="#faq">FAQ</a></div>
+    <button class="cart-btn" id="cart-open">Keranjang (<span id="cart-count">0</span>)</button>
+  </nav>
+  <div id="cart-panel" class="wrap" hidden><p id="cart-list"></p></div>
+  <main class="wrap">
+    <header class="hero">
+      <div>
+        <p class="badge">Lasem, Rembang · sejak 1978</p>
+        <h1>Batik tulis Lasem, dengan nama pembatiknya di setiap kain</h1>
+        <p>Setiap kain dicanting tangan 3 sampai 6 minggu. Kami tulis tekniknya apa adanya: tulis, cap, atau kombinasi.</p>
+        <a class="btn" href="#koleksi">Belanja koleksi</a>
+      </div>
+      <div class="swatch" role="img" aria-label="Foto kain motif Latohan (tempat foto produk)"></div>
+    </header>
+
+    <section id="koleksi">
+      <h2>Koleksi</h2>
+      <div class="filters" role="group" aria-label="Saring teknik">
+        <button class="chip" data-filter="semua" aria-pressed="true">Semua</button>
+        <button class="chip" data-filter="tulis" aria-pressed="false">Tulis</button>
+        <button class="chip" data-filter="cap" aria-pressed="false">Cap</button>
+      </div>
+      <ul class="products">
+        <li class="product" data-teknik="tulis"><div class="img"></div><div class="body"><span class="badge">TULIS · 5 minggu</span><h3>Latohan Merah</h3><p class="price">Rp1.450.000</p><button class="btn" data-add="Latohan Merah">Tambah ke keranjang</button></div></li>
+        <li class="product" data-teknik="cap"><div class="img"></div><div class="body"><span class="badge">CAP · 4 hari</span><h3>Sekar Jagad Biru</h3><p class="price">Rp385.000</p><button class="btn" data-add="Sekar Jagad Biru">Tambah ke keranjang</button></div></li>
+        <li class="product" data-teknik="tulis"><div class="img"></div><div class="body"><span class="badge">TULIS · 6 minggu</span><h3>Watu Pecah Sogan</h3><p class="price">Rp1.900.000</p><button class="btn" data-add="Watu Pecah Sogan">Tambah ke keranjang</button></div></li>
+        <li class="product" data-teknik="cap"><div class="img"></div><div class="body"><span class="badge">CAP · 3 hari</span><h3>Kawung Indigo</h3><p class="price">Rp320.000</p><button class="btn" data-add="Kawung Indigo">Tambah ke keranjang</button></div></li>
+      </ul>
+    </section>
+
+    <section id="cerita" class="story">
+      <h2>Cara membedakan tulis dan cap</h2>
+      <ol>
+        <li>Balik kainnya: batik tulis tembus rata di kedua sisi.</li>
+        <li>Cari garis yang tidak sama persis; cap mengulang pola identik.</li>
+        <li>Tanyakan nama pembatik dan lama pengerjaan; kami cantumkan di label.</li>
+      </ol>
+    </section>
+
+    <section class="review">
+      <h2>Kata pembeli</h2>
+      <blockquote>"Warnanya sama dengan foto, dan ada kartu nama pembatiknya."</blockquote>
+      <small>Contoh ulasan untuk tata letak; ganti dengan ulasan asli dari pesanan terverifikasi.</small>
+    </section>
+
+    <section id="faq" class="faq">
+      <h2>FAQ</h2>
+      <details><summary>Berapa lama pengiriman?</summary><p>2 sampai 4 hari kerja ke Jawa, 4 sampai 7 hari ke luar Jawa.</p></details>
+      <details><summary>Bisa COD?</summary><p>Bisa untuk pesanan di bawah Rp2.000.000.</p></details>
+    </section>
+  </main>
+  <footer>
+    <a href="#faq">Retur 7 hari</a> · <a href="#koleksi">Panduan ukuran</a>
+    <p>Batik Sekar, Lasem.</p>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>

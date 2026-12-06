@@ -1,0 +1,207 @@
+family,category,class,tone,weights,subsets,license,body_ok,commonness,best_for
+Inter,Sans,neo-grotesk,netral;teknis,100;200;300;400;500;600;700;800;900,cyrillic;greek;latin;latin-ext;vietnamese,OFL,1,2,"UI, dashboard, body text"
+Inter Tight,Sans,neo-grotesk,teknis;tegas,100;200;300;400;500;600;700;800;900,cyrillic;greek;latin;latin-ext;vietnamese,OFL,0,1,Tight UI headline
+Roboto,Sans,neo-grotesk,netral,100;200;300;400;500;600;700;800;900,cyrillic;greek;latin;latin-ext;vietnamese,OFL,1,2,"Android, neutral UI"
+Open Sans,Sans,humanist,netral,300;400;500;600;700;800,cyrillic;greek;hebrew;latin;latin-ext;vietnamese,OFL,1,2,"Neutral body, gov, long text"
+Lato,Sans,humanist,netral;hangat,100;300;400;700;900,latin;latin-ext,OFL,1,1,"Neutral body, corporate"
+Hanken Grotesk,Sans,neo-grotesk,netral;presisi,100;200;300;400;500;600;700;800;900,latin;latin-ext;vietnamese,OFL,1,0,"Neutral grotesk, product"
+Geist,Sans,neo-grotesk,teknis;presisi,100;200;300;400;500;600;700;800;900,cyrillic;latin;latin-ext,OFL,1,0,"Tech UI, SaaS"
+Mona Sans,Sans,neo-grotesk,teknis;tegas,200;300;400;500;600;700;800;900,latin;latin-ext;vietnamese,OFL,1,0,"Product UI, devtools"
+Hubot Sans,Sans,wide,teknis;tegas,200;300;400;500;600;700;800;900,latin;latin-ext;vietnamese,OFL,0,0,Wide tech headline
+Instrument Sans,Sans,neo-grotesk,netral;presisi,400;500;600;700,latin;latin-ext,OFL,1,0,"Product UI, agency"
+Public Sans,Sans,neo-grotesk,netral;formal,100;200;300;400;500;600;700;800;900,latin;latin-ext;vietnamese,OFL,1,0,"Government, public service"
+IBM Plex Sans,Sans,neo-grotesk,teknis;formal,100;200;300;400;500;600;700,cyrillic;greek;latin;latin-ext;vietnamese,OFL,1,0,"Enterprise, technical"
+IBM Plex Sans Condensed,Sans,condensed,teknis;industri,100;200;300;400;500;600;700,latin;latin-ext;vietnamese,OFL,1,0,Dense enterprise tables
+Red Hat Display,Sans,neo-grotesk,teknis;tegas,300;400;500;600;700;800;900,latin;latin-ext,OFL,0,0,Corporate headline
+Red Hat Text,Sans,neo-grotesk,teknis;netral,300;400;500;600;700,latin;latin-ext,OFL,1,0,Corporate body
+Schibsted Grotesk,Sans,neo-grotesk,editorial;tegas,400;500;600;700;800;900,latin;latin-ext,OFL,1,0,"Media, news UI"
+Libre Franklin,Sans,neo-grotesk,editorial;formal,100;200;300;400;500;600;700;800;900,cyrillic;latin;latin-ext;vietnamese,OFL,1,0,"News sans, civic"
+Work Sans,Sans,neo-grotesk,netral;editorial,100;200;300;400;500;600;700;800;900,latin;latin-ext;vietnamese,OFL,1,0,"Editorial body, agency"
+Archivo,Sans,neo-grotesk,industri;tegas;presisi,100;200;300;400;500;600;700;800;900,latin;latin-ext;vietnamese,OFL,1,0,"Grid headline, B2B, automotive"
+Archivo Black,Sans,display-heavy,tegas;energik,400,latin;latin-ext,OFL,0,0,Heavy grotesk headline
+Archivo Narrow,Sans,condensed,industri;presisi,400;500;600;700,latin;latin-ext;vietnamese,OFL,1,0,"Dense tables, news"
+Chivo,Sans,neo-grotesk,tegas;industri,100;200;300;400;500;600;700;800;900,latin;latin-ext;vietnamese,OFL,1,0,"Grotesk headline, news"
+Chivo Mono,Mono,mono,teknis,100;200;300;400;500;600;700;800;900,latin;latin-ext;vietnamese,OFL,0,0,Mono accent for Chivo
+Familjen Grotesk,Sans,grotesk-character,tegas;editorial,400;500;600;700,latin;latin-ext;vietnamese,OFL,1,0,Characterful grotesk headline
+Host Grotesk,Sans,neo-grotesk,netral;teknis,300;400;500;600;700;800,latin;latin-ext,OFL,1,0,Modern product UI
+Funnel Display,Display,grotesk-character,teknis;playful,300;400;500;600;700;800,latin;latin-ext,OFL,0,0,Tech brand headline
+Funnel Sans,Sans,neo-grotesk,teknis;netral,300;400;500;600;700;800,latin;latin-ext,OFL,1,0,Body for Funnel Display
+Golos Text,Sans,neo-grotesk,netral,400;500;600;700;800;900,cyrillic;latin;latin-ext,OFL,1,0,UI body
+Wix Madefor Display,Sans,neo-grotesk,netral;ramah,400;500;600;700;800,cyrillic;latin;latin-ext;vietnamese,OFL,0,0,Headline
+Wix Madefor Text,Sans,neo-grotesk,netral;ramah,400;500;600;700;800,cyrillic;latin;latin-ext;vietnamese,OFL,1,0,UI body
+Reddit Sans,Sans,neo-grotesk,ramah;netral,200;300;400;500;600;700;800;900,latin;latin-ext;vietnamese,OFL,1,0,Community UI
+Radio Canada,Sans,humanist,ramah;formal,300;400;500;600;700,latin;latin-ext;vietnamese,OFL,1,0,"Civic, readable body"
+Onest,Sans,neo-grotesk,netral;ramah,100;200;300;400;500;600;700;800;900,cyrillic;latin;latin-ext,OFL,1,0,"Modern UI, fintech"
+Geologica,Sans,neo-grotesk,teknis;tegas,100;200;300;400;500;600;700;800;900,cyrillic;greek;latin;latin-ext;vietnamese,OFL,1,0,"Variable grotesk, product"
+Albert Sans,Sans,geometric,netral;mewah,100;200;300;400;500;600;700;800;900,latin;latin-ext,OFL,1,0,"Scandinavian clean, lifestyle"
+Be Vietnam Pro,Sans,neo-grotesk,netral;ramah,100;200;300;400;500;600;700;800;900,latin;latin-ext;vietnamese,OFL,1,0,"UI with diacritics, consumer"
+Noto Sans,Sans,humanist,netral,100;200;300;400;500;600;700;800;900,cyrillic;devanagari;greek;latin;latin-ext;vietnamese,OFL,1,1,Multi-script body
+Heebo,Sans,neo-grotesk,netral,100;200;300;400;500;600;700;800;900,hebrew;latin;latin-ext,OFL,1,0,"Clean UI, Hebrew/Latin"
+Assistant,Sans,humanist,netral,200;300;400;500;600;700;800,hebrew;latin;latin-ext,OFL,1,0,Latin + Hebrew body
+Rubik,Sans,rounded,ramah;playful,300;400;500;600;700;800;900,arabic;cyrillic;hebrew;latin;latin-ext,OFL,1,1,"Rounded UI, gaming, consumer"
+Overpass,Sans,neo-grotesk,formal;industri,100;200;300;400;500;600;700;800;900,cyrillic;latin;latin-ext;vietnamese,OFL,1,0,"Signage, transport"
+Space Grotesk,Sans,grotesk-character,teknis;playful,300;400;500;600;700,latin;latin-ext;vietnamese,OFL,0,1,"Tech, crypto, devtools headline"
+Bricolage Grotesque,Sans,grotesk-character,playful;hangat,200;300;400;500;600;700;800,latin;latin-ext;vietnamese,OFL,0,1,"Friendly display, F&B, kids, media"
+Syne,Sans,grotesk-character,energik;editorial,400;500;600;700;800,greek;latin;latin-ext,OFL,0,0,"Art, creative agency display"
+Epilogue,Sans,grotesk-character,editorial;tegas,100;200;300;400;500;600;700;800;900,latin;latin-ext;vietnamese,OFL,1,0,"Editorial grotesk, agency"
+Darker Grotesque,Sans,grotesk-character,editorial;mewah,300;400;500;600;700;800;900,latin;latin-ext;vietnamese,OFL,0,0,Thin fashion grotesk headline
+Karla,Sans,grotesk-character,playful;ramah,200;300;400;500;600;700;800,latin;latin-ext,OFL,1,0,"Quirky body, indie"
+Spline Sans,Sans,grotesk-character,teknis;ramah,300;400;500;600;700,latin;latin-ext,OFL,1,0,Tech brand
+Anybody,Display,wide,energik;playful,100;200;300;400;500;600;700;800;900,latin;latin-ext;vietnamese,OFL,0,0,Variable width display
+Poppins,Sans,geometric,ramah;netral,100;200;300;400;500;600;700;800;900,devanagari;latin;latin-ext,OFL,1,2,"Consumer app, geometric"
+Montserrat,Sans,geometric,netral;tegas,100;200;300;400;500;600;700;800;900,cyrillic;latin;latin-ext;vietnamese,OFL,1,2,"Luxury body, signage"
+Plus Jakarta Sans,Sans,geometric,ramah;netral,200;300;400;500;600;700;800,latin;latin-ext;vietnamese,OFL,1,1,"UI Indonesia, startup, body"
+DM Sans,Sans,geometric,netral;ramah,100;200;300;400;500;600;700;800;900,latin;latin-ext,OFL,1,1,"Clean UI, SaaS"
+Outfit,Sans,geometric,ramah;netral,100;200;300;400;500;600;700;800;900,latin;latin-ext,OFL,1,1,"Geometric headline, consumer"
+Urbanist,Sans,geometric,netral;mewah,100;200;300;400;500;600;700;800;900,latin;latin-ext,OFL,1,0,"Geometric display, real estate"
+Sora,Sans,geometric,teknis;netral,100;200;300;400;500;600;700;800,latin;latin-ext,OFL,1,0,"Tech headline, AI"
+Manrope,Sans,geometric,netral;teknis,200;300;400;500;600;700;800,cyrillic;greek;latin;latin-ext;vietnamese,OFL,1,1,"Fintech UI, modern"
+Lexend,Sans,geometric,ramah;tenang,100;200;300;400;500;600;700;800;900,latin;latin-ext;vietnamese,OFL,1,0,"Readability, education"
+Lexend Deca,Sans,geometric,ramah;tenang,100;200;300;400;500;600;700;800;900,latin;latin-ext;vietnamese,OFL,1,0,Readable UI
+Raleway,Sans,geometric,mewah,100;200;300;400;500;600;700;800;900,cyrillic;latin;latin-ext;vietnamese,OFL,0,1,"Elegant thin headline, beauty"
+Josefin Sans,Sans,geometric,mewah;tradisional,100;200;300;400;500;600;700,latin;latin-ext;vietnamese,OFL,0,0,"Vintage geometric, boutique"
+Kanit,Sans,geometric,tegas;energik,100;200;300;400;500;600;700;800;900,latin;latin-ext;thai;vietnamese,OFL,0,0,"Bold headline, sports, Thai/Latin"
+Figtree,Sans,geometric,ramah;netral,300;400;500;600;700;800;900,latin;latin-ext,OFL,1,0,"Friendly UI, SaaS"
+Gantari,Sans,geometric,ramah;netral,100;200;300;400;500;600;700;800;900,latin;latin-ext,OFL,1,0,Friendly geometric UI
+Afacad,Sans,geometric,netral;editorial,400;500;600;700,latin;latin-ext;vietnamese,OFL,1,0,Compact geometric text
+Alexandria,Sans,geometric,tegas;netral,100;200;300;400;500;600;700;800;900,arabic;latin;latin-ext;vietnamese,OFL,1,0,Latin + Arabic geometric
+Source Sans 3,Sans,humanist,netral;formal,200;300;400;500;600;700;800;900,cyrillic;greek;latin;latin-ext;vietnamese,OFL,1,0,"Long text, docs"
+Cabin,Sans,humanist,ramah,400;500;600;700,latin;latin-ext;vietnamese,OFL,1,0,"Humanist body, outdoor"
+Mulish,Sans,humanist,netral;mewah,200;300;400;500;600;700;800;900,cyrillic;latin;latin-ext;vietnamese,OFL,1,0,"Minimal body, wellness"
+Nunito Sans,Sans,humanist,ramah;netral,200;300;400;500;600;700;800;900,cyrillic;latin;latin-ext;vietnamese,OFL,1,0,"Clean body, health"
+Atkinson Hyperlegible,Sans,humanist,tenang;formal,400;700,latin;latin-ext,OFL,1,0,"Accessibility, low vision"
+Atkinson Hyperlegible Next,Sans,humanist,tenang;formal,200;300;400;500;600;700;800,latin;latin-ext,OFL,1,0,"Accessibility, low vision"
+Inclusive Sans,Sans,humanist,tenang;ramah,300;400;500;600;700,latin;latin-ext;vietnamese,OFL,1,0,Accessible body
+Merriweather Sans,Sans,humanist,netral;formal,300;400;500;600;700;800,latin;latin-ext;vietnamese,OFL,1,0,Readable body
+Encode Sans,Sans,humanist,netral;teknis,100;200;300;400;500;600;700;800;900,latin;latin-ext;vietnamese,OFL,1,0,Width family UI
+Encode Sans Condensed,Sans,condensed,industri,100;200;300;400;500;600;700;800;900,latin;latin-ext;vietnamese,OFL,1,0,Dense UI
+Encode Sans Expanded,Sans,wide,tegas;teknis,100;200;300;400;500;600;700;800;900,latin;latin-ext;vietnamese,OFL,0,0,Wide headline
+Readex Pro,Sans,geometric,netral;ramah,200;300;400;500;600;700,arabic;latin;latin-ext;vietnamese,OFL,1,0,Latin + Arabic UI
+Cairo,Sans,humanist,netral;ramah,200;300;400;500;600;700;800;900,arabic;latin;latin-ext,OFL,1,0,Arabic + Latin UI
+Tajawal,Sans,geometric,netral,200;300;400;500;700;800;900,arabic;latin,OFL,1,0,"Arabic + Latin UI, modern"
+IBM Plex Sans Arabic,Sans,neo-grotesk,teknis;formal,100;200;300;400;500;600;700,arabic;latin;latin-ext,OFL,1,0,Arabic + Latin enterprise UI
+IBM Plex Sans Hebrew,Sans,neo-grotesk,teknis;formal,100;200;300;400;500;600;700,hebrew;latin;latin-ext,OFL,1,0,Hebrew + Latin enterprise UI
+Noto Sans Arabic,Sans,humanist,netral,100;200;300;400;500;600;700;800;900,arabic;latin;latin-ext,OFL,1,0,Arabic UI body
+Noto Sans Hebrew,Sans,humanist,netral,100;200;300;400;500;600;700;800;900,hebrew;latin;latin-ext,OFL,1,0,Hebrew UI body
+Vazirmatn,Sans,neo-grotesk,netral,100;200;300;400;500;600;700;800;900,arabic;latin;latin-ext,OFL,1,0,Persian/Arabic + Latin UI
+Almarai,Sans,geometric,netral;ramah,300;400;700;800,arabic;latin,OFL,1,0,Arabic UI
+Changa,Sans,condensed,tegas;energik,200;300;400;500;600;700;800,arabic;latin;latin-ext,OFL,0,0,Arabic + Latin display
+El Messiri,Sans,geometric,hangat;tradisional,400;500;600;700,arabic;cyrillic;latin;latin-ext,OFL,0,0,Arabic + Latin display
+Mada,Sans,humanist,netral,200;300;400;500;600;700;800;900,arabic;latin;latin-ext,OFL,1,0,Arabic UI
+Noto Kufi Arabic,Sans,geometric,tegas;formal,100;200;300;400;500;600;700;800;900,arabic;latin;latin-ext,OFL,0,0,Arabic UI headline
+Reem Kufi,Sans,geometric,tradisional,400;500;600;700,arabic;latin;latin-ext;vietnamese,OFL,0,0,"Kufi display, Islamic brand"
+Nunito,Sans,rounded,ramah;playful,200;300;400;500;600;700;800;900,cyrillic;latin;latin-ext;vietnamese,OFL,1,1,"Rounded friendly, kids, health"
+Quicksand,Sans,rounded,ramah;playful,300;400;500;600;700,latin;latin-ext;vietnamese,OFL,0,1,"Soft rounded, baby, kids"
+Fredoka,Sans,rounded,playful,300;400;500;600;700,hebrew;latin;latin-ext,OFL,0,0,"Playful rounded, kids, games"
+Baloo 2,Display,rounded,playful;energik,400;500;600;700;800,devanagari;latin;latin-ext;vietnamese,OFL,0,0,"Playful rounded, kids, Indic/Latin"
+Varela Round,Sans,rounded,ramah,400,hebrew;latin;latin-ext;vietnamese,OFL,1,0,Rounded body
+M PLUS Rounded 1c,Sans,rounded,ramah;tenang,100;300;400;500;700;800;900,cyrillic;greek;hebrew;latin;latin-ext;vietnamese,OFL,1,0,Rounded UI
+Zen Maru Gothic,Sans,rounded,tenang;ramah,300;400;500;700;900,cyrillic;greek;latin;latin-ext,OFL,1,0,Calm rounded
+Barlow,Sans,neo-grotesk,industri;tegas,100;200;300;400;500;600;700;800;900,latin;latin-ext;vietnamese,OFL,1,0,"Industrial, logistics"
+Barlow Condensed,Sans,condensed,industri;energik,100;200;300;400;500;600;700;800;900,latin;latin-ext;vietnamese,OFL,0,0,"Dense data, sports, signage"
+Barlow Semi Condensed,Sans,condensed,industri,100;200;300;400;500;600;700;800;900,latin;latin-ext;vietnamese,OFL,1,0,Dense UI
+Oswald,Sans,condensed,tegas,200;300;400;500;600;700,cyrillic;latin;latin-ext;vietnamese,OFL,0,1,"Condensed headline, sports"
+Antonio,Sans,condensed,tegas;industri,100;200;300;400;500;600;700,latin;latin-ext,OFL,0,0,Tall condensed headline
+Fjalla One,Sans,condensed,tegas,400,latin;latin-ext;vietnamese,OFL,0,0,Condensed headline
+Anton,Sans,condensed,energik;tegas,400,latin;latin-ext;vietnamese,OFL,0,0,"Poster headline, esports"
+Bebas Neue,Sans,condensed,energik;tegas,400,latin;latin-ext,OFL,0,1,"Poster caps, promo"
+Teko,Sans,condensed,energik;teknis,300;400;500;600;700,devanagari;latin;latin-ext,OFL,0,0,Sport/tech condensed
+Saira,Sans,techno,teknis;energik,100;200;300;400;500;600;700;800;900,latin;latin-ext;vietnamese,OFL,1,0,Tech/sport UI
+Saira Condensed,Sans,condensed,energik;teknis,100;200;300;400;500;600;700;800;900,latin;latin-ext;vietnamese,OFL,0,0,Sport scoreboards
+Unbounded,Sans,wide,energik;playful,200;300;400;500;600;700;800;900,cyrillic;latin;latin-ext;vietnamese,OFL,0,0,"Wide display, Gen-Z, events"
+Krona One,Sans,wide,tegas;teknis,400,latin;latin-ext,OFL,0,0,Wide display
+Lexend Zetta,Sans,wide,teknis,100;200;300;400;500;600;700;800;900,latin;latin-ext;vietnamese,OFL,0,0,Wide labels
+Michroma,Sans,wide,teknis;presisi,400,latin;latin-ext,OFL,0,0,Automotive/tech labels
+Chakra Petch,Sans,techno,teknis;energik,300;400;500;600;700,latin;latin-ext;thai;vietnamese,OFL,0,0,"Techy angular, esports"
+Rajdhani,Sans,techno,teknis,300;400;500;600;700,devanagari;latin;latin-ext,OFL,0,0,"Squared tech, gaming UI"
+Exo 2,Sans,techno,teknis;energik,100;200;300;400;500;600;700;800;900,cyrillic;latin;latin-ext;vietnamese,OFL,0,0,"Sci-fi, gaming, EV"
+Orbitron,Sans,techno,teknis,400;500;600;700;800;900,latin,OFL,0,0,"Futuristic display, short labels only"
+Oxanium,Display,techno,teknis;energik,200;300;400;500;600;700;800,latin;latin-ext,OFL,0,0,Gaming UI
+Tomorrow,Sans,techno,teknis,100;200;300;400;500;600;700;800;900,latin;latin-ext,OFL,1,0,Tech UI
+Bai Jamjuree,Sans,techno,teknis;netral,200;300;400;500;600;700,latin;latin-ext;thai;vietnamese,OFL,1,0,Tech UI
+Russo One,Sans,techno,energik;tegas,400,cyrillic;latin;latin-ext,OFL,0,0,Sport/gaming display
+Kode Mono,Mono,mono,teknis;playful,400;500;600;700,latin;latin-ext,OFL,0,0,Display mono
+IBM Plex Mono,Mono,mono,teknis;formal,100;200;300;400;500;600;700,cyrillic;latin;latin-ext;vietnamese,OFL,0,0,"Numbers, code, data"
+JetBrains Mono,Mono,mono,teknis,100;200;300;400;500;600;700;800,cyrillic;greek;latin;latin-ext;vietnamese,OFL,0,0,"Code, devtools"
+Space Mono,Mono,mono,teknis;playful,400;700,latin;latin-ext;vietnamese,OFL,0,0,"Retro tech, crypto"
+Fira Code,Mono,mono,teknis,300;400;500;600;700,cyrillic;greek;latin;latin-ext,OFL,0,0,Code ligatures
+Roboto Mono,Mono,mono,teknis;netral,100;200;300;400;500;600;700,cyrillic;greek;latin;latin-ext;vietnamese,OFL,0,0,"Data, Android"
+Source Code Pro,Mono,mono,teknis,200;300;400;500;600;700;800;900,cyrillic;greek;latin;latin-ext;vietnamese,OFL,0,0,"Code, docs"
+DM Mono,Mono,mono,teknis;netral,300;400;500,latin;latin-ext,OFL,0,0,Clean data labels
+Geist Mono,Mono,mono,teknis;presisi,100;200;300;400;500;600;700;800;900,cyrillic;latin;latin-ext,OFL,0,0,"Tech, SaaS numbers"
+Red Hat Mono,Mono,mono,teknis;formal,300;400;500;600;700,latin;latin-ext,OFL,0,0,Corporate data
+Martian Mono,Mono,mono,teknis;tegas,100;200;300;400;500;600;700;800,cyrillic;latin;latin-ext,OFL,0,0,Wide tech mono
+Fragment Mono,Mono,mono,teknis;netral,400,latin;latin-ext,OFL,0,0,"Neutral mono, product"
+Azeret Mono,Mono,mono,teknis,100;200;300;400;500;600;700;800;900,latin;latin-ext,OFL,0,0,Data-dense UI
+Ubuntu Mono,Mono,mono,teknis,400;700,cyrillic;greek;latin;latin-ext,UFL,0,0,Terminal
+Inconsolata,Mono,mono,teknis,200;300;400;500;600;700;800;900,latin;latin-ext;vietnamese,OFL,0,0,"Code, terminal"
+Noto Sans Mono,Sans,mono,netral,100;200;300;400;500;600;700;800;900,cyrillic;greek;latin;latin-ext;vietnamese,OFL,0,0,Multi-script mono
+Reddit Mono,Mono,mono,teknis;ramah,200;300;400;500;600;700;800;900,latin;latin-ext;vietnamese,OFL,0,0,Friendly mono
+Sometype Mono,Mono,mono,teknis;editorial,400;500;600;700,latin;latin-ext,OFL,0,0,Editorial mono
+Spline Sans Mono,Mono,mono,teknis,300;400;500;600;700,latin;latin-ext,OFL,0,0,Mono for Spline Sans
+Victor Mono,Mono,mono,teknis;playful,100;200;300;400;500;600;700,cyrillic;greek;latin;latin-ext;vietnamese,OFL,0,0,Code with cursive italics
+Atkinson Hyperlegible Mono,Sans,mono,tenang;formal,200;300;400;500;600;700;800,latin;latin-ext,OFL,0,0,Accessible numbers
+Courier Prime,Mono,mono,editorial;tradisional,400;700,latin;latin-ext,OFL,0,0,Typewriter accent
+Recursive,Sans,mono,teknis;playful,300;400;500;600;700;800;900,latin;latin-ext;vietnamese,OFL,1,0,Sans/mono variable
+Zilla Slab,Serif,slab,editorial;tegas,300;400;500;600;700,latin;latin-ext,OFL,0,0,"Slab headline, media"
+Roboto Slab,Serif,slab,tegas;netral,100;200;300;400;500;600;700;800;900,cyrillic;greek;latin;latin-ext;vietnamese,Apache-2.0,0,0,"Slab headline, practical"
+Bitter,Serif,slab,hangat;editorial,100;200;300;400;500;600;700;800;900,cyrillic;latin;latin-ext;vietnamese,OFL,1,0,"Slab body, readable"
+Arvo,Serif,slab,tegas;tradisional,400;700,latin,OFL,0,0,"Geometric slab, signage"
+Aleo,Serif,slab,hangat;editorial,100;200;300;400;500;600;700;800;900,latin;latin-ext;vietnamese,OFL,1,0,Soft slab body
+Josefin Slab,Serif,slab,tradisional;mewah,100;200;300;400;500;600;700,latin,OFL,0,0,Vintage slab
+Lora,Serif,serif-text,hangat;editorial,400;500;600;700,cyrillic;latin;latin-ext;vietnamese,OFL,1,0,"Readable serif body, blog"
+Merriweather,Serif,serif-text,editorial;formal,300;400;500;600;700;800;900,cyrillic;latin;latin-ext;vietnamese,OFL,1,0,Long-read serif body
+Libre Baskerville,Serif,serif-text,formal;tradisional,400;500;600;700,latin;latin-ext,OFL,1,0,"Classic body, law, books"
+Libre Caslon Text,Serif,serif-text,formal;tradisional,400;700,latin;latin-ext,OFL,1,0,"Traditional body, legal"
+EB Garamond,Serif,serif-text,tradisional;mewah,400;500;600;700;800,cyrillic;greek;latin;latin-ext;vietnamese,OFL,1,0,"Classic book serif, foundation"
+Crimson Pro,Serif,serif-text,editorial;tradisional,200;300;400;500;600;700;800;900,latin;latin-ext;vietnamese,OFL,1,0,"Book body, literature"
+Source Serif 4,Serif,serif-text,editorial;formal,200;300;400;500;600;700;800;900,cyrillic;greek;latin;latin-ext;vietnamese,OFL,1,0,"Editorial body, news"
+Newsreader,Serif,serif-text,editorial;formal,200;300;400;500;600;700;800,latin;latin-ext;vietnamese,OFL,1,0,News headline + body
+Literata,Serif,serif-text,editorial;tenang,200;300;400;500;600;700;800;900,cyrillic;greek;latin;latin-ext;vietnamese,OFL,1,0,E-reading body
+Spectral,Serif,serif-text,editorial;mewah,200;300;400;500;600;700;800,cyrillic;latin;latin-ext;vietnamese,OFL,1,0,"Screen serif body, publishing"
+Noto Serif,Serif,serif-text,formal,100;200;300;400;500;600;700;800;900,cyrillic;greek;latin;latin-ext;vietnamese,OFL,1,0,Multi-script serif body
+PT Serif,Serif,serif-text,formal,400;700,cyrillic;latin;latin-ext,OFL,1,0,"Formal body, gov docs"
+IBM Plex Serif,Serif,serif-text,formal;teknis,100;200;300;400;500;600;700,cyrillic;latin;latin-ext;vietnamese,OFL,1,0,Corporate serif body
+Gelasio,Serif,serif-text,formal,400;500;600;700,latin;latin-ext;vietnamese,OFL,1,0,Georgia-metric body
+Petrona,Serif,serif-text,editorial;hangat,100;200;300;400;500;600;700;800;900,latin;latin-ext;vietnamese,OFL,1,0,Editorial body
+Besley,Serif,serif-text,tradisional;hangat,400;500;600;700;800;900,latin;latin-ext,OFL,0,0,Clarendon-style headline
+Brygada 1918,Serif,serif-text,tradisional;formal,400;500;600;700,cyrillic;greek;latin;latin-ext;vietnamese,OFL,1,0,Heritage serif
+Hedvig Letters Serif,Serif,serif-text,editorial;teknis,400,latin;latin-ext,OFL,1,0,Modern optical serif
+Hedvig Letters Sans,Sans,neo-grotesk,editorial;netral,400,latin;latin-ext,OFL,1,0,Sans pair for Hedvig Serif
+Castoro,Serif,serif-text,tradisional;formal,400,latin;latin-ext,OFL,1,0,Dutch-style body
+Roboto Serif,Serif,serif-text,netral;formal,100;200;300;400;500;600;700;800;900,cyrillic;latin;latin-ext;vietnamese,OFL,1,0,UI serif
+Frank Ruhl Libre,Serif,serif-text,formal;editorial,300;400;500;600;700;800;900,hebrew;latin;latin-ext,OFL,1,0,Latin + Hebrew serif
+Noto Serif Hebrew,Serif,serif-text,formal,100;200;300;400;500;600;700;800;900,hebrew;latin;latin-ext,OFL,1,0,Hebrew serif body
+Abhaya Libre,Serif,serif-text,tradisional,400;500;600;700;800,latin;latin-ext,OFL,1,0,Latin + Sinhala serif
+Ibarra Real Nova,Serif,serif-text,tradisional;mewah,400;500;600;700,latin;latin-ext,OFL,1,0,Spanish-heritage serif
+Fraunces,Serif,serif-display,hangat;editorial,100;200;300;400;500;600;700;800;900,latin;latin-ext;vietnamese,OFL,0,2,"Warm serif display, fintech trust, F&B"
+Instrument Serif,Serif,serif-display,editorial;mewah,400,latin;latin-ext,OFL,0,1,"Editorial display, agency"
+DM Serif Display,Serif,serif-display,mewah;editorial,400,latin;latin-ext,OFL,0,0,"High-contrast headline, beauty"
+DM Serif Text,Serif,serif-text,mewah;editorial,400,latin;latin-ext,OFL,1,0,Serif body pair for DM Serif Display
+Gloock,Serif,serif-display,editorial;tegas,400,latin;latin-ext,OFL,0,0,"High-contrast display, fashion"
+Young Serif,Serif,serif-display,hangat;tradisional,400,latin;latin-ext,OFL,0,0,"Retro warm serif, cafe"
+Libre Caslon Display,Serif,serif-display,mewah;formal,400,latin;latin-ext,OFL,0,0,Caslon display
+Cormorant Garamond,Serif,serif-display,mewah;tradisional,300;400;500;600;700,cyrillic;latin;latin-ext;vietnamese,OFL,0,1,"Luxury display, hotel, fashion"
+Cormorant,Serif,serif-display,mewah,300;400;500;600;700,cyrillic;latin;latin-ext;vietnamese,OFL,0,0,"Luxury display, editorial"
+Gilda Display,Serif,serif-display,mewah,400,latin;latin-ext,OFL,0,0,Hospitality display
+Italiana,Sans,serif-display,mewah,400,latin,OFL,0,0,Thin luxury display
+Amiri,Serif,serif-text,tradisional;formal,400;700,arabic;latin;latin-ext,OFL,1,0,"Arabic naskh, Quran text, Islamic"
+Noto Naskh Arabic,Serif,serif-text,formal,400;500;600;700,arabic;latin;latin-ext,OFL,1,0,Arabic body
+Lateef,Serif,serif-text,tradisional,200;300;400;500;600;700;800,arabic;latin;latin-ext,OFL,1,0,Arabic naskh body
+Scheherazade New,Serif,serif-text,tradisional,400;500;600;700,arabic;latin;latin-ext,OFL,1,0,"Arabic body, religious text"
+Playfair Display,Serif,didone,mewah;editorial,400;500;600;700;800;900,cyrillic;latin;latin-ext;vietnamese,OFL,0,2,Classic luxury headline
+Playfair,Serif,didone,mewah;editorial,300;400;500;600;700;800;900,cyrillic;latin;latin-ext;vietnamese,OFL,0,0,Optical-size didone
+Bodoni Moda,Serif,didone,mewah,400;500;600;700;800;900,latin;latin-ext,OFL,0,0,"Fashion, magazine display"
+Libre Bodoni,Serif,didone,mewah;formal,400;500;600;700,latin;latin-ext;vietnamese,OFL,1,0,Fashion body serif
+Prata,Serif,didone,mewah,400,cyrillic;latin;vietnamese,OFL,0,0,"Didone display, wedding"
+Cinzel,Serif,serif-inscription,tradisional;mewah,400;500;600;700;800;900,latin;latin-ext,OFL,0,0,"Inscription caps, heritage, short only"
+Marcellus,Serif,serif-inscription,tradisional;tenang,400,latin;latin-ext,OFL,0,0,"Classical caps, spa, heritage"
+Abril Fatface,Display,display-heavy,editorial;energik,400,latin;latin-ext,OFL,0,0,"Poster display, magazine"
+Righteous,Display,display-heavy,playful;energik,400,latin;latin-ext,OFL,0,0,"Retro display, music"
+Bungee,Display,display-heavy,energik;playful,400,latin;latin-ext;vietnamese,OFL,0,0,"Signage display, street food"
+Dela Gothic One,Display,display-heavy,energik;tegas,400,cyrillic;greek;latin;latin-ext;vietnamese,OFL,0,0,"Heavy display, Gen-Z"
+Press Start 2P,Display,pixel,playful,400,cyrillic;greek;latin;latin-ext,OFL,0,0,"Pixel, retro games, labels only"
+Silkscreen,Display,pixel,playful;teknis,400;700,latin;latin-ext,OFL,0,0,"Pixel labels, gaming"
+Caveat,Handwriting,script,hangat;playful,400;500;600;700,cyrillic;latin;latin-ext,OFL,0,0,"Handwritten accent, notes"
+Patrick Hand,Handwriting,script,playful;hangat,400,latin;latin-ext;vietnamese,OFL,0,0,"Casual handwritten, kids"
+Kalam,Handwriting,script,hangat,300;400;700,devanagari;latin;latin-ext,OFL,0,0,"Handwritten, informal"

@@ -1,0 +1,86 @@
+query,expected,lang,note
+kids education learning app,edu-kids,en,bug v10: was app-undangan-digital
+toko online batik UMKM,ecom-batik,id,bug v10: was ecom-umkm-store
+aplikasi belajar anak,edu-kids,id,
+online course platform,edu-online-course,en,
+coding bootcamp career,edu-bootcamp,en,
+university admission website,edu-kampus,en,
+language course app,edu-kursus-bahasa,en,
+bimbel persiapan UTBK,edu-bimbel,id,
+pendaftaran santri pesantren,edu-pesantren,id,
+dental clinic booking,health-dental,en,
+klinik gigi,health-dental,id,
+mental health journaling app,health-mental,en,
+telemedicine doctor consultation,health-telemedicine,en,
+pharmacy medicine delivery,health-pharmacy,en,
+posyandu tumbuh kembang balita,health-posyandu,id,
+jamu herbal tradisional,health-jamu-herbal,id,
+luxury hotel website,hosp-hotel-luxury,en,
+coffee shop website,hosp-cafe,en,
+kedai kopi,hosp-cafe,id,single ID word not in data in v10
+bakery pre-order cakes,hosp-bakery,en,
+katering nasi box kantor,hosp-catering,id,
+travel umrah haji,hosp-umrah,id,
+wedding organizer venue,hosp-wedding,en,
+concert ticketing festival,events-ticketing,en,
+B2B SaaS analytics dashboard,saas-b2b-dashboard,en,
+AI writing tool,saas-ai-tool,en,
+developer API documentation,saas-devtools,en,
+HR people management software,saas-hr,en,
+kasir toko UMKM,saas-pos-umkm,id,
+invoice dan pembukuan UMKM,saas-akuntansi-umkm,id,
+crypto exchange trading,crypto-exchange,en,
+personal finance budgeting app,app-finance-personal,en,
+fitness workout tracker app,app-fitness,en,
+ride hailing taxi app,app-ride-hailing,en,
+ojek online,app-ride-hailing,id,
+digital wedding invitation,app-undangan-digital,en,
+undangan pernikahan digital,app-undangan-digital,id,
+real estate agent listing portal,realestate-agent,en,
+perumahan KPR subsidi,realestate-perumahan,id,
+car rental booking,auto-rental,en,
+bengkel motor,auto-bengkel-motor,id,
+electric motorcycle,auto-motor-listrik,en,
+courier package tracking,log-ekspedisi,en,
+cek ongkir dan lacak resi,log-ekspedisi,id,
+law firm website,legal-lawfirm,en,
+podcast platform,media-podcast,en,
+donation charity campaign,nonprofit-donation,en,
+aplikasi zakat infak sedekah online,nonprofit-zakat,id,
+esports tournament,gaming-esports,en,
+grocery delivery app,ecom-grocery,en,
+skincare brand online store,ecom-skincare-local,en,
+toko online UMKM,ecom-umkm-store,id,guard: UMKM store must not lose to batik
+jual baju muslim dan hijab,ecom-modest-fashion,id,
+toko bahan bangunan,ecom-toko-bangunan,id,
+beauty salon booking,local-beauty,en,
+sewa lapangan futsal,local-sport-venue,id,
+laundry kiloan antar jemput,local-laundry,id,
+fish farming aquaculture monitoring,agri-aquaculture,en,
+marketplace hasil tani petani,agri-marketplace,id,
+e-wallet pembayaran QRIS mobile,fintech-ewallet,id,
+beli emas digital,fintech-emas-digital,id,
+pinjaman online P2P,fintech-p2p-lending,id,
+bayar pajak PBB PKB,gov-pajak-daerah,id,
+surat keterangan desa,gov-layanan-desa,id,
+fashion,ecom-fashion,en,v10 REG
+news media,media-news,en,v10 REG
+fintech BPR,fintech-bpr,id,v10 REG
+kost,realestate-kost,id,v10 REG
+zakat,nonprofit-zakat,id,v10 REG
+umrah,hosp-umrah,id,v10 REG
+hijab,ecom-modest-fashion,id,v10 REG
+bank syariah,fintech-syariah-bank,id,v10 REG
+laundry,local-laundry,id,v10 REG
+hotel luxury,hosp-hotel-luxury,en,v10 REG
+payment,fintech-payment,en,v10 REG
+e-wallet,fintech-ewallet,en,v10 REG
+children reading game,edu-kids,en,held-out check v10.1
+car dealership website,auto-dealer,en,held-out check v10.1
+toko sepatu online,ecom-fashion,id,held-out check v10.1
+web portofolio desainer,agency-creative,id,held-out check v10.1
+aplikasi absensi karyawan,saas-hr,id,held-out check v10.1
+crypto wallet app,crypto-wallet,en,held-out check v10.1
+software house konsultan IT,agency-software-house,id,v14: was hosp-restaurant
+IT consulting and custom app development,agency-software-house,en,v14
+jasa pembuatan aplikasi web dan mobile,agency-software-house,id,v14

@@ -1,0 +1,6 @@
+fixture,kind,scan_must_have,shot_must_have,notes
+slop-saas,slop,HF1;HF3;HF5;HF6;S1;S2;S3;S4,OVF;REP;CON;TAP;DEAD,Hero tengah gradasi ungu-biru + 3 kartu emoji + lorem + rating palsu + tombol mati
+slop-dashboard,slop,HF2;HF3;HF5;HF6;S3,OVF;CLIP;REP;CON;TAP;DEAD,Tanpa gradasi/emoji: hex/px mentah + kontras rendah + target 32px + dua grid kembar + tab mati + overflow 390 + teks terpotong
+clean-batik,clean,,,Token dari search.py ecom-batik + 2 font + filter/keranjang berfungsi + ulasan berlabel contoh
+clean-bpr,clean,,,Token dari search.py fintech-bpr + tab berfungsi + transfer dengan pemisah ribuan + konfirmasi total + saldo berlabel data contoh
+clean-dialog,clean,,,v12 regresi: dua tombol membuka dialog yang sama + tombol disabled + label sr-only + checkbox di label 44px (dulu DEAD/CLIP palsu)

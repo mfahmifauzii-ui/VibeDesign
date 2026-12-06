@@ -1,0 +1,26 @@
+id,brief,args,segment,serif,winner_not_class,winner_class_in,note
+f01,software house konsultan IT,,software-house,forbidden,serif-text;serif-display;didone;rounded,neo-grotesk;grotesk-character;geometric;humanist;mono;wide,nefatech case (v14 picked Instrument Serif)
+f02,jasa pembuatan aplikasi android dan web,,software-house,forbidden,serif-text;serif-display;didone,,
+f03,IT consulting and app development company,,software-house,forbidden,serif-text;serif-display;didone,,English brief
+f04,aplikasi kasir pos untuk umkm,,saas-b2b,forbidden,serif-text;serif-display;didone,,
+f05,dashboard SaaS HR payroll,,saas-b2b,forbidden,serif-text;serif-display;didone,,
+f06,klinik gigi keluarga,,healthcare,forbidden,serif-text;serif-display;didone;condensed;techno,humanist;neo-grotesk;geometric;rounded,lansia default
+f07,bimbel UTBK online,,edtech,forbidden,serif-text;serif-display;didone,,
+f08,bengkel motor dan servis,,automotive,forbidden,serif-text;serif-display;didone,,
+f09,e-wallet dompet digital,,fintech-app,forbidden,serif-text;serif-display;didone,,
+f10,layanan desa digital pemerintah,,government,forbidden,serif-text;serif-display;didone;wide;techno,,
+f11,firma hukum advokat jakarta,,legal,allowed,pixel;techno;rounded,,serif allowed but not forced
+f12,portal berita lokal,,media-news,allowed,pixel;techno,,
+f13,butik batik tulis,,fashion-luxury,allowed,pixel;techno;rounded,,
+f14,hotel villa ubud,,hotel-luxury,allowed,pixel;techno;rounded,,
+f15,BPR koperasi simpan pinjam,,bank,conditional,serif-text;serif-display;didone,,no reason -> no serif
+f16,BPR koperasi simpan pinjam,--serif-reason=BPR berdiri 1978 nasabah mayoritas pensiunan logo serif --logo-class=serif-text,bank,conditional,pixel;script,,reason given -> serif may win
+f17,kafe kopi susu kekinian,,fnb-casual,conditional,serif-text;serif-display;didone,,
+f18,skincare lokal berbasis sains,,beauty,conditional,serif-text;serif-display;didone,,
+f19,toko online sembako,,ecommerce,forbidden,serif-text;serif-display;didone,,
+f20,koperasi syariah,,syariah,conditional,serif-text;serif-display;didone,,longest phrase wins over koperasi
+f21,mainan edukasi anak paud,,kids,forbidden,serif-text;mono;techno,rounded;geometric;humanist;display-heavy,
+f22,ekspedisi kurir antar kota,,logistics-manufacturing,forbidden,serif-text;serif-display;didone;rounded,,
+f23,studio branding agensi kreatif,,creative-agency,conditional,pixel,,
+f24,museum sejarah kota,,museum-culture,allowed,pixel;techno,,
+f25,jasa pembuatan aplikasi,--competitor=A:Poppins;Poppins --competitor=B:Montserrat;Open Sans --competitor=C:Plus Jakarta Sans;Inter,software-house,forbidden,geometric;serif-text;serif-display,,all competitors geometric -> winner must differ

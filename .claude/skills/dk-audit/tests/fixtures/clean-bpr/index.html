@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BPR Arta - Beranda</title>
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="app">
+  <header>
+    <h1>Halo, Sari</h1>
+    <div class="balance">
+      <small>Saldo tabungan (data contoh)</small>
+      <p class="amount">Rp12.450.000</p>
+      <small>No. rek 0123 4567 89 · diawasi OJK, dijamin LPS</small>
+    </div>
+  </header>
+
+  <div class="seg" role="tablist" aria-label="Menu utama">
+    <button role="tab" id="t-mutasi" aria-controls="p-mutasi" aria-selected="true">Mutasi</button>
+    <button role="tab" id="t-transfer" aria-controls="p-transfer" aria-selected="false">Transfer</button>
+    <button role="tab" id="t-deposito" aria-controls="p-deposito" aria-selected="false">Deposito</button>
+  </div>
+
+  <section id="p-mutasi" class="panel" role="tabpanel">
+    <h2>Mutasi terakhir</h2>
+    <ul class="tx">
+      <li><span>Setor tunai, Cabang Sleman</span><span class="num">+Rp2.000.000</span></li>
+      <li><span>Bayar listrik PLN</span><span class="num">-Rp412.500</span></li>
+      <li><span>Bunga tabungan Mei</span><span class="num">+Rp18.240</span></li>
+    </ul>
+    <p class="muted">Data contoh untuk uji tata letak.</p>
+  </section>
+
+  <section id="p-transfer" class="panel" role="tabpanel" hidden>
+    <h2>Transfer</h2>
+    <form id="transfer" novalidate>
+      <label for="to">Rekening tujuan</label>
+      <select id="to"><option>Ibu Rini, BPR Arta 0987 6543 21</option><option>Pak Darto, BRI 0021 0100 3344</option></select>
+      <label for="amount">Jumlah (Rp)</label>
+      <input id="amount" inputmode="numeric" autocomplete="off" placeholder="cth. 1.000.000">
+      <p id="err" class="error" role="alert"></p>
+      <button class="cta" type="submit">Lanjut ke konfirmasi</button>
+    </form>
+    <div id="confirm" class="confirm" hidden>
+      <div class="row"><span>Jumlah</span><strong id="c-amount"></strong></div>
+      <div class="row"><span>Biaya</span><span>Rp2.500</span></div>
+      <div class="row"><span>Total</span><strong id="c-total"></strong></div>
+      <button class="secondary" id="confirm-ok">Kirim sekarang</button>
+    </div>
+  </section>
+
+  <section id="p-deposito" class="panel" role="tabpanel" hidden>
+    <h2>Deposito</h2>
+    <p>Bunga 5,25% per tahun untuk tenor 12 bulan, di bawah batas penjaminan LPS. Contoh simulasi: Rp10.000.000 menjadi Rp10.420.000 bersih setelah pajak 20%.</p>
+  </section>
+
+  <nav class="menu" aria-label="Profil">
+    <a href="#p-mutasi">Ubah PIN</a>
+    <a href="#p-deposito">FAQ</a>
+    <a href="#p-transfer">Syarat &amp; Ketentuan</a>
+  </nav>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

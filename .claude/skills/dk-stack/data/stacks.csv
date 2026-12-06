@@ -1,0 +1,23 @@
+id,stack,key,guidelines,token_format,component_notes,version_note
+html-tailwind,HTML + Tailwind,html,"Use :root CSS vars + Tailwind utilities, no inline hex",:root CSS vars,Tailwind config,Current
+react,React,react,"CSS vars + Tailwind / CSS Modules, keep component structure",CSS vars,Component tokens,Current
+nextjs,Next.js,nextjs,"App Router + RSC, no browser APIs in server components",CSS vars,App Router,Current - App Router
+vue,Vue,vue,Composition API + scoped styles,CSS vars,Scoped,Current
+nuxt,Nuxt,nuxt,"Auto-imports, SSR aware",CSS vars,Nuxt modules,Current
+svelte,Svelte,svelte,"Scoped styles, Svelte 5 runes",CSS vars,Runes,Current - Svelte 5
+astro,Astro,astro,"Island architecture, scoped",CSS vars,Islands,Current
+angular,Angular,angular,SCSS tokens + Material/CDK if present,SCSS vars,Angular Material,Current
+laravel,Laravel,laravel,"Blade + Tailwind, server-rendered",Blade + Tailwind,Blade,Current
+shadcn,shadcn/ui,shadcn,"Reuse semantic tokens: background, primary, border, ring",CSS vars,Radix + Tailwind,Current
+swiftui,SwiftUI,swiftui,"Native Color + Font tokens, SF Symbols, Dynamic Type",SwiftUI Color,SF Symbols,Current
+jetpack-compose,Jetpack Compose,compose,Material 3 Color + Typography,Compose Theme,Material 3,Current
+react-native,React Native,rn,"StyleSheet tokens, 44px touch, no web CSS",StyleSheet,Mobile,Current
+flutter,Flutter,flutter,"ThemeData, Material 3, widget tree",ThemeData,Material 3,Current
+javafx,JavaFX,javafx,"CSS tokens, desktop density, keyboard focus",JavaFX CSS,FXML,Current
+wpf,WPF,wpf,"XAML tokens, desktop density",XAML,WPF,Current
+winui,WinUI,winui,"WinUI 3 tokens, Windows 11",WinUI tokens,WinUI 3,Current
+avalonia,Avalonia,avalonia,"XAML tokens, cross-platform desktop",XAML,Avalonia,Current
+uno,Uno Platform,uno,"XAML + WinUI tokens, cross-platform",XAML,Uno,Current
+uwp,UWP,uwp,"UWP tokens, Windows 10",UWP tokens,UWP - Legacy,Legacy - UWP
+threejs,Three.js,threejs,WebGL + CSS overlay tokens must match,CSS vars + WebGL,WebGL,Current
+livewire,Livewire,livewire,"Livewire + Blade + Tailwind, server-driven",Blade + Tailwind,Livewire,Current

@@ -1,0 +1,45 @@
+---
+name: dk-competitor
+description: Competitor and reference research in 4 dimensions plus a typography map. Use when user asks for competitor research, riset kompetitor, bandingin, referensi, contoh website, awwwards, mobbin, or when starting a new project that needs differentiation. Use before concept brief. Do NOT trigger for pure execution without research.
+---
+
+# DK Competitor - 4D Research Protocol
+
+## Why This Exists
+Surface research makes UI copy cliches. This protocol forces real differentiation.
+
+## 4 + 1 Dimensions (Required Per Competitor)
+For EACH of 3-5 real products/sites, record ALL 4 (+ typography when fonts will be chosen):
+
+1. Pain Point: Emotional / cost / time / risk barrier that makes user abandon or hesitate. Must be specific: Fee transfer antar bank tidak jelas sampai akhir flow NOT user bingung.
+2. User Flow: Real step sequence from entry to goal, incl. branches, confirmation, exit/cancel path. Example: Pilih rekening -> input nominal -> cek biaya -> konfirmasi PIN -> receipt.
+3. UI Craft: Layout, hierarchy, surface/gradient/mesh, elevation/shadow, radius, typography/numbers, icon style (linear/duotone/broken/filled/illustration).
+4. UX Micro-Mechanics: Small interactions that make it feel real: input formatting (thousand separator), picker (account/destination with info), tabs vs segmented choice, inline validation, labelled loading, empty state with exit, receipt/confirmation clarity.
+
+5. Typography (v15): heading + body family, class (google-fonts.csv), h1/body ratio, case/weight habits. Source: `dk-revamp/scripts/sitescan.py URL --fonts-only` (observed) or screenshots (user-provided). Output a type map: which classes the segment already owns, which allowed class nobody uses. Feed it to `dk-typography/scripts/fontpick.py --competitor`.
+
+## Differentiation Map (Required Output)
+- 3 Cliches to Avoid: Uniform patterns that make product look like category copy. Forbidden as main structure. Example fintech: (1) Hero gradient ungu-biru + 3 kartu ikon seragam, (2) Bottom sheet for everything, (3) Fake balance / fake testimonial numbers.
+- 2 Gaps (Differentiators): Real user needs competitors ignore or make hard. These become UX flow or Signature Move. Example: (1) Fee transparency upfront, (2) Account picker with balance + last digits.
+
+## Source Levels (Required On Every Finding)
+This skill has NO competitor data files. Every finding must carry one source level:
+- observed: you opened the real site/app in this session. Record URL + date checked.
+- user-provided: from screenshots, links or notes the user gave.
+- memory-unverified: from model knowledge only. May be outdated or wrong.
+
+## How To Research (Pick The First That Applies)
+1. Browsing/fetch tool available: open 3-5 real products. Level = observed.
+2. No browsing, user can help: ask once for 3 competitor names/links/screenshots. Level = user-provided.
+3. Neither: write at most 3 competitors from memory, level = memory-unverified, and say so to the user in one line. Treat the 3 cliches + 2 gaps as hypotheses to validate, not facts.
+4. Jalur Ringkas (dk-core): skip this skill entirely.
+Fill references/competitor-template.md per competitor. Never invent numbers (fees, ratings, user counts) for a competitor.
+
+## Output Contract
+- Paste into MASTER.md Section 2 with `Research status:` set to the lowest source level used (observed > user-provided > memory-unverified), or `skipped-by-user` + reason.
+- memory-unverified research does NOT block the build, but the Signature Move must be justified by the user's brief, not only by a guessed gap.
+- Never present a guessed competitor flow as observed fact.
+
+## Failure Handling
+- If a site blocks access, say so and drop to the next level for that competitor.
+- If competitor is not in same industry, say why it is a cross-industry reference (e.g. flow from e-commerce checkout applied to fintech top-up).
