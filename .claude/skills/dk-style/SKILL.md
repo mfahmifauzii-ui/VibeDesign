@@ -6,7 +6,7 @@ description: Visual styles, elevation, radius, icon style, mesh gradient rules. 
 # DK Style - Visual System
 
 ## Data
-- data/styles.csv - 42 styles. Columns: id, name, keywords, best_for, avoid_for, radius, shadow, icon_style, rtl_level, status, description. Status: active (default), supplemental (only for explicit variant intent), deprecated (never use, redirect to canonical).
+- data/styles.csv - 80 styles. Columns: id, name, keywords, best_for, avoid_for, radius, shadow, icon_style, rtl_level, status, description. Status: active (default), supplemental (only for explicit variant intent), deprecated (never use, redirect to canonical).
 
 ## How To Use
 python3 SKILLS/dk-core/scripts/search.py "editorial" --domain style

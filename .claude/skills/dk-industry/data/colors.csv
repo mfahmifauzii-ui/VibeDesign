@@ -104,3 +104,75 @@ media-creator,#18181B,#FAF7F2,#BE185D,#FFFDF9,#FFFFFF,#18181B,#5C5A57,#ECE8E1,#1
 media-berita-lokal,#111827,#F3F4F6,#B91C1C,#FFFFFF,#FFFFFF,#111827,#4B5563,#E5E7EB,#15803D,#B45309,#991B1B,Newsprint putih + tinta + merah breaking
 realestate-perumahan,#1F4D3A,#F1E9DA,#B45309,#FBF9F4,#FFFFFF,#1C1917,#5E5850,#E6DFD1,#15803D,#B45309,#B91C1C,Hijau tua hunian + pasir; terracotta CTA teks putih
 agency-software-house,#111111,#DDE3FF,#1F3BFF,#FAFAF7,#FFFFFF,#111111,#5A5A5A,#E4E4DF,#12B76A,#F79009,#F04438,"Ink + cobalt, engineering clarity"
+app-social,#E11D48,#FB7185,#2563EB,#FFF1F2,#FFFFFF,#881337,#475569,#FECDD3,#12B76A,#F79009,#DC2626,Vibrant rose + engagement blue
+app-dating,#E11D48,#FB7185,#C74A09,#FFF1F2,#FFFFFF,#881337,#475569,#FECDD3,#12B76A,#F79009,#DC2626,Romantic rose + warm orange [Accent adjusted from #F97316]
+saas-productivity,#0A7E73,#14B8A6,#C74A09,#F0FDFA,#FFFFFF,#134E4A,#475569,#99F6E4,#12B76A,#F79009,#DC2626,Teal focus + action orange [Accent adjusted from #F97316]
+app-pet,#BE5710,#FB923C,#2563EB,#FFF7ED,#FFFFFF,#9A3412,#475569,#FED7AA,#12B76A,#F79009,#DC2626,Playful orange + trust blue
+saas-iot-dashboard,#1E293B,#334155,#22C55E,#0F172A,#1B2336,#F8FAFC,#94A3B8,#475569,#12B76A,#F79009,#EF4444,Dark tech + status green
+ecom-subscription-box,#B93ACC,#E879F9,#C74A09,#FDF4FF,#FFFFFF,#86198F,#475569,#F5D0FE,#12B76A,#F79009,#DC2626,Excitement purple + urgency orange [Accent adjusted from #F97316]
+media-music-streaming,#1E1B4B,#4338CA,#22C55E,#0F0F23,#1B1B30,#F8FAFC,#94A3B8,#312E81,#12B76A,#F79009,#EF4444,Dark audio + play green
+media-ott,#0F0F23,#1E1B4B,#E11D48,#000000,#0C0C0D,#F8FAFC,#94A3B8,#312E81,#12B76A,#F79009,#EF4444,Cinema dark + play red
+saas-job-board,#0369A1,#0EA5E9,#11833A,#F0F9FF,#FFFFFF,#0C4A6E,#475569,#BAE6FD,#12B76A,#F79009,#DC2626,Professional blue + success green [Accent adjusted from #22C55E]
+ecom-marketplace-p2p,#7C3AED,#A78BFA,#11833A,#FAF5FF,#FFFFFF,#4C1D95,#475569,#DDD6FE,#12B76A,#F79009,#DC2626,Trust purple + transaction green [Accent adjusted from #22C55E]
+mfg-construction,#64748B,#94A3B8,#C74A09,#F8FAFC,#FFFFFF,#334155,#475569,#E2E8F0,#12B76A,#F79009,#DC2626,Industrial grey + safety orange [Accent adjusted from #F97316]
+local-photography,#18181B,#27272A,#F8FAFC,#000000,#0C0C0C,#FAFAFA,#94A3B8,#3F3F46,#12B76A,#F79009,#EF4444,Pure black + white contrast
+realestate-coworking,#A06603,#FBBF24,#2563EB,#FFFBEB,#FFFFFF,#78350F,#475569,#FDE68A,#12B76A,#F79009,#DC2626,Energetic amber + booking blue
+edu-daycare,#B15183,#FBCFE8,#11833A,#FDF2F8,#FFFFFF,#9D174D,#475569,#FCE7F3,#12B76A,#F79009,#DC2626,Soft pink + safe green [Accent adjusted from #22C55E]
+health-senior-care,#0369A1,#38BDF8,#11833A,#F0F9FF,#FFFFFF,#0C4A6E,#475569,#E0F2FE,#12B76A,#F79009,#DC2626,Calm blue + reassuring green [Accent adjusted from #22C55E]
+health-veterinary,#0A7E73,#14B8A6,#C74A09,#F0FDFA,#FFFFFF,#134E4A,#475569,#99F6E4,#12B76A,#F79009,#DC2626,Caring teal + warm orange [Accent adjusted from #F97316]
+ecom-florist,#15803D,#22C55E,#C93C82,#F0FDF4,#FFFFFF,#14532D,#475569,#BBF7D0,#12B76A,#F79009,#DC2626,Natural green + floral pink
+app-airline,#1E3A8A,#3B82F6,#C74A09,#EFF6FF,#FFFFFF,#1E40AF,#475569,#BFDBFE,#12B76A,#F79009,#DC2626,Sky blue + booking orange [Accent adjusted from #F97316]
+media-newsletter,#0369A1,#0EA5E9,#C74A09,#F0F9FF,#FFFFFF,#0C4A6E,#475569,#BAE6FD,#12B76A,#F79009,#DC2626,Trust blue + subscribe orange [Accent adjusted from #F97316]
+ecom-digital-products,#5E60E4,#818CF8,#11833A,#EEF2FF,#FFFFFF,#312E81,#475569,#C7D2FE,#12B76A,#F79009,#DC2626,Digital indigo + buy green [Accent adjusted from #22C55E]
+nonprofit-religious,#7C3AED,#A78BFA,#A16207,#FAF5FF,#FFFFFF,#4C1D95,#475569,#DDD6FE,#12B76A,#F79009,#DC2626,Spiritual purple + warm gold [Accent adjusted from #CA8A04]
+local-sports-club,#DC2626,#EF4444,#DC2626,#FEF2F2,#FFFFFF,#7F1D1D,#475569,#FECACA,#12B76A,#F79009,#DC2626,Team red + championship gold [Accent adjusted from #FBBF24]
+culture-museum,#18181B,#27272A,#18181B,#FAFAFA,#FFFFFF,#09090B,#475569,#E4E4E7,#12B76A,#F79009,#DC2626,Gallery black + white space [Accent adjusted from #F8FAFC]
+culture-cinema,#1E1B4B,#312E81,#CA8A04,#0F0F23,#1B1B30,#F8FAFC,#94A3B8,#4338CA,#12B76A,#F79009,#EF4444,Dramatic dark + spotlight gold
+saas-cybersecurity,#00FF41,#0D0D0D,#FF3333,#000000,#0C130E,#E0E0E0,#94A3B8,#1F1F1F,#12B76A,#F79009,#EF4444,Matrix green + alert red
+saas-biotech,#0877A9,#0284C7,#03865E,#F0F9FF,#FFFFFF,#0C4A6E,#475569,#BAE6FD,#12B76A,#F79009,#DC2626,DNA blue + life green [Accent adjusted from #10B981]
+mfg-climate-tech,#03865E,#10B981,#03865E,#ECFDF5,#FFFFFF,#064E3B,#475569,#A7F3D0,#12B76A,#F79009,#DC2626,Nature green + solar gold [Accent adjusted from #FBBF24]
+app-chat,#2563EB,#6366F1,#059669,#FFFFFF,#FFFFFF,#0F172A,#475569,#E4ECFC,#12B76A,#F79009,#DC2626,Messenger blue + online green
+app-notes,#78716C,#A8A29E,#D97706,#FFFBEB,#FFFFFF,#0F172A,#475569,#EEEDED,#12B76A,#F79009,#DC2626,Warm ink + amber accent on cream
+app-habit-tracker,#D97706,#F59E0B,#059669,#FFFBEB,#FFFFFF,#0F172A,#475569,#FAEEE1,#12B76A,#F79009,#DC2626,Streak amber + habit green
+app-recipe,#9A3412,#C2410C,#059669,#FFFBEB,#FFFFFF,#0F172A,#475569,#F2E6E2,#12B76A,#F79009,#DC2626,Warm terracotta + fresh green
+app-meditation,#7C3AED,#8B5CF6,#059669,#FAF5FF,#FFFFFF,#0F172A,#475569,#EFE7FC,#12B76A,#F79009,#DC2626,Calm lavender + mindful green
+app-weather,#0076B3,#0EA5E9,#F59E0B,#F0F9FF,#FFFFFF,#0F172A,#475569,#E0F0F8,#12B76A,#F79009,#DC2626,Sky blue + sun amber
+app-journal,#92400E,#A16207,#5E60E4,#FFFBEB,#FFFFFF,#0F172A,#475569,#F1E8E2,#12B76A,#F79009,#DC2626,Warm journal brown + ink violet
+saas-crm,#2563EB,#3B82F6,#059669,#F8FAFC,#FFFFFF,#0F172A,#475569,#E4ECFC,#12B76A,#F79009,#DC2626,Professional blue + deal green
+saas-inventory,#334155,#475569,#059669,#F8FAFC,#FFFFFF,#0F172A,#475569,#E6E8EA,#12B76A,#F79009,#DC2626,Industrial slate + stock green
+edu-flashcard,#7C3AED,#8B5CF6,#059669,#FAF5FF,#FFFFFF,#0F172A,#475569,#EFE7FC,#12B76A,#F79009,#DC2626,Study purple + correct green
+app-booking,#0076B3,#0EA5E9,#059669,#F0F9FF,#FFFFFF,#0F172A,#475569,#E0F0F8,#12B76A,#F79009,#DC2626,Calendar blue + available green
+saas-invoice,#1E3A5F,#2563EB,#059669,#F8FAFC,#FFFFFF,#0F172A,#475569,#E4E7EB,#12B76A,#F79009,#DC2626,Navy professional + paid green
+app-calendar,#2563EB,#3B82F6,#059669,#F8FAFC,#FFFFFF,#0F172A,#475569,#E4ECFC,#12B76A,#F79009,#DC2626,Calendar blue + event green
+app-password-manager,#1E3A5F,#334155,#059669,#0F172A,#192134,#FFFFFF,#94A3B8,#222A3B,#12B76A,#F79009,#DC2626,Vault dark blue + secure green
+app-bill-split,#059669,#10B981,#DC2626,#F8FAFC,#FFFFFF,#0F172A,#475569,#E1F2ED,#12B76A,#F79009,#DC2626,Balance green + owe red
+health-medication-reminder,#0076B3,#0891B2,#DC2626,#F0F9FF,#FFFFFF,#0F172A,#475569,#E0F0F8,#12B76A,#F79009,#DC2626,Medical blue + alert red
+app-sleep-tracker,#4338CA,#6366F1,#7C3AED,#0F172A,#192134,#FFFFFF,#94A3B8,#222A3B,#12B76A,#F79009,#DC2626,Night indigo + dream violet on dark
+app-cycle-tracker,#BE185D,#EC4899,#7C3AED,#FDF2F8,#FFFFFF,#0F172A,#475569,#F7E3EB,#12B76A,#F79009,#DC2626,Blush rose + fertility lavender
+edu-lms,#0A7E73,#2DD4BF,#AF5F02,#F0FDFA,#FFFFFF,#134E4A,#475569,#5EEAD4,#12B76A,#F79009,#DC2626,Education teal + course amber + grade green
+saas-form-builder,#0A7E73,#2DD4BF,#AF5F02,#F0FDFA,#FFFFFF,#134E4A,#475569,#5EEAD4,#12B76A,#F79009,#DC2626,Question teal + progress green + submit blue
+app-resume-builder,#1E3A5F,#2563EB,#16A34A,#F8FAFC,#FFFFFF,#0F172A,#475569,#CBD5E1,#12B76A,#F79009,#DC2626,Professional navy + section accent + success green
+nonprofit-crowdfunding,#D97706,#F59E0B,#16A34A,#FFFBEB,#FFFFFF,#0F172A,#475569,#FAEEE1,#12B76A,#F79009,#DC2626,Funding progress amber + goal green + urgency
+legal-esign,#1E3A5F,#2563EB,#16A34A,#F8FAFC,#FFFFFF,#0F172A,#475569,#CBD5E1,#12B76A,#F79009,#DC2626,Trust navy + signature green + audit trail
+saas-dev-portal,#0F172A,#1E293B,#22C55E,#020617,#0E1223,#F8FAFC,#94A3B8,#334155,#12B76A,#F79009,#EF4444,Code dark + endpoint green + syntax colors
+saas-status-page,#11833A,#22C55E,#DC2626,#F0FDF4,#FFFFFF,#14532D,#475569,#BBF7D0,#12B76A,#F79009,#DC2626,Operational green + incident red + maintenance amber
+media-forum,#475569,#64748B,#2563EB,#F8FAFC,#FFFFFF,#1E293B,#475569,#E2E8F0,#12B76A,#F79009,#DC2626,Neutral grey + topic accent + unread indicator
+ecom-auction,#0F172A,#1E293B,#16A34A,#020617,#0E1223,#F8FAFC,#94A3B8,#334155,#12B76A,#F79009,#DC2626,Dark luxury + bid green + outbid red + urgency
+health-patient-portal,#0076B3,#0891B2,#11833A,#F0F9FF,#FFFFFF,#0C4A6E,#475569,#BAE6FD,#12B76A,#F79009,#DC2626,Clinical blue + health green + alert red
+app-parking-finder,#2563EB,#059669,#DC2626,#F0F9FF,#FFFFFF,#0F172A,#475569,#E4ECFC,#12B76A,#F79009,#DC2626,Available blue/green + occupied red
+app-transit-guide,#2563EB,#0891B2,#EA580C,#F8FAFC,#FFFFFF,#0F172A,#475569,#E4ECFC,#12B76A,#F79009,#DC2626,Transit blue + line colors
+app-vpn,#1E3A5F,#334155,#22C55E,#0F172A,#192134,#FFFFFF,#94A3B8,#222A3B,#12B76A,#F79009,#DC2626,Shield dark + connected green
+app-emergency-sos,#DC2626,#EF4444,#2563EB,#FFF1F2,#FFFFFF,#0F172A,#475569,#FAE4E4,#12B76A,#F79009,#DC2626,Alert red + safety blue
+app-photo-editor,#7C3AED,#6366F1,#0891B2,#0F172A,#192134,#FFFFFF,#94A3B8,#222A3B,#12B76A,#F79009,#DC2626,Editor violet + filter cyan on dark
+app-link-in-bio,#2563EB,#7C3AED,#EC4899,#FFFFFF,#FFFFFF,#0F172A,#475569,#E4ECFC,#12B76A,#F79009,#DC2626,Brand blue + creator purple
+app-plant-care,#15803D,#059669,#D97706,#F0FDF4,#FFFFFF,#0F172A,#475569,#E2EFE7,#12B76A,#F79009,#DC2626,Nature green + sun yellow
+app-nutrition,#059669,#10B981,#EA580C,#ECFDF5,#FFFFFF,#0F172A,#475569,#E1F2ED,#12B76A,#F79009,#DC2626,Healthy green + macro orange
+gaming-puzzle,#EC4899,#8B5CF6,#F59E0B,#FDF2F8,#FFFFFF,#0F172A,#475569,#FCE9F2,#12B76A,#F79009,#DC2626,Cheerful pink + reward gold
+edu-music-learning,#DC2626,#9A3412,#D97706,#FFFBEB,#FFFFFF,#0F172A,#475569,#FAE4E4,#12B76A,#F79009,#DC2626,Musical red + warm amber
+edu-coding-practice,#22C55E,#059669,#D97706,#0F172A,#192134,#FFFFFF,#94A3B8,#222A3B,#12B76A,#F79009,#DC2626,Code green + difficulty amber on dark
+saas-analytics,#1E40AF,#3B82F6,#AF5F02,#F8FAFC,#FFFFFF,#1E3A8A,#475569,#DBEAFE,#12B76A,#F79009,#DC2626,Blue data + amber highlights [Accent adjusted from #F59E0B]
+media-wiki,#1E3A8A,#3B82F6,#7C3AED,#F8FAFC,#FFFFFF,#1E40AF,#475569,#BFDBFE,#12B76A,#F79009,#DC2626,Knowledge blue + link purple + clean white
+saas-knowledge-base,#475569,#64748B,#2563EB,#F8FAFC,#FFFFFF,#1E293B,#475569,#E2E8F0,#12B76A,#F79009,#DC2626,Neutral grey + link blue
+saas-opensource,#0F172A,#1E293B,#A16207,#020617,#0E1223,#F8FAFC,#94A3B8,#334155,#12B76A,#F79009,#DC2626,Dark code + star gold + fork silver + sponsor purple
+web-review-platform,#F59E0B,#FBBF24,#16A34A,#FFFBEB,#FFFFFF,#0F172A,#475569,#FAEEE1,#12B76A,#F79009,#DC2626,Star gold + positive green + negative red
+web-directory,#03865E,#10B981,#AF5F02,#ECFDF5,#FFFFFF,#064E3B,#475569,#A7F3D0,#12B76A,#F79009,#DC2626,Category green + verified badge + map accent

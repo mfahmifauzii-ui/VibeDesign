@@ -21,7 +21,7 @@
 
 VibeDesign adalah **harness desain lokal**. Kamu menulis satu kalimat ("buatin mockup aplikasi semacam RT Pintar"), lalu sebuah *brain* (Claude Code CLI atau Gemini API) bekerja di balik layar:
 
-1. membaca skill **Design Knowledge** (`dk-*`) yang berisi 105 produk, 42 gaya, 206 font, dan aturan UX,
+1. membaca skill **Design Knowledge** (`dk-*`) yang berisi 177 produk, 80 gaya, 206 font, dan aturan UX,
 2. mengambil palet, font, dan pola halaman dari **data**, bukan dari ingatan model,
 3. menulis satu file HTML mandiri ke folder project,
 4. **mengukur hasilnya di browser asli** (overflow, kontras, tap target, kontrol mati) dan memperbaikinya,
@@ -127,11 +127,11 @@ Otak desainnya ada di `.claude/skills/` dan dihitung langsung dari file CSV, buk
 
 | Modul | Isi |
 |---|---|
-| `dk-industry` | 105 produk, palet, penalaran, dan 35 pola landing page |
+| `dk-industry` | 177 produk, palet, penalaran, dan 35 pola landing page |
 | `dk-style` | 42 gaya + 16 arketipe palet |
 | `dk-typography` | 206 Google Fonts, aturan serif per segmen, `fontpick.py` |
 | `dk-ux` | 66 panduan UX |
-| `dk-motion-charts-icons` | 20 motion, 25 grafik, 60 ikon |
+| `dk-motion-charts-icons` | 46 motion, 25 grafik, 60 ikon |
 | `dk-stack` | 22 stack |
 | `dk-audit` | Hard-Fail, rubrik, `scan.py`, `shotcheck.py`, `tastecheck.py` |
 | `dk-core` `dk-tokens` `dk-competitor` `dk-revamp` | Orkestrasi, token, riset kompetitor, revamp situs lama |
