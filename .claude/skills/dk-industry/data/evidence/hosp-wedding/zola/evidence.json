@@ -1,0 +1,485 @@
+{
+ "url": "https://www.zola.com",
+ "slug": "www-zola-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Zola: Free Wedding Websites, Registry & Planning Tools",
+ "description": "Plan your wedding with Zola: build a free website, create your registry, shop invitations, and find your venue. Every planning tool you need, all in one place.",
+ "lang": "en",
+ "docHeight": 8382,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "section",
+   "cls": "css-1vjxfcx es92ezq0",
+   "top": 132,
+   "height": 650,
+   "heading": "Wedding planning starts here",
+   "words": 38,
+   "images": 2,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "",
+   "top": 782,
+   "height": 899,
+   "heading": "Everything you need to plan the wedding you want",
+   "words": 76,
+   "images": 12,
+   "svgs": 8,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "span",
+   "cls": "css-1vdo7l8 etm5ybs0",
+   "top": 1681,
+   "height": 3726,
+   "heading": "Share it all on a free wedding website",
+   "words": 149,
+   "images": 13,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 5,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "span",
+   "cls": "css-1mc2s0x e13bkbwh0",
+   "top": 5407,
+   "height": 720,
+   "heading": "The Zola difference is in the details",
+   "words": 45,
+   "images": 6,
+   "svgs": 10,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 10
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "weddingTeamLinks__NDkyMzM5",
+   "top": 6127,
+   "height": 1362,
+   "heading": "Build your wedding team",
+   "words": 350,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 81,
+   "buttons": 10
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "internalLinkingModule__MDYwMjAw noBottomBorder__NDVmZmMw lef",
+   "top": 7489,
+   "height": 412,
+   "heading": "Let Zola help you with everything wedding related",
+   "words": 120,
+   "images": 0,
+   "svgs": 3,
+   "bgImage": false,
+   "cards": 24,
+   "buttons": 3
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Wedding planning starts here",
+   "px": 64
+  },
+  {
+   "tag": "h2",
+   "text": "From venues and save the dates to a free wedding website, a registry and even your cake — Zola is here for all the days along the way",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Everything you need to plan the wedding you want",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Share it all on a free wedding website",
+   "px": 57
+  },
+  {
+   "tag": "h2",
+   "text": "Get more from your guest list",
+   "px": 57
+  },
+  {
+   "tag": "h2",
+   "text": "Discover the best venues and vendors",
+   "px": 57
+  },
+  {
+   "tag": "h2",
+   "text": "Look good on paper with invites and more",
+   "px": 57
+  },
+  {
+   "tag": "h2",
+   "text": "Build your registry",
+   "px": 57
+  },
+  {
+   "tag": "h2",
+   "text": "The Zola difference is in the details",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "Group gifting",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Virtual exchanges",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Smart seating charts",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "20% off post-wedding",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "A powerful guest list",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Build your wedding team",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Venues",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Photographers",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Florists",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Cakes and desserts",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Officiants",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Or start your search by state",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Let Zola help you with everything wedding related",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Plan your dream wedding",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Order stationery you’ll love",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Find venues and hire vendors",
+   "px": 16
+  }
+ ],
+ "nav": [
+  "Sale Enjoy 50% off* holiday cards with c",
+  "Our story",
+  "Become a Zola vendor",
+  "Reviews",
+  "Zola Baby",
+  "Zola Home",
+  "Careers",
+  "Press",
+  "Expert advice",
+  "FAQs",
+  "Track order",
+  "Start a return",
+  "Return policy"
+ ],
+ "ctas": [
+  {
+   "text": "Already have an account? Log in",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(14, 14, 14)",
+   "radius": "0px",
+   "h": 16,
+   "above": true
+  },
+  {
+   "text": "Get started",
+   "bg": "rgb(14, 14, 14)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "100px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "Terms",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 14,
+   "above": true
+  },
+  {
+   "text": "Group gifting",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(14, 14, 14)",
+   "radius": "0px",
+   "h": 22,
+   "above": false
+  },
+  {
+   "text": "Virtual exchanges",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(117, 117, 117)",
+   "radius": "0px",
+   "h": 21,
+   "above": false
+  },
+  {
+   "text": "Smart seating charts",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(117, 117, 117)",
+   "radius": "0px",
+   "h": 21,
+   "above": false
+  },
+  {
+   "text": "20% off post-wedding",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(117, 117, 117)",
+   "radius": "0px",
+   "h": 21,
+   "above": false
+  },
+  {
+   "text": "A powerful guest list",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(117, 117, 117)",
+   "radius": "0px",
+   "h": 21,
+   "above": false
+  },
+  {
+   "text": "Show more",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(14, 14, 14)",
+   "radius": "0px",
+   "h": 16,
+   "above": false
+  },
+  {
+   "text": "Show more",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(14, 14, 14)",
+   "radius": "0px",
+   "h": 16,
+   "above": false
+  },
+  {
+   "text": "Show more",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(14, 14, 14)",
+   "radius": "0px",
+   "h": 16,
+   "above": false
+  },
+  {
+   "text": "Show more",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(14, 14, 14)",
+   "radius": "0px",
+   "h": 16,
+   "above": false
+  },
+  {
+   "text": "Show more",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(14, 14, 14)",
+   "radius": "0px",
+   "h": 16,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 29,
+  "withAlt": 9,
+  "lazy": 16,
+  "svgInline": 62,
+  "video": 1,
+  "sample": [
+   {
+    "src": "https://zola-web-assets.imgix.net/web-home/vpassets/_next/static/media/registry.35968e89.webp?auto=format&fit=max&w=768",
+    "w": 182,
+    "h": 240,
+    "alt": ""
+   },
+   {
+    "src": "https://d1tntvpcrzvon2.cloudfront.net/vpassets/_next/static/media/registry.d7ffb9d3.png",
+    "w": 106,
+    "h": 185,
+    "alt": ""
+   },
+   {
+    "src": "https://zola-web-assets.imgix.net/web-home/vpassets/_next/static/media/website_grid_bg.b64330b0.webp?auto=format&fit=max&w=768",
+    "w": 181,
+    "h": 240,
+    "alt": ""
+   },
+   {
+    "src": "https://d1tntvpcrzvon2.cloudfront.net/vpassets/_next/static/media/website.d0a2d62f.webp",
+    "w": 181,
+    "h": 178,
+    "alt": ""
+   },
+   {
+    "src": "https://zola-web-assets.imgix.net/web-home/vpassets/_next/static/media/venues.b50f3f01.webp?auto=format&fit=max&w=768",
+    "w": 181,
+    "h": 240,
+    "alt": ""
+   },
+   {
+    "src": "https://d1tntvpcrzvon2.cloudfront.net/vpassets/_next/static/media/vendor.287b73d7.png",
+    "w": 181,
+    "h": 185,
+    "alt": ""
+   },
+   {
+    "src": "https://zola-web-assets.imgix.net/web-home/vpassets/_next/static/media/paper.39950d54.webp?auto=format&fit=max&w=768",
+    "w": 182,
+    "h": 240,
+    "alt": ""
+   },
+   {
+    "src": "https://d1tntvpcrzvon2.cloudfront.net/vpassets/_next/static/media/paper_desktop.883b83ce.png",
+    "w": 127,
+    "h": 130,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "new-spirit",
+  "headingPx": 64,
+  "headingWeight": "500",
+  "headingTransform": "none",
+  "body": "circular",
+  "bodyPx": 16,
+  "mono": [],
+  "ratio": 4
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(14, 14, 14)",
+  "link": "rgb(14, 14, 14)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "100px x13"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 41,
+  "cssAnimationRules": 25,
+  "keyframes": 23,
+  "keyframeNames": [
+   "spin",
+   "fides-skeleton-loading",
+   "animation-1y3wog4",
+   "animation-1y3wog4",
+   "fade_anim",
+   "fade_anim",
+   "border_anim",
+   "border_anim",
+   "pop-in",
+   "slideIn__i6Svi",
+   "slideOut__kAIdN",
+   "slideIn__ux6w4"
+  ],
+  "transitionProps": [
+   "background-color x17",
+   "all x7",
+   "transform x6",
+   "visibility x5"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 5,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 4,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "Get started",
+    "changes": {
+     "backgroundColor": [
+      "rgb(14, 14, 14)",
+      "rgb(74, 74, 74)"
+     ]
+    },
+    "transition": "background-color 0.3s"
+   },
+   {
+    "el": "BUTTON.es92ezq9 css-if8zoj ettgkgm0",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgba(249, 249, 249, 0.15)"
+     ]
+    },
+    "transition": "background-color 0.3s"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 32,
+  "stickyBottom": true
+ }
+}

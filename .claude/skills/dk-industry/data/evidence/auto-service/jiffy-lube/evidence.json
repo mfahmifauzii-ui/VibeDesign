@@ -1,0 +1,627 @@
+{
+ "url": "https://www.jiffylube.com",
+ "slug": "www-jiffylube-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Quick Oil Changes, Tires & More | Jiffy Lube",
+ "description": "At Jiffy Lube, we complete quick oil changes, tire rotations, brake replacement & more. Get an estimate and locate your nearest service center today!",
+ "lang": "en",
+ "docHeight": 6248,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "containerHero home-hero",
+   "top": 123,
+   "height": 585,
+   "heading": "JIFFY DOES IT.",
+   "words": 18,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "coupons-page",
+   "top": 708,
+   "height": 777,
+   "heading": "SERVICE COUPONS",
+   "words": 33,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 2,
+   "buttons": 3
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "story matchbox",
+   "top": 1485,
+   "height": 807,
+   "heading": "An Oil Change As Fast As Matchbox The Movie",
+   "words": 105,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "div",
+   "cls": "Fifteen-Minute",
+   "top": 2292,
+   "height": 300,
+   "heading": "15 Minute",
+   "words": 53,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 4,
+   "tag": "div",
+   "cls": "container center suggested-services",
+   "top": 2592,
+   "height": 657,
+   "heading": "SUGGESTED SERVICES",
+   "words": 60,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 6,
+   "buttons": 8
+  },
+  {
+   "i": 5,
+   "tag": "div",
+   "cls": "coupons-promos",
+   "top": 3249,
+   "height": 1218,
+   "heading": "TIPS IN A JIFFY",
+   "words": 142,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 6,
+   "buttons": 4
+  },
+  {
+   "i": 6,
+   "tag": "div",
+   "cls": "extras-section--home",
+   "top": 4467,
+   "height": 877,
+   "heading": "GIVE A JIFFY LUBE GIFT CARD",
+   "words": 77,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "JIFFY DOES IT.",
+   "px": 92
+  },
+  {
+   "tag": "h2",
+   "text": "SERVICE COUPONS",
+   "px": 34
+  },
+  {
+   "tag": "h3",
+   "text": "Available Nationwide",
+   "px": 22
+  },
+  {
+   "tag": "h2",
+   "text": "An Oil Change As Fast As Matchbox The Movie",
+   "px": 50
+  },
+  {
+   "tag": "h2",
+   "text": "15 Minute",
+   "px": 64
+  },
+  {
+   "tag": "h2",
+   "text": "SUGGESTED SERVICES",
+   "px": 34
+  },
+  {
+   "tag": "h2",
+   "text": "TIPS IN A JIFFY",
+   "px": 34
+  },
+  {
+   "tag": "h2",
+   "text": "CELEBRATING VOLUNTEERS WHO DO MORE",
+   "px": 34
+  },
+  {
+   "tag": "h2",
+   "text": "#1 TRUSTED FAST OIL CHANGE",
+   "px": 34
+  },
+  {
+   "tag": "h2",
+   "text": "GIVE A JIFFY LUBE GIFT CARD",
+   "px": 34
+  },
+  {
+   "tag": "h2",
+   "text": "FLEET SERVICES",
+   "px": 34
+  },
+  {
+   "tag": "h2",
+   "text": "BECOME A FRANCHISEE",
+   "px": 34
+  },
+  {
+   "tag": "h2",
+   "text": "READY TO SELL?",
+   "px": 34
+  },
+  {
+   "tag": "h2",
+   "text": "Coupon & Offers",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Auto Services",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Resources",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Work With Us",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Follow Jiffy Lube ®",
+   "px": 20
+  }
+ ],
+ "nav": [
+  "Register a Vehicle"
+ ],
+ "ctas": [
+  {
+   "text": "Allow",
+   "bg": "rgb(134, 38, 51)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3.75px",
+   "h": 58,
+   "above": true
+  },
+  {
+   "text": "Customize",
+   "bg": "rgb(134, 38, 51)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3.75px",
+   "h": 58,
+   "above": true
+  },
+  {
+   "text": "Deny All Non-Essential",
+   "bg": "rgb(134, 38, 51)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3.75px",
+   "h": 58,
+   "above": true
+  },
+  {
+   "text": "search Search",
+   "bg": "rgb(134, 38, 51)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px 4px 4px 0px",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "Get an Estimate",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 83,
+   "above": true
+  },
+  {
+   "text": "Services",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 83,
+   "above": true
+  },
+  {
+   "text": "Coupons & Offers",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 83,
+   "above": true
+  },
+  {
+   "text": "Tips In A Jiffy",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 83,
+   "above": true
+  },
+  {
+   "text": "Contact Us",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 83,
+   "above": true
+  },
+  {
+   "text": "Sign in / Create Account",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 27,
+   "above": true
+  },
+  {
+   "text": "GET OIL CHANGE COUPON",
+   "bg": "rgb(134, 38, 51)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "search",
+   "bg": "rgb(134, 38, 51)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px 5px 5px 0px",
+   "h": 45,
+   "above": false
+  },
+  {
+   "text": "my_location SEARCH NEAR ME",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(255, 255, 255, 0.7)",
+   "radius": "0px",
+   "h": 45,
+   "above": false
+  },
+  {
+   "text": "$10.00 OFF Jiffy Lube Signature Service® Oil Change Get coup",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 380,
+   "above": false
+  },
+  {
+   "text": "LEARN MORE",
+   "bg": "rgb(134, 38, 51)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 43,
+   "above": false
+  },
+  {
+   "text": "SEE OIL TYPES",
+   "bg": "rgb(134, 38, 51)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 70,
+   "above": false
+  },
+  {
+   "text": "ENTER INFO FOR PRICING",
+   "bg": "rgb(134, 38, 51)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 90,
+   "above": false
+  },
+  {
+   "text": "ENTER INFO FOR PRICING",
+   "bg": "rgb(134, 38, 51)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 90,
+   "above": false
+  },
+  {
+   "text": "keyboard_arrow_left PREVIOUS CARDS",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 34,
+   "above": false
+  },
+  {
+   "text": "Go to slide set 1 of 2",
+   "bg": "rgb(97, 99, 101)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "50%",
+   "h": 12,
+   "above": false
+  },
+  {
+   "text": "Go to slide set 2 of 2",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "50%",
+   "h": 12,
+   "above": false
+  },
+  {
+   "text": "keyboard_arrow_right NEXT CARDS",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 34,
+   "above": false
+  },
+  {
+   "text": "keyboard_arrow_left PREVIOUS CARDS",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 34,
+   "above": false
+  },
+  {
+   "text": "Go to slide set 1 of 2",
+   "bg": "rgb(97, 99, 101)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "50%",
+   "h": 12,
+   "above": false
+  },
+  {
+   "text": "Go to slide set 2 of 2",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "50%",
+   "h": 12,
+   "above": false
+  },
+  {
+   "text": "keyboard_arrow_right NEXT CARDS",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 34,
+   "above": false
+  }
+ ],
+ "prices": [
+  "$10.00"
+ ],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "text",
+     "name": "navbarSearchLocation",
+     "ph": "",
+     "label": "Find a Jiffy Lube® Location",
+     "inputmode": "",
+     "required": true
+    }
+   ],
+   "action": ""
+  },
+  {
+   "fields": [
+    {
+     "type": "text",
+     "name": "zip",
+     "ph": "Search by zip, city, or state",
+     "label": "Locate a store to view coupons",
+     "inputmode": "",
+     "required": true
+    }
+   ],
+   "action": ""
+  }
+ ],
+ "images": {
+  "count": 21,
+  "withAlt": 8,
+  "lazy": 20,
+  "svgInline": 3,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://jiffylube-assets1.imgix.net/img/jiffy-lube.svg?auto=format,compress&fit=max&w=136",
+    "w": 136,
+    "h": 32,
+    "alt": "Jiffy Lube logo"
+   },
+   {
+    "src": "https://jiffylube-assets1.imgix.net/img/heros/JL_Homepage_BG_3_Wider.jpg?auto=format,compress&fit=max&w=1730",
+    "w": 1280,
+    "h": 550,
+    "alt": "A car pulling out of a Jiffy Lube location bay"
+   },
+   {
+    "src": "https://jiffylube-assets1.imgix.net/img/modules/JiffyLube_MatchboxMovie-Poster.jpg?auto=format,compress&fit=max",
+    "w": 605,
+    "h": 605,
+    "alt": "Matchbox Movie Poster"
+   },
+   {
+    "src": "https://jiffylube-assets1.imgix.net/img/15-minute-oil-change_1.png?auto=format,compress&fit=max&w=60",
+    "w": 60,
+    "h": 49,
+    "alt": ""
+   },
+   {
+    "src": "https://jiffylube-assets1.imgix.net/img/15-minute-oil-change_timer.png?auto=format,compress&fit=max&w=14",
+    "w": 14,
+    "h": 14,
+    "alt": ""
+   },
+   {
+    "src": "https://jiffylube-assets1.imgix.net/img/15-minute-oil-change_2.png?auto=format,compress&fit=max&w=68",
+    "w": 68,
+    "h": 68,
+    "alt": ""
+   },
+   {
+    "src": "https://jiffylube-assets1.imgix.net/img/15-minute-oil-change_3.png?auto=format,compress&fit=max&w=68",
+    "w": 68,
+    "h": 68,
+    "alt": ""
+   },
+   {
+    "src": "https://jiffylube-assets1.imgix.net/img/15-minute-oil-change_4.png?auto=format,compress&fit=max&w=68",
+    "w": 68,
+    "h": 68,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "DharmaGothicM-Bold",
+  "headingPx": 92,
+  "headingWeight": "100",
+  "headingTransform": "uppercase",
+  "body": "sans-serif",
+  "bodyPx": 15,
+  "mono": [
+   "Brandon Grotesque"
+  ],
+  "ratio": 6.1
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(255, 255, 255)",
+  "primaryCta": "rgb(134, 38, 51)"
+ },
+ "surface": {
+  "radii": [
+   "4px x5",
+   "50% x4",
+   "3.75px x3",
+   "5px 5px 0px 0px x3"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 0,
+  "cssAnimationRules": 0,
+  "keyframes": 0,
+  "keyframeNames": [],
+  "transitionProps": [],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 15,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "Allow",
+    "changes": {
+     "opacity": [
+      "1",
+      "0.85"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Customize",
+    "changes": {
+     "opacity": [
+      "1",
+      "0.85"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Deny All Non-Essential",
+    "changes": {
+     "opacity": [
+      "1",
+      "0.85"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "search\nSearch",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Get an Estimate",
+    "changes": {
+     "borderColor": [
+      "rgba(0, 0, 0, 0) rgb(255, 255, 255)",
+      "rgba(0, 0, 0, 0) rgb(255, 255, 255) rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Services",
+    "changes": {
+     "borderColor": [
+      "rgba(0, 0, 0, 0) rgb(255, 255, 255)",
+      "rgba(0, 0, 0, 0) rgb(255, 255, 255) rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Coupons & Offers",
+    "changes": {
+     "borderColor": [
+      "rgba(0, 0, 0, 0) rgb(255, 255, 255)",
+      "rgba(0, 0, 0, 0) rgb(255, 255, 255) rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Tips In A Jiffy",
+    "changes": {
+     "borderColor": [
+      "rgba(0, 0, 0, 0) rgb(255, 255, 255)",
+      "rgba(0, 0, 0, 0) rgb(255, 255, 255) rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 92,
+  "stickyBottom": false
+ }
+}

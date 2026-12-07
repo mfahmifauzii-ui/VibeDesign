@@ -72,7 +72,7 @@ Isi:
   - Dua industri baru dengan benchmark: bank sampah (Waste4Change, Zerolim, MallSampah, Bank Sampah Digital, Rekosistem) dan cleaning service rumah (Pinhome, Grab Clean & Fix, bTaskee, KliknClean, Urban Company). Pelajaran 'hindari' dari banksampah.id (peta berwatermark pengembangan), Handy (pemesanan di situs dimatikan), Helpling (hanya pemilih negara).
   - Koreksi data: tiga angka warna perkiraan mata di baris spa (Sanje, Kokuo, Bali Botanica) diukur ulang atau dihapus.
   - Sisa dari daftar awal (brief yang kini ditolak gerbang, belum punya industri): studio yoga, peternakan ayam. Produk lain untuk nail art dan fotokopi sudah terpetakan ke baris terdekat.
-- **Batch 3: berjalan** (validasi 177 produk lama terhadap benchmark, mulai dari kategori UMKM; 13 dari 177 selesai, 2026-12-07):
+- **Batch 3: berjalan** (validasi 177 produk lama terhadap benchmark, mulai dari kategori UMKM; 18 dari 177 selesai, 2026-12-07):
   - Gym: Fitness First, Celebrity Fitness, FIT HUB, Anytime Fitness, F45 Training, Crunch Fitness (Gold's Gym dan Anytime Indonesia gagal SSL, Planet Fitness 403). Temuan: warna 'hitam + merah' tidak berlaku umum (ungu, teal juga lazim), harga membership jarang tampil di beranda.
   - Laundry kiloan: Getwash, Clean Laundry Klaten, Laundry Express Maxwell, LaundryKlin, Lunna (anti-pola: stylesheet gagal). Tidak ditemukan merek nasional berbahasa Indonesia yang terbuka; sampel mayoritas outlet lokal.
   - Bengkel motor: Daya Auto, IndiPart, Planet Ban, EV Story, Otoklix (bengkel mobil, pembanding). Situs pabrikan (Honda, Yamaha, Kawasaki, Suzuki) tidak dipakai karena bukan bengkel; Bengkelku hanya halaman 'launching soon'.
@@ -85,7 +85,12 @@ Isi:
   - Klinik/rumah sakit: Siloam, Mitra Keluarga, Primaya, Prodia, Halodoc. Mayapada 403.
   - Bimbel: Ruangguru, Pahamify, Quipper, Brain Academy, Ganesha Operation. Zenius 405, Primagama tidak ditemukan.
   - Venue olahraga: Playtomic, Padel Haus, Goals Soccer, Better, ClubSpark (pembanding platform). Tidak ada merek lokal Indonesia yang terjangkau (AYO 403, banyak situs futsal tidak ada), jadi sampel ini dari luar negeri dan paling lemah.
-  - Sisa: 164 produk lama. Berikutnya (usulan): local-laundry sudah; ecom-grosir-b2b, hosp-wedding, local-education-service, auto-service, edu-kursus-bahasa.
+  - Grosir B2B: Ralali, Alibaba.com, IndiaMART, Mitra Bukalapak (rekrutmen agen, pembanding), GudangAda Beauty (layanan merek, pembanding). Ula 'Access Denied'.
+  - Wedding: Weddingku, The Knot, Zola, The Mulia, Pullman Jakarta Central Park (popup menutup, anti-pola), The Bride Dept. Bridestory 403.
+  - Layanan pendidikan anak: Gymboree, The Little Gym, Sylvan, Goddard, Primrose (semua luar negeri; Kumon 403, situs Indonesia tidak terjangkau).
+  - Servis mobil: Auto2000 Digiroom, Bosch Car Service, Firestone, Jiffy Lube, Meineke, Otoklix.
+  - Kursus bahasa: EF Indonesia, Duolingo, IALF, Cakap, Wall Street English Indonesia. LIA timeout, British Council gagal.
+  - Sisa: 159 produk lama. Berikutnya (usulan): local-sports-club, health-dental, hosp-hotel-luxury, realestate-kost, local-home... (pilih yang paling sering dipakai UMKM).
 
 Kriteria selesai tahap ini: `benchmark.py report` menunjukkan seluruh produk >= 5 brand teramati, dan suite brief (tahap 6) memetakan 71 brief UMKM tanpa salah-pilih.
 

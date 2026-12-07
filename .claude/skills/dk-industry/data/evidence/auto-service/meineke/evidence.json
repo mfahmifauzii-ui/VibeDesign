@@ -1,0 +1,404 @@
+{
+ "url": "https://www.meineke.com",
+ "slug": "www-meineke-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Auto Repair, Car Mechanics & Maintenance Services | Meineke",
+ "description": "Meineke Car Care Centers offer complete auto repair and maintenance services. Trust our expert technicians to keep your car running smoothly!",
+ "lang": "en",
+ "docHeight": 2637,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "cc-window f-cc-pref-window cc-banner cc-type-opt-out cc-them",
+   "top": 728,
+   "height": 72,
+   "heading": "",
+   "words": 23,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 3
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "flex min-h-dvh flex-col overflow-x-hidden",
+   "top": 0,
+   "height": 2636,
+   "heading": "MEINEKE - TRUSTED AUTO REPAIR & CAR MAINTENANCE SERVICES",
+   "words": 392,
+   "images": 18,
+   "svgs": 41,
+   "bgImage": false,
+   "cards": 36,
+   "buttons": 18
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "meineke-dark fixed left-0 top-16 bg-common-rich-black px-4 p",
+   "top": 64,
+   "height": 800,
+   "heading": "",
+   "words": 5,
+   "images": 0,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 4
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "AUTO REPAIR SERVICES",
+   "px": 44
+  },
+  {
+   "tag": "h3",
+   "text": "Oil Change",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Exhaust & Mufflers",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Brakes",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Tires & Wheels",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "A/C",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Steering & Suspension",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "MEINEKE E-INSPECTION",
+   "px": 44
+  },
+  {
+   "tag": "h3",
+   "text": "KNOW THE PROBLEM AND THE FIX",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Meineke Rewards",
+   "px": 40
+  },
+  {
+   "tag": "h3",
+   "text": "Turn your routine maintenance into real savings on any service.",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "WE’RE HIRING",
+   "px": 44
+  },
+  {
+   "tag": "h3",
+   "text": "FIND AUTO REPAIR JOBS NEAR YOU",
+   "px": 32
+  }
+ ],
+ "nav": [
+  "SKIP TO MAIN CONTENT",
+  "SKIP TO FOOTER",
+  "Careers (opens in a new tab)",
+  "Blog",
+  "Locations",
+  "Services",
+  "Coupons",
+  "Rewards",
+  "Financing",
+  "BOOK NOW",
+  "Find a Meineke",
+  "Coupons",
+  "Rewards"
+ ],
+ "ctas": [
+  {
+   "text": "ACCEPT ONLY NECESSARY COOKIES",
+   "bg": "rgb(255, 222, 22)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 32,
+   "above": true
+  },
+  {
+   "text": "ACCEPT ALL COOKIES",
+   "bg": "rgb(255, 222, 22)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 32,
+   "above": true
+  },
+  {
+   "text": "Cookie Preferences Icon",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 222, 42)",
+   "radius": "0px",
+   "h": 32,
+   "above": true
+  },
+  {
+   "text": "SKIP TO MAIN CONTENT",
+   "bg": "rgb(254, 222, 15)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "8px",
+   "h": 48,
+   "above": true
+  },
+  {
+   "text": "SKIP TO FOOTER",
+   "bg": "rgb(254, 222, 15)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "8px",
+   "h": 48,
+   "above": true
+  },
+  {
+   "text": "Sign In / Join",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 22,
+   "above": true
+  },
+  {
+   "text": "BOOK NOW",
+   "bg": "rgb(254, 222, 15)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "8px",
+   "h": 50,
+   "above": true
+  },
+  {
+   "text": "SEE ALL SERVICES",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "8px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "LEARN MORE",
+   "bg": "rgb(254, 222, 15)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "8px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "SIGN UP FOR REWARDS",
+   "bg": "rgb(254, 222, 15)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "8px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "APPLY TODAY",
+   "bg": "rgb(254, 222, 15)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "8px",
+   "h": 48,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 15,
+  "withAlt": 4,
+  "lazy": 14,
+  "svgInline": 46,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://images.ctfassets.net/dkq07unc94tv/5d5treWw3qjYexZkbC4H3p/15f9194b4eb983a98aacd6e4ab3c45af/US-Primarylogo-Meineke-Yellow.svg",
+    "w": 166,
+    "h": 32,
+    "alt": "Meineke Car Care logo"
+   },
+   {
+    "src": "https://www.meineke.com/_next/image/?url=https%3A%2F%2Fimages.ctfassets.net%2Fdkq07unc94tv%2F2uFeKnTvS0rZyccwDNJ3om%2Fc751546377082333363f74",
+    "w": 1280,
+    "h": 243,
+    "alt": "Learn how to earn up to $100 back as a statement credit."
+   },
+   {
+    "src": "https://www.meineke.com/_next/image/?url=https%3A%2F%2Fimages.ctfassets.net%2Fdkq07unc94tv%2F2asJbetdRy0svTGJH7VefH%2Fe0e8df8c3592188cd72d32",
+    "w": 544,
+    "h": 423,
+    "alt": "E-Inspection Results Page"
+   },
+   {
+    "src": "https://www.meineke.com/_next/image/?url=https%3A%2F%2Fimages.ctfassets.net%2Fdkq07unc94tv%2F2S8aHLHcXRw8eVL21jarh3%2F9c04888bd8b263f4a5225c",
+    "w": 544,
+    "h": 389,
+    "alt": "Meineke Rewards Callout"
+   },
+   {
+    "src": "https://images.ctfassets.net/dkq07unc94tv/2JXD9ke1Lo28MLI9eF1v37/336e72593543dfbcd2643d8b30cbf88e/fb-icon.svg",
+    "w": 24,
+    "h": 23,
+    "alt": ""
+   },
+   {
+    "src": "https://images.ctfassets.net/dkq07unc94tv/6CEZXgxOQddyeTbJnceAsP/aeeee85df69fb2bce81418146b66a91c/x-icon.svg",
+    "w": 24,
+    "h": 23,
+    "alt": ""
+   },
+   {
+    "src": "https://images.ctfassets.net/dkq07unc94tv/3ieThV6tMMMhrwvzfPD7Fp/fe6e4f54c66a64eb750f10ae14e425ce/ig-icon.svg",
+    "w": 24,
+    "h": 23,
+    "alt": ""
+   },
+   {
+    "src": "https://images.ctfassets.net/dkq07unc94tv/4IrXCSrFiovOIdXqxcV9hf/14810c447d91713a1fa4990d092f7a7c/yt-icon.svg",
+    "w": 24,
+    "h": 23,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "gibson",
+  "headingPx": 56,
+  "headingWeight": "700",
+  "headingTransform": "uppercase",
+  "body": "Arial",
+  "bodyPx": 16,
+  "mono": [],
+  "ratio": 3.5
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(255, 222, 42)",
+  "primaryCta": "rgb(255, 222, 22)"
+ },
+ "surface": {
+  "radii": [
+   "8px x7"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 17,
+  "cssAnimationRules": 4,
+  "keyframes": 5,
+  "keyframeNames": [
+   "rotation",
+   "spin",
+   "splide-loading",
+   "nprogress-spinner",
+   "nprogress-spinner"
+  ],
+  "transitionProps": [
+   "all x6",
+   "opacity x5",
+   "color x5",
+   "background-color x5"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 2,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "ACCEPT ONLY NECESSARY COOKIES",
+    "changes": {
+     "backgroundColor": [
+      "rgb(255, 222, 22)",
+      "rgb(255, 255, 60)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "ACCEPT ALL COOKIES",
+    "changes": {
+     "backgroundColor": [
+      "rgb(255, 222, 22)",
+      "rgb(255, 255, 60)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "A.cc-link cmp-pref-link ",
+    "changes": {
+     "textDecorationLine": [
+      "none",
+      "underline"
+     ]
+    },
+    "transition": "0.003s ease-in-out"
+   },
+   {
+    "el": "Sign In / Join",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Careers\n(opens in a new tab)",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Blog",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "BUTTON.",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "BOOK NOW",
+    "changes": {
+     "backgroundColor": [
+      "rgb(254, 222, 15)",
+      "rgb(255, 239, 138)"
+     ],
+     "borderColor": [
+      "rgb(254, 222, 15)",
+      "rgb(255, 239, 138)"
+     ]
+    },
+    "transition": "color 0.2s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.2s cubic-bezier(0.4,"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 24,
+  "stickyBottom": false
+ }
+}

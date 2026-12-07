@@ -1,0 +1,868 @@
+{
+ "url": "https://www.thelittlegym.com",
+ "slug": "www-thelittlegym-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Your Local Gymnastics & Kids Activity Space | The Little Gym",
+ "description": "The Little Gym gets your kids moving & learning. Our kids activities include gymnastics, dancing & more! Find The Little Gym near you.",
+ "lang": "en-US",
+ "docHeight": 10387,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "et_pb_section et_pb_section_0_tb_header header-row et_pb_wit",
+   "top": 0,
+   "height": 83,
+   "heading": "",
+   "words": 14,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 5,
+   "buttons": 8
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "et_pb_section et_pb_section_0 freddie_for_everyone_header de",
+   "top": 82,
+   "height": 856,
+   "heading": "LIFE’S ADVENTURES",
+   "words": 58,
+   "images": 0,
+   "svgs": 3,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "et_pb_section et_pb_section_1 pegasus-blurb5 et_section_regu",
+   "top": 938,
+   "height": 762,
+   "heading": "Three Dimensional Learning",
+   "words": 73,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 3,
+   "tag": "div",
+   "cls": "et_pb_section et_pb_section_2 pegasus-content01 icecream_con",
+   "top": 1650,
+   "height": 610,
+   "heading": "For over 50 years we have helped kids…",
+   "words": 49,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "div",
+   "cls": "et_pb_section et_pb_section_3 et_section_regular",
+   "top": 2352,
+   "height": 161,
+   "heading": "Ready to get moving?",
+   "words": 4,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "div",
+   "cls": "et_pb_section et_pb_section_4 blurb3_venus ice_cream_blurb3 ",
+   "top": 2463,
+   "height": 919,
+   "heading": "",
+   "words": 88,
+   "images": 12,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 6,
+   "tag": "div",
+   "cls": "et_pb_section et_pb_section_5 et_pb_section_parallax et_pb_w",
+   "top": 3383,
+   "height": 828,
+   "heading": "GET READY TO",
+   "words": 38,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 7,
+   "tag": "div",
+   "cls": "et_pb_section et_pb_section_7 blurbs_4 icecream_blurbs_4 exp",
+   "top": 4211,
+   "height": 773,
+   "heading": "Find Your Double Win!",
+   "words": 61,
+   "images": 5,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 8,
+   "tag": "div",
+   "cls": "et_pb_section et_pb_section_8 et_pb_with_background et_secti",
+   "top": 4983,
+   "height": 1547,
+   "heading": "Stay Connected Outside the Little Gym",
+   "words": 489,
+   "images": 17,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 13
+  },
+  {
+   "i": 9,
+   "tag": "div",
+   "cls": "et_pb_section et_pb_section_9 et_section_regular",
+   "top": 6530,
+   "height": 1210,
+   "heading": "Based on most recent 100 reviews",
+   "words": 102,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 10,
+   "tag": "div",
+   "cls": "et_pb_section et_pb_section_10 et_pb_with_background et_sect",
+   "top": 7741,
+   "height": 1011,
+   "heading": "Let’s Keep Up",
+   "words": 959,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 11,
+   "tag": "footer",
+   "cls": "et-l et-l--footer",
+   "top": 8752,
+   "height": 1611,
+   "heading": "",
+   "words": 154,
+   "images": 20,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 12,
+   "buttons": 5
+  },
+  {
+   "i": 12,
+   "tag": "div",
+   "cls": "et_pb_section et_pb_section_0_tb_footer et_pb_with_backgroun",
+   "top": 8752,
+   "height": 402,
+   "heading": "",
+   "words": 38,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 13,
+   "tag": "div",
+   "cls": "et_pb_section et_pb_section_1_tb_footer et_pb_with_backgroun",
+   "top": 9155,
+   "height": 205,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 1,
+   "buttons": 0
+  },
+  {
+   "i": 14,
+   "tag": "div",
+   "cls": "et_pb_with_border et_pb_section et_pb_section_2_tb_footer et",
+   "top": 9360,
+   "height": 593,
+   "heading": "",
+   "words": 81,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 11,
+   "buttons": 0
+  },
+  {
+   "i": 15,
+   "tag": "div",
+   "cls": "et_pb_section et_pb_section_13_tb_footer footer et_pb_with_b",
+   "top": 9953,
+   "height": 352,
+   "heading": "",
+   "words": 7,
+   "images": 8,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 16,
+   "tag": "div",
+   "cls": "et_pb_section et_pb_section_22_tb_footer footer copyright-se",
+   "top": 10304,
+   "height": 59,
+   "heading": "",
+   "words": 27,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "LIFE’S ADVENTURES",
+   "px": 100
+  },
+  {
+   "tag": "h1",
+   "text": "Kid’s Gymnastics from 4 Months to 12 Years Old",
+   "px": 25
+  },
+  {
+   "tag": "h2",
+   "text": "Three Dimensional Learning",
+   "px": 89
+  },
+  {
+   "tag": "h2",
+   "text": "Get Moving",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "Citizen Kid",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "Brain Boost",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "For over 50 years we have helped kids…",
+   "px": 89
+  },
+  {
+   "tag": "h3",
+   "text": "climb",
+   "px": 66
+  },
+  {
+   "tag": "h2",
+   "text": "Ready to get moving?",
+   "px": 89
+  },
+  {
+   "tag": "h2",
+   "text": "GET READY TO",
+   "px": 38
+  },
+  {
+   "tag": "h3",
+   "text": "roll",
+   "px": 50
+  },
+  {
+   "tag": "h2",
+   "text": "Find Your Double Win!",
+   "px": 89
+  },
+  {
+   "tag": "h2",
+   "text": "Stay Connected Outside the Little Gym",
+   "px": 89
+  },
+  {
+   "tag": "h3",
+   "text": "Big Moves, Bigger Learning: How Gymnastics Shapes Young Minds",
+   "px": 23
+  },
+  {
+   "tag": "h3",
+   "text": "The Powerful Connection Between Tumbling and Brain Development",
+   "px": 23
+  },
+  {
+   "tag": "h3",
+   "text": "Summer Solved: Everything You Need to Know About Active Summer Camps",
+   "px": 23
+  },
+  {
+   "tag": "h3",
+   "text": "The Little Gym Changed Her Son’s Life, Then Changed Hers – Stephanie Corcoran’s The Little Gym Journey",
+   "px": 23
+  },
+  {
+   "tag": "h3",
+   "text": "Growing Up with The Little Gym: Sarah Cantera’s Full-Circle Story",
+   "px": 23
+  },
+  {
+   "tag": "h3",
+   "text": "Indoor Active Summer Camps for Preschool Children: Learning Through Play",
+   "px": 23
+  },
+  {
+   "tag": "h3",
+   "text": "Tumble Into Fun: The Ultimate Guide to Summer Gymnastics Camps for Kids",
+   "px": 23
+  },
+  {
+   "tag": "h3",
+   "text": "The Ultimate 4-Year-Old Birthday Party Experience at The Little Gym",
+   "px": 23
+  },
+  {
+   "tag": "h3",
+   "text": "First Camp Experience: A Parent’s Guide to The Little Gym Programs for Toddlers",
+   "px": 23
+  },
+  {
+   "tag": "h3",
+   "text": "The Best 5-Year-Old Birthday Party Destination",
+   "px": 23
+  },
+  {
+   "tag": "h3",
+   "text": "Big Moves, Bigger Learning: How Gymnastics Shapes Young Minds",
+   "px": 23
+  },
+  {
+   "tag": "h3",
+   "text": "The Powerful Connection Between Tumbling and Brain Development",
+   "px": 23
+  },
+  {
+   "tag": "h3",
+   "text": "Summer Solved: Everything You Need to Know About Active Summer Camps",
+   "px": 23
+  },
+  {
+   "tag": "h3",
+   "text": "The Little Gym Changed Her Son’s Life, Then Changed Hers – Stephanie Corcoran’s The Little Gym Journey",
+   "px": 23
+  },
+  {
+   "tag": "h3",
+   "text": "Growing Up with The Little Gym: Sarah Cantera’s Full-Circle Story",
+   "px": 23
+  },
+  {
+   "tag": "h3",
+   "text": "Indoor Active Summer Camps for Preschool Children: Learning Through Play",
+   "px": 23
+  },
+  {
+   "tag": "h2",
+   "text": "Based on most recent 100 reviews",
+   "px": 90
+  },
+  {
+   "tag": "h3",
+   "text": "FEATURED REVIEWS",
+   "px": 44
+  },
+  {
+   "tag": "h2",
+   "text": "Let’s Keep Up",
+   "px": 89
+  }
+ ],
+ "nav": [
+  "CLASSES",
+  "CAMPS",
+  "PARTIES & EVENTS",
+  "FRANCHISE",
+  "ABOUT",
+  "",
+  "",
+  "ENROLL NOW",
+  "TRY US OUT",
+  "Home"
+ ],
+ "ctas": [
+  {
+   "text": "",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "ENROLL NOW",
+   "bg": "rgb(82, 97, 172)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "10px",
+   "h": 49,
+   "above": true
+  },
+  {
+   "text": "TRY US OUT",
+   "bg": "rgb(244, 118, 48)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "10px",
+   "h": 49,
+   "above": true
+  },
+  {
+   "text": "FIND MY GYM",
+   "bg": "rgb(237, 28, 175)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "10px",
+   "h": 65,
+   "above": true
+  },
+  {
+   "text": "OUR PHILOSOPHY",
+   "bg": "rgb(193, 216, 47)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "10px",
+   "h": 67,
+   "above": false
+  },
+  {
+   "text": "Learn More >",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(237, 28, 175)",
+   "radius": "0px",
+   "h": 20,
+   "above": false
+  },
+  {
+   "text": "Discover More >",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(82, 97, 172)",
+   "radius": "0px",
+   "h": 20,
+   "above": false
+  },
+  {
+   "text": "EXPLORE YOUR GYM",
+   "bg": "rgb(193, 216, 47)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "10px",
+   "h": 65,
+   "above": false
+  },
+  {
+   "text": "READ THE FULL BLOG",
+   "bg": "rgb(193, 216, 47)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "10px",
+   "h": 67,
+   "above": false
+  },
+  {
+   "text": "SEE ALL REVIEWS",
+   "bg": "rgb(193, 216, 47)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "10px",
+   "h": 67,
+   "above": false
+  },
+  {
+   "text": "SUBMIT",
+   "bg": "rgb(82, 97, 172)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "10px",
+   "h": 65,
+   "above": false
+  },
+  {
+   "text": "Click Here",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(255, 255, 255, 0)",
+   "radius": "12px",
+   "h": 50,
+   "above": false
+  },
+  {
+   "text": "Click Here",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(255, 255, 255, 0)",
+   "radius": "12px",
+   "h": 50,
+   "above": false
+  },
+  {
+   "text": "VISIT UNLEASHED BRANDS",
+   "bg": "rgb(237, 28, 175)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "10px",
+   "h": 51,
+   "above": false
+  },
+  {
+   "text": "Manage Cookie Preferences",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(105, 105, 105)",
+   "radius": "2px",
+   "h": 42,
+   "above": true
+  },
+  {
+   "text": "I Agree",
+   "bg": "rgb(105, 105, 105)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "2px",
+   "h": 42,
+   "above": true
+  }
+ ],
+ "prices": [],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "text",
+     "name": "first_name",
+     "ph": "First Name *",
+     "label": "FIRST NAME *",
+     "inputmode": "",
+     "required": true
+    },
+    {
+     "type": "text",
+     "name": "last_name",
+     "ph": "Last Name *",
+     "label": "LAST NAME *",
+     "inputmode": "",
+     "required": true
+    },
+    {
+     "type": "email",
+     "name": "email",
+     "ph": "Email *",
+     "label": "EMAIL *",
+     "inputmode": "",
+     "required": true
+    },
+    {
+     "type": "tel",
+     "name": "phone",
+     "ph": "Phone *",
+     "label": "PHONE *",
+     "inputmode": "",
+     "required": true
+    },
+    {
+     "type": "select-one",
+     "name": "location_identifier",
+     "ph": "",
+     "label": "THE LITTLE GYM LOCATION *",
+     "inputmode": "",
+     "required": true
+    },
+    {
+     "type": "select-one",
+     "name": "optIn_brand",
+     "ph": "",
+     "label": "PLEASE TELL US HOW YOU WISH TO HEAR ABOU",
+     "inputmode": "",
+     "required": true
+    },
+    {
+     "type": "hidden",
+     "name": "retURL",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "utm_source",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "formtype",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "full_url",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "tlg_company",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "_tlg_form_ts",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "_tlg_form_sig",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "textarea",
+     "name": "g-recaptcha-response",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "https://mckx3cw8dbwm5lf0qjjrhmc7l174.pub.sfmc-content.com/damvopmgx5r"
+  }
+ ],
+ "images": {
+  "count": 54,
+  "withAlt": 30,
+  "lazy": 16,
+  "svgInline": 7,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://www.thelittlegym.com/wp-content/uploads/2022/06/littlegym-logo-desktop.png",
+    "w": 120,
+    "h": 55,
+    "alt": "The Little Gym Logo"
+   },
+   {
+    "src": "https://www.thelittlegym.com/wp-content/uploads/2022/06/three-dim-gm.png",
+    "w": 137,
+    "h": 137,
+    "alt": "get moving badge"
+   },
+   {
+    "src": "https://www.thelittlegym.com/wp-content/uploads/2022/06/three-dim-ck.png",
+    "w": 137,
+    "h": 137,
+    "alt": "citizen kid badge"
+   },
+   {
+    "src": "https://www.thelittlegym.com/wp-content/uploads/2022/06/three-dim-bb.png",
+    "w": 137,
+    "h": 137,
+    "alt": "brain boost badge"
+   },
+   {
+    "src": "https://www.thelittlegym.com/wp-content/uploads/2023/03/GSB_005_PB_Boy_FrogStance.jpg",
+    "w": 613,
+    "h": 545,
+    "alt": "boy having fun balancing on gymnastics bars"
+   },
+   {
+    "src": "https://www.thelittlegym.com/wp-content/uploads/2022/07/streak-green-300.png",
+    "w": 300,
+    "h": 9,
+    "alt": ""
+   },
+   {
+    "src": "https://www.thelittlegym.com/wp-content/uploads/2022/07/classes-icon.png",
+    "w": 89,
+    "h": 84,
+    "alt": "gymnast icon"
+   },
+   {
+    "src": "https://www.thelittlegym.com/wp-content/uploads/2022/07/blurb3-image2yelow3-teal.png",
+    "w": 361,
+    "h": 82,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Bebas Neue",
+  "headingPx": 25,
+  "headingWeight": "400",
+  "headingTransform": "none",
+  "body": "Open Sans",
+  "bodyPx": 24,
+  "mono": [
+   "Roboto",
+   "Open Sans"
+  ],
+  "ratio": 1
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(102, 102, 102)",
+  "link": "rgb(46, 163, 242)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "10px x9",
+   "100% x4",
+   "50px x2",
+   "12px x2"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0.2) 0px 0px 20px 0px x2"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 1412,
+  "cssAnimationRules": 985,
+  "keyframes": 1059,
+  "keyframeNames": [
+   "fadeInRightShort",
+   "fadeInLeftShort",
+   "fa-spin",
+   "fa-spin",
+   "ShapeGlowAnimation",
+   "dipiDHreveal",
+   "dipiDHreveal",
+   "dipiDHSlideLeft",
+   "dipiDHSlideLeft",
+   "dipiDHSlideRight",
+   "dipiDHSlideRight",
+   "dipiDHFadeOut"
+  ],
+  "transitionProps": [
+   "transform x749",
+   "all x480",
+   "opacity x64",
+   "none x54"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 0,
+  "libs": [
+   "GSAP",
+   "Swiper",
+   "Three.js"
+  ],
+  "videoAutoplay": 0,
+  "stickyElements": 1,
+  "scrollRevealElements": 8,
+  "hoverProbe": [
+   {
+    "el": "CLASSES",
+    "changes": {},
+    "transition": "0.4s ease-in-out"
+   },
+   {
+    "el": "CAMPS",
+    "changes": {},
+    "transition": "0.4s ease-in-out"
+   },
+   {
+    "el": "PARTIES & EVENTS",
+    "changes": {},
+    "transition": "0.4s ease-in-out"
+   },
+   {
+    "el": "FRANCHISE",
+    "changes": {},
+    "transition": "0.4s ease-in-out"
+   },
+   {
+    "el": "ABOUT",
+    "changes": {},
+    "transition": "0.4s ease-in-out"
+   },
+   {
+    "el": "",
+    "changes": {
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgba(0, 0, 0, 0)"
+     ]
+    },
+    "transition": "0.2s"
+   },
+   {
+    "el": "",
+    "changes": {
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgba(0, 0, 0, 0)"
+     ]
+    },
+    "transition": "0.2s"
+   },
+   {
+    "el": "ENROLL NOW",
+    "changes": {
+     "backgroundColor": [
+      "rgb(82, 97, 172)",
+      "rgb(193, 216, 47)"
+     ]
+    },
+    "transition": "0.2s"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 48,
+  "stickyBottom": false
+ }
+}

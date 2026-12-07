@@ -1,0 +1,505 @@
+{
+ "url": "https://www.gudangada.com",
+ "slug": "www-gudangada-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Home - GudangAda",
+ "description": "Your All-in – One Business Partnerin Indonesia Helping brands enter, launch, and scale nationwide in Indonesia Explore Our Services for your Brand Bran...",
+ "lang": "en-US",
+ "docHeight": 9392,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "",
+   "top": 0,
+   "height": 119,
+   "heading": "Can start business partner with GudangAda Beauty?",
+   "words": 14,
+   "images": 3,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 4,
+   "buttons": 2
+  },
+  {
+   "i": 1,
+   "tag": "footer",
+   "cls": "",
+   "top": 8555,
+   "height": 838,
+   "heading": "Get In Touch",
+   "words": 54,
+   "images": 2,
+   "svgs": 8,
+   "bgImage": false,
+   "cards": 3,
+   "buttons": 1
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "Can start business partner with GudangAda Beauty?",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "Your All-in - One Business Partner in Indonesia",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "Helping brands enter, launch, and scale nationwide in Indonesia",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Explore Our Services for your Brand",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "Brand Management",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Market-Entry Advisory",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Licensing and Regulatory Support",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Nationwide Distribution",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Logistic and Fulfillment Services",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Offline Marketing & Execution",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Strong Distribution Presence Across Indonesia",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "GudangAda Beauty serves as a Strategic Partner for Beauty Brands looking to enter and scale in Indonesia",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "General Trade and Modern Trade Network at Scale",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "Operating an extensive offline distribution ecosystem across Indonesia, connecting brands to",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "4,000+",
+   "px": 60
+  },
+  {
+   "tag": "h2",
+   "text": "General Trade Outlets",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "800+",
+   "px": 60
+  },
+  {
+   "tag": "h2",
+   "text": "Modern Trade Outlets",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Nationwide Coverage to Support Brand Expansion",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "With a growing distribution footprint across Indonesia, GudangAda Beauty helps brands expand responsibly — scaling coverage with:",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "30+",
+   "px": 60
+  },
+  {
+   "tag": "h2",
+   "text": "Distribution Hubs",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "100+",
+   "px": 60
+  },
+  {
+   "tag": "h2",
+   "text": "In Cities",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Bringing Offline Presence Through Integrated Below-the-Line Marketing",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "GudangAda Beauty strengthens your brand’s offline presence through comprehensive in-store marketing — from retail branding and beauty adviso",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Offline Branding",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "Beauty Advisor Deployment",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "Offline Activation & Events",
+   "px": 28
+  },
+  {
+   "tag": "h2",
+   "text": "Brand Kami",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "GudangAda Distribution Brand Partnership Network",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Our Distribution",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "Ready to grow with us?",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "Brand Partner",
+   "px": 28
+  },
+  {
+   "tag": "h2",
+   "text": "Distribution Partner",
+   "px": 28
+  },
+  {
+   "tag": "h2",
+   "text": "Get In Touch",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "Contact Us:",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "hello@gudangada.com Telp. (021) 50502323 WA. +62 821 2498 6658 (chat only Mon - Fri 9am - 6pm)",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Follow Us:",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Stay in the loop:",
+   "px": 16
+  }
+ ],
+ "nav": [
+  "Let's talk",
+  "Home",
+  "About Us",
+  "Services",
+  "Contact"
+ ],
+ "ctas": [
+  {
+   "text": "Let's talk",
+   "bg": "rgb(0, 185, 176)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 39,
+   "above": true
+  },
+  {
+   "text": "Send",
+   "bg": "rgb(0, 189, 178)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "10px",
+   "h": 59,
+   "above": false
+  },
+  {
+   "text": "Contact Us",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(255, 155, 155)",
+   "radius": "8px",
+   "h": 39,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "text",
+     "name": "name",
+     "ph": "Name*",
+     "label": "",
+     "inputmode": "",
+     "required": true
+    },
+    {
+     "type": "select-one",
+     "name": "businessSelect",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "select-one",
+     "name": "phoneCountry",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": true
+    },
+    {
+     "type": "text",
+     "name": "phoneNumber",
+     "ph": "Phone number*",
+     "label": "",
+     "inputmode": "",
+     "required": true
+    },
+    {
+     "type": "text",
+     "name": "email",
+     "ph": "Email*",
+     "label": "",
+     "inputmode": "",
+     "required": true
+    },
+    {
+     "type": "textarea",
+     "name": "message",
+     "ph": "Tell us about yourself*",
+     "label": "",
+     "inputmode": "",
+     "required": true
+    },
+    {
+     "type": "hidden",
+     "name": "business",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": ""
+  }
+ ],
+ "images": {
+  "count": 64,
+  "withAlt": 0,
+  "lazy": 38,
+  "svgInline": 11,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://gudangada.com/wp-content/uploads/2026/01/Logo.png",
+    "w": 210,
+    "h": 40,
+    "alt": ""
+   },
+   {
+    "src": "https://gudangada.com/wp-content/uploads/2026/01/ICON-BRAND-MANAGEMENT-1.png",
+    "w": 74,
+    "h": 72,
+    "alt": ""
+   },
+   {
+    "src": "https://gudangada.com/wp-content/uploads/2026/01/Market-entry-Advisory-4.png",
+    "w": 75,
+    "h": 69,
+    "alt": ""
+   },
+   {
+    "src": "https://gudangada.com/wp-content/uploads/2026/01/Licensing-3.png",
+    "w": 84,
+    "h": 84,
+    "alt": ""
+   },
+   {
+    "src": "https://gudangada.com/wp-content/uploads/2026/01/National-Offline-Distribution-2.png",
+    "w": 90,
+    "h": 80,
+    "alt": ""
+   },
+   {
+    "src": "https://gudangada.com/wp-content/uploads/2026/01/Warehouse-2.png",
+    "w": 87,
+    "h": 81,
+    "alt": ""
+   },
+   {
+    "src": "https://gudangada.com/wp-content/uploads/2026/01/BTL-1.png",
+    "w": 69,
+    "h": 69,
+    "alt": ""
+   },
+   {
+    "src": "https://gudangada.com/wp-content/uploads/2026/01/Layer_1.png",
+    "w": 39,
+    "h": 39,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "General Sans",
+  "headingPx": 14,
+  "headingWeight": "500",
+  "headingTransform": "none",
+  "body": "-apple-system",
+  "bodyPx": 16,
+  "mono": [],
+  "ratio": 0.9
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(51, 51, 51)",
+  "link": "rgb(204, 51, 102)",
+  "primaryCta": "rgb(0, 185, 176)"
+ },
+ "surface": {
+  "radii": [
+   "20px x21",
+   "4px x1",
+   "16px x1",
+   "10px x1"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 77,
+  "cssAnimationRules": 9,
+  "keyframes": 7,
+  "keyframeNames": [
+   "eicon-spin",
+   "a",
+   "fa-spin",
+   "fa-spin",
+   "hide-scroll",
+   "hide-scroll",
+   "spin"
+  ],
+  "transitionProps": [
+   "all x33",
+   "opacity x15",
+   "transform x10",
+   "width x10"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 4,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "Home",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "About Us",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Services",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Contact",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "DIV.brand-gallery-card",
+    "changes": {
+     "transform": [
+      "none",
+      "matrix(1, 0, 0, 1, 0, -5)"
+     ],
+     "boxShadow": [
+      "none",
+      "rgba(0, 0, 0, 0.12) 0px 10px 30px 0px"
+     ]
+    },
+    "transition": "0.3s"
+   },
+   {
+    "el": "Brand Partner\n\nWe partner with local and",
+    "changes": {},
+    "transition": "0.25s"
+   },
+   {
+    "el": "Brand Partner",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "We partner with local and international ",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 16,
+  "stickyBottom": false
+ }
+}

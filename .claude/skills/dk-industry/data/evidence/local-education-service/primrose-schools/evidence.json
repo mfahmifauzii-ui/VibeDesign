@@ -1,0 +1,554 @@
+{
+ "url": "https://www.primroseschools.com",
+ "slug": "www-primroseschools-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Find The Best Preschool and Daycare Near Me | Primrose Schools",
+ "description": "Find the best preschool program, infant daycare or kindergarten classroom nearest you with our Find a Primrose School tool.",
+ "lang": "en",
+ "docHeight": 7320,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "section",
+   "cls": "module Page_Modules_Modules_HeroBlock",
+   "top": 100,
+   "height": 523,
+   "heading": "Trusted by Families. Loved by Children.",
+   "words": 19,
+   "images": 8,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "",
+   "top": 100,
+   "height": 523,
+   "heading": "Trusted by Families. Loved by Children.",
+   "words": 19,
+   "images": 8,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "module Page_Modules_Modules_WysiwygEditor",
+   "top": 623,
+   "height": 103,
+   "heading": "The Leader in Early Education and Care®",
+   "words": 7,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "module Page_Modules_Modules_FeaturedTabsBlock",
+   "top": 734,
+   "height": 2664,
+   "heading": "Together in Every Joyful Moment",
+   "words": 42,
+   "images": 5,
+   "svgs": 5,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 9
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "flex flex-col gap-[24px] xl:gap-[8px]",
+   "top": 758,
+   "height": 2640,
+   "heading": "Together in Every Joyful Moment",
+   "words": 42,
+   "images": 5,
+   "svgs": 5,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 9
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "flex flex-col gap-[8px]",
+   "top": 1896,
+   "height": 812,
+   "heading": "Together in Every Joyful Moment",
+   "words": 42,
+   "images": 1,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 5
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "module Page_Modules_Modules_CardCarouselBlock",
+   "top": 3398,
+   "height": 2114,
+   "heading": "Parents Love Primrose",
+   "words": 31,
+   "images": 3,
+   "svgs": 7,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 5
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "md:pb-MediumDesktop xs:pb-MediumMobile md:pt-MediumDesktop x",
+   "top": 3398,
+   "height": 2114,
+   "heading": "Parents Love Primrose",
+   "words": 31,
+   "images": 3,
+   "svgs": 7,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 5
+  },
+  {
+   "i": 8,
+   "tag": "section",
+   "cls": "flex flex-col gap-[32px] xl:gap-[64px]",
+   "top": 3458,
+   "height": 1994,
+   "heading": "Parents Love Primrose",
+   "words": 31,
+   "images": 3,
+   "svgs": 7,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 5
+  },
+  {
+   "i": 9,
+   "tag": "section",
+   "cls": "module Page_Modules_Modules_WayfindingCardsBlock",
+   "top": 5512,
+   "height": 810,
+   "heading": "Balanced Learning® Approach",
+   "words": 87,
+   "images": 9,
+   "svgs": 3,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 10,
+   "tag": "section",
+   "cls": "md:pb-LargeDesktop xs:pb-LargeMobile md:pt-LargeDesktop xs:p",
+   "top": 5512,
+   "height": 810,
+   "heading": "Balanced Learning® Approach",
+   "words": 87,
+   "images": 9,
+   "svgs": 3,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 11,
+   "tag": "footer",
+   "cls": "relative z-30 bg-primaryGreen text-grayscale-1",
+   "top": 6321,
+   "height": 998,
+   "heading": "",
+   "words": 237,
+   "images": 7,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 13,
+   "buttons": 2
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Trusted by Families. Loved by Children.",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "The Leader in Early Education and Care®",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "Together in Every Joyful Moment",
+   "px": 36
+  },
+  {
+   "tag": "h1",
+   "text": "Parents Love Primrose",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "Balanced Learning® Approach",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Find a Teaching Career at Primrose",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Grow Your Business with Primrose",
+   "px": 36
+  }
+ ],
+ "nav": [
+  "Find a School",
+  "Why Primrose",
+  "Balanced Learning®",
+  "Enrichment Programs",
+  "Measuring Progress",
+  "Health & Safety",
+  "Primrose Friends",
+  "School-to-Home Connection",
+  "Education & Care",
+  "Infant",
+  "Toddler",
+  "Early Preschool",
+  "Preschool Pathways"
+ ],
+ "ctas": [
+  {
+   "text": "Find a School Search by city or ZIP",
+   "bg": "rgb(94, 103, 56)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "9999px",
+   "h": 48,
+   "above": true
+  },
+  {
+   "text": "Find a School Near You",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(94, 103, 56)",
+   "radius": "100px",
+   "h": 61,
+   "above": true
+  },
+  {
+   "text": "Proven Curriculum",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(94, 103, 56)",
+   "radius": "100px",
+   "h": 56,
+   "above": true
+  },
+  {
+   "text": "Experienced Teachers",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(94, 103, 56)",
+   "radius": "100px",
+   "h": 56,
+   "above": true
+  },
+  {
+   "text": "Family Partnership",
+   "bg": "rgba(94, 103, 56, 0)",
+   "color": "rgb(94, 103, 56)",
+   "radius": "100px",
+   "h": 56,
+   "above": true
+  },
+  {
+   "text": "Safety & Wellness",
+   "bg": "rgba(94, 103, 56, 1)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "100px",
+   "h": 56,
+   "above": true
+  },
+  {
+   "text": "See the School-to-Home Connection",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(55, 58, 54)",
+   "radius": "100px",
+   "h": 61,
+   "above": true
+  },
+  {
+   "text": "Sign Up",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(94, 103, 56)",
+   "radius": "9999px",
+   "h": 52,
+   "above": false
+  },
+  {
+   "text": "Do Not Sell or Share My Personal Information",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 24,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "text",
+     "name": "nav-search-site-mobile",
+     "ph": "Search",
+     "label": "Open search bar for visual typing.",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": ""
+  },
+  {
+   "fields": [
+    {
+     "type": "email",
+     "name": "EMAIL",
+     "ph": "Enter Email Address",
+     "label": "Email Address *",
+     "inputmode": "email",
+     "required": true
+    },
+    {
+     "type": "text",
+     "name": "b_c6dddaf79648446f1b3dbcd34_5db6b821c1",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "https://primroseschools.us2.list-manage.com/subscribe/post?u=c6dddaf79648446f1b3dbcd34&id=5db6b821c1&f_id=00b2c2e1f0"
+  }
+ ],
+ "images": {
+  "count": 21,
+  "withAlt": 12,
+  "lazy": 20,
+  "svgInline": 50,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://www.primroseschools.com/_next/image?url=https%3A%2F%2Fsettings.primroseschools.com%2Fwp-content%2Fuploads%2F2026%2F08%2Fhero-01_desk",
+    "w": 1240,
+    "h": 523,
+    "alt": "Primrose pre-k teacher teaching arts and crafts to class"
+   },
+   {
+    "src": "https://www.primroseschools.com/_next/image?url=https%3A%2F%2Fsettings.primroseschools.com%2Fwp-content%2Fuploads%2F2026%2F08%2Fhero-02_desk",
+    "w": 1240,
+    "h": 523,
+    "alt": ""
+   },
+   {
+    "src": "https://www.primroseschools.com/_next/image?url=https%3A%2F%2Fsettings.primroseschools.com%2Fwp-content%2Fuploads%2F2026%2F08%2Fhero-03_desk",
+    "w": 1240,
+    "h": 523,
+    "alt": ""
+   },
+   {
+    "src": "https://www.primroseschools.com/_next/image?url=https%3A%2F%2Fsettings.primroseschools.com%2Fwp-content%2Fuploads%2F2026%2F08%2Fhero-04_desk",
+    "w": 1240,
+    "h": 523,
+    "alt": ""
+   },
+   {
+    "src": "https://www.primroseschools.com/_next/image?url=https%3A%2F%2Fsettings.primroseschools.com%2Fwp-content%2Fuploads%2F2026%2F03%2Fcard_parent-",
+    "w": 816,
+    "h": 612,
+    "alt": "primrose family hugging child"
+   },
+   {
+    "src": "https://www.primroseschools.com/_next/image?url=https%3A%2F%2Fsettings.primroseschools.com%2Fwp-content%2Fuploads%2F2026%2F03%2Fplp_jade-jus",
+    "w": 306,
+    "h": 573,
+    "alt": "Primrose parents of pre-k student"
+   },
+   {
+    "src": "https://www.primroseschools.com/_next/image?url=https%3A%2F%2Fsettings.primroseschools.com%2Fwp-content%2Fuploads%2F2026%2F03%2Fplp_dale-sar",
+    "w": 306,
+    "h": 573,
+    "alt": "Primrose parents of preschool student"
+   },
+   {
+    "src": "https://www.primroseschools.com/_next/image?url=https%3A%2F%2Fsettings.primroseschools.com%2Fwp-content%2Fuploads%2F2026%2F03%2Fplp_andy.png",
+    "w": 306,
+    "h": 573,
+    "alt": "primrose dad speaking about child"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Besley",
+  "headingPx": 48,
+  "headingWeight": "400",
+  "headingTransform": "none",
+  "body": "Poppins",
+  "bodyPx": 16,
+  "mono": [],
+  "ratio": 3
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(33, 37, 41)",
+  "link": "rgb(0, 107, 166)",
+  "primaryCta": "rgb(94, 103, 56)"
+ },
+ "surface": {
+  "radii": [
+   "32px x7",
+   "100px x7",
+   "9999px x5"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0 x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 225,
+  "cssAnimationRules": 14,
+  "keyframes": 9,
+  "keyframeNames": [
+   "onetrust-fade-in",
+   "ot-slide-in-left",
+   "ot-slide-in-right",
+   "ot-slide-out-left",
+   "ot-slide-out-right",
+   "fadeIn",
+   "callout-banner-scroll-x",
+   "callout-banner-scroll-y",
+   "line-leader-submit-spin"
+  ],
+  "transitionProps": [
+   "all x107",
+   "none x66",
+   "opacity x17",
+   "border-color x10"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 1,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 3,
+  "scrollRevealElements": 1,
+  "hoverProbe": [
+   {
+    "el": "BUTTON.trigger-button trigger-button-",
+    "changes": {
+     "transform": [
+      "none",
+      "matrix(1.1, 0, 0, 1.1, 0, 0)"
+     ]
+    },
+    "transition": "0.15s"
+   },
+   {
+    "el": "A.z-3 absolute block lg:left-[20",
+    "changes": {},
+    "transition": "none"
+   },
+   {
+    "el": "Find a School\nSearch by city or ZIP",
+    "changes": {
+     "backgroundColor": [
+      "rgb(94, 103, 56)",
+      "rgb(55, 58, 54)"
+     ]
+    },
+    "transition": "color 0.3s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.3s cubic-bezier(0.4,"
+   },
+   {
+    "el": "Find a School Near You",
+    "changes": {
+     "backgroundColor": [
+      "rgb(255, 255, 255)",
+      "rgb(94, 103, 56)"
+     ],
+     "color": [
+      "rgb(94, 103, 56)",
+      "rgb(255, 255, 255)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(94, 103, 56)"
+     ]
+    },
+    "transition": "0.3s cubic-bezier(0.4, 0, 0.2, 1)"
+   },
+   {
+    "el": "Proven Curriculum",
+    "changes": {
+     "backgroundColor": [
+      "rgb(94, 103, 56)",
+      "rgb(250, 249, 249)"
+     ],
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(94, 103, 56)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(94, 103, 56)"
+     ]
+    },
+    "transition": "color 0.3s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.3s cubic-bezier(0.4,"
+   },
+   {
+    "el": "Experienced Teachers",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(250, 249, 249)"
+     ]
+    },
+    "transition": "color 0.3s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.3s cubic-bezier(0.4,"
+   },
+   {
+    "el": "Family Partnership",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(250, 249, 249)"
+     ]
+    },
+    "transition": "color 0.3s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.3s cubic-bezier(0.4,"
+   },
+   {
+    "el": "Safety & Wellness",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(250, 249, 249)"
+     ]
+    },
+    "transition": "color 0.3s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.3s cubic-bezier(0.4,"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 36,
+  "stickyBottom": false
+ }
+}

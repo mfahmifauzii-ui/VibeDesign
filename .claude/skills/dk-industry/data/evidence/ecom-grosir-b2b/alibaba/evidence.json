@@ -1,0 +1,296 @@
+{
+ "url": "https://www.alibaba.com",
+ "slug": "www-alibaba-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Alibaba - Platform Perdagangan Online B2B terbesar di dunia",
+ "description": "Alibaba, Platform Perdagangan Online B2B terbesar di dunia. Alibaba menawarkan Produsen, Pemasok, Eksportir, Importir, Pembeli, Grosir, Produk yang berkualitas. Impor & Ekspor di Alibaba.com.",
+ "lang": "id",
+ "docHeight": 8989,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "section",
+   "cls": "welcome-user",
+   "top": 400,
+   "height": 81,
+   "heading": "Selamat Datang di Alibaba.com",
+   "words": 9,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h3",
+   "text": "Temukan produsen Anda",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Selamat Datang di Alibaba.com",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Order protections",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Source on Alibaba.com",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Help Center",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Sell on Alibaba.com",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Stay connected",
+   "px": 16
+  }
+ ],
+ "nav": [
+  "Mode AI",
+  "Produsen",
+  "Global",
+  "Permintaan penawaran",
+  "Custom dengan Mudah",
+  "Sering dicari Lipstik",
+  "Sering dicari kaos",
+  "Sering dicari Gaun",
+  "Sering dicari Sepeda",
+  "Sering dicari hoodie",
+  "Sering dicari Laptop",
+  "Sering dicari tas tangan",
+  "Sering dicari Kacamata hitam",
+  "Sering dicari Pembicara"
+ ],
+ "ctas": [
+  {
+   "text": "Jelajahi",
+   "bg": "rgb(214, 64, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "999px",
+   "h": 32,
+   "above": true
+  },
+  {
+   "text": "Image Search Try new Image Search",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 56,
+   "above": true
+  },
+  {
+   "text": "Search",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "100px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "Belanja sekarang",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(75, 29, 31)",
+   "radius": "0px",
+   "h": 24,
+   "above": false
+  }
+ ],
+ "prices": [
+  "$20",
+  "$200",
+  "Rp31.008",
+  "Rp412.685",
+  "Rp318.722",
+  "Rp31.760",
+  "Rp1.597.366",
+  "Rp364.576",
+  "Rp6.014",
+  "Rp62.955",
+  "Rp5.994.819",
+  "Rp24.055",
+  "Rp112.756",
+  "Rp375.851",
+  "Rp1.118.156",
+  "Rp1.397.789",
+  "Rp27.250",
+  "Rp1.234.858",
+  "Rp2.627.197",
+  "Rp695.324"
+ ],
+ "forms": [],
+ "images": {
+  "count": 460,
+  "withAlt": 303,
+  "lazy": 192,
+  "svgInline": 18,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://s.alicdn.com/@icon/flag/assets/id.png",
+    "w": 20,
+    "h": 14,
+    "alt": "country flag"
+   },
+   {
+    "src": "https://s.alicdn.com/@img/imgextra/i3/O1CN01wUxWwh1UxWTfxuiMP_!!6000000002584-55-tps-20-20.svg",
+    "w": 20,
+    "h": 20,
+    "alt": "Search icon"
+   },
+   {
+    "src": "https://s.alicdn.com/@img/imgextra/i2/O1CN01RKffZC1rj59gXGbin_!!6000000005666-2-tps-84-84.png",
+    "w": 28,
+    "h": 28,
+    "alt": "Decorative image"
+   },
+   {
+    "src": "https://s.alicdn.com/@img/imgextra/i1/O1CN01EPtAbw1cBRppJJnfZ_!!6000000003562-2-tps-84-84.png",
+    "w": 28,
+    "h": 28,
+    "alt": "Decorative image"
+   },
+   {
+    "src": "https://sc01.alicdn.com/kf/Hd46a58d70260443a9210d734870b585fc.jpg",
+    "w": 210,
+    "h": 210,
+    "alt": "Lipstik hot product"
+   },
+   {
+    "src": "https://sc01.alicdn.com/kf/Hcb5cb6993d154dd8bb4922cc09e6f65eO.jpg",
+    "w": 210,
+    "h": 210,
+    "alt": "kaos hot product"
+   },
+   {
+    "src": "https://sc01.alicdn.com/kf/Sfd97ead8ab0f47e3b71fab4d0e1b4947y.jpg",
+    "w": 210,
+    "h": 210,
+    "alt": "Gaun hot product"
+   },
+   {
+    "src": "https://sc01.alicdn.com/kf/H024b1bf96b6842fbafe0ff889c260cbbz.jpg",
+    "w": 210,
+    "h": 210,
+    "alt": "Sepeda hot product"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Alibaba_B2B_Sans",
+  "headingPx": 28,
+  "headingWeight": "700",
+  "headingTransform": "none",
+  "body": "Alibaba_B2B_Sans",
+  "bodyPx": 20,
+  "mono": [
+   "Alibaba_B2B_Sans"
+  ],
+  "ratio": 1.4
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(34, 34, 34)",
+  "primaryCta": "rgb(214, 64, 0)"
+ },
+ "surface": {
+  "radii": [
+   "8px x73",
+   "8px 8px 0px 0px x10",
+   "999px x1",
+   "100px x1"
+  ],
+  "shadows": [
+   "rgba(255, 255, 255, 0.4) 0px 0px 8px 0px inset x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 5,
+  "cssAnimationRules": 1,
+  "keyframes": 1,
+  "keyframeNames": [
+   "sec"
+  ],
+  "transitionProps": [
+   "background-color x2",
+   "height x1",
+   "width x1",
+   "border-color x1"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 25,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 6,
+  "hoverProbe": [
+   {
+    "el": "Mode AI",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Produsen",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Global",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Jelajahi",
+    "changes": {
+     "opacity": [
+      "1",
+      "0.9"
+     ]
+    },
+    "transition": "background-color 0.2s"
+   },
+   {
+    "el": "Image Search\nTry new Image Search",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Search",
+    "changes": {},
+    "transition": "0.3s ease-in-out"
+   },
+   {
+    "el": "Permintaan penawaran",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Custom dengan Mudah",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 16,
+  "stickyBottom": false
+ }
+}

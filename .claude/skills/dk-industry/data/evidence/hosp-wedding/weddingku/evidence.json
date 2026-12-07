@@ -1,0 +1,461 @@
+{
+ "url": "https://www.weddingku.com",
+ "slug": "www-weddingku-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Weddingku | Komunitas Wedding Indonesia",
+ "description": "Komunitas wedding terbesar di Indonesia, menyediakan perencanaan pernikahan dan layanan personal wedding. FREE LISTING.",
+ "lang": "en",
+ "docHeight": 3366,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "",
+   "top": 0,
+   "height": 65,
+   "heading": "",
+   "words": 10,
+   "images": 5,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 3,
+   "buttons": 2
+  },
+  {
+   "i": 1,
+   "tag": "nav",
+   "cls": "bg-nav",
+   "top": 65,
+   "height": 50,
+   "heading": "",
+   "words": 10,
+   "images": 5,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 5,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "",
+   "top": 0,
+   "height": 585,
+   "heading": "1000+ Tempat Pernikahan",
+   "words": 69,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "mainimg",
+   "top": 605,
+   "height": 371,
+   "heading": "Highlights",
+   "words": 4,
+   "images": 8,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 4,
+   "buttons": 5
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "",
+   "top": 996,
+   "height": 462,
+   "heading": "Wedding Ideas",
+   "words": 159,
+   "images": 1,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 9,
+   "buttons": 2
+  },
+  {
+   "i": 5,
+   "tag": "div",
+   "cls": "container mb-4",
+   "top": 1478,
+   "height": 527,
+   "heading": "Venue Review Videos",
+   "words": 5,
+   "images": 9,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 10,
+   "buttons": 2
+  },
+  {
+   "i": 6,
+   "tag": "div",
+   "cls": "container mb-4",
+   "top": 2026,
+   "height": 384,
+   "heading": "Vendor Event And Promo",
+   "words": 89,
+   "images": 9,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 26,
+   "buttons": 2
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "container",
+   "top": 2431,
+   "height": 437,
+   "heading": "Real Wedding",
+   "words": 67,
+   "images": 1,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 9,
+   "buttons": 2
+  },
+  {
+   "i": 8,
+   "tag": "div",
+   "cls": "container",
+   "top": 2888,
+   "height": 120,
+   "heading": "WEDDINGKU | KOMUNITAS WEDDING INDONESIA",
+   "words": 19,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 1,
+   "buttons": 0
+  },
+  {
+   "i": 9,
+   "tag": "footer",
+   "cls": "",
+   "top": 3008,
+   "height": 358,
+   "heading": "",
+   "words": 69,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 19,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "Highlights",
+   "px": 22
+  },
+  {
+   "tag": "h2",
+   "text": "Wedding Ideas",
+   "px": 22
+  },
+  {
+   "tag": "h3",
+   "text": "Tanggal Cantik atau Tanggal Bermakna? Begini Cara Memilih Hari Pernikahan di 2027.",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Candle Wedding Is Back! Tren Dekorasi Pernikahan yang Bikin Venue Terlihat Mewah.",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Weddingku Exhibition 2026 Resmi Digelar! Bertabur Hadiah Menarik hingga Kesempatan Menangkan EV Car",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "5 Kesalahan yang Sering Dianggap Sepele, Padahal Bisa Mengganggu Hari Pernikahan.",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Luxurious Venue di Pusat Ibu Kota! Wujudkan Grand Wedding dengan Sentuhan Klasik Eropa di Hotel Indonesia Kempinski Jakarta",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Dari Overseas Pre Wedding hingga Wedding Day, Ini Hal yang Wajib Kamu Tahu Saat Memilih Fotografer!",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Seindah Surga! Yuk, Intip Pesona Wedding Venue Eksotis di Lombok & Labuan Bajo",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "Venue Review Videos",
+   "px": 22
+  },
+  {
+   "tag": "h2",
+   "text": "Vendor Event And Promo",
+   "px": 22
+  },
+  {
+   "tag": "h2",
+   "text": "Real Wedding",
+   "px": 22
+  },
+  {
+   "tag": "h3",
+   "text": "DARWIN & ANGELI",
+   "px": 15
+  },
+  {
+   "tag": "h3",
+   "text": "GABER & NAJWA",
+   "px": 15
+  },
+  {
+   "tag": "h3",
+   "text": "EDBERT & CLARA",
+   "px": 15
+  },
+  {
+   "tag": "h3",
+   "text": "NOAH & AGHIA",
+   "px": 15
+  },
+  {
+   "tag": "h3",
+   "text": "ANZANNI & ERIK",
+   "px": 15
+  },
+  {
+   "tag": "h3",
+   "text": "ARROFI & SEKAR",
+   "px": 15
+  },
+  {
+   "tag": "h3",
+   "text": "CELINE & EDBERT",
+   "px": 15
+  },
+  {
+   "tag": "h1",
+   "text": "WEDDINGKU | KOMUNITAS WEDDING INDONESIA",
+   "px": 12
+  }
+ ],
+ "nav": [
+  "SIGN IN",
+  "ARE YOU A VENDOR ?",
+  "VENDOR",
+  "WEDDING IDEAS",
+  "INSPIRATION BOARD",
+  "REAL WEDDING",
+  "EVENT & PROMO"
+ ],
+ "ctas": [
+  {
+   "text": "Previous",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "Next",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "1",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": false
+  },
+  {
+   "text": "2",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": false
+  },
+  {
+   "text": "3",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 37,
+  "withAlt": 1,
+  "lazy": 0,
+  "svgInline": 18,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://assets2.weddingku.com/images/logo.png?v=2",
+    "w": 230,
+    "h": 48,
+    "alt": "Weddingku"
+   },
+   {
+    "src": "https://images.weddingku.com/i/ico/ico-search.svg",
+    "w": 15,
+    "h": 14,
+    "alt": ""
+   },
+   {
+    "src": "https://www.weddingku.com/assets/svg/vendor.svg",
+    "w": 26,
+    "h": 26,
+    "alt": ""
+   },
+   {
+    "src": "https://www.weddingku.com/assets/svg/blog.svg",
+    "w": 26,
+    "h": 26,
+    "alt": ""
+   },
+   {
+    "src": "https://www.weddingku.com/assets/svg/inspirationboard.svg",
+    "w": 26,
+    "h": 26,
+    "alt": ""
+   },
+   {
+    "src": "https://www.weddingku.com/assets/svg/realwedding.svg",
+    "w": 26,
+    "h": 26,
+    "alt": ""
+   },
+   {
+    "src": "https://www.weddingku.com/assets/svg/eventpromo.svg",
+    "w": 26,
+    "h": 26,
+    "alt": ""
+   },
+   {
+    "src": "https://www.weddingku.com/assets/images/WKLOGO.svg",
+    "w": 398,
+    "h": 83,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Open Sans",
+  "headingPx": 12,
+  "headingWeight": "600",
+  "headingTransform": "uppercase",
+  "body": "Open Sans",
+  "bodyPx": 11,
+  "mono": [],
+  "ratio": 1.1
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(127, 128, 140)",
+  "link": "rgb(85, 85, 85)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "5px x10",
+   "15px x9",
+   "10px x8",
+   "50% x7"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 42,
+  "cssAnimationRules": 6,
+  "keyframes": 4,
+  "keyframeNames": [
+   "spark",
+   "spin",
+   "drop",
+   "drop"
+  ],
+  "transitionProps": [
+   "none x13",
+   "border-color x12",
+   "box-shadow x12",
+   "transform x10"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 21,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 1,
+  "hoverProbe": [
+   {
+    "el": "BUTTON.",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "VENDOR",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "WEDDING IDEAS",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "INSPIRATION BOARD",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "REAL WEDDING",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "EVENT & PROMO",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Highlights",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "BUTTON.slide-arrow prev-arrow slick-a",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 12,
+  "stickyBottom": true
+ }
+}

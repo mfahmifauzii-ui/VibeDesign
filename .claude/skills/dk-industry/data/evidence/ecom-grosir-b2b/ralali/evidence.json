@@ -1,0 +1,589 @@
+{
+ "url": "https://www.ralali.com",
+ "slug": "www-ralali-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Wholesale Marketplace - Pusat Grosir Online Indonesia",
+ "description": "Ralali.com, Pusat toko grosir online pertama di Indonesia, sebagai b2b wholesale marketplace platform yang menghubungkan supplier, distributor dengan retail.",
+ "lang": "id",
+ "docHeight": 5072,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "section",
+   "cls": "Home__TopSection-sc-6vjwq8-0 xNpnW",
+   "top": 142,
+   "height": 1278,
+   "heading": "Rekomendasi Produk",
+   "words": 165,
+   "images": 16,
+   "svgs": 27,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 5
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "Home__CategoriesExplorationSection-sc-6vjwq8-1 bUEzjv",
+   "top": 1420,
+   "height": 998,
+   "heading": "Temukan Solusi untuk Setiap Industri",
+   "words": 172,
+   "images": 12,
+   "svgs": 36,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 14
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "SellerRecommendation__GradientWrapper-f5oli1-0 eYWivt",
+   "top": 2418,
+   "height": 496,
+   "heading": "Supplier Terpercaya di Ralali",
+   "words": 47,
+   "images": 12,
+   "svgs": 3,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "screens__Container-fo516y-0 KmbJm",
+   "top": 2914,
+   "height": 268,
+   "heading": "Dipercaya oleh Mitra Bisnis Terkemuka",
+   "words": 5,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "Article__Container-sc-15yrbd1-0 eQSSDa",
+   "top": 3222,
+   "height": 383,
+   "heading": "Berita dan Insight Terkini",
+   "words": 8,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "FAQComponent__FAQSection-j9jsab-0 khGRrj",
+   "top": 3655,
+   "height": 351,
+   "heading": "Pertanyaan Umum seputar Layanan Ralali",
+   "words": 164,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "CallToActionSection__Section-sc-3zlup6-0 cKEqNI",
+   "top": 4006,
+   "height": 366,
+   "heading": "Mulai Tumbuhkan Bisnis Bersama Ralali",
+   "words": 8,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "Rekomendasi Produk",
+   "px": 28
+  },
+  {
+   "tag": "h2",
+   "text": "Temukan Solusi untuk Setiap Industri",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Supplier Terpercaya di Ralali",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Dipercaya oleh Mitra Bisnis Terkemuka",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Berita dan Insight Terkini",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Pertanyaan Umum seputar Layanan Ralali",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Apa itu Ralali dan siapa saja yang bisa menggunakan?",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Bagaimana cara mendaftar sebagai buyer atau supplier?",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Apa keuntungan menggunakan Ralali bagi bisnis?",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Bagaimana Ralali menjaga keamanan transaksi?",
+   "px": 16
+  },
+  {
+   "tag": "h1",
+   "text": "Mulai Tumbuhkan Bisnis Bersama Ralali",
+   "px": 34
+  }
+ ],
+ "nav": [
+  "Kategori",
+  "Blog"
+ ],
+ "ctas": [
+  {
+   "text": "Masuk",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "12px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "Daftar",
+   "bg": "rgb(229, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "12px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "Jadi Supplier",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "8px",
+   "h": 15,
+   "above": true
+  },
+  {
+   "text": "Semua Kategori",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(230, 230, 230)",
+   "radius": "8px",
+   "h": 60,
+   "above": false
+  },
+  {
+   "text": "Agriculture & Food",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(230, 230, 230)",
+   "radius": "8px",
+   "h": 60,
+   "above": false
+  },
+  {
+   "text": "Automotive & Transportation",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(230, 230, 230)",
+   "radius": "8px",
+   "h": 60,
+   "above": false
+  },
+  {
+   "text": "Beauty, Sport & Fashion",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(230, 230, 230)",
+   "radius": "8px",
+   "h": 60,
+   "above": false
+  },
+  {
+   "text": "Building Materials",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(230, 230, 230)",
+   "radius": "8px",
+   "h": 60,
+   "above": false
+  },
+  {
+   "text": "Agriculture & Food",
+   "bg": "rgb(229, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "999px",
+   "h": 37,
+   "above": false
+  },
+  {
+   "text": "Automotive & Transportation",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "999px",
+   "h": 37,
+   "above": false
+  },
+  {
+   "text": "Beauty, Sport & Fashion",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "999px",
+   "h": 37,
+   "above": false
+  },
+  {
+   "text": "Building Materials",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "999px",
+   "h": 37,
+   "above": false
+  },
+  {
+   "text": "Computer & Communication",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "999px",
+   "h": 37,
+   "above": false
+  },
+  {
+   "text": "Electronics",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "999px",
+   "h": 37,
+   "above": false
+  },
+  {
+   "text": "Furnitures & Decorations",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "999px",
+   "h": 37,
+   "above": false
+  },
+  {
+   "text": "Health & Medical",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "999px",
+   "h": 37,
+   "above": false
+  },
+  {
+   "text": "Horeca",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "999px",
+   "h": 37,
+   "above": false
+  },
+  {
+   "text": "Machinery & Industrial Parts",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "999px",
+   "h": 37,
+   "above": false
+  },
+  {
+   "text": "Office & Store Supplies",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "999px",
+   "h": 37,
+   "above": false
+  },
+  {
+   "text": "Services",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "999px",
+   "h": 37,
+   "above": false
+  },
+  {
+   "text": "›",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "50%",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "Hubungi Tim Kami",
+   "bg": "rgb(229, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "999px",
+   "h": 40,
+   "above": false
+  }
+ ],
+ "prices": [
+  "Rp685.980",
+  "Rp482.850",
+  "Rp732.900",
+  "Rp869.300",
+  "Rp997.500",
+  "Rp1.040.300",
+  "Rp249.240",
+  "Rp274.365",
+  "Rp430.000",
+  "Rp130.000",
+  "Rp899.000",
+  "Rp155.000",
+  "Rp125.000",
+  "Rp70.000",
+  "Rp79.000",
+  "Rp245.000"
+ ],
+ "forms": [],
+ "images": {
+  "count": 61,
+  "withAlt": 9,
+  "lazy": 1,
+  "svgInline": 82,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://cdn.ralali.id/_img/f=auto,w=1800/assets/img/banner/banner-airin-09052026.png",
+    "w": 808,
+    "h": 350,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.ralali.id/_img/f=auto,w=1800/assets/img/banner/banner-ralalifood-08042026.png",
+    "w": 360,
+    "h": 170,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.ralali.id/_img/f=auto,w=1800/assets/img/banner/banner-alibaba-08042026.png",
+    "w": 360,
+    "h": 170,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.ralali.id/_img/f=auto,w=100/assets/img/category/food-beverage-hl0007_page_icon_1566531409.png",
+    "w": 36,
+    "h": 36,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.ralali.id/_img/f=auto,w=100/assets/img/category/automotive-transportation-hl0002_page_icon_1566547533.png",
+    "w": 36,
+    "h": 36,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.ralali.id/_img/f=auto,w=100/assets/img/category/beauty-sport-hl0003_page_icon_1566547819.png",
+    "w": 36,
+    "h": 36,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.ralali.id/_img/f=auto,w=100/assets/img/category/building-materials-hl0004_page_icon_1566547666.png",
+    "w": 36,
+    "h": 36,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.ralali.id/_img/f=auto,w=160/assets/img/Libraries/2028343934296006656.jpg",
+    "w": 168,
+    "h": 160,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Noto Sans",
+  "headingPx": 32,
+  "headingWeight": "700",
+  "headingTransform": "none",
+  "body": "Noto Sans",
+  "bodyPx": 13,
+  "mono": [],
+  "ratio": 2.5
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(0, 0, 238)",
+  "primaryCta": "rgb(255, 255, 255)"
+ },
+ "surface": {
+  "radii": [
+   "6px 6px 0px 0px x18",
+   "999px x14",
+   "8px x6",
+   "4px x6"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0.08) 0px 4px 12px 0px x3",
+   "rgba(134, 134, 134, 0.14) 0px 6px 16px 0px x2"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 13,
+  "cssAnimationRules": 44,
+  "keyframes": 58,
+  "keyframeNames": [
+   "Toastify__trackProgress",
+   "Toastify__trackProgress",
+   "Toastify__bounceInRight",
+   "Toastify__bounceInRight",
+   "Toastify__bounceOutRight",
+   "Toastify__bounceOutRight",
+   "Toastify__bounceInLeft",
+   "Toastify__bounceInLeft",
+   "Toastify__bounceOutLeft",
+   "Toastify__bounceOutLeft",
+   "Toastify__bounceInUp",
+   "Toastify__bounceInUp"
+  ],
+  "transitionProps": [
+   "all x4",
+   "transform x2",
+   "background-color x2",
+   "background x2"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 1,
+  "libs": [
+   "Webflow IX"
+  ],
+  "videoAutoplay": 0,
+  "stickyElements": 1,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "Masuk",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Daftar",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Semua Kategori",
+    "changes": {
+     "backgroundColor": [
+      "rgb(255, 255, 255)",
+      "rgb(246, 246, 246)"
+     ],
+     "borderColor": [
+      "rgb(33, 150, 243)",
+      "rgb(255, 126, 0)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Agriculture & Food",
+    "changes": {
+     "backgroundColor": [
+      "rgb(255, 255, 255)",
+      "rgb(246, 246, 246)"
+     ],
+     "borderColor": [
+      "rgb(33, 150, 243)",
+      "rgb(255, 126, 0)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Automotive & Transportation",
+    "changes": {
+     "backgroundColor": [
+      "rgb(255, 255, 255)",
+      "rgb(246, 246, 246)"
+     ],
+     "borderColor": [
+      "rgb(33, 150, 243)",
+      "rgb(255, 126, 0)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Beauty, Sport & Fashion",
+    "changes": {
+     "backgroundColor": [
+      "rgb(255, 255, 255)",
+      "rgb(246, 246, 246)"
+     ],
+     "borderColor": [
+      "rgb(33, 150, 243)",
+      "rgb(255, 126, 0)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Building Materials",
+    "changes": {
+     "backgroundColor": [
+      "rgb(255, 255, 255)",
+      "rgb(246, 246, 246)"
+     ],
+     "borderColor": [
+      "rgb(33, 150, 243)",
+      "rgb(255, 126, 0)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Computer & Communication",
+    "changes": {
+     "backgroundColor": [
+      "rgb(255, 255, 255)",
+      "rgb(229, 0, 0)"
+     ],
+     "color": [
+      "rgb(51, 51, 51)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "background 0.2s, color 0.2s"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 32,
+  "stickyBottom": false
+ }
+}

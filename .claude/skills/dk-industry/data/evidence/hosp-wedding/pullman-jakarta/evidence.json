@@ -1,0 +1,478 @@
+{
+ "url": "https://www.pullmanjakartacentralpark.com",
+ "slug": "www-pullmanjakartacentralpark-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Pullman Jakarta Central Park - The Hotel",
+ "description": "Set in the dynamic Podomoro City, West Jakarta, Pullman Jakarta Central Park offers a 5-star hotel experience, near Soekarno-Hatta International Airport.",
+ "lang": "en-US",
+ "docHeight": 3016,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "type_popin visible",
+   "top": 0,
+   "height": 800,
+   "heading": "",
+   "words": 514,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "",
+   "top": 0,
+   "height": 2212,
+   "heading": "PULLMAN JAKARTA CENTRAL PARK",
+   "words": 554,
+   "images": 91,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 20,
+   "buttons": 26
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "tobii",
+   "top": 0,
+   "height": 800,
+   "heading": "",
+   "words": 6,
+   "images": 1,
+   "svgs": 3,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 3
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "PULLMAN JAKARTA CENTRAL PARK",
+   "px": 25
+  },
+  {
+   "tag": "h3",
+   "text": "THE HOTEL",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "ACCESS",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "LOCATION",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "PULLMAN JAKARTA CENTRAL PARK",
+   "px": 24
+  },
+  {
+   "tag": "h1",
+   "text": "THE HOTEL",
+   "px": 10
+  }
+ ],
+ "nav": [
+  "EN",
+  "THE HOTEL",
+  "ROOMS AND SUITES",
+  "RESTAURANTS AND BARS",
+  "FIT AND SPA",
+  "MEETINGS AND EVENTS",
+  "EXCLUSIVE OFFERS"
+ ],
+ "ctas": [
+  {
+   "text": "Check Availability",
+   "bg": "rgb(95, 239, 145)",
+   "color": "rgb(68, 80, 71)",
+   "radius": "0px",
+   "h": 50,
+   "above": true
+  },
+  {
+   "text": "Pintasan keyboard",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 14,
+   "above": false
+  },
+  {
+   "text": "500 m",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 14,
+   "above": false
+  },
+  {
+   "text": "CALCULATE ROUTE",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(68, 80, 71)",
+   "radius": "0px",
+   "h": 38,
+   "above": false
+  },
+  {
+   "text": "Book Now",
+   "bg": "rgb(95, 239, 145)",
+   "color": "rgb(68, 80, 71)",
+   "radius": "0px",
+   "h": 40,
+   "above": true
+  }
+ ],
+ "prices": [],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "hidden",
+     "name": "brand",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "destination",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "code_langue",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "checkin",
+     "ph": "",
+     "label": "CHECK IN",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "checkout",
+     "ph": "",
+     "label": "CHECK OUT",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "select-one",
+     "name": "adultNumber",
+     "ph": "",
+     "label": "ADULTS",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "select-one",
+     "name": "childrenNumber",
+     "ph": "",
+     "label": "CHILDREN",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "submit",
+     "name": "booknow",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "select-one",
+     "name": "childrenAge0",
+     "ph": "",
+     "label": "Age of first child",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "select-one",
+     "name": "childrenAge1",
+     "ph": "",
+     "label": "Age of second child",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "select-one",
+     "name": "childrenAge2",
+     "ph": "",
+     "label": "Age of third child",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "fidelityCardNumber",
+     "ph": "",
+     "label": "Loyalty Card",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "preferredCode",
+     "ph": "",
+     "label": "Preferential code",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": ""
+  },
+  {
+   "fields": [
+    {
+     "type": "hidden",
+     "name": "brand",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "destination",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "code_langue",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "checkin",
+     "ph": "",
+     "label": "CHECK IN",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "checkout",
+     "ph": "",
+     "label": "CHECK OUT",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "select-one",
+     "name": "adultNumber",
+     "ph": "",
+     "label": "ADULTS",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "select-one",
+     "name": "childrenNumber",
+     "ph": "",
+     "label": "CHILDREN",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "select-one",
+     "name": "childrenAge0",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "select-one",
+     "name": "childrenAge1",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "select-one",
+     "name": "childrenAge2",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "fidelityCardNumber",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "preferredCode",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "submit",
+     "name": "booknow",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": ""
+  }
+ ],
+ "images": {
+  "count": 42,
+  "withAlt": 17,
+  "lazy": 0,
+  "svgInline": 3,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://www.pullmanjakartacentralpark.com/wp-content/themes/pullman-template/images/logo/logo-pullman.svg",
+    "w": 200,
+    "h": 36,
+    "alt": "Pullman Jakarta Central Park"
+   },
+   {
+    "src": "https://www.pullmanjakartacentralpark.com/wp-content/themes/pullman-template/images/icon-globe-white.svg",
+    "w": 20,
+    "h": 20,
+    "alt": "globe"
+   },
+   {
+    "src": "https://www.pullmanjakartacentralpark.com/wp-content/themes/pullman-template/images/selector-white.svg",
+    "w": 8,
+    "h": 10,
+    "alt": "language"
+   },
+   {
+    "src": "https://d2e5ushqwiltxm.cloudfront.net/wp-content/uploads/sites/9/2024/12/17083546/100D1929.jpg",
+    "w": 1280,
+    "h": 960,
+    "alt": "the-hotel"
+   },
+   {
+    "src": "https://www.pullmanjakartacentralpark.com/wp-content/themes/pullman-template/images/calendar_white.svg",
+    "w": 14,
+    "h": 14,
+    "alt": "calendar"
+   },
+   {
+    "src": "https://www.pullmanjakartacentralpark.com/wp-content/themes/pullman-template/images/calendar_white.svg",
+    "w": 14,
+    "h": 14,
+    "alt": "calendar"
+   },
+   {
+    "src": "https://www.pullmanjakartacentralpark.com/wp-content/themes/pullman-template/images/pin-address.svg",
+    "w": 24,
+    "h": 38,
+    "alt": "address"
+   },
+   {
+    "src": "https://www.pullmanjakartacentralpark.com/wp-content/themes/pullman-template/images/pin-address.png",
+    "w": 33,
+    "h": 52,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Noto Sans",
+  "headingPx": 10,
+  "headingWeight": "400",
+  "headingTransform": "uppercase",
+  "body": "Noto Sans",
+  "bodyPx": 16,
+  "mono": [],
+  "ratio": 0.6
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(0, 0, 0)",
+  "primaryCta": "rgb(95, 239, 145)"
+ },
+ "surface": {
+  "radii": [
+   "2px x1",
+   "50% x1"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0.3) 0px 1px 4px -1px x2"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 47,
+  "cssAnimationRules": 4,
+  "keyframes": 5,
+  "keyframeNames": [
+   "spin",
+   "spin",
+   "spin",
+   "spin",
+   "spin"
+  ],
+  "transitionProps": [
+   "all x26",
+   "opacity x7",
+   "transform x6",
+   "none x2"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 4,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "BUTTON.tobii__close",
+    "changes": {},
+    "transition": "opacity 0.3s cubic-bezier(0.19, 1, 0.22, 1), transform 0.3s cubic-bezier(0.19, 1"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": true,
+  "h1Px": 10,
+  "stickyBottom": true
+ }
+}

@@ -1,0 +1,519 @@
+{
+ "url": "https://www.ialf.edu",
+ "slug": "www-ialf-edu",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "IALF - Official IELTS and PTE Test Centre - Education for Development",
+ "description": "IALF - Official IELTS and PTE Test Centre Indonesia's premier institution for language & teacher training and overseas education services.",
+ "lang": "en-US",
+ "docHeight": 4828,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "",
+   "top": 0,
+   "height": 80,
+   "heading": "IALF Centres",
+   "words": 8,
+   "images": 1,
+   "svgs": 3,
+   "bgImage": false,
+   "cards": 8,
+   "buttons": 7
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "",
+   "top": 0,
+   "height": 4222,
+   "heading": "Book your IELTS Test here",
+   "words": 1209,
+   "images": 43,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 32,
+   "buttons": 16
+  },
+  {
+   "i": 2,
+   "tag": "a",
+   "cls": "goBot",
+   "top": 700,
+   "height": 50,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "a",
+   "cls": "insta__btn",
+   "top": 700,
+   "height": 50,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "footer",
+   "cls": "",
+   "top": 4222,
+   "height": 607,
+   "heading": "IALF Jakarta",
+   "words": 96,
+   "images": 21,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 6,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h3",
+   "text": "Book your IELTS Test here",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Book your PTE Test here",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Book Study Abroad Consultation",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Welcome to IALF",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "IALF Services",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Pathway to Academic Success",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Learning English",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Learning Indonesian",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "IALF Global",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "IALF - Education for Development",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Our Testimonials",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "IALF Blog",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "International Masters Fair Jakarta 2026 – Ayana, 6 Nov 2026",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Access MBA Fair Jakarta 2026 – Ayana 7 Nov 2026",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "IALF Global Study Abroad Webinar Series",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "IALF Branches",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Jakarta",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Serpong",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Bali",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "IALF Jakarta",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "IALF Gading Serpong",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "IALF Bali",
+   "px": 20
+  }
+ ],
+ "nav": [
+  "SERVICES",
+  "ABOUT US",
+  "CENTRES",
+  "CONTACT US",
+  "EN",
+  "ID"
+ ],
+ "ctas": [
+  {
+   "text": "CLAIM OFFER NOW",
+   "bg": "rgb(54, 122, 207)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "24px",
+   "h": 48,
+   "above": true
+  },
+  {
+   "text": "APPLY NOW",
+   "bg": "rgb(54, 122, 207)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "24px",
+   "h": 48,
+   "above": true
+  },
+  {
+   "text": "LEARN MORE",
+   "bg": "rgb(54, 122, 207)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "24px",
+   "h": 48,
+   "above": true
+  },
+  {
+   "text": "LEARN MORE",
+   "bg": "rgb(54, 122, 207)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "24px",
+   "h": 48,
+   "above": true
+  },
+  {
+   "text": "BOOK NOW",
+   "bg": "rgb(54, 122, 207)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "24px",
+   "h": 48,
+   "above": true
+  },
+  {
+   "text": "LEARN MORE",
+   "bg": "rgb(54, 122, 207)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "24px",
+   "h": 48,
+   "above": true
+  },
+  {
+   "text": "LEARN MORE",
+   "bg": "rgb(54, 122, 207)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "24px",
+   "h": 48,
+   "above": true
+  },
+  {
+   "text": "LEARN MORE",
+   "bg": "rgb(54, 122, 207)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "24px",
+   "h": 48,
+   "above": true
+  },
+  {
+   "text": "LEARN MORE",
+   "bg": "rgb(54, 122, 207)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "24px",
+   "h": 48,
+   "above": true
+  },
+  {
+   "text": "LEARN MORE",
+   "bg": "rgb(54, 122, 207)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "24px",
+   "h": 48,
+   "above": true
+  },
+  {
+   "text": "ABOUT US",
+   "bg": "rgb(54, 122, 207)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "24px",
+   "h": 50,
+   "above": false
+  },
+  {
+   "text": "CONTACT US",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "24px",
+   "h": 50,
+   "above": false
+  },
+  {
+   "text": "LEARN MORE",
+   "bg": "rgb(54, 122, 207)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "24px",
+   "h": 50,
+   "above": false
+  },
+  {
+   "text": "Jakarta",
+   "bg": "rgb(100, 151, 177)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "24px",
+   "h": 50,
+   "above": false
+  },
+  {
+   "text": "Serpong",
+   "bg": "rgb(0, 91, 150)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "24px",
+   "h": 50,
+   "above": false
+  },
+  {
+   "text": "Bali",
+   "bg": "rgb(3, 57, 108)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "24px",
+   "h": 50,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 62,
+  "withAlt": 58,
+  "lazy": 0,
+  "svgInline": 3,
+  "video": 1,
+  "sample": [
+   {
+    "src": "https://www.ialf.edu/wp-content/uploads/2019/02/ialf-logo.svg",
+    "w": 200,
+    "h": 42,
+    "alt": "IALF – Official IELTS and PTE Test Centre"
+   },
+   {
+    "src": "https://www.ialf.edu/wp-content/uploads/2026/06/Official-IELTS-Test-Promo-discount-at-IALF-aku-siap-website-slider-500K-1536x801.png",
+    "w": 1280,
+    "h": 720,
+    "alt": "Official-IELTS-Test-Promo-discount-at-IALF-aku-siap-website-slider-500K-scaled"
+   },
+   {
+    "src": "https://www.ialf.edu/wp-content/uploads/2026/06/Trinity-Cert-TESOL-2026_Web-Slider-1536x801.png",
+    "w": 1280,
+    "h": 720,
+    "alt": "Trinity-Cert-TESOL-2026_Web-Slider-ialf"
+   },
+   {
+    "src": "https://www.ialf.edu/wp-content/uploads/2026/06/IELTS-Preparation-at-IALF-_Web-Slider-1536x801.png",
+    "w": 1280,
+    "h": 720,
+    "alt": "IELTS-Preparation-at-IALF-_Web-Slider"
+   },
+   {
+    "src": "https://www.ialf.edu/wp-content/uploads/2026/06/IELTS-for-WHV_Web-Slider-1536x801.png",
+    "w": 1280,
+    "h": 720,
+    "alt": "IELTS Preparation for WHV-Working Holiday Visa-IELTS Prep_web-slider"
+   },
+   {
+    "src": "https://www.ialf.edu/wp-content/uploads/2019/05/What-is-IELTS-slider.jpg",
+    "w": 1280,
+    "h": 720,
+    "alt": "Take IELTS at IALF Indonesia - Jakarta, Surabaya, Bali and other major cities in"
+   },
+   {
+    "src": "https://www.ialf.edu/wp-content/uploads/2026/06/Official-PTE-Test-at-IALF-Web-Slider-1536x801.png",
+    "w": 1280,
+    "h": 720,
+    "alt": ""
+   },
+   {
+    "src": "https://www.ialf.edu/wp-content/uploads/2026/06/PTE-Test-Preparation-at-IALF-Web-Slider-1536x801.png",
+    "w": 1280,
+    "h": 720,
+    "alt": "PTE Test Preparation at IALF-Web Slider"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Raleway",
+  "headingPx": 20,
+  "headingWeight": "300",
+  "headingTransform": "none",
+  "body": "Raleway",
+  "bodyPx": 16,
+  "mono": [],
+  "ratio": 1.3
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(51, 51, 51)",
+  "link": "rgb(51, 51, 51)",
+  "primaryCta": "rgb(54, 122, 207)"
+ },
+ "surface": {
+  "radii": [
+   "24px x16",
+   "50% x14",
+   "20px x10"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0) 0px 0px 1px 0px x16"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 86,
+  "cssAnimationRules": 84,
+  "keyframes": 161,
+  "keyframeNames": [
+   "bounce",
+   "bounce",
+   "flash",
+   "flash",
+   "pulse",
+   "pulse",
+   "shake",
+   "shake",
+   "swing",
+   "swing",
+   "tada",
+   "tada"
+  ],
+  "transitionProps": [
+   "all x42",
+   "opacity x12",
+   "color x11",
+   "background-color x8"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 3,
+  "hoverProbe": [
+   {
+    "el": "APPLY NOW",
+    "changes": {
+     "backgroundColor": [
+      "rgb(54, 122, 207)",
+      "rgba(0, 0, 0, 0)"
+     ],
+     "borderColor": [
+      "rgb(54, 122, 207)",
+      "rgb(36, 85, 144)"
+     ]
+    },
+    "transition": "color 0.3s"
+   },
+   {
+    "el": "ABOUT US",
+    "changes": {
+     "backgroundColor": [
+      "rgb(54, 122, 207)",
+      "rgba(0, 0, 0, 0)"
+     ],
+     "borderColor": [
+      "rgb(54, 122, 207)",
+      "rgb(36, 85, 144)"
+     ]
+    },
+    "transition": "color 0.3s"
+   },
+   {
+    "el": "CONTACT US",
+    "changes": {
+     "color": [
+      "rgb(51, 51, 51)",
+      "rgb(255, 255, 255)"
+     ],
+     "borderColor": [
+      "rgb(51, 51, 51)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "color 0.3s"
+   },
+   {
+    "el": "Jakarta",
+    "changes": {},
+    "transition": "color 0.3s"
+   },
+   {
+    "el": "Serpong",
+    "changes": {},
+    "transition": "color 0.3s"
+   },
+   {
+    "el": "Bali",
+    "changes": {},
+    "transition": "color 0.3s"
+   },
+   {
+    "el": "A.insta__btn",
+    "changes": {},
+    "transition": "0.5s"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 9,
+  "stickyBottom": true
+ }
+}
