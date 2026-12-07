@@ -1,0 +1,575 @@
+{
+ "url": "https://jarimenari.com",
+ "slug": "jarimenari-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Best Spa in Seminyak, Bali for Massage | Jari Menari - Bali Best Massage",
+ "description": "Jari Menari is the best spa in Seminyak, Bali, offering expert massage, deep relaxation, unique wellness treatments, and professional therapists since 2001.",
+ "lang": "en",
+ "docHeight": 4273,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "nav",
+   "cls": "navbar navbar-expand-lg bg-body-tertiary py-lg-0",
+   "top": 0,
+   "height": 124,
+   "heading": "",
+   "words": 22,
+   "images": 3,
+   "svgs": 8,
+   "bgImage": false,
+   "cards": 15,
+   "buttons": 9
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "container-fluid m-0",
+   "top": 124,
+   "height": 500,
+   "heading": "",
+   "words": 2,
+   "images": 5,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "container mt-5",
+   "top": 672,
+   "height": 1777,
+   "heading": "Award-Winning Massages",
+   "words": 462,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 4
+  },
+  {
+   "i": 3,
+   "tag": "div",
+   "cls": "bg-light",
+   "top": 2449,
+   "height": 760,
+   "heading": "Read about the amazing recognition that we have received:",
+   "words": 121,
+   "images": 4,
+   "svgs": 50,
+   "bgImage": false,
+   "cards": 2,
+   "buttons": 12
+  },
+  {
+   "i": 4,
+   "tag": "div",
+   "cls": "container",
+   "top": 3208,
+   "height": 672,
+   "heading": "Whats New",
+   "words": 73,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 12
+  },
+  {
+   "i": 5,
+   "tag": "footer",
+   "cls": "",
+   "top": 3880,
+   "height": 394,
+   "heading": "Jari Menari",
+   "words": 82,
+   "images": 1,
+   "svgs": 3,
+   "bgImage": false,
+   "cards": 29,
+   "buttons": 1
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "Award-Winning Massages",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Sharing The Secrets",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "A New Chapter Begins In a New Sanctuary",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Gift Certificates",
+   "px": 24
+  },
+  {
+   "tag": "h1",
+   "text": "Read about the amazing recognition that we have received:",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Best Value For Money Award",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Best Day Spa",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Testimonials",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Whats New",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Articles",
+   "px": 24
+  },
+  {
+   "tag": "h1",
+   "text": "Jari Menari",
+   "px": 40
+  },
+  {
+   "tag": "h3",
+   "text": "NEWSLETTER",
+   "px": 28
+  }
+ ],
+ "nav": [
+  "(+62) 811 3811 4411",
+  "Leave a review",
+  "Leave a review",
+  "Home",
+  "Massage Service",
+  "Shop",
+  "Workshops",
+  "Location",
+  "Gallery"
+ ],
+ "ctas": [
+  {
+   "text": "Leave a review",
+   "bg": "rgb(0, 175, 135)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "6px",
+   "h": 46,
+   "above": true
+  },
+  {
+   "text": "Leave a review",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(33, 37, 41)",
+   "radius": "6px",
+   "h": 46,
+   "above": true
+  },
+  {
+   "text": "Massage Service",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0.65)",
+   "radius": "0px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "Shop",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0.65)",
+   "radius": "0px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "Workshops",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0.65)",
+   "radius": "0px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "More +",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0.65)",
+   "radius": "0px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "Language",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0.65)",
+   "radius": "0px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "Book Now",
+   "bg": "rgb(33, 37, 41)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "6px",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "Previous",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 500,
+   "above": true
+  },
+  {
+   "text": "Next",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 500,
+   "above": true
+  },
+  {
+   "text": "Read More",
+   "bg": "rgb(33, 37, 41)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "6px",
+   "h": 38,
+   "above": false
+  },
+  {
+   "text": "Read More",
+   "bg": "rgb(33, 37, 41)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "6px",
+   "h": 38,
+   "above": false
+  },
+  {
+   "text": "Read More",
+   "bg": "rgb(33, 37, 41)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "6px",
+   "h": 38,
+   "above": false
+  },
+  {
+   "text": "Read More",
+   "bg": "rgb(33, 37, 41)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "6px",
+   "h": 38,
+   "above": false
+  },
+  {
+   "text": "Read More",
+   "bg": "rgb(33, 37, 41)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "6px",
+   "h": 38,
+   "above": false
+  },
+  {
+   "text": "Read More",
+   "bg": "rgb(33, 37, 41)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "6px",
+   "h": 38,
+   "above": false
+  },
+  {
+   "text": "Read More",
+   "bg": "rgb(33, 37, 41)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "6px",
+   "h": 38,
+   "above": false
+  },
+  {
+   "text": "Read More",
+   "bg": "rgb(33, 37, 41)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "6px",
+   "h": 38,
+   "above": false
+  },
+  {
+   "text": "Read More",
+   "bg": "rgb(33, 37, 41)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "6px",
+   "h": 38,
+   "above": false
+  },
+  {
+   "text": "SUBMIT",
+   "bg": "rgb(33, 37, 41)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px 6px 6px 0px",
+   "h": 38,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "hidden",
+     "name": "_token",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "email",
+     "name": "email",
+     "ph": "ENTER EMAIL ADDRESS",
+     "label": "",
+     "inputmode": "",
+     "required": true
+    },
+    {
+     "type": "checkbox",
+     "name": "status",
+     "ph": "",
+     "label": "I agree to receive promotional and marke",
+     "inputmode": "",
+     "required": true
+    }
+   ],
+   "action": "https://jarimenari.com/subscribe"
+  }
+ ],
+ "images": {
+  "count": 15,
+  "withAlt": 7,
+  "lazy": 0,
+  "svgInline": 61,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://jarimenari.com/images/logo-jm.png",
+    "w": 350,
+    "h": 100,
+    "alt": ""
+   },
+   {
+    "src": "https://jarimenari.com/images/tripadvisor-bw.png",
+    "w": 30,
+    "h": 19,
+    "alt": ""
+   },
+   {
+    "src": "https://jarimenari.com/images/google-icons.webp",
+    "w": 30,
+    "h": 30,
+    "alt": ""
+   },
+   {
+    "src": "https://jarimenari.com/storage/upload/gallery/OCLwLK1Ek5m5iXxc8NIUdYAE2tLVaTI7uwjnlVYN.webp",
+    "w": 1280,
+    "h": 500,
+    "alt": "anniv-1"
+   },
+   {
+    "src": "https://jarimenari.com/images/2025-10-28_WhatsApp%20Image%202025-10-28%20at%2015.48.48%20(1)_cropped.jpeg",
+    "w": 426,
+    "h": 255,
+    "alt": "Jari Menari Award Winning Massage"
+   },
+   {
+    "src": "https://jarimenari.com/images/2025-10-28-WhatsApp%20Image%202025-10-27%20at%2016.45.39_cropped.jpeg",
+    "w": 427,
+    "h": 256,
+    "alt": "Join Our Massage Workshop at Jari Menari"
+   },
+   {
+    "src": "https://jarimenari.com/images/2025-10-28-cropped-IMG_3035.jpeg",
+    "w": 426,
+    "h": 255,
+    "alt": "Our New Sanctuary"
+   },
+   {
+    "src": "https://jarimenari.com/images/gc-ig-1_cropped.jpeg",
+    "w": 427,
+    "h": 256,
+    "alt": "Jari Menari Gift Certificates"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Helvetica-normal",
+  "headingPx": 24,
+  "headingWeight": "500",
+  "headingTransform": "none",
+  "body": "Helvetica-normal",
+  "bodyPx": 17,
+  "mono": [],
+  "ratio": 1.4
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(33, 37, 41)",
+  "link": "rgb(0, 0, 0)",
+  "primaryCta": "rgb(0, 175, 135)"
+ },
+ "surface": {
+  "radii": [
+   "6px x13",
+   "100% x6",
+   "0px 6px 6px 0px x1"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0.075) 0px 2px 4px 0px x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 67,
+  "cssAnimationRules": 16,
+  "keyframes": 22,
+  "keyframeNames": [
+   "fa-beat",
+   "fa-beat",
+   "fa-bounce",
+   "fa-bounce",
+   "fa-fade",
+   "fa-fade",
+   "fa-beat-fade",
+   "fa-beat-fade",
+   "fa-flip",
+   "fa-flip",
+   "fa-shake",
+   "fa-shake"
+  ],
+  "transitionProps": [
+   "none x34",
+   "opacity x8",
+   "border-color x7",
+   "transform x7"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 1,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "A.nav-link fs-4 text-dark",
+    "changes": {},
+    "transition": "color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s "
+   },
+   {
+    "el": "(+62) 811 3811 4411",
+    "changes": {},
+    "transition": "color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s "
+   },
+   {
+    "el": "Leave a review",
+    "changes": {
+     "backgroundColor": [
+      "rgb(0, 175, 135)",
+      "rgba(0, 0, 0, 0)"
+     ],
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(33, 37, 41)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(0, 0, 0)"
+     ]
+    },
+    "transition": "color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s "
+   },
+   {
+    "el": "Home",
+    "changes": {},
+    "transition": "color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s "
+   },
+   {
+    "el": "Massage Service",
+    "changes": {
+     "color": [
+      "rgba(0, 0, 0, 0.65)",
+      "rgba(0, 0, 0, 0.8)"
+     ],
+     "borderColor": [
+      "rgba(0, 0, 0, 0.65)",
+      "rgba(0, 0, 0, 0.8)"
+     ]
+    },
+    "transition": "color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s "
+   },
+   {
+    "el": "Shop",
+    "changes": {
+     "color": [
+      "rgba(0, 0, 0, 0.65)",
+      "rgba(0, 0, 0, 0.8)"
+     ],
+     "borderColor": [
+      "rgba(0, 0, 0, 0.65)",
+      "rgba(0, 0, 0, 0.8)"
+     ]
+    },
+    "transition": "color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s "
+   },
+   {
+    "el": "Workshops",
+    "changes": {
+     "color": [
+      "rgba(0, 0, 0, 0.65)",
+      "rgba(0, 0, 0, 0.8)"
+     ],
+     "borderColor": [
+      "rgba(0, 0, 0, 0.65)",
+      "rgba(0, 0, 0, 0.8)"
+     ]
+    },
+    "transition": "color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s "
+   },
+   {
+    "el": "Location",
+    "changes": {
+     "color": [
+      "rgba(0, 0, 0, 0.65)",
+      "rgba(0, 0, 0, 0.8)"
+     ],
+     "borderColor": [
+      "rgba(0, 0, 0, 0.65)",
+      "rgba(0, 0, 0, 0.8)"
+     ]
+    },
+    "transition": "color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s "
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 22,
+  "stickyBottom": false
+ }
+}

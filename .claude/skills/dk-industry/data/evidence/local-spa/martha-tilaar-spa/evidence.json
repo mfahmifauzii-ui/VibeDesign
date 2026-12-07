@@ -1,0 +1,124 @@
+{
+ "url": "https://marthatilaarspa.com",
+ "slug": "marthatilaarspa-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "PT CANTIKA PUSPAPESONA | Martha Tilaar Salon Day Spa",
+ "description": "Inspired from the concept of total beauty known as \"Rupasampat Wahyabiantara\" is a blend of harmonious balance between outward and inward beauty.",
+ "lang": "",
+ "docHeight": 800,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "section",
+   "cls": "main",
+   "top": 260,
+   "height": 261,
+   "heading": "EASTERN GARDEN",
+   "words": 22,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 3,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h3",
+   "text": "EASTERN GARDEN",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "MARTHA TILAAR SPA",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "SPA EXPRESS",
+   "px": 14
+  }
+ ],
+ "nav": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "ctas": [],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 2,
+  "withAlt": 1,
+  "lazy": 0,
+  "svgInline": 0,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://marthatilaarspa.com/assets/front/assets/images/logo-cpp.png",
+    "w": 300,
+    "h": 165,
+    "alt": ""
+   },
+   {
+    "src": "https://marthatilaarspa.com/assets/admin/assets/img/slider/5310022016153330.jpeg",
+    "w": 1280,
+    "h": 800,
+    "alt": "Martha Tilaar"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "",
+  "headingPx": 0,
+  "headingWeight": "",
+  "headingTransform": "",
+  "body": "Cambria",
+  "bodyPx": 12,
+  "mono": [],
+  "ratio": 0
+ },
+ "colors": {
+  "bodyBg": "rgb(249, 249, 249)",
+  "bodyText": "rgb(51, 51, 51)",
+  "link": "rgb(85, 85, 85)",
+  "primaryCta": ""
+ },
+ "surface": {
+  "radii": [
+   "15px x4"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 20,
+  "cssAnimationRules": 1,
+  "keyframes": 2,
+  "keyframeNames": [
+   "progress-bar-stripes",
+   "progress-bar-stripes"
+  ],
+  "transitionProps": [
+   "all x14",
+   "border-color x1",
+   "box-shadow x1",
+   "opacity x1"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 1,
+  "hoverProbe": []
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 15,
+  "stickyBottom": false
+ }
+}

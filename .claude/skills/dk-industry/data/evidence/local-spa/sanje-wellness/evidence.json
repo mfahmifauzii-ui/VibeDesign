@@ -1,0 +1,707 @@
+{
+ "url": "https://sanjewellness.com",
+ "slug": "sanjewellness-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Sanje Massage & Wellness",
+ "description": "At Sanje Massage & Wellness, we believe in the power of sacred rituals that transcend ordinary spa experiences. ",
+ "lang": "en-US",
+ "docHeight": 3343,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "header theme-col--primary shrink",
+   "top": 414,
+   "height": 158,
+   "heading": "",
+   "words": 18,
+   "images": 8,
+   "svgs": 9,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 10
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "region",
+   "top": 0,
+   "height": 2867,
+   "heading": "Taking care of your mind, body and soul.",
+   "words": 70,
+   "images": 13,
+   "svgs": 8,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 7
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "page-section has-section-divider\n    \n      full-bleed-secti",
+   "top": 0,
+   "height": 800,
+   "heading": "Taking care of your mind, body and soul.",
+   "words": 8,
+   "images": 1,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "div",
+   "cls": "section-border",
+   "top": 0,
+   "height": 800,
+   "heading": "",
+   "words": 1,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "div",
+   "cls": "section-background",
+   "top": 0,
+   "height": 800,
+   "heading": "",
+   "words": 1,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "div",
+   "cls": "section-background-overlay",
+   "top": 0,
+   "height": 800,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "div",
+   "cls": "section-divider-display",
+   "top": 0,
+   "height": 800,
+   "heading": "",
+   "words": 54,
+   "images": 0,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 7,
+   "tag": "svg",
+   "cls": "[object SVGAnimatedString]",
+   "top": 0,
+   "height": 800,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 8,
+   "tag": "svg",
+   "cls": "[object SVGAnimatedString]",
+   "top": 0,
+   "height": 800,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 9,
+   "tag": "path",
+   "cls": "[object SVGAnimatedString]",
+   "top": 400,
+   "height": 800,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 10,
+   "tag": "section",
+   "cls": "page-section has-section-divider\n    \n      full-bleed-secti",
+   "top": 800,
+   "height": 413,
+   "heading": "Relax, Revitalize, and Rejuvenate at Sanje Massage & Wellness",
+   "words": 37,
+   "images": 0,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 11,
+   "tag": "div",
+   "cls": "section-border",
+   "top": 723,
+   "height": 490,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 12,
+   "tag": "div",
+   "cls": "section-background",
+   "top": 723,
+   "height": 490,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 13,
+   "tag": "div",
+   "cls": "section-divider-display",
+   "top": 723,
+   "height": 490,
+   "heading": "",
+   "words": 54,
+   "images": 0,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 14,
+   "tag": "svg",
+   "cls": "[object SVGAnimatedString]",
+   "top": 723,
+   "height": 490,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 15,
+   "tag": "svg",
+   "cls": "[object SVGAnimatedString]",
+   "top": 723,
+   "height": 490,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 16,
+   "tag": "path",
+   "cls": "[object SVGAnimatedString]",
+   "top": 968,
+   "height": 490,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 17,
+   "tag": "section",
+   "cls": "page-section \n    \n      full-bleed-section\n      layout-eng",
+   "top": 1213,
+   "height": 681,
+   "heading": "OUR LOCATION",
+   "words": 8,
+   "images": 2,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 4
+  },
+  {
+   "i": 18,
+   "tag": "div",
+   "cls": "section-border",
+   "top": 1111,
+   "height": 784,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 19,
+   "tag": "div",
+   "cls": "section-background",
+   "top": 1111,
+   "height": 784,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 20,
+   "tag": "section",
+   "cls": "page-section \n    \n      gallery-section\n      full-bleed-se",
+   "top": 1895,
+   "height": 600,
+   "heading": "",
+   "words": 1,
+   "images": 10,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 21,
+   "tag": "div",
+   "cls": "section-border",
+   "top": 1895,
+   "height": 600,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 22,
+   "tag": "div",
+   "cls": "section-background",
+   "top": 1895,
+   "height": 600,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 23,
+   "tag": "div",
+   "cls": "gallery gallery-section-wrapper",
+   "top": 1895,
+   "height": 600,
+   "heading": "",
+   "words": 1,
+   "images": 10,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 24,
+   "tag": "section",
+   "cls": "page-section \n    \n      full-bleed-section\n      layout-eng",
+   "top": 2495,
+   "height": 373,
+   "heading": "“Every experience at Sanje is a reflection of the ethereal beauty of Bali's therapeutic character”",
+   "words": 17,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 25,
+   "tag": "div",
+   "cls": "section-border",
+   "top": 2495,
+   "height": 373,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 26,
+   "tag": "div",
+   "cls": "section-background",
+   "top": 2495,
+   "height": 373,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 27,
+   "tag": "footer",
+   "cls": "sections",
+   "top": 2867,
+   "height": 476,
+   "heading": "SANJE MASSAGE & WELLNESS",
+   "words": 86,
+   "images": 0,
+   "svgs": 3,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 28,
+   "tag": "section",
+   "cls": "page-section \n    \n      full-bleed-section\n      layout-eng",
+   "top": 2867,
+   "height": 476,
+   "heading": "SANJE MASSAGE & WELLNESS",
+   "words": 86,
+   "images": 0,
+   "svgs": 3,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 29,
+   "tag": "div",
+   "cls": "section-border",
+   "top": 2867,
+   "height": 476,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 30,
+   "tag": "div",
+   "cls": "section-background",
+   "top": 2867,
+   "height": 476,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "Taking care of your mind, body and soul.",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "Relax, Revitalize, and Rejuvenate at Sanje Massage & Wellness",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "OUR LOCATION",
+   "px": 48
+  },
+  {
+   "tag": "h3",
+   "text": "“Every experience at Sanje is a reflection of the ethereal beauty of Bali's therapeutic character”",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "SANJE MASSAGE & WELLNESS",
+   "px": 32
+  }
+ ],
+ "nav": [
+  "Skip to Content",
+  "Buy Gift Card",
+  "Contact Us",
+  "About Us",
+  "Gallery",
+  "Blog",
+  "Book Now"
+ ],
+ "ctas": [
+  {
+   "text": "Skip to Content",
+   "bg": "rgb(52, 57, 59)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "10px",
+   "h": 55,
+   "above": true
+  },
+  {
+   "text": "Our Menu",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 24,
+   "above": true
+  },
+  {
+   "text": "Our Treatments",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 24,
+   "above": true
+  },
+  {
+   "text": "Book Now",
+   "bg": "rgb(158, 137, 123)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "10px",
+   "h": 57,
+   "above": true
+  },
+  {
+   "text": "Sanje Gading Serpong",
+   "bg": "rgb(168, 166, 161)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "10px",
+   "h": 62,
+   "above": false
+  },
+  {
+   "text": "Sanje Pondok Indah",
+   "bg": "rgb(168, 166, 161)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "10px",
+   "h": 62,
+   "above": false
+  },
+  {
+   "text": "Book Now",
+   "bg": "rgb(168, 166, 161)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "10px",
+   "h": 62,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 14,
+  "withAlt": 13,
+  "lazy": 12,
+  "svgInline": 28,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://images.squarespace-cdn.com/content/v1/64cb729670278c4b60867d57/2548da58-9a52-46da-9b1a-fb8afb14ac75/Sanje_white_low-res.png?format=1",
+    "w": 225,
+    "h": 150,
+    "alt": "Sanje Massage &amp; Wellness"
+   },
+   {
+    "src": "https://images.squarespace-cdn.com/content/v1/64cb729670278c4b60867d57/2181d00b-02c5-4579-a681-33c085396413/DSC08398.jpg?format=1500w",
+    "w": 1280,
+    "h": 800,
+    "alt": ""
+   },
+   {
+    "src": "https://images.squarespace-cdn.com/content/v1/64cb729670278c4b60867d57/5a1036f0-e051-4def-9e2a-00e93a882241/800_0002_IMG-20231101-WA0006.jpg",
+    "w": 418,
+    "h": 280,
+    "alt": "Person receiving a back massage on a patterned surface."
+   },
+   {
+    "src": "https://images.squarespace-cdn.com/content/v1/64cb729670278c4b60867d57/05dd2b0b-fa01-4828-8368-5a15d6b0ce2f/800_0003_IMG-20231101-WA0009.jpg",
+    "w": 418,
+    "h": 280,
+    "alt": "Person receiving a back massage in a spa setting, with a massage therapist apply"
+   },
+   {
+    "src": "https://images.squarespace-cdn.com/content/v1/64cb729670278c4b60867d57/85ebc85b-001b-4775-bdcd-b625a258ce40/DSC02538.jpg?format=500w",
+    "w": 400,
+    "h": 600,
+    "alt": "A woman receiving a back massage in a spa or massage therapy setting."
+   },
+   {
+    "src": "https://images.squarespace-cdn.com/content/v1/64cb729670278c4b60867d57/76cf3969-bd4d-4475-99c5-787daed0167f/DSC02443.jpg?format=500w",
+    "w": 400,
+    "h": 600,
+    "alt": "A woman receiving a massage from a therapist lying face down on a massage table "
+   },
+   {
+    "src": "https://images.squarespace-cdn.com/content/v1/64cb729670278c4b60867d57/379b9d02-79e3-4fd8-854a-c8c82507d19a/DSC07283.jpg?format=500w",
+    "w": 400,
+    "h": 600,
+    "alt": "Person lying face down on massage table with five black hot stones aligned on th"
+   },
+   {
+    "src": "https://images.squarespace-cdn.com/content/v1/64cb729670278c4b60867d57/6b3106ee-623b-420b-95d0-1892686d8776/DSC02453.jpg",
+    "w": 900,
+    "h": 600,
+    "alt": "A woman receiving a massage with a wooden stick on her back. She is lying face d"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Montserrat",
+  "headingPx": 48,
+  "headingWeight": "400",
+  "headingTransform": "none",
+  "body": "Montserrat",
+  "bodyPx": 19,
+  "mono": [],
+  "ratio": 2.5
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(255, 255, 255)",
+  "primaryCta": "rgb(52, 57, 59)"
+ },
+ "surface": {
+  "radii": [
+   "10px x5"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 4,
+  "cssAnimationRules": 1,
+  "keyframes": 1,
+  "keyframeNames": [
+   "fonts-loading"
+  ],
+  "transitionProps": [
+   "transform x3",
+   "box-shadow x1",
+   "opacity x1",
+   "background x1"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 10,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 17,
+  "hoverProbe": [
+   {
+    "el": "Our Menu",
+    "changes": {},
+    "transition": "transform 0.65s, opacity 0.65s"
+   },
+   {
+    "el": "Buy Gift Card",
+    "changes": {},
+    "transition": "transform 0.65s 0.0115385s, opacity 0.65s 0.0115385s"
+   },
+   {
+    "el": "Our Treatments",
+    "changes": {},
+    "transition": "transform 0.65s 0.0230769s, opacity 0.65s 0.0230769s"
+   },
+   {
+    "el": "Contact Us",
+    "changes": {},
+    "transition": "transform 0.65s 0.0346154s, opacity 0.65s 0.0346154s"
+   },
+   {
+    "el": "About Us",
+    "changes": {},
+    "transition": "transform 0.65s 0.0461538s, opacity 0.65s 0.0461538s"
+   },
+   {
+    "el": "Gallery",
+    "changes": {},
+    "transition": "transform 0.65s 0.0576923s, opacity 0.65s 0.0576923s"
+   },
+   {
+    "el": "Blog",
+    "changes": {},
+    "transition": "transform 0.65s 0.0692308s, opacity 0.65s 0.0692308s"
+   },
+   {
+    "el": "Book Now",
+    "changes": {
+     "backgroundColor": [
+      "rgb(158, 137, 123)",
+      "rgb(255, 255, 255)"
+     ],
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(0, 0, 0)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(0, 0, 0)"
+     ],
+     "opacity": [
+      "1",
+      "0.8"
+     ]
+    },
+    "transition": "opacity 0.1s linear"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 14,
+  "stickyBottom": false
+ }
+}

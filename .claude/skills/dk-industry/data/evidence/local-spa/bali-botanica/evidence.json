@@ -1,0 +1,459 @@
+{
+ "url": "https://balibotanica.com",
+ "slug": "balibotanica-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Bali Botanica by Oneworld Ayurveda – Your Ayurvedic Day Spa in Ubud",
+ "description": "Bali Botanica now offers authentic Ayurvedic treatments, packages, and tailored programs in addition to our guests’ favourite traditional treatments.",
+ "lang": "en-US",
+ "docHeight": 4266,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "",
+   "top": 28,
+   "height": 100,
+   "heading": "",
+   "words": 80,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 40,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "qodef-grid-item qodef-page-content-section qodef-col--12",
+   "top": 28,
+   "height": 3752,
+   "heading": "Authentic Traditional & Ayurvedic Treatments in the Heart of Ubud",
+   "words": 352,
+   "images": 30,
+   "svgs": 7,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 13
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "elementor-section-wrap",
+   "top": 28,
+   "height": 3752,
+   "heading": "Authentic Traditional & Ayurvedic Treatments in the Heart of Ubud",
+   "words": 352,
+   "images": 30,
+   "svgs": 7,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 13
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "elementor-section elementor-top-section elementor-element el",
+   "top": 28,
+   "height": 785,
+   "heading": "Authentic Traditional & Ayurvedic Treatments in the Heart of Ubud",
+   "words": 10,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "elementor-section elementor-top-section elementor-element el",
+   "top": 837,
+   "height": 204,
+   "heading": "",
+   "words": 12,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "elementor-section elementor-inner-section elementor-element ",
+   "top": 847,
+   "height": 184,
+   "heading": "",
+   "words": 12,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "elementor-section elementor-top-section elementor-element el",
+   "top": 1073,
+   "height": 558,
+   "heading": "",
+   "words": 46,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 3
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "elementor-section elementor-top-section elementor-element el",
+   "top": 1679,
+   "height": 449,
+   "heading": "",
+   "words": 47,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 8,
+   "tag": "section",
+   "cls": "elementor-section elementor-top-section elementor-element el",
+   "top": 2161,
+   "height": 645,
+   "heading": "",
+   "words": 163,
+   "images": 3,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 9,
+   "tag": "section",
+   "cls": "elementor-section elementor-top-section elementor-element el",
+   "top": 2870,
+   "height": 447,
+   "heading": "balibotanicadayspa",
+   "words": 79,
+   "images": 11,
+   "svgs": 3,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 10,
+   "tag": "section",
+   "cls": "elementor-section elementor-top-section elementor-element el",
+   "top": 3316,
+   "height": 464,
+   "heading": "",
+   "words": 7,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 11,
+   "tag": "footer",
+   "cls": "",
+   "top": 3780,
+   "height": 458,
+   "heading": "",
+   "words": 74,
+   "images": 0,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Authentic Traditional & Ayurvedic Treatments in the Heart of Ubud",
+   "px": 48
+  },
+  {
+   "tag": "h3",
+   "text": "balibotanicadayspa",
+   "px": 20
+  }
+ ],
+ "nav": [
+  "TREATMENTS",
+  "AYURVEDIC TREATMENTS",
+  "TRADITIONAL TREATMENTS",
+  "PACKAGES",
+  "AYURVEDIC PROGRAMS",
+  "AYURVEDIC CONSULTATION",
+  "1-DAY AYURVEDIC PROGRAM",
+  "3-DAY AYURVEDIC PROGRAMS",
+  "AYURVEDA",
+  "ABOUT AYURVEDA",
+  "FREE DOSHA QUIZ",
+  "GIFT VOUCHER",
+  "ABOUT"
+ ],
+ "ctas": [
+  {
+   "text": "BROWSE TREATMENTS",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(248, 246, 244)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "BROWSE TREATMENTS",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "VIEW PACKAGES",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "EXPLORE PROGRAMS",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "TALK TO A PHYSICIAN",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Load More",
+   "bg": "rgb(51, 51, 51)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 34,
+   "above": false
+  },
+  {
+   "text": "SUBSCRIBE",
+   "bg": "rgb(116, 140, 122)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 52,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "text",
+     "name": "EMAIL",
+     "ph": "EMAIL",
+     "label": "",
+     "inputmode": "",
+     "required": true
+    },
+    {
+     "type": "text",
+     "name": "email_address_check",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "locale",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "https://bd6c823b.sibforms.com/serve/MUIFAAPPzXbEC93LzyMTu5rkMoY4ebNI8LSoT-bfdTm-zc-egxtmDErjBL4G3tsyJUI5GnJt1f6jMagaX7ReFYAvM9HJTAGAcfQLpg_IAC1725ns4J_CAnpwBYDKuB6qJUo-zfGJ6mawHqK6Q2726nh_49EJUBctqpwy3ATdNlyNbbv0IFYsHH8HTP2-0ZEneDjBNY837fV_-T68"
+  }
+ ],
+ "images": {
+  "count": 24,
+  "withAlt": 14,
+  "lazy": 7,
+  "svgInline": 15,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://balibotanica.com/wp-content/uploads/2024/03/logo-botanica-white-small.png",
+    "w": 102,
+    "h": 75,
+    "alt": "logo main"
+   },
+   {
+    "src": "https://balibotanica.com/wp-content/uploads/2024/03/logo-botanica-white-small.png",
+    "w": 102,
+    "h": 75,
+    "alt": "logo dark"
+   },
+   {
+    "src": "https://balibotanica.com/wp-content/uploads/2024/03/logo-botanica-white-small.png",
+    "w": 102,
+    "h": 75,
+    "alt": "logo light"
+   },
+   {
+    "src": "https://balibotanica.com/wp-content/uploads/2024/03/logo-botanica-small.png",
+    "w": 102,
+    "h": 75,
+    "alt": "logo sticky"
+   },
+   {
+    "src": "https://balibotanica.com/wp-content/uploads/2026/06/service-300x300.png",
+    "w": 144,
+    "h": 144,
+    "alt": ""
+   },
+   {
+    "src": "https://balibotanica.com/wp-content/uploads/2025/04/badge-trainedtherapist.png",
+    "w": 144,
+    "h": 144,
+    "alt": ""
+   },
+   {
+    "src": "https://balibotanica.com/wp-content/uploads/2025/11/badge-googlereviews-2025.png",
+    "w": 144,
+    "h": 144,
+    "alt": ""
+   },
+   {
+    "src": "https://balibotanica.com/wp-content/uploads/2025/07/badge-tripadvisor2025-150x150.png",
+    "w": 144,
+    "h": 144,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Gilda Display",
+  "headingPx": 48,
+  "headingWeight": "400",
+  "headingTransform": "none",
+  "body": "Open Sans",
+  "bodyPx": 15,
+  "mono": [],
+  "ratio": 3.2
+ },
+ "colors": {
+  "bodyBg": "rgb(216, 212, 204)",
+  "bodyText": "rgb(74, 74, 74)",
+  "link": "rgb(136, 167, 145)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "4px x3",
+   "50% x1"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 430,
+  "cssAnimationRules": 179,
+  "keyframes": 175,
+  "keyframeNames": [
+   "sbi-sk-scaleout",
+   "sbi-sk-scaleout",
+   "fa-spin",
+   "fa-spin",
+   "fa-spin",
+   "fa-spin",
+   "spin",
+   "blink",
+   "swiper-preloader-spin",
+   "qi-addons-for-elementor-fade-in",
+   "qi-addons-for-elementor-fade-out",
+   "qodef-animate-underline-from-left"
+  ],
+  "transitionProps": [
+   "transform x167",
+   "opacity x122",
+   "all x78",
+   "color x78"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 2,
+  "libs": [
+   "Swiper"
+  ],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "TREATMENTS",
+    "changes": {},
+    "transition": "color 0.2s ease-out"
+   },
+   {
+    "el": "PACKAGES",
+    "changes": {},
+    "transition": "color 0.2s ease-out"
+   },
+   {
+    "el": "AYURVEDIC PROGRAMS",
+    "changes": {},
+    "transition": "color 0.2s ease-out"
+   },
+   {
+    "el": "AYURVEDA",
+    "changes": {},
+    "transition": "color 0.2s ease-out"
+   },
+   {
+    "el": "GIFT VOUCHER",
+    "changes": {},
+    "transition": "color 0.2s ease-out"
+   },
+   {
+    "el": "ABOUT",
+    "changes": {},
+    "transition": "color 0.2s ease-out"
+   },
+   {
+    "el": "CONTACT",
+    "changes": {},
+    "transition": "color 0.2s ease-out"
+   },
+   {
+    "el": "BROWSE TREATMENTS",
+    "changes": {},
+    "transition": "color 0.2s ease-out, background-color 0.2s ease-out, border-color 0.2s ease-out"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 48,
+  "stickyBottom": false
+ }
+}

@@ -53,7 +53,7 @@ Alat (selesai, commit `729cd6c`):
 
 Isi:
 - **Pilot barbershop: selesai** (6 brand: Marco's Chop Shop, Barberia, Floyd's 99, Fellow Barber, Blind Barber, Truefitt & Hill). Baris `local-barbershop` di `products`, `colors`, `ui-reasoning`, sinonim, `font-context`, dua kasus tes.
-- **Batch 1: belum** (11 industri tersisa): spa/pijat, optik, petshop, jasa pindahan, percetakan, studio desain interior, kursus offline (mengemudi, musik), toko elektronik/HP, toko buku/hobi, dealer mobil bekas, rental perlengkapan pesta.
+- **Batch 1: berjalan** (spa/pijat selesai, 6 brand: Zen Family Spa, Sanje, Kokuo, Jari Menari, Bali Botanica, The Samaya; baris `local-spa` di katalog; 10 industri tersisa): optik, petshop, jasa pindahan, percetakan, studio desain interior, kursus offline (mengemudi, musik), toko elektronik/HP, toko buku/hobi, dealer mobil bekas, rental perlengkapan pesta.
 - **Batch 2: belum**: perbaiki ±16 brief yang selama ini cocok ke produk salah (daftar di bagian 1, temuan 2) dan brief 15 industri yang tidak tercakup (cleaning service, studio yoga, kursus musik, nail art, fotografer, peternakan, fotokopi, dll).
 - **Batch 3: belum**: validasi 177 produk lama terhadap benchmark, mulai dari kategori yang paling sering dipakai UMKM Indonesia. Produk lama tanpa benchmark ditandai di `benchmark.py report`.
 
@@ -106,7 +106,7 @@ Belum:
 |---|---|---|
 | Brief UMKM tidak tercakup atau ditolak | 15 dari 71 | 0 |
 | Brief UMKM cocok ke produk salah | ±16 dari 71 | 0 |
-| Produk dengan >= 5 brand teramati | 1 dari 178 | 178 dari 178 (bertahap) |
+| Produk dengan >= 5 brand teramati | 2 dari 179 (barbershop, spa) | 179 dari 179 (bertahap) |
 | Resep komposisi bersumber (kolom sumber terisi) | 0 dari 43 | 43 dari 43 |
 | Produk lama tanpa benchmark ditandai di `benchmark.py report` | belum ada laporan | selalu terlihat |
 
@@ -130,4 +130,6 @@ Perintah: `python .claude/skills/dk-industry/scripts/benchmark.py report`, `pyth
 |---|---|---|
 | 2026-12-07 | Uji A/B/C barbershop | `04a208b` |
 | 2026-12-07 | Gerbang produk lemah, `industry.json`, HF15, `benchmark.py`, pilot barbershop | `729cd6c` |
-| 2026-12-07 | Suite brief regresi (`briefs.csv`) di selftest | (commit ini) |
+| 2026-12-07 | Suite brief regresi (`briefs.csv`) di selftest | `df17393` |
+| 2026-12-07 | Tahap 8: token warna, ui-reasoning unik, pasangan font, katalog font penuh | `151aa3c` |
+| 2026-12-07 | Batch 1: industri spa/pijat dari 6 brand teramati | (commit ini) |
