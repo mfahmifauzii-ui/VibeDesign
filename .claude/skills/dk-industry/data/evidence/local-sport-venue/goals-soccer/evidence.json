@@ -1,0 +1,630 @@
+{
+ "url": "https://www.goalsfootball.co.uk",
+ "slug": "www-goalsfootball-co-uk",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "GOALS | 5-a-side Football, Pitch Hire & Kids Parties",
+ "description": "Join the action at GOALS, the UK’s #1 destination for 5-a-side football. With 43 state-of-the-art clubs nationwide, we offer the best leagues, tournaments, and pitches. Whether you're a casual player or a serious competitor, GOALS is where football happens. #HomeOfBallers for quality football experiences!",
+ "lang": "en",
+ "docHeight": 8014,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "xc-snow",
+   "top": 3136,
+   "height": 800,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "g-poster-hero g-poster-hero--video",
+   "top": 0,
+   "height": 672,
+   "heading": "£10,000 CHRISTMAS CASH CUP",
+   "words": 24,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "g-hero-bar-dock",
+   "top": 672,
+   "height": 32,
+   "heading": "",
+   "words": 16,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 128
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "activity-cards background-black alignfull activity-cards--zo",
+   "top": 703,
+   "height": 1011,
+   "heading": "ALWAYS PLAY IT YOUR WAY",
+   "words": 12,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 24,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "feature-split feature-split--portrait-media alignfull",
+   "top": 1714,
+   "height": 835,
+   "heading": "PREMIUM 5, 7 AND 8-A-SIDE PITCHES AT GOALS",
+   "words": 84,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 1,
+   "buttons": 1
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "spotlight-cta spotlight-cta--full spotlight-cta--image-left ",
+   "top": 2548,
+   "height": 746,
+   "heading": "LOVE FOOTBALL?",
+   "words": 25,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "party-promo party-promo--purple alignfull",
+   "top": 3294,
+   "height": 729,
+   "heading": "KIDS PARTIES",
+   "words": 177,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 4,
+   "buttons": 1
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "spotlight-cta spotlight-cta--split spotlight-cta--image-righ",
+   "top": 4023,
+   "height": 768,
+   "heading": "BUILT FOR BALLING",
+   "words": 20,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 8,
+   "tag": "section",
+   "cls": "clubs-outline-map alignfull is-dots-revealed",
+   "top": 4791,
+   "height": 691,
+   "heading": "THE UK'S HOME OF FOOTBALL",
+   "words": 37,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 9,
+   "tag": "section",
+   "cls": "app-promo alignfull",
+   "top": 5482,
+   "height": 874,
+   "heading": "GET THE GOALS APP",
+   "words": 66,
+   "images": 8,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 4,
+   "buttons": 8
+  },
+  {
+   "i": 10,
+   "tag": "div",
+   "cls": "contact-block background-white block-padding-large",
+   "top": 6356,
+   "height": 764,
+   "heading": "GOT ANY QUESTIONS?",
+   "words": 87,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "£10,000 CHRISTMAS CASH CUP",
+   "px": 108
+  },
+  {
+   "tag": "h2",
+   "text": "ALWAYS PLAY IT YOUR WAY",
+   "px": 83
+  },
+  {
+   "tag": "h2",
+   "text": "PREMIUM 5, 7 AND 8-A-SIDE PITCHES AT GOALS",
+   "px": 61
+  },
+  {
+   "tag": "h2",
+   "text": "LOVE FOOTBALL?",
+   "px": 80
+  },
+  {
+   "tag": "h2",
+   "text": "KIDS PARTIES",
+   "px": 56
+  },
+  {
+   "tag": "h2",
+   "text": "BUILT FOR BALLING",
+   "px": 80
+  },
+  {
+   "tag": "h2",
+   "text": "THE UK'S HOME OF FOOTBALL",
+   "px": 69
+  },
+  {
+   "tag": "h2",
+   "text": "GET THE GOALS APP",
+   "px": 102
+  },
+  {
+   "tag": "h2",
+   "text": "GOT ANY QUESTIONS?",
+   "px": 69
+  },
+  {
+   "tag": "h3",
+   "text": "Send us an enquiry",
+   "px": 21
+  },
+  {
+   "tag": "h2",
+   "text": "OUR PARTNERS",
+   "px": 32
+  }
+ ],
+ "nav": [
+  "ENQUIRE",
+  "FOOTBALL",
+  "KIDS",
+  "LEAGUES",
+  "EVENTS",
+  "OUR CLUBS",
+  "GOALS MEMBERSHIP",
+  "MORE",
+  "FOOTBALL",
+  "Block Booking",
+  "Girls Hour",
+  "Juniors"
+ ],
+ "ctas": [
+  {
+   "text": "CHOOSE YOUR CLUB",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 12,
+   "above": true
+  },
+  {
+   "text": "MORE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "10px",
+   "h": 42,
+   "above": true
+  },
+  {
+   "text": "ENTER THE CASH CUP",
+   "bg": "rgb(255, 242, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "10px",
+   "h": 49,
+   "above": true
+  },
+  {
+   "text": "Location Enter postcode or club",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 56,
+   "above": true
+  },
+  {
+   "text": "Activity Football",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 56,
+   "above": true
+  },
+  {
+   "text": "On date Pick a date",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 56,
+   "above": true
+  },
+  {
+   "text": "BOOK NOW",
+   "bg": "rgb(255, 242, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "12px",
+   "h": 56,
+   "above": true
+  },
+  {
+   "text": "HIRE A GOALS PITCH",
+   "bg": "rgb(255, 242, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "12px",
+   "h": 62,
+   "above": true
+  },
+  {
+   "text": "FIND A 5-A-SIDE LEAGUE",
+   "bg": "rgb(255, 242, 0)",
+   "color": "rgb(10, 10, 10)",
+   "radius": "10px",
+   "h": 62,
+   "above": true
+  },
+  {
+   "text": "BOOK NOW",
+   "bg": "rgb(44, 255, 141)",
+   "color": "rgb(6, 61, 32)",
+   "radius": "14px",
+   "h": 53,
+   "above": true
+  },
+  {
+   "text": "EXPLORE PROTURF",
+   "bg": "rgb(255, 242, 0)",
+   "color": "rgb(10, 10, 10)",
+   "radius": "10px",
+   "h": 62,
+   "above": false
+  },
+  {
+   "text": "FIND YOUR CLUB",
+   "bg": "rgb(255, 242, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "999px",
+   "h": 55,
+   "above": false
+  },
+  {
+   "text": "Choose a club…",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "12px",
+   "h": 43,
+   "above": false
+  },
+  {
+   "text": "SEND ENQUIRY",
+   "bg": "rgb(255, 242, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "12px",
+   "h": 47,
+   "above": false
+  },
+  {
+   "text": "MORE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 34,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "select-one",
+     "name": "interest_enquiry",
+     "ph": "",
+     "label": "Enquiry type *",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "first_name_enquiry",
+     "ph": "",
+     "label": "First name *",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "last_name_enquiry",
+     "ph": "",
+     "label": "Last name *",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "email",
+     "name": "email_enquiry",
+     "ph": "",
+     "label": "Email *",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "tel",
+     "name": "phone_enquiry",
+     "ph": "",
+     "label": "Phone *",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "textarea",
+     "name": "comments_enquiry",
+     "ph": "Tell us a bit more…",
+     "label": "Message",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "website_enquiry",
+     "ph": "",
+     "label": "Website",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": ""
+  }
+ ],
+ "images": {
+  "count": 25,
+  "withAlt": 19,
+  "lazy": 20,
+  "svgInline": 1,
+  "video": 4,
+  "sample": [
+   {
+    "src": "https://www.goalsfootball.co.uk/wp-content/themes/ripcord/assets/img/logo.png",
+    "w": 128,
+    "h": 48,
+    "alt": "GOALS"
+   },
+   {
+    "src": "https://www.goalsfootball.co.uk/wp-content/uploads/2026/11/christmas-cash-cup-header-poster-1536x864.webp",
+    "w": 1356,
+    "h": 712,
+    "alt": ""
+   },
+   {
+    "src": "https://www.goalsfootball.co.uk/wp-content/uploads/2026/08/card-pitch-hire-480x720.webp",
+    "w": 204,
+    "h": 306,
+    "alt": ""
+   },
+   {
+    "src": "https://www.goalsfootball.co.uk/wp-content/uploads/2026/08/card-leagues-480x720.webp",
+    "w": 204,
+    "h": 306,
+    "alt": ""
+   },
+   {
+    "src": "https://www.goalsfootball.co.uk/wp-content/uploads/2026/10/card-kids-parties-portrait-480x720.webp",
+    "w": 204,
+    "h": 306,
+    "alt": "Kids running after the ball at a GOALS birthday party"
+   },
+   {
+    "src": "https://www.goalsfootball.co.uk/wp-content/uploads/2026/10/lucozade-cup-card-still-480x853.webp",
+    "w": 204,
+    "h": 306,
+    "alt": "Player controlling the ball during the GOALS x Lucozade Cup 5-a-side tournament"
+   },
+   {
+    "src": "https://www.goalsfootball.co.uk/wp-content/uploads/2026/10/goals-kids-card-kickabout-480x853.webp",
+    "w": 204,
+    "h": 306,
+    "alt": "A boy striking a ball on a GOALS pitch"
+   },
+   {
+    "src": "https://www.goalsfootball.co.uk/wp-content/uploads/2026/08/card-pitch-hire-682x1024.webp",
+    "w": 478,
+    "h": 598,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "dharma-gothic-e",
+  "headingPx": 108,
+  "headingWeight": "900",
+  "headingTransform": "uppercase",
+  "body": "proxima-nova",
+  "bodyPx": 18,
+  "mono": [],
+  "ratio": 6
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgba(255, 255, 255, 0.72)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "10px x10",
+   "12px x9",
+   "16px x9",
+   "50% x7"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0.3) 0px 10px 30px 0px, rgba(255, 255, 255, 0. x4",
+   "rgba(0, 0, 0, 0.05) 0px 10px 26px 0px x2",
+   "rgba(0, 0, 0, 0.35) 0px 12px 28px 0px x1",
+   "rgba(0, 0, 0, 0.14) 0px 30px 70px 0px x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 321,
+  "cssAnimationRules": 125,
+  "keyframes": 80,
+  "keyframeNames": [
+   "glitch1",
+   "glitch2",
+   "hero-auto-push",
+   "clubs-map-dot-in",
+   "clubs-map-trace",
+   "clubs-map-draw",
+   "clubs-map-fill",
+   "clubs-map-shadow-in",
+   "booking-spin",
+   "lh-rise",
+   "lh-sweep",
+   "lh-draw"
+  ],
+  "transitionProps": [
+   "transform x128",
+   "background x110",
+   "color x74",
+   "border-color x69"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 4,
+  "libs": [],
+  "videoAutoplay": 2,
+  "stickyElements": 1,
+  "scrollRevealElements": 42,
+  "hoverProbe": [
+   {
+    "el": "FOOTBALL",
+    "changes": {
+     "textDecorationLine": [
+      "none",
+      "underline"
+     ]
+    },
+    "transition": "color 0.15s"
+   },
+   {
+    "el": "KIDS",
+    "changes": {
+     "textDecorationLine": [
+      "none",
+      "underline"
+     ]
+    },
+    "transition": "color 0.15s"
+   },
+   {
+    "el": "LEAGUES",
+    "changes": {
+     "textDecorationLine": [
+      "none",
+      "underline"
+     ]
+    },
+    "transition": "color 0.15s"
+   },
+   {
+    "el": "EVENTS",
+    "changes": {
+     "textDecorationLine": [
+      "none",
+      "underline"
+     ]
+    },
+    "transition": "color 0.15s"
+   },
+   {
+    "el": "OUR CLUBS",
+    "changes": {
+     "textDecorationLine": [
+      "none",
+      "underline"
+     ]
+    },
+    "transition": "color 0.15s"
+   },
+   {
+    "el": "GOALS MEMBERSHIP",
+    "changes": {
+     "textDecorationLine": [
+      "none",
+      "underline"
+     ]
+    },
+    "transition": "color 0.15s"
+   },
+   {
+    "el": "MORE",
+    "changes": {
+     "textDecorationLine": [
+      "none",
+      "underline"
+     ]
+    },
+    "transition": "color 0.15s"
+   },
+   {
+    "el": "BUTTON.site-header__icon-btn site-hea",
+    "changes": {
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(255, 242, 0)"
+     ]
+    },
+    "transition": "color 0.15s"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 55,
+  "stickyBottom": false
+ }
+}

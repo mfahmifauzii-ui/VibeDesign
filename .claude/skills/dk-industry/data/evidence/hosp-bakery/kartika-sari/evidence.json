@@ -1,0 +1,316 @@
+{
+ "url": "https://www.kartikasari.com",
+ "slug": "www-kartikasari-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Kartika Sari",
+ "description": "Nikmati kelezatan legendaris Kartika Sari Bandung. Temukan Pisang Bollen favorit, Brownies panggang, dan aneka oleh-oleh khas Bandung kualitas premium di sini.",
+ "lang": "id",
+ "docHeight": 5597,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "header",
+   "top": 0,
+   "height": 72,
+   "heading": "",
+   "words": 14,
+   "images": 10,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 7
+  },
+  {
+   "i": 1,
+   "tag": "footer",
+   "cls": "footer",
+   "top": 4968,
+   "height": 630,
+   "heading": "",
+   "words": 94,
+   "images": 12,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "img",
+   "cls": "footer__intersection",
+   "top": 5028,
+   "height": 413,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "Terlalu Enak untuk Dinikmati Sendiri",
+   "px": 50
+  }
+ ],
+ "nav": [
+  "Beranda",
+  "Belanja",
+  "Lokasi Toko",
+  "Kabar Terbaru",
+  "Corporate Order",
+  "Tentang Kami",
+  "Ulasan"
+ ],
+ "ctas": [
+  {
+   "text": "EN",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 241, 226)",
+   "radius": "0px",
+   "h": 17,
+   "above": true
+  },
+  {
+   "text": "ID",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(247, 141, 30)",
+   "radius": "0px",
+   "h": 17,
+   "above": true
+  },
+  {
+   "text": "Pesan Sekarang",
+   "bg": "rgb(255, 241, 226)",
+   "color": "rgb(160, 0, 0)",
+   "radius": "56px",
+   "h": 57,
+   "above": false
+  },
+  {
+   "text": "Lihat Ulasan",
+   "bg": "rgb(247, 141, 30)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "56px",
+   "h": 61,
+   "above": false
+  },
+  {
+   "text": "Kunjungi Kami",
+   "bg": "rgb(247, 141, 30)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "56px",
+   "h": 57,
+   "above": false
+  },
+  {
+   "text": "+62 8112045777",
+   "bg": "rgb(0, 147, 108)",
+   "color": "rgb(255, 241, 226)",
+   "radius": "60px",
+   "h": 60,
+   "above": true
+  }
+ ],
+ "prices": [
+  "Rp 1,062,500",
+  "Rp 725,000",
+  "Rp 625,000",
+  "Rp 1,550,000",
+  "Rp 995,000",
+  "Rp 895,000",
+  "Rp 795,000",
+  "Rp 575,000",
+  "Rp 535,000",
+  "Rp 1,955,000",
+  "Rp 485,000",
+  "Rp 695,000",
+  "Rp 595,000",
+  "Rp 375,000",
+  "Rp 320,000",
+  "Rp 130,000",
+  "Rp 120,000",
+  "Rp 115,000",
+  "Rp 200,000",
+  "Rp 95,000"
+ ],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "hidden",
+     "name": "csrfmiddlewaretoken",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "next",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "/i18n/setlang/"
+  }
+ ],
+ "images": {
+  "count": 208,
+  "withAlt": 206,
+  "lazy": 3,
+  "svgInline": 3,
+  "video": 1,
+  "sample": [
+   {
+    "src": "https://www.kartikasari.com/static/img/logo-kartika-sari-new.webp",
+    "w": 146,
+    "h": 48,
+    "alt": "kartika sari"
+   },
+   {
+    "src": "https://www.kartikasari.com/static/img/icons/search-white.svg",
+    "w": 27,
+    "h": 27,
+    "alt": "search"
+   },
+   {
+    "src": "https://www.kartikasari.com/static/img/icon-account.webp",
+    "w": 27,
+    "h": 27,
+    "alt": "account"
+   },
+   {
+    "src": "https://www.kartikasari.com/static/img/icon-cart.webp",
+    "w": 27,
+    "h": 27,
+    "alt": "cart"
+   },
+   {
+    "src": "https://www.kartikasari.com/media/thumb/banner_image/2026/9/24/mmnjkpw4k3wg4sodxdtrsg_size_banner_desktop.webp",
+    "w": 1280,
+    "h": 636,
+    "alt": "BANNER BROWNIES KUNAFA"
+   },
+   {
+    "src": "https://www.kartikasari.com/media/thumb/banner_image/2026/11/24/eja9k8az7sgk6m7zgbei3f_size_banner_desktop.webp",
+    "w": 1280,
+    "h": 640,
+    "alt": "BANNER CAMPAIGN CHRISTMAS 2026"
+   },
+   {
+    "src": "https://www.kartikasari.com/media/thumb/banner_image/2026/11/17/hncxkxflncggfcwxgukb78_size_banner_desktop.webp",
+    "w": 1280,
+    "h": 636,
+    "alt": "BANNER CAMPAIGN PROMO CHEESY 19 OCT-31DEC 2026"
+   },
+   {
+    "src": "https://www.kartikasari.com/media/thumb/banner_image/2026/7/10/acaaupf3hya5uhepz2dx5a_size_banner_desktop.webp",
+    "w": 1280,
+    "h": 636,
+    "alt": "BANNER LIFETIME PROMO + WA Q3"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "GelasioBold",
+  "headingPx": 50,
+  "headingWeight": "400",
+  "headingTransform": "none",
+  "body": "PoppinsRegular",
+  "bodyPx": 14,
+  "mono": [
+   "PoppinsMedium"
+  ],
+  "ratio": 3.6
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 242, 226)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(0, 0, 0)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "4px x26",
+   "40px x7",
+   "12px x5",
+   "0px 0px 24px 24px x1"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0.25) 0px 2px 12px 0px x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 39,
+  "cssAnimationRules": 13,
+  "keyframes": 15,
+  "keyframeNames": [
+   "hover-fade-in",
+   "hover-fade-out",
+   "seamless-scroll",
+   "fadeIn",
+   "fadeInUp",
+   "fadeInDown",
+   "fadeOut",
+   "fadeOutDown",
+   "rotate-full",
+   "blink",
+   "spin",
+   "fpFadeInDown"
+  ],
+  "transitionProps": [
+   "all x10",
+   "opacity x7",
+   "color x5",
+   "visibility x5"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 1,
+  "stickyElements": 2,
+  "scrollRevealElements": 2,
+  "hoverProbe": [
+   {
+    "el": "BUTTON.hero__arrow",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Pesan Sekarang",
+    "changes": {},
+    "transition": "0.1s ease-in"
+   },
+   {
+    "el": "Lihat Ulasan",
+    "changes": {},
+    "transition": "0.1s ease-in"
+   },
+   {
+    "el": "Kunjungi Kami",
+    "changes": {},
+    "transition": "0.1s ease-in"
+   },
+   {
+    "el": "+62 8112045777",
+    "changes": {},
+    "transition": "width 0.3s"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 16,
+  "stickyBottom": false
+ }
+}

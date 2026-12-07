@@ -1,0 +1,488 @@
+{
+ "url": "https://azarinecosmetic.com",
+ "slug": "azarinecosmetic-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Azarine Cosmetic",
+ "description": "Azarine Cosmetic — skincare dan makeup lokal untuk kulit sehat, cerah, dan terlindungi setiap hari.",
+ "lang": "id",
+ "docHeight": 3306,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "section",
+   "cls": "relative",
+   "top": 80,
+   "height": 427,
+   "heading": "PERAWATAN KULIT",
+   "words": 3,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 5
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "mt-6",
+   "top": 531,
+   "height": 442,
+   "heading": "",
+   "words": 1,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "container-md mt-12 py-4 lg:py-12",
+   "top": 1020,
+   "height": 571,
+   "heading": "PRODUK TERLARIS",
+   "words": 77,
+   "images": 8,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 4,
+   "buttons": 8
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "container-md mt-12 py-4 lg:py-12",
+   "top": 1640,
+   "height": 571,
+   "heading": "WEBSITE EXCLUSIVE",
+   "words": 68,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 3,
+   "buttons": 6
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "container-md py-4 lg:py-12",
+   "top": 2211,
+   "height": 791,
+   "heading": "Dipakai dan dicintai banyak orang",
+   "words": 35,
+   "images": 4,
+   "svgs": 14,
+   "bgImage": false,
+   "cards": 2,
+   "buttons": 4
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "PERAWATAN KULIT",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "MAKEUP",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "PRODUK TERLARIS",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "[NAILOONG EDITION] [GEL] AZARINE HYDRASOOTHE SUNSCREEN GEL SPF45 PA++++ 50ML [LOLOS UJI INVIVO INVITRO] CHEMICAL SUNSCREEN ALL SKIN TYPES",
+   "px": 11
+  },
+  {
+   "tag": "h3",
+   "text": "AZARINE MAGIC SPARKLE LIP GLITTER WITH GLITERRY FINISH 2.5ML",
+   "px": 11
+  },
+  {
+   "tag": "h3",
+   "text": "AZARINE ACNE GENTLE CLEANSING FOAM 75ML SABUN CUCI MUKA ACNE PRONE SKIN",
+   "px": 11
+  },
+  {
+   "tag": "h3",
+   "text": "AZARINE ACNE SPOT SERUM OBAT TOTOL JERAWAT 20ML",
+   "px": 11
+  },
+  {
+   "tag": "h2",
+   "text": "WEBSITE EXCLUSIVE",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "AZARINE HYDRAMAX-C SUNSCREEN SERUM SPF50 PA++++ 40ML [LOLOS UJI INVIVO INVITRO] CHEMICAL SUNSCREEN KULIT KERING SENSITIF",
+   "px": 11
+  },
+  {
+   "tag": "h3",
+   "text": "AZARINE CICAMIDE BARRIER SUNSCREEN MOISTURISER SPF35 PA+++ 40ML [LOLOS UJI INVIVO INVITRO] CHEMICAL SUNSCREEN KULIT KERING SENSITIF",
+   "px": 11
+  },
+  {
+   "tag": "h3",
+   "text": "AZARINE GLOWKISS SUNSCREEN LIP BALM 3GR PELEMBAB BIBIR SPF 35 PA +++",
+   "px": 11
+  },
+  {
+   "tag": "h2",
+   "text": "Dipakai dan dicintai banyak orang",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "Hydrasoothe Sunscreen Gel SPF 45 PA ++++",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "Hydrasoothe Sunscreen Gel SPF 45 PA ++++",
+   "px": 12
+  },
+  {
+   "tag": "h2",
+   "text": "Pelayanan Pelanggan",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "Perusahaan",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "Bantuan",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "",
+   "px": 16
+  }
+ ],
+ "nav": [],
+ "ctas": [
+  {
+   "text": "PRODUK",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(26, 26, 26)",
+   "radius": "0px",
+   "h": 16,
+   "above": true
+  },
+  {
+   "text": "BEAUTY JOURNAL",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(26, 26, 26)",
+   "radius": "0px",
+   "h": 16,
+   "above": true
+  },
+  {
+   "text": "PERAWATAN KULIT",
+   "bg": "rgb(255, 255, 255)",
+   "color": "lab(2.75381 0 0)",
+   "radius": "18px 18px 0px 0px",
+   "h": 56,
+   "above": true
+  },
+  {
+   "text": "MAKEUP",
+   "bg": "oklab(0.999994 0.0000455678 0.0000200868 / 0.4)",
+   "color": "lab(2.75381 0 0)",
+   "radius": "18px 18px 0px 0px",
+   "h": 56,
+   "above": true
+  },
+  {
+   "text": "MASUKKAN KERANJANG",
+   "bg": "rgb(246, 207, 63)",
+   "color": "rgb(26, 26, 26)",
+   "radius": "3.35544e+07px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "MASUKKAN KERANJANG",
+   "bg": "rgb(246, 207, 63)",
+   "color": "rgb(26, 26, 26)",
+   "radius": "3.35544e+07px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "MASUKKAN KERANJANG",
+   "bg": "rgb(246, 207, 63)",
+   "color": "rgb(26, 26, 26)",
+   "radius": "3.35544e+07px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "MASUKKAN KERANJANG",
+   "bg": "rgb(246, 207, 63)",
+   "color": "rgb(26, 26, 26)",
+   "radius": "3.35544e+07px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "MASUKKAN KERANJANG",
+   "bg": "rgb(246, 207, 63)",
+   "color": "rgb(26, 26, 26)",
+   "radius": "3.35544e+07px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "MASUKKAN KERANJANG",
+   "bg": "rgb(246, 207, 63)",
+   "color": "rgb(26, 26, 26)",
+   "radius": "3.35544e+07px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "MASUKKAN KERANJANG",
+   "bg": "rgb(246, 207, 63)",
+   "color": "rgb(26, 26, 26)",
+   "radius": "3.35544e+07px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Previous slide",
+   "bg": "lab(100 0 0)",
+   "color": "rgb(154, 154, 154)",
+   "radius": "0px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "Next slide",
+   "bg": "lab(100 0 0)",
+   "color": "rgb(26, 26, 26)",
+   "radius": "0px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "Login untuk Main",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "999px",
+   "h": 38,
+   "above": true
+  }
+ ],
+ "prices": [
+  "Rp 65.000",
+  "Rp 77.000",
+  "Rp 75.000",
+  "Rp 99.000",
+  "Rp 33.500",
+  "Rp 35.000",
+  "Rp 28.900",
+  "Rp 29.000",
+  "Rp 70.000",
+  "Rp 39.000",
+  "Rp 49.000",
+  "Rp 59.000",
+  "Rp 89.000",
+  "Rp 75.000"
+ ],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "search",
+     "name": "q",
+     "ph": "Cari produk atau journal...",
+     "label": "Cari produk atau journal",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": ""
+  }
+ ],
+ "images": {
+  "count": 37,
+  "withAlt": 21,
+  "lazy": 18,
+  "svgInline": 29,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://azarinecosmetic.com/_next/image?url=%2Fimages%2Flogo.png&w=256&q=75",
+    "w": 160,
+    "h": 21,
+    "alt": "Azarine"
+   },
+   {
+    "src": "https://azarinecosmetic.com/_next/image?url=https%3A%2F%2Fflitts.sgp1.cdn.digitaloceanspaces.com%2Funified-ecommerce-staging%2Fsciparock%2F6",
+    "w": 1280,
+    "h": 427,
+    "alt": "PERAWATAN KULIT"
+   },
+   {
+    "src": "https://azarinecosmetic.com/_next/image?url=https%3A%2F%2Fflitts.sgp1.cdn.digitaloceanspaces.com%2Funified-ecommerce-staging%2Fsciparock%2F6",
+    "w": 1280,
+    "h": 427,
+    "alt": "PERAWATAN KULIT"
+   },
+   {
+    "src": "https://azarinecosmetic.com/_next/image?url=https%3A%2F%2Fflitts.sgp1.cdn.digitaloceanspaces.com%2Funified-ecommerce%2F6a6824a5c6c08069e1a29",
+    "w": 1280,
+    "h": 427,
+    "alt": "PERAWATAN KULIT"
+   },
+   {
+    "src": "https://azarinecosmetic.com/_next/image?url=https%3A%2F%2Fflitts.sgp1.cdn.digitaloceanspaces.com%2Funified-ecommerce-staging%2Fsciparock%2F6",
+    "w": 379,
+    "h": 442,
+    "alt": "BRIGHTENING"
+   },
+   {
+    "src": "https://azarinecosmetic.com/_next/image?url=https%3A%2F%2Fflitts.sgp1.cdn.digitaloceanspaces.com%2Funified-ecommerce-staging%2Fsciparock%2F6",
+    "w": 379,
+    "h": 442,
+    "alt": "ACNE"
+   },
+   {
+    "src": "https://azarinecosmetic.com/_next/image?url=https%3A%2F%2Fflitts.sgp1.cdn.digitaloceanspaces.com%2Funified-ecommerce-staging%2Fsciparock%2F6",
+    "w": 379,
+    "h": 442,
+    "alt": "HYDRATING"
+   },
+   {
+    "src": "https://azarinecosmetic.com/_next/image?url=https%3A%2F%2Fflitts.sgp1.cdn.digitaloceanspaces.com%2Funified-ecommerce-staging%2Fsciparock%2F6",
+    "w": 276,
+    "h": 276,
+    "alt": "[NAILOONG EDITION] [GEL] Azarine Hydrasoothe Sunscreen Gel SPF45 PA++++ 50ml [LO"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Montserrat",
+  "headingPx": 18,
+  "headingWeight": "600",
+  "headingTransform": "uppercase",
+  "body": "Montserrat",
+  "bodyPx": 14,
+  "mono": [],
+  "ratio": 1.3
+ },
+ "colors": {
+  "bodyBg": "lab(100 0 0)",
+  "bodyText": "lab(2.75381 0 0)",
+  "link": "lab(2.75381 0 0)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "3.35544e+07px x10",
+   "18px 18px 0px 0px x2",
+   "50% x1",
+   "999px x1"
+  ],
+  "shadows": [
+   "rgb(217, 96, 15) 0px 5px 0px 0px, rgba(0, 0, 0, 0.25) 0px 10 x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 25,
+  "cssAnimationRules": 36,
+  "keyframes": 34,
+  "keyframeNames": [
+   "spin",
+   "pulse",
+   "enter",
+   "exit",
+   "tarot-modal-module__lcqvoW__aza-fade-in",
+   "tarot-modal-module__lcqvoW__aza-fade-out",
+   "tarot-modal-module__lcqvoW__aza-stage-in",
+   "tarot-modal-module__lcqvoW__aza-float",
+   "tarot-modal-module__lcqvoW__aza-cardfloat",
+   "tarot-modal-module__lcqvoW__aza-pulse",
+   "tarot-modal-module__lcqvoW__aza-twinkle",
+   "tarot-modal-module__lcqvoW__aza-bob"
+  ],
+  "transitionProps": [
+   "transform x14",
+   "opacity x14",
+   "box-shadow x3",
+   "background x2"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 1,
+  "scrollRevealElements": 10,
+  "hoverProbe": [
+   {
+    "el": "BUTTON.tarot-modal-module__lcqvoW__cl",
+    "changes": {
+     "transform": [
+      "none",
+      "matrix(0, 1, -1, 0, 0, 0)"
+     ],
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0.25)",
+      "rgba(0, 0, 0, 0.45)"
+     ]
+    },
+    "transition": "transform 0.2s, background 0.2s"
+   },
+   {
+    "el": "DIV.tarot-modal-module__lcqvoW__ca",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "BUTTON.tarot-modal-module__lcqvoW__ca",
+    "changes": {},
+    "transition": "transform 0.75s cubic-bezier(0.2, 0.85, 0.25, 1), opacity 0.5s"
+   },
+   {
+    "el": "SPAN.tarot-modal-module__lcqvoW__ca",
+    "changes": {
+     "transform": [
+      "matrix(1, 0, 0, 1, 0, -5.97545)",
+      "matrix(1, 0, 0, 1, 0, -5.60134)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Login untuk Main",
+    "changes": {
+     "transform": [
+      "none",
+      "matrix(1, 0, 0, 1, 0, -2)"
+     ]
+    },
+    "transition": "transform 0.15s, box-shadow 0.15s"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 16,
+  "stickyBottom": false
+ }
+}

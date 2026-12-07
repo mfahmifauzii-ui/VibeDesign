@@ -1,0 +1,449 @@
+{
+ "url": "https://bolumeranti.co.id",
+ "slug": "bolumeranti-co-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Bolu Meranti | Oleh-oleh terpopuler dari Medan",
+ "description": "Jangan tinggalkan Kota Medan tanpa kesan tanpa Bolu Meranti. Kualitas rasa tak diragukan lagi, tekstur cake lembut dan fresh.",
+ "lang": "id",
+ "docHeight": 18185,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "",
+   "top": 0,
+   "height": 18078,
+   "heading": "Jangan Tinggalkan Kota Medan Tanpa Kesan",
+   "words": 1137,
+   "images": 78,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 22,
+   "buttons": 3
+  },
+  {
+   "i": 1,
+   "tag": "footer",
+   "cls": "footer-wrapper",
+   "top": 18078,
+   "height": 72,
+   "heading": "",
+   "words": 7,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "alter-link",
+   "top": 18150,
+   "height": 35,
+   "heading": "",
+   "words": 4,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Jangan Tinggalkan Kota Medan Tanpa Kesan",
+   "px": 37
+  },
+  {
+   "tag": "h1",
+   "text": "Tanpa Bolu Meranti",
+   "px": 40
+  },
+  {
+   "tag": "h1",
+   "text": "PRODUK",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "BOLU GULUNG STANDARD RASA DURIAN",
+   "px": 27
+  },
+  {
+   "tag": "h2",
+   "text": "BOLU GULUNG STANDARD RASA KEJU",
+   "px": 27
+  },
+  {
+   "tag": "h2",
+   "text": "BOLU GULUNG SPECIAL RASA ABON AYAM",
+   "px": 27
+  },
+  {
+   "tag": "h2",
+   "text": "BOLU GULUNG STANDARD RASA MOKA",
+   "px": 27
+  },
+  {
+   "tag": "h2",
+   "text": "BOLU GULUNG STANDARD RASA NENAS",
+   "px": 27
+  },
+  {
+   "tag": "h2",
+   "text": "BOLU GULUNG STANDARD RASA STRAWBERRY",
+   "px": 27
+  },
+  {
+   "tag": "h2",
+   "text": "BOLU GULUNG STANDARD RASA BLUEBERRY",
+   "px": 27
+  },
+  {
+   "tag": "h2",
+   "text": "BOLU GULUNGSTANDARD RASA CAPPUCINO",
+   "px": 27
+  },
+  {
+   "tag": "h2",
+   "text": "BOLU GULUNG STANDARD RASA KACANG",
+   "px": 27
+  },
+  {
+   "tag": "h2",
+   "text": "BOLU GULUNG SPECIAL RASA DOUBLE COKELAT",
+   "px": 27
+  },
+  {
+   "tag": "h2",
+   "text": "BOLU GULUNG TOPPING COKLAT RASA KEJU, DURIAN",
+   "px": 27
+  },
+  {
+   "tag": "h2",
+   "text": "BOLU GULUNG TOPPING KEJU RASA KEJU, DURIAN",
+   "px": 27
+  },
+  {
+   "tag": "h2",
+   "text": "BOLU GULUNG TOPPING KACANG RASA KEJU, DURIAN",
+   "px": 27
+  },
+  {
+   "tag": "h2",
+   "text": "BOLU GULUNG GIFT PACK",
+   "px": 27
+  },
+  {
+   "tag": "h2",
+   "text": "LAPIS LEGIT",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "LAPIS PRUNES/MASCOVIS",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "LAPIS KEJU",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "LAPIS SURABAYA",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "BOLU TUNA & AYAM",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "BOLU SUNKIST",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "BOLU PANDAN",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "BOLU COKELAT",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "KUE SUS (ISI 4)",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "FRUIT CAKE",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "NASTAR",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "SKIPPY",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "BANGKIT SUSU / SEMPRIT MENTEGA / BANGKIT KOPI / BANGKIT KEJU",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "LAPIS AFRIKA",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "MINI CAKE (ISI 6)",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "WHOLE CAKE",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "PREMIUM SLICE",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "COFFEE",
+   "px": 20
+  },
+  {
+   "tag": "h1",
+   "text": "TENTANG KAMI",
+   "px": 40
+  },
+  {
+   "tag": "h3",
+   "text": "OLEH-OLEH TERPOPULER DARI MEDAN",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "DI BALIK KESUKSESAN BOLU MERANTI",
+   "px": 19
+  },
+  {
+   "tag": "h1",
+   "text": "GALERI",
+   "px": 40
+  },
+  {
+   "tag": "h1",
+   "text": "ALAMAT",
+   "px": 40
+  }
+ ],
+ "nav": [
+  "PRODUK",
+  "TENTANG KAMI",
+  "GALERI",
+  "ALAMAT"
+ ],
+ "ctas": [
+  {
+   "text": "KUNJUNGI KAMI DI GOOGLE MAPS",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "4px",
+   "h": 45,
+   "above": false
+  },
+  {
+   "text": "KUNJUNGI KAMI DI GOOGLE MAPS",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "4px",
+   "h": 45,
+   "above": false
+  },
+  {
+   "text": "KUNJUNGI KAMI DI GOOGLE MAPS",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "4px",
+   "h": 45,
+   "above": false
+  }
+ ],
+ "prices": [
+  "Rp.90.000,",
+  "Rp.80.000,",
+  "Rp.105.000,",
+  "Rp.115.000,",
+  "Rp.100.000,",
+  "Rp.650.000.",
+  "Rp.700.000.",
+  "Rp.300.000.",
+  "Rp. 80.000,",
+  "Rp. 65.000,",
+  "Rp. 90.000,",
+  "Rp. 35.000,",
+  "Rp. 70.000,",
+  "Rp. 180.000,",
+  "Rp. 50.000,",
+  "Rp. 320.000,",
+  "Rp. 150.000,"
+ ],
+ "forms": [],
+ "images": {
+  "count": 76,
+  "withAlt": 65,
+  "lazy": 0,
+  "svgInline": 0,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://bolumeranti.co.id/assets/images/BoluMerantiWDD_00index/BoluMerantiWDD_00index_divider_icon_main.png",
+    "w": 120,
+    "h": 37,
+    "alt": "logo-primary"
+   },
+   {
+    "src": "https://bolumeranti.co.id/assets/images/BoluMerantiWDD_01home/BoluMerantiWDD_00index_divider_icon.png",
+    "w": 109,
+    "h": 33,
+    "alt": ""
+   },
+   {
+    "src": "https://bolumeranti.co.id/assets/images/BoluMerantiWDD_02produk/BoluMerantiWDD_02produk_bolu-durian.jpg",
+    "w": 1140,
+    "h": 623,
+    "alt": "Bolu Meranti"
+   },
+   {
+    "src": "https://bolumeranti.co.id/assets/images/BoluMerantiWDD_02produk_bolu-durian_icon-01.png",
+    "w": 161,
+    "h": 161,
+    "alt": "Bolu Meranti"
+   },
+   {
+    "src": "https://bolumeranti.co.id/assets/images/BoluMerantiWDD_02produk/BoluMerantiWDD_02produk_01bolustandard_01keju.jpg",
+    "w": 1140,
+    "h": 623,
+    "alt": "Bolu Meranti"
+   },
+   {
+    "src": "https://bolumeranti.co.id/assets/images/BoluMerantiWDD_02produk/BoluMerantiWDD_02produk_02boluspecial_03abonayam.jpg",
+    "w": 1140,
+    "h": 623,
+    "alt": "Bolu Meranti"
+   },
+   {
+    "src": "https://bolumeranti.co.id/assets/images/BoluMerantiWDD_02produk/BoluMerantiWDD_02produk_01bolustandard_02moka.jpg",
+    "w": 1140,
+    "h": 623,
+    "alt": "Bolu Meranti"
+   },
+   {
+    "src": "https://bolumeranti.co.id/assets/images/BoluMerantiWDD_02produk/BoluMerantiWDD_02produk_01bolustandard_03nenas.jpg",
+    "w": 1140,
+    "h": 623,
+    "alt": "Bolu Meranti"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "ralewaybold",
+  "headingPx": 37,
+  "headingWeight": "700",
+  "headingTransform": "capitalize",
+  "body": "ralewaybold",
+  "bodyPx": 40,
+  "mono": [
+   "open_sansregular"
+  ],
+  "ratio": 0.9
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(255, 255, 255)",
+  "link": "rgb(255, 255, 255)",
+  "primaryCta": "rgb(255, 255, 255)"
+ },
+ "surface": {
+  "radii": [
+   "4px x3"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 195,
+  "cssAnimationRules": 157,
+  "keyframes": 331,
+  "keyframeNames": [
+   "fadeIn",
+   "fadeIn",
+   "empty",
+   "empty",
+   "fadeIn",
+   "fadeIn",
+   "fadeOut",
+   "fadeOut",
+   "backSlideOut",
+   "backSlideOut",
+   "backSlideIn",
+   "backSlideIn"
+  ],
+  "transitionProps": [
+   "all x143",
+   "opacity x20",
+   "background-color x10",
+   "height x5"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 12,
+  "hoverProbe": [
+   {
+    "el": "PRODUK",
+    "changes": {},
+    "transition": "0.3s ease-out"
+   },
+   {
+    "el": "TENTANG KAMI",
+    "changes": {},
+    "transition": "0.3s ease-out"
+   },
+   {
+    "el": "GALERI",
+    "changes": {},
+    "transition": "0.3s ease-out"
+   },
+   {
+    "el": "ALAMAT",
+    "changes": {},
+    "transition": "0.3s ease-out"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 40,
+  "stickyBottom": false
+ }
+}

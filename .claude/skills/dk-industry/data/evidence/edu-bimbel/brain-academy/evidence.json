@@ -1,0 +1,539 @@
+{
+ "url": "https://brainacademy.id",
+ "slug": "brainacademy-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Bimbel Online & Offline Terbaik di Indonesia | Brain Academy",
+ "description": "Tempat les/bimbingan belajar (bimbel) tatap muka dan online terbesar, didukung fasilitas modern dan guru terbaik bikin peluang lolos PTN mu 3x lebih besar!",
+ "lang": "id",
+ "docHeight": 8299,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "navbar-ba-2022 blue",
+   "top": 0,
+   "height": 81,
+   "heading": "",
+   "words": 12,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 3
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "hero",
+   "top": 0,
+   "height": 1392,
+   "heading": "Bersama Brain Academy, peluang untuk lolos PTN impian naik 3x lipat",
+   "words": 110,
+   "images": 7,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 6
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "usp",
+   "top": 1392,
+   "height": 1063,
+   "heading": "Hanya ada di Brain Academy!",
+   "words": 66,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 4,
+   "buttons": 5
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "promo",
+   "top": 2455,
+   "height": 459,
+   "heading": "Promo Spesial dari Brain Academy khusus untukmu!",
+   "words": 7,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 2,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "maps",
+   "top": 2913,
+   "height": 1050,
+   "heading": "",
+   "words": 6873,
+   "images": 739,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 746
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "testimonies",
+   "top": 3963,
+   "height": 1064,
+   "heading": "Mengapa mereka memilih Brain Academy?",
+   "words": 675,
+   "images": 8,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 9,
+   "buttons": 4
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "master",
+   "top": 5027,
+   "height": 1341,
+   "heading": "Dibimbing langsung oleh Master Teacher lulusan Universitas Favorit!",
+   "words": 189,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 16,
+   "buttons": 0
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "faq",
+   "top": 6368,
+   "height": 1070,
+   "heading": "Paling sering ditanyakan",
+   "words": 788,
+   "images": 10,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 9,
+   "buttons": 0
+  },
+  {
+   "i": 8,
+   "tag": "div",
+   "cls": "footer",
+   "top": 7438,
+   "height": 861,
+   "heading": "",
+   "words": 87,
+   "images": 11,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 34,
+   "buttons": 0
+  },
+  {
+   "i": 9,
+   "tag": "div",
+   "cls": "",
+   "top": 504,
+   "height": 280,
+   "heading": "",
+   "words": 1,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Bersama Brain Academy, peluang untuk lolos PTN impian naik 3x lipat",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Hanya ada di Brain Academy!",
+   "px": 28
+  },
+  {
+   "tag": "h2",
+   "text": "Promo Spesial dari Brain Academy khusus untukmu!",
+   "px": 28
+  },
+  {
+   "tag": "h2",
+   "text": "Mengapa mereka memilih Brain Academy?",
+   "px": 28
+  },
+  {
+   "tag": "h2",
+   "text": "Dibimbing langsung oleh Master Teacher lulusan Universitas Favorit!",
+   "px": 28
+  },
+  {
+   "tag": "h2",
+   "text": "Paling sering ditanyakan",
+   "px": 20
+  }
+ ],
+ "nav": [],
+ "ctas": [
+  {
+   "text": "Coba Kelas Gratis",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(44, 49, 58)",
+   "radius": "9999px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "Klaim Diskon",
+   "bg": "rgb(242, 109, 15)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "9999px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "Daftar Sekarang",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(44, 49, 58)",
+   "radius": "9999px",
+   "h": 50,
+   "above": false
+  },
+  {
+   "text": "Daftar Kelas Gratis",
+   "bg": "rgb(242, 109, 15)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "9999px",
+   "h": 50,
+   "above": false
+  },
+  {
+   "text": "Lihat Program",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(44, 49, 58)",
+   "radius": "9999px",
+   "h": 50,
+   "above": false
+  },
+  {
+   "text": "Chat Konsultan",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(44, 49, 58)",
+   "radius": "9999px",
+   "h": 50,
+   "above": false
+  },
+  {
+   "text": "Lihat Fasilitas Bimbel",
+   "bg": "rgb(242, 109, 15)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "9999px",
+   "h": 44,
+   "above": false
+  },
+  {
+   "text": "Gabung Sekarang",
+   "bg": "rgb(242, 109, 15)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "9999px",
+   "h": 52,
+   "above": false
+  },
+  {
+   "text": "Cari Cabang Terdekat",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(44, 49, 58)",
+   "radius": "9999px",
+   "h": 52,
+   "above": false
+  },
+  {
+   "text": "Semua",
+   "bg": "rgb(238, 244, 250)",
+   "color": "rgb(33, 37, 41)",
+   "radius": "35px",
+   "h": 42,
+   "above": false
+  },
+  {
+   "text": "Jabodetabek",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(33, 37, 41)",
+   "radius": "35px",
+   "h": 42,
+   "above": false
+  },
+  {
+   "text": "Jawa",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(33, 37, 41)",
+   "radius": "35px",
+   "h": 42,
+   "above": false
+  },
+  {
+   "text": "Sumatra",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(33, 37, 41)",
+   "radius": "35px",
+   "h": 42,
+   "above": false
+  },
+  {
+   "text": "Bali & Nusa Tenggara",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(33, 37, 41)",
+   "radius": "35px",
+   "h": 42,
+   "above": false
+  },
+  {
+   "text": "Kalimantan",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(33, 37, 41)",
+   "radius": "35px",
+   "h": 42,
+   "above": false
+  },
+  {
+   "text": "Sulawesi",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(33, 37, 41)",
+   "radius": "35px",
+   "h": 42,
+   "above": false
+  },
+  {
+   "text": "Maluku & Papua",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(33, 37, 41)",
+   "radius": "35px",
+   "h": 42,
+   "above": false
+  },
+  {
+   "text": "1",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": false
+  },
+  {
+   "text": "2",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": false
+  },
+  {
+   "text": "3",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": false
+  },
+  {
+   "text": "Daftar Sekarang",
+   "bg": "rgb(242, 109, 15)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "9999px",
+   "h": 44,
+   "above": false
+  },
+  {
+   "text": "Daftar Sekarang",
+   "bg": "rgb(242, 109, 15)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "9999px",
+   "h": 44,
+   "above": false
+  }
+ ],
+ "prices": [
+  "Rp4.4jt"
+ ],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "tel",
+     "name": "phone",
+     "ph": "6281234567890",
+     "label": "",
+     "inputmode": "",
+     "required": true
+    }
+   ],
+   "action": ""
+  }
+ ],
+ "images": {
+  "count": 418,
+  "withAlt": 405,
+  "lazy": 17,
+  "svgInline": 0,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://cdn-web-2.ruangguru.com/landing-pages/assets/db4a840f-68c8-42d8-80f8-5e6756eb3388.png?convert=webp&h=88",
+    "w": 80,
+    "h": 44,
+    "alt": "Logo brainacademy"
+   },
+   {
+    "src": "https://cdn-web-2.ruangguru.com/landing-pages/assets/2bdb9974-e356-4186-8606-04c4c20b9bef.png?convert=webp",
+    "w": 36,
+    "h": 36,
+    "alt": "flash-icon"
+   },
+   {
+    "src": "https://cdn-web-2.ruangguru.com/landing-pages/assets/9e52db6b-eb28-4146-ae09-8afe4989e74e.png?convert=webp&h=275",
+    "w": 132,
+    "h": 92,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn-web-2.ruangguru.com/landing-pages/assets/01d3a148-fb7e-47aa-9bce-445d510b4f89.svg",
+    "w": 12,
+    "h": 14,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn-web-2.ruangguru.com/landing-pages/assets/6f61d415-e61c-4145-8fab-f7c4b97ab14a.png?convert=webp&h=275",
+    "w": 132,
+    "h": 92,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn-web-2.ruangguru.com/landing-pages/assets/3b562436-08e1-42f9-9892-91c6ca1ed919.png?convert=webp&h=275",
+    "w": 132,
+    "h": 92,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn-web-2.ruangguru.com/landing-pages/assets/d890ea9e-016e-4046-a15a-1a9b3408df2c.png?convert=webp&h=260",
+    "w": 86,
+    "h": 86,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn-web-2.ruangguru.com/landing-pages/assets/7a6c29e6-2387-4f19-8fa8-43b371386a51.png?convert=webp&h=134",
+    "w": 499,
+    "h": 134,
+    "alt": "Sound On!"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Inter",
+  "headingPx": 36,
+  "headingWeight": "700",
+  "headingTransform": "none",
+  "body": "Inter",
+  "bodyPx": 20,
+  "mono": [],
+  "ratio": 1.8
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(33, 37, 41)",
+  "link": "rgb(0, 123, 255)",
+  "primaryCta": "rgb(255, 255, 255)"
+ },
+ "surface": {
+  "radii": [
+   "4px x139",
+   "9999px x9",
+   "35px x8",
+   "8px x3"
+  ],
+  "shadows": [
+   "rgba(129, 134, 141, 0.12) 0px 12px 16px 0px x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 7,
+  "cssAnimationRules": 0,
+  "keyframes": 0,
+  "keyframeNames": [],
+  "transitionProps": [
+   "all x4",
+   "max-height x1",
+   "opacity x1",
+   "background x1"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 9,
+  "libs": [
+   "Lottie"
+  ],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "Coba Kelas Gratis",
+    "changes": {
+     "color": [
+      "rgb(44, 49, 58)",
+      "rgb(0, 86, 179)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Klaim Diskon",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Daftar Sekarang",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Daftar Kelas Gratis",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Lihat Program",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Chat Konsultan",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Lihat Fasilitas Bimbel",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "BUTTON.tab active",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 16,
+  "stickyBottom": false
+ }
+}

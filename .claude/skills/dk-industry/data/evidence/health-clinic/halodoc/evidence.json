@@ -1,0 +1,963 @@
+{
+ "url": "https://www.halodoc.com",
+ "slug": "www-halodoc-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Halodoc - Beli Obat, Tanya Dokter, Cek Lab Terpercaya",
+ "description": "Halodoc merupakan aplikasi kesehatan yang memberikan solusi kesehatan lengkap dan terpercaya untuk memenuhi kebutuhan kesehatan kamu dan keluarga.",
+ "lang": "id",
+ "docHeight": 800,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "",
+   "top": 0,
+   "height": 83,
+   "heading": "",
+   "words": 22,
+   "images": 70,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 3,
+   "buttons": 8
+  },
+  {
+   "i": 1,
+   "tag": "magneto-home-carousel",
+   "cls": "section-item mt-0 px-0 md:px-4 home-section-desktop-padding",
+   "top": 83,
+   "height": 379,
+   "heading": "",
+   "words": 1,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "flex flex-col",
+   "top": 123,
+   "height": 299,
+   "heading": "",
+   "words": 1,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "home-services md:py-[40px]",
+   "top": 462,
+   "height": 264,
+   "heading": "Solusi Kesehatan di Tanganmu",
+   "words": 60,
+   "images": 12,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 54,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "magneto-home-promo-carousel",
+   "cls": "section-item mt-[56px] home-section-desktop-padding",
+   "top": 726,
+   "height": 365,
+   "heading": "Promo & Penawaran Hari Ini",
+   "words": 7,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "",
+   "top": 766,
+   "height": 285,
+   "heading": "Promo & Penawaran Hari Ini",
+   "words": 7,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 6,
+   "tag": "div",
+   "cls": "section-header",
+   "top": 766,
+   "height": 45,
+   "heading": "Promo & Penawaran Hari Ini",
+   "words": 5,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 7,
+   "tag": "div",
+   "cls": "section-header__content",
+   "top": 766,
+   "height": 45,
+   "heading": "Promo & Penawaran Hari Ini",
+   "words": 5,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 8,
+   "tag": "div",
+   "cls": "section-header__content-text",
+   "top": 766,
+   "height": 45,
+   "heading": "Promo & Penawaran Hari Ini",
+   "words": 5,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 9,
+   "tag": "h3",
+   "cls": "section-header__content-text-title section-header__content-t",
+   "top": 774,
+   "height": 29,
+   "heading": "",
+   "words": 5,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 10,
+   "tag": "section",
+   "cls": "bg-gradient-to-t from-[#FCE6ED] to-transparent md:bg-none md",
+   "top": 1119,
+   "height": 325,
+   "heading": "Diawasi oleh Board of Medical Excellence",
+   "words": 23,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 11,
+   "tag": "div",
+   "cls": "section-header",
+   "top": 1213,
+   "height": 136,
+   "heading": "Diawasi oleh Board of Medical Excellence",
+   "words": 23,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 12,
+   "tag": "div",
+   "cls": "section-header__content",
+   "top": 1213,
+   "height": 136,
+   "heading": "Diawasi oleh Board of Medical Excellence",
+   "words": 23,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 13,
+   "tag": "div",
+   "cls": "section-header__content-text",
+   "top": 1213,
+   "height": 74,
+   "heading": "Diawasi oleh Board of Medical Excellence",
+   "words": 6,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 14,
+   "tag": "h3",
+   "cls": "section-header__content-text-title section-header__content-t",
+   "top": 1221,
+   "height": 58,
+   "heading": "",
+   "words": 6,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 15,
+   "tag": "h4",
+   "cls": "section-header__content-subtitle",
+   "top": 1287,
+   "height": 55,
+   "heading": "",
+   "words": 17,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 16,
+   "tag": "magneto-home-specialised-care",
+   "cls": "section-item home-section-desktop-padding--top-lg",
+   "top": 1444,
+   "height": 372,
+   "heading": "Dapatkan Dukungan untuk Berbagai Kebutuhan",
+   "words": 31,
+   "images": 16,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 17,
+   "tag": "section",
+   "cls": "flex flex-col md:flex-row gap-y-7 gap-x-[90px]",
+   "top": 1504,
+   "height": 272,
+   "heading": "Dapatkan Dukungan untuk Berbagai Kebutuhan",
+   "words": 31,
+   "images": 16,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 18,
+   "tag": "div",
+   "cls": "section-header",
+   "top": 1504,
+   "height": 118,
+   "heading": "Dapatkan Dukungan untuk Berbagai Kebutuhan",
+   "words": 16,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 19,
+   "tag": "div",
+   "cls": "section-header__content",
+   "top": 1504,
+   "height": 118,
+   "heading": "Dapatkan Dukungan untuk Berbagai Kebutuhan",
+   "words": 16,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 20,
+   "tag": "div",
+   "cls": "section-header__content-text",
+   "top": 1504,
+   "height": 74,
+   "heading": "Dapatkan Dukungan untuk Berbagai Kebutuhan",
+   "words": 5,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 21,
+   "tag": "h3",
+   "cls": "section-header__content-text-title section-header__content-t",
+   "top": 1512,
+   "height": 58,
+   "heading": "",
+   "words": 5,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 22,
+   "tag": "h4",
+   "cls": "section-header__content-subtitle",
+   "top": 1577,
+   "height": 36,
+   "heading": "",
+   "words": 11,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 23,
+   "tag": "home-doctor-categories",
+   "cls": "section-item home-section-desktop-padding",
+   "top": 1816,
+   "height": 345,
+   "heading": "Konsultasi Spesialis Tepercaya",
+   "words": 26,
+   "images": 12,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 48,
+   "buttons": 1
+  },
+  {
+   "i": 24,
+   "tag": "section",
+   "cls": "ng-star-inserted",
+   "top": 1856,
+   "height": 265,
+   "heading": "Konsultasi Spesialis Tepercaya",
+   "words": 26,
+   "images": 12,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 48,
+   "buttons": 1
+  },
+  {
+   "i": 25,
+   "tag": "div",
+   "cls": "section-header",
+   "top": 1856,
+   "height": 45,
+   "heading": "Konsultasi Spesialis Tepercaya",
+   "words": 3,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 26,
+   "tag": "div",
+   "cls": "section-header__content",
+   "top": 1856,
+   "height": 45,
+   "heading": "Konsultasi Spesialis Tepercaya",
+   "words": 3,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 27,
+   "tag": "div",
+   "cls": "section-header__content-text",
+   "top": 1856,
+   "height": 45,
+   "heading": "Konsultasi Spesialis Tepercaya",
+   "words": 3,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 28,
+   "tag": "h3",
+   "cls": "section-header__content-text-title section-header__content-t",
+   "top": 1864,
+   "height": 29,
+   "heading": "",
+   "words": 3,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 29,
+   "tag": "magneto-home-medicine-categories",
+   "cls": "section-item home-section-desktop-padding",
+   "top": 2161,
+   "height": 566,
+   "heading": "Beli Obat & Suplemen Kesehatan",
+   "words": 65,
+   "images": 14,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 36,
+   "buttons": 6
+  },
+  {
+   "i": 30,
+   "tag": "section",
+   "cls": "ng-star-inserted",
+   "top": 2201,
+   "height": 486,
+   "heading": "Beli Obat & Suplemen Kesehatan",
+   "words": 65,
+   "images": 14,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 36,
+   "buttons": 6
+  },
+  {
+   "i": 31,
+   "tag": "section",
+   "cls": "webp-background md:pt-[90px] mt-[30px] md:mt-0 min-h-[200px]",
+   "top": 2727,
+   "height": 300,
+   "heading": "Telusuri Kamus Kesehatan",
+   "words": 22,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 32,
+   "tag": "home-article-list",
+   "cls": "section-item my-[56px] home-section-desktop-padding",
+   "top": 3027,
+   "height": 606,
+   "heading": "Baca Artikel Kesehatan Terkini",
+   "words": 79,
+   "images": 10,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 35,
+   "buttons": 1
+  },
+  {
+   "i": 33,
+   "tag": "section",
+   "cls": "ng-star-inserted",
+   "top": 3067,
+   "height": 526,
+   "heading": "Baca Artikel Kesehatan Terkini",
+   "words": 79,
+   "images": 10,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 35,
+   "buttons": 1
+  },
+  {
+   "i": 34,
+   "tag": "div",
+   "cls": "section-header",
+   "top": 3067,
+   "height": 70,
+   "heading": "Baca Artikel Kesehatan Terkini",
+   "words": 11,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 35,
+   "tag": "div",
+   "cls": "section-header__content",
+   "top": 3067,
+   "height": 70,
+   "heading": "Baca Artikel Kesehatan Terkini",
+   "words": 11,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 36,
+   "tag": "div",
+   "cls": "section-header__content-text",
+   "top": 3067,
+   "height": 44,
+   "heading": "Baca Artikel Kesehatan Terkini",
+   "words": 4,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 37,
+   "tag": "h3",
+   "cls": "section-header__content-text-title section-header__content-t",
+   "top": 3075,
+   "height": 28,
+   "heading": "",
+   "words": 4,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 38,
+   "tag": "h4",
+   "cls": "section-header__content-subtitle ng-star-inserted",
+   "top": 3111,
+   "height": 18,
+   "heading": "",
+   "words": 7,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 39,
+   "tag": "magneto-home-self-check-up",
+   "cls": "section-item home-section-desktop-padding",
+   "top": 3633,
+   "height": 284,
+   "heading": "Cek Kesehatan Mandiri",
+   "words": 36,
+   "images": 22,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Solusi Kesehatan di Tanganmu",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Promo & Penawaran Hari Ini",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Diawasi oleh Board of Medical Excellence",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Dapatkan Dukungan untuk Berbagai Kebutuhan",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Konsultasi Spesialis Tepercaya",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Beli Obat & Suplemen Kesehatan",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Telusuri Kamus Kesehatan",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Baca Artikel Kesehatan Terkini",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Cek Kesehatan Mandiri",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Kata Mereka tentang Halodoc",
+   "px": 24
+  }
+ ],
+ "nav": [
+  "Kamus Kesehatan A-Z"
+ ],
+ "ctas": [
+  {
+   "text": "Perawatan Khusus keyboard_arrow_down",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "0px",
+   "h": 24,
+   "above": true
+  },
+  {
+   "text": "Cek Kesehatan Mandiri keyboard_arrow_down",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "0px",
+   "h": 24,
+   "above": true
+  },
+  {
+   "text": "Masuk",
+   "bg": "rgb(224, 0, 77)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 32,
+   "above": true
+  },
+  {
+   "text": "chevron_left",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "50%",
+   "h": 28,
+   "above": false
+  },
+  {
+   "text": "chevron_right",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "50%",
+   "h": 28,
+   "above": false
+  },
+  {
+   "text": "Lihat Semua Spesialis keyboard_arrow_right",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(224, 0, 77)",
+   "radius": "4px",
+   "h": 32,
+   "above": false
+  },
+  {
+   "text": "Lihat Semua Kategori Obat keyboard_arrow_right",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(224, 0, 77)",
+   "radius": "4px",
+   "h": 32,
+   "above": false
+  },
+  {
+   "text": "Cek Sekarang",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(224, 0, 77)",
+   "radius": "4px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Cek Sekarang",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(224, 0, 77)",
+   "radius": "4px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Cek Sekarang",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(224, 0, 77)",
+   "radius": "4px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Cek Sekarang",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(224, 0, 77)",
+   "radius": "4px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Lihat Semua Obat Vitamin & Suplemen keyboard_arrow_right",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(224, 0, 77)",
+   "radius": "4px",
+   "h": 32,
+   "above": false
+  },
+  {
+   "text": "Lihat Semua Topik keyboard_arrow_right",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(224, 0, 77)",
+   "radius": "4px",
+   "h": 32,
+   "above": false
+  },
+  {
+   "text": "Lihat Semua Artikel keyboard_arrow_right",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(224, 0, 77)",
+   "radius": "4px",
+   "h": 32,
+   "above": false
+  },
+  {
+   "text": "Beli Obat",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(224, 0, 77)",
+   "radius": "4px",
+   "h": 32,
+   "above": false
+  },
+  {
+   "text": "Chat dengan Dokter",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(224, 0, 77)",
+   "radius": "4px",
+   "h": 32,
+   "above": false
+  },
+  {
+   "text": "Pesan Tes Lab",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(224, 0, 77)",
+   "radius": "4px",
+   "h": 32,
+   "above": false
+  }
+ ],
+ "prices": [
+  "Rp39.900",
+  "Rp42.800",
+  "Rp24.900",
+  "Rp26.100",
+  "Rp114.600",
+  "Rp117.900",
+  "Rp35.700"
+ ],
+ "forms": [],
+ "images": {
+  "count": 63,
+  "withAlt": 63,
+  "lazy": 56,
+  "svgInline": 1,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://www.halodoc.com/assets/img/halodoc-logo-desktop.webp",
+    "w": 303,
+    "h": 32,
+    "alt": "halodoc-banner"
+   },
+   {
+    "src": "https://d2qjkwm11akmwu.cloudfront.net/banners/785211_22-4-2026_13-26-7.webp",
+    "w": 800,
+    "h": 267,
+    "alt": "home-banner"
+   },
+   {
+    "src": "https://d2qjkwm11akmwu.cloudfront.net/banners/586202_1-12-2026_17-26-33.webp",
+    "w": 800,
+    "h": 267,
+    "alt": "home-banner"
+   },
+   {
+    "src": "https://d2qjkwm11akmwu.cloudfront.net/banners/459249_1-12-2026_17-37-33.webp",
+    "w": 800,
+    "h": 267,
+    "alt": "home-banner"
+   },
+   {
+    "src": "https://d2qjkwm11akmwu.cloudfront.net/banners/461026_1-12-2026_17-42-28.webp",
+    "w": 800,
+    "h": 267,
+    "alt": "home-banner"
+   },
+   {
+    "src": "https://d2qjkwm11akmwu.cloudfront.net/banners/253047_19-5-2026_13-4-47.webp",
+    "w": 800,
+    "h": 267,
+    "alt": "home-banner"
+   },
+   {
+    "src": "https://d2qjkwm11akmwu.cloudfront.net/banners/785211_22-4-2026_13-26-7.webp",
+    "w": 800,
+    "h": 267,
+    "alt": "home-banner"
+   },
+   {
+    "src": "https://www.halodoc.com/assets/img/home-v2/webp/chat-doctor-v2.webp",
+    "w": 30,
+    "h": 40,
+    "alt": "Chat dengan Dokter icon"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Inter",
+  "headingPx": 24,
+  "headingWeight": "600",
+  "headingTransform": "none",
+  "body": "Inter",
+  "bodyPx": 12,
+  "mono": [
+   "Inter"
+  ],
+  "ratio": 2
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(0, 0, 0)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "4px x33",
+   "8px x28",
+   "50% x22",
+   "9999px x9"
+  ],
+  "shadows": [
+   "rgb(207, 182, 220) 0px 4px 0px 0px x6",
+   "rgb(217, 217, 217) 0px 4px 0px 0px x6",
+   "rgba(0, 0, 0, 0.2) 0px 2px 4px 0px x4",
+   "rgba(12, 12, 12, 0.1) 0px 2px 4px 0px x2"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 27,
+  "cssAnimationRules": 85,
+  "keyframes": 32,
+  "keyframeNames": [
+   "grow",
+   "grow",
+   "ghost-lines",
+   "ghost-avatar",
+   "pulse",
+   "spin",
+   "_ngcontent-halodoc-c978068826_ghost-lines",
+   "_ngcontent-halodoc-c978068826_ghost-avatar",
+   "_ngcontent-halodoc-c2840766325_ghost-lines",
+   "_ngcontent-halodoc-c2840766325_ghost-avatar",
+   "_ngcontent-halodoc-c2298212128_ghost-lines",
+   "_ngcontent-halodoc-c2298212128_ghost-avatar"
+  ],
+  "transitionProps": [
+   "opacity x11",
+   "box-shadow x7",
+   "transform x7",
+   "border-color x4"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "A.navbar__brand",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Perawatan Khusus\nkeyboard_arrow_down",
+    "changes": {
+     "color": [
+      "rgb(51, 51, 51)",
+      "rgb(224, 0, 77)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Cek Kesehatan Mandiri\nkeyboard_arrow_dow",
+    "changes": {
+     "color": [
+      "rgb(51, 51, 51)",
+      "rgb(224, 0, 77)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Masuk",
+    "changes": {
+     "boxShadow": [
+      "none",
+      "rgba(12, 12, 12, 0.1) 0px 2px 4px 0px"
+     ],
+     "backgroundColor": [
+      "rgb(224, 0, 77)",
+      "rgb(179, 0, 62)"
+     ]
+    },
+    "transition": "box-shadow 0.28s cubic-bezier(0.4, 0, 0.2, 1)"
+   },
+   {
+    "el": "Solusi Kesehatan di Tanganmu\n\nChat denga",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Chat dengan Dokter\n\nLebih dari 50 spesia",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "DIV.hd-base-horizontal-card__image",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "IMG.hd-base-image-mapper__img hd-b",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 20,
+  "stickyBottom": false
+ }
+}

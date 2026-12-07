@@ -1,0 +1,568 @@
+{
+ "url": "https://www.prodia.co.id",
+ "slug": "www-prodia-co-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Prodia - Laboratorium Klinik, Cek Darah & MCU Terpercaya",
+ "description": "Layanan laboratorium klinik terpercaya di Indonesia. Pesan cek darah, MCU, & tes genomik via aplikasi U by Prodia. Nikmati Prodia Home Service bebas antre!",
+ "lang": "id",
+ "docHeight": 7005,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "group/hdr fixed inset-x-0 top-0 z-50 data-[menu-open=true]:z",
+   "top": 0,
+   "height": 80,
+   "heading": "Cek Kesehatan",
+   "words": 26,
+   "images": 8,
+   "svgs": 14,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 5
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "relative isolate mx-auto flex min-h-[767px] h-[100vh] max-h-",
+   "top": 0,
+   "height": 800,
+   "heading": "Hasil Tes Akurat, Pelayanan Sepenuh Hati",
+   "words": 38,
+   "images": 2,
+   "svgs": 3,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "bleed-[#FFFFFF] isolate flex-none self-stretch shrink-0 flex",
+   "top": 800,
+   "height": 744,
+   "heading": "Jaringan Cabang Terluas, Layanan Pemeriksaan Terlengkap",
+   "words": 41,
+   "images": 37,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "bleed-[#FFFCE9] scroll-mt-[108px] flex flex-col items-center",
+   "top": 1544,
+   "height": 782,
+   "heading": "Perawatan Personal, untuk Setiap Tahap Kehidupan",
+   "words": 128,
+   "images": 24,
+   "svgs": 5,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 13
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "flex w-full max-w-[1440px] min-[1441px]:max-w-none mx-auto f",
+   "top": 2326,
+   "height": 672,
+   "heading": "Pilihan tes kesehatan Populer, untuk skrining dan pemantauan.",
+   "words": 278,
+   "images": 12,
+   "svgs": 17,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 15
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "bleed-[#F9F9F9] flex w-full max-w-[1440px] mx-auto flex-col ",
+   "top": 2998,
+   "height": 739,
+   "heading": "Penawaran Spesial, Manfaat yang Bisa Anda Nikmati",
+   "words": 179,
+   "images": 1,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 4
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "bleed-[#F9F9F9] flex w-full max-w-[1440px] min-[1441px]:max-",
+   "top": 3737,
+   "height": 590,
+   "heading": "Setiap Cek Kesehatan, Ada Keuntungannya",
+   "words": 56,
+   "images": 8,
+   "svgs": 12,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "bleed-[#F9F9F9] flex w-full max-w-[1440px] mx-auto flex-col ",
+   "top": 4327,
+   "height": 718,
+   "heading": "Kelola Kesehatan dalam Satu Aplikasi",
+   "words": 114,
+   "images": 7,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 8,
+   "tag": "section",
+   "cls": "bleed-[#FFFFFF] scroll-mt-[108px] flex w-full max-w-[1440px]",
+   "top": 5045,
+   "height": 616,
+   "heading": "Institusi dan Perusahaan, Kemitraan Layanan Kesehatan",
+   "words": 50,
+   "images": 3,
+   "svgs": 5,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 3
+  },
+  {
+   "i": 9,
+   "tag": "section",
+   "cls": "relative scroll-mt-[108px] flex w-full max-w-[1440px] min-[1",
+   "top": 5661,
+   "height": 930,
+   "heading": "Pertanyaan Anda, Terjawab Sebelum Ditanyakan",
+   "words": 101,
+   "images": 4,
+   "svgs": 9,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 6
+  },
+  {
+   "i": 10,
+   "tag": "footer",
+   "cls": "flex w-full flex-col items-center bg-[#F9F9F9] pt-[32px] pb-",
+   "top": 6591,
+   "height": 414,
+   "heading": "",
+   "words": 56,
+   "images": 0,
+   "svgs": 7,
+   "bgImage": false,
+   "cards": 13,
+   "buttons": 1
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Hasil Tes Akurat, Pelayanan Sepenuh Hati",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "Jaringan Cabang Terluas, Layanan Pemeriksaan Terlengkap",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Perawatan Personal, untuk Setiap Tahap Kehidupan",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "Prodia Health Care",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Prodia Women's Health Centre",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Prodia Children Health Centre",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Prodia Senior Health Centre",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Allergy & Autoimmune Clinics",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Stemcell Clinics",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Pilihan tes kesehatan Populer, untuk skrining dan pemantauan.",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Penawaran Spesial, Manfaat yang Bisa Anda Nikmati",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Setiap Cek Kesehatan, Ada Keuntungannya",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Kelola Kesehatan dalam Satu Aplikasi",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "Pantau Metabolik (Met-U)",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Pesan Tes Lab Lebih Praktis",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Konsultasi, Vaksin & Booster",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Program Diet & Olahraga",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Obat & Suplemen Ke Rumah",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Institusi dan Perusahaan, Kemitraan Layanan Kesehatan",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Pertanyaan Anda, Terjawab Sebelum Ditanyakan",
+   "px": 36
+  }
+ ],
+ "nav": [
+  "Bahasa Indonesia",
+  "Janji Temu",
+  "Cabang Terdekat"
+ ],
+ "ctas": [
+  {
+   "text": "Download U by Prodia",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "lab(2.75381 0 0)",
+   "radius": "0px",
+   "h": 18,
+   "above": true
+  },
+  {
+   "text": "Cari",
+   "bg": "rgb(255, 230, 0)",
+   "color": "rgb(32, 32, 32)",
+   "radius": "3.35544e+07px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "Daftar via Aplikasi",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(32, 32, 32)",
+   "radius": "3.35544e+07px",
+   "h": 32,
+   "above": false
+  },
+  {
+   "text": "Rujukan Laboratorium",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "lab(2.75381 0 0)",
+   "radius": "0px",
+   "h": 24,
+   "above": false
+  },
+  {
+   "text": "Asuransi & TPA",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "lab(2.75381 0 0)",
+   "radius": "0px",
+   "h": 24,
+   "above": false
+  },
+  {
+   "text": "Medical Check-Up Perusahaan",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "lab(2.75381 0 0)",
+   "radius": "0px",
+   "h": 24,
+   "above": false
+  },
+  {
+   "text": "Apakah perlu rujukan dokter untuk melakukan pemeriksaan di P",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "lab(2.75381 0 0)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Apakah harus booking terlebih dahulu atau bisa langsung data",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "lab(2.75381 0 0)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Berapa harga pemeriksaan di Prodia?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "lab(2.75381 0 0)",
+   "radius": "0px",
+   "h": 24,
+   "above": false
+  },
+  {
+   "text": "Apakah pemeriksaan di Prodia perlu puasa terlebih dahulu?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "lab(2.75381 0 0)",
+   "radius": "0px",
+   "h": 24,
+   "above": false
+  },
+  {
+   "text": "Apa saja metode pembayaran yang tersedia di Prodia?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "lab(2.75381 0 0)",
+   "radius": "0px",
+   "h": 24,
+   "above": false
+  },
+  {
+   "text": "Apakah Prodia menerima BPJS atau asuransi kesehatan?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "lab(2.75381 0 0)",
+   "radius": "0px",
+   "h": 24,
+   "above": false
+  },
+  {
+   "text": "Download U by Prodia",
+   "bg": "rgb(255, 230, 0)",
+   "color": "rgb(32, 32, 32)",
+   "radius": "3.35544e+07px",
+   "h": 32,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "text",
+     "name": "",
+     "ph": "Cari nama cabang, kota, atau daerah...",
+     "label": "Cari nama cabang, kota, atau daerah...",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": ""
+  }
+ ],
+ "images": {
+  "count": 75,
+  "withAlt": 32,
+  "lazy": 72,
+  "svgInline": 79,
+  "video": 3,
+  "sample": [
+   {
+    "src": "https://cdn-cookieyes.com/assets/images/revisit.svg",
+    "w": 30,
+    "h": 30,
+    "alt": "Revisit consent button"
+   },
+   {
+    "src": "https://www.prodia.co.id/images-revamp/common/flags/flag-en.svg",
+    "w": 20,
+    "h": 15,
+    "alt": ""
+   },
+   {
+    "src": "https://www.prodia.co.id/images-revamp/logos/u-by-prodia-logo.svg",
+    "w": 16,
+    "h": 18,
+    "alt": "U by Prodia"
+   },
+   {
+    "src": "https://www.prodia.co.id/images-revamp/common/flags/flag-id.svg",
+    "w": 20,
+    "h": 15,
+    "alt": "Indonesia"
+   },
+   {
+    "src": "https://d3ftma7dyyzt91.cloudfront.net/prodia-assets/header/prodia_putih-1793157566570-7sl3x.webp",
+    "w": 120,
+    "h": 43,
+    "alt": "Prodia"
+   },
+   {
+    "src": "https://d3ftma7dyyzt91.cloudfront.net/prodia-assets/banner/hero-bg-1793157844979-6t2aa.webp",
+    "w": 1434,
+    "h": 896,
+    "alt": ""
+   },
+   {
+    "src": "https://www.prodia.co.id/_next/image?url=%2Fimages-revamp%2Fhome%2Fquality-network%2Fquality-network-1.jpg&w=384&q=95",
+    "w": 296,
+    "h": 153,
+    "alt": ""
+   },
+   {
+    "src": "https://www.prodia.co.id/_next/image?url=%2Fimages-revamp%2Fhome%2Fquality-network%2Fquality-network-2.jpg&w=384&q=95",
+    "w": 296,
+    "h": 153,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Open Sans",
+  "headingPx": 48,
+  "headingWeight": "400",
+  "headingTransform": "none",
+  "body": "Open Sans",
+  "bodyPx": 18,
+  "mono": [],
+  "ratio": 2.7
+ },
+ "colors": {
+  "bodyBg": "lab(100 0 0)",
+  "bodyText": "lab(2.75381 0 0)",
+  "link": "rgb(41, 60, 91)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "3.35544e+07px x15",
+   "9999px x13",
+   "12px x7",
+   "8px x2"
+  ],
+  "shadows": [
+   "rgba(32, 32, 32, 0.1) 0px 4px 6px -1px, rgba(32, 32, 32, 0.0 x8",
+   "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0 x4"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 31,
+  "cssAnimationRules": 12,
+  "keyframes": 12,
+  "keyframeNames": [
+   "spin",
+   "ping",
+   "pulse",
+   "bounce",
+   "marquee",
+   "cky-classic-expand",
+   "cky-classic-top-expand",
+   "taplive-lds-ring",
+   "taplivePlaceholderShimmer",
+   "taplivePlaceholderShimmer",
+   "typing-dot",
+   "highlight"
+  ],
+  "transitionProps": [
+   "all x30",
+   "opacity x1"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 1,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 1,
+  "hoverProbe": [
+   {
+    "el": "BUTTON.cky-btn-revisit",
+    "changes": {
+     "backgroundColor": [
+      "rgba(255, 255, 255, 0)",
+      "rgba(0, 0, 0, 0)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "BUTTON.pointer-events-auto flex h-[40",
+    "changes": {},
+    "transition": "transform 0.15s cubic-bezier(0.4, 0, 0.2, 1), translate 0.15s cubic-bezier(0.4, "
+   },
+   {
+    "el": "BUTTON.isolate box-border flex h-[40p",
+    "changes": {},
+    "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0."
+   },
+   {
+    "el": "BUTTON.group flex size-[32px] cursor-",
+    "changes": {},
+    "transition": "color 0.3s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.3s cubic-bezier(0.4,"
+   },
+   {
+    "el": "BUTTON.group flex h-[32px] w-[32px] c",
+    "changes": {},
+    "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0."
+   },
+   {
+    "el": "Daftar via Aplikasi",
+    "changes": {
+     "opacity": [
+      "1",
+      "0.8"
+     ]
+    },
+    "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0."
+   },
+   {
+    "el": "BUTTON.absolute inset-0 cursor-pointe",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Rujukan Laboratorium",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 24,
+  "stickyBottom": false
+ }
+}

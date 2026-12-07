@@ -1,0 +1,512 @@
+{
+ "url": "https://www.better.org.uk",
+ "slug": "www-better-org-uk",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Better: A Charitable Social Enterprise. Join us now.",
+ "description": "Join Better, a charitable leisure organisation with gyms, pools, sports, libraries, community programmes and more for everyone to enjoy. Learn more today.",
+ "lang": "en",
+ "docHeight": 3314,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "section",
+   "cls": "panel",
+   "top": 56,
+   "height": 600,
+   "heading": "I'm looking for",
+   "words": 152,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 4
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "panel",
+   "top": 656,
+   "height": 416,
+   "heading": "You're part of something bigger",
+   "words": 38,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "panel",
+   "top": 1072,
+   "height": 746,
+   "heading": "Join today",
+   "words": 50,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 12,
+   "buttons": 4
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "panel",
+   "top": 1818,
+   "height": 628,
+   "heading": "Make the most of your Better membership",
+   "words": 94,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 12,
+   "buttons": 2
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "I'm looking for",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "You're part of something bigger",
+   "px": 40
+  },
+  {
+   "tag": "h3",
+   "text": "Join today",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Skills to last a lifetime",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Make the most of your Better membership",
+   "px": 40
+  },
+  {
+   "tag": "h3",
+   "text": "Leisure Memberships",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Library Memberships",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "What We Offer",
+   "px": 22
+  },
+  {
+   "tag": "h2",
+   "text": "Contact & Support",
+   "px": 22
+  },
+  {
+   "tag": "h2",
+   "text": "About Us",
+   "px": 22
+  }
+ ],
+ "nav": [
+  "Skip to main content",
+  " My Account"
+ ],
+ "ctas": [
+  {
+   "text": "Select a service ",
+   "bg": "rgb(110, 177, 92)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px 0px 4px 4px",
+   "h": 34,
+   "above": true
+  },
+  {
+   "text": "EN",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 56,
+   "above": true
+  },
+  {
+   "text": " My Account",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 56,
+   "above": true
+  },
+  {
+   "text": " Search",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 56,
+   "above": true
+  },
+  {
+   "text": "What we offer ",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 26,
+   "above": true
+  },
+  {
+   "text": "Locations ",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 26,
+   "above": true
+  },
+  {
+   "text": "Memberships ",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 26,
+   "above": true
+  },
+  {
+   "text": "About us ",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 26,
+   "above": true
+  },
+  {
+   "text": "Use my location ",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 24,
+   "above": true
+  },
+  {
+   "text": "Search",
+   "bg": "rgb(199, 199, 199)",
+   "color": "rgb(159, 159, 159)",
+   "radius": "0px 8px 8px 0px",
+   "h": 48,
+   "above": true
+  },
+  {
+   "text": "Join now",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(37, 89, 23)",
+   "radius": "8px",
+   "h": 60,
+   "above": true
+  },
+  {
+   "text": "Book an activity",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(37, 89, 23)",
+   "radius": "8px",
+   "h": 60,
+   "above": true
+  },
+  {
+   "text": "See the difference you make  (opens in a new tab)",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(37, 89, 23)",
+   "radius": "8px",
+   "h": 60,
+   "above": false
+  },
+  {
+   "text": "Join now — Join today ",
+   "bg": "rgb(85, 164, 64)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 60,
+   "above": false
+  },
+  {
+   "text": "Find out more — Skills to last a lifetime ",
+   "bg": "rgb(85, 164, 64)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 60,
+   "above": false
+  },
+  {
+   "text": "Join a leisure centre ",
+   "bg": "rgb(188, 68, 24)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 60,
+   "above": false
+  },
+  {
+   "text": "Join a library ",
+   "bg": "rgb(188, 68, 24)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 60,
+   "above": false
+  },
+  {
+   "text": "Cookies Settings",
+   "bg": "rgb(188, 68, 24)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 64,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "hidden",
+     "name": "latitude",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "longitude",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "select-one",
+     "name": "activity",
+     "ph": "",
+     "label": "Activity",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "",
+     "ph": "Choose an activity...",
+     "label": "Activity",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "search",
+     "ph": "Postcode",
+     "label": "Location",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "/activity-finder"
+  }
+ ],
+ "images": {
+  "count": 13,
+  "withAlt": 13,
+  "lazy": 12,
+  "svgInline": 11,
+  "video": 1,
+  "sample": [
+   {
+    "src": "https://web-assets.better.org.uk/image/047719655275/image_mf0gtimm9p7bb6dcanu62ojh12/-FWEBP,-B400",
+    "w": 65,
+    "h": 32,
+    "alt": "Better Logo"
+   },
+   {
+    "src": "https://web-assets.better.org.uk/image/047719655275/image_rnluv40f4108d5m16k029hdc14/-FWEBP,-S640x9999",
+    "w": 1128,
+    "h": 326,
+    "alt": "Family smiling in the pool."
+   },
+   {
+    "src": "https://web-assets.better.org.uk/image/047719655275/image_a1aimqlba11df5p0g7mjfq8255/-FWEBP,-S640x9999",
+    "w": 1128,
+    "h": 326,
+    "alt": "Kids in the pool"
+   },
+   {
+    "src": "https://web-assets.better.org.uk/image/047719655275/image_hnlc6oa4pt55p6b6828sdtm75k/-FWEBP",
+    "w": 238,
+    "h": 236,
+    "alt": "Woman standing in the pool."
+   },
+   {
+    "src": "https://web-assets.better.org.uk/image/047719655275/image_4pssij7tm175h4mjpqsqjuah66/-FWEBP",
+    "w": 238,
+    "h": 236,
+    "alt": "Mum at the library reading book to two kids."
+   },
+   {
+    "src": "https://web-assets.better.org.uk/image/047719655275/image_mf0gtimm9p7bb6dcanu62ojh12/-FWEBP,-B100",
+    "w": 100,
+    "h": 49,
+    "alt": "Better Logo"
+   },
+   {
+    "src": "https://web-assets.better.org.uk/image/047719655275/image_p0kped1n017vv2t899kq11if3u/-FWEBP,-B200",
+    "w": 115,
+    "h": 39,
+    "alt": "Download on the App Store"
+   },
+   {
+    "src": "https://web-assets.better.org.uk/image/047719655275/image_a1j75fdhah629br4g903g1il6j/-FWEBP,-B200",
+    "w": 115,
+    "h": 39,
+    "alt": "Get it on Google Play"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Lato",
+  "headingPx": 48,
+  "headingWeight": "700",
+  "headingTransform": "none",
+  "body": "Lato",
+  "bodyPx": 18,
+  "mono": [],
+  "ratio": 2.7
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(18, 18, 18)",
+  "link": "rgb(37, 89, 23)",
+  "primaryCta": "rgb(110, 177, 92)"
+ },
+ "surface": {
+  "radii": [
+   "8px x20",
+   "4px x1",
+   "0px 0px 4px 4px x1",
+   "0px 8px 8px 0px x1"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0.15) 0px 8px 9.6px 0px x2"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 14,
+  "cssAnimationRules": 6,
+  "keyframes": 7,
+  "keyframeNames": [
+   "onetrust-fade-in",
+   "ot-slide-in-left",
+   "ot-slide-in-right",
+   "ot-slide-out-left",
+   "ot-slide-out-right",
+   "slide-down-custom",
+   "slide-down-custom"
+  ],
+  "transitionProps": [
+   "all x12",
+   "width x1",
+   "opacity x1",
+   "none x1"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 2,
+  "libs": [],
+  "videoAutoplay": 1,
+  "stickyElements": 1,
+  "scrollRevealElements": 1,
+  "hoverProbe": [
+   {
+    "el": "Select a service\n",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "EN",
+    "changes": {
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(37, 89, 23)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(37, 89, 23)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "\n\nMy Account",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(214, 231, 208)"
+     ],
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(37, 89, 23)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(37, 89, 23)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "\n\nSearch",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(214, 231, 208)"
+     ],
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(37, 89, 23)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(37, 89, 23)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "What we offer\n",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Locations\n",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Memberships\n",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "About us\n",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 40,
+  "stickyBottom": false
+ }
+}

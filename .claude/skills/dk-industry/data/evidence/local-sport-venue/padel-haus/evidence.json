@@ -1,0 +1,742 @@
+{
+ "url": "https://www.padelhaus.com",
+ "slug": "www-padelhaus-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Padel | Padel Clube | Mundelein",
+ "description": "The Padel destination in Chicago, offering courts, lessons, padel gear, personal training and recovery. Come to see us in Padel Clube",
+ "lang": "en",
+ "docHeight": 2868,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "MLzr0a SITE_HEADER wixui-header",
+   "top": 0,
+   "height": 124,
+   "heading": "",
+   "words": 10,
+   "images": 1,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 5,
+   "buttons": 2
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "comp-ky61o427 CeUMmm wixui-column-strip",
+   "top": 30,
+   "height": 85,
+   "heading": "",
+   "words": 10,
+   "images": 1,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 5,
+   "buttons": 2
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "Le88gL comp-l939a9xw wixui-section",
+   "top": 124,
+   "height": 352,
+   "heading": "Padel in Chicago",
+   "words": 3,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "comp-kxmeuu64 CeUMmm wixui-column-strip",
+   "top": -16,
+   "height": 525,
+   "heading": "Padel in Chicago",
+   "words": 3,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "comp-kxmeuu67 CeUMmm wixui-column-strip",
+   "top": -2,
+   "height": 480,
+   "heading": "Padel in Chicago",
+   "words": 3,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "Le88gL comp-l939a9xw1 wixui-section",
+   "top": 476,
+   "height": 672,
+   "heading": "WHAT IS PADEL?",
+   "words": 32,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 3
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "comp-kxmeuu6c CeUMmm wixui-column-strip",
+   "top": 476,
+   "height": 672,
+   "heading": "WHAT IS PADEL?",
+   "words": 32,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 3
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "Le88gL comp-l939a9xx wixui-section",
+   "top": 1148,
+   "height": 517,
+   "heading": "Shop",
+   "words": 151,
+   "images": 15,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 32
+  },
+  {
+   "i": 8,
+   "tag": "section",
+   "cls": "comp-kxmeuu6y CeUMmm wixui-column-strip",
+   "top": 1148,
+   "height": 516,
+   "heading": "Shop",
+   "words": 151,
+   "images": 15,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 32
+  },
+  {
+   "i": 9,
+   "tag": "section",
+   "cls": "Le88gL comp-l939a9xx1 wixui-section",
+   "top": 1664,
+   "height": 624,
+   "heading": "Join the Community",
+   "words": 21,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 10,
+   "tag": "section",
+   "cls": "comp-kxmeuu7c CeUMmm wixui-column-strip",
+   "top": 1664,
+   "height": 625,
+   "heading": "Join the Community",
+   "words": 21,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 11,
+   "tag": "section",
+   "cls": "comp-kxmeuu7g CeUMmm wixui-column-strip",
+   "top": 1664,
+   "height": 625,
+   "heading": "Join the Community",
+   "words": 21,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 12,
+   "tag": "section",
+   "cls": "Le88gL comp-l939a9xx2 wixui-section",
+   "top": 2288,
+   "height": 540,
+   "heading": "Padel Clube story",
+   "words": 128,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 13,
+   "tag": "section",
+   "cls": "comp-kxmeuu74 CeUMmm wixui-column-strip",
+   "top": 2288,
+   "height": 540,
+   "heading": "Padel Clube story",
+   "words": 128,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 14,
+   "tag": "footer",
+   "cls": "CDNoF4 SITE_FOOTER wixui-footer",
+   "top": 2828,
+   "height": 40,
+   "heading": "",
+   "words": 9,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 1,
+   "buttons": 0
+  },
+  {
+   "i": 15,
+   "tag": "section",
+   "cls": "comp-ksyylkru1 CeUMmm wixui-column-strip",
+   "top": 2828,
+   "height": 36,
+   "heading": "",
+   "words": 1,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 1,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Padel in Chicago",
+   "px": 70
+  },
+  {
+   "tag": "h2",
+   "text": "WHAT IS PADEL?",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "COURT RESERVATIONS",
+   "px": 28
+  },
+  {
+   "tag": "h2",
+   "text": "PADEL LESSONS",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "Shop",
+   "px": 60
+  },
+  {
+   "tag": "h2",
+   "text": "Join the Community",
+   "px": 50
+  },
+  {
+   "tag": "h2",
+   "text": "Padel Clube story",
+   "px": 60
+  }
+ ],
+ "nav": [
+  "Home",
+  "Bookings",
+  "What is Padel?",
+  "Blog",
+  "0"
+ ],
+ "ctas": [
+  {
+   "text": "Log In",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 37,
+   "above": true
+  },
+  {
+   "text": "0",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 238)",
+   "radius": "0px",
+   "h": 25,
+   "above": true
+  },
+  {
+   "text": "Learn more",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 238)",
+   "radius": "0px",
+   "h": 46,
+   "above": false
+  },
+  {
+   "text": "Book Now",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 238)",
+   "radius": "0px",
+   "h": 46,
+   "above": false
+  },
+  {
+   "text": "Book Now",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 238)",
+   "radius": "0px",
+   "h": 46,
+   "above": false
+  },
+  {
+   "text": "Free shipping",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(71, 71, 71)",
+   "radius": "0px",
+   "h": 17,
+   "above": false
+  },
+  {
+   "text": "Add to Cart",
+   "bg": "rgb(120, 120, 120)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Free shipping",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(71, 71, 71)",
+   "radius": "0px",
+   "h": 17,
+   "above": false
+  },
+  {
+   "text": "Add to Cart",
+   "bg": "rgb(120, 120, 120)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Free shipping",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(71, 71, 71)",
+   "radius": "0px",
+   "h": 17,
+   "above": false
+  },
+  {
+   "text": "Add to Cart",
+   "bg": "rgb(120, 120, 120)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Free shipping",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(71, 71, 71)",
+   "radius": "0px",
+   "h": 17,
+   "above": false
+  },
+  {
+   "text": "Add to Cart",
+   "bg": "rgb(120, 120, 120)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Free shipping",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(71, 71, 71)",
+   "radius": "0px",
+   "h": 17,
+   "above": false
+  },
+  {
+   "text": "Add to Cart",
+   "bg": "rgb(120, 120, 120)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Free shipping",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(71, 71, 71)",
+   "radius": "0px",
+   "h": 17,
+   "above": false
+  },
+  {
+   "text": "Add to Cart",
+   "bg": "rgb(120, 120, 120)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Free shipping",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(71, 71, 71)",
+   "radius": "0px",
+   "h": 17,
+   "above": false
+  },
+  {
+   "text": "Add to Cart",
+   "bg": "rgb(120, 120, 120)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Free shipping",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(71, 71, 71)",
+   "radius": "0px",
+   "h": 17,
+   "above": false
+  },
+  {
+   "text": "Add to Cart",
+   "bg": "rgb(120, 120, 120)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Free shipping",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(71, 71, 71)",
+   "radius": "0px",
+   "h": 17,
+   "above": false
+  },
+  {
+   "text": "Add to Cart",
+   "bg": "rgb(120, 120, 120)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Free shipping",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(71, 71, 71)",
+   "radius": "0px",
+   "h": 17,
+   "above": false
+  },
+  {
+   "text": "Add to Cart",
+   "bg": "rgb(120, 120, 120)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Free shipping",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(71, 71, 71)",
+   "radius": "0px",
+   "h": 17,
+   "above": false
+  },
+  {
+   "text": "Add to Cart",
+   "bg": "rgb(120, 120, 120)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Free shipping",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(71, 71, 71)",
+   "radius": "0px",
+   "h": 17,
+   "above": false
+  },
+  {
+   "text": "Add to Cart",
+   "bg": "rgb(120, 120, 120)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  }
+ ],
+ "prices": [
+  "$59.00",
+  "$49.00",
+  "$170.00",
+  "$399.00",
+  "$99.00",
+  "$319.00",
+  "$500.00",
+  "$150.00",
+  "$350.00",
+  "$250.00",
+  "$75",
+  "$37.50",
+  "$60.00"
+ ],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "text",
+     "name": "enter-your name",
+     "ph": "Enter your name",
+     "label": "",
+     "inputmode": "",
+     "required": true
+    },
+    {
+     "type": "email",
+     "name": "email",
+     "ph": "Enter your email",
+     "label": "",
+     "inputmode": "",
+     "required": true
+    },
+    {
+     "type": "textarea",
+     "name": "textarea_comp-kxmeuvna",
+     "ph": "Type your message here...",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": ""
+  }
+ ],
+ "images": {
+  "count": 22,
+  "withAlt": 7,
+  "lazy": 1,
+  "svgInline": 5,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://static.wixstatic.com/media/a6ec20_334395dfdf2c47de9d8d68196ae9fcc5~mv2.png/v1/crop/x_2,y_1,w_895,h_333/fill/w_199,h_74,al_c,q_85,usm",
+    "w": 199,
+    "h": 74,
+    "alt": "padel clube logo chicago"
+   },
+   {
+    "src": "https://static.wixstatic.com/media/a6ec20_189bf134d42a4b008ac9603b86dc65db~mv2.jpg/v1/fill/w_1280,h_525,fp_0.50_0.50,q_85,usm_0.66_1.00_0.01",
+    "w": 1280,
+    "h": 525,
+    "alt": "IMG_20210211_173821097_HDR~2_edited_edited_edited.jpg"
+   },
+   {
+    "src": "https://static.wixstatic.com/media/a6ec20_fac9dbf8981e4437acd678517f4d8365~mv2.jpg/v1/fill/w_327,h_312,al_c,q_80,usm_0.66_1.00_0.01,enc_avif",
+    "w": 327,
+    "h": 312,
+    "alt": "WPT padel court"
+   },
+   {
+    "src": "https://static.wixstatic.com/media/a6ec20_51454e2922e641e292813d0e1d76c975~mv2.jpg/v1/fill/w_328,h_312,al_c,q_80,usm_0.66_1.00_0.01,enc_avif",
+    "w": 328,
+    "h": 312,
+    "alt": "Padel clube court Chicago"
+   },
+   {
+    "src": "https://static.wixstatic.com/media/a6ec20_cc844c6454ca436b92824075f203c4f6~mv2.jpg/v1/crop/x_0,y_0,w_4512,h_4315/fill/w_328,h_312,al_c,q_80,",
+    "w": 328,
+    "h": 312,
+    "alt": "Private lesson padel chicago"
+   },
+   {
+    "src": "https://static.wixstatic.com/media/0cdf83_b5ac372eb9d443f7b0a15b9481af018b~mv2.jpg/v1/fill/w_133,h_133,al_c,q_80,usm_0.66_1.00_0.01,enc_avif",
+    "w": 133,
+    "h": 133,
+    "alt": ""
+   },
+   {
+    "src": "https://static.wixstatic.com/media/0cdf83_ee3d79b335284d88a97da4702028ba1a~mv2.webp/v1/fill/w_119,h_133,al_c,q_80,usm_0.66_1.00_0.01,enc_avi",
+    "w": 133,
+    "h": 133,
+    "alt": ""
+   },
+   {
+    "src": "https://static.wixstatic.com/media/0cdf83_81da35acea774fb29a89bbde36ccf4fa~mv2.webp/v1/fill/w_109,h_133,al_c,q_80,usm_0.66_1.00_0.01,enc_avi",
+    "w": 133,
+    "h": 133,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "helvetica-w01-bold",
+  "headingPx": 70,
+  "headingWeight": "400",
+  "headingTransform": "none",
+  "body": "heebo-light",
+  "bodyPx": 25,
+  "mono": [],
+  "ratio": 2.8
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(0, 0, 238)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [],
+  "shadows": [
+   "rgb(255, 255, 255) 0px 0px 0px 0px x15"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 88,
+  "cssAnimationRules": 36,
+  "keyframes": 25,
+  "keyframeNames": [
+   "slide-horizontal-new",
+   "slide-horizontal-old",
+   "slide-vertical-new",
+   "slide-vertical-old",
+   "out-in-new",
+   "out-in-old",
+   "kzm0O3",
+   "C9yUwq",
+   "irnogM",
+   "x9GeVl",
+   "DjtvJd",
+   "U4gKpz"
+  ],
+  "transitionProps": [
+   "all x23",
+   "opacity x9",
+   "transform x9",
+   "filter x7"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 1,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "Home",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Bookings",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "What is Padel?",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Blog",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Log In",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Learn more",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgba(255, 255, 255, 1)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgba(255, 255, 255, 0)"
+     ]
+    },
+    "transition": "border-color 0.4s, background-color 0.4s"
+   },
+   {
+    "el": "Book Now",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgba(255, 255, 255, 1)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgba(255, 255, 255, 0)"
+     ]
+    },
+    "transition": "border-color 0.4s, background-color 0.4s"
+   },
+   {
+    "el": "Add to Cart",
+    "changes": {
+     "textDecorationLine": [
+      "none",
+      "underline"
+     ]
+    },
+    "transition": "background-color 0.2s ease-in-out, border-color 0.2s ease-in-out, color 0.2s eas"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 70,
+  "stickyBottom": false
+ }
+}
