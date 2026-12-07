@@ -1,0 +1,653 @@
+{
+ "url": "https://satupersen.net",
+ "slug": "satupersen-net",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Satu Persen | Seputar Kesehatan Mental dan Pengembangan Diri",
+ "description": "Solusi atasi kecemasan, overthinking, insecure, dan masalah kesehatan mental lainnya. Gabung bersama 20.000+ lainnya bantu dirimu lebih baik setiap harinya.",
+ "lang": "id",
+ "docHeight": 13202,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "",
+   "top": 4542,
+   "height": 109,
+   "heading": "",
+   "words": 29,
+   "images": 2,
+   "svgs": 6,
+   "bgImage": false,
+   "cards": 9,
+   "buttons": 7
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "psychotest-prem",
+   "top": 109,
+   "height": 726,
+   "heading": "Kenali Dirimu, Temukan Potensi Terbaikmu!",
+   "words": 43,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 2,
+   "tag": "p",
+   "cls": "section-desc",
+   "top": 353,
+   "height": 63,
+   "heading": "",
+   "words": 20,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "event-content",
+   "top": 3311,
+   "height": 2455,
+   "heading": "Webinar yang akan datang",
+   "words": 173,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 20,
+   "buttons": 4
+  },
+  {
+   "i": 4,
+   "tag": "div",
+   "cls": "event-section",
+   "top": 3409,
+   "height": 732,
+   "heading": "Webinar yang akan datang",
+   "words": 45,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 5,
+   "buttons": 1
+  },
+  {
+   "i": 5,
+   "tag": "div",
+   "cls": "countdown-section",
+   "top": 3883,
+   "height": 62,
+   "heading": "",
+   "words": 11,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "div",
+   "cls": "view-more-section",
+   "top": 4081,
+   "height": 60,
+   "heading": "",
+   "words": 4,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 7,
+   "tag": "div",
+   "cls": "event-section",
+   "top": 4181,
+   "height": 722,
+   "heading": "Workshop yang akan datang",
+   "words": 43,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 5,
+   "buttons": 1
+  },
+  {
+   "i": 8,
+   "tag": "div",
+   "cls": "countdown-section",
+   "top": 4646,
+   "height": 62,
+   "heading": "",
+   "words": 11,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 9,
+   "tag": "div",
+   "cls": "view-more-section",
+   "top": 4843,
+   "height": 60,
+   "heading": "",
+   "words": 4,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 10,
+   "tag": "div",
+   "cls": "event-section",
+   "top": 4943,
+   "height": 723,
+   "heading": "Kuliah Weekend yang akan datang",
+   "words": 85,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 9,
+   "buttons": 2
+  },
+  {
+   "i": 11,
+   "tag": "div",
+   "cls": "countdown-section",
+   "top": 5408,
+   "height": 62,
+   "heading": "",
+   "words": 11,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 12,
+   "tag": "div",
+   "cls": "countdown-section",
+   "top": 5408,
+   "height": 62,
+   "heading": "",
+   "words": 11,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 13,
+   "tag": "div",
+   "cls": "view-more-section",
+   "top": 5606,
+   "height": 60,
+   "heading": "",
+   "words": 4,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 14,
+   "tag": "section",
+   "cls": "container life-consultation",
+   "top": 5766,
+   "height": 610,
+   "heading": "Setelah Curhat ke Life Coach, Jadi Lebih Lega",
+   "words": 53,
+   "images": 5,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 15,
+   "tag": "footer",
+   "cls": "footer",
+   "top": 12211,
+   "height": 991,
+   "heading": "",
+   "words": 158,
+   "images": 23,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 45,
+   "buttons": 0
+  },
+  {
+   "i": 16,
+   "tag": "div",
+   "cls": "footer-top-wrapper top-section",
+   "top": 12368,
+   "height": 580,
+   "heading": "",
+   "words": 146,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 45,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "Kenali Dirimu, Temukan Potensi Terbaikmu!",
+   "px": 56
+  },
+  {
+   "tag": "h1",
+   "text": "Achieving and Maintaining The Good Life",
+   "px": 70
+  },
+  {
+   "tag": "h2",
+   "text": "Webinar yang akan datang",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Webinar Kerja di Australia: Belajar Syarat, Visa, dan Strategi Sampai Lolos",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Workshop yang akan datang",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Workshop Marriage Preparation: Panduan Lengkap Sebelum dan Setelah Menikah",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Kuliah Weekend yang akan datang",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "#KuliahWeekend Belajar Life Planning lewat Human Design dan Psikologi",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "#KuliahWeekend AI for Job Hunting: Cara Optimalkan CV, Cover Letter, dan Prep Interview Pakai AI",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Setelah Curhat ke Life Coach, Jadi Lebih Lega",
+   "px": 40
+  }
+ ],
+ "nav": [
+  "Join Member",
+  "Layanan",
+  "Psikotes",
+  "Membership",
+  "Komunitas",
+  "Blog",
+  "Kerja Sama",
+  "Tentang Kami",
+  "Masuk",
+  "Spesial Hari ini DISKON s/d 50% Psikotes"
+ ],
+ "ctas": [
+  {
+   "text": "Layanan",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(31, 31, 31)",
+   "radius": "0px",
+   "h": 64,
+   "above": true
+  },
+  {
+   "text": "Psikotes",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(31, 31, 31)",
+   "radius": "0px",
+   "h": 64,
+   "above": true
+  },
+  {
+   "text": "Membership",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(31, 31, 31)",
+   "radius": "0px",
+   "h": 64,
+   "above": true
+  },
+  {
+   "text": "Komunitas",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(31, 31, 31)",
+   "radius": "0px",
+   "h": 64,
+   "above": true
+  },
+  {
+   "text": "Kerja Sama",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(31, 31, 31)",
+   "radius": "0px",
+   "h": 64,
+   "above": true
+  },
+  {
+   "text": "Tentang Kami",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(31, 31, 31)",
+   "radius": "0px",
+   "h": 64,
+   "above": true
+  },
+  {
+   "text": "Lihat Psikotes Premium",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(29, 37, 44)",
+   "radius": "60px",
+   "h": 78,
+   "above": true
+  },
+  {
+   "text": "Join Membership",
+   "bg": "rgb(29, 37, 44)",
+   "color": "rgb(250, 227, 69)",
+   "radius": "64px",
+   "h": 62,
+   "above": true
+  },
+  {
+   "text": "Join Membership (Start from Rp19.000/bulan)",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 68,
+   "above": true
+  },
+  {
+   "text": "Daftar Sekarang",
+   "bg": "rgb(250, 227, 69)",
+   "color": "rgb(15, 23, 42)",
+   "radius": "8px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "Daftar Sekarang",
+   "bg": "rgb(250, 227, 69)",
+   "color": "rgb(15, 23, 42)",
+   "radius": "8px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "Daftar Sekarang",
+   "bg": "rgb(250, 227, 69)",
+   "color": "rgb(15, 23, 42)",
+   "radius": "8px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Daftar Sekarang",
+   "bg": "rgb(250, 227, 69)",
+   "color": "rgb(15, 23, 42)",
+   "radius": "8px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Mulai Konsultasi",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(29, 37, 44)",
+   "radius": "9999px",
+   "h": 70,
+   "above": false
+  },
+  {
+   "text": "Info Lebih Lanjut",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(28, 27, 27)",
+   "radius": "9999px",
+   "h": 72,
+   "above": false
+  },
+  {
+   "text": "Join Member Sekarang!",
+   "bg": "rgb(28, 37, 44)",
+   "color": "rgb(252, 252, 252)",
+   "radius": "64px",
+   "h": 49,
+   "above": false
+  }
+ ],
+ "prices": [
+  "Rp79.000",
+  "Rp19.000/bulan",
+  "Rp 250.000",
+  "Rp 79.000",
+  "Rp 145.000",
+  "Rp 350.000",
+  "Rp 125.000"
+ ],
+ "forms": [],
+ "images": {
+  "count": 79,
+  "withAlt": 71,
+  "lazy": 37,
+  "svgInline": 7,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://satupersen.net/_nuxt/img/logo.c8e13a4.svg",
+    "w": 140,
+    "h": 37,
+    "alt": "Logo Satu Persen"
+   },
+   {
+    "src": "https://satupersen.net/_nuxt/img/psikotesp.a16264a.webp",
+    "w": 538,
+    "h": 637,
+    "alt": "Illustration of person taking a test"
+   },
+   {
+    "src": "https://satupersen.net/_nuxt/img/banner-04.6203990.svg",
+    "w": 423,
+    "h": 590,
+    "alt": "Banner Image 4"
+   },
+   {
+    "src": "https://satupersen.net/_nuxt/img/illustration-01.fb44c5e.svg",
+    "w": 1280,
+    "h": 422,
+    "alt": "Phylosophy Image desktop"
+   },
+   {
+    "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABUAAAAUCAYAAABiS3YzAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAADySU",
+    "w": 21,
+    "h": 20,
+    "alt": "Award Star"
+   },
+   {
+    "src": "https://satupersen.net/_nuxt/img/curriculum.c4aac8a.svg",
+    "w": 538,
+    "h": 524,
+    "alt": "Kurikulum Hidup Seutuhnya Satu Persen"
+   },
+   {
+    "src": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjUiIGhlaWdodD0iMjUiIHZpZXdCb3g9IjAgMCAyNSAyNSIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLz",
+    "w": 26,
+    "h": 26,
+    "alt": ""
+   },
+   {
+    "src": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjUiIGhlaWdodD0iMjUiIHZpZXdCb3g9IjAgMCAyNSAyNSIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLz",
+    "w": 26,
+    "h": 26,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Plus Jakarta Sans",
+  "headingPx": 70,
+  "headingWeight": "800",
+  "headingTransform": "none",
+  "body": "Manrope",
+  "bodyPx": 14,
+  "mono": [
+   "Plus Jakarta Sans"
+  ],
+  "ratio": 5
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(26, 26, 26)",
+  "link": "rgb(3, 155, 229)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "16px x27",
+   "16px 16px 0px 0px x23",
+   "8px x8",
+   "64px x4"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0.16) 0px 0px 10px 2px x23",
+   "rgba(0, 0, 0, 0.05) 0px 4px 20px -2px x4",
+   "rgba(250, 227, 69, 0.15) 0px 0px 15px 0px x4",
+   "rgba(0, 0, 0, 0.1) 0px 4px 6px 0px x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 157,
+  "cssAnimationRules": 64,
+  "keyframes": 91,
+  "keyframeNames": [
+   "indeterminate",
+   "indeterminate",
+   "indeterminate-short",
+   "indeterminate-short",
+   "container-rotate",
+   "container-rotate",
+   "fill-unfill-rotate",
+   "fill-unfill-rotate",
+   "blue-fade-in-out",
+   "blue-fade-in-out",
+   "red-fade-in-out",
+   "red-fade-in-out"
+  ],
+  "transitionProps": [
+   "all x61",
+   "transform x29",
+   "background-color x22",
+   "opacity x20"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 2,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 1,
+  "scrollRevealElements": 1,
+  "hoverProbe": [
+   {
+    "el": "A.brand-logo-large logo-satupers",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Join Member",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Layanan",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgba(0, 0, 0, 0.1)"
+     ]
+    },
+    "transition": "background-color 0.3s"
+   },
+   {
+    "el": "Psikotes",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgba(0, 0, 0, 0.1)"
+     ]
+    },
+    "transition": "background-color 0.3s"
+   },
+   {
+    "el": "Membership",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgba(0, 0, 0, 0.1)"
+     ]
+    },
+    "transition": "background-color 0.3s"
+   },
+   {
+    "el": "Komunitas",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgba(0, 0, 0, 0.1)"
+     ]
+    },
+    "transition": "background-color 0.3s"
+   },
+   {
+    "el": "Blog",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgba(0, 0, 0, 0.1)"
+     ]
+    },
+    "transition": "background-color 0.3s"
+   },
+   {
+    "el": "Kerja Sama",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgba(0, 0, 0, 0.1)"
+     ]
+    },
+    "transition": "background-color 0.3s"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 40,
+  "stickyBottom": false
+ }
+}

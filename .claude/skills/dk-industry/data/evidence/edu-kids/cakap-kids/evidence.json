@@ -1,0 +1,412 @@
+{
+ "url": "https://cakap.com/kids",
+ "slug": "cakap-com-kids",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Cakap Kids Academy - Les Bahasa Online & Offline untuk Anak",
+ "description": "Cakap Kids Academy adalah program belajar bahasa Inggris dan Mandarin di Cakap untuk anak-anak. Tersedia les online dan offline dengan mentor berpengalaman.",
+ "lang": "id-ID",
+ "docHeight": 5119,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "section",
+   "cls": "hero-banner",
+   "top": 113,
+   "height": 790,
+   "heading": "Kuasai Bahasa Asing Sejak Dini, Anak Makin Siap Berprestasi",
+   "words": 55,
+   "images": 7,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 2,
+   "buttons": 2
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "programs",
+   "top": 853,
+   "height": 585,
+   "heading": "",
+   "words": 24,
+   "images": 5,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "banner-price mt-60",
+   "top": 1498,
+   "height": 425,
+   "heading": "",
+   "words": 20,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "story mt-60 pb-170",
+   "top": 1983,
+   "height": 555,
+   "heading": "",
+   "words": 24,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "method",
+   "top": 2538,
+   "height": 628,
+   "heading": "",
+   "words": 38,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "join-cka",
+   "top": 3167,
+   "height": 622,
+   "heading": "",
+   "words": 61,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "free-class",
+   "top": 3788,
+   "height": 494,
+   "heading": "",
+   "words": 15,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 2
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Kuasai Bahasa Asing Sejak Dini, Anak Makin Siap Berprestasi",
+   "px": 40
+  }
+ ],
+ "nav": [
+  "Download Cakap",
+  "Pusat Bantuan",
+  "<img width=\"390\" height=\"97\" src=\"https:",
+  "Language",
+  "Academy",
+  "Korporasi",
+  "Teens & Kids",
+  "Promo",
+  "Lainnya",
+  "Placement Test",
+  "Masuk"
+ ],
+ "ctas": [
+  {
+   "text": "Placement Test",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 114, 127)",
+   "radius": "30px",
+   "h": 49,
+   "above": true
+  },
+  {
+   "text": "Masuk",
+   "bg": "rgb(0, 114, 127)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "30px",
+   "h": 49,
+   "above": true
+  },
+  {
+   "text": "Detail Cakap Next",
+   "bg": "rgb(0, 105, 177)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "100px",
+   "h": 50,
+   "above": false
+  },
+  {
+   "text": "Detail Cakap Kids Academy",
+   "bg": "rgb(236, 127, 1)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "100px",
+   "h": 50,
+   "above": false
+  },
+  {
+   "text": "Coba kelas Online",
+   "bg": "rgb(38, 106, 173)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "100px",
+   "h": 43,
+   "above": false
+  },
+  {
+   "text": "Coba kelas Offline",
+   "bg": "rgb(255, 206, 0)",
+   "color": "rgb(1, 52, 81)",
+   "radius": "100px",
+   "h": 43,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 48,
+  "withAlt": 8,
+  "lazy": 0,
+  "svgInline": 9,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://cakap.com/wp-content/uploads/2019/07/cakap-logo.svg",
+    "w": 135,
+    "h": 34,
+    "alt": "Cakap Logo"
+   },
+   {
+    "src": "https://cakap.com/wp-content/uploads/2024/07/Group-1306.png",
+    "w": 98,
+    "h": 138,
+    "alt": ""
+   },
+   {
+    "src": "https://cakap.com/wp-content/uploads/2024/07/cka-logo.png.webp",
+    "w": 135,
+    "h": 61,
+    "alt": ""
+   },
+   {
+    "src": "https://cakap.com/wp-content/uploads/2024/07/English.png.webp",
+    "w": 42,
+    "h": 43,
+    "alt": ""
+   },
+   {
+    "src": "https://cakap.com/wp-content/uploads/2024/07/China.png",
+    "w": 42,
+    "h": 43,
+    "alt": ""
+   },
+   {
+    "src": "https://cakap.com/wp-content/uploads/2024/07/people-cka-desktop.webp",
+    "w": 540,
+    "h": 524,
+    "alt": ""
+   },
+   {
+    "src": "https://cakap.com/wp-content/uploads/2024/08/icon-kelas-online.png.webp",
+    "w": 70,
+    "h": 70,
+    "alt": ""
+   },
+   {
+    "src": "https://cakap.com/wp-content/uploads/2024/08/icon-kelas-offline.png.webp",
+    "w": 70,
+    "h": 80,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Lilita One",
+  "headingPx": 40,
+  "headingWeight": "400",
+  "headingTransform": "none",
+  "body": "Nunito Sans",
+  "bodyPx": 14,
+  "mono": [
+   "-apple-system"
+  ],
+  "ratio": 2.9
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(33, 37, 41)",
+  "link": "rgb(33, 117, 155)",
+  "primaryCta": "rgb(255, 255, 255)"
+ },
+ "surface": {
+  "radii": [
+   "50% x9",
+   "100px x4",
+   "30px x2",
+   "50px x1"
+  ],
+  "shadows": [
+   "rgba(243, 172, 73, 0.15) 0px 10px 10px 0px x2",
+   "rgba(0, 0, 0, 0.2) 0px 0px 1px 1px x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 109,
+  "cssAnimationRules": 1,
+  "keyframes": 1,
+  "keyframeNames": [
+   "swiper-preloader-spin"
+  ],
+  "transitionProps": [
+   "background x34",
+   "border-radius x34",
+   "color x32",
+   "opacity x21"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 0,
+  "libs": [
+   "Swiper"
+  ],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "A.custom-logo-link",
+    "changes": {
+     "color": [
+      "rgb(0, 123, 255)",
+      "rgb(0, 86, 179)"
+     ],
+     "borderColor": [
+      "rgb(0, 123, 255)",
+      "rgb(0, 86, 179)"
+     ]
+    },
+    "transition": "0.2s linear"
+   },
+   {
+    "el": "Language",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(0, 151, 173)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(0, 151, 173)"
+     ]
+    },
+    "transition": "0.2s linear"
+   },
+   {
+    "el": "Academy",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(0, 151, 173)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(0, 151, 173)"
+     ]
+    },
+    "transition": "0.2s linear"
+   },
+   {
+    "el": "Korporasi",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(0, 151, 173)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(0, 151, 173)"
+     ]
+    },
+    "transition": "0.2s linear"
+   },
+   {
+    "el": "Teens & Kids",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(0, 151, 173)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(0, 151, 173)"
+     ]
+    },
+    "transition": "0.2s linear"
+   },
+   {
+    "el": "Promo",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(0, 151, 173)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(0, 151, 173)"
+     ]
+    },
+    "transition": "0.2s linear"
+   },
+   {
+    "el": "Lainnya",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(0, 151, 173)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(0, 151, 173)"
+     ]
+    },
+    "transition": "0.2s linear"
+   },
+   {
+    "el": "Placement Test",
+    "changes": {
+     "backgroundColor": [
+      "rgb(255, 255, 255)",
+      "rgb(0, 114, 127)"
+     ],
+     "color": [
+      "rgb(0, 114, 127)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s "
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 24,
+  "stickyBottom": false
+ }
+}

@@ -1,0 +1,631 @@
+{
+ "url": "https://kasirpintar.co.id",
+ "slug": "kasirpintar-co-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Kasir Pintar® : Aplikasi Kasir Digital untuk UMKM Indonesia",
+ "description": "aplikasi kasir terbaik yang cocok untuk semua jenis usaha, dengan fitur lengkap untuk memenuhi\n  kebutuhan bisnis Anda, termasuk kasir digital, manajemen inventori, dan laporan lengkap",
+ "lang": "id",
+ "docHeight": 6577,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "",
+   "top": 64,
+   "height": 6513,
+   "heading": "Perangkat terbaik untuk usaha Anda",
+   "words": 903,
+   "images": 118,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 129,
+   "buttons": 51
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "btn btn-raised animate__animated animate__fadeInUp animate__",
+   "top": 2409,
+   "height": 122,
+   "heading": "",
+   "words": 9,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "a",
+   "cls": "gemini-floating-cta",
+   "top": 2473,
+   "height": 48,
+   "heading": "",
+   "words": 5,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "button",
+   "cls": "qontak-webchat-close",
+   "top": 2451,
+   "height": 18,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "iframe",
+   "cls": "",
+   "top": 2457,
+   "height": 94,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Perangkat terbaik untuk usaha Anda",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "Pilih perangkat hardware sebagai media pendukung aplikasi Kasir Pintar",
+   "px": 16
+  },
+  {
+   "tag": "h1",
+   "text": "Kondisi Tak Menentu, Usaha Tetap Maju",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "Dipercaya oleh 2 juta ++ pengguna, Kasir Pintar hadir untuk membantu bisnismu tumbuh lebih besar.",
+   "px": 16
+  },
+  {
+   "tag": "h1",
+   "text": "Aplikasi Kasir Terbaik Dan Terlengkap",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "Gabung bersama kami untuk meningkatkan kinerja dari usaha Anda melalui fitur lengkap dari Kasir Pintar",
+   "px": 16
+  },
+  {
+   "tag": "h1",
+   "text": "Dukung Usaha Anda Dengan Kasir Pintar",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "1,5 juta UMKM telah mempercayakan Kasir Pintar untuk Mengembangkan usaha mereka",
+   "px": 16
+  },
+  {
+   "tag": "h1",
+   "text": "Perangkat terbaik untuk usaha Anda",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "Pilih perangkat hardware sebagai media pendukung aplikasi Kasir Pintar",
+   "px": 16
+  },
+  {
+   "tag": "h1",
+   "text": "Kondisi Tak Menentu, Usaha Tetap Maju",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "Dipercaya oleh 2 juta ++ pengguna, Kasir Pintar hadir untuk membantu bisnismu tumbuh lebih besar.",
+   "px": 16
+  },
+  {
+   "tag": "h1",
+   "text": "Aplikasi Kasir Terbaik Dan Terlengkap",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "Gabung bersama kami untuk meningkatkan kinerja dari usaha Anda melalui fitur lengkap dari Kasir Pintar",
+   "px": 16
+  },
+  {
+   "tag": "h1",
+   "text": "Dukung Usaha Anda Dengan Kasir Pintar",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "1,5 juta UMKM telah mempercayakan Kasir Pintar untuk Mengembangkan usaha mereka",
+   "px": 16
+  },
+  {
+   "tag": "h1",
+   "text": "Perangkat terbaik untuk usaha Anda",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "Pilih perangkat hardware sebagai media pendukung aplikasi Kasir Pintar",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Fitur Yang Mengintegrasikan Seluruh Aspek Bisnis Anda",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Berkembang Bersama Kami",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Aplikasi Kasir Yang Didesain Untuk Setiap Aspek Usaha",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Solusi Terbaik untuk Pertumbuhan Bisnis Anda",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Gabung dengan UMKM Indonesia Lainnya",
+   "px": 32
+  }
+ ],
+ "nav": [
+  "Fitur Lengkap",
+  "Solusi Bisnis",
+  "Produk",
+  "Resource",
+  "Harga",
+  "Inspirasi",
+  "DAFTAR",
+  "MASUK"
+ ],
+ "ctas": [
+  {
+   "text": "Fitur Lengkap",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(96, 96, 96)",
+   "radius": "0px",
+   "h": 63,
+   "above": true
+  },
+  {
+   "text": "Solusi Bisnis",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(96, 96, 96)",
+   "radius": "0px",
+   "h": 63,
+   "above": true
+  },
+  {
+   "text": "Produk",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(96, 96, 96)",
+   "radius": "0px",
+   "h": 63,
+   "above": true
+  },
+  {
+   "text": "Resource",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(96, 96, 96)",
+   "radius": "0px",
+   "h": 63,
+   "above": true
+  },
+  {
+   "text": "Inspirasi",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(96, 96, 96)",
+   "radius": "0px",
+   "h": 63,
+   "above": true
+  },
+  {
+   "text": "DAFTAR",
+   "bg": "rgb(0, 175, 129)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "32px",
+   "h": 35,
+   "above": true
+  },
+  {
+   "text": "MASUK",
+   "bg": "rgb(251, 174, 23)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "32px",
+   "h": 35,
+   "above": true
+  },
+  {
+   "text": "Previous",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 60,
+   "above": true
+  },
+  {
+   "text": "Beli Sekarang",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 135, 99)",
+   "radius": "800px",
+   "h": 48,
+   "above": true
+  },
+  {
+   "text": "Tonton Video Kami",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "800px",
+   "h": 48,
+   "above": true
+  },
+  {
+   "text": "Download Sekarang",
+   "bg": "rgb(219, 58, 46)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "800px",
+   "h": 48,
+   "above": true
+  },
+  {
+   "text": "Coba Gratis 30 Hari",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 135, 99)",
+   "radius": "800px",
+   "h": 48,
+   "above": true
+  },
+  {
+   "text": "Tonton Video Kami",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "800px",
+   "h": 48,
+   "above": true
+  },
+  {
+   "text": "Coba Gratis 30 Hari",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 135, 99)",
+   "radius": "800px",
+   "h": 48,
+   "above": true
+  },
+  {
+   "text": "Tonton Video Kami",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "800px",
+   "h": 48,
+   "above": true
+  },
+  {
+   "text": "Beli Sekarang",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 135, 99)",
+   "radius": "800px",
+   "h": 48,
+   "above": true
+  },
+  {
+   "text": "Tonton Video Kami",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "800px",
+   "h": 48,
+   "above": true
+  },
+  {
+   "text": "Download Sekarang",
+   "bg": "rgb(219, 58, 46)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "800px",
+   "h": 48,
+   "above": true
+  },
+  {
+   "text": "Coba Gratis 30 Hari",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 135, 99)",
+   "radius": "800px",
+   "h": 48,
+   "above": true
+  },
+  {
+   "text": "Tonton Video Kami",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "800px",
+   "h": 48,
+   "above": true
+  },
+  {
+   "text": "Coba Gratis 30 Hari",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 135, 99)",
+   "radius": "800px",
+   "h": 48,
+   "above": true
+  },
+  {
+   "text": "Tonton Video Kami",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "800px",
+   "h": 48,
+   "above": true
+  },
+  {
+   "text": "Beli Sekarang",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 135, 99)",
+   "radius": "800px",
+   "h": 48,
+   "above": true
+  },
+  {
+   "text": "Tonton Video Kami",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "800px",
+   "h": 48,
+   "above": true
+  },
+  {
+   "text": "Next",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 60,
+   "above": true
+  },
+  {
+   "text": "1",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "2",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "3",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "4",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": true
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 104,
+  "withAlt": 104,
+  "lazy": 0,
+  "svgInline": 2,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://cdn.kasirpintar.co.id/design_v2/images/home_v2/logokaspinoriginal_homenew.svg",
+    "w": 168,
+    "h": 44,
+    "alt": "logo kasir pintar"
+   },
+   {
+    "src": "https://cdn.kasirpintar.co.id/gambar/group590.webp",
+    "w": 25,
+    "h": 25,
+    "alt": "bahasa"
+   },
+   {
+    "src": "https://cdn.kasirpintar.co.id/design_v2/images/home_v2/ratingico_homenew.svg",
+    "w": 24,
+    "h": 24,
+    "alt": "penjelasan tentang kelola penjualan dengan aplikasi point of sales kasir pintar"
+   },
+   {
+    "src": "https://cdn.kasirpintar.co.id/design_v2/images/home_v2/usercommentico_homenew.svg",
+    "w": 24,
+    "h": 24,
+    "alt": "penjelasan tentang kelola penjualan dengan aplikasi point of sales kasir pintar"
+   },
+   {
+    "src": "https://cdn.kasirpintar.co.id/design_v2/images/home_v2/ratingico_homenew.svg",
+    "w": 24,
+    "h": 24,
+    "alt": "penjelasan tentang kelola penjualan dengan aplikasi point of sales kasir pintar"
+   },
+   {
+    "src": "https://cdn.kasirpintar.co.id/design_v2/images/home_v2/usercommentico_homenew.svg",
+    "w": 24,
+    "h": 24,
+    "alt": "penjelasan tentang kelola penjualan dengan aplikasi point of sales kasir pintar"
+   },
+   {
+    "src": "https://cdn.kasirpintar.co.id/design_v2/images/liputan/estehnusantarabw.webp",
+    "w": 128,
+    "h": 96,
+    "alt": "Kasir Pintar Mitra Es Teh Nusantara"
+   },
+   {
+    "src": "https://cdn.kasirpintar.co.id/design_v2/images/liputan/estehsolobw.webp",
+    "w": 128,
+    "h": 96,
+    "alt": "Kasir Pintar Mitra Es Teh Solo"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Montserrat",
+  "headingPx": 48,
+  "headingWeight": "750",
+  "headingTransform": "none",
+  "body": "Montserrat",
+  "bodyPx": 16,
+  "mono": [],
+  "ratio": 3
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(33, 37, 41)",
+  "link": "rgba(0, 0, 0, 0.9)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "3px 3px 0px 0px x24",
+   "10px x19",
+   "800px x18",
+   "16px x6"
+  ],
+  "shadows": [
+   "rgba(112, 144, 176, 0.15) 0px 4px 16px 0px x6"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 3,
+  "cssAnimationRules": 2,
+  "keyframes": 2,
+  "keyframeNames": [
+   "fb_transform",
+   "rotateSpinner"
+  ],
+  "transitionProps": [
+   "opacity x2",
+   "transform x2",
+   "left x1",
+   "right x1"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 16,
+  "libs": [
+   "AOS"
+  ],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 27,
+  "hoverProbe": [
+   {
+    "el": "A.navbar-brand",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Fitur Lengkap",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(216, 255, 218)"
+     ]
+    },
+    "transition": "color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s "
+   },
+   {
+    "el": "Solusi Bisnis",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(216, 255, 218)"
+     ]
+    },
+    "transition": "color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s "
+   },
+   {
+    "el": "Produk",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(216, 255, 218)"
+     ]
+    },
+    "transition": "color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s "
+   },
+   {
+    "el": "Resource",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(216, 255, 218)"
+     ]
+    },
+    "transition": "color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s "
+   },
+   {
+    "el": "Harga",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(216, 255, 218)"
+     ]
+    },
+    "transition": "color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s "
+   },
+   {
+    "el": "Inspirasi",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(216, 255, 218)"
+     ]
+    },
+    "transition": "color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s "
+   },
+   {
+    "el": "DAFTAR",
+    "changes": {},
+    "transition": "color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s "
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 32,
+  "stickyBottom": true
+ }
+}

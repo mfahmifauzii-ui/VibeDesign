@@ -1,0 +1,672 @@
+{
+ "url": "https://pijarpsikologi.org",
+ "slug": "pijarpsikologi-org",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Pijar Psikologi #UnderstandingHuman",
+ "description": "",
+ "lang": "en-US",
+ "docHeight": 7555,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "light-bold header theme-col--primary shrink",
+   "top": 2705,
+   "height": 104,
+   "heading": "",
+   "words": 15,
+   "images": 2,
+   "svgs": 12,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 8
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "region",
+   "top": 0,
+   "height": 7291,
+   "heading": "SEPI",
+   "words": 773,
+   "images": 24,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 7
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "page-section \n    \n      layout-engine-section\n    \n    back",
+   "top": 0,
+   "height": 834,
+   "heading": "SEPI",
+   "words": 67,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 3,
+   "tag": "div",
+   "cls": "section-border",
+   "top": 0,
+   "height": 834,
+   "heading": "",
+   "words": 1,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "div",
+   "cls": "section-background",
+   "top": 0,
+   "height": 834,
+   "heading": "",
+   "words": 1,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "div",
+   "cls": "section-background-overlay",
+   "top": 0,
+   "height": 834,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "page-section \n    \n      layout-engine-section\n    \n    back",
+   "top": 834,
+   "height": 1478,
+   "heading": "",
+   "words": 198,
+   "images": 5,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 7,
+   "tag": "div",
+   "cls": "section-border",
+   "top": 834,
+   "height": 1478,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 8,
+   "tag": "div",
+   "cls": "section-background",
+   "top": 834,
+   "height": 1478,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 9,
+   "tag": "section",
+   "cls": "page-section \n    \n      layout-engine-section\n    \n    back",
+   "top": 2312,
+   "height": 2621,
+   "heading": "Artikel Terbaru",
+   "words": 367,
+   "images": 10,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 10,
+   "tag": "div",
+   "cls": "section-border",
+   "top": 2312,
+   "height": 2621,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 11,
+   "tag": "div",
+   "cls": "section-background",
+   "top": 2312,
+   "height": 2621,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 12,
+   "tag": "section",
+   "cls": "page-section \n    \n      layout-engine-section\n    \n    back",
+   "top": 4933,
+   "height": 635,
+   "heading": "Yang Belum Usai",
+   "words": 64,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 13,
+   "tag": "div",
+   "cls": "section-border",
+   "top": 4933,
+   "height": 635,
+   "heading": "",
+   "words": 1,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 14,
+   "tag": "div",
+   "cls": "section-background",
+   "top": 4933,
+   "height": 635,
+   "heading": "",
+   "words": 1,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 15,
+   "tag": "div",
+   "cls": "section-background-overlay",
+   "top": 4933,
+   "height": 635,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 16,
+   "tag": "section",
+   "cls": "page-section \n    \n      layout-engine-section\n    \n    back",
+   "top": 5567,
+   "height": 658,
+   "heading": "Genesis",
+   "words": 72,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 17,
+   "tag": "div",
+   "cls": "section-border",
+   "top": 5567,
+   "height": 658,
+   "heading": "",
+   "words": 1,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 18,
+   "tag": "div",
+   "cls": "section-background",
+   "top": 5567,
+   "height": 658,
+   "heading": "",
+   "words": 1,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 19,
+   "tag": "div",
+   "cls": "section-background-overlay",
+   "top": 5567,
+   "height": 658,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 20,
+   "tag": "section",
+   "cls": "page-section \n    \n      layout-engine-section\n    \n    back",
+   "top": 6225,
+   "height": 112,
+   "heading": "Cari tahu tentang kesehatan mental",
+   "words": 5,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 21,
+   "tag": "div",
+   "cls": "section-border",
+   "top": 6225,
+   "height": 112,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 22,
+   "tag": "div",
+   "cls": "section-background",
+   "top": 6225,
+   "height": 112,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 23,
+   "tag": "section",
+   "cls": "page-section \n    \n      layout-engine-section\n    \n    back",
+   "top": 6337,
+   "height": 954,
+   "heading": "",
+   "words": 218,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 24,
+   "tag": "div",
+   "cls": "section-border",
+   "top": 6337,
+   "height": 954,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 25,
+   "tag": "div",
+   "cls": "section-background",
+   "top": 6337,
+   "height": 954,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 26,
+   "tag": "footer",
+   "cls": "sections",
+   "top": 7291,
+   "height": 264,
+   "heading": "",
+   "words": 30,
+   "images": 0,
+   "svgs": 3,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 27,
+   "tag": "section",
+   "cls": "page-section \n    \n      layout-engine-section\n    \n    back",
+   "top": 7291,
+   "height": 264,
+   "heading": "",
+   "words": 30,
+   "images": 0,
+   "svgs": 3,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 28,
+   "tag": "div",
+   "cls": "section-border",
+   "top": 7291,
+   "height": 264,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 29,
+   "tag": "div",
+   "cls": "section-background",
+   "top": 7291,
+   "height": 264,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "SEPI",
+   "px": 60
+  },
+  {
+   "tag": "h3",
+   "text": "Artikel Terbaru",
+   "px": 32
+  },
+  {
+   "tag": "h1",
+   "text": "Yang Belum Usai",
+   "px": 60
+  },
+  {
+   "tag": "h1",
+   "text": "Genesis",
+   "px": 60
+  },
+  {
+   "tag": "h3",
+   "text": "Cari tahu tentang kesehatan mental",
+   "px": 32
+  }
+ ],
+ "nav": [
+  "Skip to Content",
+  "Artikel",
+  "Sumbang Tulisan",
+  "Cari Psikolog",
+  "Tentang Kami",
+  "Kontak",
+  "Tes Kesehatan Mental"
+ ],
+ "ctas": [
+  {
+   "text": "Skip to Content",
+   "bg": "rgb(234, 64, 59)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 58,
+   "above": true
+  },
+  {
+   "text": "Buku",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 28,
+   "above": true
+  },
+  {
+   "text": "Tes Kesehatan Mental",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(234, 64, 59)",
+   "radius": "0px",
+   "h": 58,
+   "above": true
+  },
+  {
+   "text": "Cari Buku",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 63,
+   "above": true
+  },
+  {
+   "text": "Cari Buku",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 63,
+   "above": false
+  },
+  {
+   "text": "Cari Buku",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 63,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 25,
+  "withAlt": 22,
+  "lazy": 2,
+  "svgInline": 17,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://images.squarespace-cdn.com/content/v1/600bbfebf983552f0a54b390/4a0230c1-ce82-4f3d-8446-5c2bcc32dfed/3+-+Pijar+Media+-+dark.png?forma",
+    "w": 133,
+    "h": 20,
+    "alt": "Pijar Psikologi #UnderstandingHuman"
+   },
+   {
+    "src": "https://images.squarespace-cdn.com/content/v1/600bbfebf983552f0a54b390/fcc0a2bc-1662-4ee9-ac7c-d60e061e8ae4/SEPI+Slider+WEb.jpg?format=1500w",
+    "w": 1280,
+    "h": 834,
+    "alt": ""
+   },
+   {
+    "src": "https://images.squarespace-cdn.com/content/v1/600bbfebf983552f0a54b390/1643209831888-UNBHO7YNC2IDKWUV2BGH/unsplash-image-kX9lb7LUDWc.jpg?for",
+    "w": 529,
+    "h": 353,
+    "alt": "Pandemi dan Sepi"
+   },
+   {
+    "src": "https://images.squarespace-cdn.com/content/v1/600bbfebf983552f0a54b390/1614930860227-0LQ346GP71VGMENHX761/image-asset.jpeg?format=500w",
+    "w": 471,
+    "h": 353,
+    "alt": "Ketika Kehampaan Menguasai Hidup Kita"
+   },
+   {
+    "src": "https://images.squarespace-cdn.com/content/v1/600bbfebf983552f0a54b390/1614307780845-IBLU06GIDLMEHBJ7V7UP/image-asset.jpeg?format=750w",
+    "w": 530,
+    "h": 353,
+    "alt": "Era Milenial dan “Wabah” Kesepian"
+   },
+   {
+    "src": "https://images.squarespace-cdn.com/content/v1/600bbfebf983552f0a54b390/1611393540796-QAMSEM3MUZ6R6Q68TVYA/image-asset.jpeg?format=500w",
+    "w": 353,
+    "h": 529,
+    "alt": "Kesepian? Siapa Takut! (3)"
+   },
+   {
+    "src": "https://images.squarespace-cdn.com/content/v1/600bbfebf983552f0a54b390/1611393311423-5X264K7INRGJ91OAGTGG/image-asset.jpeg?format=750w",
+    "w": 529,
+    "h": 353,
+    "alt": "Kesepian? Siapa Takut! (2)"
+   },
+   {
+    "src": "https://images.squarespace-cdn.com/content/v1/600bbfebf983552f0a54b390/1774783758121-EA5WVECUXKVMJVR0ML8J/unsplash-image-FafRV4gMZ0Q.jpg?for",
+    "w": 353,
+    "h": 265,
+    "alt": "Schadenfreude: Ketika Kegagalan Orang Lain Diam-Diam Terasa Melegakan"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Montserrat",
+  "headingPx": 60,
+  "headingWeight": "400",
+  "headingTransform": "none",
+  "body": "Poppins",
+  "bodyPx": 14,
+  "mono": [
+   "Poppins"
+  ],
+  "ratio": 4.3
+ },
+ "colors": {
+  "bodyBg": "rgb(235, 226, 217)",
+  "bodyText": "rgb(45, 45, 45)",
+  "link": "rgb(45, 45, 45)",
+  "primaryCta": "rgb(234, 64, 59)"
+ },
+ "surface": {
+  "radii": [],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 1,
+  "cssAnimationRules": 0,
+  "keyframes": 0,
+  "keyframeNames": [],
+  "transitionProps": [
+   "background-color x1"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 13,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 6,
+  "hoverProbe": [
+   {
+    "el": "Artikel",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Sumbang Tulisan",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Cari Psikolog",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Buku",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Tentang Kami",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Kontak",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Tes Kesehatan Mental",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(234, 64, 59)"
+     ],
+     "color": [
+      "rgb(234, 64, 59)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "background-color 0.1s linear, color 0.1s linear"
+   },
+   {
+    "el": "#UnderstandingHumanSeries\nSEPI\nKesepian ",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 44,
+  "stickyBottom": false
+ }
+}
