@@ -1,0 +1,701 @@
+{
+ "url": "https://www.misfitsmarket.com",
+ "slug": "www-misfitsmarket-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Grocery Delivery Service: Fresh & Organic Produce | Misfits Market",
+ "description": "Grocery delivery service building a better food system. Skip the store & get fresh vegetables, organic produce, dairy, meat & more delivered with Misfits Market.",
+ "lang": "en",
+ "docHeight": 6520,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "sticky z-10 w-full transition-all top-0",
+   "top": 0,
+   "height": 90,
+   "heading": "",
+   "words": 11,
+   "images": 2,
+   "svgs": 6,
+   "bgImage": false,
+   "cards": 3,
+   "buttons": 5
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "",
+   "top": 90,
+   "height": 549,
+   "heading": "The farmers market, delivered to your door",
+   "words": 21,
+   "images": 1,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 3
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "z-0",
+   "top": 639,
+   "height": 76,
+   "heading": "",
+   "words": 60,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "bg-cover bg-center bg-no-repeat p-20 md:p-60",
+   "top": 715,
+   "height": 232,
+   "heading": "More than a produce stand",
+   "words": 20,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "bg-cover bg-center bg-no-repeat p-20 md:p-60",
+   "top": 947,
+   "height": 540,
+   "heading": "",
+   "words": 1,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 2,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "",
+   "top": 1486,
+   "height": 84,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "px-35 py-40 md:px-60 md:py-60",
+   "top": 1569,
+   "height": 425,
+   "heading": "Try our flexible, commitment-free grocery subscription",
+   "words": 56,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 3,
+   "buttons": 1
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "",
+   "top": 1993,
+   "height": 79,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 8,
+   "tag": "section",
+   "cls": "px-35 py-40 md:px-60 md:py-60",
+   "top": 2071,
+   "height": 593,
+   "heading": "Organic groceries that deliver something new",
+   "words": 62,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 3,
+   "buttons": 0
+  },
+  {
+   "i": 9,
+   "tag": "section",
+   "cls": "px-35 md:px-20",
+   "top": 2664,
+   "height": 480,
+   "heading": "The tastiest food isn’t always the prettiest",
+   "words": 31,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 10,
+   "tag": "section",
+   "cls": "px-35 py-40",
+   "top": 3144,
+   "height": 581,
+   "heading": "",
+   "words": 72,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 3,
+   "buttons": 0
+  },
+  {
+   "i": 11,
+   "tag": "section",
+   "cls": "",
+   "top": 3725,
+   "height": 79,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 12,
+   "tag": "section",
+   "cls": "px-35 py-40",
+   "top": 3803,
+   "height": 801,
+   "heading": "We couldn't have said it better ourselves",
+   "words": 118,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 3,
+   "buttons": 0
+  },
+  {
+   "i": 13,
+   "tag": "section",
+   "cls": "bg-cover bg-center bg-no-repeat p-20 md:p-60",
+   "top": 4604,
+   "height": 200,
+   "heading": "",
+   "words": 2,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 14,
+   "tag": "section",
+   "cls": "",
+   "top": 4803,
+   "height": 84,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 15,
+   "tag": "section",
+   "cls": "px-20 py-50",
+   "top": 4885,
+   "height": 1223,
+   "heading": "Frequently Asked Questions",
+   "words": 191,
+   "images": 0,
+   "svgs": 24,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 12
+  },
+  {
+   "i": 16,
+   "tag": "footer",
+   "cls": "bg-malt px-20 py-40 pb-[100px] if:bg-oat md:p-60",
+   "top": 6109,
+   "height": 411,
+   "heading": "",
+   "words": 51,
+   "images": 7,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 15,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "The farmers market, delivered to your door",
+   "px": 50
+  },
+  {
+   "tag": "h2",
+   "text": "More than a produce stand",
+   "px": 50
+  },
+  {
+   "tag": "h2",
+   "text": "Try our flexible, commitment-free grocery subscription",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "Your Box = Your Rules",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Convenient Healthy Grocery Delivery",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "100% Money-Back Guarantee",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Organic groceries that deliver something new",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "The tastiest food isn’t always the prettiest",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "We couldn't have said it better ourselves",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Frequently Asked Questions",
+   "px": 42
+  },
+  {
+   "tag": "h3",
+   "text": "What is Misfits Market?",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "How does the online grocery delivery service work?",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Do you only sell ugly produce?",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "How do I place my order? How long will it take to arrive?",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "How does your pricing work?",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "How are you different from a grocery store?",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "What kind of quality can I expect from ugly produce and rescued foods?",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "What makes Misfits Market sustainable?",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Can I skip my order or pause orders if I need to?",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Where do you deliver?",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Do I need a subscription to shop at Misfits Market?",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "How much food waste does Misfits Market help prevent?",
+   "px": 16
+  }
+ ],
+ "nav": [
+  "How It Works",
+  "Our Food",
+  "About Us",
+  "Sign In",
+  "Get Started",
+  "Sign Up",
+  "Food Waste",
+  "Reviews & Press",
+  "Locations",
+  "FAQs",
+  "Our Sourcing",
+  "Our Blog",
+  "Wine Delivery"
+ ],
+ "ctas": [
+  {
+   "text": "How It Works",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(45, 45, 45)",
+   "radius": "0px",
+   "h": 22,
+   "above": true
+  },
+  {
+   "text": "Our Food",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(45, 45, 45)",
+   "radius": "0px",
+   "h": 22,
+   "above": true
+  },
+  {
+   "text": "About Us",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(45, 45, 45)",
+   "radius": "0px",
+   "h": 22,
+   "above": true
+  },
+  {
+   "text": "Get Started",
+   "bg": "rgb(241, 195, 74)",
+   "color": "rgb(45, 45, 45)",
+   "radius": "10px",
+   "h": 50,
+   "above": true
+  },
+  {
+   "text": "Get Started",
+   "bg": "rgb(241, 195, 74)",
+   "color": "rgb(45, 45, 45)",
+   "radius": "10px",
+   "h": 60,
+   "above": true
+  },
+  {
+   "text": "Learn How It Works",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(45, 45, 45)",
+   "radius": "10px",
+   "h": 60,
+   "above": false
+  },
+  {
+   "text": "Get Started",
+   "bg": "rgb(241, 195, 74)",
+   "color": "rgb(45, 45, 45)",
+   "radius": "10px",
+   "h": 60,
+   "above": false
+  },
+  {
+   "text": "What is Misfits Market?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(45, 45, 45)",
+   "radius": "0px",
+   "h": 28,
+   "above": false
+  },
+  {
+   "text": "How does the online grocery delivery service work?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(45, 45, 45)",
+   "radius": "0px",
+   "h": 28,
+   "above": false
+  },
+  {
+   "text": "Do you only sell ugly produce?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(45, 45, 45)",
+   "radius": "0px",
+   "h": 28,
+   "above": false
+  },
+  {
+   "text": "How do I place my order? How long will it take to arrive?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(45, 45, 45)",
+   "radius": "0px",
+   "h": 28,
+   "above": false
+  },
+  {
+   "text": "How does your pricing work?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(45, 45, 45)",
+   "radius": "0px",
+   "h": 28,
+   "above": false
+  },
+  {
+   "text": "How are you different from a grocery store?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(45, 45, 45)",
+   "radius": "0px",
+   "h": 28,
+   "above": false
+  },
+  {
+   "text": "What kind of quality can I expect from ugly produce and resc",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(45, 45, 45)",
+   "radius": "0px",
+   "h": 56,
+   "above": false
+  },
+  {
+   "text": "What makes Misfits Market sustainable?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(45, 45, 45)",
+   "radius": "0px",
+   "h": 28,
+   "above": false
+  },
+  {
+   "text": "Can I skip my order or pause orders if I need to?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(45, 45, 45)",
+   "radius": "0px",
+   "h": 28,
+   "above": false
+  },
+  {
+   "text": "Where do you deliver?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(45, 45, 45)",
+   "radius": "0px",
+   "h": 28,
+   "above": false
+  },
+  {
+   "text": "Do I need a subscription to shop at Misfits Market?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(45, 45, 45)",
+   "radius": "0px",
+   "h": 28,
+   "above": false
+  },
+  {
+   "text": "How much food waste does Misfits Market help prevent?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(45, 45, 45)",
+   "radius": "0px",
+   "h": 28,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 23,
+  "withAlt": 23,
+  "lazy": 22,
+  "svgInline": 36,
+  "video": 1,
+  "sample": [
+   {
+    "src": "https://www.misfitsmarket.com/MM_nav-logo-desktop.svg",
+    "w": 200,
+    "h": 23,
+    "alt": "Misfits Market Logo"
+   },
+   {
+    "src": "https://img-cdn.misfitsmarket.com/melodious-taiyaki-9pkr2z/w_828/aVQ_nnNYClf9otMc_Better_Left_Desktop.png",
+    "w": 400,
+    "h": 400,
+    "alt": "Fresh produce, pasta, and small-maker finds for organic grocery delivery sourced"
+   },
+   {
+    "src": "https://img-cdn.misfitsmarket.com/melodious-taiyaki-9pkr2z/w_828/aVQ_n3NYClf9otMe_Better_Right_Desktop.png",
+    "w": 400,
+    "h": 400,
+    "alt": "Fight food waste and get the best for less with rescued grocery delivery items f"
+   },
+   {
+    "src": "https://img-cdn.misfitsmarket.com/melodious-taiyaki-9pkr2z/aVRENHNYClf9otNM_YourBox.svg",
+    "w": 30,
+    "h": 29,
+    "alt": "Grocery subscription box icon"
+   },
+   {
+    "src": "https://img-cdn.misfitsmarket.com/melodious-taiyaki-9pkr2z/aVREMnNYClf9otNK_Delivery.svg",
+    "w": 30,
+    "h": 29,
+    "alt": "Organic grocery delivery to your door icon"
+   },
+   {
+    "src": "https://img-cdn.misfitsmarket.com/melodious-taiyaki-9pkr2z/aVREM3NYClf9otNL_Moneyback.svg",
+    "w": 30,
+    "h": 29,
+    "alt": "Money-back guarantee badge"
+   },
+   {
+    "src": "https://img-cdn.misfitsmarket.com/melodious-taiyaki-9pkr2z/w_600/aVRJxHNYClf9otN__SpecialtyProduce-Desktop.png",
+    "w": 367,
+    "h": 244,
+    "alt": "Specialty Produce badge with lucy glo apple cut open from small farms"
+   },
+   {
+    "src": "https://img-cdn.misfitsmarket.com/melodious-taiyaki-9pkr2z/w_600/aVRJwnNYClf9otN9_SmallMakers-Desktop.png",
+    "w": 367,
+    "h": 244,
+    "alt": "Small Makers badge with pistachio spread jar from independent brand"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "__fontGroteskBold_f050be",
+  "headingPx": 50,
+  "headingWeight": "600",
+  "headingTransform": "none",
+  "body": "__fontGroteskBold_f050be",
+  "bodyPx": 16,
+  "mono": [],
+  "ratio": 3.1
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(45, 45, 45)",
+  "link": "rgb(45, 45, 45)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "10px x10"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 18,
+  "cssAnimationRules": 6,
+  "keyframes": 6,
+  "keyframeNames": [
+   "marquee",
+   "pulse",
+   "contentShow",
+   "overlayShow",
+   "spin",
+   "fides-skeleton-loading"
+  ],
+  "transitionProps": [
+   "transform x7",
+   "color x5",
+   "background-color x5",
+   "border-color x5"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 1,
+  "stickyElements": 2,
+  "scrollRevealElements": 2,
+  "hoverProbe": [
+   {
+    "el": "How It Works",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Our Food",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "About Us",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Get Started",
+    "changes": {
+     "backgroundColor": [
+      "rgb(241, 195, 74)",
+      "rgb(234, 188, 67)"
+     ]
+    },
+    "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0."
+   },
+   {
+    "el": "BUTTON.flex items-center justify-cent",
+    "changes": {
+     "opacity": [
+      "1",
+      "0.8"
+     ]
+    },
+    "transition": "0.15s cubic-bezier(0.4, 0, 0.2, 1)"
+   },
+   {
+    "el": "Learn How It Works",
+    "changes": {
+     "backgroundColor": [
+      "rgb(255, 255, 255)",
+      "rgb(248, 242, 237)"
+     ]
+    },
+    "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0."
+   },
+   {
+    "el": "What is Misfits Market?",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "How does the online grocery delivery ser",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 24,
+  "stickyBottom": true
+ }
+}

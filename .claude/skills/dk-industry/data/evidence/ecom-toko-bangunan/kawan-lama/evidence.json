@@ -1,0 +1,491 @@
+{
+ "url": "https://www.kawanlama.com",
+ "slug": "www-kawanlama-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Temukan Beragam Peralatan Industri Terlengkap di Kawan Lama",
+ "description": "Kawan Lama Solusi - Pusat peralatan teknik, permesinan dan kebutuhan industri terlengkap",
+ "lang": "id",
+ "docHeight": 3704,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "w-100 d-flex align-items-center justify-content-between mb-2",
+   "top": 137,
+   "height": 17,
+   "heading": "PRODUCT HIGHLIGHTS",
+   "words": 2,
+   "images": 0,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "bestdeal-section px-1 col-12",
+   "top": 528,
+   "height": 329,
+   "heading": "",
+   "words": 388,
+   "images": 30,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 60,
+   "buttons": 2
+  },
+  {
+   "i": 2,
+   "tag": "footer",
+   "cls": "",
+   "top": 2970,
+   "height": 728,
+   "heading": "",
+   "words": 83,
+   "images": 5,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "header",
+   "cls": "ln-w-full ln-flex ln-justify-between ln-items-center ln-p-8",
+   "top": 1225,
+   "height": 96,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "PRODUCT HIGHLIGHTS",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "NILFISK",
+   "px": 12
+  },
+  {
+   "tag": "h2",
+   "text": "BLADE KIT-SQUEEGE GUM C 56314060 F/BR700",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "GUT",
+   "px": 12
+  },
+  {
+   "tag": "h2",
+   "text": "LEVELING PLATE",
+   "px": 12
+  },
+  {
+   "tag": "h1",
+   "text": "BEST DEAL",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "SOLUTIONS",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "PRODUCT CATEGORIES",
+   "px": 32
+  },
+  {
+   "tag": "h1",
+   "text": "BRAND",
+   "px": 40
+  }
+ ],
+ "nav": [
+  "Category",
+  "Brands",
+  "Solutions",
+  "Promotions",
+  "Catalog",
+  "Blog",
+  "0",
+  "0"
+ ],
+ "ctas": [
+  {
+   "text": "Category",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(255, 255, 255, 0.5)",
+   "radius": "0px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "Brands",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(255, 255, 255, 0.5)",
+   "radius": "0px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "Solutions",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(255, 255, 255, 0.5)",
+   "radius": "0px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "Blog",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(255, 255, 255, 0.5)",
+   "radius": "0px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "Login",
+   "bg": "rgb(237, 29, 36)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3.35544e+07px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "1",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "2",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "Previous",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "Next",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "1",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "2",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "3",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": true
+  }
+ ],
+ "prices": [
+  "Rp 3.769.000",
+  "Rp 8.900",
+  "Rp 3.079.000",
+  "Rp 2.309.000",
+  "Rp 18.900",
+  "Rp 14.900",
+  "Rp 190.900",
+  "Rp 162.900",
+  "Rp 359.900",
+  "Rp 248.900",
+  "Rp 2.029.000",
+  "Rp 1.519.000",
+  "Rp 26.199.000",
+  "Rp 19.599.000",
+  "Rp 2.979.000",
+  "Rp 2.239.000",
+  "Rp 11.599.000",
+  "Rp 9.859.000",
+  "Rp 1.309.000",
+  "Rp 919.900"
+ ],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "search",
+     "name": "",
+     "ph": "Enter product name, item, model, or part number here..",
+     "label": "Search",
+     "inputmode": "",
+     "required": true
+    }
+   ],
+   "action": ""
+  }
+ ],
+ "images": {
+  "count": 116,
+  "withAlt": 112,
+  "lazy": 12,
+  "svgInline": 11,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://www.kawanlama.com/_nuxt/img/truck.f4a9b1d.png",
+    "w": 40,
+    "h": 40,
+    "alt": ""
+   },
+   {
+    "src": "https://www.kawanlama.com/_nuxt/img/search.bcf5792.png",
+    "w": 25,
+    "h": 23,
+    "alt": "search"
+   },
+   {
+    "src": "https://www.kawanlama.com/_nuxt/img/bulk%20order.2875fe6.png",
+    "w": 49,
+    "h": 42,
+    "alt": "bulk-order"
+   },
+   {
+    "src": "https://www.kawanlama.com/_nuxt/img/compare.dad3ec7.png",
+    "w": 44,
+    "h": 44,
+    "alt": "compare"
+   },
+   {
+    "src": "https://www.kawanlama.com/_nuxt/img/my%20cart.04def0b.png",
+    "w": 38,
+    "h": 38,
+    "alt": "cart"
+   },
+   {
+    "src": "https://www.kawanlama.com/_nuxt/img/wishlist.48afda5.png",
+    "w": 36,
+    "h": 36,
+    "alt": "wishlist"
+   },
+   {
+    "src": "https://d3ciiv7axt9x6p.cloudfront.net/banner/original/6aebfc1aa99c1_ori.webp",
+    "w": 555,
+    "h": 273,
+    "alt": "6aebfc1aa99c1_ori.webp"
+   },
+   {
+    "src": "https://d3ciiv7axt9x6p.cloudfront.net/banner/original/6b0f839d3aafe_ori.webp",
+    "w": 555,
+    "h": 273,
+    "alt": "6b0f839d3aafe_ori.webp"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Segoe UI",
+  "headingPx": 16,
+  "headingWeight": "700",
+  "headingTransform": "uppercase",
+  "body": "Segoe UI",
+  "bodyPx": 16,
+  "mono": [
+   "Segoe UI"
+  ],
+  "ratio": 1
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(33, 37, 41)",
+  "link": "rgb(0, 123, 255)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "12px x30",
+   "4px x3",
+   "3.2px x2",
+   "3.35544e+07px x1"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 75,
+  "cssAnimationRules": 52,
+  "keyframes": 32,
+  "keyframeNames": [
+   "progress-bar-stripes",
+   "spinner-border",
+   "spinner-grow",
+   "b-skeleton-animate-wave",
+   "b-skeleton-animate-fade",
+   "b-skeleton-animate-throb",
+   "b-icon-animation-cylon",
+   "b-icon-animation-cylon-vertical",
+   "b-icon-animation-fade",
+   "b-icon-animation-spin",
+   "b-icon-animation-throb",
+   "fa-spin"
+  ],
+  "transitionProps": [
+   "none x22",
+   "opacity x15",
+   "box-shadow x13",
+   "all x13"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 3,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 1,
+  "scrollRevealElements": 3,
+  "hoverProbe": [
+   {
+    "el": "A.",
+    "changes": {
+     "color": [
+      "rgb(0, 123, 255)",
+      "rgb(0, 86, 179)"
+     ],
+     "borderColor": [
+      "rgb(0, 123, 255)",
+      "rgb(0, 86, 179)"
+     ],
+     "textDecorationLine": [
+      "none",
+      "underline"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Category",
+    "changes": {
+     "color": [
+      "rgba(255, 255, 255, 0.5)",
+      "rgb(255, 255, 255)"
+     ],
+     "borderColor": [
+      "rgba(255, 255, 255, 0.5)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Brands",
+    "changes": {
+     "color": [
+      "rgba(255, 255, 255, 0.5)",
+      "rgb(255, 255, 255)"
+     ],
+     "borderColor": [
+      "rgba(255, 255, 255, 0.5)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Solutions",
+    "changes": {
+     "color": [
+      "rgba(255, 255, 255, 0.5)",
+      "rgb(255, 255, 255)"
+     ],
+     "borderColor": [
+      "rgba(255, 255, 255, 0.5)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Promotions",
+    "changes": {
+     "color": [
+      "rgba(255, 255, 255, 0.5)",
+      "rgba(255, 255, 255, 0.75)"
+     ],
+     "borderColor": [
+      "rgba(255, 255, 255, 0.5)",
+      "rgba(255, 255, 255, 0.75)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Catalog",
+    "changes": {
+     "color": [
+      "rgba(255, 255, 255, 0.5)",
+      "rgba(255, 255, 255, 0.75)"
+     ],
+     "borderColor": [
+      "rgba(255, 255, 255, 0.5)",
+      "rgba(255, 255, 255, 0.75)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Blog",
+    "changes": {
+     "color": [
+      "rgba(255, 255, 255, 0.5)",
+      "rgb(255, 255, 255)"
+     ],
+     "borderColor": [
+      "rgba(255, 255, 255, 0.5)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "BUTTON.ais-SearchBox-submit",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 16,
+  "stickyBottom": false
+ }
+}

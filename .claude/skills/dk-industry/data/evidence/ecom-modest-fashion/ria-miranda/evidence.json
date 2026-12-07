@@ -1,0 +1,714 @@
+{
+ "url": "https://riamiranda.com",
+ "slug": "riamiranda-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "RiaMiranda",
+ "description": "Established In jakarta 2009, Riamiranda known as soft feminine touch modest fashion brand. The founder, indria miranda, graduated from esmod fashion school jakarta in 2008 and she launched the label one year after works as professional fashion stylist.",
+ "lang": "en",
+ "docHeight": 5537,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "shopify-section container-background-image",
+   "top": 72,
+   "height": 569,
+   "heading": "",
+   "words": 4,
+   "images": 8,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 4,
+   "buttons": 6
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "shopify-section ui-test-product-list",
+   "top": 641,
+   "height": 735,
+   "heading": "NEW ARRIVALS",
+   "words": 61,
+   "images": 44,
+   "svgs": 17,
+   "bgImage": false,
+   "cards": 35,
+   "buttons": 23
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "shopify-section ui-test-product-list",
+   "top": 1376,
+   "height": 735,
+   "heading": "END OF SEASON SALE",
+   "words": 66,
+   "images": 32,
+   "svgs": 17,
+   "bgImage": false,
+   "cards": 30,
+   "buttons": 23
+  },
+  {
+   "i": 3,
+   "tag": "div",
+   "cls": "shopify-section",
+   "top": 2111,
+   "height": 96,
+   "heading": "",
+   "words": 3,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "div",
+   "cls": "shopify-section",
+   "top": 2207,
+   "height": 1707,
+   "heading": "",
+   "words": 290,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 4,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "div",
+   "cls": "shopify-section",
+   "top": 3914,
+   "height": 694,
+   "heading": "",
+   "words": 21,
+   "images": 15,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 1,
+   "buttons": 3
+  },
+  {
+   "i": 6,
+   "tag": "div",
+   "cls": "shopify-section section-wrapper rm-reviews-slider-source",
+   "top": 1050,
+   "height": 405,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "Your Available Offers",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Free Delivery",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "RIAMFS12",
+   "px": 13
+  },
+  {
+   "tag": "h2",
+   "text": "Discount IDR 30K",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "RIAM1230",
+   "px": 13
+  },
+  {
+   "tag": "h2",
+   "text": "Discount IDR 20K",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "RIAM1220",
+   "px": 13
+  },
+  {
+   "tag": "h2",
+   "text": "Discount IDR 50K",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "RIAM1250",
+   "px": 13
+  },
+  {
+   "tag": "h3",
+   "text": "NEW ARRIVALS",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "END OF SEASON SALE",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Free Delivery",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Return & Exchange",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Loyalty Membership",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Be The First To Know",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Subscribe to get updates",
+   "px": 16
+  }
+ ],
+ "nav": [
+  "NEW IN",
+  "17 RONA",
+  "ONLINE EXCLUSIVE",
+  "COLLECTIONS",
+  "CATEGORY",
+  "END OF SEASON SALE",
+  "IDR IDR USD MYR EUR SGD TWD QAR AUD JPY ",
+  "Other sign in options Sign in",
+  "Orders",
+  "Profile"
+ ],
+ "ctas": [
+  {
+   "text": "Skip to content",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 0, 188)",
+   "radius": "8px",
+   "h": 16,
+   "above": true
+  },
+  {
+   "text": "Open search modal",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(78, 73, 70)",
+   "radius": "0px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "Other sign in options Sign in",
+   "bg": "rgb(255, 0, 188)",
+   "color": "rgb(252, 250, 247)",
+   "radius": "8px",
+   "h": 34,
+   "above": true
+  },
+  {
+   "text": "Orders",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 0, 188)",
+   "radius": "8px",
+   "h": 34,
+   "above": true
+  },
+  {
+   "text": "Profile",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 0, 188)",
+   "radius": "8px",
+   "h": 34,
+   "above": true
+  },
+  {
+   "text": "Total items in cart: 0 0",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(78, 73, 70)",
+   "radius": "0px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "1",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(78, 73, 70)",
+   "radius": "8px",
+   "h": 16,
+   "above": true
+  },
+  {
+   "text": "2",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(78, 73, 70)",
+   "radius": "8px",
+   "h": 16,
+   "above": true
+  },
+  {
+   "text": "3",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(78, 73, 70)",
+   "radius": "8px",
+   "h": 16,
+   "above": true
+  },
+  {
+   "text": "4",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(78, 73, 70)",
+   "radius": "8px",
+   "h": 16,
+   "above": true
+  },
+  {
+   "text": "View all",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(78, 73, 70)",
+   "radius": "8px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "View all",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(78, 73, 70)",
+   "radius": "8px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "Ⅱ",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "color(srgb 0.309804 0.301961 0.290196 / 0.7)",
+   "radius": "0px",
+   "h": 28,
+   "above": false
+  },
+  {
+   "text": "No",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(99, 115, 129)",
+   "radius": "4px",
+   "h": 31,
+   "above": true
+  },
+  {
+   "text": "Allow",
+   "bg": "rgb(79, 77, 74)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 31,
+   "above": true
+  }
+ ],
+ "prices": [
+  "IDR 50K",
+  "IDR 30K",
+  "IDR 600K",
+  "IDR 20K",
+  "IDR 500K",
+  "IDR 1.200K",
+  "Rp 800,000",
+  "Rp 850,000",
+  "Rp 699,000",
+  "Rp 170,000",
+  "Rp 425,000",
+  "Rp 180,000",
+  "Rp 450,000",
+  "Rp 198,000",
+  "Rp 495,000"
+ ],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "hidden",
+     "name": "form_type",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "utf8",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "id",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "quantity",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "product-id",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "section-id",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "/cart/add"
+  },
+  {
+   "fields": [
+    {
+     "type": "radio",
+     "name": "COLOR-10549570339074-swatch",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "radio",
+     "name": "COLOR-10549570339074-swatch",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": ""
+  },
+  {
+   "fields": [
+    {
+     "type": "hidden",
+     "name": "form_type",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "utf8",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "id",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "quantity",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "product-id",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "section-id",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "/cart/add"
+  },
+  {
+   "fields": [
+    {
+     "type": "radio",
+     "name": "COLOR-10549629288706-swatch",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "radio",
+     "name": "COLOR-10549629288706-swatch",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": ""
+  },
+  {
+   "fields": [
+    {
+     "type": "hidden",
+     "name": "form_type",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "utf8",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "id",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "quantity",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "product-id",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "section-id",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "/cart/add"
+  },
+  {
+   "fields": [
+    {
+     "type": "radio",
+     "name": "COLOR-10549523546370-swatch",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "radio",
+     "name": "COLOR-10549523546370-swatch",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": ""
+  }
+ ],
+ "images": {
+  "count": 105,
+  "withAlt": 92,
+  "lazy": 66,
+  "svgInline": 84,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://riamiranda.com/cdn/shop/files/RM_-_Logotype_-_Dark_Grey_df5d65fd-cbed-4b39-8f61-2964cc7e8a8a.png?height=20&v=1784534659",
+    "w": 145,
+    "h": 20,
+    "alt": ""
+   },
+   {
+    "src": "https://flagcdn.com/id.svg",
+    "w": 20,
+    "h": 20,
+    "alt": "IDR flag"
+   },
+   {
+    "src": "https://flagcdn.com/id.svg",
+    "w": 19,
+    "h": 19,
+    "alt": "IDR flag"
+   },
+   {
+    "src": "https://flagcdn.com/us.svg",
+    "w": 19,
+    "h": 19,
+    "alt": "USD flag"
+   },
+   {
+    "src": "https://flagcdn.com/my.svg",
+    "w": 19,
+    "h": 19,
+    "alt": "MYR flag"
+   },
+   {
+    "src": "https://flagcdn.com/eu.svg",
+    "w": 19,
+    "h": 19,
+    "alt": "EUR flag"
+   },
+   {
+    "src": "https://flagcdn.com/sg.svg",
+    "w": 19,
+    "h": 19,
+    "alt": "SGD flag"
+   },
+   {
+    "src": "https://flagcdn.com/tw.svg",
+    "w": 19,
+    "h": 19,
+    "alt": "TWD flag"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "HelveticaNeueLTStd",
+  "headingPx": 18,
+  "headingWeight": "600",
+  "headingTransform": "none",
+  "body": "HelveticaNeueLTStd",
+  "bodyPx": 12,
+  "mono": [
+   "HelveticaNeueLTStd"
+  ],
+  "ratio": 1.5
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(78, 73, 70)",
+  "link": "rgb(255, 0, 188)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "50% x19",
+   "8px x12",
+   "4px x5",
+   "5px 0px 0px x1"
+  ],
+  "shadows": [
+   "rgb(255, 0, 188) 0px 0px 0px 0px inset x4",
+   "rgba(0, 0, 0, 0.1) 0px 4px 12px 0px x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 132,
+  "cssAnimationRules": 49,
+  "keyframes": 63,
+  "keyframeNames": [
+   "fadeInUp",
+   "grow",
+   "slideInLeft",
+   "slideInLeftViewTransition",
+   "slideOutRight",
+   "slideInRight",
+   "slideOutLeft",
+   "slideInTop",
+   "slideInTopViewTransition",
+   "slideOutBottom",
+   "slideInBottom",
+   "slideOutTop"
+  ],
+  "transitionProps": [
+   "opacity x18",
+   "none x7",
+   "color x7",
+   "all x7"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 4,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 3,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "Wishlist",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Rewards",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "No",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Allow",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 18,
+  "stickyBottom": true
+ }
+}

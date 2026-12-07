@@ -1,0 +1,584 @@
+{
+ "url": "https://www.ruparupa.com",
+ "slug": "www-ruparupa-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "ruparupa: Solusi Kebutuhan Rumah Terlengkap & Berkualitas",
+ "description": "ruparupa adalah e-Commerce resmi AZKO, Informa, Toys Kingdom. Gratis ongkir, cicilan 0%, garansi 14 hari & bisa ambil di toko terdekat.",
+ "lang": "id",
+ "docHeight": 6307,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "section",
+   "cls": "",
+   "top": 180,
+   "height": 240,
+   "heading": "",
+   "words": 5,
+   "images": 3,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "tw-mt-6",
+   "top": 444,
+   "height": 116,
+   "heading": "",
+   "words": 48,
+   "images": 6,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 15,
+   "buttons": 2
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "tw-mt-6 tw-mb-6",
+   "top": 584,
+   "height": 342,
+   "heading": "Traktiran Pengguna Baru",
+   "words": 84,
+   "images": 19,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 3
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": " tw-mt-6 tw-mb-8 ",
+   "top": 950,
+   "height": 156,
+   "heading": "Official Partner",
+   "words": 11,
+   "images": 7,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "tw-bg-gradient-to-b tw-from-[#EEEEEE] tw-to-[#FFFFFF] tw-fle",
+   "top": 1837,
+   "height": 415,
+   "heading": "",
+   "words": 659,
+   "images": 66,
+   "svgs": 2,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "tw-bg-gradient-to-b tw-from-[#FDEDDA] tw-to-[#FCF5ED40] tw-p",
+   "top": 2978,
+   "height": 419,
+   "heading": "Lagi Banyak Diminati",
+   "words": 351,
+   "images": 31,
+   "svgs": 2,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 6,
+   "tag": "p",
+   "cls": "padding-bottom-m heading-1  section-head",
+   "top": 4924,
+   "height": 44,
+   "heading": "",
+   "words": 2,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 7,
+   "tag": "p",
+   "cls": "padding-bottom-m heading-1  section-head",
+   "top": 4924,
+   "height": 44,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 8,
+   "tag": "p",
+   "cls": "padding-bottom-m heading-1  section-head",
+   "top": 4924,
+   "height": 44,
+   "heading": "",
+   "words": 2,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 9,
+   "tag": "p",
+   "cls": "padding-bottom-m heading-1  section-head",
+   "top": 4924,
+   "height": 44,
+   "heading": "",
+   "words": 3,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 10,
+   "tag": "p",
+   "cls": "padding-bottom-m heading-1  section-head",
+   "top": 5042,
+   "height": 44,
+   "heading": "",
+   "words": 2,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 11,
+   "tag": "div",
+   "cls": "footer-section",
+   "top": 5510,
+   "height": 188,
+   "heading": "",
+   "words": 12,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 12,
+   "tag": "div",
+   "cls": "footer-section",
+   "top": 5510,
+   "height": 150,
+   "heading": "",
+   "words": 9,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 13,
+   "tag": "div",
+   "cls": "footer-section",
+   "top": 5510,
+   "height": 74,
+   "heading": "",
+   "words": 5,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h3",
+   "text": "Traktiran Pengguna Baru",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Official Partner",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Lagi Banyak Diminati",
+   "px": 20
+  },
+  {
+   "tag": "h1",
+   "text": "ruparupa: Tempat Belanja Kebutuhan Rumah, Gaya Hidup, dan Hobi Terlengkap & Berkualitas di Indonesia",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Top Kategori Furnitur",
+   "px": 26
+  },
+  {
+   "tag": "h3",
+   "text": "Top Kategori Rak & Penyimpanan",
+   "px": 26
+  },
+  {
+   "tag": "h3",
+   "text": "Top Kategori Elektronik & Gadget",
+   "px": 26
+  },
+  {
+   "tag": "h3",
+   "text": "Top Kategori Perlengkapan Rumah Tangga",
+   "px": 26
+  },
+  {
+   "tag": "h3",
+   "text": "Top Kategori Perlengkapan Kamar Tidur & Kamar Mandi",
+   "px": 26
+  },
+  {
+   "tag": "h3",
+   "text": "Top Kategori Dapur",
+   "px": 26
+  },
+  {
+   "tag": "h3",
+   "text": "Top Kategori Peralatan Kesehatan",
+   "px": 26
+  },
+  {
+   "tag": "h3",
+   "text": "Top Kategori Mainan Anak",
+   "px": 26
+  },
+  {
+   "tag": "h3",
+   "text": "Top Kategori Lainnya",
+   "px": 26
+  },
+  {
+   "tag": "h3",
+   "text": "Artikel Rekomendasi",
+   "px": 26
+  },
+  {
+   "tag": "h3",
+   "text": "Kategori Furniture Selma",
+   "px": 26
+  }
+ ],
+ "nav": [],
+ "ctas": [
+  {
+   "text": "Masuk",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(242, 106, 36)",
+   "radius": "4px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "Daftar",
+   "bg": "rgb(242, 106, 36)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "Lihat Semua Inspirasi",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(83, 86, 95)",
+   "radius": "12px",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "Botol Minum",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(49, 51, 57)",
+   "radius": "8px",
+   "h": 83,
+   "above": true
+  },
+  {
+   "text": "Kipas Portable",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(49, 51, 57)",
+   "radius": "8px",
+   "h": 83,
+   "above": true
+  },
+  {
+   "text": "Pakaian",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(49, 51, 57)",
+   "radius": "8px",
+   "h": 83,
+   "above": true
+  },
+  {
+   "text": "Furnitur",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(49, 51, 57)",
+   "radius": "0px",
+   "h": 47,
+   "above": true
+  },
+  {
+   "text": "Lihat Semua",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 24,
+   "above": true
+  },
+  {
+   "text": "Kirim",
+   "bg": "rgb(242, 106, 36)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px 4px 4px 0px",
+   "h": 41,
+   "above": false
+  },
+  {
+   "text": "Baca Selengkapnya",
+   "bg": "rgb(242, 106, 36)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 36,
+   "above": false
+  }
+ ],
+ "prices": [
+  "Rp\n529.000",
+  "Rp699.000",
+  "Rp\n139.000",
+  "Rp199.000",
+  "Rp\n79.600",
+  "Rp\n29.000",
+  "Rp59.000",
+  "Rp 249.000",
+  "Rp 120.000",
+  "Rp 229.000",
+  "Rp 112.000",
+  "Rp 69.900",
+  "Rp 12.200",
+  "Rp 259.900",
+  "Rp 49.900",
+  "Rp 39.000",
+  "Rp 12.000",
+  "Rp 59.000",
+  "Rp 299.000",
+  "Rp 114.900"
+ ],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "email",
+     "name": "newsletter-email",
+     "ph": "Email kamu di sini",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": ""
+  }
+ ],
+ "images": {
+  "count": 352,
+  "withAlt": 340,
+  "lazy": 0,
+  "svgInline": 19,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://assets.ruparupa.io/v3/static/homepage/desktop/icon/icon-phone.svg",
+    "w": 16,
+    "h": 16,
+    "alt": "Phone Icon"
+   },
+   {
+    "src": "https://cdn.ruparupa.io/promotion/ruparupa/asset/DeskWeb_On_All_Pages_216_40.svg",
+    "w": 118,
+    "h": 22,
+    "alt": "ruparupa logo"
+   },
+   {
+    "src": "https://assets.ruparupa.io/v3/static/homepage/desktop/icon/search-primary-toyskingdomonline.svg",
+    "w": 16,
+    "h": 16,
+    "alt": "Search Icon"
+   },
+   {
+    "src": "https://assets.ruparupa.io/v3/static/homepage/desktop/icon/cart-secondary.svg",
+    "w": 24,
+    "h": 24,
+    "alt": "Cart Icon"
+   },
+   {
+    "src": "https://assets.ruparupa.io/v3/static/homepage/desktop/icon/notification-secondary.svg",
+    "w": 24,
+    "h": 24,
+    "alt": "Notification Icon"
+   },
+   {
+    "src": "https://cdn.ruparupa.io/media/promotion/ruparupa/asset-cohesive/Logo-rewards-di-Profil.png",
+    "w": 100,
+    "h": 16,
+    "alt": "Page not available"
+   },
+   {
+    "src": "https://assets.ruparupa.io/v3/static/homepage/desktop/icon/voucher-bundle-v4.svg",
+    "w": 24,
+    "h": 24,
+    "alt": "Voucher"
+   },
+   {
+    "src": "https://assets.ruparupa.io/v3/static/homepage/desktop/icon/close-dark.svg",
+    "w": 24,
+    "h": 24,
+    "alt": "Close"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Inter",
+  "headingPx": 24,
+  "headingWeight": "700",
+  "headingTransform": "none",
+  "body": "Inter",
+  "bodyPx": 12,
+  "mono": [],
+  "ratio": 2
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(83, 86, 95)",
+  "primaryCta": "rgb(255, 255, 255)"
+ },
+ "surface": {
+  "radii": [
+   "8px x24",
+   "4px x3",
+   "9999px x2",
+   "12px x1"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 46,
+  "cssAnimationRules": 20,
+  "keyframes": 11,
+  "keyframeNames": [
+   "tw-fade-slide-in",
+   "tw-fade-slide-out",
+   "tw-pulse",
+   "tw-rr-business-intro",
+   "tw-rr-business-shine",
+   "modalanimate",
+   "countingBar",
+   "fadeIn",
+   "slideIn",
+   "swiper-preloader-spin",
+   "react-loading-skeleton"
+  ],
+  "transitionProps": [
+   "opacity x17",
+   "transform x12",
+   "all x10",
+   "background-color x4"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 2,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 1,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "BUTTON. button tw-z-1 button--big but",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Masuk",
+    "changes": {
+     "backgroundColor": [
+      "rgb(255, 255, 255)",
+      "rgb(174, 63, 6)"
+     ],
+     "color": [
+      "rgb(242, 106, 36)",
+      "rgb(255, 255, 255)"
+     ],
+     "borderColor": [
+      "rgb(242, 106, 36)",
+      "rgb(174, 63, 6)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Daftar",
+    "changes": {
+     "backgroundColor": [
+      "rgb(242, 106, 36)",
+      "rgb(174, 63, 6)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "BUTTON.tw-absolute -tw-left-4 tw-shad",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "BUTTON. tw-absolute -tw-right-4 tw-sh",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "BUTTON.swiper-slider-next tw-absolute",
+    "changes": {},
+    "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0."
+   },
+   {
+    "el": "Lihat Semua",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "BUTTON.swiper-slider-next-tpb tw-abso",
+    "changes": {},
+    "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0."
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": true,
+  "h1Px": 24,
+  "stickyBottom": false
+ }
+}

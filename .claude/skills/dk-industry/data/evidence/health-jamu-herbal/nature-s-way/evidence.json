@@ -1,0 +1,367 @@
+{
+ "url": "https://www.naturesway.com.au",
+ "slug": "www-naturesway-com-au",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Nature's Way | Australian Vitamins & Supplements",
+ "description": "Proudly 100% Australian Family-Owned. With over 50 years of experience, Nature’s Way delivers specially formulated supplements and health foods—crafted with scientific innovation and trusted by families across generations.",
+ "lang": "en",
+ "docHeight": 7061,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "page-header type4",
+   "top": 0,
+   "height": 103,
+   "heading": "",
+   "words": 14,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 4,
+   "buttons": 3
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "sections nav-sections",
+   "top": 47,
+   "height": 56,
+   "heading": "",
+   "words": 7,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 4,
+   "buttons": 2
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "section-items nav-sections-items mage-tabs-disabled",
+   "top": 47,
+   "height": 56,
+   "heading": "",
+   "words": 7,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 4,
+   "buttons": 2
+  },
+  {
+   "i": 3,
+   "tag": "div",
+   "cls": "section-item-content nav-sections-item-content",
+   "top": 47,
+   "height": 56,
+   "heading": "",
+   "words": 7,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 4,
+   "buttons": 2
+  },
+  {
+   "i": 4,
+   "tag": "footer",
+   "cls": "page-footer",
+   "top": 6064,
+   "height": 997,
+   "heading": "Join Us and Live Way Better",
+   "words": 109,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "Follow us on Instagram",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "Join Us and Live Way Better",
+   "px": 14
+  }
+ ],
+ "nav": [
+  "All Products",
+  "Health Need",
+  "Our Brands",
+  "Contact",
+  "Take the quiz",
+  "Search"
+ ],
+ "ctas": [
+  {
+   "text": "Take the quiz",
+   "bg": "rgb(255, 206, 46)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "23px",
+   "h": 32,
+   "above": true
+  },
+  {
+   "text": "View Products",
+   "bg": "rgb(255, 206, 46)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "23px",
+   "h": 42,
+   "above": true
+  },
+  {
+   "text": "Take the quiz",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "40px",
+   "h": 43,
+   "above": false
+  },
+  {
+   "text": "Learn More",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "40px",
+   "h": 43,
+   "above": false
+  },
+  {
+   "text": "Sign up",
+   "bg": "rgb(255, 206, 46)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "50px",
+   "h": 46,
+   "above": false
+  },
+  {
+   "text": "Stay Connected",
+   "bg": "rgb(255, 205, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "4px 4px 0px 0px",
+   "h": 50,
+   "above": true
+  },
+  {
+   "text": "Close teaser",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(119, 119, 119)",
+   "radius": "50%",
+   "h": 20,
+   "above": true
+  }
+ ],
+ "prices": [],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "email",
+     "name": "email",
+     "ph": "Your Email*",
+     "label": "Email",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "submit",
+     "name": "",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": ""
+  }
+ ],
+ "images": {
+  "count": 35,
+  "withAlt": 27,
+  "lazy": 12,
+  "svgInline": 2,
+  "video": 6,
+  "sample": [
+   {
+    "src": "https://www.naturesway.com.au/media/logo/stores/21/naturesway-logo.png",
+    "w": 105,
+    "h": 48,
+    "alt": "Naturesway"
+   },
+   {
+    "src": "https://www.naturesway.com.au/media/wysiwyg/naturesway/2026/feel-good.png",
+    "w": 555,
+    "h": 87,
+    "alt": "it's a feel good thing"
+   },
+   {
+    "src": "https://www.naturesway.com.au/media/wysiwyg/naturesway/2026/energy-icon-333.png",
+    "w": 65,
+    "h": 63,
+    "alt": ""
+   },
+   {
+    "src": "https://www.naturesway.com.au/media/wysiwyg/naturesway/2026/brain-icon-new.png",
+    "w": 55,
+    "h": 61,
+    "alt": ""
+   },
+   {
+    "src": "https://www.naturesway.com.au/media/catalog/product//tonicimages/P-9314807091804/675a05d3-a166-4102-8e8e-31ecd5a5a244.png",
+    "w": 186,
+    "h": 186,
+    "alt": "Nature's Way Wild Caught Fish Oil 1000mg 250s"
+   },
+   {
+    "src": "https://www.naturesway.com.au/media/catalog/product//tonicimages/P-9314807088279/15984589799454.png",
+    "w": 186,
+    "h": 186,
+    "alt": "Nature's Way Complete Daily Multivitamin 250s"
+   },
+   {
+    "src": "https://www.naturesway.com.au/media/catalog/product//tonicimages/P-9314807009830/11567981690910.png",
+    "w": 298,
+    "h": 298,
+    "alt": "Nature's Way Sugarless Vitamin C 500mg 500s"
+   },
+   {
+    "src": "https://www.naturesway.com.au/media/catalog/product//tonicimages/P-9314807052003/ef3c2e03-cd7f-4ea2-8707-67b7e23017dd.png",
+    "w": 186,
+    "h": 186,
+    "alt": "Nature's Way Adult Vita Gummies Hair, Skin & Nails "
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Montserrat",
+  "headingPx": 30,
+  "headingWeight": "500",
+  "headingTransform": "none",
+  "body": "Montserrat",
+  "bodyPx": 16,
+  "mono": [],
+  "ratio": 1.9
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(78, 34, 70)",
+  "primaryCta": "rgb(255, 206, 46)"
+ },
+ "surface": {
+  "radii": [
+   "50% x17",
+   "23px x2",
+   "40px x2",
+   "50px x1"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0.3) 4px 3px 6px 0px x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 116,
+  "cssAnimationRules": 39,
+  "keyframes": 83,
+  "keyframeNames": [
+   "loading",
+   "testimonialsSlideInUp",
+   "fadeInDown",
+   "fadeInDown",
+   "fadeOutUp",
+   "fadeOutUp",
+   "run",
+   "btnAnimationLtR",
+   "btnAnimationLtRLink",
+   "btnAnimationRtL",
+   "btnAnimationRtLLink",
+   "btnAnimationRtLPadding"
+  ],
+  "transitionProps": [
+   "all x37",
+   "transform x20",
+   "opacity x18",
+   "left x11"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 1,
+  "libs": [
+   "AOS"
+  ],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 2,
+  "hoverProbe": [
+   {
+    "el": "All Products",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(255, 207, 1)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(255, 207, 1)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "VIEW ALL PRODUCTS",
+    "changes": {
+     "backgroundColor": [
+      "rgb(255, 206, 46)",
+      "rgba(0, 0, 0, 0)"
+     ]
+    },
+    "transition": "0.2s"
+   },
+   {
+    "el": "Health Need",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "BUTTON.needsclick klaviyo-close-form ",
+    "changes": {
+     "backgroundColor": [
+      "rgb(255, 255, 255)",
+      "rgb(255, 207, 1)"
+     ],
+     "color": [
+      "rgb(119, 119, 119)",
+      "rgb(255, 255, 255)"
+     ],
+     "borderColor": [
+      "rgb(119, 119, 119)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "none"
+   },
+   {
+    "el": "Continue",
+    "changes": {},
+    "transition": "none"
+   },
+   {
+    "el": "No thanks",
+    "changes": {},
+    "transition": "none"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 16,
+  "stickyBottom": true
+ }
+}

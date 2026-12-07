@@ -1,0 +1,601 @@
+{
+ "url": "https://desawisatapentingsari.com",
+ "slug": "desawisatapentingsari-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Desa Wisata Pentingsari | Wisata Budaya & Alam di Lereng Merapi",
+ "description": "Desa Wisata Pentingsari di lereng Merapi menawarkan pengalaman wisata budaya, alam, dan kehidupan desa yang otentik dan dikelola oleh masyarakat lokal.",
+ "lang": "en-US",
+ "docHeight": 8056,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "elementor elementor-207 elementor-location-header",
+   "top": 0,
+   "height": 75,
+   "heading": "",
+   "words": 7,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 5,
+   "buttons": 2
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "elementor elementor-95",
+   "top": -15,
+   "height": 7573,
+   "heading": "Mengalami Kehidupan Desa, Menyatu dengan Alam dan Budaya",
+   "words": 1446,
+   "images": 20,
+   "svgs": 72,
+   "bgImage": false,
+   "cards": 64,
+   "buttons": 17
+  },
+  {
+   "i": 2,
+   "tag": "footer",
+   "cls": "elementor elementor-267 elementor-location-footer",
+   "top": 7558,
+   "height": 497,
+   "heading": "Quick Links",
+   "words": 58,
+   "images": 1,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 5,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Mengalami Kehidupan Desa, Menyatu dengan Alam dan Budaya",
+   "px": 64
+  },
+  {
+   "tag": "h2",
+   "text": "About Us",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Tumbuh Bersama Alam, Budaya, dan Masyarakat",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "Paket Wisata",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Paket Wisata Budaya & Alam",
+   "px": 48
+  },
+  {
+   "tag": "h3",
+   "text": "Budaya & Tradisi",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "Alam & Petualangan",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "Pertanian & UMKM Lokal",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "Why Choose Us",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Pengalaman Wisata Otentik Berbasis Alam dan Budaya",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "Berbasis Alam & Berkelanjutan",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "Dikelola oleh Masyarakat Lokal",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "Budaya Otentik & Hidup",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "Paket Wisata",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Atraksi Wisata",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "Jelajah Desa",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Bola Lumpur",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Gamelan & Kesenian Jawa",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Wayang Suket",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Rasakan Pengalaman Tinggal di Desa Wisata Pentingsari",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "Testimonials",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Pengalaman Berkesan dari Para Pengunjung",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "Faq",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Pertanyaan yang Sering Diajukan Wisatawan",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "Artikel",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Cerita & Informasi Terbaru dari Desa Wisata Pentingsari",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "Peran Perempuan dalam Pengembangan Desa Wisata Pentingsari",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Dari Dua Sungai hingga Kenduri: Keunikan Desa Wisata Pentingsari",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Gotong Royong Warga Pentingsari dalam Menjaga Kebersihan Lingkungan Desa",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Quick Links",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "Kontak",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "Alamat",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Email",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Telepon",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Gallery",
+   "px": 30
+  }
+ ],
+ "nav": [
+  "Home",
+  "Artikel",
+  "Events",
+  "Gallery",
+  "Kontak",
+  "EN",
+  "ID"
+ ],
+ "ctas": [
+  {
+   "text": "Hubungi Kami",
+   "bg": "rgb(79, 104, 57)",
+   "color": "rgb(250, 250, 250)",
+   "radius": "24px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "Lihat Profil Desa",
+   "bg": "rgb(250, 250, 250)",
+   "color": "rgb(79, 104, 57)",
+   "radius": "24px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "Budaya & Tradisi",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(250, 250, 250)",
+   "radius": "24px",
+   "h": 31,
+   "above": true
+  },
+  {
+   "text": "Live-In Homestay",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(250, 250, 250)",
+   "radius": "24px",
+   "h": 31,
+   "above": true
+  },
+  {
+   "text": "Eco Tourism",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(250, 250, 250)",
+   "radius": "24px",
+   "h": 31,
+   "above": true
+  },
+  {
+   "text": "Jelajahi Wisata",
+   "bg": "rgb(79, 104, 57)",
+   "color": "rgb(250, 250, 250)",
+   "radius": "24px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "Reservasi",
+   "bg": "rgb(79, 104, 57)",
+   "color": "rgb(250, 250, 250)",
+   "radius": "24px",
+   "h": 44,
+   "above": false
+  },
+  {
+   "text": "Reservasi",
+   "bg": "rgb(79, 104, 57)",
+   "color": "rgb(250, 250, 250)",
+   "radius": "24px",
+   "h": 44,
+   "above": false
+  },
+  {
+   "text": "Reservasi",
+   "bg": "rgb(79, 104, 57)",
+   "color": "rgb(250, 250, 250)",
+   "radius": "24px",
+   "h": 44,
+   "above": false
+  },
+  {
+   "text": "Reservasi",
+   "bg": "rgb(79, 104, 57)",
+   "color": "rgb(250, 250, 250)",
+   "radius": "24px",
+   "h": 44,
+   "above": false
+  },
+  {
+   "text": "Hubungi Kami",
+   "bg": "rgb(79, 104, 57)",
+   "color": "rgb(250, 250, 250)",
+   "radius": "24px",
+   "h": 44,
+   "above": false
+  },
+  {
+   "text": "Hubungi Kami",
+   "bg": "rgb(79, 104, 57)",
+   "color": "rgb(250, 250, 250)",
+   "radius": "24px",
+   "h": 44,
+   "above": false
+  },
+  {
+   "text": "Apakah tersedia paket wisata untuk rombongan?",
+   "bg": "rgb(246, 246, 246)",
+   "color": "rgb(79, 104, 57)",
+   "radius": "8px 8px 0px 0px",
+   "h": 55,
+   "above": false
+  },
+  {
+   "text": "Aktivitas apa saja yang bisa dilakukan di Desa Wisata Pentin",
+   "bg": "rgb(246, 246, 246)",
+   "color": "rgb(49, 49, 49)",
+   "radius": "8px",
+   "h": 84,
+   "above": false
+  },
+  {
+   "text": "Apakah wisatawan bisa menginap di Desa Wisata Pentingsari?",
+   "bg": "rgb(246, 246, 246)",
+   "color": "rgb(49, 49, 49)",
+   "radius": "8px",
+   "h": 57,
+   "above": false
+  },
+  {
+   "text": "Bagaimana cara melakukan reservasi atau mendapatkan informas",
+   "bg": "rgb(246, 246, 246)",
+   "color": "rgb(49, 49, 49)",
+   "radius": "8px",
+   "h": 84,
+   "above": false
+  },
+  {
+   "text": "Berapa minimal jumlah peserta untuk mengikuti paket wisata?",
+   "bg": "rgb(246, 246, 246)",
+   "color": "rgb(49, 49, 49)",
+   "radius": "8px",
+   "h": 57,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 24,
+  "withAlt": 5,
+  "lazy": 17,
+  "svgInline": 75,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://desawisatapentingsari.com/wp-content/uploads/2025/12/cropped-Logo_DewiPeri-removebg-preview.png",
+    "w": 100,
+    "h": 45,
+    "alt": ""
+   },
+   {
+    "src": "https://desawisatapentingsari.com/wp-content/plugins/gtranslate/flags/svg/en-us.svg",
+    "w": 24,
+    "h": 18,
+    "alt": "en"
+   },
+   {
+    "src": "https://desawisatapentingsari.com/wp-content/plugins/gtranslate/flags/svg/id.svg",
+    "w": 24,
+    "h": 18,
+    "alt": "id"
+   },
+   {
+    "src": "https://desawisatapentingsari.com/wp-content/uploads/2025/12/4.jpg",
+    "w": 51,
+    "h": 51,
+    "alt": ""
+   },
+   {
+    "src": "https://desawisatapentingsari.com/wp-content/uploads/2025/12/3.jpg",
+    "w": 51,
+    "h": 51,
+    "alt": ""
+   },
+   {
+    "src": "https://desawisatapentingsari.com/wp-content/uploads/2025/12/2.jpg",
+    "w": 51,
+    "h": 51,
+    "alt": ""
+   },
+   {
+    "src": "https://desawisatapentingsari.com/wp-content/uploads/2025/12/1.jpg",
+    "w": 51,
+    "h": 51,
+    "alt": ""
+   },
+   {
+    "src": "https://desawisatapentingsari.com/wp-content/uploads/2025/12/belajar-gamelan.jpg",
+    "w": 363,
+    "h": 204,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Manrope",
+  "headingPx": 64,
+  "headingWeight": "500",
+  "headingTransform": "none",
+  "body": "Inter",
+  "bodyPx": 16,
+  "mono": [
+   "Manrope"
+  ],
+  "ratio": 4
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(49, 49, 49)",
+  "link": "rgb(23, 23, 23)",
+  "primaryCta": "rgb(79, 104, 57)"
+ },
+ "surface": {
+  "radii": [
+   "24px x20",
+   "50% x11",
+   "8px x10",
+   "1000px x4"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0.5) 0px 0px 0px 0px x6",
+   "rgba(0, 0, 0, 0.25) 0px 6px 18px 0px x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 303,
+  "cssAnimationRules": 46,
+  "keyframes": 600,
+  "keyframeNames": [
+   "fa-spin",
+   "fa-spin",
+   "fadeOut",
+   "eicon-spin",
+   "fadeInLeft",
+   "fadeInUp",
+   "fadeInRight",
+   "fadeIn",
+   "swiper-preloader-spin",
+   "open-frame",
+   "open-toast",
+   "timer"
+  ],
+  "transitionProps": [
+   "all x189",
+   "opacity x36",
+   "transform x32",
+   "-webkit-transform x14"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 2,
+  "libs": [
+   "Swiper"
+  ],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 7,
+  "hoverProbe": [
+   {
+    "el": "Artikel",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(246, 246, 246)"
+     ],
+     "color": [
+      "rgb(250, 250, 250)",
+      "rgb(79, 104, 57)"
+     ],
+     "borderColor": [
+      "rgb(250, 250, 250)",
+      "rgb(79, 104, 57)"
+     ]
+    },
+    "transition": "0.4s"
+   },
+   {
+    "el": "Events",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgba(246, 246, 246, 1)"
+     ],
+     "color": [
+      "rgb(250, 250, 250)",
+      "rgb(79, 104, 57)"
+     ],
+     "borderColor": [
+      "rgb(250, 250, 250)",
+      "rgb(79, 104, 57)"
+     ]
+    },
+    "transition": "0.4s"
+   },
+   {
+    "el": "Gallery",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgba(246, 246, 246, 1)"
+     ],
+     "color": [
+      "rgb(250, 250, 250)",
+      "rgb(79, 104, 57)"
+     ],
+     "borderColor": [
+      "rgb(250, 250, 250)",
+      "rgb(79, 104, 57)"
+     ]
+    },
+    "transition": "0.4s"
+   },
+   {
+    "el": "Kontak",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgba(246, 246, 246, 1)"
+     ],
+     "color": [
+      "rgb(250, 250, 250)",
+      "rgb(79, 104, 57)"
+     ],
+     "borderColor": [
+      "rgb(250, 250, 250)",
+      "rgb(79, 104, 57)"
+     ]
+    },
+    "transition": "0.4s"
+   },
+   {
+    "el": "Hubungi Kami",
+    "changes": {},
+    "transition": "0.4s"
+   },
+   {
+    "el": "Lihat Profil Desa",
+    "changes": {},
+    "transition": "0.4s"
+   },
+   {
+    "el": "Budaya & Tradisi",
+    "changes": {},
+    "transition": "0.3s"
+   },
+   {
+    "el": "Live-In Homestay",
+    "changes": {},
+    "transition": "0.3s"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 36,
+  "stickyBottom": false
+ }
+}

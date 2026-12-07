@@ -1,0 +1,605 @@
+{
+ "url": "https://www.herbalife.co.id",
+ "slug": "www-herbalife-co-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Herbalife Indonesia: Global Leaders in Nutrition & Health",
+ "description": "Welcome to Herbalife Indonesia! A global wellness community, with over 40 years of experience. Explore our premium products, healthy tips, and join the community!\n",
+ "lang": "en-ID",
+ "docHeight": 5260,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "experiencefragment aem-GridColumn aem-GridColumn--default--1",
+   "top": 0,
+   "height": 102,
+   "heading": "",
+   "words": 10,
+   "images": 8,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 4
+  },
+  {
+   "i": 1,
+   "tag": "header",
+   "cls": "h1-header-layout",
+   "top": 0,
+   "height": 102,
+   "heading": "",
+   "words": 10,
+   "images": 8,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 4
+  },
+  {
+   "i": 2,
+   "tag": "footer",
+   "cls": "experiencefragment aem-GridColumn aem-GridColumn--default--1",
+   "top": 4667,
+   "height": 593,
+   "heading": "",
+   "words": 88,
+   "images": 12,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "footer",
+   "cls": "h1-footer-layout-wrapper page-gutter",
+   "top": 4667,
+   "height": 593,
+   "heading": "",
+   "words": 88,
+   "images": 12,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "div",
+   "cls": "h1-footer-directory-section",
+   "top": 4737,
+   "height": 255,
+   "heading": "",
+   "words": 13,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "div",
+   "cls": "h1-footer-directory-link-section",
+   "top": 4780,
+   "height": 80,
+   "heading": "",
+   "words": 11,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "div",
+   "cls": "h1-footer-directory-section",
+   "top": 4737,
+   "height": 255,
+   "heading": "",
+   "words": 18,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 7,
+   "tag": "div",
+   "cls": "h1-footer-directory-link-section",
+   "top": 4780,
+   "height": 212,
+   "heading": "",
+   "words": 16,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 8,
+   "tag": "div",
+   "cls": "h1-footer-directory-section",
+   "top": 4737,
+   "height": 255,
+   "heading": "",
+   "words": 4,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 9,
+   "tag": "div",
+   "cls": "h1-footer-directory-link-section",
+   "top": 4780,
+   "height": 24,
+   "heading": "",
+   "words": 2,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 10,
+   "tag": "div",
+   "cls": "h1-footer-directory-section",
+   "top": 4737,
+   "height": 255,
+   "heading": "",
+   "words": 6,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 11,
+   "tag": "div",
+   "cls": "h1-footer-directory-link-section",
+   "top": 4780,
+   "height": 52,
+   "heading": "",
+   "words": 4,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Fuel Like Ronaldo",
+   "px": 50
+  },
+  {
+   "tag": "h1",
+   "text": "Protein and nutrients that power you",
+   "px": 50
+  },
+  {
+   "tag": "h1",
+   "text": "Power of community",
+   "px": 50
+  },
+  {
+   "tag": "h1",
+   "text": "Celebrating female grit and passion for 20 years",
+   "px": 50
+  },
+  {
+   "tag": "h2",
+   "text": "Small Steps, Big Results: Sustainable Changes for the New Year",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Easy Tips To Reset and Prioritise Your Health This Year",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Tips for Eating Healthy and Avoiding Weight Gain During the Holidays",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Stay Fit This Holiday Season: 10 Essential Tips for Motivation and Success",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "​​Meal Replacement Shakes: Can They Help You Lose Weight?​",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "​​Stay Hydrated and Stay Healthy: How Water Supports Immunity​",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Berry Blast Shake",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "10 Heart-Healthy Foods and Snacks to Add to Your Grocery List",
+   "px": 20
+  }
+ ],
+ "nav": [
+  "Achieve Your Goals",
+  "Products",
+  "Wellness Resources",
+  "Business Opportunity",
+  "About Herbalife"
+ ],
+ "ctas": [
+  {
+   "text": "Achieve Your Goals",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(38, 100, 49)",
+   "radius": "0px",
+   "h": 42,
+   "above": true
+  },
+  {
+   "text": "Products",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(38, 100, 49)",
+   "radius": "0px",
+   "h": 42,
+   "above": true
+  },
+  {
+   "text": "About Herbalife",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(38, 100, 49)",
+   "radius": "0px",
+   "h": 42,
+   "above": true
+  },
+  {
+   "text": "Learn More",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(38, 100, 49)",
+   "radius": "74px",
+   "h": 48,
+   "above": true
+  },
+  {
+   "text": "Learn More",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(38, 100, 49)",
+   "radius": "74px",
+   "h": 48,
+   "above": true
+  },
+  {
+   "text": "Learn More",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(38, 100, 49)",
+   "radius": "74px",
+   "h": 48,
+   "above": true
+  },
+  {
+   "text": "Learn More",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(38, 100, 49)",
+   "radius": "74px",
+   "h": 48,
+   "above": true
+  },
+  {
+   "text": "1",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "50%",
+   "h": 12,
+   "above": false
+  },
+  {
+   "text": "2",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "50%",
+   "h": 12,
+   "above": false
+  },
+  {
+   "text": "3",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "50%",
+   "h": 12,
+   "above": false
+  },
+  {
+   "text": "4",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "50%",
+   "h": 12,
+   "above": false
+  },
+  {
+   "text": "Learn More",
+   "bg": "rgb(38, 100, 49)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "74px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Previous",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(116, 115, 110)",
+   "radius": "0px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Daily Nutrition & Health Small Steps, Big Results: Sustainab",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(32, 32, 224)",
+   "radius": "0px",
+   "h": 730,
+   "above": false
+  },
+  {
+   "text": "Healthy Weight Easy Tips To Reset and Prioritise Your Health",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(32, 32, 224)",
+   "radius": "0px",
+   "h": 730,
+   "above": false
+  },
+  {
+   "text": "Daily Nutrition & Health Tips for Eating Healthy and Avoidin",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(32, 32, 224)",
+   "radius": "0px",
+   "h": 730,
+   "above": false
+  },
+  {
+   "text": "Fitness & Performance Stay Fit This Holiday Season: 10 Essen",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(32, 32, 224)",
+   "radius": "0px",
+   "h": 730,
+   "above": false
+  },
+  {
+   "text": "Healthy Weight ​​Meal Replacement Shakes: Can They Help You ",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(32, 32, 224)",
+   "radius": "0px",
+   "h": 730,
+   "above": false
+  },
+  {
+   "text": "Daily Nutrition & Health ​​Stay Hydrated and Stay Healthy: H",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(32, 32, 224)",
+   "radius": "0px",
+   "h": 730,
+   "above": false
+  },
+  {
+   "text": "Healthy Weight Berry Blast Shake Read More",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(32, 32, 224)",
+   "radius": "0px",
+   "h": 730,
+   "above": false
+  },
+  {
+   "text": "Daily Nutrition & Health 10 Heart-Healthy Foods and Snacks t",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(32, 32, 224)",
+   "radius": "0px",
+   "h": 730,
+   "above": false
+  },
+  {
+   "text": "Next",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(38, 100, 49)",
+   "radius": "0px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Reject Cookies",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(38, 100, 49)",
+   "radius": "32px",
+   "h": 50,
+   "above": true
+  },
+  {
+   "text": "Accept Cookies",
+   "bg": "rgb(38, 100, 49)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "32px",
+   "h": 50,
+   "above": true
+  },
+  {
+   "text": "Cookie Settings",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(38, 100, 49)",
+   "radius": "32px",
+   "h": 50,
+   "above": true
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 34,
+  "withAlt": 30,
+  "lazy": 30,
+  "svgInline": 7,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://www.herbalife.com/dmassets/global-reusable-assets/brandmark-logo/h1-header-logo.png?qlt=85&fmt=webp-alpha",
+    "w": 145,
+    "h": 40,
+    "alt": "Refer to the Style Guide for directions on usage. If this color does not work, y"
+   },
+   {
+    "src": "",
+    "w": 716,
+    "h": 1075,
+    "alt": ""
+   },
+   {
+    "src": "https://www.herbalife.com/dmassets/global-reusable-assets/homepage-banners/sa-ronaldo-drinking-CR7.jpg:desktop-w939h820-114?qlt=85&wid=939&f",
+    "w": 750,
+    "h": 796,
+    "alt": "Herbalife branded image of Cristiano Ronaldo drinking CR7 from a branded CR7 sha"
+   },
+   {
+    "src": "",
+    "w": 716,
+    "h": 1075,
+    "alt": ""
+   },
+   {
+    "src": "https://www.herbalife.com/dmassets/global-reusable-assets/images/brand-lifestyle/li-woman-smiling-with-f1-shake-van.jpg?qlt=85&fmt=webp-alph",
+    "w": 750,
+    "h": 796,
+    "alt": "Woman smiling about to enjoy a Herbalife vanilla protein shake in the kitchen."
+   },
+   {
+    "src": "",
+    "w": 716,
+    "h": 1075,
+    "alt": ""
+   },
+   {
+    "src": "https://www.herbalife.com/dmassets/market-reusable-assets/apac/indonesia/banners/fi-herbalife-indonesia-fitness-community.jpg?qlt=85&fmt=web",
+    "w": 750,
+    "h": 796,
+    "alt": "herbalife indonesia fitness community"
+   },
+   {
+    "src": "",
+    "w": 716,
+    "h": 1075,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "H1Font",
+  "headingPx": 50,
+  "headingWeight": "400",
+  "headingTransform": "none",
+  "body": "H1Font",
+  "bodyPx": 68,
+  "mono": [],
+  "ratio": 0.7
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(32, 32, 32)",
+  "link": "rgb(32, 32, 224)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "8px x22",
+   "50% x8",
+   "30px x8",
+   "74px x5"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 294,
+  "cssAnimationRules": 25,
+  "keyframes": 40,
+  "keyframeNames": [
+   "cmp-search__loading-indicator-spin",
+   "fade-in-container",
+   "fade-in-container",
+   "fade-in-text",
+   "fade-in-text",
+   "bounce-in-right",
+   "bounce-in-right",
+   "bounce-in-left",
+   "bounce-in-left",
+   "move-out-right",
+   "move-out-right",
+   "move-out-left"
+  ],
+  "transitionProps": [
+   "all x220",
+   "opacity x18",
+   "transform x10",
+   "visibility x10"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 1,
+  "scrollRevealElements": 1,
+  "hoverProbe": [
+   {
+    "el": "Reject Cookies",
+    "changes": {
+     "opacity": [
+      "1",
+      "0.7"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Accept Cookies",
+    "changes": {
+     "opacity": [
+      "1",
+      "0.7"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Cookie Settings",
+    "changes": {
+     "opacity": [
+      "1",
+      "0.7"
+     ]
+    },
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 50,
+  "stickyBottom": false
+ }
+}

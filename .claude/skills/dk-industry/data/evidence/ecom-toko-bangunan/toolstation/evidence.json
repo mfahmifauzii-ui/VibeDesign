@@ -1,0 +1,329 @@
+{
+ "url": "https://www.toolstation.com",
+ "slug": "www-toolstation-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Toolstation | Low prices on 25,000+ trade quality products",
+ "description": "Low prices on 25,000+ trade power tools, heating and plumbing supplies, hardware and more | Click and Collect at 550+ stores | FREE delivery on orders over £40",
+ "lang": "en-GB",
+ "docHeight": 2695,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "z-30 sticky lg:relative top-0 border-b-[7px] border-yellow t",
+   "top": 137,
+   "height": 92,
+   "heading": "",
+   "words": 7,
+   "images": 1,
+   "svgs": 10,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 6
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "hidden lg:flex mb-0 bg-legacy-grey-default overflow-hidden f",
+   "top": 192,
+   "height": 40,
+   "heading": "",
+   "words": 33,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "footer",
+   "cls": "font-gilroy",
+   "top": 2097,
+   "height": 598,
+   "heading": "All Departments",
+   "words": 1061,
+   "images": 16,
+   "svgs": 5,
+   "bgImage": false,
+   "cards": 50,
+   "buttons": 4
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "Shop by Brand",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Get sorted with what you need",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Over 25,000 trade quality products",
+   "px": 24
+  }
+ ],
+ "nav": [
+  "Deals",
+  "All Deals",
+  "Adhesives & Sealants",
+  "Automotive",
+  "Bathrooms",
+  "Central Heating Supplies",
+  "Cleaning & Pest Control",
+  "Construction & Insulation",
+  "Electrical Supplies & Accessories",
+  "Hand Tools",
+  "Ironmongery",
+  "Kitchens",
+  "Ladders & Storage"
+ ],
+ "ctas": [
+  {
+   "text": "Set Store",
+   "bg": "rgb(6, 92, 171)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "7.5px",
+   "h": 50,
+   "above": true
+  },
+  {
+   "text": "Sign in / Register",
+   "bg": "rgb(6, 92, 171)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "7.5px",
+   "h": 50,
+   "above": true
+  },
+  {
+   "text": "Trolley",
+   "bg": "rgb(6, 92, 171)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "7.5px",
+   "h": 50,
+   "above": true
+  },
+  {
+   "text": "Read more",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(6, 92, 171)",
+   "radius": "0px",
+   "h": 24,
+   "above": false
+  },
+  {
+   "text": "Buying From Us",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 21,
+   "above": false
+  },
+  {
+   "text": "Company Information & Policies",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 21,
+   "above": false
+  },
+  {
+   "text": "Trade Account",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 21,
+   "above": false
+  },
+  {
+   "text": "Useful Guides",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 21,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 41,
+  "withAlt": 41,
+  "lazy": 32,
+  "svgInline": 19,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://cdn.toolstation.com/assets/toolstation-logo-halo.svg",
+    "w": 200,
+    "h": 49,
+    "alt": "Toolstation logo"
+   },
+   {
+    "src": "https://cdn.toolstation.com/content/tsclub.svg",
+    "w": 73,
+    "h": 25,
+    "alt": "5% OFF +"
+   },
+   {
+    "src": "https://cdn.toolstation.com/content/Delivery_web_icon.svg",
+    "w": 35,
+    "h": 25,
+    "alt": "FREE DELIVERY"
+   },
+   {
+    "src": "https://cdn.toolstation.com/content/collection_web_icon.svg",
+    "w": 29,
+    "h": 25,
+    "alt": "CLICK & COLLECT"
+   },
+   {
+    "src": "https://cdn.toolstation.com/content/FT_truck.svg",
+    "w": 51,
+    "h": 25,
+    "alt": "FAST TRACK via app"
+   },
+   {
+    "src": "https://cdn.toolstation.com/content/wk49-gifting-wrap-up-winter-final-v2-top-banner.jpg",
+    "w": 1280,
+    "h": 269,
+    "alt": "Gifting"
+   },
+   {
+    "src": "https://cdn.toolstation.com/content/wk49-save-25-hand-tools-gifting-33hp.jpg",
+    "w": 405,
+    "h": 354,
+    "alt": "Hand Tools Gifting Deals"
+   },
+   {
+    "src": "https://cdn.toolstation.com/content/wk49-lights-up-christmas-lights-33hp.jpg",
+    "w": 405,
+    "h": 354,
+    "alt": "Christmas Lights"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Gilroy",
+  "headingPx": 32,
+  "headingWeight": "700",
+  "headingTransform": "none",
+  "body": "Gilroy",
+  "bodyPx": 13,
+  "mono": [],
+  "ratio": 2.5
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(0, 0, 0)",
+  "primaryCta": "rgb(6, 92, 171)"
+ },
+ "surface": {
+  "radii": [
+   "3.75px x5",
+   "7.5px x3"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 134,
+  "cssAnimationRules": 28,
+  "keyframes": 21,
+  "keyframeNames": [
+   "tick-607df802",
+   "ring-rotate-de1cff11",
+   "ring-dash-de1cff11",
+   "fadeSlideIn-9541774a",
+   "marquee-loop-c17ad870",
+   "dot-bounce-65caae16",
+   "dot-pulse-65caae16",
+   "pulse",
+   "spin",
+   "border-angle-rotate",
+   "spin-47945ad9",
+   "pulse-b5a435f1"
+  ],
+  "transitionProps": [
+   "opacity x70",
+   "transform x43",
+   "all x39",
+   "border-color x16"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 3,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "BUTTON.relative h-auto w-[50px] text-",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Set Store",
+    "changes": {
+     "backgroundColor": [
+      "rgb(6, 92, 171)",
+      "rgb(7, 106, 197)"
+     ]
+    },
+    "transition": "0.15s cubic-bezier(0.4, 0, 0.2, 1)"
+   },
+   {
+    "el": "Sign in / Register",
+    "changes": {
+     "backgroundColor": [
+      "rgb(6, 92, 171)",
+      "rgb(7, 106, 197)"
+     ]
+    },
+    "transition": "0.15s cubic-bezier(0.4, 0, 0.2, 1)"
+   },
+   {
+    "el": "Trolley",
+    "changes": {
+     "backgroundColor": [
+      "rgb(6, 92, 171)",
+      "rgb(7, 106, 197)"
+     ]
+    },
+    "transition": "0.15s cubic-bezier(0.4, 0, 0.2, 1)"
+   },
+   {
+    "el": "Read more",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Buying From Us",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Company Information & Policies",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Trade Account",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 16,
+  "stickyBottom": false
+ }
+}
