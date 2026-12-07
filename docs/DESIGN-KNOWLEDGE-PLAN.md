@@ -78,7 +78,7 @@ Batas yang diketahui: aplikasi mobile hanya dipelajari dari teks situs dan halam
 - `style_priority` produk diisi dari benchmark, bukan menyalin urutan umum.
 
 ### Tahap 6: Kualitas gerbang dan tes (belum)
-- **Suite brief**: simpan 71 brief UMKM (dan bertambah) dengan produk yang benar sebagai tes regresi; `selftest.py` gagal bila ada salah-pilih.
+- **Suite brief (sebagian selesai)**: `dk-core/tests/briefs.csv` (62 brief: 52 ok, 10 celah yang diketahui) terpasang di `selftest.py`; baris `ok` yang mundur atau `gap` yang diam-diam benar membuat tes gagal. Sisa: tambah ke 71+ brief dan perbaiki 10 celah lewat data produk (Tahap 2 Batch 2).
 - Perketat ambang pencocokan lemah (saat ini hanya menangkap kasus jelas: rasio < 1,05 dan cakupan < 0,75). Kasus cakupan 0,5 tetapi salah industri masih lolos.
 - HF12/HF15 menilai isi lebih dalam (kesamaan layanan, bukan hanya kata kunci).
 - Uji ujung ke ujung di aplikasi VibeDesign (brief "buatin website barbershop dong") dan catat perilaku brain. Butuh kuota Claude CLI pemilik; jalankan hanya dengan izin.
@@ -117,3 +117,4 @@ Perintah: `python .claude/skills/dk-industry/scripts/benchmark.py report`, `pyth
 |---|---|---|
 | 2026-12-07 | Uji A/B/C barbershop | `04a208b` |
 | 2026-12-07 | Gerbang produk lemah, `industry.json`, HF15, `benchmark.py`, pilot barbershop | `729cd6c` |
+| 2026-12-07 | Suite brief regresi (`briefs.csv`) di selftest | (commit ini) |

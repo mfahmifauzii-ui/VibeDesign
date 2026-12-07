@@ -1,0 +1,63 @@
+brief,expect,status
+website barbershop pangkas rambut pria booking,local-barbershop,ok
+kursus mengemudi mobil,-,ok
+toko elektronik handphone,-,gap
+toko buku,-,gap
+jual beli mobil bekas,-,gap
+bank sampah,-,gap
+rental tenda pesta,-,gap
+cleaning service rumah,-,gap
+studio yoga,-,ok
+kursus musik,-,ok
+nail art salon kuku,local-beauty,ok
+fotografer wedding,local-photography,gap
+peternakan ayam,-,ok
+fotokopi percetakan,-,ok
+spa pijat refleksi,-,ok
+optik kacamata,-,ok
+petshop grooming kucing,-,ok
+jasa pindahan rumah,-,gap
+studio desain interior,-,ok
+toko bangunan material,ecom-toko-bangunan,ok
+laundry kiloan,local-laundry,ok
+bengkel motor,auto-bengkel-motor,ok
+gym fitness,local-gym,ok
+sekolah dasar,edu-school,ok
+bimbel privat,edu-bimbel,ok
+klinik gigi,health-dental,ok
+apotek online,health-pharmacy,ok
+restoran padang,hosp-restaurant,ok
+kafe kopi,hosp-cafe,ok
+katering nasi box,hosp-catering,ok
+toko batik,ecom-batik,ok
+skincare lokal,ecom-skincare-local,ok
+toko kue bakery,hosp-bakery,ok
+florist bunga,ecom-florist,ok
+penginapan villa,hosp-villa,ok
+kost putri,realestate-kost,ok
+travel umrah,hosp-umrah,ok
+undangan pernikahan digital,app-undangan-digital,ok
+zakat online,nonprofit-zakat,ok
+jasa notaris,legal-notary,ok
+dokter hewan,health-veterinary,ok
+daycare penitipan anak,edu-daycare,ok
+kursus bahasa inggris,edu-kursus-bahasa,ok
+toko online fashion muslim,ecom-modest-fashion,gap
+agen properti,realestate-agent,ok
+kontraktor bangunan,mfg-construction,ok
+ekspedisi pengiriman barang,log-ekspedisi,ok
+desa wisata,hosp-wisata-desa,ok
+posyandu,health-posyandu,ok
+budidaya ikan lele,agri-aquaculture,ok
+salon kecantikan wanita,local-beauty,ok
+lapangan futsal sewa,local-sport-venue,ok
+pesantren,edu-pesantren,ok
+kampus universitas,edu-kampus,ok
+koperasi simpan pinjam,fintech-bpr,ok
+pinjaman online,fintech-p2p-lending,ok
+asuransi jiwa,fintech-insurance,ok
+aplikasi kasir warung,saas-pos-umkm,ok
+aplikasi akuntansi umkm,saas-akuntansi-umkm,ok
+tiket konser,events-ticketing,ok
+rental mobil lepas kunci,auto-rental,ok
+jasa service ac,local-home-service,gap

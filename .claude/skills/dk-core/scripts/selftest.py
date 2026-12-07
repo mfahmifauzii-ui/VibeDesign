@@ -106,6 +106,19 @@ check(not miss, f"product retrieval regression ({len(cases) - len(miss)}/{len(ca
 # v17: weak-match gate. Briefs the catalogue does not cover must be flagged; every known-good case must pass the gate.
 weak_ok = [c["query"] for c in cases if product_conf_weak(c["query"])]
 check(not weak_ok, f"no known-good brief trips the weak-product gate ({len(weak_ok)} do)" + "".join(f"\n  - {q}" for q in weak_ok))
+# Brief-suite (plan tahap 6): expect = right slug, or "-" when the catalogue has no row and the brief must be rejected.
+# status=gap = known wrong today; when a gap starts passing, set it to ok (a silent fix must be noticed, not ignored).
+with open(SKILLS / "dk-core" / "tests" / "briefs.csv", newline="", encoding="utf-8") as f:
+    suite = list(csv.DictReader(f))
+def _pick(q):
+    res = S.rank_products(q, 5)
+    return "-" if not res or S.product_confidence(q, res)[0] else res[0][1]["slug"]
+regress = [f"'{b['brief']}' -> {_pick(b['brief'])} (want {b['expect']})" for b in suite if b["status"] == "ok" and _pick(b["brief"]) != b["expect"]]
+promote = [b["brief"] for b in suite if b["status"] == "gap" and _pick(b["brief"]) == b["expect"]]
+gaps = [b for b in suite if b["status"] == "gap"]
+check(not regress, f"brief-suite: no regression ({len(suite) - len(gaps)} ok, {len(gaps)} known gaps of {len(suite)})" + "".join(f"\n  - {m}" for m in regress))
+check(not promote, "brief-suite: every gap row still fails (else mark it ok)" + "".join(f"\n  - {q}" for q in promote))
+check(not [b["expect"] for b in suite if b["expect"] not in set(slugs) | {"-"}], "brief-suite: every expected slug exists")
 for q in ["optik kacamata minus", "kursus mengemudi"]:
     check(product_conf_weak(q), f"weak-product gate flags uncovered brief: '{q}'")
 # v17.1: industry.json (industry born from research) - validator, rejection cases, end-to-end build
