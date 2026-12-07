@@ -1,0 +1,421 @@
+{
+ "url": "https://www.btaskee.com",
+ "slug": "www-btaskee-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Trusted Home Services App In Southeast Asia",
+ "description": "Reliable, fast and convenient On-demand home cleaning service application. With few simple steps, you can have your favorable home cleaning service.",
+ "lang": "en",
+ "docHeight": 6730,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "section",
+   "cls": "hero-section min-h-0 aspect-[9/16] md:aspect-auto md:min-h-0",
+   "top": 0,
+   "height": 720,
+   "heading": "",
+   "words": 1,
+   "images": 2,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 6
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "section-service-ecosystem flex flex-col items-center justify",
+   "top": 720,
+   "height": 1066,
+   "heading": "Service ecosystem give the family a relaxed life.",
+   "words": 224,
+   "images": 95,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "section-warm1 flex flex-col justify-start py-10 lg:py-16 rel",
+   "top": 1786,
+   "height": 897,
+   "heading": "bTaskee's 10-year journey",
+   "words": 40,
+   "images": 81,
+   "svgs": 5,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "relative section-warm1 pt-6 pb-10 lg:pt-16 lg:pb-16 border-b",
+   "top": 2683,
+   "height": 957,
+   "heading": "bTaskee is more than just an app.",
+   "words": 128,
+   "images": 5,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "relative flex h-full min-h-[700px] flex-col items-center jus",
+   "top": 3640,
+   "height": 700,
+   "heading": "Take care of your second home.",
+   "words": 30,
+   "images": 44,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "bg-white pt-10 pb-20",
+   "top": 4340,
+   "height": 820,
+   "heading": "These are the unsung heroes who stand alongside millions of families.",
+   "words": 70,
+   "images": 36,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "relative z-30 mx-auto flex  flex-col items-center justify-be",
+   "top": 5160,
+   "height": 824,
+   "heading": "Let's join bTaskee...",
+   "words": 13,
+   "images": 16,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "Service ecosystem give the family a relaxed life.",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "bTaskee's 10-year journey",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "bTaskee is more than just an app.",
+   "px": 48
+  },
+  {
+   "tag": "h3",
+   "text": "Elevating the domestic helper profession",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Partnering with the community",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Applying technology to society",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Building a Vietnamese family home",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Spread ing values",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Take care of your second home.",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "These are the unsung heroes who stand alongside millions of families.",
+   "px": 40
+  },
+  {
+   "tag": "h3",
+   "text": "Tasker",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "A unique mark",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Breaking the mold",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "In sync with the warmth of home",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Let's join bTaskee...",
+   "px": 40
+  }
+ ],
+ "nav": [
+  "About Us",
+  "Press Releases",
+  "Promotions",
+  "Careers",
+  "Contact",
+  "Home Cleaning (On-Demand) Professional h",
+  "Deep Cleaning Comprehensive deep cleanin",
+  "Upholstery Service Professional upholste",
+  "Home MovingNEW Complete moving and reloc",
+  "Industrial CleaningNEW Professional clea",
+  "bCare - Child Care",
+  "bCare - Elderly CareNEW",
+  "bCare - Patient CareNEW"
+ ],
+ "ctas": [
+  {
+   "text": "About",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(2, 13, 25)",
+   "radius": "0px",
+   "h": 24,
+   "above": true
+  },
+  {
+   "text": "Services",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(2, 13, 25)",
+   "radius": "16px",
+   "h": 24,
+   "above": true
+  },
+  {
+   "text": "Become a Partner",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(2, 13, 25)",
+   "radius": "0px",
+   "h": 24,
+   "above": true
+  },
+  {
+   "text": "ENG",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 21,
+   "above": true
+  },
+  {
+   "text": "Learn more",
+   "bg": "rgb(255, 130, 40)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 48,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 283,
+  "withAlt": 283,
+  "lazy": 273,
+  "svgInline": 21,
+  "video": 1,
+  "sample": [
+   {
+    "src": "https://cms.btaskee.work/assets/91f7b74e-0472-46d2-9545-c83f15255995",
+    "w": 24,
+    "h": 24,
+    "alt": "Vietnam Flag"
+   },
+   {
+    "src": "https://img.btaskee.work/img/32/75/c32b0f6e-e820-44a4-a555-fbdd95f93e67.png?v=1787542269",
+    "w": 19,
+    "h": 19,
+    "alt": "Philip Icon"
+   },
+   {
+    "src": "https://cms.btaskee.work/assets/cb6bd7f7-0aa0-44d9-b130-3b4a86d34ebd",
+    "w": 19,
+    "h": 19,
+    "alt": "3d74a779 0719 4a77 Ac57 37e632ab1a27"
+   },
+   {
+    "src": "https://cms.btaskee.work/assets/47530a31-d5fc-4662-b3ba-76bd3dc2e5e1",
+    "w": 19,
+    "h": 19,
+    "alt": "C9554039 4f0e 4f8a Ab8d E47b53b094d8"
+   },
+   {
+    "src": "https://cms.btaskee.work/assets/beab0e79-26ac-4919-85d7-d1e66b3768e0",
+    "w": 19,
+    "h": 19,
+    "alt": "1346d2a1 F43b 42eb 8988 1b95320c2e89"
+   },
+   {
+    "src": "https://cms.btaskee.work/assets/91f7b74e-0472-46d2-9545-c83f15255995",
+    "w": 19,
+    "h": 19,
+    "alt": "Vietnam Flag"
+   },
+   {
+    "src": "https://www.btaskee.com/svgs/check2.svg",
+    "w": 19,
+    "h": 23,
+    "alt": "check"
+   },
+   {
+    "src": "https://www.btaskee.com/svgs/check2.svg",
+    "w": 19,
+    "h": 27,
+    "alt": "check"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "__montserrat_4761c1",
+  "headingPx": 15,
+  "headingWeight": "400",
+  "headingTransform": "none",
+  "body": "__montserrat_4761c1",
+  "bodyPx": 16,
+  "mono": [],
+  "ratio": 0.9
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(0, 0, 0)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "9999px x12",
+   "16px x4",
+   "4px x1"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0 x2"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 52,
+  "cssAnimationRules": 20,
+  "keyframes": 25,
+  "keyframeNames": [
+   "horizontalScroll",
+   "fadeIn",
+   "bounce",
+   "fadeInUp",
+   "pulse",
+   "scroll",
+   "scroll-left",
+   "scrollX",
+   "shimmer",
+   "spin",
+   "dialog-in",
+   "float-gentle"
+  ],
+  "transitionProps": [
+   "all x21",
+   "box-shadow x11",
+   "background-color x10",
+   "transform x10"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 0,
+  "libs": [
+   "Lenis/Locomotive"
+  ],
+  "videoAutoplay": 1,
+  "stickyElements": 0,
+  "scrollRevealElements": 41,
+  "hoverProbe": [
+   {
+    "el": "About",
+    "changes": {
+     "color": [
+      "rgb(2, 13, 25)",
+      "rgb(255, 130, 40)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "About Us",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Press Releases",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Promotions",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Careers",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Contact",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Services",
+    "changes": {
+     "color": [
+      "rgb(2, 13, 25)",
+      "rgb(255, 130, 40)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Home Cleaning (On-Demand)\nProfessional h",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 15,
+  "stickyBottom": false
+ }
+}

@@ -1,0 +1,492 @@
+{
+ "url": "https://rekosistem.com",
+ "slug": "rekosistem-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Rekosistem",
+ "description": "Rekosistem is a Clean- & Climate-Tech Company that enables circular economy implementation in the waste supply chain by leveraging proprietary waste management operation systems to transform waste into recycled materials and renewable resources. ",
+ "lang": "en",
+ "docHeight": 14055,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "nav",
+   "cls": "css-1427fx7",
+   "top": 0,
+   "height": 76,
+   "heading": "",
+   "words": 9,
+   "images": 8,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 13
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "chakra-stack section css-1j25a7g",
+   "top": -11,
+   "height": 1024,
+   "heading": "",
+   "words": 19,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "chakra-stack section css-1lke4tl",
+   "top": 1013,
+   "height": 3239,
+   "heading": "",
+   "words": 63,
+   "images": 18,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "chakra-stack css-1ediifj",
+   "top": 4252,
+   "height": 1871,
+   "heading": "",
+   "words": 102,
+   "images": 7,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "chakra-stack css-1xuik47",
+   "top": 6123,
+   "height": 1797,
+   "heading": "",
+   "words": 190,
+   "images": 13,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 3
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "chakra-stack css-12o5w4m",
+   "top": 7920,
+   "height": 1538,
+   "heading": "190,235,000+ kg",
+   "words": 102,
+   "images": 9,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "chakra-stack css-4am6n2",
+   "top": 9457,
+   "height": 328,
+   "heading": "",
+   "words": 23,
+   "images": 180,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "chakra-stack css-1k75258",
+   "top": 9785,
+   "height": 1372,
+   "heading": "",
+   "words": 112,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 4
+  },
+  {
+   "i": 8,
+   "tag": "section",
+   "cls": "chakra-stack css-f9cwcv",
+   "top": 11157,
+   "height": 924,
+   "heading": "",
+   "words": 228,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 9,
+   "tag": "div",
+   "cls": "chakra-stack css-1n9r46n",
+   "top": 12081,
+   "height": 1973,
+   "heading": "",
+   "words": 116,
+   "images": 12,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 12
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h3",
+   "text": "190,235,000+ kg",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "120,000+",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "11,487,000+ kg",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "82,865,000+ kg",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "29,600,000+ kg",
+   "px": 16
+  }
+ ],
+ "nav": [],
+ "ctas": [
+  {
+   "text": "Solutions",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(26, 32, 44)",
+   "radius": "0px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "Solutions",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(26, 32, 44)",
+   "radius": "0px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "About Us",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(26, 32, 44)",
+   "radius": "0px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "Careers",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(26, 32, 44)",
+   "radius": "0px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "Log in Dashboard",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(26, 32, 44)",
+   "radius": "9999px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "Contact Us",
+   "bg": "rgb(7, 7, 7)",
+   "color": "rgb(26, 32, 44)",
+   "radius": "9999px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "For Business",
+   "bg": "rgb(2, 76, 206)",
+   "color": "rgb(26, 32, 44)",
+   "radius": "9999px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "For Customer",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(26, 32, 44)",
+   "radius": "9999px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "Check Here",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(26, 32, 44)",
+   "radius": "6px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Learn More",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(26, 32, 44)",
+   "radius": "9999px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Learn More",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(26, 32, 44)",
+   "radius": "9999px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Learn More",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(26, 32, 44)",
+   "radius": "9999px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Learn More",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(26, 32, 44)",
+   "radius": "9999px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Contact Us",
+   "bg": "rgb(7, 7, 7)",
+   "color": "rgb(26, 32, 44)",
+   "radius": "9999px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Privacy Policy",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(26, 32, 44)",
+   "radius": "0px",
+   "h": 28,
+   "above": false
+  },
+  {
+   "text": "Terms & Conditions",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(26, 32, 44)",
+   "radius": "0px",
+   "h": 28,
+   "above": false
+  },
+  {
+   "text": "Press Kits",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(26, 32, 44)",
+   "radius": "0px",
+   "h": 28,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 252,
+  "withAlt": 226,
+  "lazy": 20,
+  "svgInline": 0,
+  "video": 1,
+  "sample": [
+   {
+    "src": "https://rekosistem.com/_next/static/media/rekosistemWhite.65c88c1c.svg",
+    "w": 200,
+    "h": 44,
+    "alt": "rekosistem-brand-logo"
+   },
+   {
+    "src": "https://rekosistem.com/_next/static/media/chevronDownWhite.85743b8e.svg",
+    "w": 16,
+    "h": 16,
+    "alt": "chevron-icon"
+   },
+   {
+    "src": "https://rekosistem-website-strapi-prod.s3.ap-southeast-3.amazonaws.com/sgd1_3042979b1b.png",
+    "w": 80,
+    "h": 80,
+    "alt": "sdg-icon"
+   },
+   {
+    "src": "https://rekosistem-website-strapi-prod.s3.ap-southeast-3.amazonaws.com/sgd2_829cea4934.png",
+    "w": 80,
+    "h": 80,
+    "alt": "sdg-icon"
+   },
+   {
+    "src": "https://rekosistem-website-strapi-prod.s3.ap-southeast-3.amazonaws.com/sgd5_eeb3c93459.png",
+    "w": 80,
+    "h": 80,
+    "alt": "sdg-icon"
+   },
+   {
+    "src": "https://rekosistem-website-strapi-prod.s3.ap-southeast-3.amazonaws.com/sgd3_0fd41ea2b2.png",
+    "w": 80,
+    "h": 80,
+    "alt": "sdg-icon"
+   },
+   {
+    "src": "https://rekosistem-website-strapi-prod.s3.ap-southeast-3.amazonaws.com/sgd4_975cf35626.png",
+    "w": 80,
+    "h": 80,
+    "alt": "sdg-icon"
+   },
+   {
+    "src": "https://rekosistem-website-strapi-rc.s3.ap-southeast-3.amazonaws.com/Rectangle_18286_5d32725502.svg",
+    "w": 336,
+    "h": 548,
+    "alt": "about-us-image"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "",
+  "headingPx": 0,
+  "headingWeight": "",
+  "headingTransform": "",
+  "body": "Nunito",
+  "bodyPx": 16,
+  "mono": [],
+  "ratio": 0
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(26, 32, 44)",
+  "link": "rgb(26, 32, 44)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "4px x128",
+   "9999px x6",
+   "15px x6",
+   "8px x4"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 12,
+  "cssAnimationRules": 21,
+  "keyframes": 43,
+  "keyframeNames": [
+   "animation-14pkoxc",
+   "animation-14pkoxc",
+   "animation-14pkoxc",
+   "animation-14pkoxc",
+   "animation-14pkoxc",
+   "animation-14pkoxc",
+   "animation-14pkoxc",
+   "animation-14pkoxc",
+   "animation-14pkoxc",
+   "animation-14pkoxc",
+   "animation-14pkoxc",
+   "animation-14pkoxc"
+  ],
+  "transitionProps": [
+   "var(--chakra-transition-property-common) x9",
+   "background-color x1",
+   "box-shadow x1",
+   "opacity x1"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 1,
+  "stickyElements": 1,
+  "scrollRevealElements": 3,
+  "hoverProbe": [
+   {
+    "el": "BUTTON.css-1h6yjgl",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Solutions",
+    "changes": {},
+    "transition": "background-color 0.2s, border-color 0.2s, color 0.2s, fill 0.2s, stroke 0.2s, op"
+   },
+   {
+    "el": "About Us",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Careers",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Log in Dashboard",
+    "changes": {
+     "backgroundColor": [
+      "rgb(255, 255, 255)",
+      "rgb(212, 212, 212)"
+     ]
+    },
+    "transition": "background-color 0.2s, border-color 0.2s, color 0.2s, fill 0.2s, stroke 0.2s, op"
+   },
+   {
+    "el": "Contact Us",
+    "changes": {
+     "boxShadow": [
+      "none",
+      "rgba(0, 0, 0, 0.32) 0px 4px 16px 0px"
+     ]
+    },
+    "transition": "box-shadow 0.2s"
+   },
+   {
+    "el": "For Business",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "For Customer",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 16,
+  "stickyBottom": true
+ }
+}

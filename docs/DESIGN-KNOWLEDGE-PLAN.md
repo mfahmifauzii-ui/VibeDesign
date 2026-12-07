@@ -67,7 +67,11 @@ Isi:
   - Rental perlengkapan pesta: Akusewa, Eventara, Rental Tenda Bandung, Alat Pesta Bandung, Party Reflections.
   - Aturan yang dipakai: situs yang berantakan atau murahan tidak dijadikan model, hanya pelajaran anti-pola di kolom `ux` dan `anti_patterns` (MobilBekas.com, Mizanstore, BukaBuku, Global Pesta, Bintang Jaya, Suryajaya, Toko Gunung Agung). Domain yang dibajak situs judi (pranaspabali.com, hartonomall.com) dibuang. Situs yang memblokir, gagal SSL, atau tidak ada dicatat dan tidak dihitung.
   - Temuan sampingan: gerbang produk kini menolak brief yang hanya cocok lewat kata umum ('studio yoga'); satu baris lama (`ecom-toko-bangunan`) hanya lolos kebetulan dan diperbaiki datanya.
-- **Batch 2: belum**: perbaiki ±16 brief yang selama ini cocok ke produk salah (daftar di bagian 1, temuan 2) dan brief 15 industri yang tidak tercakup (cleaning service, studio yoga, kursus musik, nail art, fotografer, peternakan, fotokopi, dll).
+- **Batch 2: selesai untuk suite brief** (5 celah terakhir tertutup; 2026-12-07):
+  - Tiga celah ditutup lewat sinonim, tanpa produk baru, karena produknya sudah ada tetapi frasa tidak dikenali: fotografer wedding (`local-photography`), toko online fashion muslim (`ecom-modest-fashion`), jasa service AC (`local-home-service`).
+  - Dua industri baru dengan benchmark: bank sampah (Waste4Change, Zerolim, MallSampah, Bank Sampah Digital, Rekosistem) dan cleaning service rumah (Pinhome, Grab Clean & Fix, bTaskee, KliknClean, Urban Company). Pelajaran 'hindari' dari banksampah.id (peta berwatermark pengembangan), Handy (pemesanan di situs dimatikan), Helpling (hanya pemilih negara).
+  - Koreksi data: tiga angka warna perkiraan mata di baris spa (Sanje, Kokuo, Bali Botanica) diukur ulang atau dihapus.
+  - Sisa dari daftar awal (brief yang kini ditolak gerbang, belum punya industri): studio yoga, peternakan ayam. Produk lain untuk nail art dan fotokopi sudah terpetakan ke baris terdekat.
 - **Batch 3: belum**: validasi 177 produk lama terhadap benchmark, mulai dari kategori yang paling sering dipakai UMKM Indonesia. Produk lama tanpa benchmark ditandai di `benchmark.py report`.
 
 Kriteria selesai tahap ini: `benchmark.py report` menunjukkan seluruh produk >= 5 brand teramati, dan suite brief (tahap 6) memetakan 71 brief UMKM tanpa salah-pilih.
@@ -91,7 +95,7 @@ Batas yang diketahui: aplikasi mobile hanya dipelajari dari teks situs dan halam
 - `style_priority` produk diisi dari benchmark, bukan menyalin urutan umum.
 
 ### Tahap 6: Kualitas gerbang dan tes (belum)
-- **Suite brief (sebagian selesai)**: `dk-core/tests/briefs.csv` (62 brief: 57 ok, 5 celah: bank sampah, cleaning service rumah, fotografer wedding, toko online fashion muslim, jasa service AC) terpasang di `selftest.py`; baris `ok` yang mundur atau `gap` yang diam-diam benar membuat tes gagal. Sisa: tambah ke 71+ brief dan tutup 5 celah lewat data produk (Tahap 2 Batch 2).
+- **Suite brief (sebagian selesai)**: `dk-core/tests/briefs.csv` (62 brief: 62 ok, 0 celah) terpasang di `selftest.py`; baris `ok` yang mundur atau `gap` yang diam-diam benar membuat tes gagal. Sisa: tambah ke 71+ brief, termasuk brief yang kini ditolak (studio yoga, peternakan ayam) agar celah baru terlihat.
 - Perketat ambang pencocokan lemah. Selesai sebagian: brief yang hanya cocok lewat kata umum (mis. 'studio yoga') kini ditolak. Sisa: kasus cakupan 0,5 yang cocok lewat kata non-umum tetapi salah industri.
 - HF12/HF15 menilai isi lebih dalam (kesamaan layanan, bukan hanya kata kunci).
 - Uji ujung ke ujung di aplikasi VibeDesign (brief "buatin website barbershop dong") dan catat perilaku brain. Butuh kuota Claude CLI pemilik; jalankan hanya dengan izin.
@@ -117,10 +121,10 @@ Belum:
 
 | Ukuran | Awal (2026-12-07) | Sekarang | Target |
 |---|---|---|---|
-| Celah di suite brief (`briefs.csv`) | 10 dari 62 | 5 dari 62 | 0 |
+| Celah di suite brief (`briefs.csv`) | 10 dari 62 | 0 dari 62 | 0 |
 | Brief UMKM tidak tercakup atau ditolak (daftar 71 asli, tidak tersimpan) | 15 dari 71 | belum diukur ulang | 0 |
 | Brief UMKM cocok ke produk salah (daftar 71 asli) | ±16 dari 71 | belum diukur ulang | 0 |
-| Produk dengan >= 5 brand teramati | 1 dari 178 | 12 dari 189 | 189 dari 189 (bertahap) |
+| Produk dengan >= 5 brand teramati | 1 dari 178 | 14 dari 191 | 191 dari 191 (bertahap) |
 | Resep komposisi bersumber (kolom sumber terisi) | 0 dari 43 | 0 dari 43 | 43 dari 43 |
 | Produk lama tanpa benchmark ditandai | belum ada laporan | `ui-reasoning.confidence` (`benchmarked:N` atau `catalog-unverified`) dan `benchmark.py report` | selalu terlihat |
 
@@ -160,3 +164,4 @@ Perintah: `python .claude/skills/dk-industry/scripts/benchmark.py report`, `pyth
 | 2026-12-07 | Batch 1: jual beli mobil bekas dari 5 brand teramati (terpisah dari auto-dealer); MobilBekas.com hanya pelajaran 'hindari'; 1 celah suite brief tertutup | `e428b1d` |
 | 2026-12-07 | Batch 1 selesai: rental perlengkapan pesta dari 5 brand teramati; Global Pesta, Bintang Jaya, Suryajaya hanya pelajaran 'hindari'; 1 celah suite brief tertutup | `e8c781b` |
 | 2026-12-07 | Verifikasi penuh Batch 1 (selftest dengan Chrome, npm test) dan pembaruan dokumentasi (CLAUDE.md, README, SKILL dk-industry dan dk-typography) | (commit ini) |
+| 2026-12-07 | Batch 2: 3 celah brief lewat sinonim; bank sampah dan cleaning service dari 5 brand teramati masing-masing; koreksi 3 warna perkiraan di baris spa | (commit ini) |

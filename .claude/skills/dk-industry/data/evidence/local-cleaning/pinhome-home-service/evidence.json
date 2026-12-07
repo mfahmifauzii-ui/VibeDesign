@@ -1,0 +1,760 @@
+{
+ "url": "https://www.pinhome.id/pinhome-home-service/jasa-bersih-rumah",
+ "slug": "www-pinhome-id-pinhome-home-service-jasa-bersih-rumah",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Aplikasi Jasa Bersih Rumah & Cleaning Service Terbaik",
+ "description": "Pesan layanan jasa bersih rumah dari Pinhome Service. Bersih - bersih, pel, sampai cuci piring tanpa ribet, hasil maksimal, dan terpercaya.",
+ "lang": "id",
+ "docHeight": 9920,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "section",
+   "cls": "hero astro-wygpnvs5",
+   "top": 101,
+   "height": 700,
+   "heading": "Pesan Jasa Bersih Rumah Profesional, Mudah dan Cepat",
+   "words": 51,
+   "images": 1,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "service-list astro-55xruj4v",
+   "top": 801,
+   "height": 604,
+   "heading": "Apa saja layanan Jasa Bersih Rumah yang tersedia ?",
+   "words": 38,
+   "images": 11,
+   "svgs": 56,
+   "bgImage": false,
+   "cards": 4,
+   "buttons": 12
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "service-location astro-rzwwxb3s",
+   "top": 1405,
+   "height": 945,
+   "heading": "Layanan Jasa Bersih Rumah Pinhome tersedia di",
+   "words": 135,
+   "images": 0,
+   "svgs": 78,
+   "bgImage": false,
+   "cards": 77,
+   "buttons": 77
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "combined-service astro-lnfcvogi",
+   "top": 2350,
+   "height": 454,
+   "heading": "Mau Pesan Langsung Banyak Jasa? Pakai Opsi Layanan Borongan",
+   "words": 40,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "customer-guarantee astro-nl2jgmz5",
+   "top": 2804,
+   "height": 457,
+   "heading": "Jaminan Kepuasan Pelanggan dari Pinhome",
+   "words": 51,
+   "images": 0,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "service-tools astro-z26f6e22",
+   "top": 3261,
+   "height": 391,
+   "heading": "Peralatan dan Perlengkapan Jasa Bersih Rumah",
+   "words": 51,
+   "images": 0,
+   "svgs": 17,
+   "bgImage": false,
+   "cards": 17,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "p-TIX4ATM_",
+   "top": 4593,
+   "height": 348,
+   "heading": "Lebih Hemat Pakai Promo dan Voucher Pinhome Service",
+   "words": 8,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "voucher astro-eduerbq2",
+   "top": 4941,
+   "height": 147,
+   "heading": "",
+   "words": 13,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 8,
+   "tag": "section",
+   "cls": " astro-yhdvpxgk",
+   "top": 5128,
+   "height": 705,
+   "heading": "Kata Mereka",
+   "words": 143,
+   "images": 6,
+   "svgs": 2,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 9,
+   "tag": "section",
+   "cls": "service-articles astro-q2cw7ygb",
+   "top": 5833,
+   "height": 593,
+   "heading": "Artikel Home Service",
+   "words": 73,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 10,
+   "tag": "div",
+   "cls": "available-services-wrapper astro-degputgd",
+   "top": 7113,
+   "height": 2015,
+   "heading": "Apa saja layanan jasa yang tersedia?",
+   "words": 332,
+   "images": 11,
+   "svgs": 82,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 4
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Pesan Jasa Bersih Rumah Profesional, Mudah dan Cepat",
+   "px": 56
+  },
+  {
+   "tag": "h2",
+   "text": "Apa saja layanan Jasa Bersih Rumah yang tersedia ?",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Layanan Jasa Bersih Rumah Pinhome tersedia di",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Mau Pesan Langsung Banyak Jasa? Pakai Opsi Layanan Borongan",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Jaminan Kepuasan Pelanggan dari Pinhome",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Peralatan dan Perlengkapan Jasa Bersih Rumah",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Cara mudah pesan Pesan Jasa Bersih Rumah Profesional, Mudah dan Cepat lewat aplikasi Pinhome",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Unduh Aplikasi Pinhome",
+   "px": 17
+  },
+  {
+   "tag": "h3",
+   "text": "Pilih Layanan",
+   "px": 17
+  },
+  {
+   "tag": "h3",
+   "text": "Lengkapi Informasi Pesanan",
+   "px": 17
+  },
+  {
+   "tag": "h3",
+   "text": "Konfirmasi Pesananmu",
+   "px": 17
+  },
+  {
+   "tag": "h3",
+   "text": "Pantau Proses Layanan",
+   "px": 17
+  },
+  {
+   "tag": "h2",
+   "text": "Lebih Hemat Pakai Promo dan Voucher Pinhome Service",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Kata Mereka",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Artikel Home Service",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Pertanyaan Terkait Layanan Pesan Jasa Bersih Rumah Profesional, Mudah dan Cepat",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Apa saja layanan jasa yang tersedia?",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Cleaning",
+   "px": 13
+  },
+  {
+   "tag": "h3",
+   "text": "Specialty Cleaning",
+   "px": 13
+  },
+  {
+   "tag": "h3",
+   "text": "Home Cleaning",
+   "px": 13
+  },
+  {
+   "tag": "h3",
+   "text": "Dapur Cleaning",
+   "px": 13
+  },
+  {
+   "tag": "h3",
+   "text": "Kombo Cleaning",
+   "px": 13
+  },
+  {
+   "tag": "h3",
+   "text": "Coba Pinhome Service",
+   "px": 24
+  }
+ ],
+ "nav": [
+  "Download Pinhome App",
+  "Gabung sebagai Rekan Agen",
+  "Research Insights",
+  "Pinhome",
+  "Estimasi Nilai Properti",
+  "Jasa",
+  "Jasa"
+ ],
+ "ctas": [
+  {
+   "text": "Belajar Properti",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(51, 54, 56)",
+   "radius": "4px",
+   "h": 28,
+   "above": true
+  },
+  {
+   "text": "Beli",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(51, 54, 56)",
+   "radius": "4px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "Sewa",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(51, 54, 56)",
+   "radius": "4px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "KPR & Take Over",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(51, 54, 56)",
+   "radius": "4px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "Daftar / Masuk",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(51, 54, 56)",
+   "radius": "4px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "Administrasi Kepulauan Seribu",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(3, 132, 253)",
+   "radius": "4px",
+   "h": 20,
+   "above": false
+  },
+  {
+   "text": "Badung",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(3, 132, 253)",
+   "radius": "4px",
+   "h": 20,
+   "above": false
+  },
+  {
+   "text": "Bandung",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(3, 132, 253)",
+   "radius": "4px",
+   "h": 20,
+   "above": false
+  },
+  {
+   "text": "Bandung Barat",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(3, 132, 253)",
+   "radius": "4px",
+   "h": 20,
+   "above": false
+  },
+  {
+   "text": "Bantul",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(3, 132, 253)",
+   "radius": "4px",
+   "h": 20,
+   "above": false
+  },
+  {
+   "text": "Banyuasin",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(3, 132, 253)",
+   "radius": "4px",
+   "h": 20,
+   "above": false
+  },
+  {
+   "text": "Bekasi",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(3, 132, 253)",
+   "radius": "4px",
+   "h": 20,
+   "above": false
+  },
+  {
+   "text": "Bintan",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(3, 132, 253)",
+   "radius": "4px",
+   "h": 20,
+   "above": false
+  },
+  {
+   "text": "Bogor",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(3, 132, 253)",
+   "radius": "4px",
+   "h": 20,
+   "above": false
+  },
+  {
+   "text": "Boyolali",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(3, 132, 253)",
+   "radius": "4px",
+   "h": 20,
+   "above": false
+  },
+  {
+   "text": "Brebes",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(3, 132, 253)",
+   "radius": "4px",
+   "h": 20,
+   "above": false
+  },
+  {
+   "text": "Cianjur",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(3, 132, 253)",
+   "radius": "4px",
+   "h": 20,
+   "above": false
+  },
+  {
+   "text": "Cirebon",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(3, 132, 253)",
+   "radius": "4px",
+   "h": 20,
+   "above": false
+  },
+  {
+   "text": "Deli Serdang",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(3, 132, 253)",
+   "radius": "4px",
+   "h": 20,
+   "above": false
+  },
+  {
+   "text": "Demak",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(3, 132, 253)",
+   "radius": "4px",
+   "h": 20,
+   "above": false
+  },
+  {
+   "text": "Gianyar",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(3, 132, 253)",
+   "radius": "4px",
+   "h": 20,
+   "above": false
+  },
+  {
+   "text": "Gowa",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(3, 132, 253)",
+   "radius": "4px",
+   "h": 20,
+   "above": false
+  },
+  {
+   "text": "Gresik",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(3, 132, 253)",
+   "radius": "4px",
+   "h": 20,
+   "above": false
+  },
+  {
+   "text": "Grobogan",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(3, 132, 253)",
+   "radius": "4px",
+   "h": 20,
+   "above": false
+  },
+  {
+   "text": "Karanganyar",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(3, 132, 253)",
+   "radius": "4px",
+   "h": 20,
+   "above": false
+  },
+  {
+   "text": "Karawang",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(3, 132, 253)",
+   "radius": "4px",
+   "h": 20,
+   "above": false
+  },
+  {
+   "text": "Karimun",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(3, 132, 253)",
+   "radius": "4px",
+   "h": 20,
+   "above": false
+  }
+ ],
+ "prices": [
+  "Rp30.000",
+  "Rp80.000",
+  "Rp115.000",
+  "Rp105 Rb",
+  "Rp80 Rb",
+  "Rp115 Rb",
+  "Rp100 Rb",
+  "Rp90 Rb",
+  "Rp129 Rb",
+  "Rp135 Rb",
+  "Rp155 Rb",
+  "Rp190 Rb"
+ ],
+ "forms": [],
+ "images": {
+  "count": 37,
+  "withAlt": 36,
+  "lazy": 21,
+  "svgInline": 279,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://img.pinhome.id/unsafe/rs:fill-down:550:450/wm:0/plain/https://assets.pinhome.id/static/pinhome-home-services/hero-daily-cleaning.png",
+    "w": 550,
+    "h": 450,
+    "alt": "Banner"
+   },
+   {
+    "src": "https://img.pinhome.id/unsafe/rs:fit:36:0/wm:0/plain/pinservice-production/production/public/new-logo-homecleaning.png@avif",
+    "w": 36,
+    "h": 36,
+    "alt": "Cleaning Dengan Alat"
+   },
+   {
+    "src": "https://img.pinhome.id/unsafe/rs:fit:36:0/wm:0/plain/pinservice-production/production/public/new-logo-homecleaning.png@avif",
+    "w": 36,
+    "h": 36,
+    "alt": "Cleaning Tanpa Alat"
+   },
+   {
+    "src": "https://img.pinhome.id/unsafe/rs:fit:500:250/wm:0/plain/https://assets.pinhome.id/static/sq_photo_blog_500x250.png@webp",
+    "w": 500,
+    "h": 250,
+    "alt": "jasa borongan banner"
+   },
+   {
+    "src": "https://img.pinhome.id/unsafe/rs:fit:289:0/wm:0/plain/https://assets.pinhome.id/pinservice-static/public/dynamic/pinhome/order_guide_1.png@w",
+    "w": 289,
+    "h": 555,
+    "alt": "Unduh Aplikasi Pinhome"
+   },
+   {
+    "src": "https://img.pinhome.id/unsafe/rs:fit:289:0/wm:0/plain/https://assets.pinhome.id/pinservice-static/public/dynamic/pinhome/order_guide_2.png@w",
+    "w": 289,
+    "h": 555,
+    "alt": "Pilih Layanan"
+   },
+   {
+    "src": "https://img.pinhome.id/unsafe/rs:fit:289:0/wm:0/plain/https://assets.pinhome.id/static/phs/daily-cleaning/order-guide-info.png@webp",
+    "w": 289,
+    "h": 555,
+    "alt": "Lengkapi Informasi Pesanan"
+   },
+   {
+    "src": "https://img.pinhome.id/unsafe/rs:fit:289:0/wm:0/plain/https://assets.pinhome.id/static/static/static/phs/daily-cleaning/order-guide-confirm-",
+    "w": 289,
+    "h": 555,
+    "alt": "Konfirmasi Pesananmu"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "SuisseIntl",
+  "headingPx": 56,
+  "headingWeight": "700",
+  "headingTransform": "none",
+  "body": "SuisseIntl",
+  "bodyPx": 17,
+  "mono": [],
+  "ratio": 3.3
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(51, 54, 56)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "4px x87",
+   "50% x5"
+  ],
+  "shadows": [
+   "rgba(29, 31, 32, 0.2) 0px 8px 12px 0px, rgba(29, 31, 32, 0.1 x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 0,
+  "cssAnimationRules": 0,
+  "keyframes": 0,
+  "keyframeNames": [],
+  "transitionProps": [],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 12,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 3,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "Download Pinhome App",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(245, 246, 247)"
+     ],
+     "color": [
+      "rgb(51, 54, 56)",
+      "rgb(29, 31, 32)"
+     ],
+     "borderColor": [
+      "rgb(51, 54, 56)",
+      "rgb(29, 31, 32)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Gabung sebagai Rekan Agen",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(245, 246, 247)"
+     ],
+     "color": [
+      "rgb(51, 54, 56)",
+      "rgb(29, 31, 32)"
+     ],
+     "borderColor": [
+      "rgb(51, 54, 56)",
+      "rgb(29, 31, 32)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Research Insights",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(245, 246, 247)"
+     ],
+     "color": [
+      "rgb(51, 54, 56)",
+      "rgb(29, 31, 32)"
+     ],
+     "borderColor": [
+      "rgb(51, 54, 56)",
+      "rgb(29, 31, 32)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Belajar Properti",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(245, 246, 247)"
+     ],
+     "color": [
+      "rgb(51, 54, 56)",
+      "rgb(29, 31, 32)"
+     ],
+     "borderColor": [
+      "rgb(51, 54, 56)",
+      "rgb(29, 31, 32)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Pinhome",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Beli",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(245, 246, 247)"
+     ],
+     "color": [
+      "rgb(51, 54, 56)",
+      "rgb(29, 31, 32)"
+     ],
+     "borderColor": [
+      "rgb(51, 54, 56)",
+      "rgb(29, 31, 32)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Sewa",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(245, 246, 247)"
+     ],
+     "color": [
+      "rgb(51, 54, 56)",
+      "rgb(29, 31, 32)"
+     ],
+     "borderColor": [
+      "rgb(51, 54, 56)",
+      "rgb(29, 31, 32)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "KPR & Take Over",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(245, 246, 247)"
+     ],
+     "color": [
+      "rgb(51, 54, 56)",
+      "rgb(29, 31, 32)"
+     ],
+     "borderColor": [
+      "rgb(51, 54, 56)",
+      "rgb(29, 31, 32)"
+     ]
+    },
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 32,
+  "stickyBottom": false
+ }
+}

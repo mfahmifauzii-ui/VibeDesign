@@ -4,13 +4,13 @@ kursus mengemudi mobil,local-kursus,ok
 toko elektronik handphone,local-elektronik,ok
 toko buku,local-tokobuku,ok
 jual beli mobil bekas,local-mobilbekas,ok
-bank sampah,-,gap
+bank sampah,local-banksampah,ok
 rental tenda pesta,local-rentalpesta,ok
-cleaning service rumah,-,gap
+cleaning service rumah,local-cleaning,ok
 studio yoga,-,ok
 kursus musik,local-kursus,ok
 nail art salon kuku,local-beauty,ok
-fotografer wedding,local-photography,gap
+fotografer wedding,local-photography,ok
 peternakan ayam,-,ok
 fotokopi percetakan,local-percetakan,ok
 spa pijat refleksi,local-spa,ok
@@ -42,7 +42,7 @@ jasa notaris,legal-notary,ok
 dokter hewan,health-veterinary,ok
 daycare penitipan anak,edu-daycare,ok
 kursus bahasa inggris,edu-kursus-bahasa,ok
-toko online fashion muslim,ecom-modest-fashion,gap
+toko online fashion muslim,ecom-modest-fashion,ok
 agen properti,realestate-agent,ok
 kontraktor bangunan,mfg-construction,ok
 ekspedisi pengiriman barang,log-ekspedisi,ok
@@ -60,4 +60,4 @@ aplikasi kasir warung,saas-pos-umkm,ok
 aplikasi akuntansi umkm,saas-akuntansi-umkm,ok
 tiket konser,events-ticketing,ok
 rental mobil lepas kunci,auto-rental,ok
-jasa service ac,local-home-service,gap
+jasa service ac,local-home-service,ok

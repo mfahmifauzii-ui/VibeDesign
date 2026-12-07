@@ -1,0 +1,482 @@
+{
+ "url": "https://mallsampah.com",
+ "slug": "mallsampah-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Mallsampah - Recycling Network",
+ "description": "Teknologi Mallsampah didesain untuk menangkap limbah dari sumber timbulnya, dengan menggunakan jejaring pengepul dan pemulung lokal sebagai kunci dari rantai daur ulang di Indonesia.",
+ "lang": "",
+ "docHeight": 3879,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "css-1udpv2v",
+   "top": 80,
+   "height": 731,
+   "heading": "Join Our Movement",
+   "words": 22,
+   "images": 15,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 2,
+   "buttons": 2
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "css-14r34si",
+   "top": 811,
+   "height": 581,
+   "heading": "Misi Kami Menyediakan Akses Daur Ulang Bagi Semua Orang",
+   "words": 52,
+   "images": 1,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "css-14r34si",
+   "top": 1392,
+   "height": 415,
+   "heading": "Layanan",
+   "words": 127,
+   "images": 6,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "div",
+   "cls": "css-14r34si",
+   "top": 1808,
+   "height": 554,
+   "heading": "Jenis Sampah",
+   "words": 21,
+   "images": 8,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "div",
+   "cls": "css-14r34si",
+   "top": 2362,
+   "height": 558,
+   "heading": "Solusi Kami",
+   "words": 73,
+   "images": 0,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 4
+  },
+  {
+   "i": 5,
+   "tag": "div",
+   "cls": "css-8ydxqj",
+   "top": 2920,
+   "height": 279,
+   "heading": "Penghargaan dan Pengakuan",
+   "words": 3,
+   "images": 32,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "div",
+   "cls": "css-8ydxqj",
+   "top": 3199,
+   "height": 375,
+   "heading": "Partner Kami",
+   "words": 2,
+   "images": 41,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "Join Our Movement",
+   "px": 64
+  },
+  {
+   "tag": "h2",
+   "text": "Recycling for Everyone",
+   "px": 64
+  },
+  {
+   "tag": "h2",
+   "text": "Join Our Movement",
+   "px": 64
+  },
+  {
+   "tag": "h2",
+   "text": "Recycling for Everyone",
+   "px": 64
+  },
+  {
+   "tag": "h2",
+   "text": "Join Our Movement",
+   "px": 64
+  },
+  {
+   "tag": "h2",
+   "text": "Misi Kami Menyediakan Akses Daur Ulang Bagi Semua Orang",
+   "px": 38
+  },
+  {
+   "tag": "h2",
+   "text": "Semua Tentang Kami di sini",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Layanan",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Pick Up",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Drop Off",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Company",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Event",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "MS Points",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "MS Bills",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Jenis Sampah",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Kertas",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Plastik",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Aluminium",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Besi & Logam",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Elektronik",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Botol Kaca",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Merek",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Khusus",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Solusi Kami",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "For Everyone",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Cari Tahu",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "For Business",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Cari Tahu",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "For Corporate & Brand",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Cari Tahu",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "For Government",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Cari Tahu",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Penghargaan dan Pengakuan",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "Partner Kami",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "© 2026 MallSampah",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "Mallsampah",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Solusi Kami",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Informasi",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Download",
+   "px": 16
+  }
+ ],
+ "nav": [
+  "Blog"
+ ],
+ "ctas": [
+  {
+   "text": "1",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "2",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "Cari Tahu",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 100, 0)",
+   "radius": "6px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Cari Tahu",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 100, 0)",
+   "radius": "6px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Cari Tahu",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 100, 0)",
+   "radius": "6px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Cari Tahu",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 100, 0)",
+   "radius": "6px",
+   "h": 40,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 113,
+  "withAlt": 0,
+  "lazy": 0,
+  "svgInline": 13,
+  "video": 0,
+  "sample": [
+   {
+    "src": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTYxIiBoZWlnaHQ9IjMyIiB2aWV3Qm94PSIwIDAgMTYxIDMyIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcm",
+    "w": 161,
+    "h": 32,
+    "alt": ""
+   },
+   {
+    "src": "https://mallsampah.com/_next/static/images/playstore-4e75c8086d06621e2ef78637c2b8d102.svg",
+    "w": 160,
+    "h": 48,
+    "alt": ""
+   },
+   {
+    "src": "https://mallsampah.com/_next/static/images/appstore-840adf380a4e69230fbc58d7cbc8281c.svg",
+    "w": 160,
+    "h": 48,
+    "alt": ""
+   },
+   {
+    "src": "https://mallsampah.com/images/home_banner1.png",
+    "w": 894,
+    "h": 724,
+    "alt": ""
+   },
+   {
+    "src": "https://mallsampah.com/_next/static/images/playstore-4e75c8086d06621e2ef78637c2b8d102.svg",
+    "w": 160,
+    "h": 48,
+    "alt": ""
+   },
+   {
+    "src": "https://mallsampah.com/_next/static/images/appstore-840adf380a4e69230fbc58d7cbc8281c.svg",
+    "w": 160,
+    "h": 48,
+    "alt": ""
+   },
+   {
+    "src": "https://mallsampah.com/images/home_banner2.png",
+    "w": 896,
+    "h": 724,
+    "alt": ""
+   },
+   {
+    "src": "https://mallsampah.com/_next/static/images/playstore-4e75c8086d06621e2ef78637c2b8d102.svg",
+    "w": 160,
+    "h": 48,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Red Hat Display",
+  "headingPx": 64,
+  "headingWeight": "700",
+  "headingTransform": "none",
+  "body": "Red Hat Text",
+  "bodyPx": 16,
+  "mono": [],
+  "ratio": 4
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(26, 32, 44)",
+  "link": "rgb(26, 32, 44)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "6px x4",
+   "5px x1"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 4,
+  "cssAnimationRules": 0,
+  "keyframes": 0,
+  "keyframeNames": [],
+  "transitionProps": [
+   "all x3",
+   "background-color x1"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 3,
+  "hoverProbe": [
+   {
+    "el": "Blog",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Cari Tahu",
+    "changes": {
+     "opacity": [
+      "1",
+      "0.8"
+     ]
+    },
+    "transition": "0.25s"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 16,
+  "stickyBottom": false
+ }
+}

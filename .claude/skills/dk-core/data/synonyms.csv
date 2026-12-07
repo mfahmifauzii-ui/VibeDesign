@@ -79,7 +79,7 @@ syn,petani;farmer;tani;pertanian;agriculture;agri,
 syn,ikan;fish;perikanan;fishery;aquaculture;budidaya ikan,
 syn,kecantikan;beauty;salon,
 syn,perawatan kulit;skincare;skin care,
-syn,busana muslim;modest fashion;modest wear;hijab;jilbab;gamis;baju muslim,
+syn,busana muslim;fashion muslim;toko fashion muslim;pakaian muslim;modest fashion;modest wear;hijab;jilbab;gamis;baju muslim,
 syn,pakaian;fashion;clothing;apparel;baju;sepatu;shoes;footwear;tas;bags,
 syn,bahan bangunan;building material;building materials;material bangunan,
 syn,grosir;wholesale;distributor,
@@ -95,7 +95,7 @@ syn,streaming video;ott;film online;video on demand;vod;nonton online,v16 indust
 syn,lowongan kerja;job board;rekrutmen;recruitment;karir;loker,v16 industri baru
 syn,marketplace p2p;jual beli antar pengguna;c2c;barang bekas,v16 industri baru
 syn,kontraktor;konstruksi;arsitek;arsitektur;renovasi;bangun rumah,v16 industri baru
-syn,studio foto;fotografer;photography;prewedding;photo studio,v16 industri baru
+syn,studio foto;fotografer wedding;fotografer pernikahan;wedding photographer;foto pernikahan;fotografer;photography;prewedding;photo studio,v16 industri baru
 syn,coworking;co working;ruang kerja bersama;shared office,v16 industri baru
 syn,daycare;penitipan anak;childcare;paud,v16 industri baru
 syn,lansia;panti jompo;senior care;perawatan orang tua;elderly,v16 industri baru
@@ -170,3 +170,6 @@ syn,toko elektronik;toko hp;toko handphone;konter hp;toko gadget;handphone;smart
 syn,toko buku;buku online;bookstore;toko buku online;novel;penerbit buku;buku bacaan;perpustakaan buku,v17.2: 5 brand diamati (dk-industry/data/benchmarks.csv)
 syn,jual beli mobil bekas;dealer mobil bekas;showroom mobil bekas;mobil bekas;mobil second;mobil seken;tukar tambah mobil;used car;jual mobil,v17.2: 5 brand diamati (dk-industry/data/benchmarks.csv)
 syn,rental perlengkapan pesta;rental tenda pesta;sewa perlengkapan pesta;sewa tenda;sewa kursi;sewa alat pesta;sewa alat event;kursi futura;sewa panggung;sewa sound system;rental alat pesta,v17.2: 5 brand diamati (dk-industry/data/benchmarks.csv)
+syn,service ac;servis ac;jasa service ac;cuci ac;tukang ac;pasang ac;isi freon;perbaikan ac,Batch 2: ac masuk ke home service
+syn,bank sampah;setor sampah;jemput sampah;daur ulang;minyak jelantah;pilah sampah;pengelolaan sampah;tabung sampah;recycling;sampah plastik,Batch 2: 5 brand diamati (dk-industry/data/benchmarks.csv)
+syn,cleaning service rumah;cleaning service;jasa bersih rumah;jasa kebersihan;bersih rumah;house cleaning;deep cleaning;cuci sofa;cuci kasur;jasa bersih,Batch 2: 5 brand diamati (dk-industry/data/benchmarks.csv)
