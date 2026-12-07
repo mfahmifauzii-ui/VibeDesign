@@ -12,7 +12,7 @@ Tiga gerbang, semuanya wajib lolos sebelum serah terima:
 
 ## Jalankan alatnya
 ```
-python3 SKILLS/dk-audit/scripts/scan.py build/ --out audit-scan.md          # statis: HF1-3, HF5, HF6 (sebagian), slop S1-S4, saran TK, peringatan AI-slop W1-W11, kecocokan font HF8/W12/W13 (membaca MASTER.md), gerbang proses HF9-HF14
+python3 SKILLS/dk-audit/scripts/scan.py build/ --out audit-scan.md          # statis: HF1-3, HF5, HF6 (sebagian), slop S1-S4, saran TK, peringatan AI-slop W1-W11 dan W14 (catatan proses bocor jadi copy), kecocokan font HF8/W12/W13 (membaca MASTER.md), gerbang proses HF9-HF14
 python3 SKILLS/dk-audit/scripts/shotcheck.py build/ --click --out shots/    # browser 1280+390: OVF CLIP REP CON TAP DEAD
 python3 SKILLS/dk-audit/scripts/shotcheck.py build/ --stress --out shots/   # teks panjang (LONG) + dir=rtl (RTL, RTL-ADVICE), *-long.png / *-rtl.png
 python3 SKILLS/dk-audit/scripts/tastecheck.py build/ --out taste/           # sinyal taste T1-T7 + screenshot (app: --app); T7 = ritme berulang
@@ -43,6 +43,7 @@ Laporkan tiap HF sebagai TRUE / FALSE / UNVERIFIED dengan file:line atau apa yan
 
 Jalur penuh: HF12 juga gagal bila kurang dari 2 kompetitor berstatus `observed` dengan folder `Evidence:` (evidence.json status ok + screenshot) atau RESEARCH.md punya < 3 keluhan pengguna bersumber. HF9-HF14 hanya berlaku untuk halaman yang dibangun lewat pipeline (MASTER.md di dalam `design-system/<slug>/`); baris `- Jalur: menengah` di MASTER.md menurunkan ambang HF12-HF14 seperti di tabel.
 
+Peringatan teks proses: W14 menandai kata seperti benchmark, kompetitor, source level, signature visual, hard-fail yang tampil sebagai teks halaman. Itu catatan riset/skill, bukan copy untuk pengunjung; pindahkan ke RESEARCH.md/MASTER.md (kata "benchmark" yang memang bermakna produk, mis. uji performa, boleh dipertahankan dengan alasan).
 Peringatan kecocokan font: W12 serif di segmen `conditional` tanpa `Serif-reason`; W13 font judul berbeda dari Display MASTER.md tanpa `Font-change-reason`.
 
 ## Rubrik (12 x 0 / 0,5 / 1; lulus >= 10,5 = 8,5/10)
@@ -50,7 +51,7 @@ Peringatan kecocokan font: W12 serif di segmen `conditional` tanpa `Serif-reason
 HF yang TRUE membatasi kriterianya di 0 (HF1/2->6, HF3->3, HF5/7->12, HF6->10). Slop S1->4, S2->8, S3->5, S4->7. Jangan beri 1 tanpa bukti.
 
 ## Peringatan AI-slop
-`references/slop-patterns.md` memuat 22 pola yang membuat halaman AI terlihat sama (krem+serif+terakota, blob, teks bergradasi, eyebrow di setiap judul, pita stat 100+, kotak ikon, jendela 3-titik palsu, kata klise, section berbentuk sama...). scan.py menandai 11 (W1-W11), tastecheck menandai ritme (T7), sisanya manual. Peringatan tidak menggagalkan gerbang, tetapi target serah terima <= 2 kode W dan 0 T7; sebutkan yang tersisa dan alasannya.
+`references/slop-patterns.md` memuat 23 pola yang membuat halaman AI terlihat sama (krem+serif+terakota, blob, teks bergradasi, eyebrow di setiap judul, pita stat 100+, kotak ikon, jendela 3-titik palsu, kata klise, section berbentuk sama...). scan.py menandai 12 (W1-W11 dan W14), tastecheck menandai ritme (T7), sisanya manual. Peringatan tidak menggagalkan gerbang, tetapi target serah terima <= 2 kode W dan 0 T7; sebutkan yang tersisa dan alasannya.
 
 ## Kemiripan lintas proyek
 `scripts/diversity.py` membandingkan beberapa halaman jadi (atau keluaran `search.py --design-system` untuk beberapa brief dengan `--briefs`): palet, font, bentuk/urutan section, radius, dan (bila Playwright ada) screenshot. Pasangan dengan kemiripan >= 0,75 ditandai MIRIP; exit 1 bila ada. Pakai sebelum serah terima beberapa proyek atau setelah mengubah data variasi.

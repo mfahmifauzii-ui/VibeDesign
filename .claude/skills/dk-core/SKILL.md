@@ -83,7 +83,7 @@ Setelah mengubah CSV/dokumen: `python3 SKILLS/dk-core/scripts/selftest.py`. Sete
 - `data/recipes.csv` (43 resep: hero H1-H12, section S1-S19, app M1-M12; `--domain recipe`) dan `references/recipes.md` - skala tipografi + prinsip ritme (langkah 5)
 - `../dk-style/references/assets.md` - pola, tekstur, objek SVG, foto placeholder, data contoh mockup (langkah 6)
 - `../dk-audit/references/critique.md` - rubrik taste + putaran kritik (langkah 8)
-- `../dk-audit/references/slop-patterns.md` - 22 pola AI-slop dan alat yang menandainya (langkah 8)
+- `../dk-audit/references/slop-patterns.md` - 23 pola AI-slop dan alat yang menandainya (langkah 8)
 - `references/examples/` - contoh jadi yang berani, dengan ALASAN.md (langkah 7)
 - `../dk-revamp/SKILL.md` - revamp situs lama: sitescan, palet brand, inventaris konten (langkah 1)
 - `../dk-typography/references/rtl-long-text.md` - aturan teks panjang + RTL (langkah 7-8)

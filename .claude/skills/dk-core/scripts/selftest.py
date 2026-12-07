@@ -345,7 +345,7 @@ _pal = {x["palette"] for x in _d.get("designs", [])}
 check(r.returncode == 0 and len(_pal) >= 4 and all((x["coherence"] or 0) >= 0 for x in _d.get("designs", [])), f"diversity.py --demo: 0 pasangan mirip, {len(_pal)}/5 palet berbeda, koherensi >= 0")
 r = subprocess.run([sys.executable, "-I", str(AUD / "scripts" / "scan.py"), str(AUD / "tests" / "ai-slop"), "--json"], capture_output=True, text=True)
 w = set(json.loads(r.stdout).get("ai_slop_warnings", [])) if r.stdout.strip().startswith("{") else {"crash"}
-want = {"W1", "W2", "W3", "W4", "W5", "W6", "W8", "W9"}
+want = {"W1", "W2", "W3", "W4", "W5", "W6", "W8", "W9", "W14"}
 check(w >= want, f"scan.py ai-slop fixture warns {', '.join(sorted(w))} (want {', '.join(sorted(want - w)) or 'all'})")
 quiet = []
 for d in [AUD / "tests" / "fixtures" / c["fixture"] for c in acases if c["kind"] == "clean"] + exs:

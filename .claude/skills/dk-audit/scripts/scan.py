@@ -20,6 +20,7 @@ What it decides from source alone (no browser):
   HF8  (v15) heading serif in a segment whose rule forbids serif (MASTER.md Font-segment / Serif-policy)
   HF9-HF12 (v16, only when MASTER.md sits in design-system/<slug>/): no motion / no reduced-motion block, MASTER.md placeholders left,
        no data-signature element, RESEARCH.md missing or unfilled
+  W14  (v17.3, warning) process notes (benchmark, kompetitor, source level, signature visual) shown as visitor copy
   W12  (v15) serif in a conditional segment without Serif-reason; W13 heading font differs from MASTER.md
   W1-W11 (v14, warnings only) AI-slop patterns: buzzword copy, gradient text, blur blobs, glass
        everywhere, eyebrow on every heading, 100+ stat strip, icon tiles, fake window dots,
@@ -875,6 +876,7 @@ class Scan:
 
     # ---------- v14: AI-slop warnings W1-W11 (advice, like TK: do not fail the gate)
     # Each is a pattern seen in AI-generated pages. One hit is not a crime; several together = template look.
+    PROCESS_RE = re.compile(r"\b(?:benchmark(?:ing)?|kompetitor|competitor|research\.md|master\.md|source level|signature (?:visual|move)|hard-fail)\b", re.I)
     BUZZ = re.compile(r"\b(?:unlock|elevate|seamless(?:ly)?|empower(?:ing)?|supercharge|revolutioni[sz]e|next[- ]level|game[- ]chang\w*|cutting[- ]edge|state[- ]of[- ]the[- ]art|leverage|synergy|transform your|take your \w+ to the next|in today'?s (?:fast[- ]paced|digital)|solusi (?:terbaik|terdepan|inovatif|terpercaya)|era digital|di era|tingkatkan bisnis anda|wujudkan|bersama kami|mitra terpercaya|inovasi tanpa batas|satu langkah lebih maju)\b", re.I)
     SERIF_DEFAULT = {"fraunces", "playfair display", "cormorant garamond", "cormorant", "dm serif display", "lora", "young serif", "instrument serif", "libre baskerville", "eb garamond"}
     AI_FONTS = {"inter", "poppins", "roboto", "open sans", "montserrat", "lato"}
@@ -941,6 +943,11 @@ class Scan:
             if len({h[1].lower() for h in hits}) >= 2:
                 for line, w in hits[:6]:
                     self.add("W1", f, line, f"kata klise AI: \"{w}\"")
+            # W14 (v17.3) process notes leaked into visitor copy
+            for tx, line in root.texts():
+                m = self.PROCESS_RE.search(tx)
+                if m:
+                    self.add("W14", f, line, f"catatan proses tampil sebagai copy: \"{m.group(0)}\" di \"{tx.strip()[:50]}\". Salin hanya isi untuk pengunjung; riset, benchmark, dan istilah skill tinggal di RESEARCH.md/MASTER.md")
             # W6 stat strip of round numbers with +/%
             stats = [(line, t.strip()) for t, line in root.texts() if re.fullmatch(r"\s*(?:\d{1,3}(?:[.,]\d{3})*|\d+(?:[.,]\d+)?)\s*(?:\+|k\+|K\+|rb\+|jt\+)\s*|\s*(?:99(?:[.,]9+)?|100)\s*%\s*", t)]
             if len(stats) >= 2:
@@ -992,7 +999,8 @@ HF_NAMES = {
 AI_NAMES = {"W1": "Kata klise AI di copy", "W2": "Teks bergradasi", "W3": "Blob/orb buram sebagai dekorasi", "W4": "Glassmorphism di mana-mana",
             "W5": "Eyebrow/pill di atas hampir semua judul", "W6": "Pita angka bulat ber-plus (100+, 99%)", "W7": "Kotak ikon berulang",
             "W8": "Jendela palsu (3 titik)", "W9": "Default krem + serif + terakota", "W10": "Hanya font default AI (Inter/Poppins/Roboto...)",
-            "W11": "Glow berwarna", "W12": "Serif bersyarat tanpa alasan tertulis (v15)", "W13": "Font judul menyimpang dari MASTER.md (v15)"}
+            "W11": "Glow berwarna", "W12": "Serif bersyarat tanpa alasan tertulis (v15)", "W13": "Font judul menyimpang dari MASTER.md (v15)",
+            "W14": "Catatan proses (benchmark, kompetitor, source level) tampil sebagai copy (v17.3)"}
 SLOP_NAMES = {"S1": "Gradasi ungu-biru default", "S2": "Emoji sebagai ikon", "S3": "Satu font untuk semua", "S4": "Lorem ipsum / placeholder"}
 RUBRIC = {"S1": 4, "S2": 8, "S3": 5, "S4": 7}
 
