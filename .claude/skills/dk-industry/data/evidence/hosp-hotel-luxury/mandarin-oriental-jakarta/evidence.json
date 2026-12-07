@@ -1,0 +1,900 @@
+{
+ "url": "https://www.mandarinoriental.com/en/jakarta",
+ "slug": "www-mandarinoriental-com-en-jakarta",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Luxury 5-Star Hotel | Mandarin Oriental, Jakarta",
+ "description": "Luxury hotel in heart of Jakarta, Indonesia. Stay at a refined sanctuary surrounded by world class shopping malls and amenities at Mandarin Oriental, Jakarta.\r\n",
+ "lang": "en",
+ "docHeight": 5873,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "header",
+   "top": 1396,
+   "height": 156,
+   "heading": "",
+   "words": 40,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 13,
+   "buttons": 5
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "booking-widget component",
+   "top": 1495,
+   "height": 44,
+   "heading": "",
+   "words": 2,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "masthead component with-highlights  custom",
+   "top": 154,
+   "height": 1289,
+   "heading": "JAKARTA",
+   "words": 55,
+   "images": 14,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 2,
+   "buttons": 4
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "carousel component  media-background top_spacing_sm",
+   "top": 1115,
+   "height": 328,
+   "heading": "",
+   "words": 19,
+   "images": 10,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 2,
+   "buttons": 4
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "heading component  top_spacing_md",
+   "top": 1539,
+   "height": 44,
+   "heading": "STAY",
+   "words": 3,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "room-list component scroller top_spacing_sm",
+   "top": 1615,
+   "height": 682,
+   "heading": "",
+   "words": 568,
+   "images": 214,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 30,
+   "buttons": 29
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "carousel media-only",
+   "top": 1683,
+   "height": 300,
+   "heading": "",
+   "words": 34,
+   "images": 36,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 8,
+   "buttons": 10
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "carousel media-only",
+   "top": 1683,
+   "height": 300,
+   "heading": "",
+   "words": 30,
+   "images": 32,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 7,
+   "buttons": 9
+  },
+  {
+   "i": 8,
+   "tag": "section",
+   "cls": "carousel media-only",
+   "top": 1683,
+   "height": 300,
+   "heading": "",
+   "words": 10,
+   "images": 12,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 2,
+   "buttons": 4
+  },
+  {
+   "i": 9,
+   "tag": "section",
+   "cls": "carousel media-only",
+   "top": 1683,
+   "height": 300,
+   "heading": "",
+   "words": 1,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 10,
+   "tag": "section",
+   "cls": "carousel media-only",
+   "top": 1683,
+   "height": 300,
+   "heading": "",
+   "words": 1,
+   "images": 24,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 11,
+   "tag": "section",
+   "cls": "carousel media-only",
+   "top": 1683,
+   "height": 300,
+   "heading": "",
+   "words": 1,
+   "images": 20,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 12,
+   "tag": "section",
+   "cls": "carousel media-only",
+   "top": 1683,
+   "height": 300,
+   "heading": "",
+   "words": 1,
+   "images": 14,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 13,
+   "tag": "section",
+   "cls": "carousel media-only",
+   "top": 1683,
+   "height": 300,
+   "heading": "",
+   "words": 1,
+   "images": 14,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 14,
+   "tag": "section",
+   "cls": "carousel media-only",
+   "top": 1683,
+   "height": 300,
+   "heading": "",
+   "words": 1,
+   "images": 18,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 15,
+   "tag": "section",
+   "cls": "carousel media-only",
+   "top": 1683,
+   "height": 300,
+   "heading": "",
+   "words": 1,
+   "images": 12,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 16,
+   "tag": "section",
+   "cls": "carousel media-only",
+   "top": 1683,
+   "height": 300,
+   "heading": "",
+   "words": 1,
+   "images": 8,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 17,
+   "tag": "section",
+   "cls": "carousel media-only",
+   "top": 1683,
+   "height": 300,
+   "heading": "",
+   "words": 1,
+   "images": 8,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 18,
+   "tag": "section",
+   "cls": "carousel media-only",
+   "top": 1683,
+   "height": 300,
+   "heading": "",
+   "words": 1,
+   "images": 10,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 19,
+   "tag": "section",
+   "cls": "teaser-link component top_spacing_sm banner",
+   "top": 2367,
+   "height": 365,
+   "heading": "INTRODUCING THE MANDARIN ORIENTAL APP",
+   "words": 28,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 20,
+   "tag": "section",
+   "cls": "heading component  top_spacing_md",
+   "top": 2828,
+   "height": 44,
+   "heading": "DINE",
+   "words": 3,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 21,
+   "tag": "section",
+   "cls": "carousel component  media-background top_spacing_sm",
+   "top": 2904,
+   "height": 541,
+   "heading": "",
+   "words": 56,
+   "images": 12,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 4,
+   "buttons": 6
+  },
+  {
+   "i": 22,
+   "tag": "section",
+   "cls": "membership-benefits component membership-benefits--split top",
+   "top": 3541,
+   "height": 480,
+   "heading": "MAKE YOUR EXPERIENCE EXCEPTIONAL",
+   "words": 106,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 26,
+   "buttons": 0
+  },
+  {
+   "i": 23,
+   "tag": "section",
+   "cls": "heading component  top_spacing_md",
+   "top": 4117,
+   "height": 44,
+   "heading": "MORE AT MANDARIN ORIENTAL, JAKARTA",
+   "words": 5,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 24,
+   "tag": "section",
+   "cls": "carousel component  media-background top_spacing_sm bottom_s",
+   "top": 4193,
+   "height": 541,
+   "heading": "",
+   "words": 36,
+   "images": 12,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 4,
+   "buttons": 6
+  },
+  {
+   "i": 25,
+   "tag": "section",
+   "cls": "heading component  top_spacing_sm",
+   "top": 4829,
+   "height": 44,
+   "heading": "FREQUENTLY ASKED QUESTIONS",
+   "words": 5,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 26,
+   "tag": "footer",
+   "cls": "footer",
+   "top": 5178,
+   "height": 695,
+   "heading": "",
+   "words": 81,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 25,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "JAKARTA",
+   "px": 56
+  },
+  {
+   "tag": "h2",
+   "text": "STAY",
+   "px": 40
+  },
+  {
+   "tag": "h3",
+   "text": "INTRODUCING THE MANDARIN ORIENTAL APP",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "DINE",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "MAKE YOUR EXPERIENCE EXCEPTIONAL",
+   "px": 40
+  },
+  {
+   "tag": "h3",
+   "text": "Early Check-in",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Late Check-out",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Daily Breakfast",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Partner Exclusives",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Celebratory Gift",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Gifted Moments",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "MORE AT MANDARIN ORIENTAL, JAKARTA",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "FREQUENTLY ASKED QUESTIONS",
+   "px": 40
+  }
+ ],
+ "nav": [
+  "Book Now",
+  "Global Home",
+  "Jakarta",
+  "Sign In / Join Now",
+  "STAY",
+  "DINE",
+  "WELLNESS",
+  "EXPLORE",
+  "CELEBRATE",
+  "MEET",
+  "FAMILY",
+  "GALLERY",
+  "GIFT"
+ ],
+ "ctas": [
+  {
+   "text": "Book Now",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 17,
+   "above": true
+  },
+  {
+   "text": "Our Hotels & Resorts",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(181, 144, 96)",
+   "radius": "0px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "Languages",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(181, 144, 96)",
+   "radius": "0px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "Book Stay",
+   "bg": "rgb(183, 205, 194)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "22px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "Previous",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "50%",
+   "h": 50,
+   "above": true
+  },
+  {
+   "text": "Discover Jakarta",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "28px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "Club Lounge Indulgence",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "28px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "Li Feng",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "28px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "Sustainability",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "28px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "Weddings",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "28px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "Next",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "50%",
+   "h": 50,
+   "above": true
+  },
+  {
+   "text": "Go to slide 1",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "Go to slide 2",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "View All",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 21,
+   "above": true
+  },
+  {
+   "text": "Rooms",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(103, 96, 96)",
+   "radius": "0px",
+   "h": 21,
+   "above": true
+  },
+  {
+   "text": "Suites",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(103, 96, 96)",
+   "radius": "0px",
+   "h": 21,
+   "above": true
+  },
+  {
+   "text": "Club",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(103, 96, 96)",
+   "radius": "0px",
+   "h": 21,
+   "above": true
+  },
+  {
+   "text": "Connecting & Family Rooms",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(103, 96, 96)",
+   "radius": "0px",
+   "h": 21,
+   "above": true
+  },
+  {
+   "text": "Accessible Rooms",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(103, 96, 96)",
+   "radius": "0px",
+   "h": 21,
+   "above": true
+  },
+  {
+   "text": "Previous",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "50%",
+   "h": 50,
+   "above": true
+  },
+  {
+   "text": "Next",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "50%",
+   "h": 50,
+   "above": true
+  },
+  {
+   "text": "Go to slide 1",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "Go to slide 2",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "Go to slide 3",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "Go to slide 4",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "Go to slide 5",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "Go to slide 6",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "Go to slide 7",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "Go to slide 8",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": true
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 64,
+  "withAlt": 64,
+  "lazy": 0,
+  "svgInline": 4,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://media.ffycdn.net/eu/mandarin-oriental-hotel-group/t6T519YtkLq28Nm4ExKA.svg",
+    "w": 50,
+    "h": 24,
+    "alt": "Jakarta - home"
+   },
+   {
+    "src": "https://media.ffycdn.net/eu/mandarin-oriental-hotel-group/9AnzC9hDoFbsf5TjRjQJ.jpg?mod=v1/cover=1440x617&quality=75",
+    "w": 1280,
+    "h": 548,
+    "alt": "Exterior view of Mandarin Oriental, Jakarta."
+   },
+   {
+    "src": "https://media.ffycdn.net/eu/mandarin-oriental-hotel-group/bPTMziKPJzvaAjvM2eFu.jpg?mod=v1/contain=1280x-&quality=75",
+    "w": 272,
+    "h": 181,
+    "alt": "indonesian dance"
+   },
+   {
+    "src": "https://media.ffycdn.net/eu/mandarin-oriental-hotel-group/3iGTdtPi7mkifV7FwVHS.jpg?mod=v1/contain=1280x-&quality=75",
+    "w": 272,
+    "h": 170,
+    "alt": "Waitress serving guests in the elegant Mandarin Oriental Club Lounge in Jakarta,"
+   },
+   {
+    "src": "https://media.ffycdn.net/eu/mandarin-oriental-hotel-group/p7Rt35qFbnyg2izLbUvU.jpg?mod=v1/contain=1280x-&quality=75",
+    "w": 272,
+    "h": 153,
+    "alt": "Li Feng Main dining room at mandarin oriental, jakarta"
+   },
+   {
+    "src": "https://media.ffycdn.net/eu/mandarin-oriental-hotel-group/dkg4cC1s2aVM6oFGiM5o.jpg?mod=v1/contain=1280x-&quality=75",
+    "w": 272,
+    "h": 194,
+    "alt": "Eco-friendly in-room amenities including bamboo toothbrushes, wooden comb, sewin"
+   },
+   {
+    "src": "https://media.ffycdn.net/eu/mandarin-oriental-hotel-group/u5tPUD9t3nryMPAjrBfW.jpg?mod=v1/contain=1280x-&quality=75",
+    "w": 272,
+    "h": 181,
+    "alt": "bride"
+   },
+   {
+    "src": "https://media.ffycdn.net/eu/mandarin-oriental-hotel-group/2UZNuakjN3PFmf5AoTeL.jpg?mod=v1/cover=665x300&quality=75",
+    "w": 665,
+    "h": 300,
+    "alt": "Deluxe Corner Room with city Sudirman views and elegant interiors at Mandarin Or"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Futura PT Medium",
+  "headingPx": 56,
+  "headingWeight": "500",
+  "headingTransform": "uppercase",
+  "body": "AvenirNext LT Pro",
+  "bodyPx": 14,
+  "mono": [
+   "AvenirNext LT Pro"
+  ],
+  "ratio": 4
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(0, 0, 0)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "28px x26",
+   "50% x8",
+   "22px x1"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 686,
+  "cssAnimationRules": 15,
+  "keyframes": 20,
+  "keyframeNames": [
+   "fa-spin",
+   "fa-spin",
+   "swing",
+   "easeInOutBack",
+   "easeInOutBounce",
+   "easeInOutCirc",
+   "easeInOutCubic",
+   "easeInOutElastic",
+   "easeInOutExpo",
+   "easeInOutQad",
+   "easeInOutQuart",
+   "easeInOutQuint"
+  ],
+  "transitionProps": [
+   "all x200",
+   "opacity x195",
+   "right x161",
+   "transform x103"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 1,
+  "scrollRevealElements": 25,
+  "hoverProbe": [
+   {
+    "el": "Our Hotels & Resorts",
+    "changes": {
+     "opacity": [
+      "1",
+      "0.9"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Languages",
+    "changes": {
+     "opacity": [
+      "1",
+      "0.9"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "A.",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(181, 144, 96)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(181, 144, 96)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Book Stay",
+    "changes": {},
+    "transition": "0.4s"
+   },
+   {
+    "el": "Previous",
+    "changes": {},
+    "transition": "0.3s"
+   },
+   {
+    "el": "Next",
+    "changes": {
+     "opacity": [
+      "0.947031",
+      "1"
+     ]
+    },
+    "transition": "0.3s"
+   },
+   {
+    "el": "View All",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Rooms",
+    "changes": {
+     "color": [
+      "rgb(103, 96, 96)",
+      "rgb(0, 0, 0)"
+     ]
+    },
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 56,
+  "stickyBottom": false
+ }
+}

@@ -1,0 +1,411 @@
+{
+ "url": "https://persebaya.id",
+ "slug": "persebaya-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Persebaya Surabaya | Situs Resmi Persebaya (Official Website) - Persebaya.id",
+ "description": "Persebaya Surabaya Official Website. Persebaya.id adalah situs resmi Persebaya Surabaya,  menyajikan berita terbaru tentang Persebaya, jadwal pertandingan, posisi klasemen, kabar pemain maupun aktivitas bonek & bonita.",
+ "lang": "en",
+ "docHeight": 3537,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "container",
+   "top": 0,
+   "height": 49,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "container persebaya-nav",
+   "top": 49,
+   "height": 53,
+   "heading": "",
+   "words": 8,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 8,
+   "buttons": 6
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "container",
+   "top": 112,
+   "height": 3425,
+   "heading": "PERSEBAYA",
+   "words": 215,
+   "images": 38,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 27
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h3",
+   "text": "PERSEBAYA",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "PERSEBAYA FUTURE LAB",
+   "px": 16
+  }
+ ],
+ "nav": [
+  "HOME",
+  "BERITA",
+  "PERTANDINGAN",
+  "TIM",
+  "EVENT",
+  "STORE",
+  "FANS",
+  "GALLERY"
+ ],
+ "ctas": [
+  {
+   "text": "BERITA",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(40, 40, 40)",
+   "radius": "0px",
+   "h": 49,
+   "above": true
+  },
+  {
+   "text": "PERTANDINGAN",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(40, 40, 40)",
+   "radius": "0px",
+   "h": 49,
+   "above": true
+  },
+  {
+   "text": "EVENT",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(40, 40, 40)",
+   "radius": "0px",
+   "h": 49,
+   "above": true
+  },
+  {
+   "text": "FANS",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(40, 40, 40)",
+   "radius": "0px",
+   "h": 49,
+   "above": true
+  },
+  {
+   "text": "GALLERY",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(40, 40, 40)",
+   "radius": "0px",
+   "h": 49,
+   "above": true
+  },
+  {
+   "text": "PERSEBAYA",
+   "bg": "rgb(0, 90, 44)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 57,
+   "above": true
+  },
+  {
+   "text": "PERSEBAYA FUTURE LAB",
+   "bg": "rgb(3, 105, 51)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 57,
+   "above": true
+  },
+  {
+   "text": "FANS",
+   "bg": "rgb(0, 90, 44)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 57,
+   "above": true
+  },
+  {
+   "text": "PERSEBAYA SELAMANYA",
+   "bg": "rgb(3, 105, 51)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 57,
+   "above": true
+  },
+  {
+   "text": "JADWAL",
+   "bg": "rgb(0, 90, 44)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 57,
+   "above": true
+  },
+  {
+   "text": "KLASEMEN",
+   "bg": "rgb(3, 105, 51)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 57,
+   "above": true
+  },
+  {
+   "text": "BUY TICKETS",
+   "bg": "rgb(241, 208, 21)",
+   "color": "rgb(3, 105, 51)",
+   "radius": "0px",
+   "h": 19,
+   "above": false
+  },
+  {
+   "text": "Lainnya",
+   "bg": "rgb(3, 105, 51)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 31,
+   "above": false
+  },
+  {
+   "text": "Lainnya",
+   "bg": "rgb(3, 105, 51)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 31,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "text",
+     "name": "search",
+     "ph": "Search...",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "https://www.persebaya.id/search/result"
+  }
+ ],
+ "images": {
+  "count": 32,
+  "withAlt": 14,
+  "lazy": 0,
+  "svgInline": 0,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://www.persebaya.id/img/logo.png",
+    "w": 85,
+    "h": 100,
+    "alt": ""
+   },
+   {
+    "src": "https://www.persebaya.id/uploads/ticket/64/image/646b06f20e08dbc.jpeg",
+    "w": 1140,
+    "h": 285,
+    "alt": ""
+   },
+   {
+    "src": "https://www.persebaya.id/thumbs/large/uploads/post/2026/12/06/JYT_5651.jpg.jpg",
+    "w": 635,
+    "h": 393,
+    "alt": ""
+   },
+   {
+    "src": "https://www.persebaya.id/thumbs/medium/uploads/post/2026/12/07/IMG_9749.JPG.jpg",
+    "w": 291,
+    "h": 192,
+    "alt": ""
+   },
+   {
+    "src": "https://www.persebaya.id/thumbs/medium/uploads/post/2026/12/06/IMG_9767.JPG.jpg",
+    "w": 291,
+    "h": 192,
+    "alt": ""
+   },
+   {
+    "src": "https://www.persebaya.id/thumbs/medium/uploads/team/91/persebaya-surabaya-5ba4ae0395a81.png",
+    "w": 49,
+    "h": 49,
+    "alt": ""
+   },
+   {
+    "src": "https://www.persebaya.id/thumbs/medium/uploads/team/253/dewa-united-fc-636dc75cd64b7.png",
+    "w": 49,
+    "h": 32,
+    "alt": ""
+   },
+   {
+    "src": "https://www.persebaya.id/img/banner/psby-id-independence.jpg",
+    "w": 372,
+    "h": 157,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "",
+  "headingPx": 0,
+  "headingWeight": "",
+  "headingTransform": "",
+  "body": "Roboto Regular",
+  "bodyPx": 17,
+  "mono": [],
+  "ratio": 0
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(33, 37, 41)",
+  "link": "rgba(0, 0, 0, 0.9)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 18,
+  "cssAnimationRules": 5,
+  "keyframes": 6,
+  "keyframeNames": [
+   "progress-bar-stripes",
+   "progress-bar-stripes",
+   "fa-spin",
+   "fa-spin",
+   "fb_transform",
+   "rotateSpinner"
+  ],
+  "transitionProps": [
+   "opacity x3",
+   "transform x3",
+   "none x3",
+   "border-color x2"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 1,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "A.navbar-brand",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "HOME",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "BERITA",
+    "changes": {
+     "color": [
+      "rgb(40, 40, 40)",
+      "rgb(3, 105, 51)"
+     ],
+     "borderColor": [
+      "rgb(40, 40, 40)",
+      "rgb(3, 105, 51)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "PERTANDINGAN",
+    "changes": {
+     "color": [
+      "rgb(40, 40, 40)",
+      "rgb(3, 105, 51)"
+     ],
+     "borderColor": [
+      "rgb(40, 40, 40)",
+      "rgb(3, 105, 51)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "TIM",
+    "changes": {
+     "color": [
+      "rgb(40, 40, 40)",
+      "rgb(3, 105, 51)"
+     ],
+     "borderColor": [
+      "rgb(40, 40, 40)",
+      "rgb(3, 105, 51)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "EVENT",
+    "changes": {
+     "color": [
+      "rgb(40, 40, 40)",
+      "rgb(3, 105, 51)"
+     ],
+     "borderColor": [
+      "rgb(40, 40, 40)",
+      "rgb(3, 105, 51)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "STORE",
+    "changes": {
+     "color": [
+      "rgb(40, 40, 40)",
+      "rgb(3, 105, 51)"
+     ],
+     "borderColor": [
+      "rgb(40, 40, 40)",
+      "rgb(3, 105, 51)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "FANS",
+    "changes": {
+     "color": [
+      "rgb(40, 40, 40)",
+      "rgb(3, 105, 51)"
+     ],
+     "borderColor": [
+      "rgb(40, 40, 40)",
+      "rgb(3, 105, 51)"
+     ]
+    },
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 16,
+  "stickyBottom": false
+ }
+}

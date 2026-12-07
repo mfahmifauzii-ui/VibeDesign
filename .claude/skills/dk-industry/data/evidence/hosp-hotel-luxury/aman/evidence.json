@@ -1,0 +1,986 @@
+{
+ "url": "https://www.aman.com",
+ "slug": "www-aman-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Aman Resorts, Hotels & Residences - Explore Luxury Destinations",
+ "description": "Explore the world of Aman. 36 luxury resorts, hotels & private residences in 21 countries. Book accommodation, experiences & journeys of discovery with Aman.",
+ "lang": "en",
+ "docHeight": 5605,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "main-header is-b-visible",
+   "top": 0,
+   "height": 88,
+   "heading": "Amanvari, Mexico",
+   "words": 2,
+   "images": 2,
+   "svgs": 8,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 9
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "aman-booking-bar-section",
+   "top": 23,
+   "height": 42,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "",
+   "top": 153,
+   "height": 4308,
+   "heading": "Finding Balance in Ise-Shima",
+   "words": 535,
+   "images": 30,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 102,
+   "buttons": 7
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "paragraph-id-184521 paragraph--type--video container--spacer",
+   "top": 153,
+   "height": 854,
+   "heading": "Finding Balance in Ise-Shima",
+   "words": 8,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 2,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "header",
+   "cls": "hgroup hgroup--limited hgroup--plain text--functional-header",
+   "top": 872,
+   "height": 135,
+   "heading": "Finding Balance in Ise-Shima",
+   "words": 8,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 2,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "use-carousel--off paragraph-id-88526 paragraph--type--slider",
+   "top": 1072,
+   "height": 732,
+   "heading": "HOTELS & RESORTS",
+   "words": 61,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 13,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "header",
+   "cls": "hgroup",
+   "top": 1569,
+   "height": 121,
+   "heading": "HOTELS & RESORTS",
+   "words": 36,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 1,
+   "buttons": 0
+  },
+  {
+   "i": 7,
+   "tag": "header",
+   "cls": "hgroup",
+   "top": 1569,
+   "height": 141,
+   "heading": "FEATURED DESTINATION",
+   "words": 21,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 1,
+   "buttons": 0
+  },
+  {
+   "i": 8,
+   "tag": "section",
+   "cls": "paragraph-id-134101 layout-text-left paragraph--type--text-a",
+   "top": 1869,
+   "height": 657,
+   "heading": "Seasonal Experiences",
+   "words": 315,
+   "images": 16,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 50,
+   "buttons": 7
+  },
+  {
+   "i": 9,
+   "tag": "section",
+   "cls": "layout aman-one-two-thirds container gutter",
+   "top": 1869,
+   "height": 657,
+   "heading": "Seasonal Experiences",
+   "words": 315,
+   "images": 16,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 50,
+   "buttons": 7
+  },
+  {
+   "i": 10,
+   "tag": "section",
+   "cls": "",
+   "top": 1869,
+   "height": 132,
+   "heading": "Seasonal Experiences",
+   "words": 22,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 11,
+   "tag": "section",
+   "cls": "paragraph-id-134096 paragraph--type--basic container--spacer",
+   "top": 1869,
+   "height": 132,
+   "heading": "Seasonal Experiences",
+   "words": 22,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 12,
+   "tag": "header",
+   "cls": "hgroup hgroup--limited",
+   "top": 1869,
+   "height": 132,
+   "heading": "Seasonal Experiences",
+   "words": 22,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 13,
+   "tag": "section",
+   "cls": "",
+   "top": 1869,
+   "height": 657,
+   "heading": "Peace in the City",
+   "words": 293,
+   "images": 16,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 50,
+   "buttons": 7
+  },
+  {
+   "i": 14,
+   "tag": "section",
+   "cls": "paragraph-id-134091 card-image-style--square paragraph--type",
+   "top": 1869,
+   "height": 657,
+   "heading": "Peace in the City",
+   "words": 293,
+   "images": 16,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 49,
+   "buttons": 7
+  },
+  {
+   "i": 15,
+   "tag": "section",
+   "cls": "use-carousel--off paragraph-id-188026 highlighted bg-sand-gr",
+   "top": 2590,
+   "height": 915,
+   "heading": "AMAN RESIDENCES",
+   "words": 72,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 13,
+   "buttons": 0
+  },
+  {
+   "i": 16,
+   "tag": "header",
+   "cls": "hgroup",
+   "top": 3171,
+   "height": 121,
+   "heading": "AMAN RESIDENCES",
+   "words": 38,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 1,
+   "buttons": 0
+  },
+  {
+   "i": 17,
+   "tag": "header",
+   "cls": "hgroup",
+   "top": 3171,
+   "height": 161,
+   "heading": "FEATURED RESIDENCE",
+   "words": 30,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 1,
+   "buttons": 0
+  },
+  {
+   "i": 18,
+   "tag": "section",
+   "cls": "paragraph-id-188031 paragraph--type--basic container--spacer",
+   "top": 3570,
+   "height": 45,
+   "heading": "The World of Aman",
+   "words": 4,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 19,
+   "tag": "header",
+   "cls": "hgroup hgroup--center hgroup--limited",
+   "top": 3570,
+   "height": 45,
+   "heading": "The World of Aman",
+   "words": 4,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 20,
+   "tag": "section",
+   "cls": "use-carousel--off paragraph-id-188051 paragraph--type--slide",
+   "top": 3680,
+   "height": 781,
+   "heading": "GRAND GESTURES",
+   "words": 75,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 19,
+   "buttons": 0
+  },
+  {
+   "i": 21,
+   "tag": "header",
+   "cls": "hgroup",
+   "top": 4207,
+   "height": 121,
+   "heading": "GRAND GESTURES",
+   "words": 22,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 1,
+   "buttons": 0
+  },
+  {
+   "i": 22,
+   "tag": "header",
+   "cls": "hgroup",
+   "top": 4207,
+   "height": 121,
+   "heading": "AMAN ESSENTIALS",
+   "words": 17,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 1,
+   "buttons": 0
+  },
+  {
+   "i": 23,
+   "tag": "header",
+   "cls": "hgroup",
+   "top": 4207,
+   "height": 161,
+   "heading": "INTRODUCING AMANGATI",
+   "words": 30,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 1,
+   "buttons": 0
+  },
+  {
+   "i": 24,
+   "tag": "footer",
+   "cls": "main-footer gutter bg-white",
+   "top": 4526,
+   "height": 1078,
+   "heading": "More information",
+   "words": 255,
+   "images": 0,
+   "svgs": 11,
+   "bgImage": false,
+   "cards": 84,
+   "buttons": 2
+  },
+  {
+   "i": 25,
+   "tag": "section",
+   "cls": "container padding-top--30 padding-bottom--10",
+   "top": 4526,
+   "height": 102,
+   "heading": "",
+   "words": 19,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 26,
+   "tag": "section",
+   "cls": "container quicklinks-bar padding-top--30",
+   "top": 4628,
+   "height": 839,
+   "heading": "More information",
+   "words": 228,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 74,
+   "buttons": 1
+  },
+  {
+   "i": 27,
+   "tag": "section",
+   "cls": "container",
+   "top": 5168,
+   "height": 35,
+   "heading": "",
+   "words": 2,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 2,
+   "buttons": 1
+  },
+  {
+   "i": 28,
+   "tag": "section",
+   "cls": "container copyright-bar padding-top--20",
+   "top": 5467,
+   "height": 110,
+   "heading": "",
+   "words": 8,
+   "images": 0,
+   "svgs": 11,
+   "bgImage": false,
+   "cards": 10,
+   "buttons": 0
+  },
+  {
+   "i": 29,
+   "tag": "section",
+   "cls": "",
+   "top": 5487,
+   "height": 70,
+   "heading": "",
+   "words": 3,
+   "images": 0,
+   "svgs": 10,
+   "bgImage": false,
+   "cards": 10,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "Finding Balance in Ise-Shima",
+   "px": 31
+  },
+  {
+   "tag": "h3",
+   "text": "HOTELS & RESORTS",
+   "px": 10
+  },
+  {
+   "tag": "h3",
+   "text": "Explore the World of Aman",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "FEATURED DESTINATION",
+   "px": 10
+  },
+  {
+   "tag": "h3",
+   "text": "Aman Rosa Alpina, Italy",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Seasonal Experiences",
+   "px": 31
+  },
+  {
+   "tag": "h3",
+   "text": "Peace in the City",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Journey Across the Islands",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Aman Villas and Homes",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Into the Mountains",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "A Novak Djokovic Programme",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Urban Retreats",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "By the Ocean",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "To the Wilds",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "AMAN RESIDENCES",
+   "px": 10
+  },
+  {
+   "tag": "h3",
+   "text": "Own a Private Piece of Aman",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "FEATURED RESIDENCE",
+   "px": 10
+  },
+  {
+   "tag": "h3",
+   "text": "Unveiling Amantaru, Puerto Rico",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "The World of Aman",
+   "px": 31
+  },
+  {
+   "tag": "h3",
+   "text": "GRAND GESTURES",
+   "px": 10
+  },
+  {
+   "tag": "h3",
+   "text": "Aman Gift Cards",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "AMAN ESSENTIALS",
+   "px": 10
+  },
+  {
+   "tag": "h3",
+   "text": "2026 Advent Calendar",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "INTRODUCING AMANGATI",
+   "px": 10
+  },
+  {
+   "tag": "h3",
+   "text": "Aman at Sea",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "More information",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Destinations",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Americas & Caribbean",
+   "px": 13
+  },
+  {
+   "tag": "h3",
+   "text": "Europe, Middle East & Africa",
+   "px": 13
+  },
+  {
+   "tag": "h3",
+   "text": "Asia",
+   "px": 13
+  },
+  {
+   "tag": "h3",
+   "text": "Asia (continued).",
+   "px": 13
+  }
+ ],
+ "nav": [
+  "Aman resorts",
+  "Reserve",
+  "AMANEMU, JAPAN Finding Balance in Ise-Sh",
+  "Discover more",
+  "Aman Group",
+  "- Aman",
+  "- Aman Essentials",
+  "- Aman Interiors",
+  "- Aman at Sea",
+  "- Janu",
+  "- ATMA",
+  "Residences",
+  "Gift Card",
+  "Careers"
+ ],
+ "ctas": [
+  {
+   "text": "Menu",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(49, 49, 49)",
+   "radius": "0px",
+   "h": 24,
+   "above": true
+  },
+  {
+   "text": "Reserve",
+   "bg": "rgb(49, 49, 49)",
+   "color": "rgb(243, 238, 231)",
+   "radius": "0px",
+   "h": 42,
+   "above": true
+  },
+  {
+   "text": "Discover more",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(49, 49, 49)",
+   "radius": "0px",
+   "h": 47,
+   "above": false
+  },
+  {
+   "text": "Discover more",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(49, 49, 49)",
+   "radius": "0px",
+   "h": 47,
+   "above": false
+  },
+  {
+   "text": "Discover more",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(49, 49, 49)",
+   "radius": "0px",
+   "h": 47,
+   "above": false
+  },
+  {
+   "text": "Discover more",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(49, 49, 49)",
+   "radius": "0px",
+   "h": 47,
+   "above": false
+  },
+  {
+   "text": "Discover more",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(49, 49, 49)",
+   "radius": "0px",
+   "h": 47,
+   "above": false
+  },
+  {
+   "text": "Discover more",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(49, 49, 49)",
+   "radius": "0px",
+   "h": 47,
+   "above": false
+  },
+  {
+   "text": "Discover more",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(49, 49, 49)",
+   "radius": "0px",
+   "h": 47,
+   "above": false
+  },
+  {
+   "text": "Discover more",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(49, 49, 49)",
+   "radius": "0px",
+   "h": 47,
+   "above": false
+  },
+  {
+   "text": "Discover more",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(49, 49, 49)",
+   "radius": "0px",
+   "h": 47,
+   "above": false
+  },
+  {
+   "text": "Discover more",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(49, 49, 49)",
+   "radius": "0px",
+   "h": 47,
+   "above": false
+  },
+  {
+   "text": "Discover more",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(49, 49, 49)",
+   "radius": "0px",
+   "h": 47,
+   "above": false
+  },
+  {
+   "text": "Go to slide 1",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 28,
+   "above": false
+  },
+  {
+   "text": "Go to slide 2",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 28,
+   "above": false
+  },
+  {
+   "text": "Go to slide 3",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 28,
+   "above": false
+  },
+  {
+   "text": "Go to slide 4",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 28,
+   "above": false
+  },
+  {
+   "text": "Go to slide 5",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 28,
+   "above": false
+  },
+  {
+   "text": "Go to slide 6",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 28,
+   "above": false
+  },
+  {
+   "text": "Go to slide 7",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 28,
+   "above": false
+  },
+  {
+   "text": "Discover more",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(49, 49, 49)",
+   "radius": "0px",
+   "h": 47,
+   "above": false
+  },
+  {
+   "text": "Discover more",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(49, 49, 49)",
+   "radius": "0px",
+   "h": 47,
+   "above": false
+  },
+  {
+   "text": "Shop now",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(49, 49, 49)",
+   "radius": "0px",
+   "h": 47,
+   "above": false
+  },
+  {
+   "text": "Shop now",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(49, 49, 49)",
+   "radius": "0px",
+   "h": 47,
+   "above": false
+  },
+  {
+   "text": "Discover more",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(49, 49, 49)",
+   "radius": "0px",
+   "h": 47,
+   "above": false
+  },
+  {
+   "text": "Sign Up",
+   "bg": "rgb(64, 64, 64)",
+   "color": "rgb(243, 238, 231)",
+   "radius": "0px",
+   "h": 35,
+   "above": false
+  },
+  {
+   "text": "Contact Us",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(49, 49, 49)",
+   "radius": "0px",
+   "h": 35,
+   "above": false
+  },
+  {
+   "text": "Cookies Settings",
+   "bg": "rgb(253, 249, 245)",
+   "color": "rgb(64, 64, 64)",
+   "radius": "0px",
+   "h": 33,
+   "above": true
+  },
+  {
+   "text": "Accept All Cookies",
+   "bg": "rgb(64, 64, 64)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 35,
+   "above": true
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 15,
+  "withAlt": 15,
+  "lazy": 14,
+  "svgInline": 27,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://www.aman.com/sites/default/files/styles/carousel_cards_extra_large/public/2023-03/Amanbagh%2C%20India%20-%20Main%20Building%20Exteri",
+    "w": 810,
+    "h": 504,
+    "alt": "Amanbagh, India - Main Building Exterior Restaurant"
+   },
+   {
+    "src": "https://www.aman.com/sites/default/files/styles/listing_teaser_slim_extra_large/public/2026-09/Aman-Rosa-Alpina--Italy---Spa---Wellness--Out",
+    "w": 388,
+    "h": 510,
+    "alt": "Aman Rosa Alpina's outdoor pool with Alpine peaks and morning mist in the Italia"
+   },
+   {
+    "src": "https://www.aman.com/sites/default/files/styles/listing_teaser_extra_large/public/2026-09/Aman-New-York--USA---Accommodation--Premier-Suite-",
+    "w": 284,
+    "h": 284,
+    "alt": "Premier Suite sitting area at Aman New York with fireplace and city views."
+   },
+   {
+    "src": "https://www.aman.com/sites/default/files/styles/listing_teaser_extra_large/public/2026-11/Campaign_-Summer-2026--Portals-1--Indonesia--27-.w",
+    "w": 284,
+    "h": 284,
+    "alt": "Amandari guest swimming in the river pool surrounded by lush green landscape."
+   },
+   {
+    "src": "https://www.aman.com/sites/default/files/styles/listing_teaser_extra_large/public/2026-10/Amanpuri--Thailand---Resort--Villa-7--Aerial--Dron",
+    "w": 284,
+    "h": 284,
+    "alt": "Aerial view of Amanpuri villa nestled among tropical forest canopy in Thailand."
+   },
+   {
+    "src": "https://www.aman.com/sites/default/files/styles/listing_teaser_extra_large/public/2026-10/Aman-Rosa-Alpina--Italy---Experience--Ski-Touring.",
+    "w": 284,
+    "h": 284,
+    "alt": "Skier ascending snowy Alpine slope at Aman Rosa Alpina, Italy, with snow-covered"
+   },
+   {
+    "src": "https://www.aman.com/sites/default/files/styles/listing_teaser_extra_large/public/2026-05/Brand-Ambassador_-Novak-Djokovic---Aman-New-York--",
+    "w": 284,
+    "h": 284,
+    "alt": "Novak Djokovic, brand ambassador for Aman New York, portrait photograph."
+   },
+   {
+    "src": "https://www.aman.com/sites/default/files/styles/listing_teaser_small/public/2024-10/aman-venice-ballroom-0449_3.webp?itok=g5IZXTNz",
+    "w": 284,
+    "h": 284,
+    "alt": "Aman venice - event - ballroom"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Lyon Text Web",
+  "headingPx": 31,
+  "headingWeight": "400",
+  "headingTransform": "none",
+  "body": "WhitneySSm",
+  "bodyPx": 10,
+  "mono": [],
+  "ratio": 3.1
+ },
+ "colors": {
+  "bodyBg": "rgb(243, 238, 231)",
+  "bodyText": "rgb(49, 49, 49)",
+  "link": "rgb(49, 49, 49)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 82,
+  "cssAnimationRules": 32,
+  "keyframes": 18,
+  "keyframeNames": [
+   "rotateplane",
+   "rotateplane",
+   "slide-in-left",
+   "slide-fade-in-left",
+   "slide-in-right",
+   "slide-in-bottom",
+   "slide-in-top",
+   "slide-out-top",
+   "header-slide-out-top",
+   "slide-out-left",
+   "slide-out-right",
+   "slide-out-bottom"
+  ],
+  "transitionProps": [
+   "background-color x27",
+   "border-color x23",
+   "color x22",
+   "box-shadow x22"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 2,
+  "scrollRevealElements": 10,
+  "hoverProbe": [
+   {
+    "el": "Cookies Settings",
+    "changes": {
+     "backgroundColor": [
+      "rgb(253, 249, 245)",
+      "rgb(255, 255, 255)"
+     ],
+     "color": [
+      "rgb(64, 64, 64)",
+      "rgb(0, 0, 0)"
+     ],
+     "opacity": [
+      "1",
+      "0.9"
+     ]
+    },
+    "transition": "color 0.4s, box-shadow 0.1s, background-color 0.4s"
+   },
+   {
+    "el": "Accept All Cookies",
+    "changes": {
+     "opacity": [
+      "1",
+      "0.9"
+     ]
+    },
+    "transition": "color 0.4s, box-shadow 0.1s, background-color 0.4s"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 14,
+  "stickyBottom": true
+ }
+}

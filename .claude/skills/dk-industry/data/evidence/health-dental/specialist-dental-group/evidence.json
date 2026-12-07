@@ -1,0 +1,782 @@
+{
+ "url": "https://specialistdentalgroup.com",
+ "slug": "specialistdentalgroup-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Specialist Dental Group · Patient Dentistry, Singapore",
+ "description": "Six dental specialities under one roof in Singapore's medical corridor. Patient dentistry from a specialist team since 1979. Make an appointment at Mount Elizabeth or Gleneagles.",
+ "lang": "en-US",
+ "docHeight": 12605,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "section",
+   "cls": "widget widget_text",
+   "top": 5,
+   "height": 27,
+   "heading": "",
+   "words": 6,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "widget widget_text",
+   "top": 5,
+   "height": 27,
+   "heading": "",
+   "words": 4,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "widget widget_gtranslate",
+   "top": 5,
+   "height": 27,
+   "heading": "",
+   "words": 6,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "header",
+   "cls": "site-header",
+   "top": 35,
+   "height": 73,
+   "heading": "",
+   "words": 33,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 8,
+   "buttons": 33
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "widget widget_block",
+   "top": 35,
+   "height": 73,
+   "heading": "",
+   "words": 13,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 8,
+   "buttons": 5
+  },
+  {
+   "i": 5,
+   "tag": "div",
+   "cls": "wp-block-genesis-blocks-gb-columns gb-slate-section-contact-",
+   "top": 692,
+   "height": 393,
+   "heading": "Five specialities. One roof. One appointment.",
+   "words": 42,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "div",
+   "cls": "wp-block-genesis-blocks-gb-columns gpb-slate-section-contact",
+   "top": 1085,
+   "height": 1309,
+   "heading": "Why patients come to us",
+   "words": 146,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "gb-block-post-grid featuredpost aligncenter",
+   "top": 9526,
+   "height": 541,
+   "heading": "How to Fix Receding Gums in Singapore: Causes and Treatment Options",
+   "words": 98,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 4,
+   "buttons": 0
+  },
+  {
+   "i": 8,
+   "tag": "header",
+   "cls": "gb-block-post-grid-header",
+   "top": 9820,
+   "height": 134,
+   "heading": "How to Fix Receding Gums in Singapore: Causes and Treatment Options",
+   "words": 11,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 9,
+   "tag": "header",
+   "cls": "gb-block-post-grid-header",
+   "top": 9820,
+   "height": 134,
+   "heading": "Adult Braces: What’s Different About Orthodontic Treatment After 30?",
+   "words": 9,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 10,
+   "tag": "header",
+   "cls": "gb-block-post-grid-header",
+   "top": 9820,
+   "height": 134,
+   "heading": "Are Tooth Gems Safe? Risks and Care Tips from a Dental Specialist",
+   "words": 12,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 11,
+   "tag": "header",
+   "cls": "gb-block-post-grid-header",
+   "top": 9820,
+   "height": 134,
+   "heading": "Can I Sleep With My Dentures On? Risks, Benefits and Proper Overnight Care",
+   "words": 13,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 12,
+   "tag": "section",
+   "cls": "widget widget_block",
+   "top": 11811,
+   "height": 91,
+   "heading": "",
+   "words": 1,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 13,
+   "tag": "section",
+   "cls": "widget widget_text",
+   "top": 11983,
+   "height": 88,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 14,
+   "tag": "section",
+   "cls": "widget widget_block",
+   "top": 12112,
+   "height": 212,
+   "heading": "",
+   "words": 8,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 15,
+   "tag": "footer",
+   "cls": "site-footer",
+   "top": 12444,
+   "height": 161,
+   "heading": "",
+   "words": 16,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 4,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Patient Dentistry",
+   "px": 42
+  },
+  {
+   "tag": "h2",
+   "text": "Every visit starts with a conversation.",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Five specialities. One roof. One appointment.",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Why patients come to us",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "A specialist asks before they treat",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "The team speaks your language",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "Same-day care when it matters",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "Alongside your medical team",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "What we treat",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "Restoring teeth",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "Straightening teeth",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "Specialist procedures",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "Cosmetic work",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "The specialists",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "Ten dental specialists. Each in their own discipline. Each available to the others when a case calls for it.",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Recognised in Singapore healthcare",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Featured on",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Dental Partners",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Two locations in Orchard",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "Mount Elizabeth Hospital",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "Gleneagles Medical Centre",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "Our Opening Hours",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Light reads curated for you",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "How to Fix Receding Gums in Singapore: Causes and Treatment Options",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "Adult Braces: What’s Different About Orthodontic Treatment After 30?",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "Are Tooth Gems Safe? Risks and Care Tips from a Dental Specialist",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "Can I Sleep With My Dentures On? Risks, Benefits and Proper Overnight Care",
+   "px": 28
+  },
+  {
+   "tag": "h2",
+   "text": "Frequently Asked Questions About Dental Clinics in Singapore",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "When should I go see a dental specialist or dentist?",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "What are the types of dental care?",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "What should I look for in a dental clinic?",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Can I walk in for a dental appointment?",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "How much is an appointment with a dental specialist?",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Can Medisave be used to cover dental procedures?",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Can the CHAS card be used for dental treatment?",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "What qualifications do the dentists at Specialist Dental Group have?",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "How experienced are the dentists at Specialist Dental Group?",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "What is the success rate of dental procedures performed at Specialist Dental Group?",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "What dental technology does Specialist Dental Group use?",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Does Specialist Dental Group offer financing options for dental procedures?",
+   "px": 24
+  }
+ ],
+ "nav": [
+  "SERVICES",
+  "PATIENT INFORMATION",
+  "MULTISPECIALTY DENTAL TEAM",
+  "ABOUT",
+  "BLOG",
+  "CONTACT US",
+  "BOOK NOW",
+  "ENQUIRE",
+  "How to Fix Receding Gums in Singapore: C",
+  "Adult Braces: What’s Different About Ort",
+  "Are Tooth Gems Safe? Risks and Care Tips",
+  "Can I Sleep With My Dentures On? Risks, ",
+  "Terms of Use"
+ ],
+ "ctas": [
+  {
+   "text": "SERVICES",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(66, 33, 11)",
+   "radius": "0px",
+   "h": 70,
+   "above": true
+  },
+  {
+   "text": "PATIENT INFORMATION",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(66, 33, 11)",
+   "radius": "0px",
+   "h": 70,
+   "above": true
+  },
+  {
+   "text": "ABOUT",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(66, 33, 11)",
+   "radius": "0px",
+   "h": 70,
+   "above": true
+  },
+  {
+   "text": "CONTACT US",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(66, 33, 11)",
+   "radius": "0px",
+   "h": 70,
+   "above": true
+  },
+  {
+   "text": "SPEAK TO A SPECIALIST",
+   "bg": "rgb(255, 127, 21)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 56,
+   "above": true
+  },
+  {
+   "text": "MOUNT E ORCHARD",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 127, 21)",
+   "radius": "50px",
+   "h": 49,
+   "above": true
+  },
+  {
+   "text": "GLENEAGLES",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 127, 21)",
+   "radius": "50px",
+   "h": 49,
+   "above": true
+  },
+  {
+   "text": "START WITH A CONSULT",
+   "bg": "rgb(255, 127, 21)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 56,
+   "above": false
+  },
+  {
+   "text": "GET SPECIALIST ADVICE",
+   "bg": "rgb(255, 127, 21)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 56,
+   "above": false
+  },
+  {
+   "text": "BOOK A FAMILY CONSULT",
+   "bg": "rgb(255, 127, 21)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 80,
+   "above": false
+  },
+  {
+   "text": "BOOK A CHECK-UP",
+   "bg": "rgb(255, 127, 21)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 56,
+   "above": false
+  },
+  {
+   "text": "VIEW ALL BLOG POSTS",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(125, 13, 131)",
+   "radius": "50px",
+   "h": 54,
+   "above": false
+  },
+  {
+   "text": "WhatsApp",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50%",
+   "h": 54,
+   "above": true
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 41,
+  "withAlt": 2,
+  "lazy": 34,
+  "svgInline": 7,
+  "video": 2,
+  "sample": [
+   {
+    "src": "https://www.specialistdentalgroup.com/wp-content/uploads/2022/08/m-bay.png",
+    "w": 1200,
+    "h": 457,
+    "alt": ""
+   },
+   {
+    "src": "https://www.specialistdentalgroup.com/wp-content/uploads/2022/07/Group-348.png",
+    "w": 270,
+    "h": 328,
+    "alt": ""
+   },
+   {
+    "src": "https://www.specialistdentalgroup.com/wp-content/uploads/2022/07/Group-350.png",
+    "w": 270,
+    "h": 328,
+    "alt": ""
+   },
+   {
+    "src": "https://www.specialistdentalgroup.com/wp-content/uploads/2022/07/Group-352.png",
+    "w": 270,
+    "h": 328,
+    "alt": ""
+   },
+   {
+    "src": "https://www.specialistdentalgroup.com/wp-content/uploads/2022/07/Group-354.png",
+    "w": 270,
+    "h": 328,
+    "alt": ""
+   },
+   {
+    "src": "https://www.specialistdentalgroup.com/wp-content/uploads/2022/08/dr-soh-sh-small-300x253.jpg",
+    "w": 292,
+    "h": 246,
+    "alt": ""
+   },
+   {
+    "src": "https://www.specialistdentalgroup.com/wp-content/uploads/2022/08/Dr-Irene-Sim-small-new-300x253.jpg",
+    "w": 292,
+    "h": 246,
+    "alt": ""
+   },
+   {
+    "src": "https://www.specialistdentalgroup.com/wp-content/uploads/2023/05/Dr-Tan-Kian-Meng-1.png",
+    "w": 292,
+    "h": 498,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "DM Serif Display",
+  "headingPx": 42,
+  "headingWeight": "200",
+  "headingTransform": "none",
+  "body": "poppins",
+  "bodyPx": 14,
+  "mono": [],
+  "ratio": 3
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(96, 56, 19)",
+  "link": "rgb(255, 127, 21)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "50px x8",
+   "10px x5",
+   "25px x2",
+   "4px x1"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 50,
+  "cssAnimationRules": 29,
+  "keyframes": 24,
+  "keyframeNames": [
+   "sbi-sk-scaleout",
+   "sbi-sk-scaleout",
+   "fa-spin",
+   "fa-spin",
+   "tooltips-vert",
+   "tooltips-horz",
+   "chaty-animation-shockwave",
+   "chaty-animation-shockwave",
+   "chaty-animation-blink",
+   "chaty-animation-blink",
+   "chaty-animation-pulse",
+   "chaty-animation-pulse"
+  ],
+  "transitionProps": [
+   "all x14",
+   "transform x9",
+   "opacity x8",
+   "none x7"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 5,
+  "libs": [],
+  "videoAutoplay": 2,
+  "stickyElements": 0,
+  "scrollRevealElements": 11,
+  "hoverProbe": [
+   {
+    "el": "SERVICES",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgba(255, 255, 255, 0.1)"
+     ],
+     "borderColor": [
+      "rgb(66, 33, 11)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "none"
+   },
+   {
+    "el": "PATIENT INFORMATION",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgba(255, 255, 255, 0.1)"
+     ],
+     "borderColor": [
+      "rgb(66, 33, 11)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "none"
+   },
+   {
+    "el": "MULTISPECIALTY DENTAL TEAM",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgba(255, 255, 255, 0.1)"
+     ],
+     "borderColor": [
+      "rgb(66, 33, 11)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "none"
+   },
+   {
+    "el": "ABOUT",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgba(255, 255, 255, 0.1)"
+     ],
+     "borderColor": [
+      "rgb(66, 33, 11)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "none"
+   },
+   {
+    "el": "BLOG",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgba(255, 255, 255, 0.1)"
+     ],
+     "borderColor": [
+      "rgb(66, 33, 11)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "none"
+   },
+   {
+    "el": "CONTACT US",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgba(255, 255, 255, 0.1)"
+     ],
+     "borderColor": [
+      "rgb(66, 33, 11)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "none"
+   },
+   {
+    "el": "BOOK NOW",
+    "changes": {},
+    "transition": "none"
+   },
+   {
+    "el": "ENQUIRE",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgba(255, 255, 255, 0.1)"
+     ]
+    },
+    "transition": "none"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 42,
+  "stickyBottom": false
+ }
+}

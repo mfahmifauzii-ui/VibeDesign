@@ -1,0 +1,907 @@
+{
+ "url": "https://flokq.com",
+ "slug": "flokq-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Apartemen, Rumah, Tanah, dan Properti Komersial untuk Disewa atau Dibeli di Jakarta Raya | Flokq",
+ "description": "Temukan apartemen, rumah, tanah hunian dan komersial, ruko, serta properti komersial lainnya untuk disewa atau dibeli di seluruh Jakarta Raya bersama Flokq.",
+ "lang": "id",
+ "docHeight": 7773,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "",
+   "top": 0,
+   "height": 64,
+   "heading": "",
+   "words": 10,
+   "images": 0,
+   "svgs": 10,
+   "bgImage": false,
+   "cards": 5,
+   "buttons": 19
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "HomeMarketplace_hero__rnXiC",
+   "top": 64,
+   "height": 427,
+   "heading": "Temukan Apartemen, Rumah, Tanah, dan Properti Komersial di Jakarta Raya",
+   "words": 82,
+   "images": 1,
+   "svgs": 3,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "HomeRecentListings_section__9yjiL",
+   "top": 491,
+   "height": 1059,
+   "heading": "Properti yang Baru Diperbarui",
+   "words": 716,
+   "images": 47,
+   "svgs": 88,
+   "bgImage": false,
+   "cards": 118,
+   "buttons": 25
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "HomeLocationDiscovery_section__BXdOM",
+   "top": 1550,
+   "height": 381,
+   "heading": "Apartemen untuk disewa berdasarkan kota dan kabupaten",
+   "words": 69,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 6,
+   "buttons": 6
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "HomeMarketplace_container__71O3r HomeMarketplace_section__Vy",
+   "top": 1932,
+   "height": 960,
+   "heading": "Jelajahi gedung apartemen untuk disewa",
+   "words": 301,
+   "images": 20,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 5,
+   "tag": "div",
+   "cls": "HomeMarketplace_sectionHeader__Y4iPB",
+   "top": 1980,
+   "height": 90,
+   "heading": "Jelajahi gedung apartemen untuk disewa",
+   "words": 19,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "HomeMarketplace_container__71O3r HomeMarketplace_assistance_",
+   "top": 2940,
+   "height": 156,
+   "heading": "Butuh bantuan mencari properti?",
+   "words": 16,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "HomeMarketplace_container__71O3r HomeMarketplace_value__EEwM",
+   "top": 3128,
+   "height": 177,
+   "heading": "Properti untuk setiap kebutuhan",
+   "words": 59,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 3,
+   "buttons": 0
+  },
+  {
+   "i": 8,
+   "tag": "section",
+   "cls": "HomeMarketplace_editorialCard__w89nI",
+   "top": 3352,
+   "height": 292,
+   "heading": "Flokq Living",
+   "words": 21,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 9,
+   "tag": "section",
+   "cls": "HomeMarketplace_editorialCard__w89nI",
+   "top": 3352,
+   "height": 292,
+   "heading": "Home Services",
+   "words": 21,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 10,
+   "tag": "section",
+   "cls": "HomeMarketplace_editorialCard__w89nI",
+   "top": 3666,
+   "height": 292,
+   "heading": "Flokq Membership",
+   "words": 26,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 11,
+   "tag": "section",
+   "cls": "HomeMarketplace_editorialCard__w89nI",
+   "top": 3666,
+   "height": 292,
+   "heading": "Flokq Community",
+   "words": 20,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 12,
+   "tag": "section",
+   "cls": "HomeMarketplace_container__71O3r HomeMarketplace_more__8FLPY",
+   "top": 3959,
+   "height": 391,
+   "heading": "Peluang lebih baik, bersama",
+   "words": 50,
+   "images": 0,
+   "svgs": 3,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 13,
+   "tag": "section",
+   "cls": "HomeEditorialContent_testimonials__qXhID",
+   "top": 4350,
+   "height": 637,
+   "heading": "Ulasan",
+   "words": 717,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 15
+  },
+  {
+   "i": 14,
+   "tag": "section",
+   "cls": "HomeEditorialContent_articles__iZ4Nv",
+   "top": 4987,
+   "height": 588,
+   "heading": "Terbaru dari Flokq",
+   "words": 36,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 3,
+   "buttons": 0
+  },
+  {
+   "i": 15,
+   "tag": "section",
+   "cls": "HomePressCoverage_container__htqsj",
+   "top": 5615,
+   "height": 558,
+   "heading": "Siaran Pers",
+   "words": 116,
+   "images": 5,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 5,
+   "buttons": 0
+  },
+  {
+   "i": 16,
+   "tag": "section",
+   "cls": "HomePressCoverage_container__htqsj HomePressCoverage_feature",
+   "top": 6213,
+   "height": 133,
+   "heading": "Diliput juga oleh",
+   "words": 3,
+   "images": 5,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 17,
+   "tag": "section",
+   "cls": "HomeMarketplaceFAQ_section__1elaQ",
+   "top": 6386,
+   "height": 411,
+   "heading": "Pertanyaan yang sering diajukan",
+   "words": 44,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 18,
+   "tag": "footer",
+   "cls": "flex flex-col items-center justify-center bg-dark pt-16 text",
+   "top": 7197,
+   "height": 576,
+   "heading": "",
+   "words": 88,
+   "images": 0,
+   "svgs": 5,
+   "bgImage": false,
+   "cards": 21,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Temukan Apartemen, Rumah, Tanah, dan Properti Komersial di Jakarta Raya",
+   "px": 44
+  },
+  {
+   "tag": "h2",
+   "text": "Properti yang Baru Diperbarui",
+   "px": 26
+  },
+  {
+   "tag": "h2",
+   "text": "Apartemen untuk disewa berdasarkan kota dan kabupaten",
+   "px": 26
+  },
+  {
+   "tag": "h2",
+   "text": "Jelajahi gedung apartemen untuk disewa",
+   "px": 26
+  },
+  {
+   "tag": "h3",
+   "text": "Casa Grande",
+   "px": 17
+  },
+  {
+   "tag": "h3",
+   "text": "Kuningan City (Denpasar Residence)",
+   "px": 17
+  },
+  {
+   "tag": "h3",
+   "text": "Residence 8 Senopati",
+   "px": 17
+  },
+  {
+   "tag": "h3",
+   "text": "Taman Rasuna Apartemen",
+   "px": 17
+  },
+  {
+   "tag": "h3",
+   "text": "Ciputra World 2 Apartemen",
+   "px": 17
+  },
+  {
+   "tag": "h3",
+   "text": "Thamrin Residence Apartemen",
+   "px": 17
+  },
+  {
+   "tag": "h3",
+   "text": "Gandaria Heights",
+   "px": 17
+  },
+  {
+   "tag": "h3",
+   "text": "Sahid Sudirman Residence",
+   "px": 17
+  },
+  {
+   "tag": "h3",
+   "text": "Sudirman Suites Jakarta",
+   "px": 17
+  },
+  {
+   "tag": "h3",
+   "text": "The Grove Apartemen",
+   "px": 17
+  },
+  {
+   "tag": "h3",
+   "text": "Izzara Apartemen",
+   "px": 17
+  },
+  {
+   "tag": "h3",
+   "text": "Sudirman Park Apartemen",
+   "px": 17
+  },
+  {
+   "tag": "h3",
+   "text": "FX Residence",
+   "px": 17
+  },
+  {
+   "tag": "h3",
+   "text": "Thamrin Executive Residence",
+   "px": 17
+  },
+  {
+   "tag": "h3",
+   "text": "Menteng Park",
+   "px": 17
+  },
+  {
+   "tag": "h3",
+   "text": "Taman Anggrek Residence",
+   "px": 17
+  },
+  {
+   "tag": "h3",
+   "text": "Permata Hijau Suites Apartemen",
+   "px": 17
+  },
+  {
+   "tag": "h3",
+   "text": "Tamansari Semanggi Apartemen",
+   "px": 17
+  },
+  {
+   "tag": "h3",
+   "text": "Ambassade Residence",
+   "px": 17
+  },
+  {
+   "tag": "h3",
+   "text": "Puri Casablanca",
+   "px": 17
+  },
+  {
+   "tag": "h2",
+   "text": "Butuh bantuan mencari properti?",
+   "px": 26
+  },
+  {
+   "tag": "h2",
+   "text": "Properti untuk setiap kebutuhan",
+   "px": 26
+  },
+  {
+   "tag": "h3",
+   "text": "Temukan properti",
+   "px": 15
+  },
+  {
+   "tag": "h3",
+   "text": "Hunian dengan dukungan",
+   "px": 15
+  },
+  {
+   "tag": "h3",
+   "text": "Bekerja sama dengan Flokq",
+   "px": 15
+  },
+  {
+   "tag": "h2",
+   "text": "Flokq Living",
+   "px": 26
+  },
+  {
+   "tag": "h2",
+   "text": "Home Services",
+   "px": 26
+  },
+  {
+   "tag": "h2",
+   "text": "Flokq Membership",
+   "px": 26
+  },
+  {
+   "tag": "h2",
+   "text": "Flokq Community",
+   "px": 26
+  },
+  {
+   "tag": "h2",
+   "text": "Peluang lebih baik, bersama",
+   "px": 26
+  },
+  {
+   "tag": "h2",
+   "text": "Ulasan",
+   "px": 26
+  },
+  {
+   "tag": "h2",
+   "text": "Terbaru dari Flokq",
+   "px": 26
+  },
+  {
+   "tag": "h3",
+   "text": "5 Apartemen Kalibata Murah Terbaik Versi Flokq!",
+   "px": 21
+  },
+  {
+   "tag": "h3",
+   "text": "Apartemen Mewah di Sudirman: 7 Rekomendasi Terbaik",
+   "px": 21
+  },
+  {
+   "tag": "h3",
+   "text": "9 Rekomendasi Sewa Apartemen Jakarta Timur Dengan Akses Strategis",
+   "px": 21
+  },
+  {
+   "tag": "h2",
+   "text": "Siaran Pers",
+   "px": 26
+  }
+ ],
+ "nav": [
+  "Flokq Homepage",
+  "SEWA",
+  "BELI",
+  "CARI PROPERTI",
+  "PERUSAHAAN",
+  "Pemilik properti Hubungkan properti Anda",
+  "Agen Berkolaborasi untuk peluang propert",
+  "Bisnis Temukan solusi akomodasi dan ruan"
+ ],
+ "ctas": [
+  {
+   "text": "DAFTARKAN PROPERTI",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(33, 37, 41)",
+   "radius": "0px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "ID",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(33, 37, 41)",
+   "radius": "0px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "Cari properti",
+   "bg": "rgb(7, 84, 103)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 42,
+   "above": true
+  },
+  {
+   "text": "Sewa",
+   "bg": "rgb(7, 128, 146)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "6px",
+   "h": 32,
+   "above": true
+  },
+  {
+   "text": "Beli",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(48, 48, 48)",
+   "radius": "6px",
+   "h": 32,
+   "above": true
+  },
+  {
+   "text": "Semua jenis",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(48, 48, 48)",
+   "radius": "6px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "Apartemen",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(7, 128, 146)",
+   "radius": "6px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "Rumah",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(48, 48, 48)",
+   "radius": "6px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "Ruko",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(48, 48, 48)",
+   "radius": "6px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "Tanah",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(48, 48, 48)",
+   "radius": "6px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "←",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(23, 23, 23)",
+   "radius": "50%",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "→",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(23, 23, 23)",
+   "radius": "50%",
+   "h": 40,
+   "above": true
+  }
+ ],
+ "prices": [
+  "Rp 17.500.000\n/ bulan",
+  "Rp 55.100.000\n/ bulan",
+  "Rp 12.000.000\n/ bulan",
+  "Rp 12.900.000\n/ bulan",
+  "Rp 7.000.000\n/ bulan",
+  "Rp 7.500.000\n/ bulan",
+  "Rp 25.000.000\n/ bulan",
+  "Rp 13.000.000\n/ bulan"
+ ],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "radio",
+     "name": "home-transaction",
+     "ph": "",
+     "label": "Sewa",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "radio",
+     "name": "home-transaction",
+     "ph": "",
+     "label": "Beli",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "radio",
+     "name": "home-property",
+     "ph": "",
+     "label": "Semua jenis",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "radio",
+     "name": "home-property",
+     "ph": "",
+     "label": "Apartemen",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "radio",
+     "name": "home-property",
+     "ph": "",
+     "label": "Rumah",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "radio",
+     "name": "home-property",
+     "ph": "",
+     "label": "Ruko",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "radio",
+     "name": "home-property",
+     "ph": "",
+     "label": "Tanah",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "home-marketplace-location",
+     "ph": "",
+     "label": "Lokasi (opsional)",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": ":Rikait6:-from",
+     "ph": "",
+     "label": "Harga minimum",
+     "inputmode": "numeric",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": ":Rikait6:-to",
+     "ph": "",
+     "label": "Harga maksimum",
+     "inputmode": "numeric",
+     "required": false
+    },
+    {
+     "type": "select-one",
+     "name": ":Rikait6:-period",
+     "ph": "",
+     "label": "Format harga",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "select-one",
+     "name": "home-search-rooms",
+     "ph": "",
+     "label": "Kamar tidur Semua kamar tidur Studio 1 k",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": ""
+  }
+ ],
+ "images": {
+  "count": 82,
+  "withAlt": 80,
+  "lazy": 81,
+  "svgInline": 114,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://www.flokq.com/_next/image?url=https%3A%2F%2Fprod-cdn.flokq.com%2Fimages%2Fvideo_cap_46f7736ed3%2Fvideo_cap_46f7736ed3.jpeg&w=1920&q=",
+    "w": 1280,
+    "h": 427,
+    "alt": ""
+   },
+   {
+    "src": "https://www.flokq.com/assets/heart.svg",
+    "w": 15,
+    "h": 15,
+    "alt": "Simpan properti ini"
+   },
+   {
+    "src": "https://www.flokq.com/_next/image?url=https%3A%2F%2Fprod-cdn.flokq.com%2Fimages%2F7086aca0_9545_4a9e_97d6_6bbecd771a97_f036c5a04c.jpg&w=384&",
+    "w": 365,
+    "h": 261,
+    "alt": "Tipe 3 Kamar Tidur di Lantai Menengah untuk disewakan di Sudirman Suites Jakarta"
+   },
+   {
+    "src": "https://www.flokq.com/_next/image?url=https%3A%2F%2Fprod-cdn.flokq.com%2Fimages%2Fde4af7e1_1e84_49e2_84d3_9017303caa11_847a5dffad.jpg&w=384&",
+    "w": 365,
+    "h": 261,
+    "alt": "Tipe 3 Kamar Tidur di Lantai Menengah untuk disewakan di Sudirman Suites Jakarta"
+   },
+   {
+    "src": "https://www.flokq.com/_next/image?url=https%3A%2F%2Fprod-cdn.flokq.com%2Fimages%2F7b6b1a98_b075_4d3d_8b30_e0f09e1e7daa_b2727affd5.jpg&w=384&",
+    "w": 365,
+    "h": 261,
+    "alt": "Tipe 3 Kamar Tidur di Lantai Menengah untuk disewakan di Sudirman Suites Jakarta"
+   },
+   {
+    "src": "https://www.flokq.com/assets/heart.svg",
+    "w": 15,
+    "h": 15,
+    "alt": "Simpan properti ini"
+   },
+   {
+    "src": "https://www.flokq.com/_next/image?url=https%3A%2F%2Fprod-cdn.flokq.com%2Fimages%2F98a0e36d_b0fe_4c1d_8e1d_c555824ce270_6081adb8d7.jpg&w=384&",
+    "w": 365,
+    "h": 261,
+    "alt": "Tipe 3 Kamar Tidur di Lantai Rendah untuk disewakan di Verde Residence - fku64d "
+   },
+   {
+    "src": "https://www.flokq.com/_next/image?url=https%3A%2F%2Fprod-cdn.flokq.com%2Fimages%2F259f1d75_3ef9_4737_94c7_5333faf50a7f_761e5b41eb.jpg&w=384&",
+    "w": 365,
+    "h": 261,
+    "alt": "Tipe 3 Kamar Tidur di Lantai Rendah untuk disewakan di Verde Residence - fku64d "
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "DM Serif Display",
+  "headingPx": 44,
+  "headingWeight": "400",
+  "headingTransform": "none",
+  "body": "Lato",
+  "bodyPx": 12,
+  "mono": [
+   "Lato"
+  ],
+  "ratio": 3.7
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(33, 37, 41)",
+  "link": "rgb(33, 37, 41)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "9999px x25",
+   "8px x17",
+   "6px x13",
+   "50% x2"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0.45) 0px 0px 0px 1px x19",
+   "rgba(16, 45, 50, 0.07) 0px 2px 8px 0px x6"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 2,
+  "cssAnimationRules": 0,
+  "keyframes": 0,
+  "keyframeNames": [],
+  "transitionProps": [
+   "all x1",
+   "color x1"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 2,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "SEWA",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "BELI",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "CARI PROPERTI",
+    "changes": {
+     "color": [
+      "rgb(33, 37, 41)",
+      "rgb(0, 107, 122)"
+     ],
+     "borderColor": [
+      "rgb(33, 37, 41)",
+      "rgb(0, 107, 122)"
+     ]
+    },
+    "transition": "0.15s cubic-bezier(0.4, 0, 0.2, 1) 0.15s"
+   },
+   {
+    "el": "PERUSAHAAN",
+    "changes": {
+     "color": [
+      "rgb(33, 37, 41)",
+      "rgb(0, 107, 122)"
+     ],
+     "borderColor": [
+      "rgb(33, 37, 41)",
+      "rgb(0, 107, 122)"
+     ]
+    },
+    "transition": "0.15s cubic-bezier(0.4, 0, 0.2, 1) 0.15s"
+   },
+   {
+    "el": "DAFTARKAN PROPERTI",
+    "changes": {
+     "color": [
+      "rgb(33, 37, 41)",
+      "rgb(0, 107, 122)"
+     ],
+     "borderColor": [
+      "rgb(33, 37, 41)",
+      "rgb(0, 107, 122)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "ID",
+    "changes": {
+     "color": [
+      "rgb(33, 37, 41)",
+      "rgb(0, 107, 122)"
+     ],
+     "borderColor": [
+      "rgb(33, 37, 41)",
+      "rgb(0, 107, 122)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "BUTTON.flex h-10 w-10 items-center ju",
+    "changes": {
+     "backgroundColor": [
+      "rgb(238, 250, 251)",
+      "rgb(18, 111, 125)"
+     ],
+     "color": [
+      "rgb(18, 111, 125)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0."
+   },
+   {
+    "el": "Cari properti",
+    "changes": {
+     "backgroundColor": [
+      "rgb(7, 84, 103)",
+      "rgb(4, 63, 77)"
+     ],
+     "borderColor": [
+      "rgb(7, 84, 103)",
+      "rgb(4, 63, 77)"
+     ]
+    },
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 23,
+  "stickyBottom": false
+ }
+}

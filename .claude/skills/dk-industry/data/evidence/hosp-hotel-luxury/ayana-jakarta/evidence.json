@@ -1,0 +1,359 @@
+{
+ "url": "https://www.ayanajakarta.com",
+ "slug": "www-ayanajakarta-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "The Perfect Stay In Sudirman | AYANA Midplaza, JAKARTA",
+ "description": "The AYANA Midplaza, JAKARTA is a luxury hotel in Sudirman, Central Jakarta, located near tourism spots, office buildings, and shopping malls.",
+ "lang": "en",
+ "docHeight": 5982,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "section",
+   "cls": "",
+   "top": 1255,
+   "height": 756,
+   "heading": "Rooms",
+   "words": 16,
+   "images": 16,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 4
+  },
+  {
+   "i": 1,
+   "tag": "footer",
+   "cls": "w-max-1240 mx-auto px-20 lg:px-100 lg:pt-60 lg:pb-20 pt-40 p",
+   "top": 5483,
+   "height": 498,
+   "heading": "",
+   "words": 41,
+   "images": 14,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 4,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "JAKARTA",
+   "px": 52
+  },
+  {
+   "tag": "h2",
+   "text": "Rooms",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Special Offers",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Dining",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Wedding Venues",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Meeting Venues",
+   "px": 36
+  }
+ ],
+ "nav": [],
+ "ctas": [
+  {
+   "text": "VIEW RATES",
+   "bg": "rgb(68, 200, 245)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "2px",
+   "h": 60,
+   "above": true
+  },
+  {
+   "text": "VIEW RATES",
+   "bg": "rgb(68, 200, 245)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px 2px 2px 0px",
+   "h": 58,
+   "above": true
+  },
+  {
+   "text": "EXPLORE ROOMS",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(156, 143, 116)",
+   "radius": "2px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "EXPLORE OFFERS",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(156, 143, 116)",
+   "radius": "2px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "EXPLORE DINING",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(156, 143, 116)",
+   "radius": "2px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "EXPLORE WEDDING VENUES",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(156, 143, 116)",
+   "radius": "2px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "EXPLORE MEETING VENUES",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(156, 143, 116)",
+   "radius": "2px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "JOIN NOW FOR FREE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "2px",
+   "h": 52,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 45,
+  "withAlt": 43,
+  "lazy": 43,
+  "svgInline": 1,
+  "video": 1,
+  "sample": [
+   {
+    "src": "https://cms-asset.ayana.com/AMJ_520x138_be5b399c7c.png",
+    "w": 173,
+    "h": 46,
+    "alt": "AYANA logo"
+   },
+   {
+    "src": "https://cms-asset.ayana.com/cdn-cgi/image/f=auto,q=85,width=2880/Landing_page_2880x1360_2e09dc53f4.jpg",
+    "w": 1280,
+    "h": 604,
+    "alt": ""
+   },
+   {
+    "src": "https://cms-asset.ayana.com/cdn-cgi/image/f=auto,q=85,width=1740/Deluxe_Room_1_1740x978_c3b819b614.jpg",
+    "w": 870,
+    "h": 488,
+    "alt": "Deluxe Room"
+   },
+   {
+    "src": "https://cms-asset.ayana.com/cdn-cgi/image/f=auto,q=85,width=1740/Premiere_Room_1740x978_19f5405e08.jpg",
+    "w": 870,
+    "h": 488,
+    "alt": "Premier Room"
+   },
+   {
+    "src": "https://cms-asset.ayana.com/cdn-cgi/image/f=auto,q=85,width=1740/Executive_Room_1740x978_f12ebb5202.jpg",
+    "w": 870,
+    "h": 488,
+    "alt": "Premiere Privilege Room"
+   },
+   {
+    "src": "https://cms-asset.ayana.com/cdn-cgi/image/f=auto,q=85,width=1740/Deluxe_Room_1_1740x978_c3b819b614.jpg",
+    "w": 870,
+    "h": 488,
+    "alt": "Deluxe Room"
+   },
+   {
+    "src": "https://cms-asset.ayana.com/cdn-cgi/image/f=auto,q=85,width=1740/Premiere_Room_1740x978_19f5405e08.jpg",
+    "w": 870,
+    "h": 488,
+    "alt": "Premier Room"
+   },
+   {
+    "src": "https://cms-asset.ayana.com/cdn-cgi/image/f=auto,q=85,width=1740/JAKARTA_Refreshing_Weekend_Getaway2_4183233a38.jpg",
+    "w": 320,
+    "h": 180,
+    "alt": "Refreshing Weekend Getaway"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Cormorant",
+  "headingPx": 52,
+  "headingWeight": "600",
+  "headingTransform": "none",
+  "body": "Mulish",
+  "bodyPx": 10,
+  "mono": [],
+  "ratio": 5.2
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(0, 0, 0)",
+  "primaryCta": "rgb(68, 200, 245)"
+ },
+ "surface": {
+  "radii": [
+   "2px x39",
+   "0px 0px 2px 2px x4",
+   "0px 2px 2px 0px x1"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 25,
+  "cssAnimationRules": 7,
+  "keyframes": 10,
+  "keyframeNames": [
+   "opacity",
+   "opacity",
+   "react-loading-skeleton",
+   "react-loading-skeleton",
+   "nprogress-spinner",
+   "nprogress-spinner",
+   "opacity",
+   "opacity",
+   "react-loading-skeleton",
+   "react-loading-skeleton"
+  ],
+  "transitionProps": [
+   "transform x14",
+   "opacity x11",
+   "box-shadow x6",
+   "color x4"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 1,
+  "stickyElements": 2,
+  "scrollRevealElements": 29,
+  "hoverProbe": [
+   {
+    "el": "VIEW RATES",
+    "changes": {
+     "backgroundColor": [
+      "rgb(68, 200, 245)",
+      "rgb(57, 179, 231)"
+     ]
+    },
+    "transition": "color 0.3s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.3s cubic-bezier(0.4,"
+   },
+   {
+    "el": "EXPLORE ROOMS",
+    "changes": {
+     "color": [
+      "rgb(156, 143, 116)",
+      "rgb(133, 119, 90)"
+     ],
+     "borderColor": [
+      "rgb(156, 143, 116)",
+      "rgb(133, 119, 90)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "EXPLORE OFFERS",
+    "changes": {
+     "color": [
+      "rgb(156, 143, 116)",
+      "rgb(133, 119, 90)"
+     ],
+     "borderColor": [
+      "rgb(156, 143, 116)",
+      "rgb(133, 119, 90)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "EXPLORE DINING",
+    "changes": {
+     "color": [
+      "rgb(156, 143, 116)",
+      "rgb(133, 119, 90)"
+     ],
+     "borderColor": [
+      "rgb(156, 143, 116)",
+      "rgb(133, 119, 90)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "EXPLORE WEDDING VENUES",
+    "changes": {
+     "color": [
+      "rgb(156, 143, 116)",
+      "rgb(133, 119, 90)"
+     ],
+     "borderColor": [
+      "rgb(156, 143, 116)",
+      "rgb(133, 119, 90)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "EXPLORE MEETING VENUES",
+    "changes": {
+     "color": [
+      "rgb(156, 143, 116)",
+      "rgb(133, 119, 90)"
+     ],
+     "borderColor": [
+      "rgb(156, 143, 116)",
+      "rgb(133, 119, 90)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "JOIN NOW FOR FREE",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(255, 255, 255)"
+     ],
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(68, 200, 245)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "DIV.bg-card-overlay h-1/2 min-h-40",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 36,
+  "stickyBottom": true
+ }
+}

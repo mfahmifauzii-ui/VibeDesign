@@ -1,0 +1,457 @@
+{
+ "url": "https://coliving.com/jakarta",
+ "slug": "coliving-com-jakarta",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Best Coliving Spaces in Jakarta | Coliving.com",
+ "description": "Explore coliving homes in Jakarta. Compare rooms, shared spaces and monthly stay terms before choosing your home.",
+ "lang": "en",
+ "docHeight": 2803,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "source-shell public-header TZtVcW_variable _5OGm6G_variable",
+   "top": 223,
+   "height": 89,
+   "heading": "",
+   "words": 8,
+   "images": 3,
+   "svgs": 8,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 30
+  },
+  {
+   "i": 1,
+   "tag": "header",
+   "cls": "location-results-heading mb-6",
+   "top": 105,
+   "height": 92,
+   "heading": "Best Coliving Spaces in Jakarta",
+   "words": 8,
+   "images": 0,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 3,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "",
+   "top": 1266,
+   "height": 368,
+   "heading": "Compare shared living options in Jakarta",
+   "words": 87,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "",
+   "top": 1730,
+   "height": 110,
+   "heading": "Cities in Indonesia",
+   "words": 10,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "",
+   "top": 1888,
+   "height": 126,
+   "heading": "Areas in Indonesia",
+   "words": 7,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "footer",
+   "cls": "source-shell public-footer",
+   "top": 2110,
+   "height": 693,
+   "heading": "For residents",
+   "words": 109,
+   "images": 2,
+   "svgs": 12,
+   "bgImage": false,
+   "cards": 18,
+   "buttons": 31
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "min-w-0",
+   "top": 2167,
+   "height": 276,
+   "heading": "For residents",
+   "words": 13,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 6,
+   "buttons": 0
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "min-w-0",
+   "top": 2167,
+   "height": 276,
+   "heading": "For companies",
+   "words": 17,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 5,
+   "buttons": 0
+  },
+  {
+   "i": 8,
+   "tag": "section",
+   "cls": "min-w-0",
+   "top": 2167,
+   "height": 276,
+   "heading": "For hosts",
+   "words": 9,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 3,
+   "buttons": 0
+  },
+  {
+   "i": 9,
+   "tag": "section",
+   "cls": "min-w-0",
+   "top": 2167,
+   "height": 276,
+   "heading": "Company",
+   "words": 8,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 4,
+   "buttons": 0
+  },
+  {
+   "i": 10,
+   "tag": "section",
+   "cls": "footer-ai",
+   "top": 2532,
+   "height": 150,
+   "heading": "Find your home with AI",
+   "words": 12,
+   "images": 0,
+   "svgs": 3,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 11,
+   "tag": "section",
+   "cls": "footer-newsletter",
+   "top": 2532,
+   "height": 150,
+   "heading": "Ideas for your next move",
+   "words": 19,
+   "images": 0,
+   "svgs": 3,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 3
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Best Coliving Spaces in Jakarta",
+   "px": 40
+  },
+  {
+   "tag": "h3",
+   "text": "Jakarta, Indonesia",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Best Coliving Spaces in Jakarta",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "Compare shared living options in Jakarta",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "Check the terms for your stay",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "Cities in Indonesia",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "Areas in Indonesia",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "For residents",
+   "px": 15
+  },
+  {
+   "tag": "h2",
+   "text": "For companies",
+   "px": 15
+  },
+  {
+   "tag": "h2",
+   "text": "For hosts",
+   "px": 15
+  },
+  {
+   "tag": "h2",
+   "text": "Company",
+   "px": 15
+  },
+  {
+   "tag": "h2",
+   "text": "Find your home with AI",
+   "px": 15
+  },
+  {
+   "tag": "h2",
+   "text": "Ideas for your next move",
+   "px": 15
+  }
+ ],
+ "nav": [
+  "Log in",
+  "Sign up",
+  "Home",
+  "Indonesia"
+ ],
+ "ctas": [
+  {
+   "text": "Jakarta Flexible Add duration",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(24, 24, 27)",
+   "radius": "999px",
+   "h": 52,
+   "above": true
+  },
+  {
+   "text": "Show more",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "lab(16.1051 -1.18239 -11.7533)",
+   "radius": "0px",
+   "h": 36,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "email",
+     "name": "_R_akatbsnpfbivb_-email",
+     "ph": "Enter your email",
+     "label": "Email",
+     "inputmode": "email",
+     "required": true
+    }
+   ],
+   "action": ""
+  }
+ ],
+ "images": {
+  "count": 3,
+  "withAlt": 3,
+  "lazy": 2,
+  "svgInline": 27,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://coliving.com/images/source-logo.svg?dpl=dpl_RPTPUB9Gah8wgLvikd6jegYnGeq1",
+    "w": 159,
+    "h": 40,
+    "alt": "Coliving.com"
+   },
+   {
+    "src": "https://assets.coliving.com/cdn-cgi/image/width=640,height=360,fit=cover,gravity=center,format=auto,quality=75,dpr=1,metadata=none,sharpen=1",
+    "w": 616,
+    "h": 347,
+    "alt": "Jakarta"
+   },
+   {
+    "src": "https://coliving.com/images/source-logo.svg?dpl=dpl_RPTPUB9Gah8wgLvikd6jegYnGeq1",
+    "w": 127,
+    "h": 32,
+    "alt": "Coliving.com"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Google Sans Flex",
+  "headingPx": 40,
+  "headingWeight": "500",
+  "headingTransform": "none",
+  "body": "Google Sans Flex",
+  "bodyPx": 14,
+  "mono": [],
+  "ratio": 2.9
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(37, 37, 37)",
+  "link": "rgb(17, 24, 39)",
+  "primaryCta": "rgb(255, 255, 255)"
+ },
+ "surface": {
+  "radii": [
+   "3.35544e+07px x8",
+   "8px x6",
+   "12px x4",
+   "999px x2"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0.04) 0px 4px 20px 0px x1",
+   "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0 x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 27,
+  "cssAnimationRules": 17,
+  "keyframes": 18,
+  "keyframeNames": [
+   "shared-search-spin",
+   "loader-dots1",
+   "loader-dots2",
+   "loader-dots3",
+   "blog-float",
+   "blog-float-delayed",
+   "spin",
+   "pulse",
+   "stay-nav-zoom-in",
+   "stay-nav-zoom-out",
+   "stay-nav-from-start",
+   "stay-nav-from-end"
+  ],
+  "transitionProps": [
+   "transform x5",
+   "opacity x5",
+   "background-color x5",
+   "border-color x4"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 1,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 3,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "Jakarta\nFlexible\nAdd duration",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "BUTTON.flex h-10 w-10 items-center ju",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "lab(96.1596 -0.0823438 -1.13575)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Log in",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "lab(98.2596 -0.247031 -0.706708)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Sign up",
+    "changes": {
+     "backgroundColor": [
+      "lab(8.11897 0.811279 -12.254)",
+      "lab(16.1051 -1.18239 -11.7533)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Home",
+    "changes": {
+     "color": [
+      "lab(47.7841 -0.393182 -10.0268)",
+      "lab(64.272 57.1788 90.3583)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Indonesia",
+    "changes": {
+     "color": [
+      "lab(47.7841 -0.393182 -10.0268)",
+      "lab(64.272 57.1788 90.3583)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "BUTTON.mapboxgl-ctrl-zoom-in",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(238, 238, 238)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "BUTTON.mapboxgl-ctrl-zoom-out",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(238, 238, 238)"
+     ]
+    },
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 24,
+  "stickyBottom": true
+ }
+}

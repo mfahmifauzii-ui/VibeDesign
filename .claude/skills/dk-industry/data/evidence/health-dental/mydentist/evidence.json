@@ -1,0 +1,723 @@
+{
+ "url": "https://www.mydentist.co.uk",
+ "slug": "www-mydentist-co-uk",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Dentists & Orthodontists Across The UK | mydentist",
+ "description": "mydentist is the UK's largest dental care provider - find your local dentist & book your appointment online at one of over 500 UK practices.",
+ "lang": "en",
+ "docHeight": 6212,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "sf_colsIn hero-video-wrap",
+   "top": 184,
+   "height": 608,
+   "heading": "Find your local",
+   "words": 10,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 2,
+   "buttons": 1
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "feature popular-treatments-feature",
+   "top": 792,
+   "height": 105,
+   "heading": "",
+   "words": 32,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 15
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "sf_colsIn wrapper wrapper-wide",
+   "top": 897,
+   "height": 268,
+   "heading": "mydentist dental plan",
+   "words": 47,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 3,
+   "tag": "div",
+   "cls": "sf_colsIn margin-top-40",
+   "top": 1204,
+   "height": 393,
+   "heading": "Your choice of affordable dental care",
+   "words": 205,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 3
+  },
+  {
+   "i": 4,
+   "tag": "div",
+   "cls": "margin-top-60 margin-bottom-20",
+   "top": 1657,
+   "height": 493,
+   "heading": "Real people, real results",
+   "words": 382,
+   "images": 22,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 40
+  },
+  {
+   "i": 5,
+   "tag": "div",
+   "cls": "sf_colsIn margin-top-60",
+   "top": 2210,
+   "height": 1737,
+   "heading": "Why choose mydentist for my dental care?",
+   "words": 242,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 4
+  },
+  {
+   "i": 6,
+   "tag": "div",
+   "cls": "sf_colsIn wrapper",
+   "top": 3947,
+   "height": 452,
+   "heading": "Brands we work with",
+   "words": 66,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 7,
+   "tag": "div",
+   "cls": "sf_colsIn wrapper-wide",
+   "top": 4459,
+   "height": 136,
+   "heading": "What are people saying about us",
+   "words": 72,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 8,
+   "tag": "div",
+   "cls": "sf_colsIn wrapper",
+   "top": 4595,
+   "height": 522,
+   "heading": "Payment options available",
+   "words": 74,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 9,
+   "tag": "div",
+   "cls": "feature social-band margin-top-60",
+   "top": 5177,
+   "height": 244,
+   "heading": "Let's stay connected",
+   "words": 3,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "Find your local",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "mydentist dental plan",
+   "px": 24
+  },
+  {
+   "tag": "h1",
+   "text": "Your choice of affordable dental care",
+   "px": 39
+  },
+  {
+   "tag": "h3",
+   "text": "NHS dental care",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "myoptions private dental care",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Premium private dental care",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Real people, real results",
+   "px": 28
+  },
+  {
+   "tag": "h2",
+   "text": "Why choose mydentist for my dental care?",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "Who are mydentist?",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Nationwide dental care",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Dental treatments",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "What are people saying about us",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Brands we work with",
+   "px": 28
+  },
+  {
+   "tag": "h2",
+   "text": "What are people saying about us",
+   "px": 28
+  },
+  {
+   "tag": "h2",
+   "text": "Payment options available",
+   "px": 28
+  },
+  {
+   "tag": "h2",
+   "text": "Let's stay connected",
+   "px": 28
+  }
+ ],
+ "nav": [
+  "mydentist - helping the nation smile",
+  "Treatments",
+  "Services",
+  "Clinicians",
+  "Enquire now",
+  "Book online"
+ ],
+ "ctas": [
+  {
+   "text": "Enquire now",
+   "bg": "rgb(188, 87, 91)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "32px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "Book online",
+   "bg": "rgb(188, 87, 91)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "32px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "Search",
+   "bg": "rgb(188, 87, 91)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px 8px 8px 0px",
+   "h": 46,
+   "above": true
+  },
+  {
+   "text": "Dentures",
+   "bg": "rgb(109, 112, 119)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "Dental implants",
+   "bg": "rgb(109, 112, 119)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "Teeth whitening",
+   "bg": "rgb(109, 112, 119)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "Teeth straightening",
+   "bg": "rgb(109, 112, 119)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "Composite bonding",
+   "bg": "rgb(109, 112, 119)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "Invisalign",
+   "bg": "rgb(109, 112, 119)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "Dental hygiene",
+   "bg": "rgb(109, 112, 119)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "Dentures",
+   "bg": "rgb(109, 112, 119)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "Dental implants",
+   "bg": "rgb(109, 112, 119)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "Teeth whitening",
+   "bg": "rgb(109, 112, 119)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "Teeth straightening",
+   "bg": "rgb(109, 112, 119)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "Composite bonding",
+   "bg": "rgb(109, 112, 119)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "Invisalign",
+   "bg": "rgb(109, 112, 119)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "Dental hygiene",
+   "bg": "rgb(109, 112, 119)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "Dentures",
+   "bg": "rgb(109, 112, 119)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "Find out more",
+   "bg": "rgb(188, 87, 91)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "Find out more",
+   "bg": "rgb(188, 87, 91)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "Find out more",
+   "bg": "rgb(188, 87, 91)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "Find out more",
+   "bg": "rgb(188, 87, 91)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "More details",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(27, 37, 35)",
+   "radius": "8px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "Enquire now",
+   "bg": "rgb(188, 87, 91)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "More details",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(27, 37, 35)",
+   "radius": "8px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "Enquire now",
+   "bg": "rgb(188, 87, 91)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "More details",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(27, 37, 35)",
+   "radius": "8px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "Enquire now",
+   "bg": "rgb(188, 87, 91)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "More details",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(27, 37, 35)",
+   "radius": "8px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "Enquire now",
+   "bg": "rgb(188, 87, 91)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 36,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "text",
+     "name": "addressInput",
+     "ph": "Postcode, town or city",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "addressInput",
+     "ph": "Postcode, town or city",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "/Workflow/PracticeToggleSearch"
+  }
+ ],
+ "images": {
+  "count": 41,
+  "withAlt": 41,
+  "lazy": 0,
+  "svgInline": 4,
+  "video": 1,
+  "sample": [
+   {
+    "src": "https://www.mydentist.co.uk/images/default-source/site-assets/reviews_4-3.png",
+    "w": 137,
+    "h": 20,
+    "alt": "mydentist reviews 4.3 / 5"
+   },
+   {
+    "src": "https://www.mydentist.co.uk/images/default-source/homepage/before---after/clearcorrect_882_401_before-320x320.jpg",
+    "w": 320,
+    "h": 320,
+    "alt": "ClearCorrect teeth straightening results before"
+   },
+   {
+    "src": "https://www.mydentist.co.uk/images/default-source/homepage/before---after/clearcorrect_882_401_after-320x320.jpg",
+    "w": 320,
+    "h": 320,
+    "alt": "ClearCorrect teeth straightening results after"
+   },
+   {
+    "src": "https://www.mydentist.co.uk/images/default-source/homepage/before---after/191-p6_before_320x320.jpg",
+    "w": 320,
+    "h": 320,
+    "alt": "Teeth straightening results before"
+   },
+   {
+    "src": "https://www.mydentist.co.uk/images/default-source/homepage/before---after/191-p6_after_320x320.jpg",
+    "w": 320,
+    "h": 320,
+    "alt": "Teeth straightening results after"
+   },
+   {
+    "src": "https://www.mydentist.co.uk/images/default-source/homepage/before---after/tw_case02-before.jpg",
+    "w": 320,
+    "h": 320,
+    "alt": "Teeth whitening results before"
+   },
+   {
+    "src": "https://www.mydentist.co.uk/images/default-source/homepage/before---after/tw_case02-after.jpg",
+    "w": 320,
+    "h": 320,
+    "alt": "Teeth whitening results after"
+   },
+   {
+    "src": "https://www.mydentist.co.uk/images/default-source/homepage/before---after/implants-vid-ba-320x320.jpg",
+    "w": 320,
+    "h": 320,
+    "alt": "Dental implants smile reveal"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "PFHandbookPro",
+  "headingPx": 39,
+  "headingWeight": "700",
+  "headingTransform": "none",
+  "body": "Arial",
+  "bodyPx": 14,
+  "mono": [
+   "Arial"
+  ],
+  "ratio": 2.8
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(27, 37, 35)",
+  "link": "rgb(255, 255, 255)",
+  "primaryCta": "rgb(188, 87, 91)"
+ },
+ "surface": {
+  "radii": [
+   "8px x87",
+   "50% x8",
+   "32px x2",
+   "8px 8px 0px 0px x2"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 30,
+  "cssAnimationRules": 7,
+  "keyframes": 7,
+  "keyframeNames": [
+   "inMiddle",
+   "outMiddle",
+   "inTop",
+   "outTop",
+   "inBottom",
+   "outBottom",
+   "onetrust-fade-in"
+  ],
+  "transitionProps": [
+   "all x27",
+   "opacity x2",
+   "background-color x1",
+   "none x1"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 1,
+  "libs": [],
+  "videoAutoplay": 1,
+  "stickyElements": 1,
+  "scrollRevealElements": 1,
+  "hoverProbe": [
+   {
+    "el": "Enquire now",
+    "changes": {
+     "backgroundColor": [
+      "rgb(188, 87, 91)",
+      "rgb(132, 61, 64)"
+     ],
+     "textDecorationLine": [
+      "none",
+      "underline"
+     ]
+    },
+    "transition": "0.3s"
+   },
+   {
+    "el": "Book online",
+    "changes": {
+     "backgroundColor": [
+      "rgb(188, 87, 91)",
+      "rgb(132, 61, 64)"
+     ],
+     "textDecorationLine": [
+      "none",
+      "underline"
+     ]
+    },
+    "transition": "0.3s"
+   },
+   {
+    "el": "Search",
+    "changes": {
+     "backgroundColor": [
+      "rgb(188, 87, 91)",
+      "rgb(132, 61, 64)"
+     ],
+     "textDecorationLine": [
+      "none",
+      "underline"
+     ]
+    },
+    "transition": "0.3s"
+   },
+   {
+    "el": "Teeth straightening",
+    "changes": {
+     "textDecorationLine": [
+      "none",
+      "underline"
+     ]
+    },
+    "transition": "0.3s"
+   },
+   {
+    "el": "Composite bonding",
+    "changes": {
+     "textDecorationLine": [
+      "none",
+      "underline"
+     ]
+    },
+    "transition": "0.3s"
+   },
+   {
+    "el": "Invisalign",
+    "changes": {
+     "textDecorationLine": [
+      "none",
+      "underline"
+     ]
+    },
+    "transition": "0.3s"
+   },
+   {
+    "el": "Dental hygiene",
+    "changes": {
+     "textDecorationLine": [
+      "none",
+      "underline"
+     ]
+    },
+    "transition": "0.3s"
+   },
+   {
+    "el": "Find out more",
+    "changes": {
+     "backgroundColor": [
+      "rgb(188, 87, 91)",
+      "rgb(132, 61, 64)"
+     ],
+     "textDecorationLine": [
+      "none",
+      "underline"
+     ]
+    },
+    "transition": "0.3s"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 39,
+  "stickyBottom": false
+ }
+}

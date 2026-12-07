@@ -1,0 +1,531 @@
+{
+ "url": "https://www.raffles.com/bali",
+ "slug": "www-raffles-com-bali",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Raffles Bali : Book Luxury Hotel Experience | Raffles Hotels & Resorts",
+ "description": "Cascading down the hillside towards the Indian Ocean, Raffles Bali is the ultimate in refined barefoot luxury. Our 32 villas, each with its own pool and garden, offer peace and privacy to soothe the soul, with views across Jimbaran Bay that seem to go on forever.",
+ "lang": "en",
+ "docHeight": 9144,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "header header--transparent header--property",
+   "top": 0,
+   "height": 207,
+   "heading": "",
+   "words": 29,
+   "images": 11,
+   "svgs": 45,
+   "bgImage": false,
+   "cards": 14,
+   "buttons": 57
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Raffles Bali",
+   "px": 56
+  },
+  {
+   "tag": "h2",
+   "text": "YOUR secluded HAVEN IN BALI",
+   "px": 28
+  },
+  {
+   "tag": "h2",
+   "text": "Private Villas",
+   "px": 44
+  },
+  {
+   "tag": "h2",
+   "text": "REFLECTING THE creativity OF SOUTHEAST ASIAN CUISINE",
+   "px": 64
+  },
+  {
+   "tag": "h2",
+   "text": "Adventures & Encounters",
+   "px": 44
+  },
+  {
+   "tag": "h3",
+   "text": "Melukat",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Capture the Moment",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Helicopter Service",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Balinese House Visit",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "An unchanged landscape",
+   "px": 56
+  },
+  {
+   "tag": "h2",
+   "text": "Culinary wonders at Rumari",
+   "px": 28
+  },
+  {
+   "tag": "h2",
+   "text": "Five senses wellbeing in Bali",
+   "px": 28
+  },
+  {
+   "tag": "h2",
+   "text": "A Note from Your Raffles Butlers",
+   "px": 28
+  },
+  {
+   "tag": "h2",
+   "text": "The Butler Did It.",
+   "px": 56
+  },
+  {
+   "tag": "h2",
+   "text": "Frequently asked questions",
+   "px": 44
+  },
+  {
+   "tag": "h3",
+   "text": "What amenities does Raffles Bali offer?",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "How can I book a stay at Raffles Bali?",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "What activities are available near Raffles Bali?",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Why choose Raffles Bali over other hotels?",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "When is the best time to visit Bali?",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "COOKIES",
+   "px": 22
+  }
+ ],
+ "nav": [
+  "ABOUT",
+  "PRIVATE VILLAS",
+  "THE RESIDENCE",
+  "DINING",
+  "SPA & WELLNESS",
+  "EXPERIENCES",
+  "WHAT'S ON",
+  "OCCASIONS",
+  "OFFERS",
+  "SUSTAINABILITY BY RAFFLES BALI",
+  "GALLERY",
+  "GIFT CARD",
+  "FESTIVE 2026"
+ ],
+ "ctas": [
+  {
+   "text": "Open menu",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 18,
+   "above": true
+  },
+  {
+   "text": "EN",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 23,
+   "above": true
+  },
+  {
+   "text": "Contact",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 23,
+   "above": true
+  },
+  {
+   "text": "Account",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 23,
+   "above": true
+  },
+  {
+   "text": "Pause video",
+   "bg": "rgba(0, 0, 0, 0.6)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "40px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "CHECK RATES",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(12, 31, 30)",
+   "radius": "0px",
+   "h": 42,
+   "above": true
+  },
+  {
+   "text": "Special Rates & Accessibility",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(255, 255, 255, 0.8)",
+   "radius": "0px",
+   "h": 41,
+   "above": true
+  },
+  {
+   "text": "None",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(60, 60, 60)",
+   "radius": "0px",
+   "h": 44,
+   "above": false
+  },
+  {
+   "text": "Villa",
+   "bg": "rgb(194, 199, 181)",
+   "color": "rgb(12, 31, 30)",
+   "radius": "0px",
+   "h": 43,
+   "above": false
+  },
+  {
+   "text": "Discover",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(61, 74, 72)",
+   "radius": "0px",
+   "h": 25,
+   "above": false
+  },
+  {
+   "text": "Discover",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(61, 74, 72)",
+   "radius": "0px",
+   "h": 25,
+   "above": false
+  },
+  {
+   "text": "Discover",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(61, 74, 72)",
+   "radius": "0px",
+   "h": 25,
+   "above": false
+  },
+  {
+   "text": "Discover",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(61, 74, 72)",
+   "radius": "0px",
+   "h": 25,
+   "above": false
+  },
+  {
+   "text": "Discover",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(61, 74, 72)",
+   "radius": "0px",
+   "h": 25,
+   "above": false
+  },
+  {
+   "text": "READ MORE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 44,
+   "above": false
+  },
+  {
+   "text": "What amenities does Raffles Bali offer?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(20, 20, 20)",
+   "radius": "0px",
+   "h": 46,
+   "above": false
+  },
+  {
+   "text": "How can I book a stay at Raffles Bali?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(20, 20, 20)",
+   "radius": "0px",
+   "h": 46,
+   "above": false
+  },
+  {
+   "text": "What activities are available near Raffles Bali?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(20, 20, 20)",
+   "radius": "0px",
+   "h": 46,
+   "above": false
+  },
+  {
+   "text": "Why choose Raffles Bali over other hotels?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(20, 20, 20)",
+   "radius": "0px",
+   "h": 46,
+   "above": false
+  },
+  {
+   "text": "When is the best time to visit Bali?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(20, 20, 20)",
+   "radius": "0px",
+   "h": 46,
+   "above": false
+  },
+  {
+   "text": "Submit",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 50,
+   "above": false
+  },
+  {
+   "text": "Sign up",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 50,
+   "above": false
+  },
+  {
+   "text": "Our partners",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(61, 74, 72)",
+   "radius": "0px",
+   "h": 24,
+   "above": true
+  },
+  {
+   "text": "CUSTOMISE",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(17, 30, 28)",
+   "radius": "0px",
+   "h": 42,
+   "above": true
+  },
+  {
+   "text": "ACCEPT ALL",
+   "bg": "rgb(12, 31, 30)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 42,
+   "above": true
+  },
+  {
+   "text": "Continue without Accepting →",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(105, 105, 105)",
+   "radius": "2px",
+   "h": 24,
+   "above": true
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 31,
+  "withAlt": 27,
+  "lazy": 28,
+  "svgInline": 56,
+  "video": 1,
+  "sample": [
+   {
+    "src": "https://www.raffles.com/content/dam/raffles-aem/property-logos/logo-bali-large.svg",
+    "w": 102,
+    "h": 70,
+    "alt": "Raffles"
+   },
+   {
+    "src": "https://m.ahstatic.com/is/image/accorhotels/met_p_a122-45?qlt=82&wid=1920&ts=1785986992716&dpr=off",
+    "w": 381,
+    "h": 476,
+    "alt": "Raffles Bali"
+   },
+   {
+    "src": "https://m.ahstatic.com/is/image/accorhotels/met_p_a122-46:4by3?$1024_768$",
+    "w": 408,
+    "h": 260,
+    "alt": "Garden Pool Villa"
+   },
+   {
+    "src": "https://m.ahstatic.com/is/image/accorhotels/met_p_a072-63:4by3?$1024_768$",
+    "w": 408,
+    "h": 260,
+    "alt": "Ocean One Bedroom Pool Villa"
+   },
+   {
+    "src": "https://m.ahstatic.com/is/image/accorhotels/met_p_a072-35:4by3?$1024_768$",
+    "w": 408,
+    "h": 260,
+    "alt": "Panoramic One Bedroom Pool Villa"
+   },
+   {
+    "src": "https://m.ahstatic.com/is/image/accorhotels/met_p_a072-41:4by3?$1024_768$",
+    "w": 408,
+    "h": 260,
+    "alt": "Hilltop One Bedroom Pool Villa \n"
+   },
+   {
+    "src": "https://m.ahstatic.com/is/image/accorhotels/met_p_a072-31:4by3?$1024_768$",
+    "w": 408,
+    "h": 260,
+    "alt": "Ocean Front Two Bedroom Pool Villa"
+   },
+   {
+    "src": "https://m.ahstatic.com/is/image/accorhotels/2608_ACF_055?qlt=82&wid=1920&ts=1789025117845&dpr=off",
+    "w": 1280,
+    "h": 800,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "CanelaThin",
+  "headingPx": 56,
+  "headingWeight": "100",
+  "headingTransform": "none",
+  "body": "LatoRegular",
+  "bodyPx": 14,
+  "mono": [
+   "LatoRegular"
+  ],
+  "ratio": 4
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(32, 32, 224)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "40px x1",
+   "2px x1"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 8,
+  "cssAnimationRules": 8,
+  "keyframes": 12,
+  "keyframeNames": [
+   "dy_appear_from_bottom",
+   "dy_appear_from_bottom",
+   "dy_appear_from_top",
+   "dy_appear_from_top",
+   "dy_exit_top",
+   "dy_exit_top",
+   "dy_exit_bottom",
+   "dy_exit_bottom",
+   "dy-modal-enter",
+   "cmp-search__loading-indicator-spin",
+   "onetrust-fade-in",
+   "ot-go-spin"
+  ],
+  "transitionProps": [
+   "opacity x6",
+   "all x2"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 2,
+  "libs": [],
+  "videoAutoplay": 1,
+  "stickyElements": 2,
+  "scrollRevealElements": 21,
+  "hoverProbe": [
+   {
+    "el": "Our partners",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "CUSTOMISE",
+    "changes": {
+     "backgroundColor": [
+      "rgb(255, 255, 255)",
+      "rgb(47, 47, 47)"
+     ],
+     "color": [
+      "rgb(17, 30, 28)",
+      "rgba(255, 255, 255, 0.9)"
+     ],
+     "opacity": [
+      "1",
+      "0.9"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "ACCEPT ALL",
+    "changes": {
+     "opacity": [
+      "1",
+      "0.9"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Continue without Accepting →",
+    "changes": {
+     "color": [
+      "rgb(105, 105, 105)",
+      "rgb(51, 51, 51)"
+     ],
+     "borderColor": [
+      "rgb(105, 105, 105)",
+      "rgb(51, 51, 51)"
+     ],
+     "opacity": [
+      "1",
+      "0.9"
+     ]
+    },
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 44,
+  "stickyBottom": true
+ }
+}
