@@ -1,0 +1,556 @@
+{
+ "url": "https://laundryklin.com",
+ "slug": "laundryklin-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Franchise Laundry Klin | laundry kiloan antar jemput",
+ "description": "Laundry Antar Jemput Terdekat di Jakarta, Bekasi & Bandung | KliknKlin\nFranchise Laundry Kiloan, Cuci Sepatu, Bed Cover. Dapatkan Kemudahan Order via Aplikasi ",
+ "lang": "id",
+ "docHeight": 800,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "MLzr0a SITE_HEADER wixui-header",
+   "top": 0,
+   "height": 146,
+   "heading": "",
+   "words": 9,
+   "images": 1,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 6,
+   "buttons": 1
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "Le88gL comp-lvp0abrb wixui-section",
+   "top": 146,
+   "height": 668,
+   "heading": "Selamat Datang di Ekosistem LaundryKlin",
+   "words": 12,
+   "images": 1,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 1,
+   "buttons": 2
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "Le88gL comp-m3raff9l wixui-section",
+   "top": 814,
+   "height": 516,
+   "heading": "Tantangan yang Perlu Anda Hadapi dalam Membangun Bisnis Laundry",
+   "words": 9,
+   "images": 1,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 6,
+   "buttons": 2
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "Le88gL comp-lvp0abrp wixui-section",
+   "top": 1330,
+   "height": 426,
+   "heading": "Mengapa Kami",
+   "words": 35,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "Le88gL comp-lvp0abre wixui-section",
+   "top": 1756,
+   "height": 233,
+   "heading": "Jasa Laundry Antar Jemput Terbaik",
+   "words": 15,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "comp-k8cx8m79 CeUMmm wixui-column-strip",
+   "top": 1756,
+   "height": 237,
+   "heading": "Jasa Laundry Antar Jemput Terbaik",
+   "words": 15,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "Le88gL comp-lvp0abrh wixui-section",
+   "top": 1989,
+   "height": 559,
+   "heading": "Tentang KliknKlin Digital Nusantara",
+   "words": 36,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "Le88gL comp-lvp0abrk wixui-section",
+   "top": 2548,
+   "height": 517,
+   "heading": "Aplikasi laundry yang memiliki banyak fitur, mulai dari; Order Laundry secara Online, Menemukan LaundryKlin terdekat hin",
+   "words": 40,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 8,
+   "tag": "section",
+   "cls": "comp-k8czazwi CeUMmm wixui-column-strip",
+   "top": 2548,
+   "height": 506,
+   "heading": "Aplikasi laundry yang memiliki banyak fitur, mulai dari; Order Laundry secara Online, Menemukan LaundryKlin terdekat hin",
+   "words": 40,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 9,
+   "tag": "section",
+   "cls": "Le88gL comp-lvp0abrn wixui-section",
+   "top": 3065,
+   "height": 623,
+   "heading": "",
+   "words": 2,
+   "images": 1,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 1,
+   "buttons": 3
+  },
+  {
+   "i": 10,
+   "tag": "section",
+   "cls": "Le88gL comp-lvp0abrs wixui-section",
+   "top": 3688,
+   "height": 246,
+   "heading": "Cara Memesan LaundryKlin",
+   "words": 50,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 11,
+   "tag": "section",
+   "cls": "Le88gL comp-lvp0abrv wixui-section",
+   "top": 3935,
+   "height": 243,
+   "heading": "",
+   "words": 4,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 12,
+   "tag": "section",
+   "cls": "Le88gL comp-lvp0abry wixui-section",
+   "top": 4168,
+   "height": 421,
+   "heading": "Our Blog",
+   "words": 33,
+   "images": 12,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 3,
+   "buttons": 0
+  },
+  {
+   "i": 13,
+   "tag": "section",
+   "cls": "Le88gL comp-lvp0abs0 wixui-section",
+   "top": 4592,
+   "height": 309,
+   "heading": "Find Us on Social Media",
+   "words": 5,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 14,
+   "tag": "footer",
+   "cls": "CDNoF4 SITE_FOOTER wixui-footer",
+   "top": 4901,
+   "height": 282,
+   "heading": "Contact us",
+   "words": 30,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Selamat Datang di Ekosistem LaundryKlin",
+   "px": 45
+  },
+  {
+   "tag": "h2",
+   "text": "Tantangan yang Perlu Anda Hadapi dalam Membangun Bisnis Laundry",
+   "px": 28
+  },
+  {
+   "tag": "h2",
+   "text": "Mengapa Kami",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "Order Online",
+   "px": 25
+  },
+  {
+   "tag": "h3",
+   "text": "Professional",
+   "px": 25
+  },
+  {
+   "tag": "h3",
+   "text": "Terpercaya",
+   "px": 25
+  },
+  {
+   "tag": "h3",
+   "text": "Jasa Laundry Antar Jemput Terbaik",
+   "px": 17
+  },
+  {
+   "tag": "h3",
+   "text": "Saya ingin mulai usaha Franchise LaundryKlin",
+   "px": 17
+  },
+  {
+   "tag": "h3",
+   "text": "Saya ingin Kerjasama B2B",
+   "px": 17
+  },
+  {
+   "tag": "h2",
+   "text": "Tentang KliknKlin Digital Nusantara",
+   "px": 31
+  },
+  {
+   "tag": "h1",
+   "text": "Aplikasi laundry yang memiliki banyak fitur, mulai dari; Order Laundry secara Online, Menemukan LaundryKlin terdekat hingga Mengumpulkan Kli",
+   "px": 14
+  },
+  {
+   "tag": "h1",
+   "text": "Toko Laundry #1 di Indonesia yang memiliki layanan cuci Kiloan, Satuan & Bedcover yang sudah difasilitasi dengan Layanan Order via Aplikasi.",
+   "px": 15
+  },
+  {
+   "tag": "h2",
+   "text": "Cara Memesan LaundryKlin",
+   "px": 28
+  },
+  {
+   "tag": "h2",
+   "text": "1",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "Pesan via WhatsApp atau dapatkan promo menarik melalui Aplikasi KliknKlin",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "3",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "Konfirmasi pesanan Anda (alamat, jam dan tanggal)",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "2",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "Pilih layanan yang dibutuhkan dan detail pesanan (layanan, jumlah, dll)",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "4",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "Mitra terbaik kami akan segera datang!",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Ayo, buatlah kebersihan menjadi gaya hidup Anda yang lebih baik!",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "Our Blog",
+   "px": 25
+  },
+  {
+   "tag": "h2",
+   "text": "Laundry Koin vs Kiloan: Mana yang Lebih Cepat Balik Modal di 2026?",
+   "px": 22
+  },
+  {
+   "tag": "h2",
+   "text": "Jasa Laundry Kiloan dengan Harga Terjangkau",
+   "px": 22
+  },
+  {
+   "tag": "h2",
+   "text": "Peluang Emas di Masa Tua: LaundryKlin & Mandiri Taspen Hadirkan Solusi Usaha Berkah",
+   "px": 22
+  },
+  {
+   "tag": "h2",
+   "text": "Find Us on Social Media",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "Contact us",
+   "px": 28
+  },
+  {
+   "tag": "h2",
+   "text": "Yuk, mulai Bisnis Laundry mulai dari 70 juta-an aja!",
+   "px": 36
+  }
+ ],
+ "nav": [
+  "Home",
+  "Tentang Kami",
+  "Outlet",
+  "LaundryKlin Franchise Terbaik",
+  "FAQ",
+  "Blog"
+ ],
+ "ctas": [
+  {
+   "text": "Pesan Sekarang >",
+   "bg": "rgba(57, 181, 255, 0)",
+   "color": "rgb(0, 0, 238)",
+   "radius": "25px",
+   "h": 64,
+   "above": false
+  },
+  {
+   "text": "Gabung Franchise",
+   "bg": "rgb(255, 222, 89)",
+   "color": "rgb(0, 0, 238)",
+   "radius": "25px",
+   "h": 62,
+   "above": false
+  },
+  {
+   "text": "Order Laundry via WhatsApp",
+   "bg": "rgb(97, 205, 255)",
+   "color": "rgb(0, 0, 238)",
+   "radius": "15px",
+   "h": 84,
+   "above": false
+  },
+  {
+   "text": "Gabung sekarang!",
+   "bg": "rgb(255, 222, 89)",
+   "color": "rgb(0, 0, 238)",
+   "radius": "25px",
+   "h": 45,
+   "above": true
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 23,
+  "withAlt": 23,
+  "lazy": 12,
+  "svgInline": 9,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://static.wixstatic.com/media/2bd2ad_3802f789b3a344b5b06a767f45226af2~mv2.png/v1/crop/x_0,y_1116,w_3240,h_1007/fill/w_222,h_69,al_c,q_8",
+    "w": 222,
+    "h": 69,
+    "alt": "icon-laundryklin"
+   },
+   {
+    "src": "https://static.wixstatic.com/media/2bd2ad_6276d1800386456fa5206a9fbf4b250f~mv2.png/v1/fill/w_1280,h_668,al_c,q_90,usm_0.66_1.00_0.01,enc_avi",
+    "w": 1280,
+    "h": 668,
+    "alt": "Web Banner (7).png"
+   },
+   {
+    "src": "https://static.wixstatic.com/media/2bd2ad_1aa7b45bc502442196de9502502496db~mv2.png/v1/fill/w_345,h_345,al_c,q_85,usm_0.66_1.00_0.01,enc_avif",
+    "w": 345,
+    "h": 345,
+    "alt": "peta-laundry"
+   },
+   {
+    "src": "https://static.wixstatic.com/media/d20fa7_30ca74a8eec1460587b7afd4c27c59a4~mv2.png/v1/crop/x_0,y_0,w_472,h_512/fill/w_60,h_63,al_c,q_85,usm_",
+    "w": 60,
+    "h": 63,
+    "alt": "Aplikasi Laundry Mobile"
+   },
+   {
+    "src": "https://static.wixstatic.com/media/d20fa7_e06ca9bf0010464d86916d9b305b2677~mv2.png/v1/fill/w_66,h_67,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,q",
+    "w": 66,
+    "h": 67,
+    "alt": "KliknKlin Aplikasi Laundry"
+   },
+   {
+    "src": "https://static.wixstatic.com/media/d20fa7_4982d494602b4876b42311814864b701~mv2.png/v1/fill/w_65,h_67,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,q",
+    "w": 65,
+    "h": 67,
+    "alt": "laundry-terbaik"
+   },
+   {
+    "src": "https://static.wixstatic.com/media/d20fa7_274cb986641149758c910aeb78199627~mv2.png/v1/fill/w_87,h_84,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,q",
+    "w": 87,
+    "h": 84,
+    "alt": "laundry kliknklin"
+   },
+   {
+    "src": "https://static.wixstatic.com/media/d20fa7_cae8cbaf920c45248a0958e23beb0f5b~mv2.png/v1/fill/w_84,h_84,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,q",
+    "w": 84,
+    "h": 84,
+    "alt": "laundry-murah"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "proxima-n-w01-reg",
+  "headingPx": 45,
+  "headingWeight": "400",
+  "headingTransform": "none",
+  "body": "proxima-n-w01-reg",
+  "bodyPx": 28,
+  "mono": [],
+  "ratio": 1.6
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(0, 0, 238)",
+  "primaryCta": "rgba(57, 181, 255, 0)"
+ },
+ "surface": {
+  "radii": [
+   "50% x8",
+   "25px x3",
+   "10px x2",
+   "15px x1"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0.5) 0px 1px 3px 0px x2"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 170,
+  "cssAnimationRules": 30,
+  "keyframes": 20,
+  "keyframeNames": [
+   "slide-horizontal-new",
+   "slide-horizontal-old",
+   "slide-vertical-new",
+   "slide-vertical-old",
+   "out-in-new",
+   "out-in-old",
+   "itemDepth02233374943__fadeIn",
+   "itemDepth12472627565__fadeIn",
+   "xDDB8S",
+   "AgCb8e",
+   "EN90Pa",
+   "JVoWJX"
+  ],
+  "transitionProps": [
+   "opacity x51",
+   "filter x38",
+   "transform x33",
+   "all x25"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 3,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 1,
+  "scrollRevealElements": 1,
+  "hoverProbe": [
+   {
+    "el": "DIV.coouDR",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Gabung sekarang!",
+    "changes": {
+     "backgroundColor": [
+      "rgb(255, 222, 89)",
+      "rgb(232, 230, 230)"
+     ],
+     "borderColor": [
+      "rgba(153, 153, 151, 0)",
+      "rgba(0, 0, 0, 0)"
+     ]
+    },
+    "transition": "border-color 0.4s, background-color 0.4s"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 45,
+  "stickyBottom": false
+ }
+}

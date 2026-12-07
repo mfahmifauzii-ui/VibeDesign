@@ -1,0 +1,657 @@
+{
+ "url": "https://cleanlaundry.id",
+ "slug": "cleanlaundry-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "LAUNDRY EXPRESS KLATEN – CLEAN LAUNDRY EXPRESS",
+ "description": "",
+ "lang": "en-US",
+ "docHeight": 7434,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "section",
+   "cls": "elementor-section elementor-top-section elementor-element el",
+   "top": 0,
+   "height": 735,
+   "heading": "CLEAN LAUNDRY KLATEN",
+   "words": 11,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "elementor-section elementor-inner-section elementor-element ",
+   "top": 317,
+   "height": 98,
+   "heading": "",
+   "words": 3,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "elementor-section elementor-top-section elementor-element el",
+   "top": 735,
+   "height": 882,
+   "heading": "CLEAN LAUNDRY KLATEN",
+   "words": 96,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "elementor-section elementor-inner-section elementor-element ",
+   "top": 1328,
+   "height": 142,
+   "heading": "",
+   "words": 28,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "elementor-section elementor-top-section elementor-element el",
+   "top": 1617,
+   "height": 70,
+   "heading": "LAUNDRY EXPRESS",
+   "words": 2,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "elementor-section elementor-top-section elementor-element el",
+   "top": 1687,
+   "height": 592,
+   "heading": "EXPRESS 3 JAM",
+   "words": 104,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 4
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "elementor-section elementor-top-section elementor-element el",
+   "top": 2279,
+   "height": 70,
+   "heading": "LAYANAN REGULER",
+   "words": 2,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "elementor-section elementor-top-section elementor-element el",
+   "top": 2349,
+   "height": 438,
+   "heading": "SETRIKA 1 HARI",
+   "words": 68,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 4
+  },
+  {
+   "i": 8,
+   "tag": "section",
+   "cls": "elementor-section elementor-top-section elementor-element el",
+   "top": 2807,
+   "height": 1140,
+   "heading": "OUR SERVICE LAUNDRY",
+   "words": 83,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 9,
+   "tag": "section",
+   "cls": "elementor-section elementor-inner-section elementor-element ",
+   "top": 2887,
+   "height": 505,
+   "heading": "Laundry Kiloan",
+   "words": 39,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 10,
+   "tag": "section",
+   "cls": "elementor-section elementor-inner-section elementor-element ",
+   "top": 3412,
+   "height": 505,
+   "heading": "Laundry Bed Cover",
+   "words": 41,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 11,
+   "tag": "section",
+   "cls": "elementor-section elementor-top-section elementor-element el",
+   "top": 3966,
+   "height": 350,
+   "heading": "",
+   "words": 47,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 12,
+   "tag": "section",
+   "cls": "elementor-section elementor-inner-section elementor-element ",
+   "top": 4026,
+   "height": 280,
+   "heading": "",
+   "words": 47,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 13,
+   "tag": "section",
+   "cls": "elementor-section elementor-top-section elementor-element el",
+   "top": 4316,
+   "height": 1126,
+   "heading": "",
+   "words": 1,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 14,
+   "tag": "section",
+   "cls": "elementor-section elementor-top-section elementor-element el",
+   "top": 5442,
+   "height": 207,
+   "heading": "Clean Laundry #1",
+   "words": 13,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 15,
+   "tag": "section",
+   "cls": "elementor-section elementor-top-section elementor-element el",
+   "top": 5649,
+   "height": 805,
+   "heading": "GALERY CLEAN LAUNDRY",
+   "words": 3,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 16,
+   "tag": "section",
+   "cls": "elementor-section elementor-top-section elementor-element el",
+   "top": 6454,
+   "height": 860,
+   "heading": "Clean Laundry",
+   "words": 25,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 17,
+   "tag": "footer",
+   "cls": "site-footer",
+   "top": 7314,
+   "height": 120,
+   "heading": "",
+   "words": 11,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 18,
+   "tag": "div",
+   "cls": "site-footer-below-section-1 site-footer-section site-footer-",
+   "top": 7334,
+   "height": 29,
+   "heading": "",
+   "words": 11,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "CLEAN LAUNDRY KLATEN",
+   "px": 64
+  },
+  {
+   "tag": "h2",
+   "text": "CLEAN LAUNDRY KLATEN",
+   "px": 45
+  },
+  {
+   "tag": "h2",
+   "text": "LAUNDRY EXPRESS",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "EXPRESS 3 JAM",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "25.000 / Kg",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "EXPRESS 6 JAM",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "20.000 / Kg",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "EXPRESS 12 JAM",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "14.000 / Kg",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "EXPRESS 1 HARI",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "7.000 / Kg",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "LAYANAN REGULER",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "SETRIKA 1 HARI",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "SETRIKA 12 JAM",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "CUCI KERING LIPAT WANGI",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "CUCI KERING LIPAT",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "OUR SERVICE LAUNDRY",
+   "px": 40
+  },
+  {
+   "tag": "h3",
+   "text": "Laundry Kiloan",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Laundry Satuan",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Luandry Jas",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Laundry Bed Cover",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Laundry Sepatu",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Laundry Karpet",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Clean Laundry #1",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "GALERY CLEAN LAUNDRY",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "Clean Laundry",
+   "px": 48
+  }
+ ],
+ "nav": [],
+ "ctas": [
+  {
+   "text": "Hubungi Kami",
+   "bg": "rgb(68, 174, 19)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "30px",
+   "h": 58,
+   "above": true
+  },
+  {
+   "text": "0817-777-882",
+   "bg": "rgb(16, 18, 24)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "30px",
+   "h": 58,
+   "above": true
+  },
+  {
+   "text": "PILIH PAKET INI",
+   "bg": "rgb(4, 22, 251)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "30px",
+   "h": 76,
+   "above": true
+  },
+  {
+   "text": "PILIH PAKET INI",
+   "bg": "rgb(4, 22, 251)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "30px",
+   "h": 76,
+   "above": true
+  },
+  {
+   "text": "PILIH PAKET INI",
+   "bg": "rgb(4, 22, 251)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "30px",
+   "h": 76,
+   "above": true
+  },
+  {
+   "text": "PILIH PAKET INI",
+   "bg": "rgb(4, 22, 251)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "30px",
+   "h": 76,
+   "above": true
+  },
+  {
+   "text": "PILIH PAKET INI",
+   "bg": "rgb(4, 22, 251)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "30px",
+   "h": 76,
+   "above": true
+  },
+  {
+   "text": "PILIH PAKET INI",
+   "bg": "rgb(4, 22, 251)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "30px",
+   "h": 76,
+   "above": true
+  },
+  {
+   "text": "PILIH PAKET INI",
+   "bg": "rgb(4, 22, 251)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "30px",
+   "h": 76,
+   "above": true
+  },
+  {
+   "text": "PILIH PAKET INI",
+   "bg": "rgb(4, 22, 251)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "30px",
+   "h": 76,
+   "above": true
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 14,
+  "withAlt": 1,
+  "lazy": 11,
+  "svgInline": 1,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://cleanlaundry.id/wp-content/uploads/2023/04/clean-laundry-EXPRESS-klaten.jpg",
+    "w": 374,
+    "h": 562,
+    "alt": ""
+   },
+   {
+    "src": "https://cleanlaundry.id/wp-content/uploads/2023/04/Laundry-Klaten-300x300.jpg",
+    "w": 300,
+    "h": 300,
+    "alt": ""
+   },
+   {
+    "src": "https://cleanlaundry.id/wp-content/uploads/2023/04/Shabria-Laundry-Salatiga-3-300x300.jpg",
+    "w": 300,
+    "h": 300,
+    "alt": ""
+   },
+   {
+    "src": "https://cleanlaundry.id/wp-content/uploads/2023/04/cuci-jas-klaten-kota-300x300.jpg",
+    "w": 300,
+    "h": 300,
+    "alt": ""
+   },
+   {
+    "src": "https://cleanlaundry.id/wp-content/uploads/2023/04/cuci-bed-cover-1-300x300.jpg",
+    "w": 300,
+    "h": 300,
+    "alt": ""
+   },
+   {
+    "src": "https://cleanlaundry.id/wp-content/uploads/2023/04/cuci-sepatu-klaten-300x300.jpg",
+    "w": 300,
+    "h": 300,
+    "alt": ""
+   },
+   {
+    "src": "https://cleanlaundry.id/wp-content/uploads/2023/04/Sabria-Laundry-Karpet-Salatiga-300x300.jpg",
+    "w": 300,
+    "h": 300,
+    "alt": ""
+   },
+   {
+    "src": "https://cleanlaundry.id/wp-content/uploads/2026/03/Clean-Laundry-768x1086.jpeg",
+    "w": 768,
+    "h": 1086,
+    "alt": "Clean Laundry Klaten"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Be Vietnam Pro",
+  "headingPx": 64,
+  "headingWeight": "600",
+  "headingTransform": "none",
+  "body": "Nunito Sans",
+  "bodyPx": 18,
+  "mono": [],
+  "ratio": 3.6
+ },
+ "colors": {
+  "bodyBg": "rgb(243, 245, 245)",
+  "bodyText": "rgb(73, 75, 81)",
+  "link": "rgb(65, 117, 252)",
+  "primaryCta": "rgb(68, 174, 19)"
+ },
+ "surface": {
+  "radii": [
+   "30px x10",
+   "50% x4",
+   "50px x3"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0.5) 0px 0px 10px 0px x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 87,
+  "cssAnimationRules": 9,
+  "keyframes": 7,
+  "keyframeNames": [
+   "a",
+   "eicon-spin",
+   "fadeInDown",
+   "elementor-animation-pulse",
+   "swiper-preloader-spin",
+   "fa-spin",
+   "fa-spin"
+  ],
+  "transitionProps": [
+   "background x46",
+   "border-radius x46",
+   "opacity x28",
+   "border x23"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 0,
+  "libs": [
+   "Swiper"
+  ],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "Hubungi Kami",
+    "changes": {
+     "transform": [
+      "none",
+      "matrix(0.9, 0, 0, 0.9, 0, 0)"
+     ],
+     "borderColor": [
+      "rgb(16, 18, 24)",
+      "rgb(65, 117, 252)"
+     ]
+    },
+    "transition": "transform 0.3s"
+   },
+   {
+    "el": "0817-777-882",
+    "changes": {
+     "transform": [
+      "none",
+      "matrix(0.9, 0, 0, 0.9, 0, 0)"
+     ],
+     "backgroundColor": [
+      "rgb(16, 18, 24)",
+      "rgb(65, 117, 252)"
+     ],
+     "borderColor": [
+      "rgb(16, 18, 24)",
+      "rgb(65, 117, 252)"
+     ]
+    },
+    "transition": "transform 0.3s"
+   },
+   {
+    "el": "PILIH PAKET INI",
+    "changes": {
+     "transform": [
+      "none",
+      "matrix(1.04843, 0, 0, 1.04843, 0, 0)"
+     ]
+    },
+    "transition": "0.3s"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 32,
+  "stickyBottom": false
+ }
+}

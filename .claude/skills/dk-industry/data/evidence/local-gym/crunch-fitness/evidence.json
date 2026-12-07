@@ -1,0 +1,701 @@
+{
+ "url": "https://www.crunch.com",
+ "slug": "www-crunch-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Best Gym Membership - Top-Rated Fitness Centers & Health Clubs | Crunch Fitness",
+ "description": "Crunch is a No Judgment Gym that believes in making serious exercise fun by fusing fitness and entertainment. Join Crunch for all your fitness needs!",
+ "lang": "en",
+ "docHeight": 5041,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "header js-main-menu is-shrunken",
+   "top": 0,
+   "height": 140,
+   "heading": "",
+   "words": 41,
+   "images": 17,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 8,
+   "buttons": 6
+  },
+  {
+   "i": 1,
+   "tag": "header",
+   "cls": "promo--hero promo--hero--cta",
+   "top": 70,
+   "height": 649,
+   "heading": "",
+   "words": 1,
+   "images": 5,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "locator-strip gradient--theme-custom--horizontal",
+   "top": 719,
+   "height": 219,
+   "heading": "Your Local CrunchSilverdaleEDIT",
+   "words": 9,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "section-standard bkgd--white",
+   "top": 938,
+   "height": 1056,
+   "heading": "CRUNCHISM #1",
+   "words": 152,
+   "images": 11,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 10,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "header",
+   "cls": "section-standard__header type--center",
+   "top": 998,
+   "height": 117,
+   "heading": "CRUNCHISM #1",
+   "words": 23,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "h3",
+   "cls": "section-standard__header__pre-title",
+   "top": 998,
+   "height": 28,
+   "heading": "",
+   "words": 2,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "h2",
+   "cls": "section-standard__header__title type--a1",
+   "top": 1041,
+   "height": 35,
+   "heading": "",
+   "words": 5,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "section-standard bkgd--white",
+   "top": 1994,
+   "height": 411,
+   "heading": "CRUNCHISM #2",
+   "words": 58,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 8,
+   "tag": "header",
+   "cls": "section-standard__header type--center",
+   "top": 2054,
+   "height": 28,
+   "heading": "CRUNCHISM #2",
+   "words": 2,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 9,
+   "tag": "h3",
+   "cls": "section-standard__header__pre-title",
+   "top": 2054,
+   "height": 28,
+   "heading": "",
+   "words": 2,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 10,
+   "tag": "section",
+   "cls": "section-standard bkgd--white",
+   "top": 2405,
+   "height": 1135,
+   "heading": "CRUNCHISM #3",
+   "words": 82,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 11,
+   "tag": "header",
+   "cls": "section-standard__header type--center",
+   "top": 2465,
+   "height": 166,
+   "heading": "CRUNCHISM #3",
+   "words": 22,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 12,
+   "tag": "h3",
+   "cls": "section-standard__header__pre-title",
+   "top": 2465,
+   "height": 28,
+   "heading": "",
+   "words": 2,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 13,
+   "tag": "h2",
+   "cls": "section-standard__header__title type--a1",
+   "top": 2508,
+   "height": 35,
+   "heading": "",
+   "words": 4,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 14,
+   "tag": "div",
+   "cls": "section-standard__header__link type--block",
+   "top": 2607,
+   "height": 24,
+   "heading": "",
+   "words": 6,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 15,
+   "tag": "section",
+   "cls": "section-standard bkgd--white",
+   "top": 3540,
+   "height": 994,
+   "heading": "CRUNCHISM #4",
+   "words": 26,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 16,
+   "tag": "header",
+   "cls": "section-standard__header type--center",
+   "top": 3600,
+   "height": 166,
+   "heading": "CRUNCHISM #4",
+   "words": 26,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 17,
+   "tag": "h3",
+   "cls": "section-standard__header__pre-title",
+   "top": 3600,
+   "height": 28,
+   "heading": "",
+   "words": 2,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 18,
+   "tag": "h2",
+   "cls": "section-standard__header__title type--a1",
+   "top": 3643,
+   "height": 35,
+   "heading": "",
+   "words": 6,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 19,
+   "tag": "div",
+   "cls": "section-standard__header__link type--block",
+   "top": 3742,
+   "height": 24,
+   "heading": "",
+   "words": 10,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 20,
+   "tag": "section",
+   "cls": "locator-strip gradient--theme-custom--horizontal",
+   "top": 4533,
+   "height": 183,
+   "heading": "Your Local CrunchSilverdaleEDIT",
+   "words": 9,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 21,
+   "tag": "footer",
+   "cls": "footer footer-with-links bkgd--black",
+   "top": 4716,
+   "height": 324,
+   "heading": "",
+   "words": 29,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 15,
+   "buttons": 0
+  },
+  {
+   "i": 22,
+   "tag": "footer",
+   "cls": "footer-simple",
+   "top": 4830,
+   "height": 72,
+   "heading": "",
+   "words": 6,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Your Local CrunchSilverdaleEDIT",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "CRUNCHISM #1",
+   "px": 19
+  },
+  {
+   "tag": "h2",
+   "text": "Our Gym is Your Gym",
+   "px": 40
+  },
+  {
+   "tag": "h3",
+   "text": "WHAT'S INSIDE COUNTS",
+   "px": 26
+  },
+  {
+   "tag": "h3",
+   "text": "COMMUNITY",
+   "px": 26
+  },
+  {
+   "tag": "h3",
+   "text": "ADVANCED HIIT CLASSES",
+   "px": 26
+  },
+  {
+   "tag": "h3",
+   "text": "AWESOME CLASSES",
+   "px": 26
+  },
+  {
+   "tag": "h3",
+   "text": "NO JUDGMENTS",
+   "px": 26
+  },
+  {
+   "tag": "h3",
+   "text": "CRUNCHISM #2",
+   "px": 19
+  },
+  {
+   "tag": "h2",
+   "text": "EMBRACE A #NOJUDGMENTS PHILOSOPHY",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "POSITIVITY",
+   "px": 26
+  },
+  {
+   "tag": "h3",
+   "text": "INCLUSIVITY",
+   "px": 26
+  },
+  {
+   "tag": "h3",
+   "text": "FUN",
+   "px": 26
+  },
+  {
+   "tag": "h3",
+   "text": "CRUNCHISM #3",
+   "px": 19
+  },
+  {
+   "tag": "h2",
+   "text": "Energy is for Everyone",
+   "px": 40
+  },
+  {
+   "tag": "h3",
+   "text": "STRENGTH",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "RIDE",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "MIND BODY",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "DANCE",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "CARDIO",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "SPECIALTY",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "CRUNCHISM #4",
+   "px": 19
+  },
+  {
+   "tag": "h2",
+   "text": "Goals are Made to be Crushed",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "Your Local CrunchSilverdaleEDIT",
+   "px": 24
+  }
+ ],
+ "nav": [
+  "#NOJUDGMENTS",
+  "United States",
+  "English",
+  "Spanish",
+  "Australia",
+  "Canada",
+  "Costa Rica",
+  "Spanish",
+  "India",
+  "FREE TRIAL",
+  "JOIN"
+ ],
+ "ctas": [
+  {
+   "text": "FREE TRIAL",
+   "bg": "rgb(249, 153, 25)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 70,
+   "above": true
+  },
+  {
+   "text": "JOIN",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 70,
+   "above": true
+  },
+  {
+   "text": "FREE TRIAL",
+   "bg": "rgb(249, 153, 25)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 50,
+   "above": true
+  },
+  {
+   "text": "JOIN",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 50,
+   "above": true
+  },
+  {
+   "text": "GET CLUB DETAILS",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(222, 18, 69)",
+   "radius": "0px",
+   "h": 60,
+   "above": false
+  },
+  {
+   "text": "JOIN NOW",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 238)",
+   "radius": "0px",
+   "h": 60,
+   "above": false
+  },
+  {
+   "text": "SEE OUR MEMBERSHIP OPTIONS",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(222, 18, 69)",
+   "radius": "0px",
+   "h": 19,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 27,
+  "withAlt": 25,
+  "lazy": 0,
+  "svgInline": 0,
+  "video": 2,
+  "sample": [
+   {
+    "src": "https://dj7w0h47bhjwk.cloudfront.net/assets/crunch-plus-598cc294028bdf3c3faf23ed756553fcb4099e0217cd52efb5caa3423eed450d.svg",
+    "w": 130,
+    "h": 51,
+    "alt": "Crunch+ Logo"
+   },
+   {
+    "src": "https://dj7w0h47bhjwk.cloudfront.net/assets/core/flags/en-56e2355b8818abdf7bf8163751fa9040e29463f4ec6099d1703a3ca9224992db.png",
+    "w": 32,
+    "h": 32,
+    "alt": "Flag"
+   },
+   {
+    "src": "https://dj7w0h47bhjwk.cloudfront.net/assets/core/flags/en-56e2355b8818abdf7bf8163751fa9040e29463f4ec6099d1703a3ca9224992db.png",
+    "w": 32,
+    "h": 32,
+    "alt": "United States Flag"
+   },
+   {
+    "src": "https://dj7w0h47bhjwk.cloudfront.net/assets/core/flags/en-AU-19e5f49c64c31c501bebce9ccba509067cb43c69c5078ac1c6f54901c97ef69e.png",
+    "w": 32,
+    "h": 32,
+    "alt": "Australia Flag"
+   },
+   {
+    "src": "https://dj7w0h47bhjwk.cloudfront.net/assets/core/flags/en-CA-9696c90b71c88f886faf9b6f15b98608aaaad2e93c6a5a404c7ac6ae7e3fb4e5.png",
+    "w": 32,
+    "h": 32,
+    "alt": "Canada Flag"
+   },
+   {
+    "src": "https://dj7w0h47bhjwk.cloudfront.net/assets/core/flags/es-cr-d0af2673893ced0293a2476b7b050b9676cab76bea497c61f83251be4bbdfe99.png",
+    "w": 32,
+    "h": 32,
+    "alt": "Costa Rica Flag"
+   },
+   {
+    "src": "https://dj7w0h47bhjwk.cloudfront.net/images/flags/in.png",
+    "w": 32,
+    "h": 32,
+    "alt": "India Flag"
+   },
+   {
+    "src": "https://dj7w0h47bhjwk.cloudfront.net/assets/user-login-ed398c1d6bdd9b62f7e65c0e6c4ded8f9eb6d5dd68e85dd86d805cdca28a05b3.svg",
+    "w": 32,
+    "h": 32,
+    "alt": "User Login Icon"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Interstate Bold Condensed",
+  "headingPx": 32,
+  "headingWeight": "400",
+  "headingTransform": "none",
+  "body": "Interstate Regular",
+  "bodyPx": 16,
+  "mono": [],
+  "ratio": 2
+ },
+ "colors": {
+  "bodyBg": "rgb(0, 0, 0)",
+  "bodyText": "rgb(40, 40, 40)",
+  "link": "rgb(0, 0, 238)",
+  "primaryCta": "rgb(249, 153, 25)"
+ },
+ "surface": {
+  "radii": [
+   "5px x2"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 15,
+  "cssAnimationRules": 8,
+  "keyframes": 2,
+  "keyframeNames": [
+   "_consent_app-polaris-rotation-gkSNB",
+   "_toggle_row-slide-up-dI2ya"
+  ],
+  "transitionProps": [
+   "unset x7",
+   "background-color x3",
+   "transform x3",
+   "opacity x2"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 1,
+  "libs": [],
+  "videoAutoplay": 2,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "FREE TRIAL",
+    "changes": {
+     "backgroundColor": [
+      "rgb(249, 153, 25)",
+      "rgb(242, 13, 54)"
+     ]
+    },
+    "transition": "0.3s"
+   },
+   {
+    "el": "JOIN",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(242, 13, 54)"
+     ]
+    },
+    "transition": "0.3s"
+   },
+   {
+    "el": "BUTTON.promo--hero__pause-btn",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "GET CLUB DETAILS",
+    "changes": {
+     "backgroundColor": [
+      "rgb(255, 255, 255)",
+      "rgba(255, 255, 255, 0.85)"
+     ],
+     "color": [
+      "rgb(222, 18, 69)",
+      "rgb(249, 153, 25)"
+     ],
+     "borderColor": [
+      "rgb(222, 18, 69)",
+      "rgb(249, 153, 25)"
+     ]
+    },
+    "transition": "0.3s"
+   },
+   {
+    "el": "JOIN NOW",
+    "changes": {
+     "backgroundColor": [
+      "rgb(255, 255, 255)",
+      "rgba(255, 255, 255, 0.85)"
+     ]
+    },
+    "transition": "0.3s"
+   },
+   {
+    "el": "BUTTON.trigger-button trigger-button-",
+    "changes": {
+     "transform": [
+      "none",
+      "matrix(1.1, 0, 0, 1.1, 0, 0)"
+     ]
+    },
+    "transition": "0.15s"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 32,
+  "stickyBottom": true
+ }
+}

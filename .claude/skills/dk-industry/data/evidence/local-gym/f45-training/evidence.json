@@ -1,0 +1,493 @@
+{
+ "url": "https://f45training.com",
+ "slug": "f45training-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "F45 Training | Life Changing Group Fitness & Functional Training",
+ "description": "Change your life with F45 Training. Try our high-intensity, functional fitness classes at all fitness levels across 1,500 gyms alongside 300,000 global members. Start today!",
+ "lang": "en-US",
+ "docHeight": 4541,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "section",
+   "cls": "hero tpl-block m-0  ",
+   "top": 108,
+   "height": 692,
+   "heading": "GLOBAL GYM. LOCAL COMMUNITY.",
+   "words": 133,
+   "images": 10,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 8
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "three-block tpl-block ",
+   "top": 881,
+   "height": 323,
+   "heading": "WHY F45 WORKS",
+   "words": 63,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "section-text-image position-relative tpl-block  ",
+   "top": 1284,
+   "height": 667,
+   "heading": "START YOUR F45 WORKOUT",
+   "words": 66,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 2,
+   "buttons": 1
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "marquee ",
+   "top": 2032,
+   "height": 108,
+   "heading": "",
+   "words": 24,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "title-block tpl-block title-block-medium  ",
+   "top": 2221,
+   "height": 178,
+   "heading": "WHAT MEMBERS SAY",
+   "words": 6,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "review tpl-block bg-mint",
+   "top": 2399,
+   "height": 728,
+   "heading": "",
+   "words": 464,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 16,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "section-text-image position-relative tpl-block  ",
+   "top": 3208,
+   "height": 721,
+   "heading": "GET THE F45 TRAINING APP",
+   "words": 53,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 2,
+   "buttons": 1
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "GLOBAL GYM. LOCAL COMMUNITY.",
+   "px": 78
+  },
+  {
+   "tag": "h2",
+   "text": "MADE BY COMMUNITY",
+   "px": 78
+  },
+  {
+   "tag": "h2",
+   "text": "F45 TRAINING TAKES THE CROWN",
+   "px": 78
+  },
+  {
+   "tag": "h2",
+   "text": "WHY F45 WORKS",
+   "px": 65
+  },
+  {
+   "tag": "h2",
+   "text": "START YOUR F45 WORKOUT",
+   "px": 52
+  },
+  {
+   "tag": "h2",
+   "text": "WHAT MEMBERS SAY",
+   "px": 65
+  },
+  {
+   "tag": "h2",
+   "text": "GET THE F45 TRAINING APP",
+   "px": 52
+  }
+ ],
+ "nav": [
+  "WHY F45 TRAINING?",
+  "F45 WORKOUTS",
+  "F45 CHALLENGE",
+  "PARTNERS",
+  "BLOG",
+  "FIT REWARDS",
+  "Start A Trial"
+ ],
+ "ctas": [
+  {
+   "text": "Start A Trial",
+   "bg": "rgb(33, 21, 81)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "24.24px",
+   "h": 33,
+   "above": true
+  },
+  {
+   "text": "Start A Trial",
+   "bg": "rgb(214, 0, 28)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "24.24px",
+   "h": 33,
+   "above": true
+  },
+  {
+   "text": "Find A Gym",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "24.24px",
+   "h": 33,
+   "above": true
+  },
+  {
+   "text": "Start A Trial",
+   "bg": "rgb(214, 0, 28)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "24.24px",
+   "h": 33,
+   "above": true
+  },
+  {
+   "text": "F45 Training Newsroom",
+   "bg": "rgb(214, 0, 28)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "24.24px",
+   "h": 33,
+   "above": true
+  },
+  {
+   "text": "Learn More",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(33, 21, 81)",
+   "radius": "24.24px",
+   "h": 33,
+   "above": true
+  },
+  {
+   "text": "Explore Our Exercises",
+   "bg": "rgb(214, 0, 28)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "24.24px",
+   "h": 33,
+   "above": false
+  },
+  {
+   "text": "Download the App",
+   "bg": "rgb(214, 0, 28)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "24.24px",
+   "h": 33,
+   "above": false
+  },
+  {
+   "text": "Sign Up",
+   "bg": "rgb(214, 0, 28)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "24.24px",
+   "h": 33,
+   "above": false
+  },
+  {
+   "text": "CHANGE REGION",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "24.24px",
+   "h": 33,
+   "above": false
+  },
+  {
+   "text": "Submit",
+   "bg": "rgb(214, 0, 28)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "24.24px",
+   "h": 33,
+   "above": true
+  },
+  {
+   "text": "×",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 15,
+   "above": true
+  },
+  {
+   "text": "ACCEPT",
+   "bg": "rgb(214, 0, 28)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "DECLINE",
+   "bg": "rgb(33, 21, 81)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "SHOW DETAILS",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 24,
+   "above": true
+  }
+ ],
+ "prices": [],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "hidden",
+     "name": "g_recaptcha_response_newsletter",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "email",
+     "name": "newsletter_email",
+     "ph": "Enter Your Email",
+     "label": "Email address",
+     "inputmode": "",
+     "required": true
+    },
+    {
+     "type": "select-one",
+     "name": "country",
+     "ph": "",
+     "label": "Your region:",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "checkbox",
+     "name": "newsletter_accepted_terms",
+     "ph": "",
+     "label": "I agree to F45 Training's Terms of Use a",
+     "inputmode": "",
+     "required": true
+    },
+    {
+     "type": "checkbox",
+     "name": "newsletter_accepted_marketing",
+     "ph": "",
+     "label": "I would like to receive information from",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": ""
+  }
+ ],
+ "images": {
+  "count": 15,
+  "withAlt": 5,
+  "lazy": 0,
+  "svgInline": 9,
+  "video": 2,
+  "sample": [
+   {
+    "src": "https://cdn.f45training.com/web-v2/uploads/2023/07/01054540/F45-logo-desktop.svg",
+    "w": 160,
+    "h": 67,
+    "alt": "F45"
+   },
+   {
+    "src": "https://cdn.f45training.com/web-v2/uploads/2025/08/01053235/f45-video-thumb.jpg",
+    "w": 1280,
+    "h": 720,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.f45training.com/web-v2/uploads/2026/04/01053033/Untitled-design-2026-04-02T110204.155.jpg",
+    "w": 1280,
+    "h": 686,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.f45training.com/web-v2/uploads/2026/04/01052347/Untitled-design-2026-04-02T110712.060.jpg",
+    "w": 1280,
+    "h": 686,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.f45training.com/web-v2/uploads/2026/04/01052339/Untitled-design-2026-04-02T113302.665.jpg",
+    "w": 351,
+    "h": 234,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.f45training.com/web-v2/uploads/2026/04/01052345/Untitled-design-2026-04-02T111150.046.jpg",
+    "w": 351,
+    "h": 234,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.f45training.com/web-v2/uploads/2026/04/01052340/Untitled-design-2026-04-02T113009.615.jpg",
+    "w": 1280,
+    "h": 667,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.f45training.com/web-v2/uploads/2023/05/01055849/wings-accent.svg",
+    "w": 52,
+    "h": 20,
+    "alt": "wings accent"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Gotham Condensed",
+  "headingPx": 78,
+  "headingWeight": "700",
+  "headingTransform": "uppercase",
+  "body": "Gotham",
+  "bodyPx": 13,
+  "mono": [],
+  "ratio": 6
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(33, 21, 81)",
+  "primaryCta": "rgb(33, 21, 81)"
+ },
+ "surface": {
+  "radii": [
+   "24.24px x11",
+   "50% x10"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 141,
+  "cssAnimationRules": 63,
+  "keyframes": 64,
+  "keyframeNames": [
+   "Toastify__trackProgress",
+   "Toastify__bounceInRight",
+   "Toastify__bounceOutRight",
+   "Toastify__bounceInLeft",
+   "Toastify__bounceOutLeft",
+   "Toastify__bounceInUp",
+   "Toastify__bounceOutUp",
+   "Toastify__bounceInDown",
+   "Toastify__bounceOutDown",
+   "Toastify__zoomIn",
+   "Toastify__zoomOut",
+   "Toastify__flipIn"
+  ],
+  "transitionProps": [
+   "opacity x42",
+   "all x39",
+   "transform x32",
+   "height x11"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 3,
+  "libs": [
+   "GSAP",
+   "ScrollTrigger",
+   "AOS"
+  ],
+  "videoAutoplay": 2,
+  "stickyElements": 0,
+  "scrollRevealElements": 33,
+  "hoverProbe": [
+   {
+    "el": "Submit",
+    "changes": {
+     "boxShadow": [
+      "none",
+      "rgba(0, 0, 0, 0.2) 0px 10px 10px 0px"
+     ],
+     "backgroundColor": [
+      "rgb(214, 0, 28)",
+      "rgb(182, 0, 24)"
+     ],
+     "borderColor": [
+      "rgb(214, 0, 28)",
+      "rgb(171, 0, 22)"
+     ]
+    },
+    "transition": "color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s "
+   },
+   {
+    "el": "ACCEPT",
+    "changes": {
+     "backgroundColor": [
+      "rgb(214, 0, 28)",
+      "rgb(218, 21, 47)"
+     ]
+    },
+    "transition": "0.1s ease-in-out"
+   },
+   {
+    "el": "DECLINE",
+    "changes": {
+     "backgroundColor": [
+      "rgb(33, 21, 81)",
+      "rgb(51, 40, 95)"
+     ]
+    },
+    "transition": "0.1s ease-in-out"
+   },
+   {
+    "el": "SHOW DETAILS",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 48,
+  "stickyBottom": false
+ }
+}

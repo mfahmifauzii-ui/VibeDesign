@@ -1,0 +1,385 @@
+{
+ "url": "https://lunnalaundry.com",
+ "slug": "lunnalaundry-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Laundry Epxpress di bekasi – Laundry Express",
+ "description": "",
+ "lang": "en-US",
+ "docHeight": 19085,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "ct-header",
+   "top": 161,
+   "height": 145,
+   "heading": "",
+   "words": 5,
+   "images": 2,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 3,
+   "buttons": 1
+  },
+  {
+   "i": 1,
+   "tag": "footer",
+   "cls": "ct-footer",
+   "top": 19051,
+   "height": 18,
+   "heading": "",
+   "words": 6,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "Pakaian Ant​​i Hilang / ​​Tertukar",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Laundry Yang Bikin Tenang",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "What we Serve",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Laundry Express siap diantar dan dijemput ke rumah",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Layanan Kami",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Pilih layanan seusai kebutuhan kamu",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Laundry Kiloan",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Mulai dari",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Rp. 7000",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Dry Cleaning",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Mulai dari",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Rp. 10.000",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Soe & Bag Care",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Mulai dari",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Rp. 10.000",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Ironing",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Mulai dari",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Rp. 6000",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Mengapa memilih laundry kami",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Trusted Laundry Service",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Jaminan Bersih",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "Jaminan Rapi",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "Jaminan Kehilangan",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "Jaminan Aman",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "Pick up & delivery service",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "Penggunaan Detergen pilihan",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "Fleksibilitas Pembayaran",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "Digitalasi Proses",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "Hemat Waktu & Tenaga",
+   "px": 19
+  },
+  {
+   "tag": "h2",
+   "text": "Jadi Tunggu Apa Lagi .. ?",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Laundry Yang Bikin Tenang",
+   "px": 24
+  }
+ ],
+ "nav": [
+  "Dry Cleaning/ Satuan",
+  "Home",
+  "Kontak Kami",
+  "Laundry Kiloan",
+  "Layanan",
+  "Home",
+  "Layanan",
+  "Free Delivery"
+ ],
+ "ctas": [
+  {
+   "text": "Menu",
+   "bg": "rgb(240, 240, 240)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 23,
+   "above": true
+  },
+  {
+   "text": "#1 laundry Epress di bekasi",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 238)",
+   "radius": "0px",
+   "h": 17,
+   "above": true
+  },
+  {
+   "text": "Pesan Sekarang",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 238)",
+   "radius": "0px",
+   "h": 17,
+   "above": true
+  },
+  {
+   "text": "Detail Layanan",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 238)",
+   "radius": "0px",
+   "h": 17,
+   "above": false
+  },
+  {
+   "text": "Detail Layanan",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 238)",
+   "radius": "0px",
+   "h": 17,
+   "above": false
+  },
+  {
+   "text": "Detail Layanan",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 238)",
+   "radius": "0px",
+   "h": 17,
+   "above": false
+  },
+  {
+   "text": "Detail Layanan",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 238)",
+   "radius": "0px",
+   "h": 17,
+   "above": false
+  },
+  {
+   "text": "#1 laundry Epress di bekasi",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 238)",
+   "radius": "0px",
+   "h": 17,
+   "above": false
+  },
+  {
+   "text": "WhatsApp",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 238)",
+   "radius": "0px",
+   "h": 35,
+   "above": false
+  }
+ ],
+ "prices": [
+  "Rp. 7000",
+  "Rp. 10.000",
+  "Rp. 6000"
+ ],
+ "forms": [],
+ "images": {
+  "count": 7,
+  "withAlt": 2,
+  "lazy": 3,
+  "svgInline": 12,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://lunnalaundry.com/wp-content/uploads/2023/12/1.-Logo-Lunna-Laundry-hijau-1536x1511.png",
+    "w": 194,
+    "h": 18,
+    "alt": "Laundry Epxpress di bekasi"
+   },
+   {
+    "src": "https://lunnalaundry.com/wp-content/uploads/2023/12/1.-Logo-Lunna-Laundry-hijau-1536x1511.png",
+    "w": 194,
+    "h": 18,
+    "alt": "Laundry Epxpress di bekasi"
+   },
+   {
+    "src": "https://lunnalaundry.com/wp-content/uploads/2023/12/hero-img-1.jpg",
+    "w": 856,
+    "h": 574,
+    "alt": ""
+   },
+   {
+    "src": "https://lunnalaundry.com/wp-content/uploads/2023/12/food-delivery-boy-driving-scooter-with-box-with-food-wearing-mask-1-1536x1024.jpg",
+    "w": 1536,
+    "h": 1024,
+    "alt": ""
+   },
+   {
+    "src": "https://lunnalaundry.com/wp-content/uploads/2023/12/hero-img-2.jpg",
+    "w": 856,
+    "h": 574,
+    "alt": ""
+   },
+   {
+    "src": "https://lunnalaundry.com/wp-content/uploads/2023/12/self-service-laundry-scaled-1-1024x682.jpg",
+    "w": 1024,
+    "h": 682,
+    "alt": ""
+   },
+   {
+    "src": "https://lunnalaundry.com/wp-content/uploads/2023/12/women-selecting-clothes-scaled-1-1024x683.jpg",
+    "w": 1024,
+    "h": 683,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Times New Roman",
+  "headingPx": 24,
+  "headingWeight": "700",
+  "headingTransform": "none",
+  "body": "Times New Roman",
+  "bodyPx": 16,
+  "mono": [],
+  "ratio": 1.5
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(0, 0, 238)",
+  "primaryCta": "rgb(240, 240, 240)"
+ },
+ "surface": {
+  "radii": [],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 0,
+  "cssAnimationRules": 0,
+  "keyframes": 0,
+  "keyframeNames": [],
+  "transitionProps": [],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 2,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "Menu",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 16,
+  "stickyBottom": false
+ }
+}
