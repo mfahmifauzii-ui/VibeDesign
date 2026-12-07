@@ -72,7 +72,7 @@ Isi:
   - Dua industri baru dengan benchmark: bank sampah (Waste4Change, Zerolim, MallSampah, Bank Sampah Digital, Rekosistem) dan cleaning service rumah (Pinhome, Grab Clean & Fix, bTaskee, KliknClean, Urban Company). Pelajaran 'hindari' dari banksampah.id (peta berwatermark pengembangan), Handy (pemesanan di situs dimatikan), Helpling (hanya pemilih negara).
   - Koreksi data: tiga angka warna perkiraan mata di baris spa (Sanje, Kokuo, Bali Botanica) diukur ulang atau dihapus.
   - Sisa dari daftar awal (brief yang kini ditolak gerbang, belum punya industri): studio yoga, peternakan ayam. Produk lain untuk nail art dan fotokopi sudah terpetakan ke baris terdekat.
-- **Batch 3: berjalan** (validasi 177 produk lama terhadap benchmark, mulai dari kategori UMKM; 18 dari 177 selesai, 2026-12-07):
+- **Batch 3: berjalan** (validasi 177 produk lama terhadap benchmark, mulai dari kategori UMKM; 33 dari 177 selesai, 2026-12-07):
   - Gym: Fitness First, Celebrity Fitness, FIT HUB, Anytime Fitness, F45 Training, Crunch Fitness (Gold's Gym dan Anytime Indonesia gagal SSL, Planet Fitness 403). Temuan: warna 'hitam + merah' tidak berlaku umum (ungu, teal juga lazim), harga membership jarang tampil di beranda.
   - Laundry kiloan: Getwash, Clean Laundry Klaten, Laundry Express Maxwell, LaundryKlin, Lunna (anti-pola: stylesheet gagal). Tidak ditemukan merek nasional berbahasa Indonesia yang terbuka; sampel mayoritas outlet lokal.
   - Bengkel motor: Daya Auto, IndiPart, Planet Ban, EV Story, Otoklix (bengkel mobil, pembanding). Situs pabrikan (Honda, Yamaha, Kawasaki, Suzuki) tidak dipakai karena bukan bengkel; Bengkelku hanya halaman 'launching soon'.
@@ -90,7 +90,12 @@ Isi:
   - Layanan pendidikan anak: Gymboree, The Little Gym, Sylvan, Goddard, Primrose (semua luar negeri; Kumon 403, situs Indonesia tidak terjangkau).
   - Servis mobil: Auto2000 Digiroom, Bosch Car Service, Firestone, Jiffy Lube, Meineke, Otoklix.
   - Kursus bahasa: EF Indonesia, Duolingo, IALF, Cakap, Wall Street English Indonesia. LIA timeout, British Council gagal.
-  - Sisa: 159 produk lama. Berikutnya (usulan): local-sports-club, health-dental, hosp-hotel-luxury, realestate-kost, local-home... (pilih yang paling sering dipakai UMKM).
+  - Tiga session paralel (3A, 3B, 3C) di worktree terpisah, digabung ke branch ini; CSV digabung per baris (kunci slug atau industri+brand), tanpa baris bentrok:
+    - 3A: klub olahraga (Persija, Bali United, Arema, Persib, Persebaya, FC Barcelona), dental (SMART Dental, Specialist Dental, Nuffield, Pacific Smiles, Raffles Dental, mydentist), klinik hewan (Jakarta Vet, PDHB, Amore, Banfield, VCA), kost (Mamikos, Rukita, Cove, Flokq, Coliving.com, Rumah123), hotel mewah (Aman, AYANA Midplaza, Kempinski, Mandarin Oriental, Raffles Bali).
+    - 3B: fashion (Erigo, Cotton Ink, Heylocal, Hijup, Pomelo), makanan (Pizza Hut, HokBen, Kopi Kenangan, KFC, McDonalds, Richeese), batik (Batik Keris, Danar Hadi, Iwan Tirta, Pedjoeang, Diana Batik, Bateeq), florist (Lunox, Chika, Outerbloom, Pinus, Orchid), katering (Nasi Box Jakarta, Catering Jatiasih, Salama, Dapur Catering, Ny. Hendrawan, Dapur Solo).
+    - 3C: apotek (Halodoc, Alodokter, K-24, GoApotik, Kimia Farma), sekolah (Al Azhar, Global Jaya, HighScope, Sekolah Ciputra, SPH), pesantren (Darunnajah, Daarul Quran, Al-Zaytun, Sidogiri, Tebuireng, Hidayatullah), rental mobil (TRAC, Traveloka Rental, Bluebird, Avis, Europcar, Hertz), umrah (Alhijaz, Arminareka, Baitullah, Dalwa, Khalifah, Umroh.com, Nur Ramadhan).
+    - Catatan: sampel dental, klinik hewan dan klub olahraga memuat banyak pembanding luar negeri; screenshot hasil session paralel tidak diperiksa ulang satu per satu oleh session induk (hanya check, selftest --data, dan hitungan baris).
+  - Sisa: 144 produk lama (fintech, saas, app, crypto, gaming, media, mfg, legal, nonprofit, agency dan sebagian ecom/hosp/edu/health). Berikutnya (usulan): kategori yang dipakai UMKM dulu (ecom-grocery, hosp-restaurant, hosp-villa, realestate-residential, auto-dealer, edu-kids, health-mental), lalu SaaS UMKM (saas-pos-umkm, saas-akuntansi-umkm).
 
 Kriteria selesai tahap ini: `benchmark.py report` menunjukkan seluruh produk >= 5 brand teramati, dan suite brief (tahap 6) memetakan 71 brief UMKM tanpa salah-pilih.
 
