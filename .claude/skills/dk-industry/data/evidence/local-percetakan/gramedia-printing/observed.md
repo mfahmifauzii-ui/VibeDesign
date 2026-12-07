@@ -1,0 +1,21 @@
+# https://www.gramediaprinting.com (observed 2026-12-07)
+- Urutan section (UI Craft/konten):
+  1. [3670px] (tanpa judul) | gambar 9, svg 0, kartu 15, tombol 6
+- Judul: h1 42px Cormorant Garamond / body 20px Noto Sans (rasio 2.1), weight 600
+- CTA di layar pertama: Contact Us, 
+- Nav: Home, About Us, Services, Portfolio, Network, FAQ, Contact Us
+- Harga yang tampil: (tidak ada di halaman ini)
+- Form: 2 form, field: hidden, search, submit, tel, text
+- Gambar: 12 img (2 beralt), 2 svg inline, 0 video
+- Permukaan: radius 20px x5, 5px x3, 3px x1, 6px x1; bayangan rgba(0, 0, 0, 0.3) 0px 0px 3px 0px inset x5
+- Motion: 273 aturan transition, 139 aturan animation, 128 keyframes (fusion-bounce-delay, fusion-rotate, fa-spin, fa-spin, slide_icon, slide_icon_reverse); pustaka: GSAP, ScrollTrigger, Swiper; reduced-motion: True; elemen muncul saat scroll: 0; sticky: 0
+- Hover (diukur):
+  - Home: tidak ada perubahan
+  - About Us: tidak ada perubahan
+  - Services: tidak ada perubahan
+  - Portfolio: tidak ada perubahan
+  - Network: tidak ada perubahan
+  - FAQ: tidak ada perubahan
+  - Contact Us: tidak ada perubahan
+  - Learn about our services: backgroundColor rgb(255, 255, 255) -> rgba(255, 255, 255, color rgb(52, 126, 171) -> rgb(221, 220, 0), borderColor rgb(52, 126, 171) -> rgb(221, 220, 0)
+- Mobile: overflow-x False, h1 42px, bar bawah tetap False

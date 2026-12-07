@@ -1,0 +1,584 @@
+{
+ "url": "https://www.vistaprint.com",
+ "slug": "www-vistaprint-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "VistaPrint Official Website: Online Printing Services",
+ "description": "VistaPrint online printing services help you create and order the best custom products: marketing materials, business cards, signage, promotional products, custom gifts, packaging and more.",
+ "lang": "en-us",
+ "docHeight": 5284,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "",
+   "top": 282,
+   "height": 341,
+   "heading": "Vistaprint Home Page",
+   "words": 55,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 3
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "",
+   "top": 627,
+   "height": 87,
+   "heading": "",
+   "words": 28,
+   "images": 8,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 5
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "",
+   "top": 770,
+   "height": 298,
+   "heading": "Explore all categories",
+   "words": 39,
+   "images": 14,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 12,
+   "buttons": 5
+  },
+  {
+   "i": 3,
+   "tag": "div",
+   "cls": "",
+   "top": 1124,
+   "height": 413,
+   "heading": "Up to 40% off holiday essentials",
+   "words": 163,
+   "images": 19,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 4
+  },
+  {
+   "i": 4,
+   "tag": "div",
+   "cls": "",
+   "top": 1593,
+   "height": 391,
+   "heading": "Explore drinkware, clothing & more",
+   "words": 25,
+   "images": 15,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 4
+  },
+  {
+   "i": 5,
+   "tag": "div",
+   "cls": "",
+   "top": 2040,
+   "height": 604,
+   "heading": "Up to 15% off select T-shirts",
+   "words": 41,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 6,
+   "tag": "div",
+   "cls": "",
+   "top": 2700,
+   "height": 391,
+   "heading": "Even more holiday essentials",
+   "words": 24,
+   "images": 14,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 4
+  },
+  {
+   "i": 7,
+   "tag": "div",
+   "cls": "",
+   "top": 3148,
+   "height": 354,
+   "heading": "Tools, services and expert support to build your business",
+   "words": 106,
+   "images": 23,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 4
+  },
+  {
+   "i": 8,
+   "tag": "div",
+   "cls": "",
+   "top": 3558,
+   "height": 367,
+   "heading": "Made by you, #MadeWithVistaPrint",
+   "words": 55,
+   "images": 22,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 20,
+   "buttons": 29
+  },
+  {
+   "i": 9,
+   "tag": "div",
+   "cls": "",
+   "top": 3981,
+   "height": 334,
+   "heading": "",
+   "words": 50,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 1,
+   "buttons": 1
+  },
+  {
+   "i": 10,
+   "tag": "div",
+   "cls": "",
+   "top": 4315,
+   "height": 412,
+   "heading": "VistaPrint: Here for small business since 1995.",
+   "words": 102,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "Up to 40% off top products",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Explore all categories",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Up to 40% off holiday essentials",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Explore drinkware, clothing & more",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Up to 15% off select T-shirts",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Up to 40% off select photo gifts",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Even more holiday essentials",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Tools, services and expert support to build your business",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Made by you, #MadeWithVistaPrint",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "VistaPrint: Here for small business since 1995.",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Easy Design",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Make It Match",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Let Us Help",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Our Company",
+   "px": 14
+  }
+ ],
+ "nav": [
+  "Websites by Vista x Wix",
+  "VistaPrint for Business",
+  "VistaCreate",
+  "VistaPrint Advantage",
+  "Cyber Week Sale",
+  "Holiday & Christmas Cards",
+  "Calendars & Gifts",
+  "Business Cards",
+  "Postcards & Print Advertising"
+ ],
+ "ctas": [
+  {
+   "text": "English",
+   "bg": "rgb(29, 29, 29)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 37,
+   "above": true
+  },
+  {
+   "text": "Español",
+   "bg": "rgb(29, 29, 29)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 37,
+   "above": true
+  },
+  {
+   "text": "Sign In",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 48,
+   "above": true
+  },
+  {
+   "text": "Shop all sale",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "8px",
+   "h": 48,
+   "above": true
+  },
+  {
+   "text": "Holiday Cards",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 48,
+   "above": true
+  },
+  {
+   "text": "Wall Calendars",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 48,
+   "above": true
+  },
+  {
+   "text": "Shop the sale",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 24,
+   "above": false
+  }
+ ],
+ "prices": [
+  "$100",
+  "$1.30",
+  "$0.78",
+  "$6.99",
+  "$5.59",
+  "$28.49",
+  "$14.24",
+  "$22.99",
+  "$19.54",
+  "$0.20",
+  "$5.29",
+  "$13.99",
+  "$5.16",
+  "$11.89",
+  "$5.01",
+  "$13.29",
+  "$3.01",
+  "$7.97",
+  "$0.60",
+  "$0.45"
+ ],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "email",
+     "name": "auto-id-kduhpj5vb-12",
+     "ph": " ",
+     "label": "Subscription email",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": ""
+  }
+ ],
+ "images": {
+  "count": 118,
+  "withAlt": 34,
+  "lazy": 32,
+  "svgInline": 0,
+  "video": 0,
+  "sample": [
+   {
+    "src": "data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==",
+    "w": 24,
+    "h": 24,
+    "alt": ""
+   },
+   {
+    "src": "https://cms.cloudinary.vpsvc.com/image/upload/c_scale,dpr_auto,w_auto/vistaPrint%20Logos/VistaPrint_H_Color.svg",
+    "w": 212,
+    "h": 35,
+    "alt": ""
+   },
+   {
+    "src": "data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==",
+    "w": 24,
+    "h": 24,
+    "alt": ""
+   },
+   {
+    "src": "data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==",
+    "w": 24,
+    "h": 24,
+    "alt": ""
+   },
+   {
+    "src": "data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==",
+    "w": 24,
+    "h": 24,
+    "alt": ""
+   },
+   {
+    "src": "data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==",
+    "w": 24,
+    "h": 24,
+    "alt": ""
+   },
+   {
+    "src": "data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==",
+    "w": 24,
+    "h": 24,
+    "alt": ""
+   },
+   {
+    "src": "data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==",
+    "w": 24,
+    "h": 24,
+    "alt": "Cart"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Graphik",
+  "headingPx": 42,
+  "headingWeight": "700",
+  "headingTransform": "none",
+  "body": "Graphik",
+  "bodyPx": 14,
+  "mono": [
+   "Graphik"
+  ],
+  "ratio": 3
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(0, 0, 0)",
+  "primaryCta": "rgb(29, 29, 29)"
+ },
+ "surface": {
+  "radii": [
+   "8px x33",
+   "16px x33",
+   "16px 16px 0px 0px x12"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0) 0px 0px 0px 1px inset x18",
+   "rgba(0, 0, 0, 0.09) 0px -1px 1px 0px inset, rgba(0, 0, 0, 0. x4",
+   "rgba(0, 0, 0, 0.09) 0px -1px 1px 0px inset, rgb(255, 255, 25 x3",
+   "rgba(0, 0, 0, 0.09) 0px -1px 1px 0px inset, rgba(255, 255, 2 x2"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 59,
+  "cssAnimationRules": 22,
+  "keyframes": 13,
+  "keyframeNames": [
+   "swan-favorite-swell",
+   "fade-in-tooltip",
+   "swan-spinner-rotate",
+   "swan-loading-shimmer",
+   "swan-popover-slide-top",
+   "swan-popover-slide-right",
+   "swan-popover-slide-bottom",
+   "swan-popover-slide-left",
+   "swan-popover-fade-in",
+   "DesktopNavigationItem_slideDown__qURKx",
+   "ep-tiles-3-module-category-tile-skeleton-in-Y2F0Z",
+   "slideAndFadeIn"
+  ],
+  "transitionProps": [
+   "all x21",
+   "visibility x7",
+   "box-shadow x6",
+   "border-color x4"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 1,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 1,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "English",
+    "changes": {
+     "boxShadow": [
+      "rgba(0, 0, 0, 0.09) 0px -1px 1px 0px inset, rgba(255, 255, 255, 0.44) 0px 0px 0px 1px inset",
+      "rgba(0, 0, 0, 0.09) 0px -1px 1px 0px inset, color(srgb 1 1 1 / 0.41) 0px 0px 0px 1px inset"
+     ],
+     "backgroundColor": [
+      "rgb(29, 29, 29)",
+      "color(srgb 0.23 0.23 0.23)"
+     ]
+    },
+    "transition": "0.2s"
+   },
+   {
+    "el": "Español",
+    "changes": {
+     "boxShadow": [
+      "rgba(0, 0, 0, 0.09) 0px -1px 1px 0px inset, rgba(255, 255, 255, 0.44) 0px 0px 0px 1px inset",
+      "rgba(0, 0, 0, 0.09) 0px -1px 1px 0px inset, color(srgb 1 1 1 / 0.41) 0px 0px 0px 1px inset"
+     ],
+     "backgroundColor": [
+      "rgb(29, 29, 29)",
+      "color(srgb 0.23 0.23 0.23)"
+     ]
+    },
+    "transition": "0.2s"
+   },
+   {
+    "el": "BUTTON.swan-icon-button swan-icon-but",
+    "changes": {
+     "boxShadow": [
+      "rgba(0, 0, 0, 0) 0px 0px 0px 1px inset",
+      "none"
+     ],
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "color(srgb 0 0 0 / 0.04)"
+     ]
+    },
+    "transition": "0.2s"
+   },
+   {
+    "el": "Websites by Vista x Wix",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "color(srgb 0.219 0.219 0.219)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "color(srgb 0.219 0.219 0.219)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "VistaPrint for Business",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "color(srgb 0.219 0.219 0.219)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "color(srgb 0.219 0.219 0.219)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "VistaCreate",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "color(srgb 0.219 0.219 0.219)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "color(srgb 0.219 0.219 0.219)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "VistaPrint Advantage",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "color(srgb 0.219 0.219 0.219)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "color(srgb 0.219 0.219 0.219)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "A.swan-link swan-icon-button swa",
+    "changes": {
+     "boxShadow": [
+      "rgba(0, 0, 0, 0) 0px 0px 0px 1px inset",
+      "none"
+     ],
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "color(srgb 0 0 0 / 0.04)"
+     ]
+    },
+    "transition": "0.2s"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 36,
+  "stickyBottom": false
+ }
+}

@@ -1,0 +1,400 @@
+{
+ "url": "https://www.gramediaprinting.com",
+ "slug": "www-gramediaprinting-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Gramedia Printing – Caring For Your Business",
+ "description": "AT GLANCE Gramedia Printing Aims to be the best world-class printing company in South East Asia.\nUnderstanding partner's business is the best way to achieve our vision.",
+ "lang": "en-US",
+ "docHeight": 4539,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "section",
+   "cls": "full-width",
+   "top": 133,
+   "height": 3670,
+   "heading": "",
+   "words": 318,
+   "images": 9,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 15,
+   "buttons": 6
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Gramedia Printing",
+   "px": 42
+  },
+  {
+   "tag": "h2",
+   "text": "One stop solution for customer.",
+   "px": 41
+  },
+  {
+   "tag": "h2",
+   "text": "Customer Service",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Schedule appointment",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Commitment for Quality",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Commitment for Environment",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Commitment for Work Safety",
+   "px": 32
+  }
+ ],
+ "nav": [
+  "Home",
+  "About Us",
+  "Services",
+  "Portfolio",
+  "Network",
+  "FAQ",
+  "Contact Us"
+ ],
+ "ctas": [
+  {
+   "text": "",
+   "bg": "rgb(0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 30,
+   "above": true
+  },
+  {
+   "text": "Contact Us",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(52, 126, 171)",
+   "radius": "0px",
+   "h": 95,
+   "above": true
+  },
+  {
+   "text": "Learn about our services",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(52, 126, 171)",
+   "radius": "5px",
+   "h": 43,
+   "above": false
+  },
+  {
+   "text": "Read all articles",
+   "bg": "rgba(166, 109, 63, 0)",
+   "color": "rgb(52, 126, 171)",
+   "radius": "5px",
+   "h": 57,
+   "above": false
+  },
+  {
+   "text": "Submit",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(52, 126, 171)",
+   "radius": "5px",
+   "h": 55,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "search",
+     "name": "s",
+     "ph": "Search...",
+     "label": "Search for:",
+     "inputmode": "",
+     "required": true
+    },
+    {
+     "type": "submit",
+     "name": "",
+     "ph": "",
+     "label": "Search",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "post_type[]",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "search_limit_to_post_titles",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "add_woo_product_skus",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fs",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "https://gramediaprinting.com/"
+  },
+  {
+   "fields": [
+    {
+     "type": "text",
+     "name": "name",
+     "ph": "Your name *",
+     "label": "",
+     "inputmode": "",
+     "required": true
+    },
+    {
+     "type": "tel",
+     "name": "",
+     "ph": "Phone Number ",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "date",
+     "ph": "Date ",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "time",
+     "ph": "Time ",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fusion-form-nonce-694",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "https://gramediaprinting.com/"
+  }
+ ],
+ "images": {
+  "count": 12,
+  "withAlt": 2,
+  "lazy": 0,
+  "svgInline": 2,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://gramediaprinting.com/wp-content/uploads/2025/03/Logo-Percetakan-96-dpi.png",
+    "w": 250,
+    "h": 65,
+    "alt": "Gramedia Printing Logo"
+   },
+   {
+    "src": "https://gramediaprinting.com/wp-content/uploads/2025/04/mesin-crop-400x613.jpeg",
+    "w": 263,
+    "h": 404,
+    "alt": ""
+   },
+   {
+    "src": "https://gramediaprinting.com/wp-content/uploads/2025/04/Screenshot-57-400x656.png",
+    "w": 263,
+    "h": 432,
+    "alt": ""
+   },
+   {
+    "src": "https://gramediaprinting.com/wp-content/uploads/2025/04/Screenshot-48-400x598.png",
+    "w": 263,
+    "h": 394,
+    "alt": ""
+   },
+   {
+    "src": "https://gramediaprinting.com/wp-content/uploads/2025/04/Made-with-insMind-Screenshot-40-1-400x597.png",
+    "w": 263,
+    "h": 393,
+    "alt": ""
+   },
+   {
+    "src": "https://gramediaprinting.com/wp-content/uploads/2025/04/Screenshot-47-400x600.png",
+    "w": 263,
+    "h": 395,
+    "alt": ""
+   },
+   {
+    "src": "https://gramediaprinting.com/wp-content/uploads/2025/06/WhatsApp-Image-2025-06-18-at-23.21.10-400x300.jpeg",
+    "w": 360,
+    "h": 263,
+    "alt": ""
+   },
+   {
+    "src": "https://gramediaprinting.com/wp-content/uploads/2025/05/WhatsApp-Image-2025-05-26-at-19.59.51-400x500.jpeg",
+    "w": 360,
+    "h": 263,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Cormorant Garamond",
+  "headingPx": 42,
+  "headingWeight": "600",
+  "headingTransform": "none",
+  "body": "Noto Sans",
+  "bodyPx": 20,
+  "mono": [
+   "Times New Roman",
+   "Noto Sans",
+   "monospace"
+  ],
+  "ratio": 2.1
+ },
+ "colors": {
+  "bodyBg": "rgb(226, 226, 226)",
+  "bodyText": "rgb(52, 126, 171)",
+  "link": "rgb(52, 126, 171)",
+  "primaryCta": "rgb(0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "20px x5",
+   "5px x3",
+   "3px x1",
+   "6px x1"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0.3) 0px 0px 3px 0px inset x5"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 273,
+  "cssAnimationRules": 139,
+  "keyframes": 128,
+  "keyframeNames": [
+   "fusion-bounce-delay",
+   "fusion-rotate",
+   "fa-spin",
+   "fa-spin",
+   "slide_icon",
+   "slide_icon_reverse",
+   "slide_icon_two_icons_1",
+   "slide_icon_two_icons_2",
+   "slide_icon_reverse_two_icons_1",
+   "slide_icon_reverse_two_icons_2",
+   "awb-btn-border-spin",
+   "dots"
+  ],
+  "transitionProps": [
+   "transform x75",
+   "opacity x72",
+   "all x46",
+   "color x22"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 0,
+  "libs": [
+   "GSAP",
+   "ScrollTrigger",
+   "Swiper"
+  ],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "Home",
+    "changes": {},
+    "transition": "color 0.3s cubic-bezier(0.42, 0.01, 0.58, 1), background-color 0.3s cubic-bezier"
+   },
+   {
+    "el": "About Us",
+    "changes": {},
+    "transition": "color 0.3s cubic-bezier(0.42, 0.01, 0.58, 1), background-color 0.3s cubic-bezier"
+   },
+   {
+    "el": "Services",
+    "changes": {},
+    "transition": "color 0.3s cubic-bezier(0.42, 0.01, 0.58, 1), background-color 0.3s cubic-bezier"
+   },
+   {
+    "el": "Portfolio",
+    "changes": {},
+    "transition": "color 0.3s cubic-bezier(0.42, 0.01, 0.58, 1), background-color 0.3s cubic-bezier"
+   },
+   {
+    "el": "Network",
+    "changes": {},
+    "transition": "color 0.3s cubic-bezier(0.42, 0.01, 0.58, 1), background-color 0.3s cubic-bezier"
+   },
+   {
+    "el": "FAQ",
+    "changes": {},
+    "transition": "color 0.3s cubic-bezier(0.42, 0.01, 0.58, 1), background-color 0.3s cubic-bezier"
+   },
+   {
+    "el": "Contact Us",
+    "changes": {},
+    "transition": "color 0.3s cubic-bezier(0.42, 0.01, 0.58, 1), background-color 0.3s cubic-bezier"
+   },
+   {
+    "el": "Learn about our services",
+    "changes": {
+     "backgroundColor": [
+      "rgb(255, 255, 255)",
+      "rgba(255, 255, 255, 0.95)"
+     ],
+     "color": [
+      "rgb(52, 126, 171)",
+      "rgb(221, 220, 0)"
+     ],
+     "borderColor": [
+      "rgb(52, 126, 171)",
+      "rgb(221, 220, 0)"
+     ]
+    },
+    "transition": "color 0.2s, font-size 0.2s, background-color 0.2s, background-image 0.2s, border"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 42,
+  "stickyBottom": false
+ }
+}
