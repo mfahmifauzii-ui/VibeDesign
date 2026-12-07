@@ -1,0 +1,352 @@
+{
+ "url": "https://www.kempinski.com/en/jakarta",
+ "slug": "www-kempinski-com-en-jakarta",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "5 Star Luxury Hotel in Jakarta, Indonesia | Hotel Indonesia Kempinski Jakarta",
+ "description": "Stay at Hotel Indonesia Kempinski Jakarta, an iconic city-centre hotel with direct access to Grand Indonesia Mall. Book direct and benefit more.",
+ "lang": "en",
+ "docHeight": 6800,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "z-50 flex flex-col w-full fixed",
+   "top": 0,
+   "height": 132,
+   "heading": "",
+   "words": 4,
+   "images": 1,
+   "svgs": 3,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 6
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "bg-ivory",
+   "top": 1418,
+   "height": 866,
+   "heading": "Special Offers",
+   "words": 116,
+   "images": 5,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "footer",
+   "cls": "z-[21] md:z-auto bg-stellarBlue relative px-3 py-6 md:pt-12 ",
+   "top": 6287,
+   "height": 513,
+   "heading": "",
+   "words": 34,
+   "images": 2,
+   "svgs": 7,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "A History of Splendour",
+   "px": 80
+  },
+  {
+   "tag": "h2",
+   "text": "A History of Splendour",
+   "px": 80
+  },
+  {
+   "tag": "h1",
+   "text": "Hotel Indonesia Kempinski Jakarta",
+   "px": 50
+  },
+  {
+   "tag": "h2",
+   "text": "Special Offers",
+   "px": 50
+  },
+  {
+   "tag": "h2",
+   "text": "Rooms & Suites",
+   "px": 60
+  },
+  {
+   "tag": "h2",
+   "text": "Rooms & Suites",
+   "px": 60
+  },
+  {
+   "tag": "h3",
+   "text": "Restaurants & Bars",
+   "px": 50
+  },
+  {
+   "tag": "h3",
+   "text": "Luxury Spa",
+   "px": 50
+  },
+  {
+   "tag": "h3",
+   "text": "Meetings & Events",
+   "px": 50
+  },
+  {
+   "tag": "h3",
+   "text": "Show us your @hotelindonesia_kempinski",
+   "px": 36
+  }
+ ],
+ "nav": [
+  "Press Room",
+  "About Us",
+  "Contact Us",
+  "Kempinski Loyalty",
+  "Price Match Promise",
+  "Modify or cancel your booking",
+  "Careers"
+ ],
+ "ctas": [
+  {
+   "text": "IZINKAN SEMUA COOKIE",
+   "bg": "rgb(181, 161, 145)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "IZINKAN PILIHAN DI BAWAH",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(20, 20, 20)",
+   "radius": "0px",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "GUNAKAN COOKIE YANG DIPERLUKAN SAJA",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(168, 153, 141)",
+   "radius": "0px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "BOOK",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 48,
+   "above": true
+  },
+  {
+   "text": "Sign in",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 24,
+   "above": true
+  },
+  {
+   "text": "join now",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 24,
+   "above": true
+  },
+  {
+   "text": "CONTINUE YOUR BOOKING",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 48,
+   "above": true
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 20,
+  "withAlt": 20,
+  "lazy": 17,
+  "svgInline": 32,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://www.kempinski.com/en/content/download/2737/29610?version=220&inline=1",
+    "w": 208,
+    "h": 131,
+    "alt": "logo"
+   },
+   {
+    "src": "https://storage.kempinski.com/cdn-cgi/image/w=1440,h=900,f=auto,fit=cover,g=auto/ki-cms-prod/images/2/9/7/8/18408792-2-eng-GB/9026e664cfa0-8",
+    "w": 1280,
+    "h": 800,
+    "alt": "Hotel Indonesia Kempinski Jakarta - Exterior"
+   },
+   {
+    "src": "https://storage.kempinski.com/cdn-cgi/image/w=1440,h=900,f=auto,fit=cover,g=auto/ki-cms-prod/images/8/9/0/2/17252098-2-eng-GB/ca99802fc259-8",
+    "w": 1280,
+    "h": 800,
+    "alt": "Hotel Indonesia Kempinski Jakarta - Basics"
+   },
+   {
+    "src": "https://www.kempinski.com/en/content/download/2737/29610?version=220&inline=1",
+    "w": 200,
+    "h": 192,
+    "alt": "logo"
+   },
+   {
+    "src": "https://storage.kempinski.com/cdn-cgi/image/w=400,h=533,f=auto,fit=cover,g=auto/ki-cms-prod/images/1/3/4/2/18822431-2-eng-GB/704545ee5f80-84",
+    "w": 350,
+    "h": 467,
+    "alt": "Salon Suite - Bedroom"
+   },
+   {
+    "src": "https://storage.kempinski.com/cdn-cgi/image/w=400,h=533,f=auto,fit=cover,g=auto/ki-cms-prod/images/6/5/5/2/18732556-2-eng-GB/7aea46779ad6-84",
+    "w": 350,
+    "h": 467,
+    "alt": "Grand Deluxe King Room - Overlooking Window"
+   },
+   {
+    "src": "https://storage.kempinski.com/cdn-cgi/image/w=400,h=533,f=auto,fit=cover,g=auto/ki-cms-prod/images/6/1/5/2/18732516-2-eng-GB/f88adf159a00-84",
+    "w": 350,
+    "h": 467,
+    "alt": "Deluxe King Bundaran HI View - Overlooking Window from Bathroom"
+   },
+   {
+    "src": "https://storage.kempinski.com/cdn-cgi/image/w=400,h=533,f=auto,fit=cover,g=auto/ki-cms-prod/images/3/6/8/2/18832863-2-eng-GB/adf89ab1fac5-84",
+    "w": 350,
+    "h": 467,
+    "alt": "Diplomatic Suite - Working Space"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "HeleneHess-Regular",
+  "headingPx": 50,
+  "headingWeight": "400",
+  "headingTransform": "none",
+  "body": "sans-serif",
+  "bodyPx": 15,
+  "mono": [],
+  "ratio": 3.3
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(20, 20, 20)",
+  "primaryCta": "rgb(181, 161, 145)"
+ },
+ "surface": {
+  "radii": [],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 31,
+  "cssAnimationRules": 7,
+  "keyframes": 9,
+  "keyframeNames": [
+   "bounce",
+   "bounce",
+   "pulse",
+   "shake",
+   "toast_load__3dvAg",
+   "swiper-preloader-spin",
+   "nprogress-spinner",
+   "nprogress-spinner",
+   "nprogress-spinner"
+  ],
+  "transitionProps": [
+   "transform x11",
+   "all x9",
+   "opacity x8",
+   "max-height x3"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 2,
+  "hoverProbe": [
+   {
+    "el": "IZINKAN SEMUA COOKIE",
+    "changes": {
+     "opacity": [
+      "1",
+      "0.85"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "IZINKAN PILIHAN DI BAWAH",
+    "changes": {
+     "opacity": [
+      "1",
+      "0.85"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "GUNAKAN COOKIE YANG DIPERLUKAN SAJA",
+    "changes": {
+     "color": [
+      "rgb(168, 153, 141)",
+      "rgb(181, 161, 145)"
+     ],
+     "borderColor": [
+      "rgb(168, 153, 141)",
+      "rgb(181, 161, 145)"
+     ],
+     "opacity": [
+      "1",
+      "0.85"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "BUTTON.rtL:ml-6 ltr:mr-6 md:p-4",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "BOOK",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "BUTTON.",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Press Room",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "About Us",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 36,
+  "stickyBottom": false
+ }
+}

@@ -1,0 +1,594 @@
+{
+ "url": "https://www.banfield.com",
+ "slug": "www-banfield-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Banfield Pet Hospital® - Quality Veterinary Care & Pet Wellness",
+ "description": "Banfield Pet Hospital veterinarians provide the best preventive healthcare for your pets. We are open late and on weekends, and conveniently located.",
+ "lang": "en",
+ "docHeight": 5350,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "header fixed-top",
+   "top": 0,
+   "height": 100,
+   "heading": "",
+   "words": 21,
+   "images": 104,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 11,
+   "buttons": 36
+  },
+  {
+   "i": 1,
+   "tag": "footer",
+   "cls": "",
+   "top": 4214,
+   "height": 1136,
+   "heading": "Banfield Foundation",
+   "words": 200,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 45,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "preventive care for your perfect pet",
+   "px": 64
+  },
+  {
+   "tag": "h2",
+   "text": "more care for your money",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "your pet’s one of a kind",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Look us up, we're in the neighborhood",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Vancouver E (WA)",
+   "px": 17
+  },
+  {
+   "tag": "h3",
+   "text": "snag cyber savings",
+   "px": 72
+  },
+  {
+   "tag": "h3",
+   "text": "so...do cats need vaccines?",
+   "px": 72
+  },
+  {
+   "tag": "h3",
+   "text": "welcome home, puppy!",
+   "px": 72
+  },
+  {
+   "tag": "h3",
+   "text": "be a pest to parasites",
+   "px": 72
+  },
+  {
+   "tag": "h3",
+   "text": "Download the Banfield app!",
+   "px": 27
+  },
+  {
+   "tag": "h3",
+   "text": "sign up to get reminders, offers, news and more",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "Banfield Foundation",
+   "px": 17
+  },
+  {
+   "tag": "h3",
+   "text": "Careers",
+   "px": 17
+  },
+  {
+   "tag": "h3",
+   "text": "Inclusion and diversity",
+   "px": 17
+  },
+  {
+   "tag": "h3",
+   "text": "Visit Banfield",
+   "px": 27
+  },
+  {
+   "tag": "h3",
+   "text": "Banfield Pet Hospital",
+   "px": 27
+  },
+  {
+   "tag": "h3",
+   "text": "Products and services",
+   "px": 27
+  },
+  {
+   "tag": "h3",
+   "text": "Shop Banfield",
+   "px": 27
+  },
+  {
+   "tag": "h3",
+   "text": "Health and wellness information",
+   "px": 27
+  },
+  {
+   "tag": "h3",
+   "text": "More from Banfield",
+   "px": 27
+  }
+ ],
+ "nav": [
+  "Skip to main content",
+  "Search",
+  "Shop",
+  "Locations/appointments",
+  "MyBanfield",
+  "Emergency",
+  "EN",
+  "Our services",
+  "Preventive care packages",
+  "Pet health resources",
+  "About us",
+  "Careers"
+ ],
+ "ctas": [
+  {
+   "text": "Skip to main content",
+   "bg": "rgb(215, 65, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 29,
+   "above": true
+  },
+  {
+   "text": "Search",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(101, 104, 107)",
+   "radius": "0px",
+   "h": 29,
+   "above": true
+  },
+  {
+   "text": "MyBanfield",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(203, 61, 0)",
+   "radius": "14px",
+   "h": 35,
+   "above": true
+  },
+  {
+   "text": "Emergency",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(101, 104, 107)",
+   "radius": "14px",
+   "h": 35,
+   "above": true
+  },
+  {
+   "text": "EN",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(101, 104, 107)",
+   "radius": "0px",
+   "h": 29,
+   "above": true
+  },
+  {
+   "text": "Our services",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(101, 104, 107)",
+   "radius": "0px",
+   "h": 43,
+   "above": true
+  },
+  {
+   "text": "Preventive care packages",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(101, 104, 107)",
+   "radius": "0px",
+   "h": 43,
+   "above": true
+  },
+  {
+   "text": "Pet health resources",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(101, 104, 107)",
+   "radius": "0px",
+   "h": 43,
+   "above": true
+  },
+  {
+   "text": "About us",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(101, 104, 107)",
+   "radius": "0px",
+   "h": 43,
+   "above": true
+  },
+  {
+   "text": "Make an appointment",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(215, 65, 0)",
+   "radius": "0px",
+   "h": 47,
+   "above": true
+  },
+  {
+   "text": "Shop wellness plans",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(215, 65, 0)",
+   "radius": "0px",
+   "h": 47,
+   "above": false
+  },
+  {
+   "text": "See all plan customizations",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(215, 65, 0)",
+   "radius": "0px",
+   "h": 47,
+   "above": false
+  },
+  {
+   "text": "Pintasan keyboard",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 14,
+   "above": false
+  },
+  {
+   "text": "Save at the Banfield Shop",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(215, 65, 0)",
+   "radius": "0px",
+   "h": 47,
+   "above": false
+  },
+  {
+   "text": "Get cat vaccine facts",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(215, 65, 0)",
+   "radius": "0px",
+   "h": 47,
+   "above": false
+  },
+  {
+   "text": "See the puppy checklist",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(215, 65, 0)",
+   "radius": "0px",
+   "h": 47,
+   "above": false
+  },
+  {
+   "text": "Make a parasite plan",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(215, 65, 0)",
+   "radius": "0px",
+   "h": 47,
+   "above": false
+  },
+  {
+   "text": "Banfieldpethospital Opens a new tab",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(215, 65, 0)",
+   "radius": "0px",
+   "h": 47,
+   "above": false
+  },
+  {
+   "text": "Sign up",
+   "bg": "rgb(215, 65, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 45,
+   "above": false
+  },
+  {
+   "text": "Cookies settings",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(215, 65, 0)",
+   "radius": "2px",
+   "h": 40,
+   "above": true
+  }
+ ],
+ "prices": [],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "hidden",
+     "name": "__RequestVerificationToken",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "Email",
+     "ph": "Email address",
+     "label": "Email address",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "submit",
+     "name": "",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "/"
+  }
+ ],
+ "images": {
+  "count": 35,
+  "withAlt": 21,
+  "lazy": 0,
+  "svgInline": 5,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://www.banfield.com/-/media/Project/Banfield/Main/en/general/Callout/Logo/Banfield_bhere.svg?h=578&iar=0&w=2227&rev=ccda4d2570794813a23",
+    "w": 275,
+    "h": 50,
+    "alt": "The Banfield Pet Hospital official bhere logo"
+   },
+   {
+    "src": "https://www.banfield.com/Banfield/images/search-icon-grey.svg",
+    "w": 15,
+    "h": 15,
+    "alt": ""
+   },
+   {
+    "src": "https://www.banfield.com/-/media/Project/Banfield/Main/en/Icons/20230123_001.svg?iar=0&rev=f94ae1b37f4441b2be722cb6bb97f784&hash=D69A3DEABD5",
+    "w": 15,
+    "h": 15,
+    "alt": "Illustration of a pill bottle for the Banfield Shop"
+   },
+   {
+    "src": "https://www.banfield.com/-/media/Project/Banfield/Main/en/Icons/icon_nav-make-appointment.svg?iar=0&rev=3215682a9a6b45ba9e21ff6dd130f56a&has",
+    "w": 15,
+    "h": 15,
+    "alt": "Illustration of a gray location symbol for hospital locations"
+   },
+   {
+    "src": "https://www.banfield.com/Banfield/images/icon_nav-hamburger.svg",
+    "w": 30,
+    "h": 17,
+    "alt": "navbar-toogler"
+   },
+   {
+    "src": "https://www.banfield.com/-/media/Aprimo/2026/11/03/16/59/32771412_9899_4a09_83ee_b4eb013bdc39.jpg?rev=777528de8a5c41caab977424b2b7eed7",
+    "w": 1280,
+    "h": 610,
+    "alt": "A woman in a green beanie with her Brittany Spaniel sitting next to her"
+   },
+   {
+    "src": "https://www.banfield.com/-/media/Aprimo/2026/08/03/12/33/9a541928_6b4c_4205_bd53_b491012b2f3e.jpg?h=1080&iar=0&w=1920&rev=2180111dc50c41fb8c",
+    "w": 540,
+    "h": 304,
+    "alt": "A woman holding a Harlequin cat and a man holding a Pomeranian"
+   },
+   {
+    "src": "https://www.banfield.com/-/media/Aprimo/2026/11/03/17/07/57369cce_3214_4319_81c6_b4eb013bd639.jpg?h=1080&iar=0&w=1920&rev=8447da1070b44ecda8",
+    "w": 540,
+    "h": 304,
+    "alt": "Two pet owners dressed in fall weather clothes crouch next to their dog "
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Zilla Slab",
+  "headingPx": 64,
+  "headingWeight": "600",
+  "headingTransform": "none",
+  "body": "Poppins",
+  "bodyPx": 17,
+  "mono": [
+   "Poppins"
+  ],
+  "ratio": 3.8
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(101, 104, 107)",
+  "link": "rgb(255, 255, 255)",
+  "primaryCta": "rgb(215, 65, 0)"
+ },
+ "surface": {
+  "radii": [
+   "14px x2",
+   "2px x2",
+   "0px 0px 0px 14px x1",
+   "0px 0px 14px x1"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0.3) 0px 1px 4px -1px x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 267,
+  "cssAnimationRules": 53,
+  "keyframes": 72,
+  "keyframeNames": [
+   "mejs__loading-spinner",
+   "mejs__loading-spinner",
+   "buffering-stripes",
+   "buffering-stripes",
+   "mejs-loading-spinner",
+   "mejs-loading-spinner",
+   "buffering-stripes",
+   "buffering-stripes",
+   "fa-spin",
+   "fa-spin",
+   "spinner-border",
+   "fa-spin"
+  ],
+  "transitionProps": [
+   "all x105",
+   "opacity x48",
+   "none x41",
+   "transform x35"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 5,
+  "libs": [
+   "Swiper"
+  ],
+  "videoAutoplay": 0,
+  "stickyElements": 1,
+  "scrollRevealElements": 1,
+  "hoverProbe": [
+   {
+    "el": "A.float-left inline navbar-brand",
+    "changes": {
+     "textDecorationLine": [
+      "none",
+      "underline"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Search",
+    "changes": {
+     "color": [
+      "rgb(101, 104, 107)",
+      "rgb(51, 52, 54)"
+     ],
+     "borderColor": [
+      "rgb(101, 104, 107)",
+      "rgb(51, 52, 54)"
+     ]
+    },
+    "transition": "width 1s"
+   },
+   {
+    "el": "Shop",
+    "changes": {
+     "color": [
+      "rgb(101, 104, 107)",
+      "rgb(51, 52, 54)"
+     ],
+     "borderColor": [
+      "rgb(101, 104, 107)",
+      "rgb(51, 52, 54)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Locations/appointments",
+    "changes": {
+     "color": [
+      "rgb(101, 104, 107)",
+      "rgb(51, 52, 54)"
+     ],
+     "borderColor": [
+      "rgb(101, 104, 107)",
+      "rgb(51, 52, 54)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "MyBanfield",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(255, 255, 255)"
+     ],
+     "color": [
+      "rgb(203, 61, 0)",
+      "rgb(215, 65, 0)"
+     ],
+     "borderColor": [
+      "rgb(203, 61, 0)",
+      "rgb(215, 65, 0)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Emergency",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(255, 255, 255)"
+     ],
+     "color": [
+      "rgb(101, 104, 107)",
+      "rgb(51, 52, 54)"
+     ],
+     "borderColor": [
+      "rgb(101, 104, 107)",
+      "rgb(51, 52, 54)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "EN",
+    "changes": {
+     "color": [
+      "rgb(101, 104, 107)",
+      "rgb(51, 52, 54)"
+     ],
+     "borderColor": [
+      "rgb(101, 104, 107)",
+      "rgb(51, 52, 54)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Our services",
+    "changes": {
+     "color": [
+      "rgb(101, 104, 107)",
+      "rgb(215, 65, 0)"
+     ],
+     "borderColor": [
+      "rgb(101, 104, 107)",
+      "rgb(215, 65, 0)"
+     ]
+    },
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 40,
+  "stickyBottom": true
+ }
+}

@@ -1,0 +1,371 @@
+{
+ "url": "https://persib.co.id",
+ "slug": "persib-co-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Official PERSIB Website",
+ "description": "Welcome to the official Website of PERSIB Bandung. Bringing you all the latest news, match informations, access to the club official merchandise, and services related for members. ",
+ "lang": "en",
+ "docHeight": 5222,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "TopHeader_navContainer__fRqLb",
+   "top": 0,
+   "height": 112,
+   "heading": "",
+   "words": 7,
+   "images": 2,
+   "svgs": 5,
+   "bgImage": false,
+   "cards": 6,
+   "buttons": 3
+  },
+  {
+   "i": 1,
+   "tag": "h2",
+   "cls": "sectionTitle",
+   "top": 855,
+   "height": 52,
+   "heading": "",
+   "words": 2,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "h2",
+   "cls": "sectionTitle",
+   "top": 2406,
+   "height": 52,
+   "heading": "",
+   "words": 2,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "h2",
+   "cls": "ourPartner_sectionTitle__qw3GN",
+   "top": 4230,
+   "height": 52,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "footer",
+   "cls": "Footer_container__Dj1D9  main-padding-x",
+   "top": 4786,
+   "height": 436,
+   "heading": "",
+   "words": 7,
+   "images": 7,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 6,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h3",
+   "text": "Delapan Bulan Perjuangan Febri untuk Kembali ke Lapangan",
+   "px": 52
+  },
+  {
+   "tag": "h2",
+   "text": "Jadwal pertandingan",
+   "px": 52
+  },
+  {
+   "tag": "h2",
+   "text": "JADI LEBIH DEKAT, KARENA LEBIH BANYAK MANFAAT",
+   "px": 60
+  },
+  {
+   "tag": "h3",
+   "text": "Berlangganan dan dapatkan akses ke konten eksklusif, diskon, ekstra poin, dan manfaat menarik lainnya.",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "berita terbaru",
+   "px": 52
+  },
+  {
+   "tag": "h1",
+   "text": "Biru Baru, Semangat Baru! Jersey Lite PERSIB untuk Bobotoh",
+   "px": 24
+  },
+  {
+   "tag": "h1",
+   "text": "Tolic Soroti Insiden Kekerasan Usai Pertandingan",
+   "px": 24
+  },
+  {
+   "tag": "h1",
+   "text": "PERSIB Tegaskan Komitmen Lindungi Pemain dan Jaga Sportivitas",
+   "px": 20
+  },
+  {
+   "tag": "h1",
+   "text": "Bobotoh Berjingkrak, Nobar Biru Bersama Kopi ABC Meriah",
+   "px": 20
+  },
+  {
+   "tag": "h1",
+   "text": "PERSIB U20 Sapu Bersih Kemenangan di Semarang",
+   "px": 20
+  },
+  {
+   "tag": "h1",
+   "text": "Review: Bangkit, PERSIB Taklukkan Persebaya di GBT",
+   "px": 20
+  },
+  {
+   "tag": "h1",
+   "text": "Akses Lebih Mudah, Semakin Seru!",
+   "px": 60
+  },
+  {
+   "tag": "h2",
+   "text": "PARTNER",
+   "px": 52
+  }
+ ],
+ "nav": [
+  "BERANDA",
+  "JADWAL",
+  "MEMBER",
+  "MEDIA",
+  "TENTANG KLUB",
+  "LAINNYA"
+ ],
+ "ctas": [
+  {
+   "text": "TENTANG KLUB",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 24,
+   "above": true
+  },
+  {
+   "text": "LAINNYA",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 24,
+   "above": true
+  },
+  {
+   "text": "Semua Berita",
+   "bg": "rgb(240, 240, 240)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "Beli Passport Persib",
+   "bg": "rgb(240, 240, 240)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 44,
+   "above": false
+  },
+  {
+   "text": "Pelajari Lebih Lanjut",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 252, 149)",
+   "radius": "0px",
+   "h": 44,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 69,
+  "withAlt": 69,
+  "lazy": 68,
+  "svgInline": 11,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://persib.co.id/images/logo/persib-outline-logo.svg",
+    "w": 60,
+    "h": 60,
+    "alt": "Persib Logo"
+   },
+   {
+    "src": "https://persib.co.id/_next/image?url=https%3A%2F%2Fmedia.persib.co.id%2Ffebri_nobar_bar_1796648072035740906.jpg&w=1920&q=75",
+    "w": 1280,
+    "h": 608,
+    "alt": "Delapan Bulan Perjuangan Febri untuk Kembali ke Lapangan"
+   },
+   {
+    "src": "https://persib.co.id/_next/image?url=%2Fimages%2Fpersiblogo.png&w=48&q=75",
+    "w": 64,
+    "h": 64,
+    "alt": "Liga"
+   },
+   {
+    "src": "https://persib.co.id/_next/image?url=https%3A%2F%2Ffile.statoskop.id%2Flogo-klub%2Flion_city.png&w=32&q=75",
+    "w": 32,
+    "h": 32,
+    "alt": "Home Team"
+   },
+   {
+    "src": "https://persib.co.id/_next/image?url=https%3A%2F%2Ffile.statoskop.id%2Flogo-klub%2Fpersib.png&w=32&q=75",
+    "w": 32,
+    "h": 32,
+    "alt": "Away Team"
+   },
+   {
+    "src": "https://persib.co.id/_next/image?url=https%3A%2F%2Fadt-persib-app-production.s3.ap-southeast-1.amazonaws.com%2Fsuper-league-logo_17901315177",
+    "w": 64,
+    "h": 64,
+    "alt": "Liga"
+   },
+   {
+    "src": "https://persib.co.id/_next/image?url=https%3A%2F%2Ffile.statoskop.id%2Flogo-klub%2Fpersib.png&w=32&q=75",
+    "w": 32,
+    "h": 32,
+    "alt": "Home Team"
+   },
+   {
+    "src": "https://persib.co.id/_next/image?url=https%3A%2F%2Ffile.statoskop.id%2Flogo-klub%2Fpss.png&w=32&q=75",
+    "w": 32,
+    "h": 32,
+    "alt": "Away Team"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Inter",
+  "headingPx": 24,
+  "headingWeight": "700",
+  "headingTransform": "none",
+  "body": "Inter",
+  "bodyPx": 18,
+  "mono": [
+   "Inter"
+  ],
+  "ratio": 1.3
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(33, 37, 41)",
+  "link": "rgb(13, 110, 253)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "4px x1"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 78,
+  "cssAnimationRules": 33,
+  "keyframes": 39,
+  "keyframeNames": [
+   "hoverPopIn",
+   "hoverPopOut",
+   "progress-bar-stripes",
+   "spinner-border",
+   "spinner-grow",
+   "placeholder-glow",
+   "placeholder-wave",
+   "Toastify__trackProgress",
+   "Toastify__bounceInRight",
+   "Toastify__bounceOutRight",
+   "Toastify__bounceInLeft",
+   "Toastify__bounceOutLeft"
+  ],
+  "transitionProps": [
+   "none x35",
+   "transform x14",
+   "border-color x9",
+   "background-color x8"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "A.TopHeader_logoWrapper__VhSpk",
+    "changes": {
+     "color": [
+      "rgb(13, 110, 253)",
+      "rgb(10, 88, 202)"
+     ],
+     "borderColor": [
+      "rgb(13, 110, 253)",
+      "rgb(10, 88, 202)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "BERANDA",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "JADWAL",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "MEMBER",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "MEDIA",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "TENTANG KLUB",
+    "changes": {},
+    "transition": "color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s "
+   },
+   {
+    "el": "LAINNYA",
+    "changes": {},
+    "transition": "color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s "
+   },
+   {
+    "el": "BUTTON.NewsCarousel_indicatorBar__1k7",
+    "changes": {},
+    "transition": "opacity 0.6s"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 18,
+  "stickyBottom": false
+ }
+}

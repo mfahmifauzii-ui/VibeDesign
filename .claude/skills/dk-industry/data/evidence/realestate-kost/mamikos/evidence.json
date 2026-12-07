@@ -1,0 +1,1008 @@
+{
+ "url": "https://mamikos.com",
+ "slug": "mamikos-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Mamikos - Cari, Bayar, & Sewa Kost Impianmu Secara Online",
+ "description": "Cari Kos di mana ? Temukan pilihan kost terlengkap di kota tujuan. Dapatkan beragam potongan serta cashback dengan berbagai pilihan metode pembayaran. #EnaknyaNgekos bareng Mamikos",
+ "lang": "id",
+ "docHeight": 4746,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "nav-section nav-fixed",
+   "top": 0,
+   "height": 104,
+   "heading": "",
+   "words": 15,
+   "images": 6,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 2,
+   "buttons": 2
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "home-top-search-section",
+   "top": 104,
+   "height": 266,
+   "heading": "Mau cari kos?",
+   "words": 14,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "promo-banner",
+   "top": 394,
+   "height": 345,
+   "heading": "",
+   "words": 3,
+   "images": 9,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "booking-shortcut-main container",
+   "top": 995,
+   "height": 176,
+   "heading": "",
+   "words": 25,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 1,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "div",
+   "cls": "custom-section-list",
+   "top": 1351,
+   "height": 1674,
+   "heading": "",
+   "words": 601,
+   "images": 98,
+   "svgs": 51,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 27
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "homepage-section-carousel container homepage-section-kos-car",
+   "top": 1351,
+   "height": 468,
+   "heading": "",
+   "words": 219,
+   "images": 34,
+   "svgs": 16,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 10
+  },
+  {
+   "i": 6,
+   "tag": "div",
+   "cls": "homepage-section-carousel__header",
+   "top": 1351,
+   "height": 68,
+   "heading": "",
+   "words": 39,
+   "images": 1,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 7,
+   "tag": "div",
+   "cls": "homepage-section-carousel__header-left",
+   "top": 1351,
+   "height": 68,
+   "heading": "",
+   "words": 5,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 8,
+   "tag": "div",
+   "cls": "homepage-section-carousel__filter",
+   "top": 1361,
+   "height": 48,
+   "heading": "",
+   "words": 32,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 9,
+   "tag": "div",
+   "cls": "homepage-section-carousel__actions",
+   "top": 1361,
+   "height": 48,
+   "heading": "",
+   "words": 2,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 10,
+   "tag": "button",
+   "cls": "bg-c-button homepage-section-carousel__cta bg-c-button--tert",
+   "top": 1361,
+   "height": 48,
+   "heading": "",
+   "words": 2,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 11,
+   "tag": "span",
+   "cls": "homepage-section-carousel__cta-label",
+   "top": 1375,
+   "height": 19,
+   "heading": "",
+   "words": 2,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 12,
+   "tag": "div",
+   "cls": "homepage-section-carousel__content homepage-section-carousel",
+   "top": 1447,
+   "height": 372,
+   "heading": "",
+   "words": 180,
+   "images": 33,
+   "svgs": 14,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 8
+  },
+  {
+   "i": 13,
+   "tag": "div",
+   "cls": "homepage-section-carousel__banner",
+   "top": 1447,
+   "height": 372,
+   "heading": "",
+   "words": 1,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 14,
+   "tag": "div",
+   "cls": "homepage-section-carousel__banner-background bg-c-image-back",
+   "top": 1447,
+   "height": 372,
+   "heading": "",
+   "words": 1,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 15,
+   "tag": "div",
+   "cls": "homepage-section-carousel__banner-image",
+   "top": 1471,
+   "height": 324,
+   "heading": "",
+   "words": 1,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 16,
+   "tag": "div",
+   "cls": "homepage-section-carousel__swiper",
+   "top": 1475,
+   "height": 316,
+   "heading": "",
+   "words": 180,
+   "images": 32,
+   "svgs": 12,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 6
+  },
+  {
+   "i": 17,
+   "tag": "div",
+   "cls": "rc-price__section",
+   "top": 1758,
+   "height": 24,
+   "heading": "",
+   "words": 3,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 18,
+   "tag": "div",
+   "cls": "rc-price__section",
+   "top": 1758,
+   "height": 24,
+   "heading": "",
+   "words": 3,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 19,
+   "tag": "div",
+   "cls": "rc-price__section",
+   "top": 1758,
+   "height": 24,
+   "heading": "",
+   "words": 3,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 20,
+   "tag": "div",
+   "cls": "rc-price__section",
+   "top": 1758,
+   "height": 24,
+   "heading": "",
+   "words": 3,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 21,
+   "tag": "div",
+   "cls": "rc-price__section",
+   "top": 1758,
+   "height": 24,
+   "heading": "",
+   "words": 3,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 22,
+   "tag": "div",
+   "cls": "rc-price__section",
+   "top": 1758,
+   "height": 24,
+   "heading": "",
+   "words": 3,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 23,
+   "tag": "div",
+   "cls": "rc-price__section",
+   "top": 1758,
+   "height": 24,
+   "heading": "",
+   "words": 3,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 24,
+   "tag": "div",
+   "cls": "rc-price__section",
+   "top": 1758,
+   "height": 24,
+   "heading": "",
+   "words": 3,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 25,
+   "tag": "div",
+   "cls": "homepage-section-carousel__swiper-nav",
+   "top": 1447,
+   "height": 372,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 26,
+   "tag": "button",
+   "cls": "bg-c-button bg-c-button--tertiary bg-c-button--lg bg-c-butto",
+   "top": 1613,
+   "height": 40,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 27,
+   "tag": "button",
+   "cls": "bg-c-button bg-c-button--tertiary bg-c-button--lg bg-c-butto",
+   "top": 1613,
+   "height": 40,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 28,
+   "tag": "section",
+   "cls": "homepage-section-carousel container homepage-section-kos-car",
+   "top": 1871,
+   "height": 430,
+   "heading": "",
+   "words": 193,
+   "images": 34,
+   "svgs": 22,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 9
+  },
+  {
+   "i": 29,
+   "tag": "div",
+   "cls": "homepage-section-carousel__header",
+   "top": 1871,
+   "height": 56,
+   "heading": "",
+   "words": 43,
+   "images": 0,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 30,
+   "tag": "div",
+   "cls": "homepage-section-carousel__header-left",
+   "top": 1871,
+   "height": 56,
+   "heading": "",
+   "words": 9,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 31,
+   "tag": "div",
+   "cls": "homepage-section-carousel__header-info",
+   "top": 1871,
+   "height": 56,
+   "heading": "",
+   "words": 9,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 32,
+   "tag": "div",
+   "cls": "homepage-section-carousel__filter",
+   "top": 1875,
+   "height": 48,
+   "heading": "",
+   "words": 32,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 33,
+   "tag": "div",
+   "cls": "homepage-section-carousel__actions",
+   "top": 1875,
+   "height": 48,
+   "heading": "",
+   "words": 2,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 34,
+   "tag": "button",
+   "cls": "bg-c-button homepage-section-carousel__cta bg-c-button--tert",
+   "top": 1875,
+   "height": 48,
+   "heading": "",
+   "words": 2,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 35,
+   "tag": "span",
+   "cls": "homepage-section-carousel__cta-label",
+   "top": 1889,
+   "height": 19,
+   "heading": "",
+   "words": 2,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 36,
+   "tag": "div",
+   "cls": "homepage-section-carousel__content",
+   "top": 1955,
+   "height": 346,
+   "heading": "",
+   "words": 150,
+   "images": 34,
+   "svgs": 20,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 7
+  },
+  {
+   "i": 37,
+   "tag": "div",
+   "cls": "homepage-section-carousel__swiper",
+   "top": 1955,
+   "height": 346,
+   "heading": "",
+   "words": 150,
+   "images": 34,
+   "svgs": 18,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 5
+  },
+  {
+   "i": 38,
+   "tag": "div",
+   "cls": "rc-price__section",
+   "top": 2268,
+   "height": 24,
+   "heading": "",
+   "words": 2,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 39,
+   "tag": "div",
+   "cls": "rc-price__section",
+   "top": 2268,
+   "height": 24,
+   "heading": "",
+   "words": 2,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Mau cari kos?",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Area Kos Terpopuler",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Kos Sekitar Kampus",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "UGM",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Jogja",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "UNDIP",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Semarang",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "UI",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Depok",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "UNPAD",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Jatinangor",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "STAN",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Jakarta",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "UB",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Malang",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "UNAIR",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Surabaya",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Lihat semua →",
+   "px": 16
+  }
+ ],
+ "nav": [
+  "Pusat Bantuan",
+  "Syarat dan Ketentuan"
+ ],
+ "ctas": [
+  {
+   "text": "Cari Apa?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(56, 55, 70)",
+   "radius": "0px",
+   "h": 63,
+   "above": true
+  },
+  {
+   "text": "Masuk",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(27, 170, 86)",
+   "radius": "4px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "Pelajari Lebih Lanjut",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(27, 170, 86)",
+   "radius": "4px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Semua Kota",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(56, 55, 70)",
+   "radius": "0px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Lihat semua",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(64, 64, 64)",
+   "radius": "4px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "chevron-left",
+   "bg": "rgb(246, 246, 246)",
+   "color": "rgb(187, 187, 187)",
+   "radius": "24px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "chevron-right",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(64, 64, 64)",
+   "radius": "24px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Semua Kota",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(56, 55, 70)",
+   "radius": "0px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Lihat semua",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(64, 64, 64)",
+   "radius": "4px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "chevron-left",
+   "bg": "rgb(246, 246, 246)",
+   "color": "rgb(187, 187, 187)",
+   "radius": "24px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "chevron-right",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(64, 64, 64)",
+   "radius": "24px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Aktifkan GPS",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(27, 170, 86)",
+   "radius": "4px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Lihat semua",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(64, 64, 64)",
+   "radius": "4px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "chevron-left",
+   "bg": "rgb(246, 246, 246)",
+   "color": "rgb(187, 187, 187)",
+   "radius": "24px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "chevron-right",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(64, 64, 64)",
+   "radius": "24px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Lihat semua →",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "8px",
+   "h": 200,
+   "above": false
+  },
+  {
+   "text": "Lihat semua →",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "8px",
+   "h": 104,
+   "above": false
+  },
+  {
+   "text": "Fitur yang dapat dimanfaatkan di Mamikos",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(64, 64, 64)",
+   "radius": "4px",
+   "h": 56,
+   "above": false
+  }
+ ],
+ "prices": [
+  "Rp1.550.000",
+  "Rp1.472.500",
+  "Rp2.600.000",
+  "Rp2.342.500",
+  "Rp2.325.000",
+  "Rp2.095.000",
+  "Rp2.150.000",
+  "Rp1.937.500",
+  "Rp2.025.000",
+  "Rp1.985.000",
+  "Rp1.500.000",
+  "Rp1.350.000",
+  "Rp700.000",
+  "Rp623.000",
+  "Rp1.850.000\n/bulan",
+  "Rp2.400.000\n/bulan",
+  "Rp900.000\n/bulan",
+  "Rp1.500.000\n/bulan",
+  "Rp1.400.000\n/bulan",
+  "Rp1.650.000\n/bulan"
+ ],
+ "forms": [],
+ "images": {
+  "count": 91,
+  "withAlt": 28,
+  "lazy": 1,
+  "svgInline": 81,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://mamikos.com/general/img/pictures/navbar/ic_smartphone.svg",
+    "w": 16,
+    "h": 18,
+    "alt": "Icon Smartphone"
+   },
+   {
+    "src": "https://mamikos.com/general/img/pictures/navbar/ic_calendar.svg",
+    "w": 16,
+    "h": 18,
+    "alt": "Icon Sewa Kos"
+   },
+   {
+    "src": "https://mamikos.com/general/img/pictures/navbar/ic_promote.svg",
+    "w": 16,
+    "h": 18,
+    "alt": "Icon Promote"
+   },
+   {
+    "src": "https://mamikos.com/assets/logo/svg/logo_mamikos_green_v2.svg",
+    "w": 128,
+    "h": 30,
+    "alt": "Mamikos Logo"
+   },
+   {
+    "src": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+    "w": 531,
+    "h": 225,
+    "alt": "Ngekos Aman Bisa Refund"
+   },
+   {
+    "src": "https://static.mamikos.com/uploads/cache/data/event/2026-03-06/zQ1fjw0u-540x720.webp",
+    "w": 531,
+    "h": 225,
+    "alt": "Perlindungan Lebih Luas, Ngekos Tak Lagi Cemas"
+   },
+   {
+    "src": "https://static.mamikos.com/uploads/cache/data/event/2026-12-01/nhYeoZ1F-540x720.webp",
+    "w": 538,
+    "h": 228,
+    "alt": "Pindah Kos Jadi Lebih Ringan, Diskon s.d. Rp1.040.000!"
+   },
+   {
+    "src": "https://static.mamikos.com/uploads/cache/data/event/2026-10-07/dOVfSxIn-540x720.webp",
+    "w": 590,
+    "h": 250,
+    "alt": "Ngekos Lebih Panjang, Diskon s.d. Rp1,728 JUTA!"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Lato",
+  "headingPx": 32,
+  "headingWeight": "900",
+  "headingTransform": "none",
+  "body": "Lato",
+  "bodyPx": 28,
+  "mono": [
+   "Lato"
+  ],
+  "ratio": 1.1
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(56, 55, 70)",
+  "link": "rgb(27, 170, 86)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "8px x16",
+   "4px x7",
+   "24px x6",
+   "16px x3"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0.1) 0px 4px 24px 0px x8",
+   "rgba(0, 0, 0, 0.04) 0px -1px 4px 0px, rgba(0, 0, 0, 0.08) 0p x6",
+   "rgba(0, 0, 0, 0) 0px 0px 0px 1px inset x4",
+   "rgb(27, 170, 86) 0px 0px 0px 1px inset x2"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 0,
+  "cssAnimationRules": 1,
+  "keyframes": 1,
+  "keyframeNames": [
+   "shimmer"
+  ],
+  "transitionProps": [],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 42,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 3,
+  "hoverProbe": [
+   {
+    "el": "Cari Apa?",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Pusat Bantuan",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Syarat dan Ketentuan",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Masuk",
+    "changes": {
+     "color": [
+      "rgb(27, 170, 86)",
+      "rgb(110, 207, 145)"
+     ],
+     "borderColor": [
+      "rgb(27, 170, 86)",
+      "rgb(110, 207, 145)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "DIV.swiper-button-prev swiper-arro",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "DIV.swiper-button-next swiper-arro",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Daftarkan Kos Anda di Mamikos\n\nBerbagai ",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Pelajari Lebih Lanjut",
+    "changes": {
+     "boxShadow": [
+      "rgb(27, 170, 86) 0px 0px 0px 1px inset",
+      "rgb(110, 207, 145) 0px 0px 0px 1px inset"
+     ],
+     "color": [
+      "rgb(27, 170, 86)",
+      "rgb(110, 207, 145)"
+     ]
+    },
+    "transition": "0.3s"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 14,
+  "stickyBottom": true
+ }
+}

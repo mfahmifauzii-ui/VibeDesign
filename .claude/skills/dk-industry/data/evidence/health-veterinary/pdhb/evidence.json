@@ -1,0 +1,441 @@
+{
+ "url": "https://pdhbvet.com",
+ "slug": "pdhbvet-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "PDHB drh. Cucu Kartini S, dkk – Dokter Hewan",
+ "description": "",
+ "lang": "en-US",
+ "docHeight": 6228,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "petz-header flw",
+   "top": 0,
+   "height": 99,
+   "heading": "PDHB drh. Cucu Kartini S, dkk",
+   "words": 14,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 6,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "elementor elementor-2413",
+   "top": 0,
+   "height": 5894,
+   "heading": "SELAMAT DATANG",
+   "words": 770,
+   "images": 28,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 17,
+   "buttons": 17
+  },
+  {
+   "i": 2,
+   "tag": "footer",
+   "cls": "petz-footer flw",
+   "top": 5894,
+   "height": 334,
+   "heading": "",
+   "words": 44,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 3,
+   "buttons": 1
+  },
+  {
+   "i": 3,
+   "tag": "img",
+   "cls": "sgpb-background-image-12745",
+   "top": 33552832,
+   "height": 1600,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "div",
+   "cls": "sgpb-theme-1-overlay sgpb-popup-overlay-12745 sgpb-popup-ove",
+   "top": 0,
+   "height": 800,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "PDHB drh. Cucu Kartini S, dkk",
+   "px": 75
+  },
+  {
+   "tag": "h1",
+   "text": "SELAMAT DATANG",
+   "px": 43
+  },
+  {
+   "tag": "h1",
+   "text": "POLI MATA",
+   "px": 43
+  },
+  {
+   "tag": "h1",
+   "text": "MATERNITY & PEDIATRIC",
+   "px": 43
+  },
+  {
+   "tag": "h1",
+   "text": "POLI KHUSUS KUCING",
+   "px": 43
+  },
+  {
+   "tag": "h1",
+   "text": "POLI KULIT",
+   "px": 43
+  },
+  {
+   "tag": "h2",
+   "text": "Praktek Dokter Hewan Bersama drh. Cucu Kartini S.",
+   "px": 60
+  },
+  {
+   "tag": "h2",
+   "text": "LAYANAN PDHB",
+   "px": 60
+  },
+  {
+   "tag": "h2",
+   "text": "CLIENTS REVIEWS",
+   "px": 60
+  },
+  {
+   "tag": "h3",
+   "text": "Customer Care PDHB",
+   "px": 42
+  },
+  {
+   "tag": "h2",
+   "text": "Hubungi Kami",
+   "px": 60
+  }
+ ],
+ "nav": [
+  "Home",
+  "PDHB",
+  "Team Kami",
+  "Klinik",
+  "Jadwal Dokter",
+  "Kontak"
+ ],
+ "ctas": [
+  {
+   "text": "LAYANAN KAMI",
+   "bg": "rgb(239, 80, 48)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 56,
+   "above": true
+  },
+  {
+   "text": "INFORMASI",
+   "bg": "rgb(239, 80, 48)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 56,
+   "above": true
+  },
+  {
+   "text": "KLINIK SUNTER 2",
+   "bg": "rgb(239, 80, 48)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 56,
+   "above": true
+  },
+  {
+   "text": "POLI CAT CLINIC",
+   "bg": "rgb(239, 80, 48)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 56,
+   "above": true
+  },
+  {
+   "text": "INFORMASI",
+   "bg": "rgb(239, 80, 48)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 56,
+   "above": true
+  },
+  {
+   "text": "READ MORE",
+   "bg": "rgb(105, 114, 125)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3px",
+   "h": 56,
+   "above": false
+  },
+  {
+   "text": "READ MORE",
+   "bg": "rgb(105, 114, 125)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3px",
+   "h": 56,
+   "above": false
+  },
+  {
+   "text": "READ MORE",
+   "bg": "rgb(105, 114, 125)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3px",
+   "h": 56,
+   "above": false
+  },
+  {
+   "text": "READ MORE",
+   "bg": "rgb(105, 114, 125)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3px",
+   "h": 56,
+   "above": false
+  },
+  {
+   "text": "READ MORE",
+   "bg": "rgb(105, 114, 125)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3px",
+   "h": 56,
+   "above": false
+  },
+  {
+   "text": "READ MORE",
+   "bg": "rgb(105, 114, 125)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3px",
+   "h": 56,
+   "above": false
+  },
+  {
+   "text": "READ MORE",
+   "bg": "rgb(105, 114, 125)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3px",
+   "h": 56,
+   "above": false
+  },
+  {
+   "text": "READ MORE",
+   "bg": "rgb(105, 114, 125)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3px",
+   "h": 56,
+   "above": false
+  },
+  {
+   "text": "READ MORE",
+   "bg": "rgb(105, 114, 125)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3px",
+   "h": 56,
+   "above": false
+  },
+  {
+   "text": "READ MORE",
+   "bg": "rgb(105, 114, 125)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3px",
+   "h": 56,
+   "above": false
+  },
+  {
+   "text": "READ MORE",
+   "bg": "rgb(105, 114, 125)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3px",
+   "h": 56,
+   "above": false
+  },
+  {
+   "text": "SUBSCRIBE",
+   "bg": "rgb(239, 80, 48)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px 25px 25px 0px",
+   "h": 44,
+   "above": false
+  },
+  {
+   "text": "Whatsapp",
+   "bg": "rgb(10, 168, 69)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 35,
+   "above": false
+  },
+  {
+   "text": "Send message",
+   "bg": "rgb(239, 80, 48)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 56,
+   "above": false
+  },
+  {
+   "text": "Open chaty",
+   "bg": "rgb(168, 134, 205)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "50%",
+   "h": 54,
+   "above": true
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 32,
+  "withAlt": 31,
+  "lazy": 1,
+  "svgInline": 19,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://pdhbvet.com/wp-content/uploads/2023/02/logo-pdhb-putih.png",
+    "w": 180,
+    "h": 99,
+    "alt": "Logo image"
+   },
+   {
+    "src": "https://pdhbvet.com/wp-content/uploads/2023/03/green-garden.jpg",
+    "w": 390,
+    "h": 312,
+    "alt": "Service icon"
+   },
+   {
+    "src": "https://pdhbvet.com/wp-content/uploads/2023/03/alam-sutera.jpg",
+    "w": 390,
+    "h": 312,
+    "alt": "Service icon"
+   },
+   {
+    "src": "https://pdhbvet.com/wp-content/uploads/2023/03/cat-clinic.jpg",
+    "w": 390,
+    "h": 312,
+    "alt": "Service icon"
+   },
+   {
+    "src": "https://pdhbvet.com/wp-content/uploads/2023/03/klinik-s1.jpg",
+    "w": 390,
+    "h": 312,
+    "alt": "Service icon"
+   },
+   {
+    "src": "https://pdhbvet.com/wp-content/uploads/2023/03/klinik-s2.jpg",
+    "w": 390,
+    "h": 312,
+    "alt": "Service icon"
+   },
+   {
+    "src": "https://pdhbvet.com/wp-content/uploads/2023/03/green-garden.jpg",
+    "w": 390,
+    "h": 312,
+    "alt": "Service icon"
+   },
+   {
+    "src": "https://pdhbvet.com/wp-content/uploads/2023/03/alam-sutera.jpg",
+    "w": 390,
+    "h": 312,
+    "alt": "Service icon"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Baloo Thambi",
+  "headingPx": 75,
+  "headingWeight": "500",
+  "headingTransform": "none",
+  "body": "Lato",
+  "bodyPx": 32,
+  "mono": [],
+  "ratio": 2.3
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(152, 151, 151)",
+  "link": "rgb(255, 255, 255)",
+  "primaryCta": "rgb(239, 80, 48)"
+ },
+ "surface": {
+  "radii": [
+   "50% x23",
+   "3px x11",
+   "50px x6",
+   "40px x1"
+  ],
+  "shadows": [
+   "rgb(241, 159, 31) 9px 0px 0px 0px inset x16",
+   "rgb(209, 255, 226) 9px 0px 0px 0px inset x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 241,
+  "cssAnimationRules": 264,
+  "keyframes": 286,
+  "keyframeNames": [
+   "overlay-menu__fade-in-animation",
+   "fadein",
+   "fadein",
+   "slidein",
+   "slidein",
+   "slidein",
+   "slidein",
+   "spin",
+   "spin",
+   "spinner__animation",
+   "spinner__animation",
+   "loading__animation"
+  ],
+  "transitionProps": [
+   "all x85",
+   "opacity x56",
+   "transform x50",
+   "background x24"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 4,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "Open chaty",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 32,
+  "stickyBottom": true
+ }
+}
