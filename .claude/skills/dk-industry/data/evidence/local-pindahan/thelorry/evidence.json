@@ -1,0 +1,507 @@
+{
+ "url": "https://www.thelorry.com/id",
+ "slug": "www-thelorry-com-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Sewa Kendaraan Angkut & Kirim Barang / Pindahan - TheLorry Indonesia",
+ "description": "Layanan logistik sewa kendaraan motor, van, pick up & truk untuk jasa kirim barang maupun pindahan kos, rumah, apartemen, kantor serta skala bisnis",
+ "lang": "id-ID",
+ "docHeight": 9122,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "ocm-effect-wrap",
+   "top": 0,
+   "height": 9122,
+   "heading": "KIRIM BARANG DAN PINDAHAN",
+   "words": 1195,
+   "images": 23,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 35,
+   "buttons": 9
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "slide-out-from-right",
+   "top": 0,
+   "height": 800,
+   "heading": "",
+   "words": 62,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 10,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "slide-out-from-right dark",
+   "top": 0,
+   "height": 800,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "KIRIM BARANG DAN PINDAHAN",
+   "px": 64
+  },
+  {
+   "tag": "h2",
+   "text": "Jasa Pindahan & Pengiriman Barang",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "Jadilah Mitra-Driver TheLorry",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Kirim Paket/Barang Ke Malaysia",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Apa itu TheLorry?",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "Berita dan Cerita Terbaru",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "Ada yang Baru dari Kantor TheLorry! Kami Pindah!",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Apa itu HALAL Logistik? dan Jenis Barang yang Harus Dipisah?",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Barang Lartas: Si “Anak Baik” yang Ternyata Butuh Izin Khusus",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Panduan untuk menentukan Armada",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Sepeda Motor",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "MPV",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "Van",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "Pickup Bak",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "Truk Engkel Bak (CDE)",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "Truk Double Bak (CDD)",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "Pickup Box",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "Truk Engkel Box (CDE)",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "Truk Double Box (CDD)",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "Ingin lebih mudah? Unduh aplikasi kami di Smartphone Anda sekarang!",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Cerita dan Berita",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Berkarir dengan TheLorry",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Testimoni dari pelanggan",
+   "px": 36
+  }
+ ],
+ "nav": [
+  "Layanan Kami",
+  "Sewa Truk",
+  "Sewa Pick Up / Pikap / Losbak",
+  "Sewa Blindvan",
+  "Sewa Mobil Box dan Truk Box",
+  "Sewa Kendaraan Angkut Barang Harian",
+  "Jasa Pindahan",
+  "Jasa Packing dan Bongkar",
+  "Jasa Pengiriman ke Luar Negeri",
+  "Mitra-Driver",
+  "Mitra-Pindahan",
+  "Mitra-Kurir",
+  "Business-to-Business"
+ ],
+ "ctas": [
+  {
+   "text": "Klik untuk Cek Harga Disini!",
+   "bg": "rgb(230, 133, 35)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 64,
+   "above": true
+  },
+  {
+   "text": "Jasa Pindahan",
+   "bg": "rgb(230, 133, 35)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 50,
+   "above": false
+  },
+  {
+   "text": "Pelajari lebih lanjut",
+   "bg": "rgb(230, 133, 35)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 50,
+   "above": false
+  },
+  {
+   "text": "Pelajari Lebih Lanjut",
+   "bg": "rgb(54, 114, 181)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 50,
+   "above": false
+  },
+  {
+   "text": "Pelajari lebih lanjut",
+   "bg": "rgb(10, 33, 79)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 50,
+   "above": false
+  },
+  {
+   "text": "Lihat semua berita",
+   "bg": "rgb(10, 33, 79)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 50,
+   "above": false
+  },
+  {
+   "text": "Download",
+   "bg": "rgb(54, 114, 181)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 50,
+   "above": false
+  },
+  {
+   "text": "Baca lebih banyak",
+   "bg": "rgb(54, 114, 181)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 50,
+   "above": false
+  },
+  {
+   "text": "Cari tahu lebih lanjut",
+   "bg": "rgb(54, 114, 181)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 50,
+   "above": false
+  }
+ ],
+ "prices": [
+  "Rp40rb",
+  "Rp 95.000",
+  "Rp4.500",
+  "Rp7.000",
+  "Rp 90.000",
+  "Rp5.000",
+  "Rp 280.000",
+  "Rp 600.000",
+  "Rp8.500",
+  "Rp10.000",
+  "Rp 130.000",
+  "Rp6.000",
+  "Rp7.500"
+ ],
+ "forms": [],
+ "images": {
+  "count": 23,
+  "withAlt": 8,
+  "lazy": 16,
+  "svgInline": 2,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://thelorry.com/id/wp-content/uploads/sites/9/2026/08/TheLorry-Logo-Blue-Powered-by-Kargo-Tech.pdf.png",
+    "w": 50,
+    "h": 50,
+    "alt": "TheLorry Indonesia"
+   },
+   {
+    "src": "https://thelorry.com/id/wp-content/uploads/sites/9/2021/02/logo-white-regular-e1621967926116.png",
+    "w": 100,
+    "h": 50,
+    "alt": "TheLorry Indonesia"
+   },
+   {
+    "src": "https://thelorry.com/1x",
+    "w": 95,
+    "h": 50,
+    "alt": "TheLorry Indonesia"
+   },
+   {
+    "src": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20900%20600'%20fill='%23C8102E'%3E%3Cpath%20fill='%23012169'",
+    "w": 18,
+    "h": 12,
+    "alt": ""
+   },
+   {
+    "src": "https://thelorry.com/id/wp-content/uploads/sites/9/2026/08/Jasa-Pindahan-Pengiriman.png",
+    "w": 307,
+    "h": 307,
+    "alt": ""
+   },
+   {
+    "src": "https://thelorry.com/id/wp-content/uploads/sites/9/2026/08/Jadilah-Mitra-Driver.png",
+    "w": 307,
+    "h": 307,
+    "alt": ""
+   },
+   {
+    "src": "https://thelorry.com/id/wp-content/uploads/sites/9/2026/08/Kirim-Paket-Ke-Malaysia-1536x1172.png",
+    "w": 307,
+    "h": 235,
+    "alt": ""
+   },
+   {
+    "src": "https://thelorry.com/id/wp-content/uploads/sites/9/2026/08/Vehicles-768x467.png",
+    "w": 538,
+    "h": 327,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Lato",
+  "headingPx": 64,
+  "headingWeight": "900",
+  "headingTransform": "none",
+  "body": "Lato",
+  "bodyPx": 64,
+  "mono": [],
+  "ratio": 1
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(43, 43, 43)",
+  "link": "rgb(10, 33, 79)",
+  "primaryCta": "rgb(230, 133, 35)"
+ },
+ "surface": {
+  "radii": [
+   "8px x9",
+   "15px x3",
+   "200px x1"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 460,
+  "cssAnimationRules": 323,
+  "keyframes": 584,
+  "keyframeNames": [
+   "bounce",
+   "bounce",
+   "flash",
+   "flash",
+   "pulse",
+   "pulse",
+   "rubberBand",
+   "rubberBand",
+   "shake",
+   "shake",
+   "headShake",
+   "headShake"
+  ],
+  "transitionProps": [
+   "all x162",
+   "transform x122",
+   "opacity x119",
+   "color x38"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 3,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 14,
+  "hoverProbe": [
+   {
+    "el": "Klik untuk Cek Harga Disini!",
+    "changes": {
+     "transform": [
+      "none",
+      "matrix(1, 0, 0, 1, 0, -2.99888)"
+     ],
+     "boxShadow": [
+      "none",
+      "rgba(0, 0, 0, 0.16) 0px 19.9926px 37.9859px 0px"
+     ]
+    },
+    "transition": "opacity 0.45s cubic-bezier(0.25, 1, 0.33, 1), transform 0.45s cubic-bezier(0.25,"
+   },
+   {
+    "el": "Pelajari lebih lanjut",
+    "changes": {
+     "transform": [
+      "none",
+      "matrix(1, 0, 0, 1, 0, -2.99885)"
+     ],
+     "boxShadow": [
+      "none",
+      "rgba(0, 0, 0, 0.16) 0px 19.9923px 37.9854px 0px"
+     ],
+     "opacity": [
+      "1",
+      "0.87005"
+     ]
+    },
+    "transition": "opacity 0.45s cubic-bezier(0.25, 1, 0.33, 1), transform 0.45s cubic-bezier(0.25,"
+   },
+   {
+    "el": "Pelajari Lebih Lanjut",
+    "changes": {
+     "transform": [
+      "none",
+      "matrix(1, 0, 0, 1, 0, -2.99923)"
+     ],
+     "boxShadow": [
+      "none",
+      "rgba(0, 0, 0, 0.16) 0px 19.9949px 37.9902px 0px"
+     ],
+     "opacity": [
+      "1",
+      "0.870034"
+     ]
+    },
+    "transition": "opacity 0.45s cubic-bezier(0.25, 1, 0.33, 1), transform 0.45s cubic-bezier(0.25,"
+   },
+   {
+    "el": "Lihat semua berita",
+    "changes": {
+     "transform": [
+      "none",
+      "matrix(1, 0, 0, 1, 0, -2.99837)"
+     ],
+     "boxShadow": [
+      "none",
+      "rgba(0, 0, 0, 0.16) 0px 19.9891px 37.9794px 0px"
+     ],
+     "opacity": [
+      "1",
+      "0.870071"
+     ]
+    },
+    "transition": "opacity 0.45s cubic-bezier(0.25, 1, 0.33, 1), transform 0.45s cubic-bezier(0.25,"
+   },
+   {
+    "el": "Download",
+    "changes": {
+     "transform": [
+      "none",
+      "matrix(1, 0, 0, 1, 0, -2.99847)"
+     ],
+     "boxShadow": [
+      "none",
+      "rgba(0, 0, 0, 0.16) 0px 19.9898px 37.9806px 0px"
+     ]
+    },
+    "transition": "opacity 0.45s cubic-bezier(0.25, 1, 0.33, 1), transform 0.45s cubic-bezier(0.25,"
+   },
+   {
+    "el": "Baca lebih banyak",
+    "changes": {
+     "transform": [
+      "none",
+      "matrix(1, 0, 0, 1, 0, -2.99732)"
+     ],
+     "boxShadow": [
+      "none",
+      "rgba(0, 0, 0, 0.16) 0px 19.9821px 37.966px 0px"
+     ]
+    },
+    "transition": "opacity 0.45s cubic-bezier(0.25, 1, 0.33, 1), transform 0.45s cubic-bezier(0.25,"
+   },
+   {
+    "el": "Cari tahu lebih lanjut",
+    "changes": {
+     "transform": [
+      "none",
+      "matrix(1, 0, 0, 1, 0, -2.99687)"
+     ],
+     "boxShadow": [
+      "none",
+      "rgba(0, 0, 0, 0.16) 0px 19.9791px 37.9604px 0px"
+     ]
+    },
+    "transition": "opacity 0.45s cubic-bezier(0.25, 1, 0.33, 1), transform 0.45s cubic-bezier(0.25,"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 39,
+  "stickyBottom": true
+ }
+}

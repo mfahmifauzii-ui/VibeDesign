@@ -159,3 +159,4 @@ syn,barbershop;barber shop;barber;tukang cukur;pangkas rambut;potong rambut pria
 syn,spa;day spa;pijat;massage;pijat refleksi;refleksi;reflexology;panti pijat;wellness spa;body spa,v17.2: 6 brand diamati (dk-industry/data/benchmarks.csv)
 syn,optik;kacamata;lensa kontak;softlens;lensa minus;frame kacamata;toko kacamata;eyewear;glasses;eyeglasses,v17.2: 5 brand diamati (dk-industry/data/benchmarks.csv)
 syn,petshop;pet shop;toko hewan;grooming kucing;grooming anjing;pakan kucing;pakan anjing;penitipan hewan;pet hotel;anabul;aksesoris hewan,v17.2: 6 brand diamati (dk-industry/data/benchmarks.csv)
+syn,jasa pindahan;pindahan;pindah rumah;pindah kantor;pindahan rumah;movers;moving service;jasa pindah;angkut pindahan,v17.2: 6 brand diamati (dk-industry/data/benchmarks.csv)

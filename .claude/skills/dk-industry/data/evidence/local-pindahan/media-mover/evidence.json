@@ -1,0 +1,267 @@
+{
+ "url": "https://www.mediamover.co.id",
+ "slug": "www-mediamover-co-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Home - Media Mover",
+ "description": "Media Mover Indonesia Jasa Pindahan Cepat & Mudah Tim profesional kami siap memberikan layanan pindahan terbaik untuk Anda. Our Services Years of Experience 0 + Satisfied Clients 0 + Shipments Delivered 0 K+ Tentang Media Mover Solusi Pindahan Sejak 2013. Media Mover telah melayani kebutuhan pindahan di Indonesia sejak 2013, dengan legalitas resmi dan tim",
+ "lang": "en-GB",
+ "docHeight": 6620,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "elementor elementor-68 elementor-location-header",
+   "top": 0,
+   "height": 165,
+   "heading": "",
+   "words": 16,
+   "images": 2,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 7,
+   "buttons": 3
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "elementor elementor-117",
+   "top": 165,
+   "height": 5787,
+   "heading": "Jasa Pindahan Cepat & Mudah",
+   "words": 622,
+   "images": 19,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 3
+  },
+  {
+   "i": 2,
+   "tag": "footer",
+   "cls": "elementor elementor-76 elementor-location-footer",
+   "top": 5951,
+   "height": 668,
+   "heading": "The best moving solutions",
+   "words": 30,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 3
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h3",
+   "text": "Kramat Jati, Jakarta Timur",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "(021) 22324958",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "0813-8181-7703",
+   "px": 16
+  }
+ ],
+ "nav": [
+  "Kramat Jati, Jakarta Timur",
+  "0813 8181 7703",
+  "Youtube",
+  "Instagram",
+  "Home",
+  "About",
+  "Service",
+  "Blog",
+  "Contact",
+  "Permintaan Harga"
+ ],
+ "ctas": [
+  {
+   "text": "Permintaan Harga",
+   "bg": "rgb(255, 73, 59)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "30px",
+   "h": 37,
+   "above": true
+  },
+  {
+   "text": "Privacy Policy",
+   "bg": "rgba(255, 255, 255, 0)",
+   "color": "rgb(251, 250, 250)",
+   "radius": "0px",
+   "h": 13,
+   "above": false
+  },
+  {
+   "text": "Terms & Services",
+   "bg": "rgba(255, 255, 255, 0)",
+   "color": "rgb(251, 250, 250)",
+   "radius": "0px",
+   "h": 13,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 2,
+  "withAlt": 0,
+  "lazy": 0,
+  "svgInline": 5,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://mediamover.co.id/wp-content/uploads/2024/11/logo-media-mover.webp",
+    "w": 216,
+    "h": 54,
+    "alt": ""
+   },
+   {
+    "src": "https://mediamover.co.id/wp-content/uploads/2024/11/logo-media-mover.webp",
+    "w": 240,
+    "h": 60,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Michroma",
+  "headingPx": 58,
+  "headingWeight": "500",
+  "headingTransform": "none",
+  "body": "Manrope",
+  "bodyPx": 14,
+  "mono": [
+   "Michroma"
+  ],
+  "ratio": 4.1
+ },
+ "colors": {
+  "bodyBg": "rgb(11, 17, 23)",
+  "bodyText": "rgb(227, 227, 227)",
+  "link": "rgb(255, 73, 59)",
+  "primaryCta": "rgb(255, 73, 59)"
+ },
+ "surface": {
+  "radii": [
+   "100px x2",
+   "30px x1"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 109,
+  "cssAnimationRules": 29,
+  "keyframes": 580,
+  "keyframeNames": [
+   "ctcBounce",
+   "ctc_fadeIn",
+   "ht_ctc_cta_stick",
+   "eicon-spin",
+   "bounceAnim",
+   "bounceAnim",
+   "menu-animation",
+   "menu-animation",
+   "show-fadein",
+   "show-fadein",
+   "hide-fadeout",
+   "hide-fadeout"
+  ],
+  "transitionProps": [
+   "all x60",
+   "transform x18",
+   "opacity x14",
+   "height x9"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "About",
+    "changes": {
+     "color": [
+      "rgba(255, 255, 255, 0.58)",
+      "rgb(251, 250, 250)"
+     ],
+     "borderColor": [
+      "rgba(255, 255, 255, 0.58)",
+      "rgb(251, 250, 250)"
+     ]
+    },
+    "transition": "0.4s"
+   },
+   {
+    "el": "Service",
+    "changes": {
+     "color": [
+      "rgba(255, 255, 255, 0.58)",
+      "rgba(251, 250, 250, 1)"
+     ],
+     "borderColor": [
+      "rgba(255, 255, 255, 0.58)",
+      "rgba(251, 250, 250, 1)"
+     ]
+    },
+    "transition": "0.4s"
+   },
+   {
+    "el": "Blog",
+    "changes": {
+     "color": [
+      "rgba(255, 255, 255, 0.58)",
+      "rgba(251, 250, 250, 1)"
+     ],
+     "borderColor": [
+      "rgba(255, 255, 255, 0.58)",
+      "rgba(251, 250, 250, 1)"
+     ]
+    },
+    "transition": "0.4s"
+   },
+   {
+    "el": "Contact",
+    "changes": {
+     "color": [
+      "rgba(255, 255, 255, 0.58)",
+      "rgba(251, 250, 250, 1)"
+     ],
+     "borderColor": [
+      "rgba(255, 255, 255, 0.58)",
+      "rgba(251, 250, 250, 1)"
+     ]
+    },
+    "transition": "0.4s"
+   },
+   {
+    "el": "Permintaan Harga",
+    "changes": {
+     "backgroundColor": [
+      "rgb(255, 73, 59)",
+      "rgb(251, 250, 250)"
+     ],
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(11, 17, 23)"
+     ]
+    },
+    "transition": "0.3s"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 30,
+  "stickyBottom": false
+ }
+}
