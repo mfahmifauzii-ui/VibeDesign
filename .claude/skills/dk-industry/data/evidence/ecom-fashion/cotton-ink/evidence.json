@@ -1,0 +1,820 @@
+{
+ "url": "https://www.cottonink.co.id",
+ "slug": "www-cottonink-co-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Jual Koleksi Baju Terbaru dari Cottonink | COTTONINK",
+ "description": "Discover effortless everyday style with COTTONINK. Explore thoughtfully designed fashion collections that blend comfort, versatility, and contemporary style for every occasion.",
+ "lang": "en",
+ "docHeight": 7538,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "shopify-section shopify-section-group-header-group",
+   "top": 0,
+   "height": 46,
+   "heading": "",
+   "words": 20,
+   "images": 0,
+   "svgs": 3,
+   "bgImage": false,
+   "cards": 5,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "shopify-section shopify-section-group-header-group shopify-s",
+   "top": 1058,
+   "height": 107,
+   "heading": "",
+   "words": 22,
+   "images": 5,
+   "svgs": 14,
+   "bgImage": false,
+   "cards": 8,
+   "buttons": 23
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "shopify-section section-slideshow-custom",
+   "top": 153,
+   "height": 668,
+   "heading": "",
+   "words": 14,
+   "images": 14,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 14,
+   "buttons": 14
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "shopify-section section-banner-promo",
+   "top": 871,
+   "height": 215,
+   "heading": "",
+   "words": 1,
+   "images": 5,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 5,
+   "buttons": 2
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "shopify-section section-collection-list-custom",
+   "top": 1136,
+   "height": 552,
+   "heading": "",
+   "words": 8,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 4
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "shopify-section section-slideshow-custom",
+   "top": 1687,
+   "height": 569,
+   "heading": "",
+   "words": 9,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 1,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "shopify-section section-featured-collection",
+   "top": 2257,
+   "height": 1351,
+   "heading": "UMRAH & HAJJ ESSENTIALS",
+   "words": 71,
+   "images": 16,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 88,
+   "buttons": 1
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "shopify-section section-featured-collection",
+   "top": 3608,
+   "height": 812,
+   "heading": "HURRY! THEY'RE ON SALE!",
+   "words": 47,
+   "images": 8,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 46,
+   "buttons": 1
+  },
+  {
+   "i": 8,
+   "tag": "section",
+   "cls": "shopify-section section-featured-collection",
+   "top": 4420,
+   "height": 728,
+   "heading": "PRODUCTS WE LOVE",
+   "words": 305,
+   "images": 64,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 338,
+   "buttons": 4
+  },
+  {
+   "i": 9,
+   "tag": "section",
+   "cls": "shopify-section shopify-section--bordered section-shop-the-l",
+   "top": 5148,
+   "height": 826,
+   "heading": "STEAL THE LOOK FROM",
+   "words": 111,
+   "images": 48,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 158,
+   "buttons": 39
+  },
+  {
+   "i": 10,
+   "tag": "div",
+   "cls": "shopify-section",
+   "top": 5974,
+   "height": 630,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 11,
+   "tag": "section",
+   "cls": "shopify-section section-logo-list",
+   "top": 6604,
+   "height": 329,
+   "heading": "SISTER BRANDS",
+   "words": 8,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 12,
+   "tag": "div",
+   "cls": "shopify-section shopify-section-group-footer-group shopify-s",
+   "top": 6933,
+   "height": 127,
+   "heading": "",
+   "words": 9,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 13,
+   "tag": "div",
+   "cls": "shopify-section shopify-section-group-footer-group shopify-s",
+   "top": 7060,
+   "height": 478,
+   "heading": "My Account",
+   "words": 51,
+   "images": 1,
+   "svgs": 3,
+   "bgImage": false,
+   "cards": 18,
+   "buttons": 1
+  },
+  {
+   "i": 14,
+   "tag": "div",
+   "cls": "wa-chat-btn-fixed wa-splmn-chat-btn-offset wa-custom-chat-bt",
+   "top": 1784,
+   "height": 54,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "UMRAH & HAJJ ESSENTIALS",
+   "px": 22
+  },
+  {
+   "tag": "h3",
+   "text": "OFF-WHITE AMARIA",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "OFF-WHITE ELNA",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "BLACK SADRA",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "BLACK ZAYNA",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "BLACK TENRI",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "BLACK OLOMI",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "OFF-WHITE SADRA",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "OFF-WHITE TENRI",
+   "px": 12
+  },
+  {
+   "tag": "h2",
+   "text": "HURRY! THEY'RE ON SALE!",
+   "px": 22
+  },
+  {
+   "tag": "h3",
+   "text": "OFF-WHITE MAREMMA",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "OFF-WHITE SCALLOP RONIN A",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "KEMALA PUTIH",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "OFF-WHITE MODU",
+   "px": 12
+  },
+  {
+   "tag": "h2",
+   "text": "PRODUCTS WE LOVE",
+   "px": 22
+  },
+  {
+   "tag": "h3",
+   "text": "CREAM BIELLA",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "CREAM EDESSA",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "CREAM EMBROIDERED KARILA",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "CREAM NIVALA",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "CREAM REED",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "CREAM ROSSO",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "CREAM TARTAN ALMADA",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "CREAM TARTAN EDIN",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "BLUE TARTAN FENELLA",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "BLUE TARTAN FREY",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "BLUE TARTAN ISADORA",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "BLUE TARTAN LARISSA",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "BLUE TARTAN MABEL",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "BLUE TARTAN SALI",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "BLUE TARTAN SURFA",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "BLUE TARTAN VERO",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "CREAM BIELLA",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "CREAM EDESSA",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "CREAM EMBROIDERED KARILA",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "CREAM NIVALA",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "CREAM REED",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "CREAM ROSSO",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "CREAM TARTAN ALMADA",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "CREAM TARTAN EDIN",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "BLUE TARTAN FENELLA",
+   "px": 12
+  }
+ ],
+ "nav": [
+  "STUDIO FW26 STUDIO FW26",
+  "WOMEN WOMEN",
+  "MEN MEN",
+  "MINI MINI",
+  "SALE SALE",
+  "COTTONINK STORES COTTONINK STORES",
+  "GIFT CARDS GIFT CARDS",
+  "INISANURPOSTA INISANURPOSTA",
+  "SHOP TOPS",
+  "SHOP BOTTOMS",
+  "SHOP DRESSES"
+ ],
+ "ctas": [
+  {
+   "text": "SHOP NOW",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 45,
+   "above": true
+  },
+  {
+   "text": "SHOP NOW",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(17, 17, 17)",
+   "radius": "0px",
+   "h": 45,
+   "above": true
+  },
+  {
+   "text": "SHOP NOW",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 45,
+   "above": true
+  },
+  {
+   "text": "SHOP NOW",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(198, 21, 21)",
+   "radius": "0px",
+   "h": 45,
+   "above": true
+  },
+  {
+   "text": "SHOP NOW",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(17, 17, 17)",
+   "radius": "0px",
+   "h": 45,
+   "above": true
+  },
+  {
+   "text": "SHOP NOW",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 45,
+   "above": true
+  },
+  {
+   "text": "SHOP NOW",
+   "bg": "rgb(157, 29, 29)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 45,
+   "above": true
+  },
+  {
+   "text": "SHOP TOPS",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(54, 54, 54)",
+   "radius": "0px",
+   "h": 45,
+   "above": true
+  },
+  {
+   "text": "SHOP BOTTOMS",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(54, 54, 54)",
+   "radius": "0px",
+   "h": 45,
+   "above": true
+  },
+  {
+   "text": "SHOP DRESSES",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(54, 54, 54)",
+   "radius": "0px",
+   "h": 45,
+   "above": true
+  },
+  {
+   "text": "SHOP MINIS",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(54, 54, 54)",
+   "radius": "0px",
+   "h": 45,
+   "above": true
+  },
+  {
+   "text": "VIEW ALL PRODUCTS",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 45,
+   "above": false
+  },
+  {
+   "text": "VIEW ALL PRODUCTS",
+   "bg": "rgb(227, 44, 43)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 45,
+   "above": false
+  }
+ ],
+ "prices": [
+  "RP 299.000",
+  "RP 399.000",
+  "RP 489.000",
+  "RP 649.000",
+  "RP 149.000",
+  "RP 199.000",
+  "RP 379.000",
+  "RP 499.000",
+  "RP 309.000",
+  "RP 359.000",
+  "RP 209.000",
+  "RP 419.000",
+  "RP 549.000",
+  "RP 329.000",
+  "RP 229.000",
+  "RP 279.000",
+  "RP 249.000",
+  "RP 349.000",
+  "RP 259.000",
+  "RP 429.900"
+ ],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "hidden",
+     "name": "form_type",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "utf8",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "contact[tags]",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "email",
+     "name": "contact[email]",
+     "ph": "Enter your email address",
+     "label": "Enter your email address",
+     "inputmode": "",
+     "required": true
+    }
+   ],
+   "action": "/contact#footer-newsletter"
+  }
+ ],
+ "images": {
+  "count": 150,
+  "withAlt": 119,
+  "lazy": 149,
+  "svgInline": 35,
+  "video": 12,
+  "sample": [
+   {
+    "src": "https://cottonink.co.id/cdn/shop/files/logo.png?v=1675697974&width=210",
+    "w": 210,
+    "h": 25,
+    "alt": "COTTONINK"
+   },
+   {
+    "src": "https://cottonink.co.id/cdn/shop/files/BANNER-LAUNCHING-CNY.jpg?v=1795367185&width=1500",
+    "w": 1280,
+    "h": 668,
+    "alt": ""
+   },
+   {
+    "src": "https://cottonink.co.id/cdn/shop/files/BANNER_WEB_d455dbbd-9d79-4850-a027-58d3217f94a6.jpg?v=1793584229&width=1500",
+    "w": 1280,
+    "h": 668,
+    "alt": ""
+   },
+   {
+    "src": "https://cottonink.co.id/cdn/shop/files/web_banner_fc911583-1889-4ef6-9b9f-b777e3f16b78.jpg?v=1795661103&width=1500",
+    "w": 1280,
+    "h": 668,
+    "alt": ""
+   },
+   {
+    "src": "https://cottonink.co.id/cdn/shop/files/BANNER-WEB-Christmas.jpg?v=1792365232&width=1500",
+    "w": 1280,
+    "h": 668,
+    "alt": ""
+   },
+   {
+    "src": "https://cottonink.co.id/cdn/shop/files/Banner_Web_Desktop-2450x1279_8d46107b-eadf-46ca-bdf9-764127b71998.jpg?v=1789935171&width=1500",
+    "w": 1280,
+    "h": 668,
+    "alt": ""
+   },
+   {
+    "src": "https://cottonink.co.id/cdn/shop/files/guideline_banner_web__desktop__26_mobile_version_-copy.jpg?v=1789633807&width=1500",
+    "w": 1280,
+    "h": 668,
+    "alt": ""
+   },
+   {
+    "src": "https://cottonink.co.id/cdn/shop/files/BANNER-WEB-PREFALL.jpg?v=1785724972&width=1500",
+    "w": 1280,
+    "h": 668,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Lexend Deca",
+  "headingPx": 22,
+  "headingWeight": "400",
+  "headingTransform": "none",
+  "body": "Lexend Deca",
+  "bodyPx": 13,
+  "mono": [
+   "Lexend Deca"
+  ],
+  "ratio": 1.7
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(17, 17, 17)",
+  "link": "rgb(17, 17, 17)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "50% x9"
+  ],
+  "shadows": [
+   "rgba(54, 54, 54, 0.15) 0px 2px 10px 0px x2"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 82,
+  "cssAnimationRules": 12,
+  "keyframes": 17,
+  "keyframeNames": [
+   "splide-loading",
+   "buttonFromLeftToRight",
+   "buttonFromRightToLeft",
+   "buttonFromRightToLeftFlipped",
+   "shopTheLookDotPulse",
+   "hulk-fb-spin",
+   "Ub55AhtAr1AKDsA3j6Ud",
+   "Ub55AhtAr1AKDsA3j6Ud",
+   "jYzhSGbY4Pcsk9bYB8_L",
+   "jYzhSGbY4Pcsk9bYB8_L",
+   "JxqveVwA16LymVqb8uuz",
+   "JxqveVwA16LymVqb8uuz"
+  ],
+  "transitionProps": [
+   "opacity x36",
+   "transform x25",
+   "visibility x16",
+   "color x13"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 7,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 1,
+  "scrollRevealElements": 9,
+  "hoverProbe": [
+   {
+    "el": "BUTTON.splide__arrow splide__arrow--p",
+    "changes": {},
+    "transition": "background 0.15s ease-in-out, opacity 0.15s ease-in-out, transform 0.2s ease-in-"
+   },
+   {
+    "el": "BUTTON.splide__arrow splide__arrow--n",
+    "changes": {
+     "transform": [
+      "none",
+      "matrix(1.1, 0, 0, 1.1, 0, 0)"
+     ],
+     "color": [
+      "rgb(54, 54, 54)",
+      "rgb(107, 79, 58)"
+     ],
+     "borderColor": [
+      "rgb(54, 54, 54)",
+      "rgb(107, 79, 58)"
+     ],
+     "opacity": [
+      "1",
+      "0.9"
+     ]
+    },
+    "transition": "background 0.15s ease-in-out, opacity 0.15s ease-in-out, transform 0.2s ease-in-"
+   },
+   {
+    "el": "SHOP TOPS",
+    "changes": {
+     "backgroundColor": [
+      "rgb(255, 255, 255)",
+      "rgba(0, 0, 0, 0)"
+     ],
+     "color": [
+      "rgb(54, 54, 54)",
+      "rgb(251, 251, 251)"
+     ]
+    },
+    "transition": "color 0.45s cubic-bezier(0.785, 0.135, 0.15, 0.86), border-color 0.45s cubic-bez"
+   },
+   {
+    "el": "SHOP BOTTOMS",
+    "changes": {
+     "backgroundColor": [
+      "rgb(255, 255, 255)",
+      "rgba(0, 0, 0, 0)"
+     ],
+     "color": [
+      "rgb(54, 54, 54)",
+      "rgb(252, 252, 252)"
+     ]
+    },
+    "transition": "color 0.45s cubic-bezier(0.785, 0.135, 0.15, 0.86), border-color 0.45s cubic-bez"
+   },
+   {
+    "el": "SHOP DRESSES",
+    "changes": {
+     "backgroundColor": [
+      "rgb(255, 255, 255)",
+      "rgba(0, 0, 0, 0)"
+     ],
+     "color": [
+      "rgb(54, 54, 54)",
+      "rgb(249, 249, 249)"
+     ]
+    },
+    "transition": "color 0.45s cubic-bezier(0.785, 0.135, 0.15, 0.86), border-color 0.45s cubic-bez"
+   },
+   {
+    "el": "SHOP MINIS",
+    "changes": {
+     "backgroundColor": [
+      "rgb(255, 255, 255)",
+      "rgba(0, 0, 0, 0)"
+     ],
+     "color": [
+      "rgb(54, 54, 54)",
+      "rgb(249, 249, 249)"
+     ]
+    },
+    "transition": "color 0.45s cubic-bezier(0.785, 0.135, 0.15, 0.86), border-color 0.45s cubic-bez"
+   },
+   {
+    "el": "On Sale\nOFF-WHITE AMARIA\nRP 299.000\nRP 3",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "On Sale",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 14,
+  "stickyBottom": false
+ }
+}

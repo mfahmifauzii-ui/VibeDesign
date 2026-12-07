@@ -1,0 +1,434 @@
+{
+ "url": "https://dapursolo.com",
+ "slug": "dapursolo-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Home | DapurSolo",
+ "description": "    Pesan nasi kotak Jakarta, Deliver Lunch box,Pesan nasi kotak murah di jakarta,tangerang,bogor,bekasi dan banten\n",
+ "lang": "id",
+ "docHeight": 3100,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "site-header",
+   "top": 0,
+   "height": 80,
+   "heading": "",
+   "words": 7,
+   "images": 5,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 4,
+   "buttons": 4
+  },
+  {
+   "i": 1,
+   "tag": "header",
+   "cls": "home-page-header",
+   "top": 80,
+   "height": 480,
+   "heading": "Sajian Khas Indonesia",
+   "words": 8,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "section section-filter",
+   "top": 432,
+   "height": 206,
+   "heading": "Bingung mau pesan apa? Yuk, kami pilihkan menu terbaik!",
+   "words": 103,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "section section-favorite",
+   "top": 686,
+   "height": 905,
+   "heading": "Menu Favorit",
+   "words": 112,
+   "images": 8,
+   "svgs": 12,
+   "bgImage": false,
+   "cards": 2,
+   "buttons": 9
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "section section-about",
+   "top": 1591,
+   "height": 768,
+   "heading": "30 Tahun Melestarikan Kuliner Jawa",
+   "words": 57,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "section section-customer",
+   "top": 2359,
+   "height": 396,
+   "heading": "Terima Kasih Untuk Kepercayaan Anda Selama Ini.",
+   "words": 14,
+   "images": 8,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "div",
+   "cls": "section-container",
+   "top": 2359,
+   "height": 316,
+   "heading": "Terima Kasih Untuk Kepercayaan Anda Selama Ini.",
+   "words": 14,
+   "images": 8,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 7,
+   "tag": "footer",
+   "cls": "site-footer",
+   "top": 2755,
+   "height": 345,
+   "heading": "",
+   "words": 57,
+   "images": 5,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 20,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Sajian Khas Indonesia",
+   "px": 56
+  },
+  {
+   "tag": "h2",
+   "text": "Bingung mau pesan apa? Yuk, kami pilihkan menu terbaik!",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Menu Favorit",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Nasi Langgi Spesial",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Nasi Langgi Telur",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Nasi Langgi Komplit",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Nasi Laris Ayam",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "30 Tahun Melestarikan Kuliner Jawa",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Terima Kasih Untuk Kepercayaan Anda Selama Ini.",
+   "px": 24
+  }
+ ],
+ "nav": [
+  "DS LUNCHBOX/NASI KOTAK",
+  "DS RESTO",
+  "BANTUAN",
+  "LOGIN",
+  "Rp 15.000,-"
+ ],
+ "ctas": [
+  {
+   "text": "Cek Rekomendasi",
+   "bg": "rgb(247, 107, 28)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "24px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "Pesan Yuk",
+   "bg": "rgb(247, 107, 28)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "24px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Pesan Yuk",
+   "bg": "rgb(247, 107, 28)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "24px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Pesan Yuk",
+   "bg": "rgb(247, 107, 28)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "24px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Pesan Yuk",
+   "bg": "rgb(247, 107, 28)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "24px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Lihat Menu",
+   "bg": "rgb(247, 107, 28)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "24px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Tentang Kami",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(235, 125, 35)",
+   "radius": "24px",
+   "h": 38,
+   "above": false
+  }
+ ],
+ "prices": [
+  "Rp 37.400,",
+  "Rp 29.700,",
+  "Rp 52.800,",
+  "Rp 26.400,"
+ ],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "text",
+     "name": "f_date",
+     "ph": "Pilih Tanggal",
+     "label": "Tanggal Acara",
+     "inputmode": "",
+     "required": true
+    },
+    {
+     "type": "select-one",
+     "name": "f_location",
+     "ph": "",
+     "label": "Daerah Pengantaran",
+     "inputmode": "",
+     "required": true
+    },
+    {
+     "type": "select-one",
+     "name": "f_time",
+     "ph": "",
+     "label": "Jam Pengantaran",
+     "inputmode": "",
+     "required": true
+    },
+    {
+     "type": "hidden",
+     "name": "f_time_i",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "https://dapursolo.com/lunchbox"
+  }
+ ],
+ "images": {
+  "count": 19,
+  "withAlt": 11,
+  "lazy": 0,
+  "svgInline": 23,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://dapursolo.com/library/2025/05/loog-ds-200x60px-1747744664.png",
+    "w": 187,
+    "h": 56,
+    "alt": "DapurSolo Logo"
+   },
+   {
+    "src": "https://dapursolo.com/library/2026/04/nasi-langgi-spesial-1776153031.jpg",
+    "w": 373,
+    "h": 373,
+    "alt": ""
+   },
+   {
+    "src": "https://dapursolo.com/library/2026/04/nasi-langgi-telur-1776152945.jpg",
+    "w": 373,
+    "h": 373,
+    "alt": ""
+   },
+   {
+    "src": "https://dapursolo.com/library/2026/04/nasi-langgi-komplit-1776153080.jpg",
+    "w": 373,
+    "h": 373,
+    "alt": ""
+   },
+   {
+    "src": "https://dapursolo.com/library/2024/01/sku-dslb-nasi-laris-ayam-1705477235.jpg",
+    "w": 373,
+    "h": 373,
+    "alt": ""
+   },
+   {
+    "src": "https://dapursolo.com/library/2025/03/banner-1740994790.jpg",
+    "w": 96,
+    "h": 33,
+    "alt": "Logo Dapur Solo"
+   },
+   {
+    "src": "https://dapursolo.com/library/2019/06/logo-bankindonesia-1560920790.png",
+    "w": 160,
+    "h": 80,
+    "alt": "BI Logo"
+   },
+   {
+    "src": "https://dapursolo.com/library/2019/06/logo-astra-1560920789.png",
+    "w": 160,
+    "h": 80,
+    "alt": "Astra Logo"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Vedacity",
+  "headingPx": 56,
+  "headingWeight": "400",
+  "headingTransform": "none",
+  "body": "Proxima Nova",
+  "bodyPx": 13,
+  "mono": [
+   "Proxima Nova"
+  ],
+  "ratio": 4.3
+ },
+ "colors": {
+  "bodyBg": "rgb(73, 73, 73)",
+  "bodyText": "rgb(73, 73, 73)",
+  "link": "rgb(216, 216, 216)",
+  "primaryCta": "rgb(247, 107, 28)"
+ },
+ "surface": {
+  "radii": [
+   "24px x8",
+   "16px x4",
+   "50% x2"
+  ],
+  "shadows": [
+   "rgba(20, 20, 20, 0.04) 0px 0px 6px 0px, rgba(20, 20, 20, 0.0 x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 43,
+  "cssAnimationRules": 2,
+  "keyframes": 2,
+  "keyframeNames": [
+   "spin",
+   "spin"
+  ],
+  "transitionProps": [
+   "all x41",
+   "none x1",
+   "opacity x1"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 1,
+  "scrollRevealElements": 2,
+  "hoverProbe": [
+   {
+    "el": "LOGIN",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Cek Rekomendasi",
+    "changes": {},
+    "transition": "0.2s ease-out"
+   },
+   {
+    "el": "Pesan Yuk",
+    "changes": {
+     "opacity": [
+      "0",
+      "1"
+     ]
+    },
+    "transition": "0.2s ease-out"
+   },
+   {
+    "el": "Lihat Menu",
+    "changes": {},
+    "transition": "0.2s ease-out"
+   },
+   {
+    "el": "Tentang Kami",
+    "changes": {
+     "color": [
+      "rgb(235, 125, 35)",
+      "rgb(247, 180, 73)"
+     ],
+     "borderColor": [
+      "rgb(235, 125, 35)",
+      "rgb(247, 107, 28)"
+     ]
+    },
+    "transition": "0.2s ease-out"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 32,
+  "stickyBottom": false
+ }
+}

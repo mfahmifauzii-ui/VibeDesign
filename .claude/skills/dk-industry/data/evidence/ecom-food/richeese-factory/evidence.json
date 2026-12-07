@@ -1,0 +1,231 @@
+{
+ "url": "https://richeesefactory.com",
+ "slug": "richeesefactory-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Richeese Factory",
+ "description": "",
+ "lang": "en",
+ "docHeight": 3818,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "nav-container-wrapper",
+   "top": 492,
+   "height": 123,
+   "heading": "",
+   "words": 28,
+   "images": 8,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 5,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "container overflow-hidden",
+   "top": 123,
+   "height": 3209,
+   "heading": "Promo Special",
+   "words": 39,
+   "images": 67,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 3,
+   "buttons": 1
+  },
+  {
+   "i": 2,
+   "tag": "footer",
+   "cls": "footer",
+   "top": 3332,
+   "height": 486,
+   "heading": "",
+   "words": 21,
+   "images": 7,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Promo Special",
+   "px": 66
+  },
+  {
+   "tag": "h2",
+   "text": "RF APP : DISKON PENGGUNA BARU",
+   "px": 23
+  }
+ ],
+ "nav": [
+  "OUR MENU",
+  "PROMO",
+  "Paket BIG ORDER Khusus diberikan bagi se",
+  "FOLLOW US",
+  "DISCOVER",
+  "LOCATION"
+ ],
+ "ctas": [
+  {
+   "text": "Lihat Semua Promo",
+   "bg": "rgb(255, 229, 0)",
+   "color": "rgb(56, 52, 52)",
+   "radius": "20px",
+   "h": 70,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 37,
+  "withAlt": 3,
+  "lazy": 0,
+  "svgInline": 0,
+  "video": 1,
+  "sample": [
+   {
+    "src": "https://richeesefactory.com/static/img/RicheeseLogo.webp",
+    "w": 70,
+    "h": 70,
+    "alt": ""
+   },
+   {
+    "src": "https://richeesefactory.com/static/img/birthday-menu.webp",
+    "w": 462,
+    "h": 462,
+    "alt": ""
+   },
+   {
+    "src": "https://richeesefactory.com/static/img/birthday-promo-detail.webp",
+    "w": 373,
+    "h": 300,
+    "alt": ""
+   },
+   {
+    "src": "https://richeesefactory.com/static/img/BigOrder.webp",
+    "w": 462,
+    "h": 462,
+    "alt": ""
+   },
+   {
+    "src": "https://richeesefactory.com/static/img/big-order-text.webp",
+    "w": 416,
+    "h": 230,
+    "alt": "big order"
+   },
+   {
+    "src": "https://richeesefactory.com/static/img/Location.webp",
+    "w": 25,
+    "h": 16,
+    "alt": ""
+   },
+   {
+    "src": "https://richeesefactory.com/media/thumb/banner/2025/1/23/haysn84zd3kd8kedz8gtby_size_1920x700_webp_Tm1zCqE.webp",
+    "w": 1280,
+    "h": 467,
+    "alt": ""
+   },
+   {
+    "src": "https://richeesefactory.com/media/thumb/banner/2026/12/7/xeer589fbfwsvlwnsqdesp_size_1920x700_webp_JaCrIKA.webp",
+    "w": 1280,
+    "h": 467,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "OpenSans-Bold",
+  "headingPx": 66,
+  "headingWeight": "400",
+  "headingTransform": "none",
+  "body": "OpenSans-Regular",
+  "bodyPx": 14,
+  "mono": [],
+  "ratio": 4.7
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(0, 0, 0)",
+  "primaryCta": "rgb(255, 229, 0)"
+ },
+ "surface": {
+  "radii": [
+   "20px x2",
+   "30px x1"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0.66) -3px 41px 66px -7px, rgb(255, 255, 255)  x1",
+   "rgba(255, 229, 0, 0.75) 4px 0px 22px 0px x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 67,
+  "cssAnimationRules": 18,
+  "keyframes": 14,
+  "keyframeNames": [
+   "fadeIn",
+   "blurFadeIn",
+   "changeImages",
+   "changeImagesMobile",
+   "rotateZoomIn",
+   "diagonalScaleUp",
+   "diagonalScaleDown",
+   "smallSlideUp",
+   "small2SlideUp",
+   "wave",
+   "waveSlideDown",
+   "showUp"
+  ],
+  "transitionProps": [
+   "all x25",
+   "transform x22",
+   "opacity x19",
+   "height x3"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 1,
+  "scrollRevealElements": 1,
+  "hoverProbe": [
+   {
+    "el": "Lihat Semua Promo",
+    "changes": {
+     "boxShadow": [
+      "rgba(255, 229, 0, 0.75) 4px 0px 22px 0px",
+      "rgba(255, 0, 0, 0.75) 4px 0px 22px 0px"
+     ],
+     "backgroundColor": [
+      "rgb(255, 229, 0)",
+      "rgb(255, 0, 0)"
+     ],
+     "color": [
+      "rgb(56, 52, 52)",
+      "rgb(255, 255, 255)"
+     ],
+     "borderColor": [
+      "rgb(56, 52, 52)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "0.2s"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 30,
+  "stickyBottom": false
+ }
+}

@@ -1,0 +1,715 @@
+{
+ "url": "https://batikkeris.co.id",
+ "slug": "batikkeris-co-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Batik Keris | Batik Tulis, Cap & Busana Warisan Nusantara",
+ "description": "Temukan koleksi batik tulis, cap, dan busana eksklusif di Batik Keris. Setiap motif sarat makna warisan turun-temurun dengan sentuhan elegan. Belanja koleksi terbaru sekarang!",
+ "lang": "en",
+ "docHeight": 5697,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "header-v2 __variable_aa7471 __variable_d3f458 __variable_1b2",
+   "top": 0,
+   "height": 85,
+   "heading": "Our Brands",
+   "words": 12,
+   "images": 17,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 9,
+   "buttons": 5
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "middle-header__statusicon__left-section flex flex-row justif",
+   "top": 0,
+   "height": 84,
+   "heading": "Login",
+   "words": 1,
+   "images": 6,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 4
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "middle-header__statusicon__right-section__account hover:curs",
+   "top": 25,
+   "height": 32,
+   "heading": "Login",
+   "words": 9,
+   "images": 3,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 3,
+   "tag": "div",
+   "cls": "section-toast fixed inset-x-0 p-[16px] transition-opacity ea",
+   "top": 136,
+   "height": 32,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 4,
+   "tag": "footer",
+   "cls": "pwa_footer_v1 !block mt-[50px] __variable_aa7471 __variable_",
+   "top": 5089,
+   "height": 609,
+   "heading": "CUSTOMER SERVICE",
+   "words": 60,
+   "images": 0,
+   "svgs": 8,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 5,
+   "tag": "div",
+   "cls": "jsx-2829560348 jsx-340377094 mgz-element inline-block footer",
+   "top": 5089,
+   "height": 609,
+   "heading": "CUSTOMER SERVICE",
+   "words": 60,
+   "images": 0,
+   "svgs": 8,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 6,
+   "tag": "div",
+   "cls": "mgz-section",
+   "top": 5183,
+   "height": 141,
+   "heading": "",
+   "words": 12,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 7,
+   "tag": "div",
+   "cls": "mgz-section-item",
+   "top": 5183,
+   "height": 141,
+   "heading": "",
+   "words": 12,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 8,
+   "tag": "div",
+   "cls": "mgz-section",
+   "top": 5183,
+   "height": 141,
+   "heading": "",
+   "words": 5,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 9,
+   "tag": "div",
+   "cls": "mgz-section-item",
+   "top": 5183,
+   "height": 141,
+   "heading": "",
+   "words": 5,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 10,
+   "tag": "div",
+   "cls": "mgz-section",
+   "top": 5183,
+   "height": 64,
+   "heading": "",
+   "words": 8,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 11,
+   "tag": "div",
+   "cls": "mgz-section-item",
+   "top": 5183,
+   "height": 64,
+   "heading": "",
+   "words": 8,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 12,
+   "tag": "div",
+   "cls": "mgz-section",
+   "top": 5183,
+   "height": 130,
+   "heading": "",
+   "words": 12,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 13,
+   "tag": "div",
+   "cls": "mgz-section-item",
+   "top": 5183,
+   "height": 130,
+   "heading": "",
+   "words": 12,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 14,
+   "tag": "div",
+   "cls": "jsx-3777423133 right-section-newsletter",
+   "top": 5247,
+   "height": 42,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Tradition Reimagined, Heritage Preserved",
+   "px": 32
+  },
+  {
+   "tag": "h1",
+   "text": "Elegance in Every Thread",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "The Pinnacle of Batik",
+   "px": 44
+  },
+  {
+   "tag": "h2",
+   "text": "The Essence of Our Craft",
+   "px": 44
+  },
+  {
+   "tag": "h2",
+   "text": "Authentic Heritage",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Exclusive Quality",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Contemporary Elegance",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "New Arrival",
+   "px": 44
+  },
+  {
+   "tag": "h2",
+   "text": "New Arrival",
+   "px": 44
+  },
+  {
+   "tag": "h2",
+   "text": "The Journal",
+   "px": 46
+  },
+  {
+   "tag": "h2",
+   "text": "Dress Batik Solo Wanita: Anggun & Berbudaya",
+   "px": 26
+  },
+  {
+   "tag": "h2",
+   "text": "Batik Nusantara: Warisan Budaya yang Mempererat Identitas Indonesia",
+   "px": 26
+  },
+  {
+   "tag": "h2",
+   "text": "Seragam Batik Kantor Ekslusif: Identitas Profesional dengan Sentuhan Budaya Indonesia",
+   "px": 26
+  },
+  {
+   "tag": "h2",
+   "text": "Batik Merah Putih Jagat Pratiwi: Gaya Berbudaya dengan Makna “Merdeka”",
+   "px": 26
+  },
+  {
+   "tag": "h2",
+   "text": "Kemeja Batik Pria: Pilihan Tepat untuk Tampil Elegan dan Berbudaya",
+   "px": 26
+  },
+  {
+   "tag": "h2",
+   "text": "Blus Batik Wanita Kerja: Gaya Profesional dengan Sentuhan Tradisional",
+   "px": 26
+  },
+  {
+   "tag": "h2",
+   "text": "Sarimbit Keluarga Batik: Harmoni Gaya dan Makna dalam Setiap Kebersamaan",
+   "px": 26
+  },
+  {
+   "tag": "h2",
+   "text": "Baju Batik Anak Perempuan Lucu: Gaya Imut Bernuansa Budaya",
+   "px": 26
+  },
+  {
+   "tag": "h2",
+   "text": "Blus Batik Modern untuk Wanita Kantoran: Nyaman dan Menawan",
+   "px": 26
+  },
+  {
+   "tag": "h2",
+   "text": "Inspirasi Dress Batik untuk Acara Formal yang Mewah dan Anggun",
+   "px": 26
+  },
+  {
+   "tag": "h2",
+   "text": "Batik Solo Terkenal: Keindahan Tradisi yang Terus Diminati",
+   "px": 26
+  },
+  {
+   "tag": "h2",
+   "text": "Dress Batik Modern: Sentuhan Tradisi dalam Gaya Kekinian",
+   "px": 26
+  },
+  {
+   "tag": "h2",
+   "text": "CUSTOMER SERVICE",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "COMPANY",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "MORE FROM BATIK KERIS",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "NEWSLETTER",
+   "px": 16
+  }
+ ],
+ "nav": [
+  "MEN",
+  "WOMEN",
+  "KIDS",
+  "FABRICS",
+  "ACCESSORIES",
+  "HANDICRAFT",
+  "HOME",
+  "GIFTS",
+  "GRIYA X UMKM"
+ ],
+ "ctas": [
+  {
+   "text": "SHOP NOW",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(36, 36, 36)",
+   "radius": "0px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "SHOP NOW",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(36, 36, 36)",
+   "radius": "0px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "SHOP NOW",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(36, 36, 36)",
+   "radius": "0px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "SHOP NOW",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(36, 36, 36)",
+   "radius": "0px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "SHOP ALL",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(36, 36, 36)",
+   "radius": "0px",
+   "h": 34,
+   "above": false
+  },
+  {
+   "text": "READ MORE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(36, 36, 36)",
+   "radius": "0px",
+   "h": 34,
+   "above": false
+  },
+  {
+   "text": "READ MORE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(36, 36, 36)",
+   "radius": "0px",
+   "h": 24,
+   "above": false
+  },
+  {
+   "text": "READ MORE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(36, 36, 36)",
+   "radius": "0px",
+   "h": 24,
+   "above": false
+  },
+  {
+   "text": "READ MORE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(36, 36, 36)",
+   "radius": "0px",
+   "h": 24,
+   "above": false
+  },
+  {
+   "text": "READ MORE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(36, 36, 36)",
+   "radius": "0px",
+   "h": 24,
+   "above": false
+  },
+  {
+   "text": "READ MORE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(36, 36, 36)",
+   "radius": "0px",
+   "h": 24,
+   "above": false
+  },
+  {
+   "text": "READ MORE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(36, 36, 36)",
+   "radius": "0px",
+   "h": 24,
+   "above": false
+  },
+  {
+   "text": "READ MORE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(36, 36, 36)",
+   "radius": "0px",
+   "h": 24,
+   "above": false
+  },
+  {
+   "text": "READ MORE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(36, 36, 36)",
+   "radius": "0px",
+   "h": 24,
+   "above": false
+  },
+  {
+   "text": "READ MORE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(36, 36, 36)",
+   "radius": "0px",
+   "h": 24,
+   "above": false
+  },
+  {
+   "text": "READ MORE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(36, 36, 36)",
+   "radius": "0px",
+   "h": 24,
+   "above": false
+  },
+  {
+   "text": "READ MORE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(36, 36, 36)",
+   "radius": "0px",
+   "h": 24,
+   "above": false
+  },
+  {
+   "text": "READ MORE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(36, 36, 36)",
+   "radius": "0px",
+   "h": 24,
+   "above": false
+  },
+  {
+   "text": "SUBMIT",
+   "bg": "rgb(36, 36, 36)",
+   "color": "rgb(75, 85, 99)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  }
+ ],
+ "prices": [
+  "Rp 626.000",
+  "Rp 694.000",
+  "Rp 582.000",
+  "Rp 606.000",
+  "Rp 734.000",
+  "Rp 719.000",
+  "Rp 752.000",
+  "Rp 712.000",
+  "Rp 787.000"
+ ],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "text",
+     "name": "email",
+     "ph": "Enter your email address",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": ""
+  }
+ ],
+ "images": {
+  "count": 39,
+  "withAlt": 39,
+  "lazy": 38,
+  "svgInline": 17,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://media.batikkeris.co.id/media/logo/stores/1/Logotype_BK.png",
+    "w": 167,
+    "h": 31,
+    "alt": "Batik Keris | Batik Tulis, Cap & Busana Warisan Nusantara"
+   },
+   {
+    "src": "https://batikkeris.co.id/assets/img/magnifying-glass.svg",
+    "w": 22,
+    "h": 22,
+    "alt": "Search"
+   },
+   {
+    "src": "https://batikkeris.co.id/assets/img/user.svg",
+    "w": 22,
+    "h": 32,
+    "alt": "cart"
+   },
+   {
+    "src": "https://batikkeris.co.id/assets/img/heart.svg",
+    "w": 22,
+    "h": 22,
+    "alt": "wishlist"
+   },
+   {
+    "src": "https://batikkeris.co.id/assets/img/shopping-bag.svg",
+    "w": 22,
+    "h": 22,
+    "alt": "cart"
+   },
+   {
+    "src": "https://cdn.getswift.asia/unsafe/1920x853/filters:format(webp):quality(95)/bo.batikkeris.co.id/media/wysiwyg/Untitled-3.jpg",
+    "w": 1280,
+    "h": 716,
+    "alt": "LANGKAH"
+   },
+   {
+    "src": "https://cdn.getswift.asia/unsafe/1920x853/filters:format(webp):quality(95)/bo.batikkeris.co.id/media/wysiwyg/Frame_1000003139_Large.jpeg",
+    "w": 1280,
+    "h": 716,
+    "alt": "KERIS KERANGGA WINDA"
+   },
+   {
+    "src": "https://cdn.getswift.asia/unsafe/0x0/filters:format(webp):quality(95)/bo.batikkeris.co.id/media/wysiwyg/Copy_of_DSCF2266_copy-1.jpg",
+    "w": 417,
+    "h": 465,
+    "alt": "Men"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "__fontHeading_d3f458",
+  "headingPx": 14,
+  "headingWeight": "600",
+  "headingTransform": "none",
+  "body": "__font_aa7471",
+  "bodyPx": 12,
+  "mono": [
+   "__font_aa7471"
+  ],
+  "ratio": 1.2
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(36, 36, 36)",
+  "link": "rgb(36, 36, 36)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "50% x1"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 45,
+  "cssAnimationRules": 30,
+  "keyframes": 37,
+  "keyframeNames": [
+   "elastic-frame",
+   "slide-down-frame",
+   "cart-drawer-desktop",
+   "cart-drawer-close-desktop",
+   "hamburger-drawer",
+   "hamburger-drawer-close",
+   "pulse",
+   "spin",
+   "cart-drawer-mobile",
+   "cart-drawer-close-mobile",
+   "cart-drawer-tablet",
+   "cart-drawer-close-tablet"
+  ],
+  "transitionProps": [
+   "transform x13",
+   "opacity x8",
+   "all x8",
+   "filter x7"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "WOMEN",
+    "changes": {
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(26, 26, 26)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(26, 26, 26)"
+     ]
+    },
+    "transition": "color 0.35s, filter 0.35s"
+   },
+   {
+    "el": "FABRICS",
+    "changes": {},
+    "transition": "color 0.35s, filter 0.35s"
+   },
+   {
+    "el": "ACCESSORIES",
+    "changes": {},
+    "transition": "color 0.35s, filter 0.35s"
+   },
+   {
+    "el": "HANDICRAFT",
+    "changes": {},
+    "transition": "color 0.35s, filter 0.35s"
+   },
+   {
+    "el": "HOME",
+    "changes": {},
+    "transition": "color 0.35s, filter 0.35s"
+   },
+   {
+    "el": "GIFTS",
+    "changes": {},
+    "transition": "color 0.35s, filter 0.35s"
+   },
+   {
+    "el": "GRIYA X UMKM",
+    "changes": {},
+    "transition": "color 0.35s, filter 0.35s"
+   },
+   {
+    "el": "SHOP NOW",
+    "changes": {},
+    "transition": "color 0.3s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.3s cubic-bezier(0.4,"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 28,
+  "stickyBottom": false
+ }
+}

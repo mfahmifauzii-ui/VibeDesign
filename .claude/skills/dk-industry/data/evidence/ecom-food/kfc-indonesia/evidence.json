@@ -1,0 +1,459 @@
+{
+ "url": "https://kfcku.com",
+ "slug": "kfcku-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "KFC Indonesia",
+ "description": "KFC di Indonesia, PT Fast Food Indonesia, Ayam Goreng",
+ "lang": "id",
+ "docHeight": 2400,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "header affix-top",
+   "top": 0,
+   "height": 72,
+   "heading": "",
+   "words": 8,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 6,
+   "buttons": 3
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "container hentry-content",
+   "top": 488,
+   "height": 60,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "container",
+   "top": 548,
+   "height": 497,
+   "heading": "VIDEO COMMERCIAL",
+   "words": 70,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 8,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "container",
+   "top": 1045,
+   "height": 394,
+   "heading": "",
+   "words": 70,
+   "images": 5,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 5
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "dowload-app",
+   "top": 1439,
+   "height": 471,
+   "heading": "UNLOCK MORE FINGER LICKIN’ GOOD BENEFITS",
+   "words": 29,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 3,
+   "buttons": 4
+  },
+  {
+   "i": 5,
+   "tag": "footer",
+   "cls": "footer",
+   "top": 1910,
+   "height": 491,
+   "heading": "PT Fast Food Indonesia Tbk",
+   "words": 71,
+   "images": 7,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 24,
+   "buttons": 3
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "VIDEO COMMERCIAL",
+   "px": 25
+  },
+  {
+   "tag": "h2",
+   "text": "NEWS AND ARTICLE See more",
+   "px": 25
+  },
+  {
+   "tag": "h3",
+   "text": "RAPAT UMUM PEMEGANG SAHAM LUAR BIASA TAHUN 2025 & KOMITMEN KFC INDONESIA TERHADAP PERTUMBUHAN EKONOMI NASIONAL MELALUI KEMITRAAN LOKAL STRAT",
+   "px": 17
+  },
+  {
+   "tag": "h3",
+   "text": "Astra Otopower Hadir di KFC MT Haryono",
+   "px": 17
+  },
+  {
+   "tag": "h3",
+   "text": "Banjir Hadiah di 'Lucky Draw Door Prize & Grand Prize The New KFCKu App' Periode Pertama, Bentuk Apresiasi KFC Indonesia Kepada Pelanggan Se",
+   "px": 17
+  },
+  {
+   "tag": "h3",
+   "text": "Launching ‘The New KFCKu App’, Inovasi Digital KFC Indonesia Bikin Jajan Makin Seru",
+   "px": 17
+  },
+  {
+   "tag": "h1",
+   "text": "UNLOCK MORE FINGER LICKIN’ GOOD BENEFITS",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "Create an account to get access to exclusive promos and rewards, and reorder your favourites.",
+   "px": 17
+  },
+  {
+   "tag": "h2",
+   "text": "PT Fast Food Indonesia Tbk",
+   "px": 19
+  }
+ ],
+ "nav": [
+  "MENU",
+  "KIDS",
+  "AUTOMOTIVE",
+  "CORPORATE",
+  "EVENT",
+  "KARIR",
+  "Sign In"
+ ],
+ "ctas": [
+  {
+   "text": "Sign In",
+   "bg": "rgb(228, 0, 43)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "300px",
+   "h": 34,
+   "above": true
+  },
+  {
+   "text": "See more",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(228, 0, 43)",
+   "radius": "80px",
+   "h": 34,
+   "above": false
+  },
+  {
+   "text": "See more",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(228, 0, 43)",
+   "radius": "80px",
+   "h": 34,
+   "above": false
+  },
+  {
+   "text": "See more",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(228, 0, 43)",
+   "radius": "80px",
+   "h": 34,
+   "above": false
+  },
+  {
+   "text": "See more",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(228, 0, 43)",
+   "radius": "80px",
+   "h": 34,
+   "above": false
+  },
+  {
+   "text": "See more",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(228, 0, 43)",
+   "radius": "80px",
+   "h": 34,
+   "above": false
+  },
+  {
+   "text": "Sign me up",
+   "bg": "rgb(228, 0, 43)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "300px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Sign In",
+   "bg": "rgb(228, 0, 43)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "300px",
+   "h": 42,
+   "above": true
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 20,
+  "withAlt": 0,
+  "lazy": 17,
+  "svgInline": 2,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://kfcku.co.id/uploads/media/logo-red.webp",
+    "w": 136,
+    "h": 43,
+    "alt": ""
+   },
+   {
+    "src": "https://kfcku.co.id/assets/theme/img/tel.svg",
+    "w": 58,
+    "h": 40,
+    "alt": ""
+   },
+   {
+    "src": "https://kfcku.co.id/uploads/media/slider/wide/jagonya-kualitas.webp",
+    "w": 1280,
+    "h": 416,
+    "alt": ""
+   },
+   {
+    "src": "https://kfcku.co.id/assets/theme/img/icon-deals.svg",
+    "w": 65,
+    "h": 64,
+    "alt": ""
+   },
+   {
+    "src": "https://kfcku.co.id/assets/theme/img/icon-menu.svg",
+    "w": 65,
+    "h": 64,
+    "alt": ""
+   },
+   {
+    "src": "https://kfcku.co.id/assets/theme/img/icon-location.svg",
+    "w": 64,
+    "h": 64,
+    "alt": ""
+   },
+   {
+    "src": "https://kfcku.co.id/assets/theme/img/icon-party.svg",
+    "w": 65,
+    "h": 64,
+    "alt": ""
+   },
+   {
+    "src": "https://kfcku.co.id/assets/theme/img/icon-envelop.svg",
+    "w": 65,
+    "h": 64,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Open Sans",
+  "headingPx": 30,
+  "headingWeight": "600",
+  "headingTransform": "uppercase",
+  "body": "Open Sans",
+  "bodyPx": 15,
+  "mono": [],
+  "ratio": 2
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(0, 0, 0)",
+  "primaryCta": "rgb(228, 0, 43)"
+ },
+ "surface": {
+  "radii": [
+   "2px x19",
+   "4px x7",
+   "15px x6",
+   "80px x5"
+  ],
+  "shadows": [
+   "rgba(51, 51, 51, 0.12) 0px 0px 8px 0px x2"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 20,
+  "cssAnimationRules": 0,
+  "keyframes": 0,
+  "keyframeNames": [],
+  "transitionProps": [
+   "all x13",
+   "transform x5",
+   "-webkit-transform x5",
+   "opacity x2"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "MENU",
+    "changes": {
+     "boxShadow": [
+      "none",
+      "rgb(228, 0, 43) 0px 0px 1px 0px"
+     ],
+     "borderColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(228, 0, 43)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "KIDS",
+    "changes": {
+     "boxShadow": [
+      "none",
+      "rgb(228, 0, 43) 0px 0px 1px 0px"
+     ],
+     "borderColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(228, 0, 43)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "AUTOMOTIVE",
+    "changes": {
+     "boxShadow": [
+      "none",
+      "rgb(228, 0, 43) 0px 0px 1px 0px"
+     ],
+     "borderColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(228, 0, 43)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Sean Gelael",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(232, 232, 232)"
+     ],
+     "color": [
+      "rgb(228, 0, 43)",
+      "rgb(147, 0, 34)"
+     ],
+     "borderColor": [
+      "rgb(228, 0, 43)",
+      "rgb(147, 0, 34)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "WEC",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(232, 232, 232)"
+     ],
+     "color": [
+      "rgb(228, 0, 43)",
+      "rgb(147, 0, 34)"
+     ],
+     "borderColor": [
+      "rgb(228, 0, 43)",
+      "rgb(147, 0, 34)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "News",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(232, 232, 232)"
+     ],
+     "color": [
+      "rgb(228, 0, 43)",
+      "rgb(147, 0, 34)"
+     ],
+     "borderColor": [
+      "rgb(228, 0, 43)",
+      "rgb(147, 0, 34)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "CORPORATE",
+    "changes": {
+     "boxShadow": [
+      "none",
+      "rgb(228, 0, 43) 0px 0px 1px 0px"
+     ],
+     "borderColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(228, 0, 43)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Profile",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(232, 232, 232)"
+     ],
+     "color": [
+      "rgb(228, 0, 43)",
+      "rgb(147, 0, 34)"
+     ],
+     "borderColor": [
+      "rgb(228, 0, 43)",
+      "rgb(147, 0, 34)"
+     ]
+    },
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 25,
+  "stickyBottom": false
+ }
+}
