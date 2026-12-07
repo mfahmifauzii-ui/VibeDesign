@@ -9,7 +9,7 @@ description: Industry reasoning, product patterns, palettes, landing page patter
 Mengubah slug industri menjadi keputusan konkret: pola, prioritas gaya, suasana warna, suasana tipografi, efek kunci, anti-pola, checklist, jenis signature move.
 
 ## File data
-- data/products.csv (188 produk, 21 kategori, 45 berfokus Indonesia, 72 diambil dari ui-ux-pro-max: media sosial, kencan, OTT, CRM, invoice, pelacak kebiasaan/tidur/siklus, keamanan siber, e-sign, LMS, forum, lelang, portal pasien, ...), colors.csv (1 palet tercek WCAG per produk), ui-reasoning.csv (pola, prioritas gaya, suasana, anti-pola, checklist), landing.csv (35 pola landing, domain `landing`/`lp`). `--design-system` mencetak semuanya untuk produk yang dipilih.
+- data/products.csv (189 produk, 21 kategori, 45 berfokus Indonesia, 72 diambil dari ui-ux-pro-max: media sosial, kencan, OTT, CRM, invoice, pelacak kebiasaan/tidur/siklus, keamanan siber, e-sign, LMS, forum, lelang, portal pasien, ...), colors.csv (1 palet tercek WCAG per produk), ui-reasoning.csv (pola, prioritas gaya, suasana, anti-pola, checklist), landing.csv (35 pola landing, domain `landing`/`lp`). `--design-system` mencetak semuanya untuk produk yang dipilih.
 
 ## Cara pakai
 1. Petakan brief ke SATU slug di products.csv. Bila tidak ada yang persis, pilih induk terdekat dan katakan. Jangan mengarang slug baru.

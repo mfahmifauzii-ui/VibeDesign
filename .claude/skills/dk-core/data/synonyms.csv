@@ -169,3 +169,4 @@ syn,kursus komputer;kursus menjahit;kursus masak;kursus keterampilan;pelatihan k
 syn,toko elektronik;toko hp;toko handphone;konter hp;toko gadget;handphone;smartphone;gadget;elektronik rumah tangga;service hp,v17.2: 5 brand diamati (dk-industry/data/benchmarks.csv)
 syn,toko buku;buku online;bookstore;toko buku online;novel;penerbit buku;buku bacaan;perpustakaan buku,v17.2: 5 brand diamati (dk-industry/data/benchmarks.csv)
 syn,jual beli mobil bekas;dealer mobil bekas;showroom mobil bekas;mobil bekas;mobil second;mobil seken;tukar tambah mobil;used car;jual mobil,v17.2: 5 brand diamati (dk-industry/data/benchmarks.csv)
+syn,rental perlengkapan pesta;rental tenda pesta;sewa perlengkapan pesta;sewa tenda;sewa kursi;sewa alat pesta;sewa alat event;kursi futura;sewa panggung;sewa sound system;rental alat pesta,v17.2: 5 brand diamati (dk-industry/data/benchmarks.csv)

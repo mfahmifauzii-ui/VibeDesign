@@ -127,3 +127,5 @@ toko gadget hp,local-elektronik,id,
 toko buku online,local-tokobuku,id,v17.2: katalog tidak punya toko buku
 jual beli mobil bekas,local-mobilbekas,id,v17.2: katalog hanya punya dealer mobil baru
 showroom mobil,auto-dealer,id,v17.2: dealer mobil baru tetap auto-dealer
+rental perlengkapan pesta,local-rentalpesta,id,v17.2: katalog tidak punya rental pesta
+sewa tenda kursi panggung,local-rentalpesta,id,
