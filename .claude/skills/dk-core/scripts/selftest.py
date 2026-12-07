@@ -14,6 +14,7 @@ import search as S  # noqa: E402
 AUDIT = SKILLS / "dk-audit"
 
 fails = []
+DATA = "--data" in sys.argv  # hanya cek data CSV/dokumen: lewati browser (shotcheck, flows) dan pemindaian 181 preview.html
 
 
 def check(ok, msg):
@@ -127,7 +128,7 @@ _rs = list(csv.DictReader(open(SKILLS / "dk-industry/data/ui-reasoning.csv", enc
 check(not [r["product_slug"] for r in _rs if "clear hierarchy, real data" in r["pattern"] or r["checklist"].startswith("Checklist: 3-second")], "ui-reasoning.csv: tanpa pattern/checklist boilerplate")
 check(all(r.get("confidence") and r.get("decision_rules") and json.loads(r["decision_rules"]) for r in _rs), "ui-reasoning.csv: confidence + decision_rules (JSON) terisi")
 check(len(S.load("fontsall")[0]) >= 1900, "google-fonts-all.csv memuat katalog penuh (>= 1900 keluarga)")
-for q in ["petshop grooming kucing", "kursus mengemudi"]:
+for q in ["kursus musik", "kursus mengemudi"]:
     check(product_conf_weak(q), f"weak-product gate flags uncovered brief: '{q}'")
 # v17.1: industry.json (industry born from research) - validator, rejection cases, end-to-end build
 SAMPLE = json.loads((SKILLS / "dk-core" / "tests" / "industry-sample.json").read_text(encoding="utf-8"))
@@ -208,6 +209,7 @@ try:
     have_pw = True
 except ImportError:
     have_pw = False
+have_pw = have_pw and not DATA
 if not have_pw:
     print("SKIP shotcheck.py: Playwright not installed here (UNVERIFIED, not PASS). pip install playwright && python3 -m playwright install chromium")
 else:
@@ -235,14 +237,14 @@ bad_tok = [p["slug"] for p in rows["product"] if not all(n in S.tokens_css(built
 check(not bad_tok, f"tokens.css has dimension tokens for every product ({len(bad_tok)} missing)")
 with tempfile.TemporaryDirectory() as tmp:
     bad_prev = []
-    for p in rows["product"]:
+    for p in ([] if DATA else rows["product"]):
         f = Path(tmp) / p["slug"] / "preview.html"
         f.parent.mkdir()
         f.write_text(S.preview_html(built[p["slug"]], p["name"]), encoding="utf-8")
         r = subprocess.run([sys.executable, "-I", str(AUD / "scripts" / "scan.py"), str(f.parent), "--json"], capture_output=True, text=True)
         if r.returncode != 0:
             bad_prev.append(p["slug"] + ":" + ",".join(json.loads(r.stdout or '{"codes":["crash"]}')["codes"]))
-    check(not bad_prev, f"generated preview.html passes scan.py for all {len(rows['product'])} products ({len(bad_prev)} fail: {', '.join(bad_prev[:4])})")
+    if not DATA: check(not bad_prev, f"generated preview.html passes scan.py for all {len(rows['product'])} products ({len(bad_prev)} fail: {', '.join(bad_prev[:4])})")
     if have_pw:
         for slug in ("fintech-bpr", "local-sport-venue", "saas-akuntansi-umkm"):
             r = subprocess.run([sys.executable, "-I", str(AUD / "scripts" / "shotcheck.py"), str(Path(tmp) / slug), "--click", "--json", "--out", tmp], capture_output=True, text=True, timeout=300)
@@ -466,6 +468,7 @@ try:
     have_pw = True
 except ImportError:
     have_pw = False
+have_pw = have_pw and not DATA
 if have_pw:
     with tempfile.TemporaryDirectory() as tmp:
         for name, want in (("stress-bad", {"LONG", "RTL", "RTL-ADVICE"}), ("stress-good", set())):

@@ -1,0 +1,767 @@
+{
+ "url": "https://www.jangkipetshop.com",
+ "slug": "www-jangkipetshop-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Jangki Petshop – Official Website Jangki Petshop",
+ "description": "",
+ "lang": "id",
+ "docHeight": 8008,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "jsbm-header-wrap tfwc-sticky header-bg",
+   "top": 3276,
+   "height": 177,
+   "heading": "",
+   "words": 48,
+   "images": 7,
+   "svgs": 7,
+   "bgImage": false,
+   "cards": 8,
+   "buttons": 4
+  },
+  {
+   "i": 1,
+   "tag": "aside",
+   "cls": "jsbm-mobile-drawer",
+   "top": 3276,
+   "height": 800,
+   "heading": "",
+   "words": 78,
+   "images": 5,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 29,
+   "buttons": 1
+  },
+  {
+   "i": 2,
+   "tag": "button",
+   "cls": "show",
+   "top": 3948,
+   "height": 38,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "div",
+   "cls": "themesflat-boxed",
+   "top": 177,
+   "height": 7831,
+   "heading": "Promo Spesial Bulan Ini",
+   "words": 1061,
+   "images": 62,
+   "svgs": 11,
+   "bgImage": false,
+   "cards": 60,
+   "buttons": 53
+  },
+  {
+   "i": 4,
+   "tag": "div",
+   "cls": "jsbm-lo-toast is-visible",
+   "top": 3994,
+   "height": 62,
+   "heading": "",
+   "words": 22,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "Promo Spesial Bulan Ini",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Gratis Ongkir Kurir Toko + Diskon Belanja Kelipatan Rp10.000!",
+   "px": 21
+  },
+  {
+   "tag": "h2",
+   "text": "Temukan Cabang Jangki Petshop Terdekat",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "SUPER JANGKI PETSHOP (HQ CIPAMOKOLAN)",
+   "px": 15
+  },
+  {
+   "tag": "h3",
+   "text": "SUPER JANGKI TAMAN KOPO INDAH (TKI)",
+   "px": 15
+  },
+  {
+   "tag": "h3",
+   "text": "JANGKI BDG (IBRAHIM ADJIE)",
+   "px": 15
+  },
+  {
+   "tag": "h3",
+   "text": "Shop / Retail",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Klinik Hewan",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Pet Grooming",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Pet Hotel",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Membangun Ekosistem Kesejahteraan Hewan Terbesar",
+   "px": 42
+  },
+  {
+   "tag": "h2",
+   "text": "Temukan Cabang Terdekat",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Mengapa Memilih Jangki Petshop?",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Pet Care Blog & Tips",
+   "px": 35
+  },
+  {
+   "tag": "h2",
+   "text": "Lihat Semua Artikel",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "New Arrivals Product",
+   "px": 60
+  },
+  {
+   "tag": "h2",
+   "text": "ORIWanpy Creamy Treats Tuna Salmon 70 Gr Snack Kucing Cat Treats",
+   "px": 13
+  },
+  {
+   "tag": "h2",
+   "text": "ORIWanpy Grain Free Kitten Chicken 1.5Kg Makanan Anak Kucing Dry Food Cat Food",
+   "px": 13
+  },
+  {
+   "tag": "h2",
+   "text": "ORIWanpy Pouch Stew Kitten Salmon Tuna 70 Gr Makanan Kucing Anak Wet Food Cat Food",
+   "px": 13
+  },
+  {
+   "tag": "h2",
+   "text": "ORIMe-o Kitten Persian 1 Kg Repack Makanan Anak Kucing Persia Dry Food Cat Food",
+   "px": 13
+  },
+  {
+   "tag": "h2",
+   "text": "ORIMe-o Adult Seafood 1 Kg Repack Makanan Kucing Dewasa Rasa Seafood Dry Food Cat Food",
+   "px": 13
+  },
+  {
+   "tag": "h2",
+   "text": "ORIMe-o Adult Chicken 1 Kg Repack Makanan Kucing Dewasa Rasa Ayam Dry Food Cat Food",
+   "px": 13
+  },
+  {
+   "tag": "h2",
+   "text": "ORIMe-o Adult Beef 1 Kg Repack Makanan Kucing Dewasa Rasa Sapi Dry Food Cat Food",
+   "px": 13
+  },
+  {
+   "tag": "h2",
+   "text": "ORIMe-o Adult Bandeng 450 gr Makanan Kucing Dewasa Rasa Ikan Bandeng Dry Food Cat Food",
+   "px": 13
+  },
+  {
+   "tag": "h2",
+   "text": "ORIMAJES Dog Skin & Coat Health Ocean Salmon Feast 1,5 Kg Makanan Anjing Dry Food Dog Food",
+   "px": 13
+  },
+  {
+   "tag": "h2",
+   "text": "ORIMAJES Dog Bone & Joint Care Beef Feast 1,5 Kg Makanan Anjing Dry Food Dog Food",
+   "px": 13
+  },
+  {
+   "tag": "h2",
+   "text": "Kontak Kami",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Berlangganan Newsletter",
+   "px": 20
+  }
+ ],
+ "nav": [
+  "Katalog Produk",
+  "Bantuan WhatsApp",
+  "Jangki Petshop",
+  "Butuh Bantuan? +62 878-1709-4839",
+  "Masuk",
+  "0 Keranjang",
+  "Beranda",
+  "Shop",
+  "Tentang",
+  "Blog",
+  "Lokasi Toko",
+  "Info Jangki",
+  "Kontak",
+  "Karir & Loker Jangki Petshop"
+ ],
+ "ctas": [
+  {
+   "text": "Semua Kategori",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "99px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "Promo Hari Ini!",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "99px",
+   "h": 32,
+   "above": true
+  },
+  {
+   "text": "×",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "99px",
+   "h": 26,
+   "above": true
+  },
+  {
+   "text": "Belanja Sekarang →",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(234, 88, 12)",
+   "radius": "99px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "Booking Grooming →",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(234, 88, 12)",
+   "radius": "99px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "Cek Kamar Hotel →",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(234, 88, 12)",
+   "radius": "99px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "Daftar Paket Klinik →",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(234, 88, 12)",
+   "radius": "99px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "KLIK UNTUK CEK LOKASI TERDEKAT",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "99px",
+   "h": 50,
+   "above": true
+  },
+  {
+   "text": "Semua Wilayah",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "99px",
+   "h": 33,
+   "above": true
+  },
+  {
+   "text": "Bandung Raya",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(71, 85, 105)",
+   "radius": "99px",
+   "h": 33,
+   "above": true
+  },
+  {
+   "text": "Depok & Jabodetabek",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(71, 85, 105)",
+   "radius": "99px",
+   "h": 33,
+   "above": true
+  },
+  {
+   "text": "Cimahi",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(71, 85, 105)",
+   "radius": "99px",
+   "h": 33,
+   "above": true
+  },
+  {
+   "text": "Sumedang, Tasik & Banjar",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(71, 85, 105)",
+   "radius": "99px",
+   "h": 33,
+   "above": true
+  },
+  {
+   "text": "✓ Semua Layanan",
+   "bg": "rgb(220, 252, 231)",
+   "color": "rgb(21, 128, 61)",
+   "radius": "99px",
+   "h": 33,
+   "above": true
+  },
+  {
+   "text": "Retail",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(71, 85, 105)",
+   "radius": "99px",
+   "h": 33,
+   "above": true
+  },
+  {
+   "text": "Grooming",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(71, 85, 105)",
+   "radius": "99px",
+   "h": 33,
+   "above": true
+  },
+  {
+   "text": "Pet Hotel",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(71, 85, 105)",
+   "radius": "99px",
+   "h": 33,
+   "above": true
+  },
+  {
+   "text": "Klinik Hewan",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(71, 85, 105)",
+   "radius": "99px",
+   "h": 33,
+   "above": true
+  },
+  {
+   "text": "Lihat Semua 101+ Lokasi Cabang →",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(234, 88, 12)",
+   "radius": "99px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "Pelajari Sejarah Kami",
+   "bg": "rgb(15, 23, 42)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 48,
+   "above": true
+  },
+  {
+   "text": "Cari",
+   "bg": "rgb(253, 98, 32)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px 50px 50px 0px",
+   "h": 48,
+   "above": true
+  },
+  {
+   "text": "Read More",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(64, 76, 183)",
+   "radius": "0px",
+   "h": 24,
+   "above": false
+  },
+  {
+   "text": "Read More",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(64, 76, 183)",
+   "radius": "0px",
+   "h": 24,
+   "above": false
+  }
+ ],
+ "prices": [
+  "Rp100.000",
+  "Rp10.000",
+  "Rp 100.000",
+  "Rp 130.000",
+  "Rp 450.000/Bln",
+  "Rp20.500",
+  "Rp132.500",
+  "Rp6.500",
+  "Rp75.500",
+  "Rp50.500",
+  "Rp32.500",
+  "Rp153.500"
+ ],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "hidden",
+     "name": "post_type",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "search",
+     "name": "s",
+     "ph": "Cari makanan kucing, pasir, vitamin, aksesoris...",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "https://www.jangkipetshop.com/"
+  },
+  {
+   "fields": [
+    {
+     "type": "text",
+     "name": "search",
+     "ph": "Masukkan kota atau kecamatan (cth: Jakarta Selatan)",
+     "label": "",
+     "inputmode": "",
+     "required": true
+    }
+   ],
+   "action": "https://www.jangkipetshop.com/lokasi-cabang-update/"
+  },
+  {
+   "fields": [
+    {
+     "type": "hidden",
+     "name": "_wpcf7",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "_wpcf7_version",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "_wpcf7_locale",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "_wpcf7_unit_tag",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "_wpcf7_container_post",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "_wpcf7_posted_data_hash",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "email",
+     "name": "email-394",
+     "ph": "Email address",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "/#wpcf7-f2911-o1"
+  }
+ ],
+ "images": {
+  "count": 67,
+  "withAlt": 67,
+  "lazy": 14,
+  "svgInline": 30,
+  "video": 3,
+  "sample": [
+   {
+    "src": "https://s.w.org/images/core/emoji/17.0.2/svg/1f389.svg",
+    "w": 12,
+    "h": 12,
+    "alt": "🎉"
+   },
+   {
+    "src": "https://www.jangkipetshop.com/wp-content/uploads/2025/09/Logogram-Jangki-Petshop-min.png",
+    "w": 38,
+    "h": 38,
+    "alt": "Jangki Petshop"
+   },
+   {
+    "src": "https://s.w.org/images/core/emoji/17.0.2/svg/26a1.svg",
+    "w": 13,
+    "h": 13,
+    "alt": "⚡"
+   },
+   {
+    "src": "https://s.w.org/images/core/emoji/17.0.2/svg/1f43e.svg",
+    "w": 15,
+    "h": 15,
+    "alt": "🐾"
+   },
+   {
+    "src": "https://s.w.org/images/core/emoji/17.0.2/svg/1f3e0.svg",
+    "w": 14,
+    "h": 14,
+    "alt": "🏠"
+   },
+   {
+    "src": "https://s.w.org/images/core/emoji/17.0.2/svg/26a1.svg",
+    "w": 14,
+    "h": 14,
+    "alt": "⚡"
+   },
+   {
+    "src": "https://s.w.org/images/core/emoji/17.0.2/svg/1f6cd.svg",
+    "w": 14,
+    "h": 14,
+    "alt": "🛍️"
+   },
+   {
+    "src": "https://s.w.org/images/core/emoji/17.0.2/svg/1f4cd.svg",
+    "w": 14,
+    "h": 14,
+    "alt": "📍"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Poppins",
+  "headingPx": 24,
+  "headingWeight": "700",
+  "headingTransform": "none",
+  "body": "Poppins",
+  "bodyPx": 14,
+  "mono": [
+   "Poppins"
+  ],
+  "ratio": 1.7
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(31, 41, 55)",
+  "link": "rgb(255, 247, 237)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "99px x22",
+   "9px x6",
+   "20px x4",
+   "16px x3"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0.5) 0px 0px 10px 0px x13",
+   "rgba(0, 0, 0, 0.08) 0px 4px 12px 0px x4",
+   "rgba(15, 23, 42, 0.04) 0px 4px 14px 0px x3",
+   "rgba(0, 0, 0, 0.12) 0px 12px 24px 0px x2"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 422,
+  "cssAnimationRules": 145,
+  "keyframes": 186,
+  "keyframeNames": [
+   "spin",
+   "blink",
+   "wcboost-spin",
+   "wcboost-spin",
+   "wcboost-spin",
+   "wcboost-spin",
+   "wsdShimmer",
+   "wsdPulseBadge",
+   "wsdFlicker",
+   "wsdPulseDot",
+   "bounce",
+   "bounce"
+  ],
+  "transitionProps": [
+   "all x243",
+   "transform x61",
+   "none x36",
+   "opacity x29"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 17,
+  "libs": [
+   "Swiper"
+  ],
+  "videoAutoplay": 3,
+  "stickyElements": 2,
+  "scrollRevealElements": 1,
+  "hoverProbe": [
+   {
+    "el": "BUTTON.jsbm-search-submit",
+    "changes": {
+     "opacity": [
+      "1",
+      "0.92"
+     ]
+    },
+    "transition": "transform 0.2s, opacity 0.2s"
+   },
+   {
+    "el": "Semua Kategori",
+    "changes": {},
+    "transition": "0.3s ease-in-out"
+   },
+   {
+    "el": "Beranda",
+    "changes": {
+     "color": [
+      "rgb(30, 41, 59)",
+      "rgb(234, 88, 12)"
+     ],
+     "borderColor": [
+      "rgb(30, 41, 59)",
+      "rgb(234, 88, 12)"
+     ]
+    },
+    "transition": "color 0.2s"
+   },
+   {
+    "el": "Shop",
+    "changes": {
+     "color": [
+      "rgb(30, 41, 59)",
+      "rgb(234, 88, 12)"
+     ],
+     "borderColor": [
+      "rgb(30, 41, 59)",
+      "rgb(234, 88, 12)"
+     ]
+    },
+    "transition": "color 0.2s"
+   },
+   {
+    "el": "Tentang",
+    "changes": {
+     "color": [
+      "rgb(30, 41, 59)",
+      "rgb(234, 88, 12)"
+     ],
+     "borderColor": [
+      "rgb(30, 41, 59)",
+      "rgb(234, 88, 12)"
+     ]
+    },
+    "transition": "color 0.2s"
+   },
+   {
+    "el": "Blog",
+    "changes": {
+     "color": [
+      "rgb(30, 41, 59)",
+      "rgb(234, 88, 12)"
+     ],
+     "borderColor": [
+      "rgb(30, 41, 59)",
+      "rgb(234, 88, 12)"
+     ]
+    },
+    "transition": "color 0.2s"
+   },
+   {
+    "el": "Lokasi Toko",
+    "changes": {
+     "color": [
+      "rgb(30, 41, 59)",
+      "rgb(234, 88, 12)"
+     ],
+     "borderColor": [
+      "rgb(30, 41, 59)",
+      "rgb(234, 88, 12)"
+     ]
+    },
+    "transition": "color 0.2s"
+   },
+   {
+    "el": "Info Jangki",
+    "changes": {
+     "color": [
+      "rgb(30, 41, 59)",
+      "rgb(234, 88, 12)"
+     ],
+     "borderColor": [
+      "rgb(30, 41, 59)",
+      "rgb(234, 88, 12)"
+     ]
+    },
+    "transition": "color 0.2s"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 14,
+  "stickyBottom": true
+ }
+}

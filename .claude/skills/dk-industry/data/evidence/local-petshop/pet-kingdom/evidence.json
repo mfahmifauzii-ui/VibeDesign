@@ -1,0 +1,495 @@
+{
+ "url": "https://www.petkingdom.co.id",
+ "slug": "www-petkingdom-co-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Pet Kingdom - Pet Shop Terdekat dan Terlengkap",
+ "description": "Dapatkan segala macam kebutuhan anabul tersayang mulai dari makanan, pakaian, treats, mainan, produk kebersihan, produk grooming, dan aksesoris lengkap di Pet Kingdom - Pet Shop Terdekat dan Terlengkap!",
+ "lang": "id",
+ "docHeight": 3717,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "section",
+   "cls": "",
+   "top": 149,
+   "height": 408,
+   "heading": "",
+   "words": 4,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 4,
+   "buttons": 1
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "carousel is-ltr is-effect-slide",
+   "top": 149,
+   "height": 408,
+   "heading": "",
+   "words": 4,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 4,
+   "buttons": 1
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "px-4 lg:px-28 2xl:px-32 container mx-auto relative flex flex",
+   "top": 604,
+   "height": 322,
+   "heading": "PROMO",
+   "words": 6,
+   "images": 9,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 15,
+   "buttons": 9
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "carousel is-ltr is-effect-slide",
+   "top": 668,
+   "height": 258,
+   "heading": "",
+   "words": 4,
+   "images": 8,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 15,
+   "buttons": 9
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "w-full relative z-10",
+   "top": 974,
+   "height": 167,
+   "heading": "KATEGORI PET",
+   "words": 2,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "relative flex flex-col gap-4 z-20",
+   "top": 1188,
+   "height": 632,
+   "heading": "KATEGORI PRODUK",
+   "words": 29,
+   "images": 11,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "",
+   "top": 1868,
+   "height": 433,
+   "heading": "BEST DEALS",
+   "words": 124,
+   "images": 10,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 10,
+   "buttons": 2
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "carousel is-ltr is-effect-slide",
+   "top": 1934,
+   "height": 368,
+   "heading": "",
+   "words": 121,
+   "images": 10,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 10,
+   "buttons": 2
+  },
+  {
+   "i": 8,
+   "tag": "section",
+   "cls": "px-4 lg:px-28 2xl:px-32 container mx-auto",
+   "top": 2350,
+   "height": 269,
+   "heading": "LAYANAN",
+   "words": 11,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 9,
+   "tag": "section",
+   "cls": "",
+   "top": 2666,
+   "height": 442,
+   "heading": "BERITA TERBARU",
+   "words": 49,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 10,
+   "tag": "section",
+   "cls": "",
+   "top": 3156,
+   "height": 249,
+   "heading": "PILIHAN BRAND",
+   "words": 3,
+   "images": 5,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "PROMO",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "KATEGORI PET",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "KATEGORI PRODUK",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Pet Apparel",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Pet Food",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Pet Treats",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Pet Cage",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Pet Toys",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Pet Grooming Supplies",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Pet Hygiene",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Pet Collar, Harness & Leash",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Pet Bowl & Feeder",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Pet Electronic",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "BEST DEALS",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "LAYANAN",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "BERITA TERBARU",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Kandang Kucing & Anjing Terbaik untuk Akhir Tahun, Anabul Tetap Nyaman Selama Liburan!",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Rumah Nyaman buat Anjing, Belinya di Pet Kingdom!",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Bikin Spot Main untuk Kucing di Rumah ala Pet Kingdom!",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "PILIHAN BRAND",
+   "px": 32
+  }
+ ],
+ "nav": [],
+ "ctas": [
+  {
+   "text": "Arrow pointing to the left",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(34, 180, 188)",
+   "radius": "0px",
+   "h": 45,
+   "above": true
+  },
+  {
+   "text": "Arrow pointing to the right",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(34, 180, 188)",
+   "radius": "0px",
+   "h": 45,
+   "above": true
+  },
+  {
+   "text": "Arrow pointing to the left",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(34, 180, 188)",
+   "radius": "0px",
+   "h": 45,
+   "above": false
+  },
+  {
+   "text": "Arrow pointing to the right",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(34, 180, 188)",
+   "radius": "0px",
+   "h": 45,
+   "above": false
+  },
+  {
+   "text": "Subscribe",
+   "bg": "rgb(49, 178, 187)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "9999px",
+   "h": 36,
+   "above": false
+  }
+ ],
+ "prices": [
+  "Rp.799.900",
+  "Rp.479.940",
+  "Rp.209.000",
+  "Rp.177.650",
+  "Rp.153.900",
+  "Rp.109.000",
+  "Rp.3.599.900",
+  "Rp.2.159.940",
+  "Rp.89.000",
+  "Rp.80.100",
+  "Rp.49.900",
+  "Rp.34.930",
+  "Rp.237.900",
+  "Rp.214.110",
+  "Rp.269.900",
+  "Rp.229.415",
+  "Rp.86.900",
+  "Rp.78.210",
+  "Rp.12.900",
+  "Rp.11.610"
+ ],
+ "forms": [],
+ "images": {
+  "count": 58,
+  "withAlt": 57,
+  "lazy": 0,
+  "svgInline": 4,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://petkingdom.co.id/_ipx/_/logo-petkingdom.webp",
+    "w": 260,
+    "h": 53,
+    "alt": "Pet Kingdom Logo Header"
+   },
+   {
+    "src": "https://d1ev57wsf0xnxs.cloudfront.net/GSP/Compro/1795054843820_a5258ab1-fd44-4b65-9d8e-8200a696743c.webp",
+    "w": 1280,
+    "h": 408,
+    "alt": "Holiday Pawty Sale Hemat hingga 80%*"
+   },
+   {
+    "src": "https://d1ev57wsf0xnxs.cloudfront.net/GSP/Compro/1795054843820_a5258ab1-fd44-4b65-9d8e-8200a696743c.webp",
+    "w": 1280,
+    "h": 408,
+    "alt": "Holiday Pawty Sale Hemat hingga 80%*"
+   },
+   {
+    "src": "https://d1ev57wsf0xnxs.cloudfront.net/GSP/Compro/1795054843820_a5258ab1-fd44-4b65-9d8e-8200a696743c.webp",
+    "w": 1280,
+    "h": 408,
+    "alt": "Holiday Pawty Sale Hemat hingga 80%*"
+   },
+   {
+    "src": "https://d1ev57wsf0xnxs.cloudfront.net/GSP/Compro/1796117080432_cc5d0a68-d98c-4d40-be88-0e57656082b4.webp",
+    "w": 516,
+    "h": 258,
+    "alt": "Tebus Murah di Pet Kingdom"
+   },
+   {
+    "src": "https://d1ev57wsf0xnxs.cloudfront.net/GSP/Compro/1775448910007_119117fc-6565-41aa-bad4-18fd0738e12f.png",
+    "w": 516,
+    "h": 258,
+    "alt": "Grooming Happy, Anabul Wangi"
+   },
+   {
+    "src": "https://d1ev57wsf0xnxs.cloudfront.net/GSP/Compro/1775726398442_fca04b9d-20b8-44d9-a87d-fc4e04bebe28.png",
+    "w": 516,
+    "h": 258,
+    "alt": "Furtastic Deals, Hemat 50%* Basic Grooming"
+   },
+   {
+    "src": "https://d1ev57wsf0xnxs.cloudfront.net/GSP/Compro/1794364131014_aff21904-edd8-4c63-b02e-92f4bdb1ae11.webp",
+    "w": 516,
+    "h": 258,
+    "alt": "Year-End Clearance Sale, Diskon hingga 80%*"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Nunito",
+  "headingPx": 16,
+  "headingWeight": "400",
+  "headingTransform": "none",
+  "body": "ui-sans-serif",
+  "bodyPx": 16,
+  "mono": [],
+  "ratio": 1
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(0, 0, 0)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "9999px x8",
+   "7px x7",
+   "10px x1"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 17,
+  "cssAnimationRules": 24,
+  "keyframes": 24,
+  "keyframeNames": [
+   "pulse",
+   "Toastify__trackProgress",
+   "Toastify__bounceInRight",
+   "Toastify__bounceOutRight",
+   "Toastify__bounceInLeft",
+   "Toastify__bounceOutLeft",
+   "Toastify__bounceInUp",
+   "Toastify__bounceOutUp",
+   "Toastify__bounceInDown",
+   "Toastify__bounceOutDown",
+   "Toastify__none",
+   "Toastify__zoomIn"
+  ],
+  "transitionProps": [
+   "transform x9",
+   "opacity x5",
+   "all x3",
+   "none x2"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 0,
+  "libs": [
+   "AOS"
+  ],
+  "videoAutoplay": 0,
+  "stickyElements": 1,
+  "scrollRevealElements": 26,
+  "hoverProbe": [
+   {
+    "el": "BUTTON.carousel__next",
+    "changes": {
+     "color": [
+      "rgb(34, 180, 188)",
+      "rgb(237, 132, 46)"
+     ],
+     "borderColor": [
+      "rgb(34, 180, 188)",
+      "rgb(237, 132, 46)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "BUTTON.carousel__prev carousel__prev-",
+    "changes": {
+     "color": [
+      "rgb(34, 180, 188)",
+      "rgb(237, 132, 46)"
+     ],
+     "borderColor": [
+      "rgb(34, 180, 188)",
+      "rgb(237, 132, 46)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Subscribe",
+    "changes": {
+     "backgroundColor": [
+      "rgb(49, 178, 187)",
+      "rgb(245, 147, 66)"
+     ]
+    },
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 16,
+  "stickyBottom": false
+ }
+}

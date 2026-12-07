@@ -1,0 +1,1068 @@
+{
+ "url": "https://sispet.id",
+ "slug": "sispet-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Online Pet Shop Sispet - Belanja Hemat hanya di Sispet.id",
+ "description": "Belanja kebutuhan hewan peliharaan lebih hemat hanya di Sispet. Pet Shop online yang menyediakan semua kebutuhan hewan peliharaan Anda.",
+ "lang": "en-US",
+ "docHeight": 7381,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "site-header sticky-header-logo header-department-bot",
+   "top": 0,
+   "height": 217,
+   "heading": "Day Delivery Online Pet Shop",
+   "words": 65,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 9,
+   "buttons": 3
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "elementor-section elementor-top-section elementor-element el",
+   "top": 217,
+   "height": 377,
+   "heading": "",
+   "words": 11,
+   "images": 12,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "elementor-section elementor-top-section elementor-element el",
+   "top": 617,
+   "height": 135,
+   "heading": "Kategori Pilihan",
+   "words": 13,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 6
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "elementor-section elementor-inner-section elementor-element ",
+   "top": 680,
+   "height": 61,
+   "heading": "",
+   "words": 11,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 6
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "elementor-section elementor-top-section elementor-element el",
+   "top": 775,
+   "height": 201,
+   "heading": "Sispet.id Juga Tersedia di",
+   "words": 4,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "elementor-section elementor-inner-section elementor-element ",
+   "top": 838,
+   "height": 127,
+   "heading": "",
+   "words": 112,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "elementor-section elementor-top-section elementor-element el",
+   "top": 1011,
+   "height": 682,
+   "heading": "Loyality Program",
+   "words": 95,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 12,
+   "buttons": 5
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "elementor-section elementor-inner-section elementor-element ",
+   "top": 1119,
+   "height": 564,
+   "heading": "Program 2 Bulan",
+   "words": 73,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 12,
+   "buttons": 3
+  },
+  {
+   "i": 8,
+   "tag": "section",
+   "cls": "elementor-section elementor-top-section elementor-element el",
+   "top": 1716,
+   "height": 693,
+   "heading": "Diskon up to 50%",
+   "words": 50,
+   "images": 13,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 8,
+   "buttons": 13
+  },
+  {
+   "i": 9,
+   "tag": "section",
+   "cls": "elementor-section elementor-top-section elementor-element el",
+   "top": 2433,
+   "height": 357,
+   "heading": "Ada yang",
+   "words": 40,
+   "images": 9,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 5,
+   "buttons": 10
+  },
+  {
+   "i": 10,
+   "tag": "section",
+   "cls": "elementor-section elementor-top-section elementor-element el",
+   "top": 2848,
+   "height": 190,
+   "heading": "Brand Pilihan",
+   "words": 2,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 11,
+   "tag": "section",
+   "cls": "elementor-section elementor-inner-section elementor-element ",
+   "top": 2877,
+   "height": 161,
+   "heading": "",
+   "words": 76,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 12,
+   "tag": "section",
+   "cls": "elementor-section elementor-top-section elementor-element el",
+   "top": 3096,
+   "height": 2006,
+   "heading": "Produk Rekomendasi",
+   "words": 213,
+   "images": 54,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 45,
+   "buttons": 54
+  },
+  {
+   "i": 13,
+   "tag": "section",
+   "cls": "elementor-section elementor-top-section elementor-element el",
+   "top": 5103,
+   "height": 49,
+   "heading": "Artikel Sispet",
+   "words": 2,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 14,
+   "tag": "section",
+   "cls": "elementor-section elementor-top-section elementor-element el",
+   "top": 5152,
+   "height": 843,
+   "heading": "Taklukkan Kulit Kering: Rahasia Merawat Kucing dan Anjing dengan Kulit Sensitif",
+   "words": 122,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 15,
+   "tag": "section",
+   "cls": "elementor-section elementor-inner-section elementor-element ",
+   "top": 5152,
+   "height": 407,
+   "heading": "Anjing Diare? Cek Jenis Pakan Untuk Kesehatan Saluran Pencernaan",
+   "words": 30,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 16,
+   "tag": "section",
+   "cls": "elementor-section elementor-inner-section elementor-element ",
+   "top": 5566,
+   "height": 414,
+   "heading": "Makanan Jadi Penyebab Penyakit Kulit? Bisa Jadi Dermatitis Alergi Makanan",
+   "words": 29,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 17,
+   "tag": "section",
+   "cls": "elementor-section elementor-top-section elementor-element el",
+   "top": 5995,
+   "height": 71,
+   "heading": "",
+   "words": 3,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 18,
+   "tag": "section",
+   "cls": "elementor-section elementor-top-section elementor-element el",
+   "top": 6066,
+   "height": 170,
+   "heading": "",
+   "words": 11,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 19,
+   "tag": "section",
+   "cls": "elementor-section elementor-top-section elementor-element el",
+   "top": 6236,
+   "height": 582,
+   "heading": "Online Pet Shop Sispet.id",
+   "words": 50,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 20,
+   "tag": "footer",
+   "cls": "site-footer",
+   "top": 6907,
+   "height": 473,
+   "heading": "",
+   "words": 32,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 9,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "Kategori Pilihan",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Sispet.id Juga Tersedia di",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Loyality Program",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Program 2 Bulan",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Program 3 Bulan",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Program 5 Bulan",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Dot Anjing Kucing",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "Moochie Cat Adult Pate...",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "Moochie Cat Kitten Tuna...",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "Moochie Cat Adult Tuna...",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "Moochie Cat Adult Tuna...",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "Moochie Cat Adult Tuna...",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "Moochie Puppy Dog Casserole...",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "Moochie Puppy Dog Mousse...",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "Ada yang",
+   "px": 25
+  },
+  {
+   "tag": "h2",
+   "text": "baru ...",
+   "px": 25
+  },
+  {
+   "tag": "h2",
+   "text": "Yang lagi hits",
+   "px": 15
+  },
+  {
+   "tag": "h2",
+   "text": "HL Pet Vest 39 –...",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "HL Retractable Leash...",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "M-Pets Wild Safari Cat...",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "M-Pets Carnivor Dog toy...",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "M Pets Dog Toy Stick...",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "Brand Pilihan",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Produk Rekomendasi",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Moochie Cat Tuna Bonito...",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "Bundle Home Cat 1.5kg...",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "Nutri Balance System...",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "Special Bundle IRUKA...",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "Borammy Pet Eye Drop",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "Pakeway Slicker Brush...",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "Aeolus Acrylic Shear...",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "Home Cat 10kg",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "Home Cat 5kg",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "Packsealer",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "M-Pets Protective Dog...",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "Home & Dog All Stage...",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "Loyality Program 2 Bulan",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "Andis Blade Care 16oz",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "Trek Outdoor Mat",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "Tom Dog 5 Kg –...",
+   "px": 14
+  }
+ ],
+ "nav": [
+  "<img class=\"site-logo\" alt=\"Sispet\" src=",
+  "Sispet",
+  "0",
+  "0",
+  "Log in",
+  "Register",
+  "CAT",
+  "DOG",
+  "GROOMING SALON",
+  "SMART BUY",
+  "SHOP BY BRAND",
+  "DONATION PROGRAM",
+  "2",
+  "3"
+ ],
+ "ctas": [
+  {
+   "text": "Search",
+   "bg": "rgb(255, 102, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px 5px 5px 0px",
+   "h": 42,
+   "above": true
+  },
+  {
+   "text": "Grooming Tools",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(255, 102, 0)",
+   "radius": "16px",
+   "h": 41,
+   "above": true
+  },
+  {
+   "text": "Cat Food",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(255, 102, 0)",
+   "radius": "16px",
+   "h": 41,
+   "above": true
+  },
+  {
+   "text": "Dog Food",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(255, 102, 0)",
+   "radius": "16px",
+   "h": 41,
+   "above": true
+  },
+  {
+   "text": "Dog Snack",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(255, 102, 0)",
+   "radius": "16px",
+   "h": 41,
+   "above": true
+  },
+  {
+   "text": "Cat Snack",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(255, 102, 0)",
+   "radius": "16px",
+   "h": 41,
+   "above": true
+  },
+  {
+   "text": "Fashion",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(255, 102, 0)",
+   "radius": "16px",
+   "h": 41,
+   "above": true
+  },
+  {
+   "text": "Berlangganan",
+   "bg": "rgb(26, 142, 225)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 46,
+   "above": false
+  },
+  {
+   "text": "Berlangganan",
+   "bg": "rgb(255, 102, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 46,
+   "above": false
+  },
+  {
+   "text": "Berlangganan",
+   "bg": "rgb(26, 142, 225)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 46,
+   "above": false
+  },
+  {
+   "text": "Add to cart",
+   "bg": "rgba(255, 255, 255, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "50%",
+   "h": 34,
+   "above": false
+  },
+  {
+   "text": "Add to cart",
+   "bg": "rgba(255, 255, 255, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "50%",
+   "h": 34,
+   "above": false
+  },
+  {
+   "text": "Add to cart",
+   "bg": "rgba(255, 255, 255, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "50%",
+   "h": 34,
+   "above": false
+  },
+  {
+   "text": "Add to cart",
+   "bg": "rgba(255, 255, 255, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "50%",
+   "h": 34,
+   "above": false
+  },
+  {
+   "text": "Add to cart",
+   "bg": "rgba(255, 255, 255, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "50%",
+   "h": 34,
+   "above": false
+  },
+  {
+   "text": "Add to cart",
+   "bg": "rgba(255, 255, 255, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "50%",
+   "h": 34,
+   "above": false
+  },
+  {
+   "text": "Add to cart",
+   "bg": "rgba(255, 255, 255, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "50%",
+   "h": 34,
+   "above": false
+  },
+  {
+   "text": "Add to cart",
+   "bg": "rgba(255, 255, 255, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "50%",
+   "h": 34,
+   "above": false
+  },
+  {
+   "text": "Lihat lebih banyak",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(255, 102, 0)",
+   "radius": "16px",
+   "h": 41,
+   "above": false
+  },
+  {
+   "text": "Cek Promo",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(49, 49, 49)",
+   "radius": "20px",
+   "h": 39,
+   "above": false
+  },
+  {
+   "text": "Add to cart",
+   "bg": "rgba(255, 255, 255, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "50%",
+   "h": 34,
+   "above": false
+  },
+  {
+   "text": "Add to cart",
+   "bg": "rgba(255, 255, 255, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "50%",
+   "h": 34,
+   "above": false
+  },
+  {
+   "text": "Add to cart",
+   "bg": "rgba(255, 255, 255, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "50%",
+   "h": 34,
+   "above": false
+  },
+  {
+   "text": "Add to cart",
+   "bg": "rgba(255, 255, 255, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "50%",
+   "h": 34,
+   "above": false
+  },
+  {
+   "text": "Add to cart",
+   "bg": "rgba(255, 255, 255, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "50%",
+   "h": 34,
+   "above": false
+  },
+  {
+   "text": "Add to cart",
+   "bg": "rgba(255, 255, 255, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "50%",
+   "h": 34,
+   "above": false
+  },
+  {
+   "text": "Add to cart",
+   "bg": "rgba(255, 255, 255, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "50%",
+   "h": 34,
+   "above": false
+  },
+  {
+   "text": "Add to cart",
+   "bg": "rgba(255, 255, 255, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "50%",
+   "h": 34,
+   "above": false
+  },
+  {
+   "text": "Select options",
+   "bg": "rgba(255, 255, 255, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "50%",
+   "h": 34,
+   "above": false
+  },
+  {
+   "text": "Add to cart",
+   "bg": "rgba(255, 255, 255, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "50%",
+   "h": 34,
+   "above": false
+  }
+ ],
+ "prices": [
+  "Rp.\n376",
+  "Rp.\n564",
+  "Rp.\n940",
+  "Rp10.000",
+  "Rp21.500",
+  "Rp11.500",
+  "Rp14.000",
+  "Rp13.000",
+  "Rp16.000",
+  "Rp62.000",
+  "Rp65.000",
+  "Rp98.000",
+  "Rp103.000",
+  "Rp131.000",
+  "Rp145.000",
+  "Rp78.000",
+  "Rp86.000",
+  "Rp58.000",
+  "Rp64.000",
+  "Rp27.000"
+ ],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "select-one",
+     "name": "product_cat",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "s",
+     "ph": "Cari Di Sispet",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "post_type",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "https://sispet.id/"
+  }
+ ],
+ "images": {
+  "count": 65,
+  "withAlt": 1,
+  "lazy": 56,
+  "svgInline": 6,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://sispet.id/wp-content/uploads/2020/12/cropped-logo-sispet-512x512-1-e1653273068859.png",
+    "w": 240,
+    "h": 115,
+    "alt": "Sispet"
+   },
+   {
+    "src": "https://sispet.id/wp-content/uploads/2022/11/Banner-pet-care-tofu-BG.png",
+    "w": 1280,
+    "h": 333,
+    "alt": ""
+   },
+   {
+    "src": "https://sispet.id/wp-content/uploads/2024/02/BG_02-jpg.webp",
+    "w": 1308,
+    "h": 817,
+    "alt": ""
+   },
+   {
+    "src": "https://sispet.id/wp-content/uploads/2024/02/elements_01-1536x842.png",
+    "w": 267,
+    "h": 267,
+    "alt": ""
+   },
+   {
+    "src": "https://sispet.id/wp-content/uploads/2024/02/element-grass_03-1536x126.png",
+    "w": 1282,
+    "h": 87,
+    "alt": ""
+   },
+   {
+    "src": "https://sispet.id/wp-content/uploads/2024/02/NBS-Dog-packaging-1536x1536.png",
+    "w": 257,
+    "h": 257,
+    "alt": ""
+   },
+   {
+    "src": "https://sispet.id/wp-content/uploads/2024/02/NBS-CAT-packaging-1536x1536.png",
+    "w": 288,
+    "h": 288,
+    "alt": ""
+   },
+   {
+    "src": "https://sispet.id/wp-content/uploads/2024/02/elements_02-1536x694.png",
+    "w": 192,
+    "h": 87,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Montserrat",
+  "headingPx": 36,
+  "headingWeight": "500",
+  "headingTransform": "none",
+  "body": "Montserrat",
+  "bodyPx": 14,
+  "mono": [
+   "Montserrat",
+   "Montserrat Alternates",
+   "Roboto"
+  ],
+  "ratio": 2.6
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(102, 102, 102)",
+  "link": "rgb(0, 102, 204)",
+  "primaryCta": "rgb(255, 102, 0)"
+ },
+ "surface": {
+  "radii": [
+   "50% x42",
+   "10px x21",
+   "16px x7",
+   "4px x3"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0.1) 3px 3px 3px 0px x21",
+   "rgba(150, 150, 150, 0.5) 3px 3px 5px 0px x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 357,
+  "cssAnimationRules": 113,
+  "keyframes": 108,
+  "keyframeNames": [
+   "fa-spin",
+   "fa-spin",
+   "spin",
+   "blink",
+   "rotate_wheel",
+   "move_top",
+   "woof_husky_txt-loader-spin",
+   "woof_husky_txt-loader-spin",
+   "spin",
+   "shake",
+   "shake",
+   "a"
+  ],
+  "transitionProps": [
+   "all x171",
+   "opacity x54",
+   "transform x48",
+   "background x34"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 4,
+  "libs": [
+   "Swiper"
+  ],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "Search",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Grain Free & Pork Free\nPaling Affordable",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Grooming Tools",
+    "changes": {
+     "transform": [
+      "none",
+      "matrix(1.1, 0, 0, 1.1, 0, 0)"
+     ],
+     "backgroundColor": [
+      "rgb(255, 255, 255)",
+      "rgb(255, 102, 0)"
+     ],
+     "color": [
+      "rgb(255, 102, 0)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "transform 0.3s"
+   },
+   {
+    "el": "Cat Food",
+    "changes": {
+     "transform": [
+      "none",
+      "matrix(1.1, 0, 0, 1.1, 0, 0)"
+     ],
+     "backgroundColor": [
+      "rgb(255, 255, 255)",
+      "rgb(255, 102, 0)"
+     ],
+     "color": [
+      "rgb(255, 102, 0)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "transform 0.3s"
+   },
+   {
+    "el": "Dog Food",
+    "changes": {
+     "transform": [
+      "none",
+      "matrix(1.1, 0, 0, 1.1, 0, 0)"
+     ],
+     "backgroundColor": [
+      "rgb(255, 255, 255)",
+      "rgb(255, 102, 0)"
+     ],
+     "color": [
+      "rgb(255, 102, 0)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "transform 0.3s"
+   },
+   {
+    "el": "Dog Snack",
+    "changes": {
+     "transform": [
+      "none",
+      "matrix(1.1, 0, 0, 1.1, 0, 0)"
+     ],
+     "backgroundColor": [
+      "rgb(255, 255, 255)",
+      "rgb(255, 102, 0)"
+     ],
+     "color": [
+      "rgb(255, 102, 0)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "transform 0.3s"
+   },
+   {
+    "el": "Cat Snack",
+    "changes": {
+     "transform": [
+      "none",
+      "matrix(1.1, 0, 0, 1.1, 0, 0)"
+     ],
+     "backgroundColor": [
+      "rgb(255, 255, 255)",
+      "rgb(255, 102, 0)"
+     ],
+     "color": [
+      "rgb(255, 102, 0)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "transform 0.3s"
+   },
+   {
+    "el": "Fashion",
+    "changes": {
+     "transform": [
+      "none",
+      "matrix(1.1, 0, 0, 1.1, 0, 0)"
+     ],
+     "backgroundColor": [
+      "rgb(255, 255, 255)",
+      "rgb(255, 102, 0)"
+     ],
+     "color": [
+      "rgb(255, 102, 0)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "transform 0.3s"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 36,
+  "stickyBottom": false
+ }
+}
