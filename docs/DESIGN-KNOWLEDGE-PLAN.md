@@ -72,11 +72,15 @@ Isi:
   - Dua industri baru dengan benchmark: bank sampah (Waste4Change, Zerolim, MallSampah, Bank Sampah Digital, Rekosistem) dan cleaning service rumah (Pinhome, Grab Clean & Fix, bTaskee, KliknClean, Urban Company). Pelajaran 'hindari' dari banksampah.id (peta berwatermark pengembangan), Handy (pemesanan di situs dimatikan), Helpling (hanya pemilih negara).
   - Koreksi data: tiga angka warna perkiraan mata di baris spa (Sanje, Kokuo, Bali Botanica) diukur ulang atau dihapus.
   - Sisa dari daftar awal (brief yang kini ditolak gerbang, belum punya industri): studio yoga, peternakan ayam. Produk lain untuk nail art dan fotokopi sudah terpetakan ke baris terdekat.
-- **Batch 3: berjalan** (validasi 177 produk lama terhadap benchmark, mulai dari kategori UMKM; 3 dari 177 selesai, 2026-12-07):
+- **Batch 3: berjalan** (validasi 177 produk lama terhadap benchmark, mulai dari kategori UMKM; 8 dari 177 selesai, 2026-12-07):
   - Gym: Fitness First, Celebrity Fitness, FIT HUB, Anytime Fitness, F45 Training, Crunch Fitness (Gold's Gym dan Anytime Indonesia gagal SSL, Planet Fitness 403). Temuan: warna 'hitam + merah' tidak berlaku umum (ungu, teal juga lazim), harga membership jarang tampil di beranda.
   - Laundry kiloan: Getwash, Clean Laundry Klaten, Laundry Express Maxwell, LaundryKlin, Lunna (anti-pola: stylesheet gagal). Tidak ditemukan merek nasional berbahasa Indonesia yang terbuka; sampel mayoritas outlet lokal.
   - Bengkel motor: Daya Auto, IndiPart, Planet Ban, EV Story, Otoklix (bengkel mobil, pembanding). Situs pabrikan (Honda, Yamaha, Kawasaki, Suzuki) tidak dipakai karena bukan bengkel; Bengkelku hanya halaman 'launching soon'.
-  - Sisa: 174 produk lama. Berikutnya (usulan): hosp-cafe, local-beauty, ecom-umkm-store, local-home-service, local-photography.
+  - Cafe/kopi: Kopi Kenangan, Fore Coffee, Anomali Coffee (toko biji online), Excelso, Kopituku (keaslian domain tidak dapat dipastikan). Starbucks dan Janji Jiwa 403.
+  - Salon: Johnny Andrean, Jawed Habib, TONI&GUY, Sassoon, Regis, Rudy Hadisuwarno Group (situs .com Rudy 'Access Denied', dipakai .co.id).
+  - Toko online brand lokal (`ecom-umkm-store`): Erigo, 3Second, Dagadu, Batik Keris, Elzatta. Catatan: ini brand nasional, bukan UMKM mikro; Eiger 403, Cottonink timeout.
+  - Jasa rumah: Pinhome (halaman service AC), Sejasa, HaloJasa (anti-pola), TaskRabbit, Thumbtack. Fotografi: Hieros, Majestic (layar pertama kosong, anti-pola), Riomotret (hanya tombol unduh app), Axioo, Snappr (pembanding platform). Sampel fotografi lokal tipis karena banyak situs studio tidak terjangkau.
+  - Sisa: 169 produk lama. Berikutnya (usulan): hosp-bakery, local-laundry sudah; ecom-skincare-local, health-clinic, edu-bimbel, local-sport-venue.
 
 Kriteria selesai tahap ini: `benchmark.py report` menunjukkan seluruh produk >= 5 brand teramati, dan suite brief (tahap 6) memetakan 71 brief UMKM tanpa salah-pilih.
 

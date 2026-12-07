@@ -1,0 +1,523 @@
+{
+ "url": "https://www.jawedhabib.com",
+ "slug": "www-jawedhabib-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Jawed Habib",
+ "description": "",
+ "lang": "en-US",
+ "docHeight": 4505,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "main-header fixed-header",
+   "top": 0,
+   "height": 135,
+   "heading": "",
+   "words": 11,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 7,
+   "buttons": 1
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "elementor-section elementor-top-section elementor-element el",
+   "top": 775,
+   "height": 95,
+   "heading": "",
+   "words": 11,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 7,
+   "buttons": 1
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "elementor-section elementor-top-section elementor-element el",
+   "top": 0,
+   "height": 40,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "booking-section pt-140 rpt-90 pb-150 rpb-100",
+   "top": 2697,
+   "height": 951,
+   "heading": "Partner With Us",
+   "words": 33,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 3,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "div",
+   "cls": "section-title text-center mb-45",
+   "top": 2837,
+   "height": 206,
+   "heading": "Partner With Us",
+   "words": 25,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "footer",
+   "cls": "main-footer footer-three bg-black text-white pt-85",
+   "top": 4158,
+   "height": 347,
+   "heading": "Location",
+   "words": 38,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "Explore the World of Wellness",
+   "px": 64
+  },
+  {
+   "tag": "h2",
+   "text": "Milestones Reached",
+   "px": 64
+  },
+  {
+   "tag": "h2",
+   "text": "NewsRoom",
+   "px": 64
+  },
+  {
+   "tag": "h2",
+   "text": "Partner With Us",
+   "px": 64
+  },
+  {
+   "tag": "h2",
+   "text": "Art Gallery",
+   "px": 64
+  },
+  {
+   "tag": "h3",
+   "text": "Location",
+   "px": 48
+  },
+  {
+   "tag": "h3",
+   "text": "Get in touch",
+   "px": 48
+  }
+ ],
+ "nav": [
+  "JH STORY",
+  "FRANCHISE",
+  "ACADEMY",
+  "ONLINE COURSES",
+  "NEWSROOM",
+  "STORE LOCATOR",
+  "CONTACT US"
+ ],
+ "ctas": [
+  {
+   "text": "Submit",
+   "bg": "rgb(198, 38, 39)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 53,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "hidden",
+     "name": "_wpcf7",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "_wpcf7_version",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "_wpcf7_locale",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "_wpcf7_unit_tag",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "_wpcf7_container_post",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "_wpcf7_posted_data_hash",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "_wpcf7_recaptcha_response",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "cf_name",
+     "ph": "Full Name",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "tel",
+     "name": "cf_phone",
+     "ph": "Phone Number",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "email",
+     "name": "cf_email",
+     "ph": "Email Address",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "text-322",
+     "ph": "City",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "number",
+     "name": "number-279",
+     "ph": "Pincode",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "text-508",
+     "ph": "State",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "select-one",
+     "name": "cf_services",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "Lead",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "textarea",
+     "name": "g-recaptcha-response",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "submit",
+     "name": "",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "/#wpcf7-f752-p3803-o1"
+  }
+ ],
+ "images": {
+  "count": 59,
+  "withAlt": 53,
+  "lazy": 4,
+  "svgInline": 5,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://jawedhabib.com/wp-content/uploads/2022/06/Corporate-Logo-1536x352.png",
+    "w": 284,
+    "h": 65,
+    "alt": ""
+   },
+   {
+    "src": "https://jawedhabib.com/wp-content/uploads/2025/01/Website-Banner-3-900x600.jpg",
+    "w": 940,
+    "h": 627,
+    "alt": "Website Banner-3"
+   },
+   {
+    "src": "https://jawedhabib.com/wp-content/uploads/2026/06/hlch15as0eeevw22abpq-900x600.webp",
+    "w": 940,
+    "h": 627,
+    "alt": "hlch15as0eeevw22abpq"
+   },
+   {
+    "src": "https://jawedhabib.com/wp-content/uploads/2026/06/Website-Banner-1-900x600.webp",
+    "w": 940,
+    "h": 627,
+    "alt": "Website Banner-1"
+   },
+   {
+    "src": "https://jawedhabib.com/wp-content/uploads/2026/06/Website-Banner-Radio-New-900x600.webp",
+    "w": 940,
+    "h": 627,
+    "alt": "Website Banner - Radio New"
+   },
+   {
+    "src": "https://jawedhabib.com/wp-content/uploads/2025/01/Website-Banner-4-900x600.jpg",
+    "w": 940,
+    "h": 627,
+    "alt": "Website Banner-4"
+   },
+   {
+    "src": "https://jawedhabib.com/wp-content/uploads/2025/01/Website-Banner-3-900x600.jpg",
+    "w": 940,
+    "h": 627,
+    "alt": "Website Banner-3"
+   },
+   {
+    "src": "https://jawedhabib.com/wp-content/uploads/2026/06/hlch15as0eeevw22abpq-900x600.webp",
+    "w": 940,
+    "h": 627,
+    "alt": "hlch15as0eeevw22abpq"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Times New Roman",
+  "headingPx": 64,
+  "headingWeight": "500",
+  "headingTransform": "none",
+  "body": "Manrope",
+  "bodyPx": 17,
+  "mono": [
+   "Manrope",
+   "Helvetica Neue"
+  ],
+  "ratio": 3.8
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(105, 105, 105)",
+  "link": "rgb(105, 105, 105)",
+  "primaryCta": "rgb(198, 38, 39)"
+ },
+ "surface": {
+  "radii": [
+   "5px x6"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 182,
+  "cssAnimationRules": 30,
+  "keyframes": 37,
+  "keyframeNames": [
+   "spin",
+   "blink",
+   "progress-bar-stripes",
+   "progress-bar-stripes",
+   "spinner-border",
+   "spinner-border",
+   "spinner-grow",
+   "spinner-grow",
+   "fa-spin",
+   "fa-spin",
+   "sticky",
+   "sticky"
+  ],
+  "transitionProps": [
+   "all x87",
+   "none x30",
+   "opacity x24",
+   "transform x19"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 3,
+  "libs": [
+   "Swiper"
+  ],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 3,
+  "hoverProbe": [
+   {
+    "el": "JH STORY",
+    "changes": {
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(180, 180, 180)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255) rgb(255, 255, 255) rgba(0, 0, 0, 0)",
+      "rgb(180, 180, 180) rgb(180, 180, 180) rgba(0, 0, 0, 0)"
+     ]
+    },
+    "transition": "0.5s"
+   },
+   {
+    "el": "FRANCHISE",
+    "changes": {
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(8, 8, 8)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255) rgb(255, 255, 255) rgba(0, 0, 0, 0)",
+      "rgb(8, 8, 8) rgb(8, 8, 8) rgba(0, 0, 0, 0)"
+     ]
+    },
+    "transition": "0.5s"
+   },
+   {
+    "el": "ACADEMY",
+    "changes": {
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(8, 8, 8)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255) rgb(255, 255, 255) rgba(0, 0, 0, 0)",
+      "rgb(8, 8, 8) rgb(8, 8, 8) rgba(0, 0, 0, 0)"
+     ]
+    },
+    "transition": "0.5s"
+   },
+   {
+    "el": "ONLINE COURSES",
+    "changes": {
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(8, 8, 8)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255) rgb(255, 255, 255) rgba(0, 0, 0, 0)",
+      "rgb(8, 8, 8) rgb(8, 8, 8) rgba(0, 0, 0, 0)"
+     ]
+    },
+    "transition": "0.5s"
+   },
+   {
+    "el": "NEWSROOM",
+    "changes": {
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(8, 8, 8)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255) rgb(255, 255, 255) rgba(0, 0, 0, 0)",
+      "rgb(8, 8, 8) rgb(8, 8, 8) rgba(0, 0, 0, 0)"
+     ]
+    },
+    "transition": "0.5s"
+   },
+   {
+    "el": "STORE LOCATOR",
+    "changes": {
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(9, 9, 9)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255) rgb(255, 255, 255) rgba(0, 0, 0, 0)",
+      "rgb(9, 9, 9) rgb(9, 9, 9) rgba(0, 0, 0, 0)"
+     ]
+    },
+    "transition": "0.5s"
+   },
+   {
+    "el": "CONTACT US",
+    "changes": {
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(8, 8, 8)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255) rgb(255, 255, 255) rgba(0, 0, 0, 0)",
+      "rgb(8, 8, 8) rgb(8, 8, 8) rgba(0, 0, 0, 0)"
+     ]
+    },
+    "transition": "0.5s"
+   },
+   {
+    "el": "DIV.elementor-swiper-button elemen",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 17,
+  "stickyBottom": false
+ }
+}

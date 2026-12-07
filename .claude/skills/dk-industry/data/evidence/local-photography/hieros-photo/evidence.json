@@ -1,0 +1,177 @@
+{
+ "url": "https://hierosphoto.com",
+ "slug": "hierosphoto-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Jakarta x Bandung Wedding Photographer",
+ "description": "",
+ "lang": "id",
+ "docHeight": 3651,
+ "sections": [],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "BLOG POSTS",
+   "px": 25
+  },
+  {
+   "tag": "h1",
+   "text": "Let's connect",
+   "px": 45
+  },
+  {
+   "tag": "h2",
+   "text": "TOMORROW'S MEMORIES, TODAY.",
+   "px": 20
+  },
+  {
+   "tag": "h1",
+   "text": "Review",
+   "px": 45
+  }
+ ],
+ "nav": [
+  "Pricelist",
+  "Japan PL",
+  "Review",
+  "F.A.Q",
+  "About Us",
+  "` Login"
+ ],
+ "ctas": [],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 20,
+  "withAlt": 20,
+  "lazy": 0,
+  "svgInline": 14,
+  "video": 0,
+  "sample": [
+   {
+    "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAZAAAACFCAMAAABCDV5iAAAAV1BMVEVHcEwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "w": 122,
+    "h": 40,
+    "alt": "-"
+   },
+   {
+    "src": "https://img.bdjkt.com/img/1400/vn234lnvowf50ye7/CZWvC18A82w5hrHCZ3nBDCtmKrs9StiEv8KpbmpJCw.webp",
+    "w": 1280,
+    "h": 512,
+    "alt": "-"
+   },
+   {
+    "src": "https://img.bdjkt.com/img/1400/vn234lnvowf50ye7/CZWSdBJejWQqivJCZ3nv0qiNrEtIu4Sj2MvLBzL5ZxQ.webp",
+    "w": 1280,
+    "h": 512,
+    "alt": "-"
+   },
+   {
+    "src": "https://img.bdjkt.com/img/1400/vn234lnvowf50ye7/CZ3SSfsw7JHN7hCZ3nt7mx7HsBYMfQbifoE65RtgSQ.webp",
+    "w": 1280,
+    "h": 512,
+    "alt": "-"
+   },
+   {
+    "src": "https://img.bdjkt.com/img/1400/vn234lnvowf50ye7/CZWe1EcgoAKbsOxCZ3nMor1XShuCrQiK2wMA1oloebQ.webp",
+    "w": 1280,
+    "h": 512,
+    "alt": "-"
+   },
+   {
+    "src": "https://img.bdjkt.com/img/1400/vn234lnvowf50ye7/CZWGfyj48SCOLqWCZ3nZwUqEX0sE0RN6hbjWKEOK18w.webp",
+    "w": 1280,
+    "h": 512,
+    "alt": "-"
+   },
+   {
+    "src": "https://png.bdjkt.com/img/700/vn234lnvowf50ye7/fkh0DmuYFuOdhX8fkLnQOOknNGthkPRhO0DRJOnTrWOA.png",
+    "w": 350,
+    "h": 47,
+    "alt": "-"
+   },
+   {
+    "src": "https://img.bdjkt.com/img/800/vn234lnvowf50ye7/CmZlPAHaCWqvs9XCmZJg2PejSyuR5eSeWOUxbyjTEU2Q.webp",
+    "w": 409,
+    "h": 245,
+    "alt": "-"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Playfair Display",
+  "headingPx": 45,
+  "headingWeight": "700",
+  "headingTransform": "none",
+  "body": "Helvetica Neue",
+  "bodyPx": 14,
+  "mono": [
+   "Helvetica Neue"
+  ],
+  "ratio": 3.2
+ },
+ "colors": {
+  "bodyBg": "rgb(245, 245, 245)",
+  "bodyText": "rgb(49, 55, 61)",
+  "link": "rgb(0, 0, 238)",
+  "primaryCta": ""
+ },
+ "surface": {
+  "radii": [],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 0,
+  "cssAnimationRules": 1,
+  "keyframes": 1,
+  "keyframeNames": [
+   "a"
+  ],
+  "transitionProps": [],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 3,
+  "hoverProbe": [
+   {
+    "el": "Pricelist",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Japan PL",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Review",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "F.A.Q",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "About Us",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "`\nLogin",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 30,
+  "stickyBottom": true
+ }
+}

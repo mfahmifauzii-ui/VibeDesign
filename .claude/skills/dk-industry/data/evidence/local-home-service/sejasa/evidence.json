@@ -1,0 +1,766 @@
+{
+ "url": "https://www.sejasa.com",
+ "slug": "www-sejasa-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Sejasa: Aplikasi & Platform Jasa Rumah Terpercaya di Indonesia",
+ "description": "Sejasa adalah aplikasi dan platform jasa rumah di Indonesia. Pesan service AC, cleaning, tukang, hingga renovasi dari penyedia jasa terpercaya. Garansi 60 hari untuk pembayaran online.",
+ "lang": "id",
+ "docHeight": 6281,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "navbar-new gradient-style gradient",
+   "top": 0,
+   "height": 80,
+   "heading": "",
+   "words": 5,
+   "images": 8,
+   "svgs": 2,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 4
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "",
+   "top": 0,
+   "height": 358,
+   "heading": "Platform Jasa Rumah Terpercaya di Indonesia",
+   "words": 11,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "proof-block",
+   "top": 388,
+   "height": 256,
+   "heading": "Sejasa dalam Angka",
+   "words": 33,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 4,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "",
+   "top": 644,
+   "height": 5132,
+   "heading": "Promo",
+   "words": 677,
+   "images": 49,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 100,
+   "buttons": 15
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "",
+   "top": 871,
+   "height": 223,
+   "heading": "",
+   "words": 1,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "",
+   "top": 1093,
+   "height": 2027,
+   "heading": "Album Terbaru",
+   "words": 299,
+   "images": 27,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 71,
+   "buttons": 3
+  },
+  {
+   "i": 6,
+   "tag": "div",
+   "cls": "block_section",
+   "top": 1202,
+   "height": 475,
+   "heading": "Album Terbaru",
+   "words": 22,
+   "images": 16,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 48,
+   "buttons": 1
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "",
+   "top": 1677,
+   "height": 617,
+   "heading": "Cara Kerja Sejasa",
+   "words": 81,
+   "images": 5,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 6,
+   "buttons": 1
+  },
+  {
+   "i": 8,
+   "tag": "section",
+   "cls": "testimonial background-white",
+   "top": 2294,
+   "height": 387,
+   "heading": "",
+   "words": 64,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 9,
+   "tag": "div",
+   "cls": "block_section",
+   "top": 2711,
+   "height": 409,
+   "heading": "Tips & Inspirasi",
+   "words": 122,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 12,
+   "buttons": 1
+  },
+  {
+   "i": 10,
+   "tag": "div",
+   "cls": "block_section blogPost",
+   "top": 2711,
+   "height": 409,
+   "heading": "Tips & Inspirasi",
+   "words": 122,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 12,
+   "buttons": 1
+  },
+  {
+   "i": 11,
+   "tag": "section",
+   "cls": "",
+   "top": 3120,
+   "height": 412,
+   "heading": "Pencarian Paling Populer",
+   "words": 64,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 29,
+   "buttons": 0
+  },
+  {
+   "i": 12,
+   "tag": "section",
+   "cls": "app-section",
+   "top": 3532,
+   "height": 179,
+   "heading": "Aplikasi Sejasa: Pesan Jasa Rumah dari Ponsel Anda",
+   "words": 36,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 13,
+   "tag": "section",
+   "cls": "",
+   "top": 3711,
+   "height": 393,
+   "heading": "Apakah kamu Penyedia Jasa?",
+   "words": 18,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 14,
+   "tag": "section",
+   "cls": "testimonial hidden-xs",
+   "top": 4134,
+   "height": 280,
+   "heading": "",
+   "words": 77,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 15,
+   "tag": "section",
+   "cls": "about-sejasa",
+   "top": 4464,
+   "height": 211,
+   "heading": "Tentang Sejasa",
+   "words": 94,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 16,
+   "tag": "section",
+   "cls": "homepage-faq",
+   "top": 4675,
+   "height": 571,
+   "heading": "Pertanyaan yang Sering Diajukan",
+   "words": 54,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 8
+  },
+  {
+   "i": 17,
+   "tag": "section",
+   "cls": "",
+   "top": 5395,
+   "height": 360,
+   "heading": "",
+   "words": 1,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 18,
+   "tag": "footer",
+   "cls": "",
+   "top": 5805,
+   "height": 476,
+   "heading": "Download Aplikasi",
+   "words": 55,
+   "images": 5,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 25,
+   "buttons": 0
+  },
+  {
+   "i": 19,
+   "tag": "div",
+   "cls": "col-md-12 download-section",
+   "top": 6044,
+   "height": 90,
+   "heading": "",
+   "words": 2,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Platform Jasa Rumah Terpercaya di Indonesia",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Sejasa dalam Angka",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Promo",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Kategori Terpopuler",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Album Terbaru",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Cara Kerja Sejasa",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "1. Isi kebutuhan",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "2. Tunggu beberapa saat",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "3. Pilih yang terbaik",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Lebih dari 750.000 pelanggan telah menggunakan Sejasa.com untuk menemukan Penyedia Jasa Terpercaya",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Tips & Inspirasi",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Pencarian Paling Populer",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Butuh Bantuan Untuk Proyek Anda?",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Aplikasi Sejasa: Pesan Jasa Rumah dari Ponsel Anda",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Menjadi Penyedia Jasa",
+   "px": 44
+  },
+  {
+   "tag": "h2",
+   "text": "Tentang Sejasa",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Pertanyaan yang Sering Diajukan",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Apa itu Sejasa?",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Layanan apa saja yang tersedia di Sejasa?",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Apa bedanya Sejasa dengan aplikasi jasa lainnya?",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Bagaimana cara memesan jasa di Sejasa?",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Apakah penyedia jasa di Sejasa terpercaya?",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Apakah ada garansi?",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Di kota mana saja Sejasa tersedia, dan apakah ada aplikasinya?",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Bagaimana cara menjadi mitra penyedia jasa di Sejasa?",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Hubungi Kami",
+   "px": 32
+  }
+ ],
+ "nav": [
+  "Cari Vendor Terbaik!",
+  "Masuk",
+  "Daftar"
+ ],
+ "ctas": [
+  {
+   "text": "Cari Vendor Terbaik!",
+   "bg": "rgb(215, 34, 109)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "5px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "Service AC",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(55, 55, 55)",
+   "radius": "4px",
+   "h": 31,
+   "above": true
+  },
+  {
+   "text": "Indonesia",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(55, 55, 55)",
+   "radius": "4px",
+   "h": 31,
+   "above": true
+  },
+  {
+   "text": "Temukan Jasa",
+   "bg": "rgb(176, 36, 99)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "2px",
+   "h": 52,
+   "above": true
+  },
+  {
+   "text": "Previous",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "Next",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "LIHAT 1146 ALBUM LAINNYA",
+   "bg": "rgb(68, 163, 184)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "2px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "PESAN JASA",
+   "bg": "rgb(176, 36, 99)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "2px",
+   "h": 64,
+   "above": false
+  },
+  {
+   "text": "LIHAT TIPS & INSPIRASI LAINNYA",
+   "bg": "rgb(68, 163, 184)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "2px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "DAFTAR SEKARANG",
+   "bg": "rgb(68, 163, 184)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "2px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "Apa itu Sejasa?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "0px",
+   "h": 32,
+   "above": false
+  },
+  {
+   "text": "Layanan apa saja yang tersedia di Sejasa?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "0px",
+   "h": 32,
+   "above": false
+  },
+  {
+   "text": "Apa bedanya Sejasa dengan aplikasi jasa lainnya?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "0px",
+   "h": 32,
+   "above": false
+  },
+  {
+   "text": "Bagaimana cara memesan jasa di Sejasa?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "0px",
+   "h": 32,
+   "above": false
+  },
+  {
+   "text": "Apakah penyedia jasa di Sejasa terpercaya?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "0px",
+   "h": 32,
+   "above": false
+  },
+  {
+   "text": "Apakah ada garansi?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "0px",
+   "h": 32,
+   "above": false
+  },
+  {
+   "text": "Di kota mana saja Sejasa tersedia, dan apakah ada aplikasiny",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "0px",
+   "h": 32,
+   "above": false
+  },
+  {
+   "text": "Bagaimana cara menjadi mitra penyedia jasa di Sejasa?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "0px",
+   "h": 32,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 50,
+  "withAlt": 47,
+  "lazy": 29,
+  "svgInline": 9,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://dm5360p8ab28j.cloudfront.net/assets/v1/logos/sejasa-logo-white-a6be79025472b79851c60d93473bf92c7cb46c9fd6800f9028c2a6348e5c0f1e.svg",
+    "w": 163,
+    "h": 32,
+    "alt": "Sejasa.com"
+   },
+   {
+    "src": "https://dm5360p8ab28j.cloudfront.net/assets/v1/logos/search-nav-ff5e6e6d81b380ac060da3c6c07dbeb464b4b8f31ba3b6246df8c844c16462d9.webp",
+    "w": 24,
+    "h": 23,
+    "alt": "search sejasa category"
+   },
+   {
+    "src": "https://sejasa-production.s3.amazonaws.com/uploads/banner_promo/image_desktop/32/desktop_sejasa_membership_banner_app-01.jpg",
+    "w": 698,
+    "h": 200,
+    "alt": "Sejasa VIP"
+   },
+   {
+    "src": "https://sejasa-production.s3.amazonaws.com/uploads/banner_promo/image_desktop/29/desktop_banner_paket_massage_app-01.jpg",
+    "w": 698,
+    "h": 200,
+    "alt": "Paket Massage"
+   },
+   {
+    "src": "https://sejasa-production.s3.amazonaws.com/uploads/banner_promo/image_desktop/30/desktop_banner_paket_cleaning_app-01.jpg",
+    "w": 698,
+    "h": 200,
+    "alt": "Paket Daily Cleeaning"
+   },
+   {
+    "src": "https://sejasa-production.s3.amazonaws.com/uploads/banner_promo/image_desktop/39/desktop_b2b_oktober_2026_banner-01.jpg",
+    "w": 698,
+    "h": 200,
+    "alt": "B2B"
+   },
+   {
+    "src": "https://dm5360p8ab28j.cloudfront.net/assets/v1/categories/icon/service-ac-b95aaf09638f69cae5c23fd11327449cd6a8c360ac95e16c673544e8daa15c67.p",
+    "w": 56,
+    "h": 56,
+    "alt": "Service ac"
+   },
+   {
+    "src": "https://dm5360p8ab28j.cloudfront.net/assets/v1/categories/icon/daily-cleaning-9c7bafc8a059bf261378a8c345ebec7ac5beb9cc0829602e7857a2706cb6f8",
+    "w": 55,
+    "h": 56,
+    "alt": "Daily cleaning"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Libre Franklin",
+  "headingPx": 36,
+  "headingWeight": "700",
+  "headingTransform": "none",
+  "body": "Libre Franklin",
+  "bodyPx": 12,
+  "mono": [
+   "Libre Franklin"
+  ],
+  "ratio": 3
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(89, 89, 89)",
+  "link": "rgb(68, 163, 184)",
+  "primaryCta": "rgb(215, 34, 109)"
+ },
+ "surface": {
+  "radii": [
+   "3px x4",
+   "3px 3px 0px 0px x4",
+   "0px 0px 0px 3px x4",
+   "0px 0px 3px x4"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0.05) 0px 2px 2px 0px x8",
+   "rgba(0, 0, 0, 0.2) 0px 1px 2px 1px x3"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 2,
+  "cssAnimationRules": 0,
+  "keyframes": 0,
+  "keyframeNames": [],
+  "transitionProps": [
+   "scale x1",
+   "opacity x1",
+   "none x1"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 4,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 1,
+  "scrollRevealElements": 1,
+  "hoverProbe": [
+   {
+    "el": "Cari Vendor Terbaik!",
+    "changes": {
+     "backgroundColor": [
+      "rgb(215, 34, 109)",
+      "rgb(184, 23, 108)"
+     ],
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(230, 230, 230)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(230, 230, 230)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Masuk",
+    "changes": {
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(230, 230, 230)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(230, 230, 230)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Daftar",
+    "changes": {
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(230, 230, 230)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(230, 230, 230)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Service AC",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Indonesia",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Renovasi Rumah Ibu Astri",
+    "changes": {
+     "boxShadow": [
+      "rgba(0, 0, 0, 0.05) 0px 2px 2px 0px",
+      "rgba(0, 0, 0, 0.1) 0px 0px 30px 10px"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "DIV.card_image cf",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "DIV.card_image_1",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 20,
+  "stickyBottom": true
+ }
+}

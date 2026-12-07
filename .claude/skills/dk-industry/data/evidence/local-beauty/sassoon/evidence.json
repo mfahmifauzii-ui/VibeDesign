@@ -1,0 +1,297 @@
+{
+ "url": "https://www.sassoon-salon.com",
+ "slug": "www-sassoon-salon-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Sassoon Salon | Luxury Haircuts & Colour Services | Book Online",
+ "description": "Explore Sassoon Salon for luxury haircuts and colour services worldwide. View locations, services, and book your appointment online.",
+ "lang": "en",
+ "docHeight": 3507,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "experiencefragment cmp-experiencefragment--header header",
+   "top": 0,
+   "height": 150,
+   "heading": "",
+   "words": 12,
+   "images": 2,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 8,
+   "buttons": 19
+  },
+  {
+   "i": 1,
+   "tag": "header",
+   "cls": "container responsivegrid container-base cmp-container--heade",
+   "top": 50,
+   "height": 100,
+   "heading": "",
+   "words": 8,
+   "images": 2,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 6,
+   "buttons": 17
+  },
+  {
+   "i": 2,
+   "tag": "footer",
+   "cls": "experiencefragment cmp-experiencefragment--footer",
+   "top": 3255,
+   "height": 252,
+   "heading": "",
+   "words": 16,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 10,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "WELCOME TO SASSOON SALON",
+   "px": 50
+  }
+ ],
+ "nav": [
+  "Contact Us",
+  "Home",
+  "Academy",
+  "Salons",
+  "Online",
+  "Products",
+  "Connect Schools Partners"
+ ],
+ "ctas": [
+  {
+   "text": "LOG IN",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(53, 54, 57)",
+   "radius": "0px",
+   "h": 24,
+   "above": true
+  },
+  {
+   "text": "Home",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(53, 54, 57)",
+   "radius": "0px",
+   "h": 100,
+   "above": true
+  },
+  {
+   "text": "Academy",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(53, 54, 57)",
+   "radius": "0px",
+   "h": 100,
+   "above": true
+  },
+  {
+   "text": "Salons",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(53, 54, 57)",
+   "radius": "0px",
+   "h": 100,
+   "above": true
+  },
+  {
+   "text": "Online",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(53, 54, 57)",
+   "radius": "0px",
+   "h": 100,
+   "above": true
+  },
+  {
+   "text": "Products",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(53, 54, 57)",
+   "radius": "0px",
+   "h": 100,
+   "above": true
+  },
+  {
+   "text": "Connect Schools Partners",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(53, 54, 57)",
+   "radius": "0px",
+   "h": 100,
+   "above": true
+  },
+  {
+   "text": "SASSOON SALONS - GERMANY",
+   "bg": "rgb(52, 54, 57)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 50,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 15,
+  "withAlt": 2,
+  "lazy": 15,
+  "svgInline": 7,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://salon.sassoon-global.com/content/experience-fragments/corporate-branded-marketplace/sassoon-salon/header/header-xf/master/_jcr_conte",
+    "w": 125,
+    "h": 35,
+    "alt": "Regis logo | Home page"
+   },
+   {
+    "src": "https://salon.sassoon-global.com/adobe/dynamicmedia/deliver/dm-aid--9d78f1ee-1715-4669-b679-13e959d87df0/sassoon-location-1.png?width=1280&q",
+    "w": 369,
+    "h": 209,
+    "alt": ""
+   },
+   {
+    "src": "https://salon.sassoon-global.com/adobe/dynamicmedia/deliver/dm-aid--be4fa16d-ec51-4857-ab69-c1dc43eb66d5/sassoon-location-2.png?width=1280&q",
+    "w": 369,
+    "h": 209,
+    "alt": ""
+   },
+   {
+    "src": "https://salon.sassoon-global.com/adobe/dynamicmedia/deliver/dm-aid--a1367342-a81c-41ee-ba8f-d623c50323d6/sassoon-location-3.png?width=1280&q",
+    "w": 369,
+    "h": 209,
+    "alt": ""
+   },
+   {
+    "src": "https://salon.sassoon-global.com/adobe/dynamicmedia/deliver/dm-aid--6e1c33c2-1113-4bfe-87de-64e364c7f027/sassoon-location-4.png?width=1280&q",
+    "w": 369,
+    "h": 209,
+    "alt": ""
+   },
+   {
+    "src": "https://salon.sassoon-global.com/adobe/dynamicmedia/deliver/dm-aid--edee1a32-2831-440b-8829-0ac713338e55/sassoon-location-5.png?width=1280&q",
+    "w": 369,
+    "h": 209,
+    "alt": ""
+   },
+   {
+    "src": "https://salon.sassoon-global.com/adobe/dynamicmedia/deliver/dm-aid--d2c04e36-bb06-48c2-9977-77b09f39d14e/sassoon-location-6.png?width=1280&q",
+    "w": 369,
+    "h": 209,
+    "alt": ""
+   },
+   {
+    "src": "https://salon.sassoon-global.com/adobe/dynamicmedia/deliver/dm-aid--15a4d6cd-29de-4184-acfc-d76415e366b3/sassoon-location-7.png?width=1280&q",
+    "w": 369,
+    "h": 209,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Open Sans",
+  "headingPx": 50,
+  "headingWeight": "700",
+  "headingTransform": "none",
+  "body": "Open Sans",
+  "bodyPx": 16,
+  "mono": [],
+  "ratio": 3.1
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(0, 0, 238)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [],
+  "shadows": [
+   "rgb(0, 0, 0) 0px -5px 0px 0px inset x1",
+   "rgb(0, 0, 0) 0px 0px 0px 1px x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 15,
+  "cssAnimationRules": 7,
+  "keyframes": 7,
+  "keyframeNames": [
+   "onetrust-fade-in",
+   "ot-slide-in-left",
+   "ot-slide-in-right",
+   "ot-slide-out-left",
+   "ot-slide-out-right",
+   "otFloatingBtnIntro",
+   "otFloatingBtnImageIntro"
+  ],
+  "transitionProps": [
+   "all x13",
+   "none x1",
+   "transform x1"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 3,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 3,
+  "scrollRevealElements": 1,
+  "hoverProbe": [
+   {
+    "el": "BUTTON.trigger-button trigger-button-",
+    "changes": {
+     "transform": [
+      "none",
+      "matrix(1.1, 0, 0, 1.1, 0, 0)"
+     ]
+    },
+    "transition": "0.15s"
+   },
+   {
+    "el": "LOG IN",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Home",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Academy",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Salons",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Online",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Products",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Connect Schools Partners",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 32,
+  "stickyBottom": true
+ }
+}

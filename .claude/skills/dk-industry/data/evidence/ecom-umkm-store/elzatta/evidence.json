@@ -1,0 +1,655 @@
+{
+ "url": "https://elzatta.com",
+ "slug": "elzatta-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Elzatta Hijab",
+ "description": "elzatta Hijab adalah Brand hijab Indonesia yang menjual Kerudung segi empat, Scarf, Selendang, Bergo, Gamis, Tunik dan Hijab lainnya. elzatta merupakan bagian dari elcorps dan PT Lembur Sadaya Investama sebagai Investor.",
+ "lang": "en",
+ "docHeight": 14500,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "section",
+   "cls": "shopify-section shopify-section--slideshow",
+   "top": 187,
+   "height": 544,
+   "heading": "",
+   "words": 16,
+   "images": 8,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 4
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "shopify-section shopify-section--rich-text",
+   "top": 731,
+   "height": 244,
+   "heading": "",
+   "words": 33,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "shopify-section",
+   "top": 975,
+   "height": 906,
+   "heading": "DISCOVER THE SERIES",
+   "words": 48,
+   "images": 9,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 54,
+   "buttons": 2
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "shopify-section",
+   "top": 1881,
+   "height": 941,
+   "heading": "",
+   "words": 53,
+   "images": 9,
+   "svgs": 9,
+   "bgImage": false,
+   "cards": 9,
+   "buttons": 5
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "shopify-section shopify-section--rich-text",
+   "top": 2822,
+   "height": 136,
+   "heading": "",
+   "words": 2,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "shopify-section shopify-section--apps",
+   "top": 2958,
+   "height": 738,
+   "heading": "",
+   "words": 15,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 6,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "shopify-section section-keisha-versa-commerce",
+   "top": 3696,
+   "height": 4063,
+   "heading": "Keisha Versa",
+   "words": 243,
+   "images": 9,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 4,
+   "buttons": 5
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "shopify-section section-elzatta-undertone",
+   "top": 7759,
+   "height": 5474,
+   "heading": "Bingung pilih warna hijab yang cocok?",
+   "words": 246,
+   "images": 20,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 18,
+   "buttons": 7
+  },
+  {
+   "i": 8,
+   "tag": "section",
+   "cls": "shopify-section shopify-section--collection-list",
+   "top": 13233,
+   "height": 383,
+   "heading": "SHOP BY CATEGORY",
+   "words": 3,
+   "images": 5,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 10,
+   "buttons": 0
+  },
+  {
+   "i": 9,
+   "tag": "section",
+   "cls": "shopify-section shopify-section--image-with-text",
+   "top": 13616,
+   "height": 425,
+   "heading": "",
+   "words": 5,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 10,
+   "tag": "footer",
+   "cls": "shopify-section shopify-section-group-footer-group shopify-s",
+   "top": 14041,
+   "height": 459,
+   "heading": "",
+   "words": 68,
+   "images": 0,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 10,
+   "buttons": 1
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Elzatta | Pesona Hijab Indonesia",
+   "px": 28
+  },
+  {
+   "tag": "h2",
+   "text": "DISCOVER THE SERIES",
+   "px": 45
+  },
+  {
+   "tag": "h3",
+   "text": "SARIMBIT ALMAHIRA",
+   "px": 29
+  },
+  {
+   "tag": "h3",
+   "text": "SARIMBIT SELMIRA",
+   "px": 29
+  },
+  {
+   "tag": "h3",
+   "text": "SARIMBIT TAQIYAH",
+   "px": 29
+  },
+  {
+   "tag": "h3",
+   "text": "SARIMBIT ALMAHIRA",
+   "px": 29
+  },
+  {
+   "tag": "h3",
+   "text": "SARIMBIT SELMIRA",
+   "px": 29
+  },
+  {
+   "tag": "h3",
+   "text": "SARIMBIT TAQIYAH",
+   "px": 29
+  },
+  {
+   "tag": "h3",
+   "text": "SARIMBIT ALMAHIRA",
+   "px": 29
+  },
+  {
+   "tag": "h3",
+   "text": "SARIMBIT SELMIRA",
+   "px": 29
+  },
+  {
+   "tag": "h3",
+   "text": "SARIMBIT TAQIYAH",
+   "px": 29
+  },
+  {
+   "tag": "h2",
+   "text": "Keisha Versa",
+   "px": 62
+  },
+  {
+   "tag": "h3",
+   "text": "Lebih tertutup tanpa mengurangi kenyamanan",
+   "px": 52
+  },
+  {
+   "tag": "h3",
+   "text": "15 warna untuk melengkapi gaya harianmu",
+   "px": 52
+  },
+  {
+   "tag": "h3",
+   "text": "Yang perlu kamu tahu",
+   "px": 52
+  },
+  {
+   "tag": "h1",
+   "text": "Bingung pilih warna hijab yang cocok?",
+   "px": 79
+  },
+  {
+   "tag": "h2",
+   "text": "Sudah Tahu Undertone-mu?",
+   "px": 64
+  },
+  {
+   "tag": "h3",
+   "text": "Warna hangat yang membuat wajah terlihat lebih hidup.",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Warm Undertone",
+   "px": 56
+  },
+  {
+   "tag": "h2",
+   "text": "Neutral Undertone",
+   "px": 56
+  },
+  {
+   "tag": "h2",
+   "text": "Cool Undertone",
+   "px": 56
+  },
+  {
+   "tag": "h2",
+   "text": "Warna Basic yang Wajib Punya",
+   "px": 64
+  },
+  {
+   "tag": "h2",
+   "text": "Temukan warna yang paling cocok untukmu",
+   "px": 70
+  },
+  {
+   "tag": "h2",
+   "text": "SHOP BY CATEGORY",
+   "px": 27
+  }
+ ],
+ "nav": [
+  "MEN",
+  "WOMEN",
+  "COUPLE",
+  "KIDS",
+  "SARIMBIT",
+  "Elzatta | Pesona Hijab Indonesia",
+  "NEW ARRIVAL",
+  "SCARVES",
+  "SUMATERA SCARF",
+  "UMROH DAN HAJI",
+  "PALESTINE SCARF",
+  "PAKAIAN",
+  "Open account page",
+  "Open search"
+ ],
+ "ctas": [
+  {
+   "text": "Go to item 1",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "9999px",
+   "h": 6,
+   "above": true
+  },
+  {
+   "text": "Go to item 2",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "9999px",
+   "h": 6,
+   "above": true
+  },
+  {
+   "text": "Go to item 3",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "9999px",
+   "h": 6,
+   "above": true
+  },
+  {
+   "text": "Go to item 4",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "9999px",
+   "h": 6,
+   "above": true
+  },
+  {
+   "text": "←",
+   "bg": "rgb(241, 235, 227)",
+   "color": "rgb(79, 38, 63)",
+   "radius": "50%",
+   "h": 56,
+   "above": false
+  },
+  {
+   "text": "→",
+   "bg": "rgb(241, 235, 227)",
+   "color": "rgb(79, 38, 63)",
+   "radius": "50%",
+   "h": 56,
+   "above": false
+  },
+  {
+   "text": "Lihat Produk",
+   "bg": "rgb(92, 33, 67)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "14px",
+   "h": 54,
+   "above": false
+  },
+  {
+   "text": "Pilih Warna & Beli",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(67, 44, 55)",
+   "radius": "14px",
+   "h": 54,
+   "above": false
+  },
+  {
+   "text": "Cek Undertone-mu ↓",
+   "bg": "rgb(91, 23, 69)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "10px",
+   "h": 52,
+   "above": false
+  },
+  {
+   "text": "Shop Keisha Paris Premium ↗",
+   "bg": "rgba(255, 255, 255, 0.25)",
+   "color": "rgb(91, 23, 69)",
+   "radius": "10px",
+   "h": 52,
+   "above": false
+  },
+  {
+   "text": "Warm Undertone Urat nadi: Hijau atau olive Pilih Warm →",
+   "bg": "rgb(251, 247, 241)",
+   "color": "rgb(86, 22, 64)",
+   "radius": "20px",
+   "h": 518,
+   "above": false
+  },
+  {
+   "text": "Neutral Undertone Urat nadi: Biru kehijauan Pilih Neutral →",
+   "bg": "rgba(255, 255, 255, 0.4)",
+   "color": "rgb(86, 22, 64)",
+   "radius": "20px",
+   "h": 518,
+   "above": false
+  },
+  {
+   "text": "Cool Undertone Urat nadi: Biru atau ungu Pilih Cool →",
+   "bg": "rgba(255, 255, 255, 0.4)",
+   "color": "rgb(86, 22, 64)",
+   "radius": "20px",
+   "h": 518,
+   "above": false
+  },
+  {
+   "text": "Lihat Warna Warm",
+   "bg": "rgb(91, 23, 69)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "10px",
+   "h": 52,
+   "above": false
+  },
+  {
+   "text": "Beli Sekarang ↗",
+   "bg": "rgb(91, 23, 69)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "10px",
+   "h": 52,
+   "above": false
+  },
+  {
+   "text": "→ BUY IN OUR STORE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 30,
+   "above": false
+  },
+  {
+   "text": "SUBSCRIBE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 44,
+   "above": false
+  }
+ ],
+ "prices": [
+  "IDR 119,000\nK",
+  "IDR 119,000",
+  "Rp169.000"
+ ],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "hidden",
+     "name": "form_type",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "utf8",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "contact[tags]",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "email",
+     "name": "contact[email]",
+     "ph": "E-mail",
+     "label": "E-mail",
+     "inputmode": "",
+     "required": true
+    }
+   ],
+   "action": "/contact#newsletter-form-sections--26319198748961__footer"
+  }
+ ],
+ "images": {
+  "count": 58,
+  "withAlt": 46,
+  "lazy": 54,
+  "svgInline": 27,
+  "video": 3,
+  "sample": [
+   {
+    "src": "https://elzatta.com/cdn/shop/files/LOGO_ELZATTA-01_resize_140_ad13a908-af8b-43b0-b1c6-9793e2ccd4dd.png?v=1693974283&width=140",
+    "w": 140,
+    "h": 67,
+    "alt": ""
+   },
+   {
+    "src": "https://elzatta.com/cdn/shop/files/PROMO_BONUS_WEBSITE.jpg?v=1794797926&width=1400",
+    "w": 1280,
+    "h": 544,
+    "alt": ""
+   },
+   {
+    "src": "https://elzatta.com/cdn/shop/collections/BANNER_WEBSITE_SARIMBIT_S1_27_MOBILE_ALMAHIRA_500x625_crop_center.jpg?v=1794906692",
+    "w": 360,
+    "h": 450,
+    "alt": "Sarimbit Almahira"
+   },
+   {
+    "src": "https://elzatta.com/cdn/shop/collections/BANNER_WEBSITE_SARIMBIT_S1_27_MOBILE_SELMIRA_500x625_crop_center.jpg?v=1795748883",
+    "w": 360,
+    "h": 450,
+    "alt": "Sarimbit Selmira"
+   },
+   {
+    "src": "https://elzatta.com/cdn/shop/collections/BANNER_WEBSITE_SARIMBIT_S1_27_MOBILE_TAQIYAH_500x625_crop_center.jpg?v=1796009620",
+    "w": 360,
+    "h": 450,
+    "alt": "SARIMBIT TAQIYAH"
+   },
+   {
+    "src": "https://elzatta.com/cdn/shop/collections/BANNER_WEBSITE_SARIMBIT_S1_27_MOBILE_ALMAHIRA_500x625_crop_center.jpg?v=1794906692",
+    "w": 360,
+    "h": 450,
+    "alt": "Sarimbit Almahira"
+   },
+   {
+    "src": "https://elzatta.com/cdn/shop/collections/BANNER_WEBSITE_SARIMBIT_S1_27_MOBILE_SELMIRA_500x625_crop_center.jpg?v=1795748883",
+    "w": 360,
+    "h": 450,
+    "alt": "Sarimbit Selmira"
+   },
+   {
+    "src": "https://elzatta.com/cdn/shop/collections/BANNER_WEBSITE_SARIMBIT_S1_27_MOBILE_TAQIYAH_500x625_crop_center.jpg?v=1796009620",
+    "w": 360,
+    "h": 450,
+    "alt": "SARIMBIT TAQIYAH"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Jost",
+  "headingPx": 28,
+  "headingWeight": "700",
+  "headingTransform": "none",
+  "body": "Jost",
+  "bodyPx": 18,
+  "mono": [
+   "Jost"
+  ],
+  "ratio": 1.6
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(78, 40, 64)",
+  "link": "rgb(78, 40, 64)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "20px x22",
+   "24px x9",
+   "8px x9",
+   "9999px x4"
+  ],
+  "shadows": [
+   "rgba(78, 42, 60, 0.05) 0px 8px 26px 0px x15",
+   "rgba(0, 0, 0, 0.05) 0px 8px 24px 0px x9",
+   "rgba(0, 0, 0, 0.3) 0px 8px 32px 0px, rgba(255, 255, 255, 0.2 x3",
+   "rgba(0, 0, 0, 0.08) 0px 4px 12px 0px x2"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 101,
+  "cssAnimationRules": 12,
+  "keyframes": 16,
+  "keyframeNames": [
+   "animateIconInline",
+   "animateIconBlock",
+   "animateCircularProgress",
+   "ping",
+   "ripple",
+   "Ub55AhtAr1AKDsA3j6Ud",
+   "Ub55AhtAr1AKDsA3j6Ud",
+   "jYzhSGbY4Pcsk9bYB8_L",
+   "jYzhSGbY4Pcsk9bYB8_L",
+   "JxqveVwA16LymVqb8uuz",
+   "JxqveVwA16LymVqb8uuz",
+   "scCDHheS5_CM7Tp3Lxk2"
+  ],
+  "transitionProps": [
+   "transform x42",
+   "opacity x35",
+   "color x9",
+   "box-shadow x8"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 10,
+  "libs": [],
+  "videoAutoplay": 3,
+  "stickyElements": 2,
+  "scrollRevealElements": 10,
+  "hoverProbe": [
+   {
+    "el": "NEW ARRIVAL",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "SCARVES",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "SUMATERA SCARF",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "UMROH DAN HAJI",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "PALESTINE SCARF",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "PAKAIAN",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "SARIMBIT ALMAHIRA\nSARIMBIT\nVIEW COLLECTI",
+    "changes": {},
+    "transition": "transform 0.3s, box-shadow 0.3s"
+   },
+   {
+    "el": "DIV.collection-card__image",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 28,
+  "stickyBottom": true
+ }
+}

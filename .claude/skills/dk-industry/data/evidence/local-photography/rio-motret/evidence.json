@@ -1,0 +1,109 @@
+{
+ "url": "https://riomotret.com",
+ "slug": "riomotret-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Riomotret",
+ "description": "",
+ "lang": "",
+ "docHeight": 800,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "text-white text-center",
+   "top": 128,
+   "height": 264,
+   "heading": "",
+   "words": 1,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [],
+ "nav": [],
+ "ctas": [],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 3,
+  "withAlt": 0,
+  "lazy": 0,
+  "svgInline": 0,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://riomotret.com/images/logo.png",
+    "w": 200,
+    "h": 157,
+    "alt": ""
+   },
+   {
+    "src": "https://riomotret.com/images/app-store-badge.svg",
+    "w": 255,
+    "h": 76,
+    "alt": ""
+   },
+   {
+    "src": "https://riomotret.com/images/google-play-badge.svg",
+    "w": 255,
+    "h": 76,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "",
+  "headingPx": 0,
+  "headingWeight": "",
+  "headingTransform": "",
+  "body": "Quicksand",
+  "bodyPx": 14,
+  "mono": [],
+  "ratio": 0
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(33, 37, 41)",
+  "link": "rgb(0, 123, 255)",
+  "primaryCta": ""
+ },
+ "surface": {
+  "radii": [],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 8,
+  "cssAnimationRules": 3,
+  "keyframes": 4,
+  "keyframeNames": [
+   "progress-bar-stripes",
+   "progress-bar-stripes",
+   "a",
+   "a"
+  ],
+  "transitionProps": [
+   "border-color x2",
+   "box-shadow x2",
+   "transform x2",
+   "-webkit-transform x2"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 3,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": []
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 14,
+  "stickyBottom": false
+ }
+}

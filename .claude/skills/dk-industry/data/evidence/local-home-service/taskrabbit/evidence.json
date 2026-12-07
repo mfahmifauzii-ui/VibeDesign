@@ -1,0 +1,353 @@
+{
+ "url": "https://www.taskrabbit.com",
+ "slug": "www-taskrabbit-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Taskrabbit: Same Day Handyman, Moving & Mounting Services",
+ "description": "Our same-day service platform instantly connects you with skilled Taskers to help with cleaning, furniture assembly, home repairs, running errands and more.",
+ "lang": "en-US",
+ "docHeight": 5629,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "mui-1qazpq6",
+   "top": 0,
+   "height": 70,
+   "heading": "",
+   "words": 9,
+   "images": 0,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "mui-oqs8pe",
+   "top": 788,
+   "height": 574,
+   "heading": "",
+   "words": 22,
+   "images": 1,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "mui-1galalz",
+   "top": 828,
+   "height": 491,
+   "heading": "",
+   "words": 1,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "footer",
+   "cls": "mui-9opalq",
+   "top": 5210,
+   "height": 419,
+   "heading": "",
+   "words": 64,
+   "images": 8,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 18,
+   "buttons": 1
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Book trusted help",
+   "px": 55
+  },
+  {
+   "tag": "h1",
+   "text": "for home tasks",
+   "px": 55
+  },
+  {
+   "tag": "h2",
+   "text": "Popular Projects",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "See what happy customers are saying about Taskrabbit",
+   "px": 30
+  },
+  {
+   "tag": "h1",
+   "text": "Your satisfaction, guaranteed",
+   "px": 34
+  },
+  {
+   "tag": "h3",
+   "text": "Vetted Taskers",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Dedicated Support",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "How it works",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "1",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "2",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "3",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Get help Today",
+   "px": 30
+  }
+ ],
+ "nav": [
+  "Taskrabbit HomeTaskrabbit HomeTaskrabbit",
+  "Services",
+  "Sign up / Log in",
+  "Become a Tasker"
+ ],
+ "ctas": [
+  {
+   "text": "Assembly",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(36, 42, 48)",
+   "radius": "0px",
+   "h": 101,
+   "above": true
+  },
+  {
+   "text": "Mounting",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(36, 42, 48)",
+   "radius": "0px",
+   "h": 101,
+   "above": true
+  },
+  {
+   "text": "Moving",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(36, 42, 48)",
+   "radius": "0px",
+   "h": 101,
+   "above": true
+  },
+  {
+   "text": "Cleaning",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(36, 42, 48)",
+   "radius": "0px",
+   "h": 101,
+   "above": true
+  },
+  {
+   "text": "Outdoor Help",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(36, 42, 48)",
+   "radius": "0px",
+   "h": 101,
+   "above": true
+  },
+  {
+   "text": "Home Repairs",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(36, 42, 48)",
+   "radius": "0px",
+   "h": 101,
+   "above": true
+  },
+  {
+   "text": "Painting",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(36, 42, 48)",
+   "radius": "0px",
+   "h": 101,
+   "above": true
+  },
+  {
+   "text": "Trending",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(36, 42, 48)",
+   "radius": "0px",
+   "h": 101,
+   "above": true
+  },
+  {
+   "text": "Help",
+   "bg": "rgb(13, 122, 95)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "1000px",
+   "h": 43,
+   "above": true
+  },
+  {
+   "text": "Your Privacy Choices",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 24,
+   "above": false
+  }
+ ],
+ "prices": [
+  "$49",
+  "$65",
+  "$69",
+  "$67",
+  "$74",
+  "$61",
+  "$1,000"
+ ],
+ "forms": [],
+ "images": {
+  "count": 21,
+  "withAlt": 13,
+  "lazy": 19,
+  "svgInline": 79,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://images.ctfassets.net/vwt5n1ljn95x/4DcDpxTyJZ2mQQi40pp4oQ/c5975f4d354af29127d0ed0265a448ea/Size_Default__Background_White__Language_e",
+    "w": 90,
+    "h": 90,
+    "alt": "Logo for IKEA showing Taskrabbit as the furniture assembly provider"
+   },
+   {
+    "src": "https://images.ctfassets.net/vwt5n1ljn95x/3EfleS9AgbEONp7FokVeHS/5851f70191639ab1462bb12ead3d9d8c/Homepage_Furniture_Assembly_Image_2.png?w=",
+    "w": 950,
+    "h": 491,
+    "alt": "Image of a Tasker assembling furniture"
+   },
+   {
+    "src": "https://images.ctfassets.net/vwt5n1ljn95x/4DcDpxTyJZ2mQQi40pp4oQ/c5975f4d354af29127d0ed0265a448ea/Size_Default__Background_White__Language_e",
+    "w": 130,
+    "h": 86,
+    "alt": "Assembly service provided for IKEA"
+   },
+   {
+    "src": "https://images.ctfassets.net/vwt5n1ljn95x/15JB3WRwRtvEsf5rcVKmnK/610c440541b1cca93bee3534037379e7/Furniture_Assembly.jpeg?w=384&q=75&fm=webp",
+    "w": 240,
+    "h": 163,
+    "alt": ""
+   },
+   {
+    "src": "https://images.ctfassets.net/vwt5n1ljn95x/3sbIHOfdhBhVilGyaApius/829a05b423c4aff40b3bb007668e85cb/Hang_Pictures.jpeg?w=384&q=75&fm=webp",
+    "w": 240,
+    "h": 163,
+    "alt": ""
+   },
+   {
+    "src": "https://images.ctfassets.net/vwt5n1ljn95x/3yZJxfcMurN3fYgm2VIw3v/1f0aee924e621fd5e2684f01f92ca7b2/Mount_TV.jpg?w=384&q=75&fm=webp",
+    "w": 240,
+    "h": 163,
+    "alt": ""
+   },
+   {
+    "src": "https://images.ctfassets.net/vwt5n1ljn95x/5RdOpgNLV7GFgjHegMSn4S/4da60b993bc3b03fcef4d19645c38e59/Help_Moving.jpg?w=384&q=75&fm=webp",
+    "w": 240,
+    "h": 163,
+    "alt": ""
+   },
+   {
+    "src": "https://images.ctfassets.net/vwt5n1ljn95x/51s0CVltl03F7bOfy31VXB/8a5adaf0c64e789c7f202329724806c0/Home_Apartment_Cleaning.jpg?w=384&q=75&fm=",
+    "w": 240,
+    "h": 163,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Inter",
+  "headingPx": 55,
+  "headingWeight": "800",
+  "headingTransform": "none",
+  "body": "Inter",
+  "bodyPx": 18,
+  "mono": [],
+  "ratio": 3.1
+ },
+ "colors": {
+  "bodyBg": "rgb(249, 250, 251)",
+  "bodyText": "rgb(36, 42, 48)",
+  "link": "rgb(10, 43, 20)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "1000px x22",
+   "8px x2",
+   "0px 1000px 1000px 0px x1"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 29,
+  "cssAnimationRules": 4,
+  "keyframes": 11,
+  "keyframeNames": [
+   "mui-auto-fill",
+   "mui-auto-fill",
+   "mui-auto-fill-cancel",
+   "mui-auto-fill-cancel",
+   "onetrust-fade-in",
+   "otFloatingBtnIntro",
+   "otFloatingBtnImageIntro",
+   "ww-73451d8d-96d1-4693-b52a-46f15f30c69c-launcherOnOpen",
+   "ww-73451d8d-96d1-4693-b52a-46f15f30c69c-launcherOnOpen",
+   "ww-73451d8d-96d1-4693-b52a-46f15f30c69c-widgetOnLoad",
+   "ww-73451d8d-96d1-4693-b52a-46f15f30c69c-widgetOnLoad"
+  ],
+  "transitionProps": [
+   "background-color x14",
+   "box-shadow x14",
+   "border-color x14",
+   "all x13"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 2,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 1,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "BUTTON.ot-floating-button__open",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 36,
+  "stickyBottom": true
+ }
+}

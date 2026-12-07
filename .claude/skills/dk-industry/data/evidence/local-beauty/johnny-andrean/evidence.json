@@ -1,0 +1,289 @@
+{
+ "url": "https://www.johnnyandrean.com",
+ "slug": "www-johnnyandrean-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Johnny Andrean Salon & Training – Johnny Andrean Salon, The No.1 Beauty & Hair Salon Featuring Premium Treatments and Services",
+ "description": "",
+ "lang": "id-ID",
+ "docHeight": 3743,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "nav-container",
+   "top": 0,
+   "height": 75,
+   "heading": "",
+   "words": 34,
+   "images": 10,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 18,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "main-container",
+   "top": 75,
+   "height": 3668,
+   "heading": "Salon kecantikan dengan perawatan dan layanan premium.",
+   "words": 100,
+   "images": 27,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 49,
+   "buttons": 4
+  },
+  {
+   "i": 2,
+   "tag": "a",
+   "cls": "social-floating-btn active",
+   "top": 626,
+   "height": 52,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "a",
+   "cls": "back-to-top inner-link",
+   "top": 716,
+   "height": 52,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Salon kecantikan dengan perawatan dan layanan premium.",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Bergabunglah dengan kami di Johnny Andrean School",
+   "px": 33
+  },
+  {
+   "tag": "h2",
+   "text": "Company Profile",
+   "px": 33
+  }
+ ],
+ "nav": [
+  "PERAWATAN & LAYANAN",
+  "Tentang",
+  "Kursus",
+  "Galeri",
+  "LOKASI",
+  "Flair Magazines",
+  "Influencers",
+  "Featured",
+  "Produk Johnny Andrean",
+  "Johnny Andrean School and Training",
+  "Materi Online Class",
+  "English",
+  "Indonesia"
+ ],
+ "ctas": [
+  {
+   "text": "PERAWATAN & LAYANAN",
+   "bg": "rgb(51, 51, 51)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "5px",
+   "h": 45,
+   "above": false
+  },
+  {
+   "text": "DAFTAR SEKARANG",
+   "bg": "rgb(51, 51, 51)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "5px",
+   "h": 45,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 8,
+  "withAlt": 5,
+  "lazy": 0,
+  "svgInline": 2,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://johnnyandrean.com/wp-content/uploads/2019/03/logo-hitam.png",
+    "w": 129,
+    "h": 45,
+    "alt": "logo"
+   },
+   {
+    "src": "https://johnnyandrean.com/wp-content/uploads/2019/05/2f0dc7807a5dbf2e6fc8e0b567921fbe.png",
+    "w": 9,
+    "h": 13,
+    "alt": ""
+   },
+   {
+    "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAALCAIAAAD5gJpuAAAABGdBTUEAAK/INwWK6QAAABl0RVh0U29mdHdhcmUAQWRvYmUgSW1hZ2VSZWFkeXHJZTwAAA",
+    "w": 16,
+    "h": 11,
+    "alt": "Indonesia"
+   },
+   {
+    "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAALCAIAAAD5gJpuAAAABGdBTUEAAK/INwWK6QAAABl0RVh0U29mdHdhcmUAQWRvYmUgSW1hZ2VSZWFkeXHJZTwAAA",
+    "w": 16,
+    "h": 11,
+    "alt": "English"
+   },
+   {
+    "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAALCAIAAAD5gJpuAAAABGdBTUEAAK/INwWK6QAAABl0RVh0U29mdHdhcmUAQWRvYmUgSW1hZ2VSZWFkeXHJZTwAAA",
+    "w": 16,
+    "h": 11,
+    "alt": "Indonesia"
+   },
+   {
+    "src": "https://johnnyandrean.com/wp-content/uploads/2023/05/IMG_HOME_230523.jpg",
+    "w": 720,
+    "h": 495,
+    "alt": ""
+   },
+   {
+    "src": "https://johnnyandrean.com/wp-content/uploads/2023/08/landing-banner-20230822.jpg",
+    "w": 720,
+    "h": 495,
+    "alt": ""
+   },
+   {
+    "src": "https://johnnyandrean.com/wp-content/uploads/2019/03/logo-hitam.png",
+    "w": 114,
+    "h": 40,
+    "alt": "logo"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Nanum Gothic",
+  "headingPx": 36,
+  "headingWeight": "800",
+  "headingTransform": "none",
+  "body": "Nanum Gothic",
+  "bodyPx": 18,
+  "mono": [
+   "Nanum Gothic"
+  ],
+  "ratio": 2
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(102, 102, 102)",
+  "link": "rgb(51, 51, 51)",
+  "primaryCta": "rgb(51, 51, 51)"
+ },
+ "surface": {
+  "radii": [
+   "50% x24",
+   "5px x2",
+   "4px x2"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0.04) 0px 0px 25px 0px x2"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 153,
+  "cssAnimationRules": 41,
+  "keyframes": 53,
+  "keyframeNames": [
+   "spin",
+   "spin",
+   "pulse",
+   "pulse",
+   "progress-bar-stripes",
+   "progress-bar-stripes",
+   "load7",
+   "load7",
+   "wpb_ttb",
+   "wpb_ttb",
+   "wpb_btt",
+   "wpb_btt"
+  ],
+  "transitionProps": [
+   "all x115",
+   "opacity x17",
+   "transform x10",
+   "background-color x4"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 1,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 2,
+  "hoverProbe": [
+   {
+    "el": "BUTTON.flickity-prev-next-button prev",
+    "changes": {
+     "opacity": [
+      "0.5",
+      "1"
+     ]
+    },
+    "transition": "0.3s"
+   },
+   {
+    "el": "BUTTON.flickity-prev-next-button next",
+    "changes": {
+     "opacity": [
+      "0.5",
+      "1"
+     ]
+    },
+    "transition": "0.3s"
+   },
+   {
+    "el": "PERAWATAN & LAYANAN",
+    "changes": {},
+    "transition": "0.2s ease-in-out"
+   },
+   {
+    "el": "DAFTAR SEKARANG",
+    "changes": {},
+    "transition": "0.2s ease-in-out"
+   },
+   {
+    "el": "A.social-floating-btn active",
+    "changes": {
+     "transform": [
+      "none",
+      "matrix(1, 0, 0, 1, 0, -5)"
+     ],
+     "color": [
+      "rgb(51, 51, 51)",
+      "rgb(26, 26, 26)"
+     ]
+    },
+    "transition": "0.2s ease-out"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 36,
+  "stickyBottom": false
+ }
+}

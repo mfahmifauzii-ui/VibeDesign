@@ -1,0 +1,444 @@
+{
+ "url": "https://halojasa.com",
+ "slug": "halojasa-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Layanan Jasa On Demand Terbaik di Indonesia | halojasa.com",
+ "description": "Aplikasi layanan jasa on demand terlengkap. Jasa servis ac, pijat panggilan, cleaning servis panggilan dan layanan perawatan kendaraan, mudah bertransaksi secara online.",
+ "lang": "en",
+ "docHeight": 4174,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "sc-fAjcbJ ipFTJB",
+   "top": 633,
+   "height": 83,
+   "heading": "",
+   "words": 8,
+   "images": 1,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 4,
+   "buttons": 2
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "sc-gPEVay CexgN",
+   "top": 788,
+   "height": 307,
+   "heading": "",
+   "words": 38,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "sc-gipzik fMMQyP",
+   "top": 1136,
+   "height": 683,
+   "heading": "",
+   "words": 72,
+   "images": 7,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 4
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "sc-iRbamj jWCtJv",
+   "top": 1889,
+   "height": 507,
+   "heading": "",
+   "words": 33,
+   "images": 5,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 4
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "sc-chPdSV izauvh",
+   "top": 2496,
+   "height": 390,
+   "heading": "",
+   "words": 167,
+   "images": 27,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 96,
+   "buttons": 4
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "sc-eqIVtm dNxYwF",
+   "top": 2956,
+   "height": 650,
+   "heading": "Rating dan Ulasan",
+   "words": 200,
+   "images": 17,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 5,
+   "buttons": 2
+  },
+  {
+   "i": 6,
+   "tag": "footer",
+   "cls": "sc-jzJRlG gAJeLg",
+   "top": 3676,
+   "height": 498,
+   "heading": "",
+   "words": 94,
+   "images": 7,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 25,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "LAYANAN JASA ON DEMAND",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "APLIKASI JASA",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Rating dan Ulasan",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "Mulailah Mendaftar",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "Pilih kategori kebutuhan layanan",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "Masukkan Informasi Pesanan",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "Konfirmasi Pemesanan Layanan",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "Rating dan Ulasan",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "Mulailah Mendaftar",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "Pilih kategori kebutuhan layanan",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "Masukkan Informasi Pesanan",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "Konfirmasi Pemesanan Layanan",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "Rating dan Ulasan",
+   "px": 30
+  }
+ ],
+ "nav": [
+  "Tentang Kami",
+  "Layanan Kami",
+  "Blog",
+  "FAQ"
+ ],
+ "ctas": [
+  {
+   "text": "Indonesia",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "6px",
+   "h": 53,
+   "above": true
+  },
+  {
+   "text": "Gabung",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgba(255, 123, 0, 0.7)",
+   "radius": "6px",
+   "h": 53,
+   "above": true
+  },
+  {
+   "text": "Selengkapnya",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "22.5px",
+   "h": 45,
+   "above": false
+  },
+  {
+   "text": "Selengkapnya",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "22.5px",
+   "h": 45,
+   "above": false
+  },
+  {
+   "text": "Selengkapnya",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "22.5px",
+   "h": 45,
+   "above": false
+  },
+  {
+   "text": "Selengkapnya",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "22.5px",
+   "h": 45,
+   "above": false
+  },
+  {
+   "text": "Previous",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": false
+  },
+  {
+   "text": "Next",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": false
+  },
+  {
+   "text": "Previous",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 50,
+   "above": false
+  },
+  {
+   "text": "Next",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 50,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 64,
+  "withAlt": 63,
+  "lazy": 0,
+  "svgInline": 1,
+  "video": 1,
+  "sample": [
+   {
+    "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAUgAAABICAMAAACjvZy1AAAAolBMVEUAAAD///////////////////////////////////////////////////////////",
+    "w": 163,
+    "h": 36,
+    "alt": ""
+   },
+   {
+    "src": "https://halojasa.com/static/media/hero-banner.e0a4e711.svg",
+    "w": 909,
+    "h": 550,
+    "alt": "halojasa/hero-banner-image"
+   },
+   {
+    "src": "https://halojasa.com/static/media/hero-banner-people.9b0973c0.svg",
+    "w": 541,
+    "h": 450,
+    "alt": "halojasa/hero-banner-people"
+   },
+   {
+    "src": "https://halojasa.com/static/media/wave-about.b67f0a93.svg",
+    "w": 414,
+    "h": 69,
+    "alt": "halojasa/wave"
+   },
+   {
+    "src": "https://halojasa.com/static/media/about.6ea7d7bf.webp",
+    "w": 459,
+    "h": 307,
+    "alt": "halojasa/about-image"
+   },
+   {
+    "src": "https://halojasa.com/static/media/background-service-test.18fc3bee.svg",
+    "w": 1280,
+    "h": 476,
+    "alt": "halojasa/background-service"
+   },
+   {
+    "src": "https://halojasa.com/static/media/service-left.871dc864.svg",
+    "w": 165,
+    "h": 165,
+    "alt": "halojasa/service-left"
+   },
+   {
+    "src": "https://halojasa.com/static/media/service-right.245f73a1.svg",
+    "w": 125,
+    "h": 125,
+    "alt": "halojasa/service-right"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "-apple-system",
+  "headingPx": 20,
+  "headingWeight": "700",
+  "headingTransform": "uppercase",
+  "body": "Poppins",
+  "bodyPx": 50,
+  "mono": [
+   "Open Sans"
+  ],
+  "ratio": 0.4
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(10, 10, 10)",
+  "link": "rgb(85, 85, 85)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "22.5px x4",
+   "6px x2"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 41,
+  "cssAnimationRules": 47,
+  "keyframes": 43,
+  "keyframeNames": [
+   "animateErrorIcon",
+   "animateErrorIcon",
+   "animateXMark",
+   "animateXMark",
+   "pulseWarning",
+   "pulseWarning",
+   "rotatePlaceholder",
+   "rotatePlaceholder",
+   "animateSuccessTip",
+   "animateSuccessTip",
+   "animateSuccessLong",
+   "animateSuccessLong"
+  ],
+  "transitionProps": [
+   "all x23",
+   "opacity x8",
+   "transform x8",
+   "width x4"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 2,
+  "libs": [],
+  "videoAutoplay": 1,
+  "stickyElements": 0,
+  "scrollRevealElements": 1,
+  "hoverProbe": [
+   {
+    "el": "Tentang Kami",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Layanan Kami",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Blog",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "FAQ",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Indonesia",
+    "changes": {
+     "transform": [
+      "none",
+      "matrix(1.05, 0, 0, 1.05, 0, 0)"
+     ]
+    },
+    "transition": "0.3s ease-in"
+   },
+   {
+    "el": "Gabung",
+    "changes": {
+     "transform": [
+      "none",
+      "matrix(1.05, 0, 0, 1.05, 0, 0)"
+     ]
+    },
+    "transition": "0.3s ease-in"
+   },
+   {
+    "el": "Selengkapnya",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "BUTTON.bigger-hover",
+    "changes": {
+     "transform": [
+      "none",
+      "matrix(1.05, 0, 0, 1.05, 0, 0)"
+     ]
+    },
+    "transition": "0.3s ease-in-out"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 20,
+  "stickyBottom": false
+ }
+}

@@ -1,0 +1,661 @@
+{
+ "url": "https://dagadu.co.id",
+ "slug": "dagadu-co-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Dagadu Official Store",
+ "description": "",
+ "lang": "id",
+ "docHeight": 5527,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "shopify-section",
+   "top": 115,
+   "height": 400,
+   "heading": "",
+   "words": 18,
+   "images": 5,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "shopify-section",
+   "top": 509,
+   "height": 111,
+   "heading": "",
+   "words": 68,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "shopify-section",
+   "top": 678,
+   "height": 180,
+   "heading": "",
+   "words": 16,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 4,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "div",
+   "cls": "shopify-section",
+   "top": 858,
+   "height": 565,
+   "heading": "Paling laris",
+   "words": 68,
+   "images": 12,
+   "svgs": 6,
+   "bgImage": false,
+   "cards": 32,
+   "buttons": 6
+  },
+  {
+   "i": 4,
+   "tag": "div",
+   "cls": "shopify-section",
+   "top": 1488,
+   "height": 230,
+   "heading": "Cari sesuai suasana",
+   "words": 26,
+   "images": 0,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 4,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "div",
+   "cls": "shopify-section",
+   "top": 1781,
+   "height": 539,
+   "heading": "Kolaborasi",
+   "words": 38,
+   "images": 4,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 5,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "div",
+   "cls": "shopify-section",
+   "top": 2321,
+   "height": 565,
+   "heading": "Baru datang",
+   "words": 69,
+   "images": 12,
+   "svgs": 6,
+   "bgImage": false,
+   "cards": 32,
+   "buttons": 6
+  },
+  {
+   "i": 7,
+   "tag": "div",
+   "cls": "shopify-section",
+   "top": 2950,
+   "height": 84,
+   "heading": "",
+   "words": 20,
+   "images": 0,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 4,
+   "buttons": 0
+  },
+  {
+   "i": 8,
+   "tag": "div",
+   "cls": "shopify-section",
+   "top": 3098,
+   "height": 399,
+   "heading": "Kata mereka",
+   "words": 102,
+   "images": 3,
+   "svgs": 6,
+   "bgImage": false,
+   "cards": 4,
+   "buttons": 2
+  },
+  {
+   "i": 9,
+   "tag": "div",
+   "cls": "shopify-section",
+   "top": 3562,
+   "height": 370,
+   "heading": "@dagadudjokdja",
+   "words": 12,
+   "images": 21,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 3
+  },
+  {
+   "i": 10,
+   "tag": "div",
+   "cls": "shopify-section",
+   "top": 3996,
+   "height": 777,
+   "heading": "Mampir ke Jogja? Lihat kaosnya langsung.",
+   "words": 22,
+   "images": 1,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "Paling laris",
+   "px": 34
+  },
+  {
+   "tag": "h2",
+   "text": "Cari sesuai suasana",
+   "px": 44
+  },
+  {
+   "tag": "h2",
+   "text": "Kolaborasi",
+   "px": 44
+  },
+  {
+   "tag": "h2",
+   "text": "Baru datang",
+   "px": 34
+  },
+  {
+   "tag": "h2",
+   "text": "Kata mereka",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "@dagadudjokdja",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Mampir ke Jogja? Lihat kaosnya langsung.",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "Matamu sejak 1994",
+   "px": 44
+  }
+ ],
+ "nav": [
+  "Semua kaos",
+  "Lengan pendek",
+  "Lengan panjang",
+  "Seri Nightlife",
+  "Lengan pendek 10 produk",
+  "Lengan panjang 6 produk",
+  "Seri Nightlife 19 produk",
+  "UII",
+  "Ngayogjazz",
+  "UGM",
+  "UII 1 produk",
+  "Ngayogjazz 6 produk",
+  "UGM 3 produk"
+ ],
+ "ctas": [
+  {
+   "text": "Langsung ke isi",
+   "bg": "rgb(0, 9, 136)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "12px",
+   "h": 45,
+   "above": true
+  },
+  {
+   "text": "Kaos",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(18, 18, 18, 0.75)",
+   "radius": "10px",
+   "h": 33,
+   "above": true
+  },
+  {
+   "text": "Kolaborasi",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(18, 18, 18, 0.75)",
+   "radius": "10px",
+   "h": 33,
+   "above": true
+  },
+  {
+   "text": "Jaket",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(18, 18, 18, 0.75)",
+   "radius": "10px",
+   "h": 33,
+   "above": true
+  },
+  {
+   "text": "Keranjang",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(18, 18, 18)",
+   "radius": "0px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "Mau bikin merch bareng Dagadu? Hubungi kami",
+   "bg": "rgb(255, 210, 63)",
+   "color": "rgb(0, 9, 136)",
+   "radius": "18px",
+   "h": 294,
+   "above": true
+  },
+  {
+   "text": "Ikuti di Instagram",
+   "bg": "rgb(21, 22, 31)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "12px",
+   "h": 44,
+   "above": false
+  },
+  {
+   "text": "Lihat lokasi toko",
+   "bg": "rgb(0, 9, 136)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "12px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Tanya lewat WhatsApp",
+   "bg": "rgb(31, 170, 89)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "12px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Tanya lewat WhatsApp",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 9, 136)",
+   "radius": "12px",
+   "h": 44,
+   "above": false
+  },
+  {
+   "text": "Toko kami",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "12px",
+   "h": 44,
+   "above": false
+  },
+  {
+   "text": "Daftar",
+   "bg": "rgb(255, 210, 63)",
+   "color": "rgb(0, 9, 136)",
+   "radius": "12px",
+   "h": 46,
+   "above": false
+  }
+ ],
+ "prices": [
+  "Rp300 rb",
+  "RP300.000",
+  "RP300.000\nK",
+  "Rp498.000",
+  "Rp649.000",
+  "Rp150.000",
+  "Rp195.000",
+  "Rp151.200",
+  "Rp210.000",
+  "Rp158.000",
+  "Rp205.000",
+  "Rp160.000",
+  "Rp170.000",
+  "Rp240.000",
+  "Rp300.000",
+  "Rp168.000"
+ ],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "search",
+     "name": "q",
+     "ph": "Cari kaos, jaket, kolaborasi…",
+     "label": "Cari produk",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "type",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "/search"
+  },
+  {
+   "fields": [
+    {
+     "type": "hidden",
+     "name": "form_type",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "utf8",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "contact[tags]",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "email",
+     "name": "contact[email]",
+     "ph": "Email kamu",
+     "label": "Email",
+     "inputmode": "",
+     "required": true
+    }
+   ],
+   "action": "/contact#ElkFootNews"
+  }
+ ],
+ "images": {
+  "count": 53,
+  "withAlt": 20,
+  "lazy": 27,
+  "svgInline": 59,
+  "video": 4,
+  "sample": [
+   {
+    "src": "https://dagadu.co.id/cdn/shop/files/11zon_cropped_1.png?v=1738064033&width=50",
+    "w": 50,
+    "h": 50,
+    "alt": "Dagadu Official Store"
+   },
+   {
+    "src": "https://dagadu.co.id/cdn/shop/files/showcase-image-1790232504916.jpg?v=1790236541&width=360",
+    "w": 134,
+    "h": 134,
+    "alt": ""
+   },
+   {
+    "src": "https://dagadu.co.id/cdn/shop/files/showcase-image-1790307792667.jpg?v=1790308538&width=360",
+    "w": 134,
+    "h": 134,
+    "alt": ""
+   },
+   {
+    "src": "https://dagadu.co.id/cdn/shop/files/092124-special_package_1.jpg?v=1793356695&width=360",
+    "w": 134,
+    "h": 134,
+    "alt": ""
+   },
+   {
+    "src": "https://dagadu.co.id/cdn/shop/files/DSC00772.jpg?v=1756461544&width=360",
+    "w": 134,
+    "h": 134,
+    "alt": ""
+   },
+   {
+    "src": "https://dagadu.co.id/cdn/shop/files/hitam.png?v=1794552753&width=360",
+    "w": 134,
+    "h": 134,
+    "alt": ""
+   },
+   {
+    "src": "https://dagadu.co.id/cdn/shop/files/id-11134207-7ra0j-mdptqbpjkx4ke8.jpg?v=1755936075&width=360",
+    "w": 134,
+    "h": 134,
+    "alt": ""
+   },
+   {
+    "src": "https://dagadu.co.id/cdn/shop/files/id-11134207-822wh-mmhbrm7uc0lebc.jpg?v=1774951352&width=360",
+    "w": 134,
+    "h": 134,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Bricolage Grotesque",
+  "headingPx": 40,
+  "headingWeight": "800",
+  "headingTransform": "none",
+  "body": "Bricolage Grotesque",
+  "bodyPx": 18,
+  "mono": [],
+  "ratio": 2.2
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgba(18, 18, 18, 0.75)",
+  "link": "rgb(255, 255, 255)",
+  "primaryCta": "rgb(0, 9, 136)"
+ },
+ "surface": {
+  "radii": [
+   "10px x17",
+   "12px x15",
+   "14px x11",
+   "50% x11"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0.16) 0px 2px 10px 0px x8",
+   "rgba(0, 9, 136, 0.16) 0px 6px 16px 0px x4",
+   "rgba(0, 0, 0, 0.25) 0px 1px 4px 0px x2"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 128,
+  "cssAnimationRules": 30,
+  "keyframes": 13,
+  "keyframeNames": [
+   "translateAnnouncementSlideIn",
+   "translateAnnouncementSlideOut",
+   "animateMenuOpen",
+   "animateAmbient",
+   "slideIn",
+   "fadeIn",
+   "rotator",
+   "dash",
+   "indeterminateAnimation",
+   "elk-shake",
+   "elk-drop",
+   "elk-tick"
+  ],
+  "transitionProps": [
+   "transform x39",
+   "background-color x19",
+   "none x11",
+   "opacity x11"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 3,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 1,
+  "scrollRevealElements": 1,
+  "hoverProbe": [
+   {
+    "el": "Kaos",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(236, 238, 251)"
+     ],
+     "color": [
+      "rgba(18, 18, 18, 0.75)",
+      "rgb(0, 9, 136)"
+     ],
+     "borderColor": [
+      "rgba(18, 18, 18, 0.75)",
+      "rgb(0, 9, 136)"
+     ]
+    },
+    "transition": "background-color 0.15s, color 0.15s"
+   },
+   {
+    "el": "Kolaborasi",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(236, 238, 251)"
+     ],
+     "color": [
+      "rgba(18, 18, 18, 0.75)",
+      "rgb(0, 9, 136)"
+     ],
+     "borderColor": [
+      "rgba(18, 18, 18, 0.75)",
+      "rgb(0, 9, 136)"
+     ]
+    },
+    "transition": "background-color 0.15s, color 0.15s"
+   },
+   {
+    "el": "Tas",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(236, 238, 251)"
+     ],
+     "color": [
+      "rgba(18, 18, 18, 0.75)",
+      "rgb(0, 9, 136)"
+     ],
+     "borderColor": [
+      "rgba(18, 18, 18, 0.75)",
+      "rgb(0, 9, 136)"
+     ]
+    },
+    "transition": "background-color 0.15s, color 0.15s"
+   },
+   {
+    "el": "Jaket",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(236, 238, 251)"
+     ],
+     "color": [
+      "rgba(18, 18, 18, 0.75)",
+      "rgb(0, 9, 136)"
+     ],
+     "borderColor": [
+      "rgba(18, 18, 18, 0.75)",
+      "rgb(0, 9, 136)"
+     ]
+    },
+    "transition": "background-color 0.15s, color 0.15s"
+   },
+   {
+    "el": "Anak",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(236, 238, 251)"
+     ],
+     "color": [
+      "rgba(18, 18, 18, 0.75)",
+      "rgb(0, 9, 136)"
+     ],
+     "borderColor": [
+      "rgba(18, 18, 18, 0.75)",
+      "rgb(0, 9, 136)"
+     ]
+    },
+    "transition": "background-color 0.15s, color 0.15s"
+   },
+   {
+    "el": "Sale",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(236, 238, 251)"
+     ],
+     "color": [
+      "rgb(233, 42, 0)",
+      "rgb(0, 9, 136)"
+     ],
+     "borderColor": [
+      "rgb(233, 42, 0)",
+      "rgb(0, 9, 136)"
+     ]
+    },
+    "transition": "background-color 0.15s, color 0.15s"
+   },
+   {
+    "el": "Toko kami",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(236, 238, 251)"
+     ],
+     "color": [
+      "rgba(18, 18, 18, 0.75)",
+      "rgb(0, 9, 136)"
+     ],
+     "borderColor": [
+      "rgba(18, 18, 18, 0.75)",
+      "rgb(0, 9, 136)"
+     ]
+    },
+    "transition": "background-color 0.15s, color 0.15s"
+   },
+   {
+    "el": "Keranjang",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 30,
+  "stickyBottom": true
+ }
+}

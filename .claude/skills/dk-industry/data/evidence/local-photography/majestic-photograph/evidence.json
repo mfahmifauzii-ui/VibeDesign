@@ -1,0 +1,458 @@
+{
+ "url": "https://majesticphotograph.com",
+ "slug": "majesticphotograph-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Home - majesticphotograph.com",
+ "description": "125+",
+ "lang": "id",
+ "docHeight": 8603,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "elementor-element elementor-element-0de89d0 e-con e-atomic-e",
+   "top": 0,
+   "height": 800,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "KIND WORDS",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Highlight Video Of The Story",
+   "px": 35
+  },
+  {
+   "tag": "h2",
+   "text": "Begin Your Story With Majestic",
+   "px": 55
+  }
+ ],
+ "nav": [
+  "HOME",
+  "SERVICES",
+  "GALLERY",
+  "STORIES",
+  "ABOUT",
+  "CONTACT",
+  "Check Availability"
+ ],
+ "ctas": [
+  {
+   "text": "Check Availability",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(198, 167, 106)",
+   "radius": "0px",
+   "h": 42,
+   "above": true
+  },
+  {
+   "text": "See More Films",
+   "bg": "rgb(20, 77, 62)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 70,
+   "above": false
+  },
+  {
+   "text": "Check Availability →",
+   "bg": "rgb(20, 77, 62)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "10px",
+   "h": 62,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "text",
+     "name": "wpforms[fields][1]",
+     "ph": "Nama Lengkap",
+     "label": "Nama Anda *",
+     "inputmode": "",
+     "required": true
+    },
+    {
+     "type": "text",
+     "name": "wpforms[fields][2]",
+     "ph": "",
+     "label": "Anda di (Opsional)",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "wpforms[fields][21]",
+     "ph": "Contoh : 0812 3456 7890",
+     "label": "Nomor WhatsApp *",
+     "inputmode": "",
+     "required": true
+    },
+    {
+     "type": "text",
+     "name": "wpforms[fields][7]",
+     "ph": "nama@email.com",
+     "label": "Email",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "wpforms[fields][12]",
+     "ph": "Sosial Media Instagram Anda. Contoh : @majestic.photograph",
+     "label": "Instagram Anda",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "select-one",
+     "name": "wpforms[fields][3]",
+     "ph": "",
+     "label": "Jenis Acara *",
+     "inputmode": "",
+     "required": true
+    },
+    {
+     "type": "select-one",
+     "name": "wpforms[fields][14]",
+     "ph": "",
+     "label": "Paket yang di minati *",
+     "inputmode": "",
+     "required": true
+    },
+    {
+     "type": "text",
+     "name": "wpforms[fields][9]",
+     "ph": "Contoh : Bandung",
+     "label": "Lokasi Acara *",
+     "inputmode": "",
+     "required": true
+    },
+    {
+     "type": "select-one",
+     "name": "wpforms[fields][17]",
+     "ph": "",
+     "label": "Bagaimana Anda Menemukan Majestic?",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "wpforms[fields][19]",
+     "ph": "Contoh : 16 Agustus 2027",
+     "label": "Tanggal Acara *",
+     "inputmode": "",
+     "required": true
+    },
+    {
+     "type": "text",
+     "name": "wpforms[fields][4]",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "textarea",
+     "name": "wpforms[fields][18]",
+     "ph": "Ceritakan konsep pernikahan, tema acara, atau hal lain yang ingin Anda bagikan kepada kami.",
+     "label": "Pesan (Opsional)",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "wpforms[id]",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "wpforms[time_token]",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "page_title",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "page_url",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "url_referer",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "page_id",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "wpforms[post_id]",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "/"
+  }
+ ],
+ "images": {
+  "count": 26,
+  "withAlt": 25,
+  "lazy": 1,
+  "svgInline": 46,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://majesticphotograph.com/wp-content/uploads/2026/07/Logo-2026-Majestic-Without-photograph-1536x1514.png",
+    "w": 40,
+    "h": 39,
+    "alt": "majesticphotograph.com"
+   },
+   {
+    "src": "",
+    "w": 99,
+    "h": 89,
+    "alt": "Teks paragraf Anda - 45"
+   },
+   {
+    "src": "",
+    "w": 99,
+    "h": 89,
+    "alt": "Teks paragraf Anda - 46"
+   },
+   {
+    "src": "",
+    "w": 99,
+    "h": 89,
+    "alt": "Teks paragraf Anda - 47"
+   },
+   {
+    "src": "",
+    "w": 99,
+    "h": 89,
+    "alt": "Teks paragraf Anda - 48"
+   },
+   {
+    "src": "",
+    "w": 99,
+    "h": 89,
+    "alt": "Teks paragraf Anda - 33"
+   },
+   {
+    "src": "",
+    "w": 99,
+    "h": 89,
+    "alt": "Teks paragraf Anda - 34"
+   },
+   {
+    "src": "",
+    "w": 99,
+    "h": 89,
+    "alt": "Teks paragraf Anda - 35"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Perpetua Light",
+  "headingPx": 20,
+  "headingWeight": "700",
+  "headingTransform": "none",
+  "body": "Lato",
+  "bodyPx": 15,
+  "mono": [],
+  "ratio": 1.3
+ },
+ "colors": {
+  "bodyBg": "rgb(248, 246, 242)",
+  "bodyText": "rgb(107, 114, 128)",
+  "link": "rgb(20, 77, 62)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "20px x24",
+   "50% x4",
+   "50px x1",
+   "10px x1"
+  ],
+  "shadows": [
+   "rgb(200, 161, 90) 0px 0px 10px 0px x2"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 87,
+  "cssAnimationRules": 24,
+  "keyframes": 21,
+  "keyframeNames": [
+   "loading",
+   "loading",
+   "fadeIn",
+   "slideUp",
+   "slideDown",
+   "slideLeft",
+   "slideRight",
+   "zoomIn",
+   "bounceIn",
+   "spin",
+   "shake",
+   "bounce-in"
+  ],
+  "transitionProps": [
+   "all x19",
+   "transform x19",
+   "opacity x15",
+   "color x9"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 4,
+  "libs": [
+   "Swiper"
+  ],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 25,
+  "hoverProbe": [
+   {
+    "el": "HOME",
+    "changes": {},
+    "transition": "0.12s cubic-bezier(0.455, 0.03, 0.515, 0.955)"
+   },
+   {
+    "el": "SERVICES",
+    "changes": {
+     "color": [
+      "rgba(170, 174, 182, 0.78)",
+      "rgb(255, 255, 255)"
+     ],
+     "borderColor": [
+      "rgba(170, 174, 182, 0.78)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "0.12s cubic-bezier(0.455, 0.03, 0.515, 0.955)"
+   },
+   {
+    "el": "GALLERY",
+    "changes": {
+     "color": [
+      "rgba(255, 255, 255, 0.6)",
+      "rgb(255, 255, 255)"
+     ],
+     "borderColor": [
+      "rgba(255, 255, 255, 0.6)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "0.12s cubic-bezier(0.455, 0.03, 0.515, 0.955)"
+   },
+   {
+    "el": "STORIES",
+    "changes": {
+     "color": [
+      "rgba(255, 255, 255, 0.6)",
+      "rgb(255, 255, 255)"
+     ],
+     "borderColor": [
+      "rgba(255, 255, 255, 0.6)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "0.12s cubic-bezier(0.455, 0.03, 0.515, 0.955)"
+   },
+   {
+    "el": "ABOUT",
+    "changes": {
+     "color": [
+      "rgba(255, 255, 255, 0.6)",
+      "rgb(255, 255, 255)"
+     ],
+     "borderColor": [
+      "rgba(255, 255, 255, 0.6)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "0.12s cubic-bezier(0.455, 0.03, 0.515, 0.955)"
+   },
+   {
+    "el": "CONTACT",
+    "changes": {
+     "color": [
+      "rgba(255, 255, 255, 0.6)",
+      "rgb(255, 255, 255)"
+     ],
+     "borderColor": [
+      "rgba(255, 255, 255, 0.6)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "0.12s cubic-bezier(0.455, 0.03, 0.515, 0.955)"
+   },
+   {
+    "el": "Check Availability",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(198, 167, 106)"
+     ],
+     "color": [
+      "rgb(198, 167, 106)",
+      "rgb(0, 0, 0)"
+     ]
+    },
+    "transition": "0.12s cubic-bezier(0.455, 0.03, 0.515, 0.955)"
+   },
+   {
+    "el": "125+\n\nWEDDINGS PHOTOGRAPHED\n\nH+1\n\nSNEAK ",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 18,
+  "stickyBottom": false
+ }
+}

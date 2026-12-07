@@ -1,0 +1,736 @@
+{
+ "url": "https://erigostore.co.id",
+ "slug": "erigostore-co-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Erigo Official Store – ERIGO",
+ "description": "Erigo, Everywhere You Go. Renew your clothes right now with our cool and stylish collections.",
+ "lang": "en",
+ "docHeight": 4444,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "section",
+   "cls": "shopify-section section",
+   "top": 69,
+   "height": 420,
+   "heading": "New Arrival - CARGO PANTS",
+   "words": 177,
+   "images": 20,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 23
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "shopify-section exp-collage-banner",
+   "top": 489,
+   "height": 407,
+   "heading": "Kenapa harus beli di Website Erigo",
+   "words": 20,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "shopify-section exp-social-media",
+   "top": 895,
+   "height": 62,
+   "heading": "Visit Our Social",
+   "words": 7,
+   "images": 0,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 4,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "shopify-section section",
+   "top": 957,
+   "height": 274,
+   "heading": "",
+   "words": 45,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "div",
+   "cls": "shopify-section",
+   "top": 1231,
+   "height": 96,
+   "heading": "",
+   "words": 3,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "shopify-section section",
+   "top": 1327,
+   "height": 647,
+   "heading": "Terbaru DI ERIGO",
+   "words": 238,
+   "images": 20,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 121,
+   "buttons": 1
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "shopify-section exp-blog-list",
+   "top": 1975,
+   "height": 520,
+   "heading": "Kolaborasi Erigo x MPL Indonesia",
+   "words": 119,
+   "images": 3,
+   "svgs": 3,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "shopify-section exp-multi-banner",
+   "top": 2495,
+   "height": 550,
+   "heading": "perfume series",
+   "words": 25,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Kata kunci populer",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Erigo T-Shirt Oversize Antelope Black Unisex",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Erigo Chino Pants Sirius Black Unisex",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Erigo Short Shirt Rayon Jazlyn Black Unisex",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Erigo Chino Pants Light Grey Unisex",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Erigo Chino Pants Dark Grey Unisex",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Erigo Short Shirt Pocket Danvin Teracotta - Kemeja Lengan Pendek Rayon Unisex",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "New Arrival - CARGO PANTS",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "New Arrival - PARKA JACKET",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "New arrival - Chino Pants",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "New Arrival - Chino Short",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "New Arrival - JOGGER PANTS",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "Oxford Shirt",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "T-SHIRT CONTRAST",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "RELAX CHINO PANTS",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "SHORT SHIRT POCKET",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "ERIGO MOVEASE",
+   "px": 40
+  },
+  {
+   "tag": "h3",
+   "text": "Kenapa harus beli di Website Erigo",
+   "px": 22
+  },
+  {
+   "tag": "h3",
+   "text": "Oxford Shirt",
+   "px": 48
+  },
+  {
+   "tag": "h3",
+   "text": "Visit Our Social",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Terbaru DI ERIGO",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Erigo Chino Pants Sirius Black Unisex (Copy)",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Erigo Short Shirt Pocket Daeio Olive - Kemeja Lengan Pendek Rayon Unisex",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Erigo Short Shirt Pocket Danvin Teracotta - Kemeja Lengan Pendek Rayon Unisex",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Erigo Short Shirt Pocket Dalwyn Brown - Kemeja Lengan Pendek Rayon Unisex",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Erigo Relax Chino Pants Egan Khaky - Celana Panjang Relax Unisex",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Erigo Relax Chino Pants Elvin Mocca - Celana Panjang Relax Unisex",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Erigo Relax Chino Pants Eldon Pebble - Celana Panjang Relax Unisex",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Erigo Relax Chino Pants Errol Black - Celana Panjang Relax Unisex",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Erigo Relax Chino Pants Erven Olive - Celana Panjang Relax Unisex",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Erigo Relax Chino Pants Evgeni Oyster Grey - Celana Panjang Relax Unisex",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Kolaborasi Erigo x MPL Indonesia",
+   "px": 40
+  },
+  {
+   "tag": "h3",
+   "text": "Kolaborasi Erigo x EVOS esports",
+   "px": 40
+  },
+  {
+   "tag": "h3",
+   "text": "Kolaborasi Erigo dan ONIC esports",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "perfume series",
+   "px": 52
+  },
+  {
+   "tag": "h2",
+   "text": "Explore more and more",
+   "px": 52
+  },
+  {
+   "tag": "h2",
+   "text": "Tren Casual Fashion Terus Berkembang. Jangan mau ketinggalan!",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "Jadi yang pertama tahu produk terbaru Erigo dan promo seru lainnya! Daftarkan emailmu di sini",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "ERIGO",
+   "px": 18
+  }
+ ],
+ "nav": [
+  "MLBB M6 World Championship",
+  "MOVEASE",
+  "MPL id",
+  "MS Glow",
+  "JKT48",
+  "Promo",
+  "Pasti Gratis Ongkir",
+  "First Checkout, get 30k",
+  "Always Purchase 250k, get Disc20k",
+  "Always Purchase 150k, get Disc10k",
+  "Kategori",
+  "Semua Produk",
+  "Kaos"
+ ],
+ "ctas": [
+  {
+   "text": "Skip to content",
+   "bg": "rgb(21, 31, 109)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "9px",
+   "h": 47,
+   "above": true
+  },
+  {
+   "text": "Koleksi Baru",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 69,
+   "above": true
+  },
+  {
+   "text": "Produk",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 69,
+   "above": true
+  },
+  {
+   "text": "Search",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0.75)",
+   "radius": "0px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "EXCLUSIVE VOUCHER - 5K for Everyone",
+   "bg": "rgb(17, 24, 39)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3.75px",
+   "h": 164,
+   "above": true
+  },
+  {
+   "text": "SUPER VOUCHER 18K min 250K",
+   "bg": "rgb(17, 24, 39)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3.75px",
+   "h": 164,
+   "above": true
+  },
+  {
+   "text": "SUPER VOUCHER 50K min 500K",
+   "bg": "rgb(17, 24, 39)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3.75px",
+   "h": 164,
+   "above": true
+  },
+  {
+   "text": "Belanja Sekarang!",
+   "bg": "rgb(255, 187, 0)",
+   "color": "rgb(18, 18, 18)",
+   "radius": "9px",
+   "h": 47,
+   "above": true
+  },
+  {
+   "text": "Belanja Sekarang!",
+   "bg": "rgb(255, 187, 0)",
+   "color": "rgb(18, 18, 18)",
+   "radius": "9px",
+   "h": 47,
+   "above": true
+  },
+  {
+   "text": "Lengkapi koleksimu",
+   "bg": "rgb(255, 187, 0)",
+   "color": "rgb(18, 18, 18)",
+   "radius": "9px",
+   "h": 47,
+   "above": true
+  },
+  {
+   "text": "Harus punya!",
+   "bg": "rgb(255, 187, 0)",
+   "color": "rgb(18, 18, 18)",
+   "radius": "9px",
+   "h": 47,
+   "above": true
+  },
+  {
+   "text": "Lengkapi Koleksimu!",
+   "bg": "rgb(255, 187, 0)",
+   "color": "rgb(18, 18, 18)",
+   "radius": "9px",
+   "h": 47,
+   "above": true
+  },
+  {
+   "text": "Belanja Sekarang",
+   "bg": "rgb(255, 187, 0)",
+   "color": "rgb(18, 18, 18)",
+   "radius": "9px",
+   "h": 47,
+   "above": true
+  },
+  {
+   "text": "Belanja Sekarang!",
+   "bg": "rgb(255, 187, 0)",
+   "color": "rgb(18, 18, 18)",
+   "radius": "9px",
+   "h": 47,
+   "above": true
+  },
+  {
+   "text": "Belanja Sekarang!",
+   "bg": "rgb(255, 187, 0)",
+   "color": "rgb(18, 18, 18)",
+   "radius": "9px",
+   "h": 47,
+   "above": true
+  },
+  {
+   "text": "Belanja Sekarang!",
+   "bg": "rgb(255, 187, 0)",
+   "color": "rgb(18, 18, 18)",
+   "radius": "9px",
+   "h": 47,
+   "above": true
+  },
+  {
+   "text": "Belanja Sekarang!",
+   "bg": "rgb(255, 187, 0)",
+   "color": "rgb(18, 18, 18)",
+   "radius": "9px",
+   "h": 47,
+   "above": true
+  },
+  {
+   "text": "Lihat Lainnya",
+   "bg": "rgb(0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "9px",
+   "h": 47,
+   "above": false
+  }
+ ],
+ "prices": [
+  "Rp 183.000",
+  "Rp 500.000",
+  "Rp 145.000",
+  "Rp 199.000",
+  "Rp 247.000",
+  "Rp 349.000"
+ ],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "search",
+     "name": "q",
+     "ph": "Search",
+     "label": "Search",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "options[prefix]",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "/search"
+  },
+  {
+   "fields": [
+    {
+     "type": "hidden",
+     "name": "form_type",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "utf8",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "contact[tags]",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "email",
+     "name": "contact[email]",
+     "ph": "Enter your email",
+     "label": "Enter your email",
+     "inputmode": "",
+     "required": true
+    },
+    {
+     "type": "checkbox",
+     "name": "contact[accepts_marketing]",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "/contact#ContactFooter"
+  },
+  {
+   "fields": [
+    {
+     "type": "hidden",
+     "name": "form_type",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "utf8",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "contact[tags]",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "email",
+     "name": "contact[email]",
+     "ph": "Enter your email",
+     "label": "Enter your email",
+     "inputmode": "",
+     "required": true
+    }
+   ],
+   "action": "/contact#ContactFooter"
+  }
+ ],
+ "images": {
+  "count": 48,
+  "withAlt": 20,
+  "lazy": 29,
+  "svgInline": 56,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://erigostore.co.id/cdn/shop/files/Erigo_Black.png?v=1748414988&width=90",
+    "w": 90,
+    "h": 15,
+    "alt": "ERIGO"
+   },
+   {
+    "src": "https://erigostore.co.id/cdn/shop/files/T-SHIRT-OVERSIZE-ANTELOPE-BLACK-100.jpg?v=1750320047&width=533",
+    "w": 292,
+    "h": 292,
+    "alt": "Erigo T-Shirt Oversize Antelope Black Unisex"
+   },
+   {
+    "src": "https://erigostore.co.id/cdn/shop/files/2B1NqcBy-CHINO-PANTS-SIRIUS-BLACK-100.jpg?v=1750320434&width=533",
+    "w": 292,
+    "h": 292,
+    "alt": "Erigo Chino Pants Sirius Black Unisex"
+   },
+   {
+    "src": "https://erigostore.co.id/cdn/shop/files/SHORT-SHIRT-JAZLYN-BLACK-100.jpg?v=1750320410&width=533",
+    "w": 292,
+    "h": 292,
+    "alt": "Erigo Short Shirt Rayon Jazlyn Black Unisex"
+   },
+   {
+    "src": "https://erigostore.co.id/cdn/shop/files/1ZApO4Cs-PAUL-LIGHT-GREY-100.jpg?v=1750320425&width=533",
+    "w": 292,
+    "h": 292,
+    "alt": "Erigo Chino Pants Light Grey Unisex"
+   },
+   {
+    "src": "https://erigostore.co.id/cdn/shop/files/mnMoBBDL-CHINO-PANTS-JACOB-DARK-GREY-100.jpg?v=1750320443&width=533",
+    "w": 292,
+    "h": 292,
+    "alt": "Erigo Chino Pants Dark Grey Unisex"
+   },
+   {
+    "src": "https://erigostore.co.id/cdn/shop/files/id-11134201-7rasb-m5dzvdwf96ww66.jpg?v=1750318822&width=360",
+    "w": 292,
+    "h": 292,
+    "alt": "Erigo Short Shirt Pocket Danvin Teracotta - Kemeja Lengan Pendek Rayon Unisex"
+   },
+   {
+    "src": "https://erigostore.co.id/cdn/shop/files/Desktop_Cargo.jpg?v=1748418395&width=1500",
+    "w": 1180,
+    "h": 420,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Koulen",
+  "headingPx": 16,
+  "headingWeight": "400",
+  "headingTransform": "none",
+  "body": "Koulen",
+  "bodyPx": 24,
+  "mono": [
+   "Inter"
+  ],
+  "ratio": 0.7
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgba(21, 31, 109, 0.75)",
+  "link": "rgb(255, 255, 255)",
+  "primaryCta": "rgb(21, 31, 109)"
+ },
+ "surface": {
+  "radii": [
+   "9px x11",
+   "4px x6",
+   "3.75px x3",
+   "5px x2"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 78,
+  "cssAnimationRules": 29,
+  "keyframes": 23,
+  "keyframeNames": [
+   "translateAnnouncementSlideIn",
+   "translateAnnouncementSlideOut",
+   "animateMenuOpen",
+   "animateAmbient",
+   "slideIn",
+   "fadeIn",
+   "rotator",
+   "dash",
+   "indeterminateAnimation",
+   "swiper-preloader-spin",
+   "ecom-sr-fade-up",
+   "ecom-sr-fade-in"
+  ],
+  "transitionProps": [
+   "transform x12",
+   "opacity x9",
+   "none x4",
+   "top x2"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 6,
+  "libs": [
+   "Swiper"
+  ],
+  "videoAutoplay": 0,
+  "stickyElements": 1,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "Chat",
+    "changes": {
+     "backgroundColor": [
+      "color(srgb 0 0 0 / 0.7)",
+      "color(srgb 0 0 0 / 0.9)"
+     ]
+    },
+    "transition": "display 0.15s cubic-bezier(0.25, 0, 0.1, 1) allow-discrete, color 0.15s cubic-be"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 15,
+  "stickyBottom": false
+ }
+}

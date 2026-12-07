@@ -1,0 +1,409 @@
+{
+ "url": "https://3second.co.id",
+ "slug": "3second-co-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "3Second — Streetwear that moves with you",
+ "description": "Express Your Style. Own Your Identity.\nExplore the latest fashion collections at 3SECOND.\nFind your style. Make it yours.\n\n3SECOND – Explore No End.",
+ "lang": "id",
+ "docHeight": 5534,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "a",
+   "cls": "fixed left-3 top-3 z-[100] -translate-y-24 rounded-pill bg-i",
+   "top": -84,
+   "height": 44,
+   "heading": "",
+   "words": 3,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "flex touch-pan-y items-center overflow-hidden select-none bg",
+   "top": 0,
+   "height": 48,
+   "heading": "",
+   "words": 360,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "flex flex-col pb-24 lg:pb-10",
+   "top": 48,
+   "height": 5486,
+   "heading": "3Second — Streetwear that moves with you",
+   "words": 491,
+   "images": 78,
+   "svgs": 91,
+   "bgImage": false,
+   "cards": 38,
+   "buttons": 135
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "New Arrivals",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Best Seller",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Hot Sale 🔥",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "How to Order",
+   "px": 64
+  },
+  {
+   "tag": "h2",
+   "text": "FAQ",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "Bagaimana cara untuk mendaftar dan masuk ke dalam akun 3Second?",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Apakah saya bisa melakukan pemesanan tanpa harus daftar terlebih dahulu?",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Saya member website lama, apakah harus daftar ulang?",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Metode pembayaran apa saja yang tersedia?",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Apakah melayani pengiriman ke seluruh wilayah Indonesia?",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Bagaimana cara menggunakan voucher atau kode promo?",
+   "px": 16
+  }
+ ],
+ "nav": [
+  "Men",
+  "Women",
+  "Kids",
+  "Accessories",
+  "Sale",
+  "Journal"
+ ],
+ "ctas": [
+  {
+   "text": "Quick Look",
+   "bg": "oklab(0.999994 0.0000455678 0.0000200868 / 0.95)",
+   "color": "rgb(1, 1, 1)",
+   "radius": "66px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Quick Look",
+   "bg": "oklab(0.999994 0.0000455678 0.0000200868 / 0.95)",
+   "color": "rgb(1, 1, 1)",
+   "radius": "66px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Quick Look",
+   "bg": "oklab(0.999994 0.0000455678 0.0000200868 / 0.95)",
+   "color": "rgb(1, 1, 1)",
+   "radius": "66px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Quick Look",
+   "bg": "oklab(0.999994 0.0000455678 0.0000200868 / 0.95)",
+   "color": "rgb(1, 1, 1)",
+   "radius": "66px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Quick Look",
+   "bg": "oklab(0.999994 0.0000455678 0.0000200868 / 0.95)",
+   "color": "rgb(1, 1, 1)",
+   "radius": "66px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Quick Look",
+   "bg": "oklab(0.999994 0.0000455678 0.0000200868 / 0.95)",
+   "color": "rgb(1, 1, 1)",
+   "radius": "66px",
+   "h": 40,
+   "above": false
+  }
+ ],
+ "prices": [
+  "Rp. 50.000",
+  "Rp. 200.000.",
+  "Rp129.000",
+  "Rp229.000",
+  "Rp189.000",
+  "Rp169.000",
+  "Rp219.000",
+  "Rp189.050",
+  "Rp199.000",
+  "Rp162.970",
+  "Rp379.000",
+  "Rp170.050",
+  "Rp179.000",
+  "Rp209.000",
+  "Rp239.000",
+  "Rp143.100",
+  "Rp159.000",
+  "Rp194.700",
+  "Rp649.000",
+  "Rp125.650"
+ ],
+ "forms": [],
+ "images": {
+  "count": 69,
+  "withAlt": 41,
+  "lazy": 68,
+  "svgInline": 91,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://3second.co.id/_next/image?url=https%3A%2F%2Fapi.3second.co.id%2Fuploads%2Fhomepage%2F3s-home-banner-website-copy-2-b292b3ec.jpg&w=19",
+    "w": 1280,
+    "h": 700,
+    "alt": "Men"
+   },
+   {
+    "src": "https://3second.co.id/_next/image?url=https%3A%2F%2Fapi.3second.co.id%2Fuploads%2Fhomepage%2Fhindia-home-banner-website-e42069ae.jpg&w=1920&",
+    "w": 1280,
+    "h": 700,
+    "alt": "Hindia"
+   },
+   {
+    "src": "https://3second.co.id/_next/image?url=https%3A%2F%2Fapi.3second.co.id%2Fuploads%2Fhomepage%2Faloy-home-banner-website-copy-3-aab2476c.jpg&w=",
+    "w": 1280,
+    "h": 700,
+    "alt": "Crinkle Lite"
+   },
+   {
+    "src": "https://3second.co.id/_next/image?url=https%3A%2F%2Fapi.3second.co.id%2Fuploads%2Fhomepage%2Fmain-banner-sporty-web-copy-e99bb3bb.jpg&w=1920",
+    "w": 1280,
+    "h": 700,
+    "alt": "sporty"
+   },
+   {
+    "src": "https://3second.co.id/_next/image?url=https%3A%2F%2Fapi.3second.co.id%2Fuploads%2Fhomepage%2Fmain-banner-kids-web-79605d41.jpg&w=1920&q=80",
+    "w": 1280,
+    "h": 700,
+    "alt": "3SECOND KIDS"
+   },
+   {
+    "src": "https://3second.co.id/_next/image?url=https%3A%2F%2Fapi.3second.co.id%2Fuploads%2Fcategories%2Fkategori-men-copy-3d423662.jpg&w=1200&q=90",
+    "w": 282,
+    "h": 439,
+    "alt": "Men"
+   },
+   {
+    "src": "https://3second.co.id/_next/image?url=https%3A%2F%2Fapi.3second.co.id%2Fuploads%2Fcategories%2Fkategori-women-copy-c1d4a00a.jpg&w=1200&q=90",
+    "w": 282,
+    "h": 439,
+    "alt": "Women"
+   },
+   {
+    "src": "https://3second.co.id/_next/image?url=https%3A%2F%2Fapi.3second.co.id%2Fuploads%2Fcategories%2Fkategori-kids-copy-25cc9d48.jpg&w=1200&q=90",
+    "w": 282,
+    "h": 439,
+    "alt": "Kids"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Archivo",
+  "headingPx": 16,
+  "headingWeight": "400",
+  "headingTransform": "none",
+  "body": "Archivo",
+  "bodyPx": 16,
+  "mono": [],
+  "ratio": 1
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(255, 255, 255)",
+  "primaryCta": "oklab(0.999994 0.0000455678 0.0000200868 / 0.95)"
+ },
+ "surface": {
+  "radii": [
+   "3.35544e+07px x42",
+   "16px x25",
+   "66px x17"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0 x17"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 25,
+  "cssAnimationRules": 15,
+  "keyframes": 44,
+  "keyframeNames": [
+   "toast-pop",
+   "not-found-bob",
+   "spin",
+   "ping",
+   "pulse",
+   "hint-in",
+   "drawer-in",
+   "heart-pop",
+   "swatch-pop",
+   "chip-pop",
+   "gallery-in-up",
+   "gallery-out-up"
+  ],
+  "transitionProps": [
+   "transform x11",
+   "opacity x9",
+   "height x4",
+   "background-color x3"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 1,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 1,
+  "hoverProbe": [
+   {
+    "el": "Men",
+    "changes": {
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(131, 22, 24)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(131, 22, 24)"
+     ]
+    },
+    "transition": "color 0.3s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.3s cubic-bezier(0."
+   },
+   {
+    "el": "Women",
+    "changes": {
+     "color": [
+      "rgb(12, 21, 30)",
+      "rgb(131, 22, 24)"
+     ],
+     "borderColor": [
+      "rgb(12, 21, 30)",
+      "rgb(131, 22, 24)"
+     ]
+    },
+    "transition": "color 0.3s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.3s cubic-bezier(0."
+   },
+   {
+    "el": "Kids",
+    "changes": {
+     "color": [
+      "rgb(12, 21, 30)",
+      "rgb(131, 22, 24)"
+     ],
+     "borderColor": [
+      "rgb(12, 21, 30)",
+      "rgb(131, 22, 24)"
+     ]
+    },
+    "transition": "color 0.3s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.3s cubic-bezier(0."
+   },
+   {
+    "el": "Accessories",
+    "changes": {
+     "color": [
+      "rgb(12, 21, 30)",
+      "rgb(131, 22, 24)"
+     ],
+     "borderColor": [
+      "rgb(12, 21, 30)",
+      "rgb(131, 22, 24)"
+     ]
+    },
+    "transition": "color 0.3s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.3s cubic-bezier(0."
+   },
+   {
+    "el": "Sale",
+    "changes": {
+     "color": [
+      "rgb(12, 21, 30)",
+      "rgb(131, 22, 24)"
+     ],
+     "borderColor": [
+      "rgb(12, 21, 30)",
+      "rgb(131, 22, 24)"
+     ]
+    },
+    "transition": "color 0.3s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.3s cubic-bezier(0."
+   },
+   {
+    "el": "Journal",
+    "changes": {
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(131, 22, 24)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(131, 22, 24)"
+     ]
+    },
+    "transition": "color 0.3s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.3s cubic-bezier(0."
+   },
+   {
+    "el": "A.group block aspect-[260/405] o",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "A.relative block w-full overflow",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 16,
+  "stickyBottom": false
+ }
+}
