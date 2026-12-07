@@ -1,0 +1,458 @@
+{
+ "url": "https://www.sushitei.co.id",
+ "slug": "www-sushitei-co-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Home | Sushi Tei Group",
+ "description": " | Sushi Tei Group",
+ "lang": "en",
+ "docHeight": 6686,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "site_siteHeader__44iJB",
+   "top": 0,
+   "height": 122,
+   "heading": "",
+   "words": 9,
+   "images": 1,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 6,
+   "buttons": 1
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "pageView_section__SWL_f",
+   "top": 122,
+   "height": 720,
+   "heading": "",
+   "words": 11,
+   "images": 9,
+   "svgs": 12,
+   "bgImage": false,
+   "cards": 9,
+   "buttons": 12
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "pageView_section__SWL_f",
+   "top": 842,
+   "height": 1303,
+   "heading": "Discovering the finest flavors of Japan!",
+   "words": 211,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "pageView_section__SWL_f",
+   "top": 2145,
+   "height": 804,
+   "heading": "",
+   "words": 2,
+   "images": 1,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "pageView_section__SWL_f",
+   "top": 2949,
+   "height": 842,
+   "heading": "Bringing the renowned Japanese taste to Indonesia",
+   "words": 46,
+   "images": 1,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "pageView_section__SWL_f",
+   "top": 3791,
+   "height": 974,
+   "heading": "Our Brand",
+   "words": 4,
+   "images": 8,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "pageView_section__SWL_f",
+   "top": 4765,
+   "height": 1505,
+   "heading": "New Seasonal Menu Shukusai - Tom Sushi",
+   "words": 43,
+   "images": 4,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 7,
+   "tag": "footer",
+   "cls": "site_siteFooter__nlPIU",
+   "top": 6269,
+   "height": 417,
+   "heading": "",
+   "words": 18,
+   "images": 3,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 3,
+   "buttons": 1
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "Discovering the finest flavors of Japan!",
+   "px": 37
+  },
+  {
+   "tag": "h2",
+   "text": "Bringing the renowned Japanese taste to Indonesia",
+   "px": 37
+  },
+  {
+   "tag": "h3",
+   "text": "Our Brand",
+   "px": 48
+  },
+  {
+   "tag": "h3",
+   "text": "New Seasonal Menu Shukusai - Tom Sushi",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "New Seasonal Menu Shukusai - Hokkaido-Ya",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Special Moments, Meaningful Connections",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Benefit Member - Sushi Tei Group Loyalty Program",
+   "px": 24
+  }
+ ],
+ "nav": [
+  "ABOUT",
+  "BRANDS",
+  "NEWS",
+  "MEMBER",
+  "CATERING & EVENTS",
+  "CONTACT US"
+ ],
+ "ctas": [
+  {
+   "text": "Detail Info",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "40px",
+   "h": 56,
+   "above": true
+  },
+  {
+   "text": "1",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "2",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "3",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "4",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "5",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "6",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "7",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "8",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "9",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "PLAY VIDEO",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 138,
+   "above": false
+  },
+  {
+   "text": "Contact Us",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(33, 33, 33)",
+   "radius": "40px",
+   "h": 52,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 27,
+  "withAlt": 18,
+  "lazy": 26,
+  "svgInline": 22,
+  "video": 1,
+  "sample": [
+   {
+    "src": "https://sushiteigroup.co.id/_next/image?url=https%3A%2F%2Fsushiteigroup.co.id%2Fapi%2Ffile%3Fname%3D2024%2F04%2F16%2F1713255783362-ST-Group-",
+    "w": 160,
+    "h": 66,
+    "alt": "Header Logo"
+   },
+   {
+    "src": "https://sushiteigroup.co.id/_next/image?url=https%3A%2F%2Fsushiteigroup.co.id%2Fapi%2Ffile%3Fname%3D2026%2F12%2F07%2F1796618249502-TSShukusa",
+    "w": 1280,
+    "h": 720,
+    "alt": ""
+   },
+   {
+    "src": "https://sushiteigroup.co.id/_next/image?url=https%3A%2F%2Fsushiteigroup.co.id%2Fapi%2Ffile%3Fname%3D2026%2F12%2F07%2F1796618249784-HY-1920x1",
+    "w": 1280,
+    "h": 720,
+    "alt": ""
+   },
+   {
+    "src": "https://sushiteigroup.co.id/_next/image?url=https%3A%2F%2Fsushiteigroup.co.id%2Fapi%2Ffile%3Fname%3D2026%2F10%2F06%2F1791276920206-STG--Memb",
+    "w": 1280,
+    "h": 720,
+    "alt": ""
+   },
+   {
+    "src": "https://sushiteigroup.co.id/_next/image?url=https%3A%2F%2Fsushiteigroup.co.id%2Fapi%2Ffile%3Fname%3D2026%2F07%2F15%2F1784092624369-Untitled-",
+    "w": 1280,
+    "h": 720,
+    "alt": ""
+   },
+   {
+    "src": "https://sushiteigroup.co.id/_next/image?url=https%3A%2F%2Fsushiteigroup.co.id%2Fapi%2Ffile%3Fname%3D2026%2F07%2F15%2F1784092622491-YY--KOREA",
+    "w": 1280,
+    "h": 720,
+    "alt": ""
+   },
+   {
+    "src": "https://sushiteigroup.co.id/_next/image?url=https%3A%2F%2Fsushiteigroup.co.id%2Fapi%2Ffile%3Fname%3D2025%2F07%2F07%2F1751856643607-STG--HOW-",
+    "w": 1280,
+    "h": 720,
+    "alt": ""
+   },
+   {
+    "src": "https://sushiteigroup.co.id/_next/image?url=https%3A%2F%2Fsushiteigroup.co.id%2Fapi%2Ffile%3Fname%3D2026%2F04%2F07%2F1775546152929-F2WEBSIGN",
+    "w": 1280,
+    "h": 720,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "__sansSerif_08f51b",
+  "headingPx": 48,
+  "headingWeight": "300",
+  "headingTransform": "none",
+  "body": "__sansSerif_08f51b",
+  "bodyPx": 18,
+  "mono": [],
+  "ratio": 2.7
+ },
+ "colors": {
+  "bodyBg": "rgb(248, 248, 248)",
+  "bodyText": "rgb(33, 33, 33)",
+  "link": "rgb(8, 146, 79)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "40px x2",
+   "50% x2"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 46,
+  "cssAnimationRules": 10,
+  "keyframes": 11,
+  "keyframeNames": [
+   "homeBrand_timer__AsWzM",
+   "homeHero_timer__pe063",
+   "dashboard_spin__jc276",
+   "toast_hide__JMKJX",
+   "toast_slide-in__lYwg_",
+   "toast_swipe-out__4Q1t2",
+   "adminQuery_loading__zLwJN",
+   "dropmenu_slide-up-and-fade__gII45",
+   "dropmenu_slide-right-and-fade__7GkUX",
+   "dropmenu_slide-down-and-fade__MNnXb",
+   "dropmenu_slide-left-and-fade__FHzMg"
+  ],
+  "transitionProps": [
+   "all x30",
+   "opacity x6",
+   "color x4",
+   "unset x2"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 1,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "ABOUT",
+    "changes": {
+     "opacity": [
+      "0.8",
+      "1"
+     ]
+    },
+    "transition": "opacity 0.2s"
+   },
+   {
+    "el": "BRANDS",
+    "changes": {
+     "opacity": [
+      "0.8",
+      "1"
+     ]
+    },
+    "transition": "opacity 0.2s"
+   },
+   {
+    "el": "NEWS",
+    "changes": {
+     "opacity": [
+      "0.8",
+      "1"
+     ]
+    },
+    "transition": "opacity 0.2s"
+   },
+   {
+    "el": "MEMBER",
+    "changes": {
+     "opacity": [
+      "0.8",
+      "1"
+     ]
+    },
+    "transition": "opacity 0.2s"
+   },
+   {
+    "el": "CATERING & EVENTS",
+    "changes": {
+     "opacity": [
+      "0.8",
+      "1"
+     ]
+    },
+    "transition": "opacity 0.2s"
+   },
+   {
+    "el": "CONTACT US",
+    "changes": {
+     "opacity": [
+      "0.8",
+      "1"
+     ]
+    },
+    "transition": "opacity 0.2s"
+   },
+   {
+    "el": "1",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "2",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 42,
+  "stickyBottom": false
+ }
+}

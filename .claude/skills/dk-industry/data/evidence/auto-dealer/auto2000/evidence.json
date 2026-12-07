@@ -1,0 +1,809 @@
+{
+ "url": "https://www.auto2000.co.id",
+ "slug": "www-auto2000-co-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Dealer Toyota Terbesar di Indonesia | Auto2000 Digiroom",
+ "description": "Auto2000 memberikan anda informasi, Review Produk mengenai mobil Toyota secara berkala dan selalu up to date untuk anda nikmati!",
+ "lang": "id",
+ "docHeight": 4478,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "nav",
+   "cls": "sticky top-0 h-10 lg:h-12 xl:h-11 w-full z-[55] bg-white lg:",
+   "top": 0,
+   "height": 44,
+   "heading": "",
+   "words": 8,
+   "images": 0,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "opacity-0 pointer-events-none duration-300 ease-in-out fixed",
+   "top": 0,
+   "height": 800,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "nav",
+   "cls": "sticky top-0 lg:top-[44.25px] xl:top-[43.5px] w-full z-[60] ",
+   "top": 44,
+   "height": 81,
+   "heading": "",
+   "words": 13,
+   "images": 13,
+   "svgs": 5,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 3,
+   "tag": "main",
+   "cls": "bg-white",
+   "top": 125,
+   "height": 3716,
+   "heading": "KATEGORI PILIHAN",
+   "words": 519,
+   "images": 61,
+   "svgs": 33,
+   "bgImage": false,
+   "cards": 48,
+   "buttons": 17
+  },
+  {
+   "i": 4,
+   "tag": "div",
+   "cls": "opacity-0 pointer-events-none duration-300 ease-in-out fixed",
+   "top": 0,
+   "height": 800,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "div",
+   "cls": "opacity-0 pointer-events-none duration-300 ease-in-out fixed",
+   "top": 0,
+   "height": 800,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "div",
+   "cls": "opacity-0 pointer-events-none duration-300 ease-in-out fixed",
+   "top": 0,
+   "height": 800,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 7,
+   "tag": "div",
+   "cls": "opacity-0 pointer-events-none duration-300 ease-in-out fixed",
+   "top": 0,
+   "height": 800,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 8,
+   "tag": "footer",
+   "cls": "bg-[#2C2B2B] lg:bg-reliableBlack",
+   "top": 3865,
+   "height": 614,
+   "heading": "",
+   "words": 82,
+   "images": 8,
+   "svgs": 7,
+   "bgImage": false,
+   "cards": 33,
+   "buttons": 0
+  },
+  {
+   "i": 9,
+   "tag": "div",
+   "cls": "opacity-0 pointer-events-none duration-300 ease-in-out fixed",
+   "top": 0,
+   "height": 800,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 10,
+   "tag": "div",
+   "cls": "opacity-0 pointer-events-none duration-300 ease-in-out fixed",
+   "top": 0,
+   "height": 800,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 11,
+   "tag": "div",
+   "cls": "group fixed  right-10 justify-center hidden lg:block invisib",
+   "top": 730,
+   "height": 40,
+   "heading": "",
+   "words": 2,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "KATEGORI PILIHAN",
+   "px": 24
+  },
+  {
+   "tag": "h1",
+   "text": "Kemudahan pesan & perawatan mobil Toyota online di Dealer Toyota Indonesia",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "PROMO",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Promo Toyota Hybrid",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Toyota New Rush Tampil Makin Gagah dan Sporty, Segera Miliki!",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Lebih Elegan! Toyota Calya Dapati Penyegaran Tampilan",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "AUTO2000 TERDEKAT",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "AUTO2000 AMBASADDOR",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "AUTO2000 ANGKASA",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "AUTO2000 CEMPAKA PUTIH",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "AUTO2000 GARUDA",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "HIGHLIGHT VIDEO",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "PRODUK PURNA JUAL TERLARIS",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "BERITA & TIPS",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Mobil Murah Tulungagung untuk Berbagai Kebutuhan",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Mengenal Kepala Aki Mobil Kecil dan Cara Merawatnya",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Melalui Karya Seni Lukis, Auto2000 dan Yayasan DPK Hadirkan Art Exhibition Membuka Ruang Ekspresi Inklusif Tanpa Batas",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Innova Zenix Premium Color: Pilihan Warna yang Bikin Tampil Beda",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "SELALU ADA UNTUK ANDA",
+   "px": 24
+  }
+ ],
+ "nav": [
+  "Hubungi Kami",
+  "Keranjang",
+  "Masuk / Daftar",
+  "MOBIL BARU",
+  "PURNA JUAL",
+  "PROMO",
+  "TEST DRIVE",
+  "MOBIL BEKAS",
+  "DEALER TOYOTA",
+  "REVIEW PRODUK"
+ ],
+ "ctas": [
+  {
+   "text": "SUBMIT",
+   "bg": "rgb(211, 210, 210)",
+   "color": "rgb(255, 254, 254)",
+   "radius": "4px",
+   "h": 56,
+   "above": false
+  },
+  {
+   "text": "MINTA PENAWARAN",
+   "bg": "rgb(35, 31, 32)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "4px",
+   "h": 52,
+   "above": false
+  },
+  {
+   "text": "SUBMIT",
+   "bg": "rgb(211, 210, 210)",
+   "color": "rgb(255, 254, 254)",
+   "radius": "4px",
+   "h": 56,
+   "above": false
+  },
+  {
+   "text": "Tanya Tasia",
+   "bg": "rgb(213, 209, 217)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "10px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "SUBMIT",
+   "bg": "rgb(204, 204, 204)",
+   "color": "rgb(255, 254, 254)",
+   "radius": "4px",
+   "h": 56,
+   "above": false
+  }
+ ],
+ "prices": [
+  "Rp475.400.000",
+  "Rp80.000"
+ ],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "text",
+     "name": "input-full-name",
+     "ph": "Nama Depan dan Belakang",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "number",
+     "name": "input-phone-number",
+     "ph": "XXX-XXX-XXX",
+     "label": "",
+     "inputmode": "numeric",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "branch-dd-estimated-buy-car",
+     "ph": "Periode Pembelian",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "product-dd-province",
+     "ph": "Pilih Provinsi",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "product-dd-city",
+     "ph": "Pilih Kota",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "checkbox",
+     "name": "cb-syarat",
+     "ph": "",
+     "label": "Saya setuju untuk menerima program promo",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": ""
+  },
+  {
+   "fields": [
+    {
+     "type": "text",
+     "name": "input-full-name",
+     "ph": "Nama Depan dan Belakang",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "number",
+     "name": "input-phone-number",
+     "ph": "XXX-XXX-XXX",
+     "label": "",
+     "inputmode": "numeric",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "branch-dd-selected-car",
+     "ph": "Pilih Mobil",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "branch-dd-estimated-buy-car",
+     "ph": "Periode Pembelian",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "product-dd-province",
+     "ph": "Pilih Provinsi",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "product-dd-city",
+     "ph": "Pilih Kota",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "checkbox",
+     "name": "cb-syarat",
+     "ph": "",
+     "label": "Saya setuju untuk menerima program promo",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": ""
+  },
+  {
+   "fields": [
+    {
+     "type": "email",
+     "name": "footer-subcribe-email",
+     "ph": "Email Anda",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": ""
+  },
+  {
+   "fields": [
+    {
+     "type": "hidden",
+     "name": "CID",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "SID",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "session_id",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "f",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "p",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "a",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "el",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "endlink",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "llid",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "c",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "counted",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "inp_9781",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "inp_9782",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "inp_9783",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "inp_9784",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "inp_6454",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "inp_1",
+     "ph": "Nama Depan dan Belakang",
+     "label": "",
+     "inputmode": "",
+     "required": true
+    },
+    {
+     "type": "number",
+     "name": "inp_15",
+     "ph": "8XX-XXX-XXX",
+     "label": "",
+     "inputmode": "numeric",
+     "required": true
+    },
+    {
+     "type": "hidden",
+     "name": "inp_6451",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": true
+    },
+    {
+     "type": "hidden",
+     "name": "inp_6452",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": true
+    },
+    {
+     "type": "hidden",
+     "name": "inp_5106",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": true
+    },
+    {
+     "type": "hidden",
+     "name": "inp_6460",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": true
+    },
+    {
+     "type": "hidden",
+     "name": "inp_6453",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "inp_6464",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": true
+    },
+    {
+     "type": "hidden",
+     "name": "inp_6459",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "select-one",
+     "name": "inp_6420",
+     "ph": "",
+     "label": "carmaterialcode",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "checkbox",
+     "name": "cb-syarat",
+     "ph": "",
+     "label": "Saya setuju untuk menerima program promo",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "https://suite27.emarsys.net/u/register.php"
+  }
+ ],
+ "images": {
+  "count": 70,
+  "withAlt": 70,
+  "lazy": 66,
+  "svgInline": 79,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://auto2000.co.id/_next/static/media/Auto2000.14hr0acfm4vos.svg",
+    "w": 125,
+    "h": 40,
+    "alt": "logo"
+   },
+   {
+    "src": "https://auto2000.co.id/_next/image?url=https%3A%2F%2Fastradigitaldigiroomprd.blob.core.windows.net%2Fstorage-prd-001%2F20261021T140325813ZWh",
+    "w": 1280,
+    "h": 325,
+    "alt": "banner homepage 5"
+   },
+   {
+    "src": "https://auto2000.co.id/_next/image?url=https%3A%2F%2Fastradigitaldigiroomprd.blob.core.windows.net%2Fstorage-prd-001%2F20261021T142447840ZHo",
+    "w": 1280,
+    "h": 325,
+    "alt": "banner homepage 1"
+   },
+   {
+    "src": "https://auto2000.co.id/_next/image?url=https%3A%2F%2Fastradigitaldigiroomprd.blob.core.windows.net%2Fstorage-prd-001%2F20261120T075839173ZZA",
+    "w": 1280,
+    "h": 324,
+    "alt": "banner homepage 2"
+   },
+   {
+    "src": "https://auto2000.co.id/_next/image?url=https%3A%2F%2Fastradigitaldigiroomprd.blob.core.windows.net%2Fstorage-prd-001%2F20261115T221708428ZBa",
+    "w": 1280,
+    "h": 324,
+    "alt": "banner homepage 3"
+   },
+   {
+    "src": "https://auto2000.co.id/_next/image?url=https%3A%2F%2Fastradigitaldigiroomprd.blob.core.windows.net%2Fstorage-prd-001%2F20261130T042021787Zwe",
+    "w": 1280,
+    "h": 324,
+    "alt": "banner homepage 4"
+   },
+   {
+    "src": "https://auto2000.co.id/_next/image?url=https%3A%2F%2Fastradigitaldigiroomprd.blob.core.windows.net%2Fstorage-prd-001%2F20261021T140325813ZWh",
+    "w": 1280,
+    "h": 325,
+    "alt": "banner homepage 5"
+   },
+   {
+    "src": "https://auto2000.co.id/_next/image?url=https%3A%2F%2Fastradigitaldigiroomprd.blob.core.windows.net%2Fstorage-prd-001%2F20261021T142447840ZHo",
+    "w": 1280,
+    "h": 325,
+    "alt": "banner homepage 1"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Montserrat",
+  "headingPx": 16,
+  "headingWeight": "400",
+  "headingTransform": "none",
+  "body": "Montserrat",
+  "bodyPx": 12,
+  "mono": [],
+  "ratio": 1.3
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(35, 31, 32)",
+  "primaryCta": "rgb(211, 210, 210)"
+ },
+ "surface": {
+  "radii": [
+   "4px x3"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 65,
+  "cssAnimationRules": 30,
+  "keyframes": 35,
+  "keyframeNames": [
+   "floatAnimation",
+   "stroke",
+   "scale",
+   "fill",
+   "stroke",
+   "scale",
+   "fill",
+   "fadeIn",
+   "slideIn",
+   "slideUp",
+   "spin",
+   "pulse"
+  ],
+  "transitionProps": [
+   "stroke-dashoffset x23",
+   "background x14",
+   "opacity x10",
+   "stroke-dasharray x10"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 1,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 2,
+  "scrollRevealElements": 2,
+  "hoverProbe": [
+   {
+    "el": "DIV.",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 12,
+  "stickyBottom": true
+ }
+}

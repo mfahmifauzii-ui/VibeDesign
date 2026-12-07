@@ -1,0 +1,418 @@
+{
+ "url": "https://www.toyota.astra.co.id",
+ "slug": "www-toyota-astra-co-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "PT. Toyota-Astra Motor | Mobil Terbaik Keluarga Indonesia",
+ "description": "Website resmi Toyota Indonesia. Mobil terbaik, irit, dengan pelayanan purna jual terbaik dan jaringan dealer dan bengkel terluas di Indonesia.",
+ "lang": "id",
+ "docHeight": 3133,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "footer",
+   "cls": "footer-container",
+   "top": 2630,
+   "height": 503,
+   "heading": "",
+   "words": 81,
+   "images": 15,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 19
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "Pilih Mobil",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "Discover The Latest",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "Daftar Harga GR Parts Untuk Tiga Sports Car GR Pure di Indonesia, Bisa Beli dan Pasang Dimana?",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Sebab New Veloz Hybrid EV Sebagai Mobil Hybrid Terbaik Terpilih Sebagai FORWOT Car of The Year 2026",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Tahapan Serah Terima Setelah Membeli Mobil Baru Toyota",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Mitos atau Fakta, Mobil Hybrid Toyota yang Baru Dibeli Masih Butuh Inreyen?",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Cara Aktivasi T Intouch, In Car WiFi Hotspot dan Connected Head Unit di Mobil Toyota",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Harga Tidak Naik, New Toyota Rush Pertahankan Karakter Tangguh dan Sporty yang Menjadi Ciri Khasnya",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Bisa Menyalakan Mesin dan AC serta Kirim SOS, Berapa Harga New Toyota Kijang Innova Zenix Gasoline dan Hybrid EV Sekarang?",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "TOYOTA GAZOO Racing Rebut Gelar Juara Dunia Pembalap World Rally-Raid Championship 2026 Secara Dramatis",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Jangan Pindah Lajur atau Rem Mendadak, Begini Cara Aman Melewati Jalan Berlubang",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Waspada Genangan Air Setelah Hujan, Lewati dengan Aman Agar Tidak Celaka",
+   "px": 16
+  }
+ ],
+ "nav": [
+  "Toyota Electrified",
+  "Gazoo Racing",
+  "Login"
+ ],
+ "ctas": [
+  {
+   "text": "Models",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(33, 37, 41)",
+   "radius": "800px",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "Shop Now",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(33, 37, 41)",
+   "radius": "800px",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "Ownership",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(33, 37, 41)",
+   "radius": "800px",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "Discover Toyota",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(33, 37, 41)",
+   "radius": "800px",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "ID",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(235, 10, 30)",
+   "radius": "0px",
+   "h": 24,
+   "above": true
+  },
+  {
+   "text": "EN",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(34, 34, 34)",
+   "radius": "0px",
+   "h": 24,
+   "above": true
+  },
+  {
+   "text": "Jelajahi Sekarang",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 41,
+   "above": true
+  },
+  {
+   "text": "Previous",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 622,
+   "above": true
+  },
+  {
+   "text": "Next",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 622,
+   "above": true
+  },
+  {
+   "text": "MPV",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "SUV",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(119, 119, 119)",
+   "radius": "0px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "Hatchback",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(119, 119, 119)",
+   "radius": "0px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "Sedan",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(119, 119, 119)",
+   "radius": "0px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "Commercial",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(119, 119, 119)",
+   "radius": "0px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "SEMUA",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 26,
+   "above": false
+  },
+  {
+   "text": "ELECTRIFIED",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 26,
+   "above": false
+  },
+  {
+   "text": "All",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 44,
+   "above": false
+  },
+  {
+   "text": "News & Event",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(119, 119, 119)",
+   "radius": "0px",
+   "h": 44,
+   "above": false
+  },
+  {
+   "text": "Insight",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(119, 119, 119)",
+   "radius": "0px",
+   "h": 44,
+   "above": false
+  },
+  {
+   "text": "Electrified",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(119, 119, 119)",
+   "radius": "0px",
+   "h": 44,
+   "above": false
+  },
+  {
+   "text": "Gazoo Racing",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(119, 119, 119)",
+   "radius": "0px",
+   "h": 44,
+   "above": false
+  },
+  {
+   "text": "Tips",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(119, 119, 119)",
+   "radius": "0px",
+   "h": 44,
+   "above": false
+  },
+  {
+   "text": "Artikel Lain",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(33, 37, 41)",
+   "radius": "100px",
+   "h": 39,
+   "above": false
+  }
+ ],
+ "prices": [
+  "Rp170.700.000",
+  "Rp475.400.000",
+  "Rp437.700.000",
+  "Rp244.200.000",
+  "Rp303.000.000",
+  "Rp417.800.000",
+  "Rp632.700.000",
+  "Rp1.288.000.000",
+  "Rp1.388.000.000",
+  "Rp1.652.100.000",
+  "Rp1.872.800.000"
+ ],
+ "forms": [],
+ "images": {
+  "count": 53,
+  "withAlt": 40,
+  "lazy": 28,
+  "svgInline": 14,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://d1g6w7sntckt92.cloudfront.net/public/tam_assets/1786612658_Sticky%20HiRes.png",
+    "w": 120,
+    "h": 147,
+    "alt": "Veloz Hybrid EV Book Icon"
+   },
+   {
+    "src": "https://www.toyota.astra.co.id/assets/svg/LogoDark.svg",
+    "w": 113,
+    "h": 35,
+    "alt": "Toyota Logo"
+   },
+   {
+    "src": "https://www.toyota.astra.co.id/assets/svg/searchDark.svg",
+    "w": 25,
+    "h": 24,
+    "alt": "Toyota Search"
+   },
+   {
+    "src": "https://www.toyota.astra.co.id/assets/svg/toyota_locationDark.svg",
+    "w": 25,
+    "h": 24,
+    "alt": "Toyota Location"
+   },
+   {
+    "src": "https://www.toyota.astra.co.id/assets/svg/VectorDark.svg",
+    "w": 27,
+    "h": 27,
+    "alt": "Toyota Login"
+   },
+   {
+    "src": "https://d1g6w7sntckt92.cloudfront.net/public/images/banner_images/zenix_web_banner_desktop.webp",
+    "w": 1280,
+    "h": 622,
+    "alt": "New Kijang Innova Zennix Hybrid EV Q Modellista Type"
+   },
+   {
+    "src": "https://www.toyota.astra.co.id/assets/img/gr-logo-gray.png",
+    "w": 80,
+    "h": 24,
+    "alt": "Toyota GR"
+   },
+   {
+    "src": "https://d1g6w7sntckt92.cloudfront.net/public/images/car_image/qps3MrQ1Q41YYUOORP69F6d53verSOKSlcoRWfkI.webp",
+    "w": 126,
+    "h": 73,
+    "alt": "New Calya"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "ToyotaType-Book",
+  "headingPx": 40,
+  "headingWeight": "500",
+  "headingTransform": "none",
+  "body": "ToyotaType-Book",
+  "bodyPx": 14,
+  "mono": [
+   "ToyotaType-Book"
+  ],
+  "ratio": 2.9
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(33, 37, 41)",
+  "link": "rgb(13, 110, 253)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "6px x25",
+   "5px x7",
+   "50% x6",
+   "0px 0px 5px 5px x6"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0.05) 0px 4px 10px 0px x18"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 111,
+  "cssAnimationRules": 28,
+  "keyframes": 29,
+  "keyframeNames": [
+   "fa-beat",
+   "fa-bounce",
+   "fa-fade",
+   "fa-beat-fade",
+   "fa-flip",
+   "fa-shake",
+   "fa-spin",
+   "rotate",
+   "progress-bar-stripes",
+   "spinner-border",
+   "spinner-grow",
+   "placeholder-glow"
+  ],
+  "transitionProps": [
+   "none x37",
+   "all x16",
+   "transform x15",
+   "background-color x11"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 1,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": []
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 28,
+  "stickyBottom": false
+ }
+}

@@ -1,0 +1,465 @@
+{
+ "url": "https://www.summarecon.com",
+ "slug": "www-summarecon-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Summarecon Agung - Wonderful World Wonderful Life | Property Development, Investment and Management in Indonesia",
+ "description": "Summarecon Agung, one of the leading property players in Indonesia, especially in the development of townships. Also in Property Management Leisure, Hospitality",
+ "lang": "en",
+ "docHeight": 3379,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "header-light header-navigation-light",
+   "top": 0,
+   "height": 70,
+   "heading": "",
+   "words": 11,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 10,
+   "buttons": 1
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "p-t-40 p-b-0",
+   "top": 924,
+   "height": 550,
+   "heading": "",
+   "words": 56,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "page-title-parallax-home text-dark p-b-50 p-t-50",
+   "top": 1474,
+   "height": 526,
+   "heading": "",
+   "words": 38,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 5,
+   "buttons": 5
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "p-b-0 p-t-40",
+   "top": 2000,
+   "height": 609,
+   "heading": "",
+   "words": 97,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "no-padding",
+   "top": 2609,
+   "height": 285,
+   "heading": "Samasta Lifestyle Village",
+   "words": 45,
+   "images": 10,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "footer",
+   "cls": "background-footer",
+   "top": 2894,
+   "height": 485,
+   "heading": "",
+   "words": 69,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 25,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h3",
+   "text": "Samasta Lifestyle Village",
+   "px": 26
+  },
+  {
+   "tag": "h3",
+   "text": "Summarecon Crown Gading",
+   "px": 26
+  },
+  {
+   "tag": "h3",
+   "text": "Summarecon Bogor",
+   "px": 26
+  },
+  {
+   "tag": "h3",
+   "text": "Summarecon Kelapa Gading",
+   "px": 26
+  },
+  {
+   "tag": "h3",
+   "text": "Summarecon Serpong",
+   "px": 26
+  },
+  {
+   "tag": "h3",
+   "text": "Summarecon Bekasi",
+   "px": 26
+  },
+  {
+   "tag": "h3",
+   "text": "Summarecon Bandung",
+   "px": 26
+  },
+  {
+   "tag": "h3",
+   "text": "Summarecon Emerald Karawang",
+   "px": 26
+  },
+  {
+   "tag": "h3",
+   "text": "Summarecon Mutiara Makassar",
+   "px": 26
+  },
+  {
+   "tag": "h3",
+   "text": "Summarecon Tangerang",
+   "px": 26
+  }
+ ],
+ "nav": [
+  "PROFILE",
+  "BUSINESS",
+  "INVESTOR INFO",
+  "EDUCATION",
+  "CSR",
+  "MEDIA",
+  "CAREER",
+  "CONTACT US",
+  "EN"
+ ],
+ "ctas": [
+  {
+   "text": "OTHERS",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(242, 111, 33)",
+   "radius": "3px",
+   "h": 27,
+   "above": false
+  },
+  {
+   "text": "Property Developments",
+   "bg": "rgba(255, 255, 255, 0.6)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 69,
+   "above": false
+  },
+  {
+   "text": "Property Investments",
+   "bg": "rgba(255, 255, 255, 0.6)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 69,
+   "above": false
+  },
+  {
+   "text": "Leisure & Hospitality",
+   "bg": "rgba(255, 255, 255, 0.6)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 69,
+   "above": false
+  },
+  {
+   "text": "Education",
+   "bg": "rgba(255, 255, 255, 0.6)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 69,
+   "above": false
+  },
+  {
+   "text": "Property Management",
+   "bg": "rgba(255, 255, 255, 0.6)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 69,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "text",
+     "name": "q",
+     "ph": "Start typing & press  &quot;Enter&quot;",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "https://www.summarecon.com/search"
+  }
+ ],
+ "images": {
+  "count": 26,
+  "withAlt": 26,
+  "lazy": 0,
+  "svgInline": 0,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://www.summarecon.com/assets/images/summarecon/sa%20logo%20fullcolor.svg",
+    "w": 139,
+    "h": 55,
+    "alt": "Summarecon Agung"
+   },
+   {
+    "src": "https://www.summarecon.com/images/article/Summarecon-Discovery.jpg",
+    "w": 1280,
+    "h": 853,
+    "alt": "Summarecon Discovery"
+   },
+   {
+    "src": "https://www.summarecon.com/images/article/Summarecon-(Wellground).jpg",
+    "w": 1280,
+    "h": 853,
+    "alt": "Banner Wellground"
+   },
+   {
+    "src": "https://www.summarecon.com/images/article/Summarecon-(The%20Soultan).jpg",
+    "w": 1280,
+    "h": 853,
+    "alt": "Banner The Soultan"
+   },
+   {
+    "src": "https://www.summarecon.com/images/article/50th%20Summarecon%20web.jpg",
+    "w": 1280,
+    "h": 853,
+    "alt": "50th Anniversary"
+   },
+   {
+    "src": "https://www.summarecon.com/images/article/3.jpg",
+    "w": 1280,
+    "h": 853,
+    "alt": "Banner Home 6"
+   },
+   {
+    "src": "https://www.summarecon.com/images/article/5.jpg",
+    "w": 1280,
+    "h": 853,
+    "alt": "Banner Home 1"
+   },
+   {
+    "src": "https://www.summarecon.com/images/article/1.jpg",
+    "w": 1280,
+    "h": 854,
+    "alt": "Banner Home 2"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "",
+  "headingPx": 0,
+  "headingWeight": "",
+  "headingTransform": "",
+  "body": "Open Sans",
+  "bodyPx": 14,
+  "mono": [],
+  "ratio": 0
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(51, 51, 51)",
+  "link": "rgb(17, 17, 17)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "3px x1",
+   "4px 0px 0px 4px x1"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0.05) 0px 0px 10px 0px x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 137,
+  "cssAnimationRules": 88,
+  "keyframes": 172,
+  "keyframeNames": [
+   "progress-bar-stripes",
+   "progress-bar-stripes",
+   "fa-spin",
+   "fa-spin",
+   "bounce",
+   "bounce",
+   "flash",
+   "flash",
+   "pulse",
+   "pulse",
+   "rubberBand",
+   "rubberBand"
+  ],
+  "transitionProps": [
+   "all x55",
+   "transform x45",
+   "opacity x44",
+   "color x5"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 2,
+  "hoverProbe": [
+   {
+    "el": "A.active",
+    "changes": {},
+    "transition": "0.3s ease-in-out"
+   },
+   {
+    "el": "PROFILE",
+    "changes": {},
+    "transition": "0.3s ease-in-out"
+   },
+   {
+    "el": "Company Overview",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgba(211, 211, 211, 0.1)"
+     ],
+     "color": [
+      "rgb(17, 17, 17)",
+      "rgb(51, 51, 51)"
+     ],
+     "borderColor": [
+      "rgb(17, 17, 17)",
+      "rgb(51, 51, 51)"
+     ]
+    },
+    "transition": "padding 0.3s ease-in-out"
+   },
+   {
+    "el": "History & Milestones",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgba(211, 211, 211, 0.1)"
+     ],
+     "color": [
+      "rgb(17, 17, 17)",
+      "rgb(51, 51, 51)"
+     ],
+     "borderColor": [
+      "rgb(17, 17, 17)",
+      "rgb(51, 51, 51)"
+     ]
+    },
+    "transition": "padding 0.3s ease-in-out"
+   },
+   {
+    "el": "Purpose",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgba(211, 211, 211, 0.1)"
+     ],
+     "color": [
+      "rgb(17, 17, 17)",
+      "rgb(51, 51, 51)"
+     ],
+     "borderColor": [
+      "rgb(17, 17, 17)",
+      "rgb(51, 51, 51)"
+     ]
+    },
+    "transition": "padding 0.3s ease-in-out"
+   },
+   {
+    "el": "Core Values",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgba(211, 211, 211, 0.1)"
+     ],
+     "color": [
+      "rgb(17, 17, 17)",
+      "rgb(51, 51, 51)"
+     ],
+     "borderColor": [
+      "rgb(17, 17, 17)",
+      "rgb(51, 51, 51)"
+     ]
+    },
+    "transition": "padding 0.3s ease-in-out"
+   },
+   {
+    "el": "Vision & Mission",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgba(211, 211, 211, 0.1)"
+     ],
+     "color": [
+      "rgb(17, 17, 17)",
+      "rgb(51, 51, 51)"
+     ],
+     "borderColor": [
+      "rgb(17, 17, 17)",
+      "rgb(51, 51, 51)"
+     ]
+    },
+    "transition": "padding 0.3s ease-in-out"
+   },
+   {
+    "el": "Awards & Recognitions",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgba(211, 211, 211, 0.1)"
+     ],
+     "color": [
+      "rgb(17, 17, 17)",
+      "rgb(51, 51, 51)"
+     ],
+     "borderColor": [
+      "rgb(17, 17, 17)",
+      "rgb(51, 51, 51)"
+     ]
+    },
+    "transition": "padding 0.3s ease-in-out"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 13,
+  "stickyBottom": false
+ }
+}

@@ -1,0 +1,518 @@
+{
+ "url": "https://daihatsu.co.id",
+ "slug": "daihatsu-co-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Daihatsu Indonesia - Merk Mobil Keluarga Terbaik, Mobil Terlaris 2026",
+ "description": "Website resmi Daihatsu Indonesia. Mobil terbaik, irit, dengan pelayanan purna jual terbaik dan bengkel terluas di Indonesia",
+ "lang": "id-ID",
+ "docHeight": 4590,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "swiper swiper-initialized swiper-horizontal h-min w-full mb-",
+   "top": 73,
+   "height": 722,
+   "heading": "",
+   "words": 1,
+   "images": 22,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "max-w-[1440px] mx-auto px-4 lg:px-20 lg:py-8",
+   "top": 819,
+   "height": 969,
+   "heading": "Rekomendasi Terbaik untuk Kendaraanmu",
+   "words": 284,
+   "images": 10,
+   "svgs": 20,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "max-w-[1440px] mx-auto relative p-4 lg:px-[120px] lg:py-8 ov",
+   "top": 1788,
+   "height": 762,
+   "heading": "Jelajah Daihatsu",
+   "words": 39,
+   "images": 5,
+   "svgs": 11,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "max-w-[1440px] mx-auto lg:px-[120px] lg:py-8",
+   "top": 2550,
+   "height": 550,
+   "heading": "Daihatsu Memudahkan Setiap Langkah",
+   "words": 11,
+   "images": 3,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "max-w-[1440px] mx-auto relative p-6 lg:px-[120px] lg:py-8",
+   "top": 3100,
+   "height": 731,
+   "heading": "Info Daihatsu",
+   "words": 144,
+   "images": 3,
+   "svgs": 3,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 3
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h3",
+   "text": "Rekomendasi Terbaik untuk Kendaraanmu",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "Rocky e-Smart Hybrid",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "New Terios",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "All New Xenia",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "New Sigra",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "New Rocky",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "New Sirion",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "All New Ayla",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Luxio",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Gran Max Minibus",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Gran Max Pick Up",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Jelajah Daihatsu",
+   "px": 42
+  },
+  {
+   "tag": "h3",
+   "text": "Research & Development dari Indonesia untuk Indonesia",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "Jadilah bagian dari Daihatsu Indonesia",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Selanjutnya Ketahui Lebih Detail Tentang Kami",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Komunitas Sahabat Daihatsu",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "Lindungi Penyu & Laut",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Daihatsu Memudahkan Setiap Langkah",
+   "px": 42
+  },
+  {
+   "tag": "h3",
+   "text": "Mudah Punya",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Mudah Pakai",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Mudah Jual Kembali",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Info Daihatsu",
+   "px": 42
+  },
+  {
+   "tag": "h3",
+   "text": "Daihatsu Raih Penghargaan Layanan Purnajual Terbaik di FORWOT Car of The Year 2026",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Astra Daihatsu Perluas Jaringan di Jawa Timur, Resmikan Outlet Baru di Mojokerto",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Wujudkan Komitmen “Semua Jadi Mudah”, Daihatsu Raih Penghargaan detikcom Awards 2026",
+   "px": 18
+  }
+ ],
+ "nav": [
+  "Profil Perusahaan",
+  "Sustainability",
+  "Good Corporate Governance",
+  "CSR",
+  "Penghargaan",
+  "FAQ",
+  "Hubungi Kami",
+  "Manufaktur",
+  "Rocky e-Smart Hybrid",
+  "New Terios",
+  "All New Xenia",
+  "New Sigra",
+  "New Rocky",
+  "New Sirion"
+ ],
+ "ctas": [
+  {
+   "text": "Tentang Daihatsu",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(41, 41, 41)",
+   "radius": "8px",
+   "h": 41,
+   "above": true
+  },
+  {
+   "text": "Produk",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(41, 41, 41)",
+   "radius": "8px",
+   "h": 41,
+   "above": true
+  },
+  {
+   "text": "Layanan",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(41, 41, 41)",
+   "radius": "8px",
+   "h": 41,
+   "above": true
+  },
+  {
+   "text": "Purna Jual",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(41, 41, 41)",
+   "radius": "8px",
+   "h": 41,
+   "above": true
+  },
+  {
+   "text": "Info Daihatsu",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(41, 41, 41)",
+   "radius": "8px",
+   "h": 41,
+   "above": true
+  },
+  {
+   "text": "BERITA",
+   "bg": "rgb(219, 0, 29)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "9999px",
+   "h": 35,
+   "above": false
+  },
+  {
+   "text": "KEGIATAN",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(41, 41, 41)",
+   "radius": "9999px",
+   "h": 35,
+   "above": false
+  },
+  {
+   "text": "TIPS SAHABAT",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(41, 41, 41)",
+   "radius": "9999px",
+   "h": 35,
+   "above": false
+  },
+  {
+   "text": "Layanan",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(41, 41, 41)",
+   "radius": "0px",
+   "h": 56,
+   "above": true
+  }
+ ],
+ "prices": [
+  "Rp 299.850.000",
+  "Rp 249.450.000",
+  "Rp 282.350.000",
+  "Rp 292.350.000",
+  "Rp 305.150.000",
+  "Rp 261.400.000",
+  "Rp 229.650.000",
+  "Rp 232.850.000",
+  "Rp 243.850.000",
+  "Rp 261.050.000",
+  "Rp 285.350.000",
+  "Rp 144.200.000",
+  "Rp 154.800.000",
+  "Rp 162.500.000",
+  "Rp 168.100.000",
+  "Rp 171.200.000",
+  "Rp 173.000.000",
+  "Rp 215.800.000",
+  "Rp 229.900.000",
+  "Rp 254.150.000"
+ ],
+ "forms": [],
+ "images": {
+  "count": 35,
+  "withAlt": 35,
+  "lazy": 0,
+  "svgInline": 62,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://daihatsu.co.id/_nuxt/daihatsu-logo.BbT9teEy.svg",
+    "w": 120,
+    "h": 40,
+    "alt": "Logo Daihatsu"
+   },
+   {
+    "src": "https://cms-2023.daihatsu.co.id/cdn-cgi/image/w=1920,q=85/assets/8fecdeff-a935-40fb-b5b7-9aa1f78878d5",
+    "w": 1280,
+    "h": 720,
+    "alt": "Awwards SJM 26"
+   },
+   {
+    "src": "https://cms-2023.daihatsu.co.id/cdn-cgi/image/w=1920,q=85/assets/0435db32-08ce-474c-97c8-25fd3fd37517",
+    "w": 1280,
+    "h": 720,
+    "alt": "Daifest 2026"
+   },
+   {
+    "src": "https://cms-2023.daihatsu.co.id/cdn-cgi/image/w=1920,q=85/assets/6bdbc6db-bdff-4008-862d-697c4f994b9e",
+    "w": 1280,
+    "h": 722,
+    "alt": "KV-Rocky-Hybrid"
+   },
+   {
+    "src": "https://cms-2023.daihatsu.co.id/cdn-cgi/image/w=1920,q=85/assets/ab834aa0-66b4-4c0b-99d0-cedad253fc83",
+    "w": 1280,
+    "h": 569,
+    "alt": "New Rocky"
+   },
+   {
+    "src": "https://cms-2023.daihatsu.co.id/cdn-cgi/image/w=1920,q=85/assets/1b12687e-d5f5-43c8-860b-fbc117d6df6d",
+    "w": 1280,
+    "h": 569,
+    "alt": "GM 1.5 Blindvan"
+   },
+   {
+    "src": "https://cms-2023.daihatsu.co.id/cdn-cgi/image/w=1920,q=85/assets/85cc2ac0-6f9a-41bd-b782-9ceb094ee9c2",
+    "w": 1280,
+    "h": 569,
+    "alt": "KV Terios"
+   },
+   {
+    "src": "https://cms-2023.daihatsu.co.id/cdn-cgi/image/w=1920,q=85/assets/f0005ec6-aacb-4b0d-8667-8cc10eb3e6bc",
+    "w": 1280,
+    "h": 569,
+    "alt": "KV Xenia"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Plus Jakarta Sans",
+  "headingPx": 42,
+  "headingWeight": "500",
+  "headingTransform": "none",
+  "body": "Plus Jakarta Sans",
+  "bodyPx": 14,
+  "mono": [],
+  "ratio": 3
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(41, 41, 41)",
+  "link": "rgb(41, 41, 41)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "0px 0px 150px x12",
+   "10px x11",
+   "8px x7",
+   "9999px x5"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 29,
+  "cssAnimationRules": 6,
+  "keyframes": 6,
+  "keyframeNames": [
+   "bounce",
+   "spin",
+   "bounce",
+   "spin",
+   "swiper-preloader-spin",
+   "swiper-preloader-spin"
+  ],
+  "transitionProps": [
+   "transform x18",
+   "opacity x10",
+   "color x4",
+   "background-color x4"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 4,
+  "libs": [
+   "AOS"
+  ],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 1,
+  "hoverProbe": [
+   {
+    "el": "Tentang Daihatsu",
+    "changes": {
+     "color": [
+      "rgb(41, 41, 41)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Produk",
+    "changes": {
+     "color": [
+      "rgb(41, 41, 41)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Layanan",
+    "changes": {
+     "color": [
+      "rgb(41, 41, 41)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Purna Jual",
+    "changes": {
+     "color": [
+      "rgb(41, 41, 41)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Info Daihatsu",
+    "changes": {
+     "color": [
+      "rgb(41, 41, 41)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "BUTTON.rounded-full p-3 bg-white text",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "BERITA",
+    "changes": {},
+    "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0."
+   },
+   {
+    "el": "KEGIATAN",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(219, 0, 29)"
+     ],
+     "color": [
+      "rgb(41, 41, 41)",
+      "rgb(255, 255, 255)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(219, 0, 29)"
+     ]
+    },
+    "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0."
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 16,
+  "stickyBottom": true
+ }
+}

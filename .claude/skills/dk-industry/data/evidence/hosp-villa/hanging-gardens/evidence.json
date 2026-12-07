@@ -1,0 +1,781 @@
+{
+ "url": "https://www.hanginggardensofbali.com",
+ "slug": "www-hanginggardensofbali-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Luxury Ubud Resorts | Private Pool Villas | Bali Luxury Resort",
+ "description": "Luxury, simplicity, and boundless beauty — where wild meets refined. Leave with not just memories, but a lasting sense of serenity. Book your tropical escape now.",
+ "lang": "en",
+ "docHeight": 9167,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "section",
+   "cls": "",
+   "top": 820,
+   "height": 160,
+   "heading": "",
+   "words": 1,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "page-description mb-5",
+   "top": 1028,
+   "height": 882,
+   "heading": "Hanging Gardens of Bali: Beyond the Ordinary",
+   "words": 215,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "featured mt-10",
+   "top": 1950,
+   "height": 670,
+   "heading": "EXCLUSIVE BALI JUNGLE RESORT WITH PRIVATE POOLS",
+   "words": 155,
+   "images": 4,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 6,
+   "buttons": 12
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "featured mt-10 border border-gray-800 rounded-lg p-6 bg-whit",
+   "top": 2660,
+   "height": 991,
+   "heading": "",
+   "words": 74,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "featured mt-10",
+   "top": 3692,
+   "height": 598,
+   "heading": "SIGNATURE EXPERIENCES",
+   "words": 309,
+   "images": 8,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 14,
+   "buttons": 8
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "featured lg:mb-28",
+   "top": 4338,
+   "height": 818,
+   "heading": "UNLOCK EXCLUSIVE OFFERS TODAY",
+   "words": 218,
+   "images": 4,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 6,
+   "buttons": 12
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "featured mb-10",
+   "top": 5268,
+   "height": 566,
+   "heading": "DINING",
+   "words": 262,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 3,
+   "buttons": 1
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "featured mb-10",
+   "top": 5882,
+   "height": 594,
+   "heading": "SPA COLLECTION",
+   "words": 222,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 3,
+   "buttons": 1
+  },
+  {
+   "i": 8,
+   "tag": "section",
+   "cls": "featured mb-10",
+   "top": 6524,
+   "height": 582,
+   "heading": "EXPLORE NEARBY WONDERS",
+   "words": 98,
+   "images": 7,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 12,
+   "buttons": 7
+  },
+  {
+   "i": 9,
+   "tag": "section",
+   "cls": "featured mb-10",
+   "top": 7154,
+   "height": 602,
+   "heading": "EXPERIENCES",
+   "words": 496,
+   "images": 12,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 22,
+   "buttons": 12
+  },
+  {
+   "i": 10,
+   "tag": "section",
+   "cls": "featured py-20",
+   "top": 7796,
+   "height": 724,
+   "heading": "",
+   "words": 400,
+   "images": 0,
+   "svgs": 22,
+   "bgImage": false,
+   "cards": 4,
+   "buttons": 7
+  },
+  {
+   "i": 11,
+   "tag": "section",
+   "cls": "newsletter-full",
+   "top": 8520,
+   "height": 204,
+   "heading": "Subscribe to Our Newsletter",
+   "words": 12,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Hanging Gardens of Bali: Beyond the Ordinary",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "An Iconic 5-Star Bali Resort Like No Other",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "EXCLUSIVE BALI JUNGLE RESORT WITH PRIVATE POOLS",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Signature Pool Villa",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Panoramic Pool Villa",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Two-Bedroom Pool Villa",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Riverside Pool Villa",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "SIGNATURE EXPERIENCES",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Secret Romantic Dinner",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Sacred Bali & Temple Rituals",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Spa by the River Experience",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Award-Winning Infinity Pool",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Romance Under The Stars",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Romance In Bloom",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "A Floating Feast",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Personal Dedicated VIP Butler",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "UNLOCK EXCLUSIVE OFFERS TODAY",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Stay Longer in Paradise",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Jungle Wellness Escape",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Honeymoon & Romance",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "A Season of Abundance",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "DINING",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Three Elements Restaurant",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Three Elements Bar & Lounge",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "The Spa Café",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "SPA COLLECTION",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Spa by the River",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Balinese Bliss: Traditional Massage",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Balinese Wellness Sacred Retreat",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "EXPLORE NEARBY WONDERS",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Sunrise Jeep Tour",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "ATV Ride Through the Jungle",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Rafting on the Ayung River",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Bali's Stunning Waterfalls",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Visit the Ubud Market",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Explore the Pristine Rice Fields",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Bali's Scenic Highland Retreat",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "EXPERIENCES",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Sound Healing",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Vinyasa Yoga",
+   "px": 18
+  }
+ ],
+ "nav": [
+  "RESERVE"
+ ],
+ "ctas": [
+  {
+   "text": "MENU",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 24,
+   "above": true
+  },
+  {
+   "text": "RESERVE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 34,
+   "above": true
+  },
+  {
+   "text": "EXPLORE MORE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(75, 85, 99)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "RESERVE",
+   "bg": "rgb(168, 132, 68)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "EXPLORE MORE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(75, 85, 99)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "RESERVE",
+   "bg": "rgb(168, 132, 68)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "EXPLORE MORE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(75, 85, 99)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "RESERVE",
+   "bg": "rgb(168, 132, 68)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "EXPLORE MORE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(75, 85, 99)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "RESERVE",
+   "bg": "rgb(168, 132, 68)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "1",
+   "bg": "rgb(168, 132, 68)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "50%",
+   "h": 20,
+   "above": false
+  },
+  {
+   "text": "2",
+   "bg": "rgb(217, 217, 217)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "50%",
+   "h": 20,
+   "above": false
+  },
+  {
+   "text": "EXPLORE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(75, 85, 99)",
+   "radius": "0px",
+   "h": 25,
+   "above": false
+  },
+  {
+   "text": "1",
+   "bg": "rgb(168, 132, 68)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "50%",
+   "h": 20,
+   "above": false
+  },
+  {
+   "text": "2",
+   "bg": "rgb(217, 217, 217)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "50%",
+   "h": 20,
+   "above": false
+  },
+  {
+   "text": "3",
+   "bg": "rgb(217, 217, 217)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "50%",
+   "h": 20,
+   "above": false
+  },
+  {
+   "text": "4",
+   "bg": "rgb(217, 217, 217)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "50%",
+   "h": 20,
+   "above": false
+  },
+  {
+   "text": "5",
+   "bg": "rgb(217, 217, 217)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "50%",
+   "h": 20,
+   "above": false
+  },
+  {
+   "text": "6",
+   "bg": "rgb(217, 217, 217)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "50%",
+   "h": 20,
+   "above": false
+  },
+  {
+   "text": "EXPLORE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(75, 85, 99)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "RESERVE",
+   "bg": "rgb(168, 132, 68)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "EXPLORE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(75, 85, 99)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "RESERVE",
+   "bg": "rgb(168, 132, 68)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "text",
+     "name": "FNAME",
+     "ph": "Full Name",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "email",
+     "name": "EMAIL",
+     "ph": "Email Address",
+     "label": "",
+     "inputmode": "",
+     "required": true
+    },
+    {
+     "type": "hidden",
+     "name": "tags",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "submit",
+     "name": "subscribe",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "https://hanginggardensofbali.us21.list-manage.com/subscribe/post?u=ffc95ed8e026a6ab05e8a6244&id=c2f7781e06&f_id=00e5a6e1f0"
+  }
+ ],
+ "images": {
+  "count": 56,
+  "withAlt": 23,
+  "lazy": 0,
+  "svgInline": 48,
+  "video": 1,
+  "sample": [
+   {
+    "src": "https://hanginggardensofbali.com/images/logo.png",
+    "w": 256,
+    "h": 110,
+    "alt": "Logo"
+   },
+   {
+    "src": "https://hanginggardensofbali.com/images/logo.png",
+    "w": 231,
+    "h": 99,
+    "alt": "Logo"
+   },
+   {
+    "src": "https://hanginggardensofbali.com/images/forbes-2026.webp",
+    "w": 85,
+    "h": 85,
+    "alt": "National Geographic Traveller Islands"
+   },
+   {
+    "src": "https://hanginggardensofbali.com/images/tla-2026.webp",
+    "w": 55,
+    "h": 55,
+    "alt": "T&L Luxury Awards 2026"
+   },
+   {
+    "src": "https://hanginggardensofbali.com/images/ta-2026.webp",
+    "w": 55,
+    "h": 55,
+    "alt": "Tripadvisor Traveller's Choice 2026"
+   },
+   {
+    "src": "https://hanginggardensofbali.com/images/natgeo-i-2025.webp",
+    "w": 55,
+    "h": 55,
+    "alt": "Natgeo Travel Island 2026"
+   },
+   {
+    "src": "https://hanginggardensofbali.com/images/natgeo-2025.webp",
+    "w": 55,
+    "h": 55,
+    "alt": "Natgeo Travel Luxury 2025"
+   },
+   {
+    "src": "https://hanginggardensofbali.com/images/signum-1-2025.webp",
+    "w": 55,
+    "h": 55,
+    "alt": "Seven Star Awards 2025 Best Luxury Boutique Hotel"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Faculty",
+  "headingPx": 20,
+  "headingWeight": "500",
+  "headingTransform": "none",
+  "body": "Afacad",
+  "bodyPx": 19,
+  "mono": [],
+  "ratio": 1.1
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(75, 85, 99)",
+  "link": "rgb(255, 255, 255)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "50% x15"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 14,
+  "cssAnimationRules": 4,
+  "keyframes": 5,
+  "keyframeNames": [
+   "pulse",
+   "spin",
+   "reservation-spin",
+   "nprogress-spinner",
+   "nprogress-spinner"
+  ],
+  "transitionProps": [
+   "transform x7",
+   "opacity x5",
+   "background x4",
+   "color x3"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 1,
+  "libs": [],
+  "videoAutoplay": 1,
+  "stickyElements": 0,
+  "scrollRevealElements": 48,
+  "hoverProbe": [
+   {
+    "el": "MENU",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "A.",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "RESERVE",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(168, 132, 68)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(168, 132, 68)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "BUTTON.text-white animate-bounce",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "BUTTON.slick-prev absolute top-1/2 -l",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Signature Pool Villa",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "EXPLORE MORE",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(168, 132, 68)"
+     ],
+     "color": [
+      "rgb(75, 85, 99)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Panoramic Pool Villa",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 18,
+  "stickyBottom": false
+ }
+}
