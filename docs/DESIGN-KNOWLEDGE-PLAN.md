@@ -87,6 +87,19 @@ Batas yang diketahui: aplikasi mobile hanya dipelajari dari teks situs dan halam
 - Perintah untuk menaikkan `industry.json` (draf proyek) ke `products.csv`, `colors.csv`, `ui-reasoning.csv` setelah pemilik menyetujui.
 - Syarat: >= 5 brand `observed` di `benchmarks.csv`, validator lulus, kasus tes ditambahkan.
 
+### Tahap 8: Unggul dari ui-ux-pro-max (UPM) (berjalan)
+Pembanding: UPM v2.15.0 (194 produk, 89 gaya, 1934 font, token warna lengkap, `Decision_Rules`). Skrip: `dk-industry/scripts/enrich.py` (idempoten, aditif).
+Selesai (2026-12-07):
+- `colors.csv`: +8 kolom (`on_primary`, `on_secondary`, `on_cta`, `on_error`, `muted`, `ring`, rasio kontras), dihitung dan diuji >= 4.5:1.
+- `ui-reasoning.csv`: 60 baris `pattern` boilerplate dan semua `checklist`/`key_effects` boilerplate diganti fakta unik per produk; kolom baru `decision_rules` (JSON), `severity`, `confidence` (`benchmarked:N` atau `catalog-unverified`), `source`. Temuan: sebelum ini dk kalah dari UPM di berkas ini.
+- `typography.csv`: +47 pasangan UPM (hanya yang kedua fontnya ada di katalog terkurasi).
+- `google-fonts-all.csv`: 1934 keluarga (domain `fontsall`); 206 font terkurasi tetap dipakai pemilih font karena punya kelas, nada, dan `body_ok`.
+Belum:
+- Cakupan produk: 29 dari 194 tipe UPM ditolak atau lemah di dk (mis. Marketing Agency, Parenting Tracker, Translator, Wardrobe Planner, Classifieds, Digital Signage). Menambah baris tanpa benchmark melanggar prinsip 1; perlu keputusan pemilik.
+- `styles.csv`: kolom UPM yang tidak ada di dk (Performance, Accessibility, Implementation Checklist, Design System Variables).
+- `charts.csv` (aksesibilitas, library, ambang data), `motion.csv` (trigger, durasi, easing), `icons.csv` (import code, semantic role), `landing.csv` (color strategy, efek).
+- Provenance per baris (UPM punya `data-provenance.json` dengan sumber dan tanggal verifikasi).
+
 ## 3. Cara mengukur kemajuan
 
 | Ukuran | Awal (2026-12-07) | Target |

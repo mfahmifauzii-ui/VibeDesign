@@ -35,6 +35,7 @@ DOMAINS = {
     "style":      ("dk-style", "styles.csv", ["id", "name", "keywords", "best_for", "description", "css_cues"]),
     "typography": ("dk-typography", "typography.csv", ["id", "name", "heading_font", "body_font", "mono_font", "mood", "best_for"]),
     "fonts":      ("dk-typography", "google-fonts.csv", ["family", "category", "class", "tone", "best_for"]),
+    "fontsall":   ("dk-typography", "google-fonts-all.csv", ["family", "category", "classifications", "keywords"]),
     "ux":         ("dk-ux", "ux-guidelines.csv", ["id", "category", "issue", "description", "do", "dont"]),
     "motion":     ("dk-motion-charts-icons", "motion.csv", ["id", "name", "tier", "do", "dont"]),
     "chart":      ("dk-motion-charts-icons", "charts.csv", ["id", "chart_type", "best_for", "encoding_rules"]),
@@ -50,7 +51,7 @@ DOMAINS = {
     "react":      ("dk-stack", "react-performance.csv", ["No", "Category", "Issue", "Keywords", "Description", "Do", "Don't"]),
     "web":        ("dk-stack", "app-interface.csv", ["No", "Category", "Issue", "Keywords", "Platform", "Description", "Do", "Don't"]),
 }
-ALIASES = {"gsap": "motion", "icon": "icons", "font": "fonts", "colors": "color", "products": "product", "styles": "style", "charts": "chart", "stacks": "stack", "lp": "landing", "landing-page": "landing", "palettes": "palette", "voices": "voice", "type-voice": "voice", "font-context": "fontcontext", "segment": "fontcontext", "recipes": "recipe", "objects": "object", "motion-sets": "motionset", "react-performance": "react", "app-interface": "web", "app": "web"}
+ALIASES = {"gsap": "motion", "icon": "icons", "font": "fonts", "all-fonts": "fontsall", "colors": "color", "products": "product", "styles": "style", "charts": "chart", "stacks": "stack", "lp": "landing", "landing-page": "landing", "palettes": "palette", "voices": "voice", "type-voice": "voice", "font-context": "fontcontext", "segment": "fontcontext", "recipes": "recipe", "objects": "object", "motion-sets": "motionset", "react-performance": "react", "app-interface": "web", "app": "web"}
 DIRECTIONS = ["aman", "beda", "berani"]
 
 

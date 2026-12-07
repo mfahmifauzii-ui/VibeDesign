@@ -49,7 +49,7 @@ check(not [s.strip() for r in rows["product"] for s in r["style_priority"].split
 check(set(slugs) == {r["product_slug"] for r in rows["color"]}, "colors.csv has exactly one palette per product")
 check(set(slugs) == {r["product_slug"] for r in rows["reasoning"]}, "ui-reasoning.csv covers every product")
 hexre = re.compile(r"^#[0-9A-Fa-f]{6}$")
-check(all(hexre.match(v) for r in rows["color"] for k, v in r.items() if k not in ("product_slug", "notes")), "all palette values are #RRGGBB")
+check(all(hexre.match(v) for r in rows["color"] for k, v in r.items() if k not in ("product_slug", "notes", "contrast_text", "contrast_muted")), "all palette values are #RRGGBB")
 fams = {r["family"] for r in rows["fonts"]}
 check(all(r[f] in fams for r in rows["typography"] for f in ("heading_font", "body_font", "mono_font")), "every pairing font is in google-fonts.csv")
 # fonts: real families only (v9 shipped 90 placeholder rows "Font-31".."Font-120")
@@ -119,6 +119,14 @@ gaps = [b for b in suite if b["status"] == "gap"]
 check(not regress, f"brief-suite: no regression ({len(suite) - len(gaps)} ok, {len(gaps)} known gaps of {len(suite)})" + "".join(f"\n  - {m}" for m in regress))
 check(not promote, "brief-suite: every gap row still fails (else mark it ok)" + "".join(f"\n  - {q}" for q in promote))
 check(not [b["expect"] for b in suite if b["expect"] not in set(slugs) | {"-"}], "brief-suite: every expected slug exists")
+# enrich.py (plan: unggul dari ui-ux-pro-max): token warna lengkap, reasoning tanpa boilerplate, katalog font penuh
+_col = list(csv.DictReader(open(SKILLS / "dk-industry/data/colors.csv", encoding="utf-8")))
+check(all(c.get("on_primary") and c.get("on_cta") and c.get("ring") and c.get("muted") for c in _col), "colors.csv: token on_primary/on_cta/ring/muted terisi untuk semua produk")
+check(all(float(c["contrast_muted"]) >= 4.5 for c in _col), "colors.csv: text_muted >= 4.5:1 pada background")
+_rs = list(csv.DictReader(open(SKILLS / "dk-industry/data/ui-reasoning.csv", encoding="utf-8")))
+check(not [r["product_slug"] for r in _rs if "clear hierarchy, real data" in r["pattern"] or r["checklist"].startswith("Checklist: 3-second")], "ui-reasoning.csv: tanpa pattern/checklist boilerplate")
+check(all(r.get("confidence") and r.get("decision_rules") and json.loads(r["decision_rules"]) for r in _rs), "ui-reasoning.csv: confidence + decision_rules (JSON) terisi")
+check(len(S.load("fontsall")[0]) >= 1900, "google-fonts-all.csv memuat katalog penuh (>= 1900 keluarga)")
 for q in ["optik kacamata minus", "kursus mengemudi"]:
     check(product_conf_weak(q), f"weak-product gate flags uncovered brief: '{q}'")
 # v17.1: industry.json (industry born from research) - validator, rejection cases, end-to-end build
