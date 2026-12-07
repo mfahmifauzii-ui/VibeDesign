@@ -1,0 +1,406 @@
+{
+ "url": "https://www.honda-indonesia.com",
+ "slug": "www-honda-indonesia-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Honda Indonesia The Power of Dreams",
+ "description": "Dapatkan informasi lengkap seputar mobil Honda terbaru disini. Tersedia City Car, Hatchback, MPV, SUV, Sedan sampai dengan mobil sport dari dealer resmi Honda Indonesia.",
+ "lang": "id",
+ "docHeight": 7541,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "tw-container",
+   "top": 96,
+   "height": 494,
+   "heading": "",
+   "words": 14,
+   "images": 14,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "tw-container tw-mx-auto tw-py-16",
+   "top": 590,
+   "height": 662,
+   "heading": "Langkah Awal Penuh Cerita Bersama Honda",
+   "words": 68,
+   "images": 10,
+   "svgs": 14,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "tw-container tw-mx-auto tw-py-16",
+   "top": 1252,
+   "height": 638,
+   "heading": "Waktunya Berubah. Saatnya Melaju Lebih Cerdas.",
+   "words": 100,
+   "images": 20,
+   "svgs": 26,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 3,
+   "tag": "div",
+   "cls": "tw-container tw-mx-auto tw-py-16",
+   "top": 1890,
+   "height": 1120,
+   "heading": "Latest News.",
+   "words": 64,
+   "images": 4,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "div",
+   "cls": "tw-container tw-mx-auto tw-py-16",
+   "top": 3010,
+   "height": 2899,
+   "heading": "Honda Highlight.",
+   "words": 13,
+   "images": 10,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "div",
+   "cls": "tw-container tw-mx-auto tw-py-16 tw-opacity-0 tw-animate-fad",
+   "top": 5909,
+   "height": 216,
+   "heading": "REMINDER PRODUCT UPDATE/RECALL MOBIL",
+   "words": 34,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "div",
+   "cls": "tw-bg-gray-100",
+   "top": 6125,
+   "height": 316,
+   "heading": "Shopping Tools",
+   "words": 10,
+   "images": 0,
+   "svgs": 7,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "Langkah Awal Penuh Cerita Bersama Honda",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Waktunya Berubah. Saatnya Melaju Lebih Cerdas.",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Latest News.",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Honda Highlight.",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "REMINDER PRODUCT UPDATE/RECALL MOBIL",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Shopping Tools",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Hubungi Honda Customer Care: 0-800-14-46632",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "DAPATKAN INFORMASI TERKINI DARI HONDA",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "PEMBELIAN",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "COMMUNITY",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "AFTER SALES",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "CORPORATE",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "HONDA LINKS",
+   "px": 24
+  }
+ ],
+ "nav": [
+  "PROMOTIONS"
+ ],
+ "ctas": [
+  {
+   "text": "CARS",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(85, 85, 85)",
+   "radius": "0px",
+   "h": 96,
+   "above": true
+  },
+  {
+   "text": "AFTER SALES",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(85, 85, 85)",
+   "radius": "0px",
+   "h": 96,
+   "above": true
+  },
+  {
+   "text": "NEWS & EVENTS",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(85, 85, 85)",
+   "radius": "0px",
+   "h": 96,
+   "above": true
+  },
+  {
+   "text": "TECHNOLOGY",
+   "bg": "rgb(0, 111, 188)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "6px",
+   "h": 40,
+   "above": true
+  }
+ ],
+ "prices": [
+  "Rp170.400.000",
+  "Rp285.100.000",
+  "Rp302.100.000",
+  "Rp637.800.000",
+  "Rp388.600.000",
+  "Rp777.000.000",
+  "Rp749.000.000",
+  "Rp970.900.000"
+ ],
+ "forms": [],
+ "images": {
+  "count": 38,
+  "withAlt": 26,
+  "lazy": 28,
+  "svgInline": 67,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://media.honda-indonesia.com/WH9DXzUhCS3SOVMwDUCSSEElMLd4Z9OSdXuGzWF2a4c/plain/2023/10/19/logo-side.svg",
+    "w": 391,
+    "h": 36,
+    "alt": "Honda Indonesia"
+   },
+   {
+    "src": "https://media.honda-indonesia.com/NpHlyaChrxPCzYHYpAdagGYIqJ6HNLixNBNKT4f6C1I/rs:fit:1200:0/plain/sliders/PrIRpAq33BftFvGYhxAQ4A54YIAHv2tauw",
+    "w": 1152,
+    "h": 494,
+    "alt": "Honda Indonesia"
+   },
+   {
+    "src": "https://media.honda-indonesia.com/0xlWPCwvnO7EaRAJcI_pIJhukWK6K2yiadNE16vgU8c/rs:fit:1200:0/plain/sliders/PMeLQIvqhWtlqKK1GMwSg611ZztN7kHTVv",
+    "w": 1152,
+    "h": 494,
+    "alt": "Honda Indonesia"
+   },
+   {
+    "src": "https://media.honda-indonesia.com/4ODjMKbLvn8PDkEtbEgMFe7Tz1F--bK6LrshUl5drp4/rs:fit:1200:0/plain/sliders/9Y6y0Lea1xqF1l1UsDgAHYvFPd9GiBg0Bs",
+    "w": 1152,
+    "h": 494,
+    "alt": "Honda Indonesia"
+   },
+   {
+    "src": "https://media.honda-indonesia.com/G9_W2bP5x8DLS4HWwUaW_qwg6-D4JUkY-ho9vy4sobg/rs:fit:1200:0/plain/sliders/7or8OqWk6aMbAPvGdTYkQRUJlhcBrKF9pc",
+    "w": 1152,
+    "h": 494,
+    "alt": "Honda Indonesia"
+   },
+   {
+    "src": "https://media.honda-indonesia.com/T5_JqOF2lES2o0mwmbsCF0Y7wssPdTS-VaeF1m-zDv0/rs:fit:1200:0/plain/sliders/OJGvtBYqctgov5KfshogXyP0dA3QhR9Bpm",
+    "w": 1152,
+    "h": 494,
+    "alt": "Honda Indonesia"
+   },
+   {
+    "src": "https://media.honda-indonesia.com/NpHlyaChrxPCzYHYpAdagGYIqJ6HNLixNBNKT4f6C1I/rs:fit:1200:0/plain/sliders/PrIRpAq33BftFvGYhxAQ4A54YIAHv2tauw",
+    "w": 1152,
+    "h": 494,
+    "alt": "Honda Indonesia"
+   },
+   {
+    "src": "https://media.honda-indonesia.com/0xlWPCwvnO7EaRAJcI_pIJhukWK6K2yiadNE16vgU8c/rs:fit:1200:0/plain/sliders/PMeLQIvqhWtlqKK1GMwSg611ZztN7kHTVv",
+    "w": 1152,
+    "h": 494,
+    "alt": "Honda Indonesia"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Roboto Condensed",
+  "headingPx": 36,
+  "headingWeight": "700",
+  "headingTransform": "none",
+  "body": "Roboto Condensed",
+  "bodyPx": 14,
+  "mono": [],
+  "ratio": 2.6
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(85, 85, 85)",
+  "link": "rgb(91, 91, 91)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "24px x9",
+   "9999px x8",
+   "6px x5",
+   "16px x1"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0 x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 136,
+  "cssAnimationRules": 119,
+  "keyframes": 185,
+  "keyframeNames": [
+   "spin",
+   "spin",
+   "fa-spin",
+   "fa-spin",
+   "bounce",
+   "bounce",
+   "flash",
+   "flash",
+   "pulse",
+   "pulse",
+   "rubberBand",
+   "rubberBand"
+  ],
+  "transitionProps": [
+   "all x50",
+   "opacity x28",
+   "background-color x14",
+   "transform x14"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 1,
+  "libs": [
+   "Swiper"
+  ],
+  "videoAutoplay": 0,
+  "stickyElements": 1,
+  "scrollRevealElements": 18,
+  "hoverProbe": [
+   {
+    "el": "CARS",
+    "changes": {
+     "color": [
+      "rgb(85, 85, 85)",
+      "rgb(230, 37, 51)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "PROMOTIONS",
+    "changes": {
+     "color": [
+      "rgb(91, 91, 91)",
+      "rgb(230, 37, 51)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "AFTER SALES",
+    "changes": {
+     "color": [
+      "rgb(85, 85, 85)",
+      "rgb(230, 37, 51)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "NEWS & EVENTS",
+    "changes": {
+     "color": [
+      "rgb(85, 85, 85)",
+      "rgb(230, 37, 51)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "TECHNOLOGY",
+    "changes": {
+     "backgroundColor": [
+      "rgb(0, 111, 188)",
+      "rgb(43, 134, 197)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "BUTTON.tw-flex tw-items-center tw-jus",
+    "changes": {},
+    "transition": "0.15s cubic-bezier(0.4, 0, 0.2, 1)"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 16,
+  "stickyBottom": false
+ }
+}

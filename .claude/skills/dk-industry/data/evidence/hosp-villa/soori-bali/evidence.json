@@ -1,0 +1,540 @@
+{
+ "url": "https://www.sooribali.com",
+ "slug": "www-sooribali-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Luxury Boutique Resort Tabanan Bali | Soori Bali",
+ "description": "Experience a luxury boutique resort in Tabanan, Bali, with beachfront villas, private pools, fine dining and authentic experiences. Book online",
+ "lang": "en",
+ "docHeight": 7545,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "sticky",
+   "top": 0,
+   "height": 156,
+   "heading": "",
+   "words": 20,
+   "images": 5,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 14,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "sticky-panel",
+   "top": 0,
+   "height": 567,
+   "heading": "BALI AS IT SHOULD BE",
+   "words": 9,
+   "images": 12,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "top-bot-l bg-lightgray",
+   "top": 567,
+   "height": 709,
+   "heading": "A private elemental coastline experience in Bali — where rice fields meet volcanic mountains.",
+   "words": 110,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "top-bot-m info-table",
+   "top": 1275,
+   "height": 647,
+   "heading": "Soori Bali at a glance",
+   "words": 85,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "top-bot-m info-awards",
+   "top": 1923,
+   "height": 361,
+   "heading": "Awards and memberships",
+   "words": 27,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 4,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "top-bot-s",
+   "top": 2284,
+   "height": 386,
+   "heading": "A sublimely accomplished architectural creation in a wild natural setting",
+   "words": 30,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "top-bot-m  bg-lightgray",
+   "top": 2670,
+   "height": 3808,
+   "heading": "Highlights",
+   "words": 216,
+   "images": 12,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 7
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "top-bot-m info-faq",
+   "top": 6478,
+   "height": 745,
+   "heading": "Frequently asked questions",
+   "words": 129,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 8,
+   "tag": "footer",
+   "cls": "",
+   "top": 7223,
+   "height": 322,
+   "heading": "",
+   "words": 33,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 5,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "BALI AS IT SHOULD BE",
+   "px": 40
+  },
+  {
+   "tag": "h1",
+   "text": "A private elemental coastline experience in Bali — where rice fields meet volcanic mountains.",
+   "px": 39
+  },
+  {
+   "tag": "h2",
+   "text": "Soori Bali at a glance",
+   "px": 39
+  },
+  {
+   "tag": "h2",
+   "text": "Awards and memberships",
+   "px": 39
+  },
+  {
+   "tag": "h2",
+   "text": "A sublimely accomplished architectural creation in a wild natural setting",
+   "px": 39
+  },
+  {
+   "tag": "h2",
+   "text": "Highlights",
+   "px": 39
+  },
+  {
+   "tag": "h2",
+   "text": "Enriching One's Senses",
+   "px": 39
+  },
+  {
+   "tag": "h2",
+   "text": "Signature to Tanah Lot",
+   "px": 39
+  },
+  {
+   "tag": "h2",
+   "text": "Ombak",
+   "px": 39
+  },
+  {
+   "tag": "h2",
+   "text": "Soori Spa",
+   "px": 39
+  },
+  {
+   "tag": "h2",
+   "text": "Weddings",
+   "px": 39
+  },
+  {
+   "tag": "h2",
+   "text": "About Us",
+   "px": 39
+  },
+  {
+   "tag": "h2",
+   "text": "Frequently asked questions",
+   "px": 39
+  },
+  {
+   "tag": "h3",
+   "text": "How far is Soori Bali from the airport?",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "What are the check-in and check-out times at Soori Bali?",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Are pets allowed at Soori Bali?",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Is Soori Bali the same as Alila Villas Soori?",
+   "px": 24
+  }
+ ],
+ "nav": [
+  "English",
+  "BOOK NOW",
+  "About",
+  "Accommodations",
+  "Dining",
+  "Spa",
+  "Journeys",
+  "Soori Foundation",
+  "Weddings",
+  "Events",
+  "Offers",
+  "Festive",
+  "Gallery",
+  "Press"
+ ],
+ "ctas": [
+  {
+   "text": "EXCLUSIVE OFFERS",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(10, 10, 10)",
+   "radius": "0px",
+   "h": 57,
+   "above": true
+  },
+  {
+   "text": "ABOUT SOORI",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(10, 10, 10)",
+   "radius": "0px",
+   "h": 47,
+   "above": false
+  },
+  {
+   "text": "PLAY VIDEO",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(10, 10, 10)",
+   "radius": "0px",
+   "h": 47,
+   "above": false
+  },
+  {
+   "text": "MORE DETAILS",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(10, 10, 10)",
+   "radius": "0px",
+   "h": 47,
+   "above": false
+  },
+  {
+   "text": "MORE DETAILS",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(10, 10, 10)",
+   "radius": "0px",
+   "h": 47,
+   "above": false
+  },
+  {
+   "text": "MORE DETAILS",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(10, 10, 10)",
+   "radius": "0px",
+   "h": 47,
+   "above": false
+  },
+  {
+   "text": "MORE DETAILS",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(10, 10, 10)",
+   "radius": "0px",
+   "h": 47,
+   "above": false
+  },
+  {
+   "text": "PLAY VIDEO",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(10, 10, 10)",
+   "radius": "0px",
+   "h": 47,
+   "above": false
+  },
+  {
+   "text": "MORE DETAILS",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(10, 10, 10)",
+   "radius": "0px",
+   "h": 47,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 20,
+  "withAlt": 16,
+  "lazy": 10,
+  "svgInline": 0,
+  "video": 1,
+  "sample": [
+   {
+    "src": "https://www.sooribali.com/img/site_assets/sooribranding-bali.svg",
+    "w": 95,
+    "h": 33,
+    "alt": "SOORI-BALI"
+   },
+   {
+    "src": "https://www.sooribali.com/img/site_assets/sooribranding-penang2-01.svg",
+    "w": 110,
+    "h": 39,
+    "alt": "SOORI-PENANG"
+   },
+   {
+    "src": "https://www.sooribali.com/img/site_assets/sooribranding-highline2-01.svg",
+    "w": 95,
+    "h": 23,
+    "alt": "SOORI-HIGHLINE"
+   },
+   {
+    "src": "https://www.sooribali.com/img/site_assets/leading-hotels.svg",
+    "w": 95,
+    "h": 31,
+    "alt": "Leading World Hotel Logo"
+   },
+   {
+    "src": "https://www.sooribali.com/img/site_assets/earthcheck.png",
+    "w": 46,
+    "h": 34,
+    "alt": "earthcheck"
+   },
+   {
+    "src": "https://www.sooribali.com/img/site_images/michelin-award-2026-round.png",
+    "w": 110,
+    "h": 110,
+    "alt": "Michelin Guide 2026 Two Key Badge"
+   },
+   {
+    "src": "https://www.sooribali.com/img/site_assets/explore.svg",
+    "w": 45,
+    "h": 45,
+    "alt": "Go to the next section"
+   },
+   {
+    "src": "https://www.sooribali.com/img/site_images/michelin-award-2026-round.png",
+    "w": 72,
+    "h": 52,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "freight-text-pro",
+  "headingPx": 39,
+  "headingWeight": "400",
+  "headingTransform": "none",
+  "body": "freight-sans-pro",
+  "bodyPx": 17,
+  "mono": [],
+  "ratio": 2.3
+ },
+ "colors": {
+  "bodyBg": "rgb(254, 254, 254)",
+  "bodyText": "rgb(10, 10, 10)",
+  "link": "rgb(167, 172, 162)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "15px x2"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 93,
+  "cssAnimationRules": 5,
+  "keyframes": 4,
+  "keyframeNames": [
+   "shake-7",
+   "spin-cw-1turn",
+   "wiggle-7deg",
+   "blinker"
+  ],
+  "transitionProps": [
+   "opacity x54",
+   "transform x33",
+   "all x11",
+   "background-color x9"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 1,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 4,
+  "hoverProbe": [
+   {
+    "el": "About",
+    "changes": {
+     "color": [
+      "rgb(167, 172, 162)",
+      "rgb(5, 5, 4)"
+     ],
+     "borderColor": [
+      "rgb(167, 172, 162)",
+      "rgb(5, 5, 4)"
+     ]
+    },
+    "transition": "background-color 0.5s, color 0.5s"
+   },
+   {
+    "el": "Accommodations",
+    "changes": {
+     "color": [
+      "rgb(167, 172, 162)",
+      "rgb(3, 3, 3)"
+     ],
+     "borderColor": [
+      "rgb(167, 172, 162)",
+      "rgb(3, 3, 3)"
+     ]
+    },
+    "transition": "background-color 0.5s, color 0.5s"
+   },
+   {
+    "el": "Dining",
+    "changes": {
+     "color": [
+      "rgb(167, 172, 162)",
+      "rgb(3, 3, 3)"
+     ],
+     "borderColor": [
+      "rgb(167, 172, 162)",
+      "rgb(3, 3, 3)"
+     ]
+    },
+    "transition": "background-color 0.5s, color 0.5s"
+   },
+   {
+    "el": "Spa",
+    "changes": {
+     "color": [
+      "rgb(167, 172, 162)",
+      "rgb(3, 3, 3)"
+     ],
+     "borderColor": [
+      "rgb(167, 172, 162)",
+      "rgb(3, 3, 3)"
+     ]
+    },
+    "transition": "background-color 0.5s, color 0.5s"
+   },
+   {
+    "el": "Journeys",
+    "changes": {
+     "color": [
+      "rgb(167, 172, 162)",
+      "rgb(3, 3, 3)"
+     ],
+     "borderColor": [
+      "rgb(167, 172, 162)",
+      "rgb(3, 3, 3)"
+     ]
+    },
+    "transition": "background-color 0.5s, color 0.5s"
+   },
+   {
+    "el": "Soori Foundation",
+    "changes": {
+     "color": [
+      "rgb(167, 172, 162)",
+      "rgb(3, 3, 3)"
+     ],
+     "borderColor": [
+      "rgb(167, 172, 162)",
+      "rgb(3, 3, 3)"
+     ]
+    },
+    "transition": "background-color 0.5s, color 0.5s"
+   },
+   {
+    "el": "Weddings",
+    "changes": {
+     "color": [
+      "rgb(167, 172, 162)",
+      "rgb(5, 5, 5)"
+     ],
+     "borderColor": [
+      "rgb(167, 172, 162)",
+      "rgb(5, 5, 5)"
+     ]
+    },
+    "transition": "background-color 0.5s, color 0.5s"
+   },
+   {
+    "el": "Events",
+    "changes": {
+     "color": [
+      "rgb(167, 172, 162)",
+      "rgb(5, 6, 5)"
+     ],
+     "borderColor": [
+      "rgb(167, 172, 162)",
+      "rgb(5, 6, 5)"
+     ]
+    },
+    "transition": "background-color 0.5s, color 0.5s"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 29,
+  "stickyBottom": false
+ }
+}

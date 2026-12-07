@@ -1,0 +1,683 @@
+{
+ "url": "https://www.balivillas.com",
+ "slug": "www-balivillas-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Bali Villas : Private and Luxury Vacation Rentals in Bali.",
+ "description": "Rental of beautiful private and luxury vacation villas in exotic Bali, Indonesia with in-house villa staff, butler, spa and chauffeur driven car.",
+ "lang": "en",
+ "docHeight": 25296,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "section",
+   "cls": "",
+   "top": 0,
+   "height": 94,
+   "heading": "",
+   "words": 54,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 6,
+   "buttons": 2
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "about-section-top bgtopdetailpage",
+   "top": 94,
+   "height": 88,
+   "heading": "Bali Villas",
+   "words": 2,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "",
+   "top": 204,
+   "height": 24076,
+   "heading": "NEED HELP?",
+   "words": 5373,
+   "images": 91,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 92,
+   "buttons": 91
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "",
+   "top": 24280,
+   "height": 22,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "",
+   "top": 24302,
+   "height": 994,
+   "heading": "DESTINATIONS",
+   "words": 105,
+   "images": 9,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 3,
+   "buttons": 1
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Bali Villas",
+   "px": 40
+  },
+  {
+   "tag": "h3",
+   "text": "NEED HELP?",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "VILLA SIMONA OASIS",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "VILLA WINDU SARI",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "VILLA KEDIDI",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "VILLA LULITO",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "VILLA ALAMANDA",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "VILLA KALYANI",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "AKKULLA - 1BR",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "SESEH BEACH VILLA II",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "VILLA SOL Y MAR",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "VILLA TIRTA NILA",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "VILLA LEGA",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "VILLA INDRANI",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "THE PALA UBUD - VILLA SANGHYANG",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "SUNGAI TINGGI BEACH VILLA",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "VILLA CEMARA",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "CASA EVALIZA",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "VILLA HAMSA",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "VILLA AVALON",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "VILLA ASTA",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "VILLA SOHAM",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "VILLA JAGADITHA",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "GRAND CLIFF UNGASAN",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "VILLA ASANTE",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "VILLA SEMARAPURA",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "KABA KABA ESTATE",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "VILLA NICA",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "THE PALA UBUD",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "VILLA UNNA",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "BENDEGA RATO",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "THE LAYAR - VILLA 1 (2BR)",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "MOONSTONE LUXURY VILLA",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "GOLDIVE AND GOLDIVA VILLA",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "AKKULLA - 4BR MANTRA",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "VILLA WINDU ASRI",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "THE YLANG YLANG",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "THE IMAN VILLA",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "VILLA SAN",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "GOLDIVE VILLA",
+   "px": 20
+  }
+ ],
+ "nav": [],
+ "ctas": [
+  {
+   "text": "READ MORE",
+   "bg": "rgb(49, 213, 173)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 45,
+   "above": false
+  },
+  {
+   "text": "READ MORE",
+   "bg": "rgb(49, 213, 173)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 45,
+   "above": false
+  },
+  {
+   "text": "READ MORE",
+   "bg": "rgb(49, 213, 173)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 45,
+   "above": false
+  },
+  {
+   "text": "READ MORE",
+   "bg": "rgb(49, 213, 173)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 45,
+   "above": false
+  },
+  {
+   "text": "READ MORE",
+   "bg": "rgb(49, 213, 173)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 45,
+   "above": false
+  },
+  {
+   "text": "READ MORE",
+   "bg": "rgb(49, 213, 173)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 45,
+   "above": false
+  },
+  {
+   "text": "READ MORE",
+   "bg": "rgb(49, 213, 173)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 45,
+   "above": false
+  },
+  {
+   "text": "READ MORE",
+   "bg": "rgb(49, 213, 173)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 45,
+   "above": false
+  },
+  {
+   "text": "READ MORE",
+   "bg": "rgb(49, 213, 173)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 45,
+   "above": false
+  },
+  {
+   "text": "READ MORE",
+   "bg": "rgb(49, 213, 173)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 45,
+   "above": false
+  },
+  {
+   "text": "READ MORE",
+   "bg": "rgb(49, 213, 173)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 45,
+   "above": false
+  },
+  {
+   "text": "READ MORE",
+   "bg": "rgb(49, 213, 173)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 45,
+   "above": false
+  },
+  {
+   "text": "READ MORE",
+   "bg": "rgb(49, 213, 173)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 45,
+   "above": false
+  },
+  {
+   "text": "READ MORE",
+   "bg": "rgb(49, 213, 173)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 45,
+   "above": false
+  },
+  {
+   "text": "READ MORE",
+   "bg": "rgb(49, 213, 173)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 45,
+   "above": false
+  },
+  {
+   "text": "READ MORE",
+   "bg": "rgb(49, 213, 173)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 45,
+   "above": false
+  },
+  {
+   "text": "READ MORE",
+   "bg": "rgb(49, 213, 173)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 45,
+   "above": false
+  },
+  {
+   "text": "READ MORE",
+   "bg": "rgb(49, 213, 173)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 45,
+   "above": false
+  },
+  {
+   "text": "READ MORE",
+   "bg": "rgb(49, 213, 173)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 45,
+   "above": false
+  },
+  {
+   "text": "READ MORE",
+   "bg": "rgb(49, 213, 173)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 45,
+   "above": false
+  },
+  {
+   "text": "READ MORE",
+   "bg": "rgb(49, 213, 173)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 45,
+   "above": false
+  },
+  {
+   "text": "READ MORE",
+   "bg": "rgb(49, 213, 173)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 45,
+   "above": false
+  },
+  {
+   "text": "READ MORE",
+   "bg": "rgb(49, 213, 173)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 45,
+   "above": false
+  },
+  {
+   "text": "READ MORE",
+   "bg": "rgb(49, 213, 173)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 45,
+   "above": false
+  },
+  {
+   "text": "READ MORE",
+   "bg": "rgb(49, 213, 173)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 45,
+   "above": false
+  },
+  {
+   "text": "READ MORE",
+   "bg": "rgb(49, 213, 173)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 45,
+   "above": false
+  },
+  {
+   "text": "READ MORE",
+   "bg": "rgb(49, 213, 173)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 45,
+   "above": false
+  },
+  {
+   "text": "READ MORE",
+   "bg": "rgb(49, 213, 173)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 45,
+   "above": false
+  },
+  {
+   "text": "READ MORE",
+   "bg": "rgb(49, 213, 173)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 45,
+   "above": false
+  },
+  {
+   "text": "READ MORE",
+   "bg": "rgb(49, 213, 173)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 45,
+   "above": false
+  }
+ ],
+ "prices": [
+  "$0",
+  "$830",
+  "$361",
+  "$1,030",
+  "$515",
+  "$290",
+  "$1,150",
+  "$935",
+  "$1,116",
+  "$720",
+  "$1,163",
+  "$1,090",
+  "$1,280",
+  "$1,100",
+  "$1,350",
+  "$855",
+  "$1,050",
+  "$2,060",
+  "$1,697",
+  "$1,800"
+ ],
+ "forms": [],
+ "images": {
+  "count": 100,
+  "withAlt": 95,
+  "lazy": 0,
+  "svgInline": 0,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://www.balivillas.com/images/portals/balivillas/logo.jpg",
+    "w": 220,
+    "h": 72,
+    "alt": "Bali Villas"
+   },
+   {
+    "src": "https://www.balivillas.com/Upload/Villa/Photo/T/URID19309327-Thumbnail.jpg",
+    "w": 257,
+    "h": 171,
+    "alt": "Villa Simona Oasis"
+   },
+   {
+    "src": "https://www.balivillas.com/Upload/Villa/Photo/T/URID24970660-001%20Villa%20Windu%20Sari%20-%20Lush%20greens%20and%20foliage%20within%20the%2",
+    "w": 257,
+    "h": 171,
+    "alt": "Villa Windu Sari"
+   },
+   {
+    "src": "https://www.balivillas.com/Upload/Villa/Photo/T/URID19422513-Pool%20and%20gardens%20(S).jpg",
+    "w": 257,
+    "h": 171,
+    "alt": "Villa Kedidi"
+   },
+   {
+    "src": "https://www.balivillas.com/Upload/Villa/Photo/T/URID21747311-Search.jpg",
+    "w": 257,
+    "h": 171,
+    "alt": "Villa Lulito"
+   },
+   {
+    "src": "https://www.balivillas.com/Upload/Villa/Photo/T/URID22114887-Search.jpg",
+    "w": 257,
+    "h": 171,
+    "alt": "Villa Alamanda"
+   },
+   {
+    "src": "https://www.balivillas.com/Upload/Villa/Photo/T/URID23638604-Search.jpg",
+    "w": 257,
+    "h": 171,
+    "alt": "Villa Kalyani"
+   },
+   {
+    "src": "https://www.balivillas.com/",
+    "w": 257,
+    "h": 22,
+    "alt": "Akkulla - 1BR"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Lato",
+  "headingPx": 40,
+  "headingWeight": "300",
+  "headingTransform": "capitalize",
+  "body": "Lato",
+  "bodyPx": 13,
+  "mono": [
+   "Open Sans",
+   "Lato"
+  ],
+  "ratio": 3.1
+ },
+ "colors": {
+  "bodyBg": "rgb(230, 230, 230)",
+  "bodyText": "rgb(238, 238, 238)",
+  "link": "rgb(147, 149, 152)",
+  "primaryCta": "rgb(49, 213, 173)"
+ },
+ "surface": {
+  "radii": [],
+  "shadows": [
+   "rgba(0, 0, 0, 0.4) 0px 0px 0px 0px x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 54,
+  "cssAnimationRules": 8,
+  "keyframes": 8,
+  "keyframeNames": [
+   "progress-bar-stripes",
+   "progress-bar-stripes",
+   "fa-spin",
+   "fa-spin",
+   "spin",
+   "spin",
+   "pulsate",
+   "pulsate"
+  ],
+  "transitionProps": [
+   "all x24",
+   "opacity x8",
+   "transform x7",
+   "color x6"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 4,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "BALI VILLAS (93)\n\nCANDIDASA (2)\n\nCANGGU ",
+    "changes": {},
+    "transition": "height 0.5s ease-in-out, 0.1s linear"
+   },
+   {
+    "el": "READ MORE",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "back to top",
+    "changes": {},
+    "transition": "0.3s"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 40,
+  "stickyBottom": false
+ }
+}

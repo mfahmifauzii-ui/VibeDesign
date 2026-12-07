@@ -1,0 +1,703 @@
+{
+ "url": "https://www.sinarmasland.com",
+ "slug": "www-sinarmasland-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Sinar Mas Land, Leading Diversified Developer in Indonesia",
+ "description": "Sinar Mas Land is the largest and most diverse property developer in Indonesia with rich experience of more than 50 years in the field of property development.",
+ "lang": "en",
+ "docHeight": 5994,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": " bg-white/5 fixed !top-0 z-50 max-h-svh w-full py-6 shadow-l",
+   "top": 0,
+   "height": 80,
+   "heading": "",
+   "words": 11,
+   "images": 7,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 10,
+   "buttons": 5
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "relative",
+   "top": 0,
+   "height": 470,
+   "heading": "Sinar Mas Land, the largest and most diverse property developer in Indonesia",
+   "words": 104,
+   "images": 2,
+   "svgs": 5,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 5
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "bg-neutral-100",
+   "top": 470,
+   "height": 112,
+   "heading": "50+ Years",
+   "words": 21,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "div",
+   "cls": "xl:pt-10",
+   "top": 582,
+   "height": 130,
+   "heading": "",
+   "words": 1,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "div",
+   "cls": "bg-white xl:pb-20 xl:pt-10",
+   "top": 712,
+   "height": 1245,
+   "heading": "About Us",
+   "words": 40,
+   "images": 9,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 3,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "div",
+   "cls": "row-auto grid grid-cols-1 bg-neutral-100 pb-7 pt-8",
+   "top": 1957,
+   "height": 718,
+   "heading": "Discover Our Developments",
+   "words": 157,
+   "images": 10,
+   "svgs": 3,
+   "bgImage": false,
+   "cards": 8,
+   "buttons": 11
+  },
+  {
+   "i": 6,
+   "tag": "div",
+   "cls": "relative overflow-hidden bg-neutral-900 pb-10 pt-8 md:pb-24 ",
+   "top": 2675,
+   "height": 399,
+   "heading": "Best Mega Township Development (Best in Asia)",
+   "words": 38,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 7,
+   "tag": "div",
+   "cls": "bg-white pt-10 sm:pb-14 xl:pb-20 xl:pt-16",
+   "top": 3074,
+   "height": 384,
+   "heading": "Collaborating with Sinar Mas Land",
+   "words": 20,
+   "images": 21,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 8,
+   "tag": "div",
+   "cls": "bg-neutral-100 py-8 xl:pb-12 xl:pt-16",
+   "top": 3458,
+   "height": 1202,
+   "heading": "Latest News",
+   "words": 153,
+   "images": 14,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 9,
+   "tag": "div",
+   "cls": "relative overflow-hidden bg-white pb-10 pt-8 md:pb-24 md:pt-",
+   "top": 4660,
+   "height": 773,
+   "heading": "Special Events",
+   "words": 116,
+   "images": 9,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 10,
+   "tag": "footer",
+   "cls": "relative bg-shade-grey-5",
+   "top": 5433,
+   "height": 561,
+   "heading": "Sinar Mas Land Plaza",
+   "words": 81,
+   "images": 9,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 21,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Sinar Mas Land, the largest and most diverse property developer in Indonesia",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "50+ Years",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "100+ Properties",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "10.000ha+",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "670K+",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "25ha",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "46ha",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "About Us",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Building the future of living, where every space enhances life.",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "Discover Our Developments",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "BSD City",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Kota Wisata",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Grand City Balikpapan",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Best Mega Township Development (Best in Asia)",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Best Smart Building Development (Best in Asia)",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Best Green Development (Best in Asia)",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "Collaborating with Sinar Mas Land",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "Latest News",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Rumah Keluarga Besar di BSD City: Kenali Monard of The Armont",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Excelia Banjar Wijaya, Rumah Modern Ready Stock dengan Unit Terbatas",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Apa Keunggulan Ruko Wander Alley BSD untuk Bisnis?",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Berapa Harga Rumah Ala Resort di Bogor Dekat Lapangan Golf?",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Special Events",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "Sinar Mas Land Expo",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "GAW x IMOS",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "PROPERTY FEST",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Sinar Mas Land Plaza",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Contact Us",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Explore",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Developments",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Our E-Stores",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Follow Us",
+   "px": 18
+  }
+ ],
+ "nav": [
+  "HOME",
+  "ROYAL KEY",
+  "CAREER",
+  "PRECIOUS"
+ ],
+ "ctas": [
+  {
+   "text": "DEVELOPMENTS",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "PORTFOLIO",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "OTHERS",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "Select an Option",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(29, 29, 27)",
+   "radius": "6px",
+   "h": 24,
+   "above": true
+  },
+  {
+   "text": "Select an Option",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(29, 29, 27)",
+   "radius": "6px",
+   "h": 24,
+   "above": true
+  },
+  {
+   "text": "Select an Option",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(29, 29, 27)",
+   "radius": "6px",
+   "h": 24,
+   "above": true
+  },
+  {
+   "text": "Select an Option",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(29, 29, 27)",
+   "radius": "6px",
+   "h": 24,
+   "above": true
+  },
+  {
+   "text": "Search",
+   "bg": "rgb(221, 27, 32)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "9999px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "Township",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(221, 27, 32)",
+   "radius": "0px",
+   "h": 44,
+   "above": false
+  },
+  {
+   "text": "Residential",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(156, 163, 175)",
+   "radius": "0px",
+   "h": 44,
+   "above": false
+  },
+  {
+   "text": "Offices",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(156, 163, 175)",
+   "radius": "0px",
+   "h": 44,
+   "above": false
+  },
+  {
+   "text": "Retail",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(156, 163, 175)",
+   "radius": "0px",
+   "h": 44,
+   "above": false
+  },
+  {
+   "text": "Hospitality",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(156, 163, 175)",
+   "radius": "0px",
+   "h": 44,
+   "above": false
+  },
+  {
+   "text": "Commercial",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(156, 163, 175)",
+   "radius": "0px",
+   "h": 44,
+   "above": false
+  },
+  {
+   "text": "Industrial",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(156, 163, 175)",
+   "radius": "0px",
+   "h": 44,
+   "above": false
+  },
+  {
+   "text": "Kavling",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(156, 163, 175)",
+   "radius": "0px",
+   "h": 44,
+   "above": false
+  },
+  {
+   "text": "Konsultasi Properti",
+   "bg": "rgb(221, 27, 32)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "12px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "Konsultasi Properti",
+   "bg": "rgb(221, 27, 32)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "12px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "Konsultasi Properti",
+   "bg": "rgb(221, 27, 32)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "12px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "×",
+   "bg": "rgb(221, 27, 32)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "9999px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "FEEDBACK",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(29, 29, 27)",
+   "radius": "0px",
+   "h": 101,
+   "above": true
+  }
+ ],
+ "prices": [
+  "Rp 550jt",
+  "Rp 1",
+  "Rp 2.5",
+  "Rp 5",
+  "Rp 7.5",
+  "Rp 9",
+  "Rp 15",
+  "Rp2,2",
+  "Rp1,3",
+  "Rp2 juta"
+ ],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "select-one",
+     "name": "",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "location",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "select-one",
+     "name": "",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "types",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "select-one",
+     "name": "",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "select-one",
+     "name": "",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "priceRange",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": ""
+  }
+ ],
+ "images": {
+  "count": 76,
+  "withAlt": 73,
+  "lazy": 72,
+  "svgInline": 13,
+  "video": 1,
+  "sample": [
+   {
+    "src": "https://www.sinarmasland.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fsinarmasland-logo-white.d0d85ecb.png&w=384&q=75",
+    "w": 160,
+    "h": 30,
+    "alt": "Sinarmas logo"
+   },
+   {
+    "src": "https://www.sinarmasland.com/_next/static/media/caret-down-white.3c6416d5.svg",
+    "w": 16,
+    "h": 17,
+    "alt": "Caret down"
+   },
+   {
+    "src": "https://www.sinarmasland.com/_next/static/media/caret-down-white.3c6416d5.svg",
+    "w": 16,
+    "h": 17,
+    "alt": "Caret down"
+   },
+   {
+    "src": "https://www.sinarmasland.com/_next/static/media/caret-down-white.3c6416d5.svg",
+    "w": 16,
+    "h": 17,
+    "alt": "Caret down"
+   },
+   {
+    "src": "https://www.sinarmasland.com/_next/static/media/magnify-white.afd54baa.svg",
+    "w": 24,
+    "h": 24,
+    "alt": "Magnify icon"
+   },
+   {
+    "src": "https://www.sinarmasland.com/_next/static/media/user-white.1a3571cf.svg",
+    "w": 32,
+    "h": 32,
+    "alt": "User icon"
+   },
+   {
+    "src": "https://www.sinarmasland.com/_next/image?url=https%3A%2F%2Fcms.sinarmasland.com%2Fuploads%2F4955_1821_82efa27c16.png&w=1920&q=75",
+    "w": 1280,
+    "h": 470,
+    "alt": "Banner Image"
+   },
+   {
+    "src": "https://rv.sinarmasland.com/www/images/c7d3c4fa203aecf6ab6c0317e55c69e8.png",
+    "w": 728,
+    "h": 90,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Outfit",
+  "headingPx": 30,
+  "headingWeight": "400",
+  "headingTransform": "none",
+  "body": "Outfit",
+  "bodyPx": 14,
+  "mono": [],
+  "ratio": 2.1
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(29, 29, 27)",
+  "link": "rgb(29, 29, 27)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "12px x6",
+   "6px x4",
+   "4px x3",
+   "9999px x2"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 13,
+  "cssAnimationRules": 8,
+  "keyframes": 4,
+  "keyframeNames": [
+   "ping",
+   "pulse",
+   "spin",
+   "swiper-preloader-spin"
+  ],
+  "transitionProps": [
+   "transform x10",
+   "opacity x4",
+   "color x2",
+   "background-color x2"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 1,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "×",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "FEEDBACK",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 30,
+  "stickyBottom": false
+ }
+}

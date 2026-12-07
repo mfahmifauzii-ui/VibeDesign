@@ -1,0 +1,620 @@
+{
+ "url": "https://www.hyundai.com/id",
+ "slug": "www-hyundai-com-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Jajaran Mobil Listrik, SUV, MPV & Hybrid | Hyundai Indonesia",
+ "description": "Temukan semua mobil Hyundai di Indonesia, mulai dari SUV, MPV, hingga Mobil Listrik. Lihat model, spesifikasi dan fitur sesuai kebutuhan Anda.",
+ "lang": "id",
+ "docHeight": 4666,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "mainTopBanner",
+   "top": 527,
+   "height": 273,
+   "heading": "",
+   "words": 107,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 3
+  },
+  {
+   "i": 1,
+   "tag": "nav",
+   "cls": "gnbWrapFull gnbFullKv",
+   "top": 0,
+   "height": 71,
+   "heading": "hyundai",
+   "words": 13,
+   "images": 82,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 8,
+   "buttons": 91
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "contentWrap img-round homeBgType1",
+   "top": 0,
+   "height": 4504,
+   "heading": "The all-new SANTA FE XRT.",
+   "words": 2363,
+   "images": 268,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 32,
+   "buttons": 261
+  },
+  {
+   "i": 3,
+   "tag": "footer",
+   "cls": "footerWrap",
+   "top": 4520,
+   "height": 146,
+   "heading": "",
+   "words": 23,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 11,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "hyundai",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "The all-new SANTA FE XRT.",
+   "px": 58
+  },
+  {
+   "tag": "h2",
+   "text": "NEIRA",
+   "px": 58
+  },
+  {
+   "tag": "h2",
+   "text": "Temukan promo, wujudkan impian.",
+   "px": 58
+  },
+  {
+   "tag": "h2",
+   "text": "STARGAZER Cartenz",
+   "px": 58
+  },
+  {
+   "tag": "h2",
+   "text": "The new CRETA",
+   "px": 58
+  },
+  {
+   "tag": "h2",
+   "text": "The all-new SANTA FE XRT.",
+   "px": 58
+  },
+  {
+   "tag": "h2",
+   "text": "NEIRA",
+   "px": 58
+  },
+  {
+   "tag": "h3",
+   "text": "Model",
+   "px": 44
+  },
+  {
+   "tag": "h3",
+   "text": "Semua",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "New Favorite",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Electrified Lifestyle",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "N",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Luxury Explorers",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Performance SUV",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Temukan Dealer",
+   "px": 44
+  },
+  {
+   "tag": "h3",
+   "text": "Find your local dealer",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "Berita",
+   "px": 44
+  },
+  {
+   "tag": "h2",
+   "text": "Hubungi Call Center Kami",
+   "px": 30
+  }
+ ],
+ "nav": [
+  "hyundai",
+  "Cari Mobil",
+  "Personalisasi",
+  "myHyundaiCare",
+  "Hyundai Finance",
+  "Tentang Hyundai",
+  "Bahasa",
+  "SNS page"
+ ],
+ "ctas": [
+  {
+   "text": "Setuju",
+   "bg": "rgb(0, 44, 95)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "Close",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 24,
+   "above": true
+  },
+  {
+   "text": "search",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "Baca lebih lanjut",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 50,
+   "above": false
+  },
+  {
+   "text": "Minta Penawaran",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 50,
+   "above": false
+  },
+  {
+   "text": "Baca lebih lanjut",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 50,
+   "above": false
+  },
+  {
+   "text": "Baca lebih lanjut",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 50,
+   "above": false
+  },
+  {
+   "text": "Baca lebih lanjut",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 50,
+   "above": false
+  },
+  {
+   "text": "Baca lebih lanjut",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 50,
+   "above": false
+  },
+  {
+   "text": "Baca lebih lanjut",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 50,
+   "above": false
+  },
+  {
+   "text": "Minta Penawaran",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 50,
+   "above": false
+  },
+  {
+   "text": "Baca lebih lanjut",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 50,
+   "above": false
+  },
+  {
+   "text": "Prev",
+   "bg": "rgba(0, 0, 0, 0.35)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "Next",
+   "bg": "rgba(0, 0, 0, 0.35)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "PAUSE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 12,
+   "above": false
+  },
+  {
+   "text": "DETAIL",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(118, 118, 118)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "GET QUOTE",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(118, 118, 118)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "DETAIL",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(118, 118, 118)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "GET QUOTE",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(118, 118, 118)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "DETAIL",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(118, 118, 118)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "GET QUOTE",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(118, 118, 118)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "DETAIL",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(118, 118, 118)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "GET QUOTE",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(118, 118, 118)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "DETAIL",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(118, 118, 118)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "GET QUOTE",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(118, 118, 118)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  }
+ ],
+ "prices": [
+  "Rp 241 juta",
+  "Rp. 307,800,000",
+  "Rp. 652,000,000",
+  "Rp. 735,800,000",
+  "Rp. 1,622,000,000",
+  "Rp. 809,000,000",
+  "Rp. 565,250,000",
+  "Rp. 1,322,000,000",
+  "Rp. 1,500,000,000",
+  "Rp. 350,000,000",
+  "Rp. 241,400,000",
+  "Rp. 1,137,000,000",
+  "Rp. 340,000,000"
+ ],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "text",
+     "name": "searchWord",
+     "ph": "Cari",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": ""
+  }
+ ],
+ "images": {
+  "count": 165,
+  "withAlt": 130,
+  "lazy": 22,
+  "svgInline": 0,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://www.hyundai.com/etc/designs/hyundai/template_en/en/images/common/ico-language-20-x-20-w.png",
+    "w": 20,
+    "h": 20,
+    "alt": ""
+   },
+   {
+    "src": "https://www.hyundai.com/etc/designs/hyundai/template_en/en/images/common/ico-social-20-x-20-w.png",
+    "w": 20,
+    "h": 20,
+    "alt": ""
+   },
+   {
+    "src": "https://www.hyundai.com/etc/designs/hyundai/template_en/en/images/common/ico-search-20-x-20-w.png",
+    "w": 20,
+    "h": 20,
+    "alt": ""
+   },
+   {
+    "src": "https://www.hyundai.com/content/dam/hyundai/id/id/images/local/all-new-santa-fe/santa-fe-xrt/santa-fe-xrt-main-banner-1920x1080.jpg",
+    "w": 1280,
+    "h": 1080,
+    "alt": "SANTA FE XRT"
+   },
+   {
+    "src": "https://www.hyundai.com/content/dam/hyundai/id/id/images/find-a-car/pip/neira/banner/hyundai-neira-main-banner-pc-1920x1080.jpeg",
+    "w": 1280,
+    "h": 1080,
+    "alt": "Promo Hyundai"
+   },
+   {
+    "src": "https://www.hyundai.com/content/dam/hyundai/id/id/images/local/campaign/GAW2026/homebanner/home-banner-gaw-1920x1080_WEB-id.jpg",
+    "w": 1280,
+    "h": 1080,
+    "alt": "ioniq 9"
+   },
+   {
+    "src": "https://www.hyundai.com/content/dam/hyundai/id/id/images/find-a-car/pip/stargazer-cartenz/highlights/stargazer-cartenz-d-1920X1080.jpg",
+    "w": 1280,
+    "h": 1080,
+    "alt": "hyundai stargazer mulai dari 241 juta"
+   },
+   {
+    "src": "https://www.hyundai.com/content/dam/hyundai/id/id/images/find-a-car/pip/new-creta/banner/1920x1080%20Banner%20KV%20Creta.jpg",
+    "w": 1280,
+    "h": 1080,
+    "alt": "hyundai giias 2026"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "HyundaiRegular",
+  "headingPx": 32,
+  "headingWeight": "400",
+  "headingTransform": "none",
+  "body": "HyundaiMedium",
+  "bodyPx": 14,
+  "mono": [
+   "HyundaiRegular",
+   "HyundaiHRegular"
+  ],
+  "ratio": 2.3
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(255, 255, 255)",
+  "primaryCta": "rgb(0, 44, 95)"
+ },
+ "surface": {
+  "radii": [
+   "12px x12",
+   "50% x5"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 34,
+  "cssAnimationRules": 4,
+  "keyframes": 5,
+  "keyframeNames": [
+   "ckvmn-fadeout",
+   "ckvmn-fadeOut",
+   "tooltipster-fading",
+   "tooltipster-rotating",
+   "tooltipster-scaling"
+  ],
+  "transitionProps": [
+   "transform x9",
+   "right x8",
+   "all x7",
+   "opacity x5"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 2,
+  "libs": [
+   "Swiper"
+  ],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 6,
+  "hoverProbe": [
+   {
+    "el": "Setuju",
+    "changes": {
+     "textDecorationLine": [
+      "none",
+      "underline"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Close",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "hyundai",
+    "changes": {
+     "textDecorationLine": [
+      "none",
+      "underline"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Cari Mobil",
+    "changes": {
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(0, 0, 0)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(0, 0, 0)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Personalisasi",
+    "changes": {
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(0, 0, 0)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(0, 0, 0)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "myHyundaiCare",
+    "changes": {
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(0, 0, 0)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(0, 0, 0)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Hyundai Finance",
+    "changes": {
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(0, 0, 0)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(0, 0, 0)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Tentang Hyundai",
+    "changes": {
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(0, 0, 0)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(0, 0, 0)"
+     ]
+    },
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 28,
+  "stickyBottom": true
+ }
+}

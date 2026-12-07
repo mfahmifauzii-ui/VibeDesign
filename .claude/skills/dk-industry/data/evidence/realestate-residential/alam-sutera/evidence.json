@@ -1,0 +1,532 @@
+{
+ "url": "https://www.alam-sutera.com",
+ "slug": "www-alam-sutera-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Alam Sutera Official Website",
+ "description": "",
+ "lang": "en",
+ "docHeight": 4836,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "header-logo",
+   "top": 0,
+   "height": 100,
+   "heading": "",
+   "words": 1,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "section-white",
+   "top": 150,
+   "height": 489,
+   "heading": "",
+   "words": 1,
+   "images": 9,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 9,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "light-blue",
+   "top": 639,
+   "height": 204,
+   "heading": "",
+   "words": 90,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "",
+   "top": 868,
+   "height": 361,
+   "heading": "",
+   "words": 27,
+   "images": 11,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 4,
+   "tag": "h4",
+   "cls": "section-heading",
+   "top": 868,
+   "height": 50,
+   "heading": "",
+   "words": 2,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "",
+   "top": 1254,
+   "height": 553,
+   "heading": "",
+   "words": 36,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "h4",
+   "cls": "section-heading",
+   "top": 1254,
+   "height": 50,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "",
+   "top": 1822,
+   "height": 1157,
+   "heading": "19 Nov 2026",
+   "words": 127,
+   "images": 8,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 8,
+   "tag": "h4",
+   "cls": "section-heading",
+   "top": 1822,
+   "height": 50,
+   "heading": "",
+   "words": 3,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 9,
+   "tag": "section",
+   "cls": "",
+   "top": 3004,
+   "height": 361,
+   "heading": "",
+   "words": 13,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 10,
+   "tag": "h4",
+   "cls": "section-heading",
+   "top": 3004,
+   "height": 50,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 11,
+   "tag": "section",
+   "cls": "light-blue",
+   "top": 3390,
+   "height": 740,
+   "heading": "",
+   "words": 30,
+   "images": 58,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 1,
+   "buttons": 20
+  },
+  {
+   "i": 12,
+   "tag": "h4",
+   "cls": "section-heading",
+   "top": 3415,
+   "height": 50,
+   "heading": "",
+   "words": 3,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 13,
+   "tag": "footer",
+   "cls": "",
+   "top": 4130,
+   "height": 707,
+   "heading": "",
+   "words": 62,
+   "images": 15,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 15,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "19 Nov 2026",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "11 Nov 2026",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "23 Oct 2026",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "23 Oct 2026",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "30 Sep 2026",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "30 Sep 2026",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "15 Sep 2026",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "14 Sep 2026",
+   "px": 30
+  }
+ ],
+ "nav": [],
+ "ctas": [
+  {
+   "text": "Peta",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "2px 0px 0px 2px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Satelit",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(86, 86, 86)",
+   "radius": "0px 2px 2px 0px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Pintasan keyboard",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 14,
+   "above": false
+  },
+  {
+   "text": "Submit",
+   "bg": "rgb(51, 122, 183)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 34,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "text",
+     "name": "name",
+     "ph": "name *",
+     "label": "",
+     "inputmode": "",
+     "required": true
+    },
+    {
+     "type": "text",
+     "name": "phone",
+     "ph": "phone number *",
+     "label": "",
+     "inputmode": "",
+     "required": true
+    },
+    {
+     "type": "text",
+     "name": "email",
+     "ph": "email *",
+     "label": "",
+     "inputmode": "",
+     "required": true
+    },
+    {
+     "type": "textarea",
+     "name": "Message",
+     "ph": "message *",
+     "label": "",
+     "inputmode": "",
+     "required": true
+    },
+    {
+     "type": "checkbox",
+     "name": "communicationUs",
+     "ph": "",
+     "label": "Yes, keep me informed with the latest up",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": ""
+  }
+ ],
+ "images": {
+  "count": 60,
+  "withAlt": 3,
+  "lazy": 0,
+  "svgInline": 0,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://www.alam-sutera.com/aidcore/images/logobig.png",
+    "w": 339,
+    "h": 90,
+    "alt": ""
+   },
+   {
+    "src": "https://www.alam-sutera.com/aidcore/images/assets/off.png",
+    "w": 13,
+    "h": 13,
+    "alt": ""
+   },
+   {
+    "src": "https://www.alam-sutera.com/public//carousel/GRIYA%20HIJAU%20SQUARE%201519-08.jpg.jpeg",
+    "w": 1280,
+    "h": 489,
+    "alt": "..."
+   },
+   {
+    "src": "https://www.alam-sutera.com/public/featuredproduct/Domain%20AS%20mini.png",
+    "w": 275,
+    "h": 205,
+    "alt": ""
+   },
+   {
+    "src": "https://www.alam-sutera.com/public/featuredproduct/thumbnail-SuteraRasuna.jpg",
+    "w": 275,
+    "h": 205,
+    "alt": ""
+   },
+   {
+    "src": "https://www.alam-sutera.com/public/featuredproduct/Gramercy-Thumb.jpg",
+    "w": 275,
+    "h": 205,
+    "alt": ""
+   },
+   {
+    "src": "https://www.alam-sutera.com/public/featuredproduct/Rumi.png",
+    "w": 275,
+    "h": 205,
+    "alt": ""
+   },
+   {
+    "src": "https://www.alam-sutera.com/public/featuredproduct/thumbnail-ghs.jpg",
+    "w": 275,
+    "h": 205,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Catamaran",
+  "headingPx": 18,
+  "headingWeight": "700",
+  "headingTransform": "none",
+  "body": "Raleway",
+  "bodyPx": 14,
+  "mono": [],
+  "ratio": 1.3
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(68, 68, 68)",
+  "link": "rgb(29, 40, 59)",
+  "primaryCta": "rgb(255, 255, 255)"
+ },
+ "surface": {
+  "radii": [
+   "10px x9",
+   "999px x2",
+   "2px x2",
+   "2px 0px 0px 2px x1"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0.3) 0px 1px 4px -1px x5",
+   "rgba(0, 0, 0, 0.3) 1px 2px 10px -1px x2",
+   "rgb(153, 153, 153) 2px 2px 3px 0px x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 51,
+  "cssAnimationRules": 6,
+  "keyframes": 9,
+  "keyframeNames": [
+   "progress-bar-stripes",
+   "progress-bar-stripes",
+   "shadow",
+   "shadow",
+   "swiper-preloader-spin",
+   "swiper-preloader-spin",
+   "fadeOut",
+   "fa-spin",
+   "fa-spin"
+  ],
+  "transitionProps": [
+   "all x32",
+   "opacity x6",
+   "transform x5",
+   "height x3"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 3,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "BUTTON.btn btn-default leftRs",
+    "changes": {
+     "backgroundColor": [
+      "rgb(255, 255, 255)",
+      "rgb(230, 230, 230)"
+     ],
+     "borderColor": [
+      "rgb(204, 204, 204)",
+      "rgb(173, 173, 173)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "BUTTON.btn btn-default rightRs",
+    "changes": {
+     "backgroundColor": [
+      "rgb(255, 255, 255)",
+      "rgb(230, 230, 230)"
+     ],
+     "borderColor": [
+      "rgb(204, 204, 204)",
+      "rgb(173, 173, 173)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Peta",
+    "changes": {
+     "backgroundColor": [
+      "rgb(255, 255, 255)",
+      "rgb(235, 235, 235)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Satelit",
+    "changes": {
+     "backgroundColor": [
+      "rgb(255, 255, 255)",
+      "rgb(235, 235, 235)"
+     ],
+     "color": [
+      "rgb(86, 86, 86)",
+      "rgb(0, 0, 0)"
+     ],
+     "borderColor": [
+      "rgb(86, 86, 86)",
+      "rgb(0, 0, 0)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "BUTTON.gm-control-active gm-fullscree",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "BUTTON.gm-control-active",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "BUTTON.gm-svpc",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Get in touch\n Yes, keep me informed with",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 15,
+  "stickyBottom": true
+ }
+}

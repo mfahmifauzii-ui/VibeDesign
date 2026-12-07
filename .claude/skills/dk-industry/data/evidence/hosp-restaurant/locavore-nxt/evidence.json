@@ -1,0 +1,208 @@
+{
+ "url": "https://locavorenxt.com",
+ "slug": "locavorenxt-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Locavore NXT - More than a restaurant • Locavore NXT®",
+ "description": "Welcome to our hyper-local restaurant hub inspired by nature. More than a restaurant. A localised rebellion.",
+ "lang": "en",
+ "docHeight": 5948,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "fixed top-0 left-0 w-full h-full z-50 pointer-events-none bg",
+   "top": 0,
+   "height": 800,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "relative p-0 m-0",
+   "top": 0,
+   "height": 5649,
+   "heading": "",
+   "words": 115,
+   "images": 54,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "footer",
+   "cls": "w-full h-auto max-md:h-full flex bg-offBlack text-white px-0",
+   "top": 5649,
+   "height": 299,
+   "heading": "",
+   "words": 30,
+   "images": 0,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  }
+ ],
+ "headings": [],
+ "nav": [
+  "NXT",
+  "Editorial",
+  "Blog",
+  "Shop",
+  "Accommodation",
+  "Family",
+  "Into the Wild"
+ ],
+ "ctas": [
+  {
+   "text": "BOOK NOW",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 14,
+   "above": true
+  },
+  {
+   "text": "SUBSCRIBE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "12px",
+   "h": 55,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 57,
+  "withAlt": 44,
+  "lazy": 5,
+  "svgInline": 4,
+  "video": 0,
+  "sample": [
+   {
+    "src": "data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27100%27%20height=%2740%27/%3e",
+    "w": 100,
+    "h": 40,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.sanity.io/images/n3bn5042/production/86860156cf7e5b10f7dd9df50084e1987abaebf8-22x32.svg?w=300&fm=webp",
+    "w": 100,
+    "h": 40,
+    "alt": "Locavore NXT"
+   },
+   {
+    "src": "data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27100%27%20height=%2740%27/%3e",
+    "w": 100,
+    "h": 40,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.sanity.io/images/n3bn5042/production/e82d91c935f1177f90a6159e15c4bb057841f096-22x32.svg?w=300&fm=webp",
+    "w": 100,
+    "h": 40,
+    "alt": "Locavore NXT"
+   },
+   {
+    "src": "https://locavorenxt.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fn3bn5042%2Fproduction%2F8f0c06f76adbda1c9bd2f6b18d346caa49800",
+    "w": 1280,
+    "h": 800,
+    "alt": ""
+   },
+   {
+    "src": "https://locavorenxt.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fnxt_logo.3lvl_ze85r6f6.png&w=1920&q=75",
+    "w": 250,
+    "h": 250,
+    "alt": ""
+   },
+   {
+    "src": "https://locavorenxt.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fn3bn5042%2Fproduction%2Fe1c6fa5e0326633b5d7cc2e6e790ad4fcb503",
+    "w": 320,
+    "h": 200,
+    "alt": ""
+   },
+   {
+    "src": "https://locavorenxt.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fn3bn5042%2Fproduction%2F5a62bbde2c35e0f58cdd77bdb414ab1719d8d",
+    "w": 320,
+    "h": 200,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "",
+  "headingPx": 0,
+  "headingWeight": "",
+  "headingTransform": "",
+  "body": "Funkturm",
+  "bodyPx": 45,
+  "mono": [],
+  "ratio": 0
+ },
+ "colors": {
+  "bodyBg": "rgb(0, 0, 0)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(0, 0, 0)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "12px x8",
+   "9999px x6"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 24,
+  "cssAnimationRules": 6,
+  "keyframes": 6,
+  "keyframeNames": [
+   "fade",
+   "fade-down",
+   "fade-up",
+   "fade-left",
+   "swiper-preloader-spin",
+   "scroll"
+  ],
+  "transitionProps": [
+   "opacity x11",
+   "transform x11",
+   "color x2",
+   "background-color x2"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 4,
+  "scrollRevealElements": 10,
+  "hoverProbe": [
+   {
+    "el": "A.relative max-md:p-0 hover:opac",
+    "changes": {
+     "opacity": [
+      "1",
+      "0.517506"
+     ]
+    },
+    "transition": "opacity 0.5s cubic-bezier(0.4, 0, 0.2, 1)"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 16,
+  "stickyBottom": false
+ }
+}
