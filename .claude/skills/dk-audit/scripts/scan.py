@@ -28,7 +28,7 @@ HF7 (thousand separator, confirmation on risky flows) is always UNVERIFIED here:
 
 Exit code: 0 = no HF/slop finding (TK advice does not count), 1 = at least one HF or slop finding, 2 = nothing to scan.
 """
-import argparse, colorsys, json, re, sys
+import argparse, colorsys, json, re, subprocess, sys
 from html.parser import HTMLParser
 from pathlib import Path
 
@@ -741,10 +741,69 @@ class Scan:
                 self.add("HF12", rs, 1, f"RESEARCH.md hanya punya {len(lv)} kompetitor bertingkat sumber valid (min {need})")
             if not self.menengah:
                 self.research_evidence(rs, rt)
+        self.industry_gate(m, mt, rs)
         self.research_decisions(m)
         self.visual_gate(m, texts, first)
 
     # ---------- v17: evidence gates. Research must come from observation, layout must follow research, pages need real imagery.
+    @staticmethod
+    def ev_folder(rs, text):
+        """Evidence path as written in RESEARCH.md. observe.py writes to <project>/research/, so try the project root too."""
+        rel = text.strip().strip("`").split()[0]
+        cands = [rs.parent / rel, rs.parent.parent.parent / rel, Path.cwd() / rel]
+        return next((c.resolve() for c in cands if (c / "evidence.json").is_file()), cands[0].resolve())
+
+    # ---------- v17.1: the industry must come from research, and competitors must be of that industry.
+    def industry_gate(self, m, mt, rs):
+        src = re.search(r"^- Industry-source:\s*(\S+)", mt, re.M)
+        if not src:
+            return  # MASTER.md from before v17.1: not judged
+        kind = src.group(1)
+        if kind == "catalog-bm25":
+            self.add("HF15", m, 1, "industri dipilih BM25 dari teks brief, tanpa klasifikasi dari riset. Setelah riset tulis industry.json (skema: search.py --validate-industry) lalu jalankan search.py --industry; atau --product <slug> bila baris katalog yang cocok sudah ada")
+        kw = []
+        if kind == "industry.json":
+            ij = m.parent / "industry.json"
+            if not ij.is_file():
+                self.add("HF15", m, 1, "MASTER.md menyebut industry.json tetapi filenya tidak ada di folder design-system")
+            else:
+                r = subprocess.run([sys.executable, str(Path(__file__).resolve().parents[2] / "dk-core" / "scripts" / "search.py"), "--validate-industry", str(ij)], capture_output=True, text=True)
+                if r.returncode != 0:
+                    self.add("HF15", ij, 1, "industry.json tidak valid: " + " ".join(r.stdout.split())[:300])
+                try:
+                    kw = [k.lower() for k in json.loads(ij.read_text(encoding="utf-8")).get("keywords", [])]
+                except Exception:
+                    kw = []
+        if not rs.is_file() or not kw:
+            return
+        rt = rs.read_text(encoding="utf-8", errors="ignore")
+        need = 1 if self.menengah else 2
+        direct = 0
+        for b in re.split(r"(?m)^###\s+Kompetitor\s*\d*[:\s]", rt)[1:]:
+            name = b.splitlines()[0].strip()[:50] if b.strip() else "?"
+            lvl = re.search(r"Source level:\s*(observed|user-provided|memory-unverified)", b)
+            if not lvl or lvl.group(1) != "observed":
+                continue
+            jn = re.search(r"^- Jenis:\s*(langsung|direktori|artikel)", b, re.M)
+            if not jn:
+                self.add("HF15", rs, 1, f"{name}: baris 'Jenis: langsung|direktori|artikel' belum diisi (langsung = situs bisnis yang menjual layanan yang sama; direktori/artikel tidak dihitung sebagai kompetitor)")
+                continue
+            if jn.group(1) != "langsung":
+                continue
+            ev = re.search(r"^- Evidence:\s*(.+)$", b, re.M)
+            ej = self.ev_folder(rs, ev.group(1)) / "evidence.json" if ev else None
+            try:
+                e = json.loads(ej.read_text(encoding="utf-8"))
+            except Exception:
+                continue  # HF12 already reports missing evidence
+            blob = " ".join(str(e.get(k, "")) for k in ("title", "description", "headings", "nav", "ctas", "sections")).lower()
+            if not any(k in blob for k in kw):
+                self.add("HF15", rs, 1, f"{name}: halaman yang diamati tidak menyebut satu pun kata kunci industri ({', '.join(kw)}); kemungkinan bukan situs sejenis. Tulis 'Jenis: direktori|artikel' atau ganti kompetitor")
+                continue
+            direct += 1
+        if direct < need:
+            self.add("HF15", rs, 1, f"hanya {direct} kompetitor 'langsung' yang diamati dan relevan (min {need}). Direktori/agregator/artikel boleh jadi konteks, tidak dihitung")
+
     def research_evidence(self, rs, rt):
         blocks = re.split(r"(?m)^###\s+Kompetitor\s*\d*[:\s]", rt)[1:]
         ok = 0
@@ -758,7 +817,7 @@ class Scan:
                 if not ev:
                     self.add("HF12", rs, 1, f"{name}: 'observed' tanpa baris 'Evidence:' (jalankan dk-competitor/scripts/observe.py dan tulis foldernya)")
                     continue
-                folder = (rs.parent / ev.group(1).strip().strip("`").split()[0]).resolve()
+                folder = self.ev_folder(rs, ev.group(1))
                 ej = folder / "evidence.json"
                 if not ej.is_file() or not list(folder.glob("*.png")):
                     self.add("HF12", rs, 1, f"{name}: folder Evidence '{ev.group(1).strip()[:60]}' tidak berisi evidence.json + screenshot")
@@ -928,6 +987,7 @@ HF_NAMES = {
     "HF12": "Riset kompetitor tidak ada / tanpa bukti observasi (v16/v17)",
     "HF13": "Layout/konten tidak diturunkan dari riset (v17)",
     "HF14": "Halaman tanpa gambar nyata / gambar rusak (v17)",
+    "HF15": "Industri tidak berasal dari riset / kompetitor bukan sejenis (v17.1)",
 }
 AI_NAMES = {"W1": "Kata klise AI di copy", "W2": "Teks bergradasi", "W3": "Blob/orb buram sebagai dekorasi", "W4": "Glassmorphism di mana-mana",
             "W5": "Eyebrow/pill di atas hampir semua judul", "W6": "Pita angka bulat ber-plus (100+, 99%)", "W7": "Kotak ikon berulang",

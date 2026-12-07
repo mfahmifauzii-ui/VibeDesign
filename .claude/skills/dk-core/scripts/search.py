@@ -160,6 +160,94 @@ def rank_products(query, top_k=5):
     return bm25(rows, query, fields, top_k, head=HEAD_FIELDS["product"])
 
 
+def product_confidence(query, res):
+    """v17: BM25 always returns a #1, even for a brief the catalogue does not cover ('barbershop' -> Restoran).
+    Weak = #1 barely beats #2 (ratio < 1.05) AND covers < 75% of the brief's concepts. Returns (weak, coverage, missing)."""
+    if not res:
+        return True, 0.0, []
+    qt = {}
+    for t, w in analyze(query):
+        qt[t] = max(qt.get(t, 0.0), w)
+    rows, fields = load("product")
+    top = res[0][1]
+    have = {t for f in fields for t, _ in analyze(top.get(f, ""))}
+    tot = sum(qt.values()) or 1.0
+    cov = sum(w for t, w in qt.items() if t in have) / tot
+    ratio = res[0][0] / res[1][0] if len(res) > 1 and res[1][0] else 9.9
+    return (ratio < 1.05 and cov < 0.75), cov, [t for t in qt if t not in have]
+
+
+INDUSTRY_COLS = ["slug", "name", "category", "decision_profile", "three_second_question", "primary_action", "regulation_trust",
+                 "style_priority", "color_mood", "font_mood", "anti_patterns", "signature_move_type", "completeness_required"]
+
+
+def validate_industry(d):
+    """v17: industry.json is written by Claude AFTER research when the catalogue has no row for the brief.
+    Returns a list of error strings ([] = valid). Everything the build relies on is checked here, not trusted."""
+    errs = []
+    if not isinstance(d, dict):
+        return ["industry.json must be a JSON object"]
+    for k in INDUSTRY_COLS:
+        if not isinstance(d.get(k), str) or not d[k].strip():
+            errs.append(f"'{k}' missing or empty")
+    prods, _ = load("product")
+    cats = sorted({r["category"] for r in prods})
+    if isinstance(d.get("slug"), str) and not re.fullmatch(r"[a-z0-9][a-z0-9-]{2,47}", d["slug"]):
+        errs.append("'slug' must match [a-z0-9-], 3-48 chars")
+    if d.get("slug") in {r["slug"] for r in prods}:
+        errs.append(f"slug '{d.get('slug')}' already exists in the catalogue: use --product {d.get('slug')} instead of a draft")
+    if d.get("category") and d["category"] not in cats:
+        errs.append(f"'category' must be one of the catalogue categories (recipes, motion, objects and landing key off it): {', '.join(cats)}")
+    styles, _ = load("style")
+    sty = {r["id"]: r for r in styles}
+    ids = [x.strip() for x in str(d.get("style_priority", "")).split(";") if x.strip()]
+    bad = [i for i in ids if i not in sty or sty[i].get("status") == "deprecated"]
+    if not 1 <= len(ids) <= 3 or bad:
+        errs.append(f"'style_priority' must be 1-3 ids from styles.csv joined by ';'" + (f" (unknown/deprecated: {', '.join(bad)})" if bad else ""))
+    ev = d.get("evidence")
+    if not isinstance(ev, list) or len(ev) < 2 or not all(isinstance(e, dict) and str(e.get("source", "")).strip() and len(str(e.get("note", "")).strip()) >= 10 for e in ev):
+        errs.append("'evidence' must list >= 2 research sources: [{\"source\": \"URL or research/<folder>\", \"note\": \">= 10 chars: what it shows about this industry\"}]")
+    kw = d.get("keywords")
+    if not isinstance(kw, list) or len(kw) < 2 or not all(isinstance(k, str) and len(k.strip()) >= 3 for k in kw):
+        errs.append("'keywords' must be >= 2 lowercase words that identify this industry (scan.py checks competitor pages for them)")
+    if d.get("font_segment"):
+        seg_ids = {r["id"] for r in load("fontcontext")[0]}
+        if d["font_segment"] not in seg_ids:
+            errs.append(f"'font_segment' unknown: {d['font_segment']} (see font-context.csv ids)")
+    rc = d.get("recipes")
+    if not isinstance(rc, dict):
+        errs.append("'recipes' missing: {\"hero\": \"H..\", \"sections\": [\"S..\", 3-5 ids], \"reason\": \"why, from the research\"}")
+    else:
+        by = {r["id"]: r for r in load("recipe")[0]}
+        cat = d.get("category", "")
+        h = by.get(rc.get("hero"))
+        if not h or h["kind"] != "hero":
+            errs.append("recipes.hero must be a hero id (H1..H12) from recipes.csv")
+        elif cat in h["avoid"].split(";"):
+            errs.append(f"recipes.hero {h['id']} is marked avoid for {cat}")
+        secs = [by.get(i) for i in (rc.get("sections") or [])]
+        if not 3 <= len(secs) <= 5 or any(not r or r["kind"] != "section" or r["id"] == "S8" for r in secs):
+            errs.append("recipes.sections must be 3-5 section ids (S1..S19, not S8: the close is added automatically)")
+        else:
+            if len({r["shape"] for r in secs}) != len(secs):
+                errs.append("recipes.sections must have different shapes")
+            errs += [f"recipes.sections {r['id']} is marked avoid for {cat}" for r in secs if cat in r["avoid"].split(";")]
+        if len(str(rc.get("reason", "")).strip()) < 40:
+            errs.append("recipes.reason must be >= 40 chars: which research finding (competitor/complaint) justifies this composition")
+    return errs
+
+
+def load_industry(path):
+    try:
+        d = json.loads(Path(path).read_text(encoding="utf-8"))
+    except (OSError, ValueError) as e:
+        raise SystemExit(f"--industry: cannot read {path}: {e}")
+    errs = validate_industry(d)
+    if errs:
+        raise SystemExit("INDUSTRY.JSON INVALID (" + str(path) + "):\n  - " + "\n  - ".join(errs))
+    return d
+
+
 def seed_of(name):
     """Stable seed 0-9999 from the project name. sha256, so anagrams/reorders differ
     (v8 used sum(ord) % 100: 'Kopi Kita' == 'Kita Kopi')."""
@@ -239,14 +327,19 @@ def _rot(xs, k):
     return xs[k % len(xs):] + xs[:k % len(xs)] if xs else []
 
 
-def pick_recipes(prod, seed):
+def pick_recipes(prod, seed, spec=None):
     rows, _ = load("recipe")
     cat = prod.get("category", "")
-    ok = lambda r: (r["fits"] == "*" or cat in r["fits"].split(";")) and cat not in r["avoid"].split(";")
-    pool = lambda kind: [r for r in rows if r["kind"] == kind and r["id"] != "S8" and ok(r)] or [r for r in rows if r["kind"] == kind and r["id"] != "S8" and cat not in r["avoid"].split(";")]
-    hero = _rot(pool("hero"), seed)[0]
-    secs = _distinct(_rot(pool("section"), seed // 5), 3, {hero["shape"]})
-    out = {"hero": hero, "sections": secs, "close": next(r for r in rows if r["id"] == "S8"), "app": None}
+    if spec:  # v17: chosen by Claude from the research (validated by validate_industry), not by seed rotation
+        by = {r["id"]: r for r in rows}
+        out = {"hero": by[spec["hero"]], "sections": [by[i] for i in spec["sections"]], "close": by["S8"], "app": None, "reason": spec["reason"].strip()}
+    else:
+        ok = lambda r: (r["fits"] == "*" or cat in r["fits"].split(";")) and cat not in r["avoid"].split(";")
+        pool = lambda kind: [r for r in rows if r["kind"] == kind and r["id"] != "S8" and ok(r)] or [r for r in rows if r["kind"] == kind and r["id"] != "S8" and cat not in r["avoid"].split(";")]
+        hero = _rot(pool("hero"), seed)[0]
+        secs = _distinct(_rot(pool("section"), seed // 5), 3, {hero["shape"]})
+        out = {"hero": hero, "sections": secs, "close": next(r for r in rows if r["id"] == "S8"), "app": None, "reason": None}
+    pool = lambda kind: [r for r in rows if r["kind"] == kind and (r["fits"] == "*" or cat in r["fits"].split(";")) and cat not in r["avoid"].split(";")] or [r for r in rows if r["kind"] == kind]
     if "profile" in prod.get("completeness_required", "").lower() or cat == "Consumer App":
         home = _rot(pool("app-home"), seed // 3)[0]
         out["app"] = {"home": home, "screens": _distinct(_rot(pool("app-screen"), seed // 11), 3, set())}
@@ -307,10 +400,20 @@ def pick_objects(prod):
     return next((r for r in rows if r["category"] == prod.get("category", "")), rows[0])
 
 
+def industry_md(ds):
+    d = ds.get("industry")
+    if not d:
+        return ""
+    ev = "; ".join(f"{e['source']} ({e['note'][:60]})" for e in d["evidence"])
+    return f" (draf industri baru, belum di katalog; keywords: {', '.join(d['keywords'])}; bukti: {ev})"
+
+
 def recipes_md(rc):
     def line(r):
         return f"  - {r['id']} {r['name']} ({r['shape']}): {r['description']}"
-    out = [f"- Resep komposisi (dipilih script dari dk-core/data/recipes.csv; boleh diganti dengan alasan tertulis, tidak boleh dikosongkan): hero {rc['hero']['id']} + bagian {', '.join(r['id'] for r in rc['sections'])} + penutup S8", line(rc["hero"])]
+    who = (f"dipilih Claude dari riset (industry.json). Alasan: {rc['reason']}" if rc.get("reason") else
+           "dipilih script dari seed nama proyek, BUKAN dari riset: cadangan saja; ganti dengan resep dari RESEARCH.md bila bentuknya tidak cocok, tulis alasannya")
+    out = [f"- Resep komposisi ({who}): hero {rc['hero']['id']} + bagian {', '.join(r['id'] for r in rc['sections'])} + penutup S8", line(rc["hero"])]
     out += [line(r) for r in rc["sections"]] + [line(rc["close"])]
     if rc["app"]:
         out.append(f"- Resep app 390: beranda {rc['app']['home']['id']} + layar {', '.join(r['id'] for r in rc['app']['screens'])}")
@@ -340,6 +443,7 @@ def research_md(ds, proj):
     blocks = "\n".join(f"""
 ### Kompetitor {i}: (isi nama + URL)
 - Source level: (isi: observed | user-provided | memory-unverified) | Tanggal cek: (isi)
+- Jenis: (isi: langsung = situs bisnis yang menjual layanan yang sama | direktori = situs yang mendaftar banyak bisnis | artikel = daftar/ulasan; hanya 'langsung' dihitung sebagai kompetitor)
 - Evidence: (isi: folder hasil `observe.py`, mis. research/nama-situs; wajib bila observed. Situs tidak bisa dibuka: ganti dengan `Blocked-reason: <pesan error>`)
 - Konten & urutan section: (isi: salin dari observed.md; headline, CTA, harga, urutan section, apa yang kurang)
 - Pain Point: (isi: hambatan emosional/biaya/waktu/risiko yang spesifik)
@@ -454,24 +558,42 @@ def pick_variety(prod, seed, used, want_palette=None, want_voice=None, font=None
     return pal, vo, alts, notes + [f"koherensi {sc} (terbaik {best}, {len(pool)} kandidat koheren): {'; '.join(why) or 'tanpa benturan'}"]
 
 
-def build(query, direction):
+class WeakProduct(Exception):
+    pass
+
+
+def build(query, direction, product=None, allow_weak=False, industry=None):
     prods, pf = load("product")
     ql = query.strip().lower()
     exact = [p for p in prods if ql in (p["slug"].lower(), p["name"].lower())]
-    if exact:
+    if product:
+        exact = [p for p in prods if product.lower() in (p["slug"].lower(), p["name"].lower())]
+        if not exact:
+            raise SystemExit(f"--product '{product}' is not a slug/name in products.csv. Run: search.py \"<brief>\" --domain product")
+    src = "forced-slug" if product else "catalog-bm25"
+    if industry:
+        prod, src, exact = {k: industry[k] for k in INDUSTRY_COLS}, "industry.json", []
+    elif exact:
         prod = exact[0]
     else:
-        res = rank_products(query, 1)
+        res = rank_products(query, 3)
         if not res:
             return None
+        weak, cov, missing = product_confidence(query, res)
+        if weak and not allow_weak:
+            raise WeakProduct(f"PRODUCT MATCH WEAK for '{query}': #1 '{res[0][1]['slug']}' covers {cov:.0%} of the brief (not found: {', '.join(missing) or '-'}) and barely beats #2 '{res[1][1]['slug']}'. "
+                              f"Do NOT build on it. Pick a slug from: {', '.join(r['slug'] for _, r in res)} and re-run with --product <slug>, "
+                              "or add a product row (dk-industry/data/products.csv), or pass --allow-weak after telling the user the industry is not in the catalogue.")
         prod = res[0][1]
     colors, _ = load("color")
     color = next((c for c in colors if c["product_slug"] == prod["slug"]), None)
+    if industry and not color:
+        color = None  # draft industry: the palette comes from the archetype layer (palettes.csv), never from a hand-written hex
     dirs, chosen = pick_style(prod, direction)
     typo, typo_note = pick_typography(prod, query)
     landing, landing_note = pick_landing(prod)
     return {"landing": landing, "landing_note": landing_note, "product": prod, "color": color, "directions": dirs, "style": chosen[2] if chosen and chosen[2] else {},
-            "direction": chosen[0] if chosen else "", "typography": typo, "typography_note": typo_note}
+            "direction": chosen[0] if chosen else "", "typography": typo, "typography_note": typo_note, "industry_src": src, "industry": industry}
 
 
 SPACE = [(1, 4), (2, 8), (3, 12), (4, 16), (6, 24), (8, 32), (12, 48), (16, 64), (24, 96), (32, 128)]
@@ -661,6 +783,7 @@ def master_md(ds, proj, seed):
 - Serif-policy: {(ds.get('font_decision') or {}).get('segment', {}).get('serif', '-')}
 - Serif-reason: {((ds.get('font_decision') or {}).get('inputs') or {}).get('serif_reason') or '-'}
 - Jalur: {ds.get('jalur', 'penuh')}
+- Industry-source: {ds.get('industry_src', 'catalog-bm25')}{industry_md(ds)}
 - Mode: {'revamp (brand: ' + ds['brand'].get('source', '') + ')' if ds.get('brand') else ('revamp (warna/font lama tidak terbaca)' if ds.get('revamp') else 'baru')}
 - 3 directions (from style_priority):
 {dirs}
@@ -801,8 +924,23 @@ def main():
     ap.add_argument("--competitor", action="append", default=[], help="v15: competitor sitescan JSON or 'Name:Heading,Body' (fed to fontpick)")
     ap.add_argument("--audience", default=None, help="v15: umum|teknis|lansia|anak|premium|b2b (fontpick)")
     ap.add_argument("--serif-reason", default=None, help="v15: written reason that allows a serif in a 'conditional' segment")
+    ap.add_argument("--product", default=None, help="v17: force the industry by slug (products.csv); skips the weak-match gate")
+    ap.add_argument("--industry", default=None, help="v17: industry.json written by Claude after research (draft industry when the catalogue has no row); validated, also supplies the recipes")
+    ap.add_argument("--validate-industry", default=None, metavar="PATH", help="v17: validate an industry.json and exit (0 = valid)")
+    ap.add_argument("--allow-weak", action="store_true", help="v17: build even when the product match is weak (say so to the user)")
     ap.add_argument("--seed", metavar="PROJECT", help="print seed + seed-picked direction index for a project name and exit")
     a = ap.parse_args()
+    if a.validate_industry:
+        try:
+            errs = validate_industry(json.loads(Path(a.validate_industry).read_text(encoding="utf-8")))
+        except (OSError, ValueError) as e:
+            errs = [f"cannot read {a.validate_industry}: {e}"]
+        print("INDUSTRY.JSON VALID" if not errs else "INDUSTRY.JSON INVALID:\n  - " + "\n  - ".join(errs))
+        sys.exit(1 if errs else 0)
+    if a.industry and a.product:
+        ap.error("--industry and --product are exclusive")
+    if a.industry and a.palette == "industry":
+        ap.error("--palette industry needs a catalogue colour row; a draft industry (--industry) uses palette archetypes")
 
     if a.seed is not None and not a.design_system:
         sd = seed_of(a.seed)
@@ -839,6 +977,10 @@ def main():
             print(f"0 results for query '{q}' domain={domain}. Retry once with a broader term or another --domain. Do NOT present 0-result as data.")
             sys.exit(3)
         print_rows(res, f"query='{q}' domain={domain}")
+        if domain == "product":
+            weak, cov, missing = product_confidence(q, res)
+            if weak:
+                print(f"WARNING (v17): weak match. #1 covers {cov:.0%} of the brief (not found: {', '.join(missing) or '-'}) and barely beats #2. The catalogue probably has no row for this industry; do not treat #1 as the answer.")
         return
 
     proj = a.project or a.seed or ""
@@ -846,7 +988,11 @@ def main():
         a.out = str(Path(a.out).parent)
     sd = seed_of(proj) if proj else None
     direction = a.direction or (DIRECTIONS[sd % 3] if sd is not None else "aman")
-    ds = build(q, direction)
+    try:
+        ds = build(q, direction, a.product, a.allow_weak, load_industry(a.industry) if a.industry else None)
+    except WeakProduct as e:
+        print(f"DESIGN-SYSTEM: {e}")
+        sys.exit(3)
     if not ds:
         print(f"DESIGN-SYSTEM: 0 product rows for '{q}'. Retry with parent industry. Do NOT invent a palette.")
         sys.exit(3)
@@ -872,7 +1018,7 @@ def main():
         vo = {"id": w["id"], "name": w["name"], "voice": w.get("class"), "heading_font": w["heading"], "body_font": w["body"],
               "mono_font": w.get("mono") or "IBM Plex Mono", "notes": "dari FONT-DECISION", "css_import": w.get("css_import") or css_import_for(w["heading"], w["body"], w.get("mono") or "IBM Plex Mono")}
     ds["font_decision"] = font
-    ds["recipes"], ds["motion"], ds["ux"], ds["objects"] = pick_recipes(p, vseed), pick_motion(p, vseed), pick_ux(p), pick_objects(p)
+    ds["recipes"], ds["motion"], ds["ux"], ds["objects"] = pick_recipes(p, vseed, (ds.get("industry") or {}).get("recipes")), pick_motion(p, vseed), pick_ux(p), pick_objects(p)
     ds["revamp"] = a.revamp
     ds["jalur"] = a.jalur
     ds["industry_color"], ds["industry_typography"] = ds["color"], ds["typography"]
@@ -880,6 +1026,8 @@ def main():
                      "palette_on": a.palette != "industry", "voice_on": a.voice != "industry"}
     if a.palette != "industry" and not a.brand:
         base_c = dict(ds["color"] or {})
+        for k, v in (("success", "#12B76A"), ("warning", "#F79009"), ("error", "#F04438")):  # draft industry has no catalogue colour row
+            base_c.setdefault(k, v)
         for k in ("background", "surface", "text", "text_muted", "primary", "cta", "secondary", "border"):
             base_c[k] = pal[k]
         base_c["notes"] = f"v14 archetype {pal['id']}: {pal['mood']} (industry palette kept for success/warning/error)"
@@ -913,6 +1061,8 @@ def main():
         else:
             write_once(base / "MASTER.md", master_md(ds, name, sd if sd is not None else "-"), a.force)
             write_once(base / "RESEARCH.md", research_md(ds, name), a.force)
+            if ds.get("industry"):
+                write_once(base / "industry.json", json.dumps(ds["industry"], indent=2, ensure_ascii=False), a.force)
             if a.tokens in ("dtcg", "both"):
                 write_once(base / "tokens.json", json.dumps(tokens_dtcg(ds), indent=2, ensure_ascii=False), a.force)
             if a.tokens in ("css", "both"):
@@ -946,7 +1096,7 @@ def main():
     print(f"Typography ({ds['typography_note']}): {json.dumps(ds['typography'], ensure_ascii=False)}")
     print(f"Landing ({ds['landing_note']}): {json.dumps(ds['landing'], ensure_ascii=False)}")
     rc = ds["recipes"]
-    print(f"Recipes (v16, script-picked): hero {rc['hero']['id']} {rc['hero']['name']} + " + ", ".join(f"{r['id']} {r['name']}" for r in rc["sections"]) + f" + {rc['close']['id']}" + (f" | app: {rc['app']['home']['id']} + " + ", ".join(r['id'] for r in rc['app']['screens']) if rc["app"] else ""))
+    print(f"Recipes ({'dari riset: industry.json' if rc.get('reason') else 'v16, dipilih seed, bukan riset'}): hero {rc['hero']['id']} {rc['hero']['name']} + " + ", ".join(f"{r['id']} {r['name']}" for r in rc["sections"]) + f" + {rc['close']['id']}" + (f" | app: {rc['app']['home']['id']} + " + ", ".join(r['id'] for r in rc['app']['screens']) if rc["app"] else ""))
     mo = ds["motion"]
     print(f"Motion (v16, tier {mo['tier']}): " + "; ".join(f"{role}={r['id']}" for role, r, _ in mo["items"]))
     print("UX rules (v16): " + ", ".join(r["id"] for r in ds["ux"]))

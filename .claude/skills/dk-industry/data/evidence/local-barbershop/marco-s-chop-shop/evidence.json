@@ -1,0 +1,181 @@
+{
+ "url": "https://marcoschopshop.com",
+ "slug": "marcoschopshop-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Marco's Chop Shop",
+ "description": "Tempat Potong Rambut Pria Premium terbaik. Memiliki Hair Stylist Profesional dan Hasil Pangkas Memuaskan.",
+ "lang": "",
+ "docHeight": 5544,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "MuiPaper-root-32 MuiAppBar-root-21 MuiAppBar-positionFixed-2",
+   "top": 0,
+   "height": 90,
+   "heading": "",
+   "words": 4,
+   "images": 1,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  }
+ ],
+ "headings": [],
+ "nav": [
+  "About",
+  "Gallery",
+  "Stores",
+  "Services"
+ ],
+ "ctas": [
+  {
+   "text": "Bookings",
+   "bg": "rgb(210, 143, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 51,
+   "above": true
+  },
+  {
+   "text": "Our Stores",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 51,
+   "above": true
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 22,
+  "withAlt": 9,
+  "lazy": 0,
+  "svgInline": 2,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://marcoschopshop.com/static/marco-logo-43189a8be3a249c271f09072e922f5da.svg",
+    "w": 131,
+    "h": 64,
+    "alt": "Marco Chopshop"
+   },
+   {
+    "src": "https://www.datocms-assets.com/41733/1611987242-sketch-1.png?auto=format",
+    "w": 516,
+    "h": 466,
+    "alt": "Sketch 1"
+   },
+   {
+    "src": "https://www.datocms-assets.com/41733/1758691211-1.jpg?auto=format",
+    "w": 282,
+    "h": 465,
+    "alt": "gallery-item"
+   },
+   {
+    "src": "https://www.datocms-assets.com/41733/1758609247-5.jpg?auto=format",
+    "w": 282,
+    "h": 282,
+    "alt": "gallery-item"
+   },
+   {
+    "src": "https://www.datocms-assets.com/41733/1758691257-6.jpg?auto=format",
+    "w": 282,
+    "h": 159,
+    "alt": "gallery-item"
+   },
+   {
+    "src": "https://www.datocms-assets.com/41733/1758609282-4.jpg?auto=format",
+    "w": 282,
+    "h": 465,
+    "alt": "gallery-item"
+   },
+   {
+    "src": "https://www.datocms-assets.com/41733/1758691372-3.jpg?auto=format",
+    "w": 282,
+    "h": 159,
+    "alt": "gallery-item"
+   },
+   {
+    "src": "https://www.datocms-assets.com/41733/1758609329-2.psd?auto=format",
+    "w": 282,
+    "h": 282,
+    "alt": "gallery-item"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "",
+  "headingPx": 0,
+  "headingWeight": "",
+  "headingTransform": "",
+  "body": "roosevelt02",
+  "bodyPx": 56,
+  "mono": [],
+  "ratio": 0
+ },
+ "colors": {
+  "bodyBg": "rgb(250, 250, 250)",
+  "bodyText": "rgba(0, 0, 0, 0.87)",
+  "link": "rgb(255, 255, 255)",
+  "primaryCta": "rgb(210, 143, 0)"
+ },
+ "surface": {
+  "radii": [],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 5,
+  "cssAnimationRules": 3,
+  "keyframes": 3,
+  "keyframeNames": [
+   "MuiTouchRipple-keyframes-enter-406",
+   "MuiTouchRipple-keyframes-exit-407",
+   "MuiTouchRipple-keyframes-pulsate-408"
+  ],
+  "transitionProps": [
+   "background-color x3",
+   "box-shadow x2",
+   "fill x1",
+   "border x1"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "Bookings",
+    "changes": {
+     "backgroundColor": [
+      "rgb(210, 143, 0)",
+      "rgb(147, 100, 0)"
+     ]
+    },
+    "transition": "background-color 0.25s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.25s cubic-bezi"
+   },
+   {
+    "el": "Our Stores",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgba(210, 143, 0, 0.04)"
+     ]
+    },
+    "transition": "background-color 0.25s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.25s cubic-bezi"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 14,
+  "stickyBottom": false
+ }
+}

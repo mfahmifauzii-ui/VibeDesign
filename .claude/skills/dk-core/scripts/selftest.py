@@ -92,12 +92,53 @@ with open(SKILLS / "dk-core" / "tests" / "product-cases.csv", newline="", encodi
     cases = list(csv.DictReader(f))
 check(len(cases) >= 30 and {c["lang"] for c in cases} >= {"id", "en"}, f"product-cases.csv has >= 30 briefs in id + en ({len(cases)})")
 check(not [c["expected"] for c in cases if c["expected"] not in set(slugs)], "every expected slug in product-cases.csv exists")
+def product_conf_weak(q):
+    res = S.rank_products(q, 3)
+    return S.product_confidence(q, res)[0]
+
+
 miss = []
 for c in cases:
     got = (S.rank_products(c["query"], 1) or [(0, {"slug": "-"})])[0][1]["slug"]
     if got != c["expected"]:
         miss.append(f"'{c['query']}' -> {got} (want {c['expected']})")
 check(not miss, f"product retrieval regression ({len(cases) - len(miss)}/{len(cases)} right)" + "".join(f"\n  - {m}" for m in miss))
+# v17: weak-match gate. Briefs the catalogue does not cover must be flagged; every known-good case must pass the gate.
+weak_ok = [c["query"] for c in cases if product_conf_weak(c["query"])]
+check(not weak_ok, f"no known-good brief trips the weak-product gate ({len(weak_ok)} do)" + "".join(f"\n  - {q}" for q in weak_ok))
+for q in ["optik kacamata minus", "kursus mengemudi"]:
+    check(product_conf_weak(q), f"weak-product gate flags uncovered brief: '{q}'")
+# v17.1: industry.json (industry born from research) - validator, rejection cases, end-to-end build
+SAMPLE = json.loads((SKILLS / "dk-core" / "tests" / "industry-sample.json").read_text(encoding="utf-8"))
+check(S.validate_industry(SAMPLE) == [], "tests/industry-sample.json is a valid industry.json")
+
+
+def _bad(mod):
+    x = json.loads(json.dumps(SAMPLE))
+    mod(x)
+    return S.validate_industry(x)
+
+
+for label, mod in [("unknown category", lambda x: x.update(category="Barbershop")),
+                   ("one evidence only", lambda x: x.update(evidence=x["evidence"][:1])),
+                   ("duplicate section shapes", lambda x: x["recipes"].update(sections=["S1", "S1", "S2"])),
+                   ("recipe reason too short", lambda x: x["recipes"].update(reason="ok")),
+                   ("slug already in catalogue", lambda x: x.update(slug="local-beauty")),
+                   ("unknown style id", lambda x: x.update(style_priority="neon-xyz")),
+                   ("missing keywords", lambda x: x.pop("keywords")),
+                   ("close recipe S8 chosen as section", lambda x: x["recipes"].update(sections=["S1", "S2", "S8"]))]:
+    check(bool(_bad(mod)), f"industry.json rejected: {label}")
+with tempfile.TemporaryDirectory() as tmp:
+    r = subprocess.run([sys.executable, "-I", str(SEARCH), "website uji fixture", "--design-system", "-p", "Kang Cukur", "--industry", str(SKILLS / "dk-core" / "tests" / "industry-sample.json"),
+                        "--persist", "--tokens", "both", "--out", tmp], capture_output=True, text=True)
+    mp = Path(tmp) / "design-system" / "kang-cukur" / "MASTER.md"
+    mt = mp.read_text(encoding="utf-8") if mp.exists() else ""
+    check(r.returncode == 0 and "Industry-source: industry.json" in mt and "dipilih Claude dari riset" in mt and (mp.parent / "industry.json").exists(),
+          "--industry build: MASTER.md records the source + research recipes, industry.json copied" + ("" if r.returncode == 0 else f" -> {r.stdout[-200:]}{r.stderr[-200:]}"))
+    check("hero H11" in mt, "--industry build uses the recipes written in industry.json (hero H11)")
+# v17.2: every industry that has benchmarks needs >= 5 OBSERVED brands, each with evidence on disk (products.csv must come from observation)
+r = subprocess.run([sys.executable, "-I", str(SKILLS / "dk-industry" / "scripts" / "benchmark.py"), "check", "--min", "5"], capture_output=True, text=True)
+check(r.returncode == 0, "dk-industry benchmarks: >= 5 observed brands per benchmarked industry, evidence present" + ("" if r.returncode == 0 else " -> " + r.stdout.strip().replace(chr(10), " | ")))
 # synonyms.csv: one phrase must not sit in two groups (the later one would silently win)
 seen, dup = {}, []
 with open(S.SYN_FILE, newline="", encoding="utf-8") as f:
