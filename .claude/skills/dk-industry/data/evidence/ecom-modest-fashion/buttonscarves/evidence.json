@@ -1,0 +1,665 @@
+{
+ "url": "https://buttonscarves.com",
+ "slug": "buttonscarves-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Buttonscarves Official Website",
+ "description": "Explore Buttonscarves collections, from premium scarves and apparel to genuine leather bags, shoes, and accessories made to complete your everyday style.",
+ "lang": "en",
+ "docHeight": 6754,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "shopify-section",
+   "top": 64,
+   "height": 583,
+   "heading": "Buttonscarves - Premium Scarves, Bags & Apparel",
+   "words": 7,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "shopify-section",
+   "top": 687,
+   "height": 506,
+   "heading": "Shop by Categories",
+   "words": 14,
+   "images": 16,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "shopify-section section",
+   "top": 1194,
+   "height": 127,
+   "heading": "New Arrivals",
+   "words": 2,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "div",
+   "cls": "shopify-section",
+   "top": 1321,
+   "height": 600,
+   "heading": "",
+   "words": 176,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "shopify-section section",
+   "top": 1937,
+   "height": 617,
+   "heading": "",
+   "words": 38,
+   "images": 12,
+   "svgs": 26,
+   "bgImage": false,
+   "cards": 41,
+   "buttons": 47
+  },
+  {
+   "i": 5,
+   "tag": "div",
+   "cls": "shopify-section",
+   "top": 2554,
+   "height": 600,
+   "heading": "",
+   "words": 176,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "shopify-section section",
+   "top": 3170,
+   "height": 617,
+   "heading": "",
+   "words": 44,
+   "images": 12,
+   "svgs": 26,
+   "bgImage": false,
+   "cards": 41,
+   "buttons": 35
+  },
+  {
+   "i": 7,
+   "tag": "div",
+   "cls": "shopify-section",
+   "top": 3787,
+   "height": 600,
+   "heading": "",
+   "words": 176,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 8,
+   "tag": "section",
+   "cls": "shopify-section section",
+   "top": 4404,
+   "height": 617,
+   "heading": "",
+   "words": 43,
+   "images": 12,
+   "svgs": 26,
+   "bgImage": false,
+   "cards": 41,
+   "buttons": 39
+  },
+  {
+   "i": 9,
+   "tag": "div",
+   "cls": "shopify-section",
+   "top": 5071,
+   "height": 482,
+   "heading": "As Seen On",
+   "words": 214,
+   "images": 132,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 103
+  },
+  {
+   "i": 10,
+   "tag": "section",
+   "cls": "shopify-section section",
+   "top": 5553,
+   "height": 248,
+   "heading": "Buttonscarves is a Southeast Asia–born modest fashion brand with a growing global presence.",
+   "words": 50,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 11,
+   "tag": "section",
+   "cls": "shopify-section section",
+   "top": 5801,
+   "height": 177,
+   "heading": "Scrolled this far but not sure where to begin?",
+   "words": 29,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "Shop by Categories",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Scarves",
+   "px": 13
+  },
+  {
+   "tag": "h3",
+   "text": "Bags",
+   "px": 13
+  },
+  {
+   "tag": "h3",
+   "text": "Apparel",
+   "px": 13
+  },
+  {
+   "tag": "h3",
+   "text": "Footwear",
+   "px": 13
+  },
+  {
+   "tag": "h3",
+   "text": "Fragrance",
+   "px": 13
+  },
+  {
+   "tag": "h3",
+   "text": "Accessories",
+   "px": 13
+  },
+  {
+   "tag": "h3",
+   "text": "Prayer Set",
+   "px": 13
+  },
+  {
+   "tag": "h3",
+   "text": "Home & Living",
+   "px": 13
+  },
+  {
+   "tag": "h2",
+   "text": "New Arrivals",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "As Seen On",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Buttonscarves is a Southeast Asia–born modest fashion brand with a growing global presence.",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Scrolled this far but not sure where to begin?",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Best-in-Class Materials",
+   "px": 11
+  },
+  {
+   "tag": "h3",
+   "text": "Loyalty Point Rewards",
+   "px": 11
+  },
+  {
+   "tag": "h3",
+   "text": "Worldwide Shipping",
+   "px": 11
+  },
+  {
+   "tag": "h3",
+   "text": "Multiple Payment Options",
+   "px": 11
+  },
+  {
+   "tag": "h2",
+   "text": "CUSTOMER INFORMATION",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "INFORMATION",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "DOWNLOAD APP",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "FOLLOW US",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "SIGN UP AND SAVE",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "CONTACT US",
+   "px": 14
+  }
+ ],
+ "nav": [
+  "0",
+  "Cart"
+ ],
+ "ctas": [
+  {
+   "text": "Skip to content",
+   "bg": "rgb(0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "44px",
+   "h": 53,
+   "above": true
+  },
+  {
+   "text": "Add to wishlist",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(255, 69, 0)",
+   "radius": "50%",
+   "h": 45,
+   "above": false
+  },
+  {
+   "text": "Add to wishlist",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(255, 69, 0)",
+   "radius": "50%",
+   "h": 45,
+   "above": false
+  },
+  {
+   "text": "Add to wishlist",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(255, 69, 0)",
+   "radius": "50%",
+   "h": 45,
+   "above": false
+  },
+  {
+   "text": "Add to wishlist",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(255, 69, 0)",
+   "radius": "50%",
+   "h": 45,
+   "above": false
+  },
+  {
+   "text": "View all",
+   "bg": "rgb(0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "44px",
+   "h": 53,
+   "above": false
+  },
+  {
+   "text": "Add to wishlist",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(255, 69, 0)",
+   "radius": "50%",
+   "h": 45,
+   "above": false
+  },
+  {
+   "text": "Add to wishlist",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(255, 69, 0)",
+   "radius": "50%",
+   "h": 45,
+   "above": false
+  },
+  {
+   "text": "Add to wishlist",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(255, 69, 0)",
+   "radius": "50%",
+   "h": 45,
+   "above": false
+  },
+  {
+   "text": "Add to wishlist",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(255, 69, 0)",
+   "radius": "50%",
+   "h": 45,
+   "above": false
+  },
+  {
+   "text": "View all",
+   "bg": "rgb(0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "44px",
+   "h": 53,
+   "above": false
+  },
+  {
+   "text": "Add to wishlist",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(255, 69, 0)",
+   "radius": "50%",
+   "h": 45,
+   "above": false
+  },
+  {
+   "text": "Add to wishlist",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(255, 69, 0)",
+   "radius": "50%",
+   "h": 45,
+   "above": false
+  },
+  {
+   "text": "Add to wishlist",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(255, 69, 0)",
+   "radius": "50%",
+   "h": 45,
+   "above": false
+  }
+ ],
+ "prices": [
+  "Rp 495.000",
+  "Rp 3.975.000",
+  "Rp 2.975.000",
+  "Rp 1.675.000",
+  "Rp 1.475.000"
+ ],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "hidden",
+     "name": "form_type",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "utf8",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "contact[tags]",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "email",
+     "name": "email",
+     "ph": "Enter your email",
+     "label": "Enter your email",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "submit",
+     "name": "",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "/contact#ContactFooter"
+  },
+  {
+   "fields": [
+    {
+     "type": "email",
+     "name": "email",
+     "ph": "Enter your email",
+     "label": "Enter your email",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "submit",
+     "name": "",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": ""
+  }
+ ],
+ "images": {
+  "count": 131,
+  "withAlt": 102,
+  "lazy": 128,
+  "svgInline": 125,
+  "video": 33,
+  "sample": [
+   {
+    "src": "https://www.buttonscarves.com/cdn/shop/files/logo_bs.webp?v=1793685100&width=500",
+    "w": 200,
+    "h": 20,
+    "alt": "Buttonscarves"
+   },
+   {
+    "src": "https://www.buttonscarves.com/cdn/shop/t/227/assets/icon-heart.svg?v=87363556074571633221793052074",
+    "w": 22,
+    "h": 22,
+    "alt": ""
+   },
+   {
+    "src": "https://www.buttonscarves.com/cdn/shop/t/227/assets/whatsapp-button.png?v=182706718700561411971793052113",
+    "w": 40,
+    "h": 40,
+    "alt": ""
+   },
+   {
+    "src": "https://www.buttonscarves.com/cdn/shop/files/5_2500a585-da11-40fa-a59d-bed789d720f3.webp?v=1789089109&width=1920",
+    "w": 271,
+    "h": 141,
+    "alt": ""
+   },
+   {
+    "src": "https://www.buttonscarves.com/cdn/shop/files/4_c88171e5-45c5-47af-86bb-c24dff17c87c.webp?v=1789089108&width=1920",
+    "w": 271,
+    "h": 141,
+    "alt": ""
+   },
+   {
+    "src": "https://www.buttonscarves.com/cdn/shop/files/Web_Shop_by_Category_b092aefa-753a-4196-bc3d-d6335971760c.webp?v=1789357355&width=1920",
+    "w": 271,
+    "h": 141,
+    "alt": ""
+   },
+   {
+    "src": "https://www.buttonscarves.com/cdn/shop/files/1_8db8396f-ca04-4c17-9643-fb5ec0d8fbbf.webp?v=1789089108&width=1920",
+    "w": 271,
+    "h": 141,
+    "alt": ""
+   },
+   {
+    "src": "https://www.buttonscarves.com/cdn/shop/files/6_dd9d39aa-87df-4ac0-89d8-e451885e8cd6.webp?v=1789089108&width=1920",
+    "w": 271,
+    "h": 141,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Poppins",
+  "headingPx": 0,
+  "headingWeight": "500",
+  "headingTransform": "none",
+  "body": "Poppins",
+  "bodyPx": 12,
+  "mono": [
+   "Poppins"
+  ],
+  "ratio": 0
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgba(18, 18, 18, 0.75)",
+  "link": "rgb(255, 255, 255)",
+  "primaryCta": "rgb(0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "50% x21",
+   "44px x3",
+   "8px 8px 0px 0px x1"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0.15) 0px 4px 10px 0px x10"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 119,
+  "cssAnimationRules": 34,
+  "keyframes": 52,
+  "keyframeNames": [
+   "shopify-rotator",
+   "shopify-dash",
+   "acceleratedCheckoutLoadingSkeleton",
+   "shimmer",
+   "shine",
+   "animateMenuOpen",
+   "marquee",
+   "swym-spin",
+   "hxo-slide-up",
+   "folder-item-hide",
+   "folder-item-show",
+   "folder-height-show"
+  ],
+  "transitionProps": [
+   "transform x26",
+   "all x26",
+   "opacity x17",
+   "box-shadow x13"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 9,
+  "libs": [],
+  "videoAutoplay": 33,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "SUMMARY.header__icon header__icon--sea",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "HANGUK SQUARE - NURUNGJI\n\nRegular price\n",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "BUTTON.quickadd",
+    "changes": {},
+    "transition": "transform 0.2s, box-shadow 0.2s"
+   },
+   {
+    "el": "BUTTON.swym-button swym-add-to-wishli",
+    "changes": {
+     "opacity": [
+      "1",
+      "0.9"
+     ]
+    },
+    "transition": "transform 0.2s, box-shadow 0.2s"
+   },
+   {
+    "el": "HANGUK SQUARE - HANJI\n\nRegular price\nFro",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "HANGUK SQUARE - GIM\n\nRegular price\nFrom ",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "HANGUK SQUARE - ONGGI\n\nRegular price\nFro",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "View all",
+    "changes": {
+     "backgroundColor": [
+      "rgb(0, 0, 0)",
+      "rgb(29, 3, 3)"
+     ]
+    },
+    "transition": "1.5s"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 0,
+  "stickyBottom": true
+ }
+}

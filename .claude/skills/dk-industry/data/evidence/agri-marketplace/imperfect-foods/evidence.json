@@ -1,0 +1,593 @@
+{
+ "url": "https://www.imperfectfoods.com",
+ "slug": "www-imperfectfoods-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Grocery Delivery for Organic Food, Fresh Produce & More",
+ "description": "Imperfect Foods - Get sustainable, affordable groceries delivered weekly to your door",
+ "lang": "en",
+ "docHeight": 5793,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "sticky z-10 w-full transition-all top-0",
+   "top": 0,
+   "height": 105,
+   "heading": "",
+   "words": 10,
+   "images": 0,
+   "svgs": 5,
+   "bgImage": false,
+   "cards": 3,
+   "buttons": 2
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "",
+   "top": 105,
+   "height": 480,
+   "heading": "Cut your grocery bill and your food waste",
+   "words": 23,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "z-0",
+   "top": 585,
+   "height": 76,
+   "heading": "",
+   "words": 54,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "p-20 md:p-40",
+   "top": 661,
+   "height": 415,
+   "heading": "How It Works",
+   "words": 60,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 3,
+   "buttons": 1
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "",
+   "top": 1075,
+   "height": 84,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "py-30 lg:py-60",
+   "top": 1157,
+   "height": 851,
+   "heading": "Save money on groceries...",
+   "words": 132,
+   "images": 9,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 11,
+   "buttons": 1
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "z-0",
+   "top": 2008,
+   "height": 76,
+   "heading": "",
+   "words": 44,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "",
+   "top": 2084,
+   "height": 512,
+   "heading": "How we make fresh so affordable",
+   "words": 62,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 8,
+   "tag": "section",
+   "cls": "",
+   "top": 2595,
+   "height": 84,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 9,
+   "tag": "section",
+   "cls": "px-35 md:px-20",
+   "top": 2677,
+   "height": 381,
+   "heading": "Quality you can taste",
+   "words": 39,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 10,
+   "tag": "section",
+   "cls": "",
+   "top": 3058,
+   "height": 148,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 11,
+   "tag": "section",
+   "cls": "p-20 md:p-40",
+   "top": 3205,
+   "height": 720,
+   "heading": "What makes it \"imperfect\"?",
+   "words": 116,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 6,
+   "buttons": 1
+  },
+  {
+   "i": 12,
+   "tag": "section",
+   "cls": "",
+   "top": 3924,
+   "height": 79,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 13,
+   "tag": "section",
+   "cls": "px-35 py-40",
+   "top": 4002,
+   "height": 803,
+   "heading": "Our customers have saved 139 million lbs of food",
+   "words": 112,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 3,
+   "buttons": 0
+  },
+  {
+   "i": 14,
+   "tag": "section",
+   "cls": "px-20 py-50",
+   "top": 4805,
+   "height": 666,
+   "heading": "Hungry for more?",
+   "words": 119,
+   "images": 0,
+   "svgs": 8,
+   "bgImage": false,
+   "cards": 4,
+   "buttons": 4
+  },
+  {
+   "i": 15,
+   "tag": "footer",
+   "cls": "bg-malt px-20 py-40 pb-[100px] if:bg-oat md:p-60",
+   "top": 5471,
+   "height": 323,
+   "heading": "",
+   "words": 34,
+   "images": 5,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 8,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Cut your grocery bill and your food waste",
+   "px": 50
+  },
+  {
+   "tag": "h2",
+   "text": "How It Works",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "Save money on groceries...",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "How we make fresh so affordable",
+   "px": 50
+  },
+  {
+   "tag": "h2",
+   "text": "Quality you can taste",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "What makes it \"imperfect\"?",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Our customers have saved 139 million lbs of food",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Hungry for more?",
+   "px": 42
+  },
+  {
+   "tag": "h3",
+   "text": "How does Imperfect work?",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "What products do you have?",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "What makes some of the food imperfect?",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Does it cost money to sign up?",
+   "px": 16
+  }
+ ],
+ "nav": [
+  "Imperfect Foods Logo",
+  "Our Food",
+  "How It Works",
+  "Impact",
+  "Sign In",
+  "Get Started",
+  "About Us",
+  "FAQs",
+  "Resources",
+  "Our Packaging",
+  "Impact",
+  "Blog",
+  "Jobs",
+  "Contact Us"
+ ],
+ "ctas": [
+  {
+   "text": "Get Started",
+   "bg": "rgb(179, 34, 116)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "10px",
+   "h": 50,
+   "above": true
+  },
+  {
+   "text": "Get Started",
+   "bg": "rgb(179, 34, 116)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "10px",
+   "h": 60,
+   "above": true
+  },
+  {
+   "text": "Get Started",
+   "bg": "rgb(179, 34, 116)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "10px",
+   "h": 60,
+   "above": false
+  },
+  {
+   "text": "here",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(179, 34, 116)",
+   "radius": "0px",
+   "h": 17,
+   "above": false
+  },
+  {
+   "text": "Get Started",
+   "bg": "rgb(179, 34, 116)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "10px",
+   "h": 60,
+   "above": false
+  },
+  {
+   "text": "Get Started For Free",
+   "bg": "rgb(179, 34, 116)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "10px",
+   "h": 60,
+   "above": false
+  },
+  {
+   "text": "How does Imperfect work?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(45, 45, 45)",
+   "radius": "0px",
+   "h": 28,
+   "above": false
+  },
+  {
+   "text": "What products do you have?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(45, 45, 45)",
+   "radius": "0px",
+   "h": 28,
+   "above": false
+  },
+  {
+   "text": "What makes some of the food imperfect?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(45, 45, 45)",
+   "radius": "0px",
+   "h": 28,
+   "above": false
+  },
+  {
+   "text": "Does it cost money to sign up?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(45, 45, 45)",
+   "radius": "0px",
+   "h": 28,
+   "above": false
+  }
+ ],
+ "prices": [
+  "$6.22",
+  "$6.99",
+  "$5.65",
+  "$9.99",
+  "$4.48",
+  "$6.59",
+  "$1.29",
+  "$1.99",
+  "$4.99",
+  "$6.43",
+  "$7.99",
+  "$4.94",
+  "$5.99",
+  "$2.19"
+ ],
+ "forms": [],
+ "images": {
+  "count": 33,
+  "withAlt": 18,
+  "lazy": 32,
+  "svgInline": 19,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://img-cdn.misfitsmarket.com/melodious-taiyaki-9pkr2z/w_1200/aH6BNUMqNJQqILDE_20240730_Assortment_4_Fill.jpg",
+    "w": 640,
+    "h": 480,
+    "alt": ""
+   },
+   {
+    "src": "https://img-cdn.misfitsmarket.com/melodious-taiyaki-9pkr2z/Zqr_YR5LeNNTxsxM_1.svg",
+    "w": 30,
+    "h": 30,
+    "alt": ""
+   },
+   {
+    "src": "https://img-cdn.misfitsmarket.com/melodious-taiyaki-9pkr2z/Zqr_cx5LeNNTxsxO_2.svg",
+    "w": 30,
+    "h": 30,
+    "alt": ""
+   },
+   {
+    "src": "https://img-cdn.misfitsmarket.com/melodious-taiyaki-9pkr2z/ZqsAqR5LeNNTxsxS_3.svg",
+    "w": 30,
+    "h": 30,
+    "alt": ""
+   },
+   {
+    "src": "https://img-cdn.misfitsmarket.com/melodious-taiyaki-9pkr2z/w_300/ZuQw4LVsGrYSvWE6_Zo8u8x5LeNNTxAu0_Screenshot2024-07-10at6.00.34PM.jpg",
+    "w": 148,
+    "h": 145,
+    "alt": "Kumquat 8 oz"
+   },
+   {
+    "src": "https://img-cdn.misfitsmarket.com/melodious-taiyaki-9pkr2z/w_300/ZnJZ1pm069VX13R7_BaconEnds%26Pieces%2C12Oz.jpeg",
+    "w": 148,
+    "h": 148,
+    "alt": "Bacon Ends & Pieces, 12 Oz"
+   },
+   {
+    "src": "https://img-cdn.misfitsmarket.com/melodious-taiyaki-9pkr2z/w_300/Z0-MlJbqstJ98AaC_241203_0000_20240604_DarkChocolatePretzels_Front_Odds%26En",
+    "w": 148,
+    "h": 148,
+    "alt": ""
+   },
+   {
+    "src": "https://img-cdn.misfitsmarket.com/melodious-taiyaki-9pkr2z/w_300/ZnJbkpm069VX13SD_SparklingMountainWater%2C100%25NaturallyFlavored%2CSevered",
+    "w": 148,
+    "h": 148,
+    "alt": "Sparkling Mountain Water, 100% Naturally Flavored, Severed Lime, 16 Fl Oz"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "__fontGroteskBold_f050be",
+  "headingPx": 50,
+  "headingWeight": "400",
+  "headingTransform": "none",
+  "body": "__fontGroteskBold_f050be",
+  "bodyPx": 16,
+  "mono": [],
+  "ratio": 3.1
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(45, 45, 45)",
+  "link": "rgb(45, 45, 45)",
+  "primaryCta": "rgb(179, 34, 116)"
+ },
+ "surface": {
+  "radii": [
+   "10px x16"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0 x8"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 18,
+  "cssAnimationRules": 6,
+  "keyframes": 6,
+  "keyframeNames": [
+   "marquee",
+   "pulse",
+   "contentShow",
+   "overlayShow",
+   "spin",
+   "fides-skeleton-loading"
+  ],
+  "transitionProps": [
+   "transform x7",
+   "color x5",
+   "background-color x5",
+   "border-color x5"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 2,
+  "scrollRevealElements": 4,
+  "hoverProbe": [
+   {
+    "el": "Our Food",
+    "changes": {
+     "textDecorationLine": [
+      "none",
+      "underline"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "How It Works",
+    "changes": {
+     "textDecorationLine": [
+      "none",
+      "underline"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Impact",
+    "changes": {
+     "textDecorationLine": [
+      "none",
+      "underline"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Get Started",
+    "changes": {
+     "backgroundColor": [
+      "rgb(179, 34, 116)",
+      "rgb(125, 24, 81)"
+     ]
+    },
+    "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0."
+   },
+   {
+    "el": "Get Started For Free",
+    "changes": {
+     "backgroundColor": [
+      "rgb(179, 34, 116)",
+      "rgb(125, 24, 81)"
+     ]
+    },
+    "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0."
+   },
+   {
+    "el": "How does Imperfect work?",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "What products do you have?",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "What makes some of the food imperfect?",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 32,
+  "stickyBottom": true
+ }
+}

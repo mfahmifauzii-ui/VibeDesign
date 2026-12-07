@@ -1,0 +1,295 @@
+{
+ "url": "https://jadesta.kemenpar.go.id",
+ "slug": "jadesta-kemenpar-go-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Jejaring Desa Wisata - Jadesta",
+ "description": "Jejaring Desa Wisata",
+ "lang": "id",
+ "docHeight": 5448,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "custom-cursor__cursor",
+   "top": 1302,
+   "height": 25,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "custom-cursor__cursor-two",
+   "top": 1309,
+   "height": 10,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "page-wrapper",
+   "top": 0,
+   "height": 5448,
+   "heading": "Membangun Indonesia Dari Desa Wisata",
+   "words": 648,
+   "images": 58,
+   "svgs": 7,
+   "bgImage": false,
+   "cards": 7,
+   "buttons": 33
+  },
+  {
+   "i": 3,
+   "tag": "div",
+   "cls": "search-popup",
+   "top": 1314,
+   "height": 800,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 4,
+   "tag": "a",
+   "cls": "scroll-to-target scroll-to-top show",
+   "top": 1928,
+   "height": 97,
+   "heading": "",
+   "words": 2,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "Membangun Indonesia Dari Desa Wisata",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Desa Wisata Menuju Pariwisata Hijau Berkelas Dunia",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Pemenang UNWTO Best Tourism Villages",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Klasifikasi Desa Wisata",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Atraksi Desa Wisata",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Paket Wisata",
+   "px": 32
+  }
+ ],
+ "nav": [],
+ "ctas": [
+  {
+   "text": "MASUK WIA 2026",
+   "bg": "rgb(26, 145, 32)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3px",
+   "h": 60,
+   "above": true
+  },
+  {
+   "text": "MASUK JADESTA",
+   "bg": "rgb(26, 145, 32)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3px",
+   "h": 60,
+   "above": true
+  },
+  {
+   "text": "LEBIH LENGKAP",
+   "bg": "rgb(7, 55, 10)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 56,
+   "above": false
+  },
+  {
+   "text": "LEBIH LENGKAP",
+   "bg": "rgb(7, 55, 10)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3px",
+   "h": 51,
+   "above": false
+  },
+  {
+   "text": "LEBIH LENGKAP",
+   "bg": "rgb(7, 55, 10)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3px",
+   "h": 51,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 53,
+  "withAlt": 49,
+  "lazy": 0,
+  "svgInline": 9,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://jadesta.kemenpar.go.id/img/berakhlak.png",
+    "w": 132,
+    "h": 50,
+    "alt": ""
+   },
+   {
+    "src": "https://jadesta.kemenpar.go.id/img/pesonaindonesia.png",
+    "w": 124,
+    "h": 50,
+    "alt": ""
+   },
+   {
+    "src": "https://jadesta.kemenpar.go.id/img/kemenpar.png",
+    "w": 50,
+    "h": 50,
+    "alt": ""
+   },
+   {
+    "src": "https://jadesta.com/images/hal-depan-jadesta.png",
+    "w": 528,
+    "h": 617,
+    "alt": "grdeen"
+   },
+   {
+    "src": "https://jadesta.com/img/globe4.gif",
+    "w": 120,
+    "h": 120,
+    "alt": ""
+   },
+   {
+    "src": "https://jadesta.com/assets2024/images/resources/about-image3-1.jpg",
+    "w": 622,
+    "h": 640,
+    "alt": "grdeen"
+   },
+   {
+    "src": "https://jadesta.com/assets2024/images/shapes/about-shape3-1.png",
+    "w": 625,
+    "h": 645,
+    "alt": "grdeen"
+   },
+   {
+    "src": "https://jadesta.com/img/unwto_circle.png",
+    "w": 316,
+    "h": 316,
+    "alt": "grdeen"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "DM Sans",
+  "headingPx": 32,
+  "headingWeight": "600",
+  "headingTransform": "none",
+  "body": "Inter",
+  "bodyPx": 16,
+  "mono": [
+   "Inter"
+  ],
+  "ratio": 2
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(98, 111, 98)",
+  "link": "rgb(26, 145, 32)",
+  "primaryCta": "rgb(26, 145, 32)"
+ },
+ "surface": {
+  "radii": [
+   "50% x46",
+   "4px x42",
+   "3px x4"
+  ],
+  "shadows": [
+   "rgba(37, 44, 97, 0.15) 0px 5px 15px 0px, rgba(93, 100, 148,  x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 1,
+  "cssAnimationRules": 3,
+  "keyframes": 2,
+  "keyframeNames": [
+   "bounce",
+   "bounce"
+  ],
+  "transitionProps": [
+   "all x1"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 16,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 28,
+  "hoverProbe": [
+   {
+    "el": "MASUK JADESTA",
+    "changes": {},
+    "transition": "0.7s"
+   },
+   {
+    "el": "LEBIH LENGKAP",
+    "changes": {},
+    "transition": "0.7s"
+   },
+   {
+    "el": "A.asw-menu-btn",
+    "changes": {
+     "transform": [
+      "none",
+      "matrix(1.05, 0, 0, 1.05, 0, 0)"
+     ],
+     "boxShadow": [
+      "rgba(37, 44, 97, 0.15) 0px 5px 15px 0px, rgba(93, 100, 148, 0.2) 0px 2px 4px 0px",
+      "color(srgb 0.0313726 0.282353 0.792157 / 0.5) 0px 8px 25px 0px"
+     ]
+    },
+    "transition": "transform 0.2s"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 16,
+  "stickyBottom": false
+ }
+}

@@ -1,0 +1,819 @@
+{
+ "url": "https://www.indonesia.travel",
+ "slug": "www-indonesia-travel",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Visit Indonesia: Situs Resmi Pariwisata Indonesia",
+ "description": "Jelajahi keindahan, budaya, dan petualangan Indonesia di Wisata Indonesia.",
+ "lang": "id-ID",
+ "docHeight": 5570,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "section",
+   "cls": "row",
+   "top": 0,
+   "height": 5082,
+   "heading": "Keajaiban Pulau Padar",
+   "words": 53597,
+   "images": 139,
+   "svgs": 56,
+   "bgImage": false,
+   "cards": 420,
+   "buttons": 59
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "",
+   "top": 824,
+   "height": 749,
+   "heading": "Kunjungi Indonesia",
+   "words": 18,
+   "images": 0,
+   "svgs": 2,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "p",
+   "cls": "subtitle-section pt-5 mb-2",
+   "top": 872,
+   "height": 76,
+   "heading": "",
+   "words": 5,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "h2",
+   "cls": "title-section",
+   "top": 956,
+   "height": 67,
+   "heading": "",
+   "words": 2,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "div",
+   "cls": "block spotlightsectionblock",
+   "top": 1597,
+   "height": 743,
+   "heading": "Ciri Khas Indonesia",
+   "words": 52948,
+   "images": 49,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 300,
+   "buttons": 15
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "s-spotlight s-spotlight--v2 js-spotlight-v2",
+   "top": 1597,
+   "height": 743,
+   "heading": "Ciri Khas Indonesia",
+   "words": 52948,
+   "images": 49,
+   "svgs": 4,
+   "bgImage": true,
+   "cards": 300,
+   "buttons": 15
+  },
+  {
+   "i": 6,
+   "tag": "p",
+   "cls": "subtitle-section text-white mb-2",
+   "top": 1756,
+   "height": 28,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "partnership-carousel-block overflow-hidden",
+   "top": 2461,
+   "height": 591,
+   "heading": "Partnership Carousel",
+   "words": 194,
+   "images": 44,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 98,
+   "buttons": 4
+  },
+  {
+   "i": 8,
+   "tag": "h2",
+   "cls": "partnership-carousel-title title-section mb-0",
+   "top": 2461,
+   "height": 67,
+   "heading": "",
+   "words": 2,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 9,
+   "tag": "div",
+   "cls": "block cityhighlightsectionblock",
+   "top": 3075,
+   "height": 1018,
+   "heading": "Jelajahi Purple Jakarta: Liburan Konser Paling Pas Hadir di Sini!",
+   "words": 186,
+   "images": 29,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 7
+  },
+  {
+   "i": 10,
+   "tag": "section",
+   "cls": "city-highlight",
+   "top": 3075,
+   "height": 1018,
+   "heading": "Jelajahi Purple Jakarta: Liburan Konser Paling Pas Hadir di Sini!",
+   "words": 186,
+   "images": 29,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 7
+  },
+  {
+   "i": 11,
+   "tag": "section",
+   "cls": "overflow-hidden position-relative pb-2 pb-md-3",
+   "top": 4118,
+   "height": 16,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 12,
+   "tag": "h2",
+   "cls": "title-section text-blue mb-0 w-75",
+   "top": 4238,
+   "height": 134,
+   "heading": "",
+   "words": 5,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 13,
+   "tag": "footer",
+   "cls": "",
+   "top": 5082,
+   "height": 488,
+   "heading": "",
+   "words": 35,
+   "images": 7,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 12,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "Kunjungi Indonesia",
+   "px": 56
+  },
+  {
+   "tag": "h2",
+   "text": "Ciri Khas Indonesia",
+   "px": 56
+  },
+  {
+   "tag": "h3",
+   "text": "Paket Liburan di Indonesia",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "10 Alasan Taman Nasional Komodo Wajib Kamu Kunjungi",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Deretan Spot di Desa Nglanggeran yang Raih Banyak Penghargaan Dunia",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Kelabba Maja: Tebing Berlapis Warna di Pulau Sabu, Nusa Tenggara Timur",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "11 Spot Glamping di Bandung untuk Liburan Keluarga di Tengah Alam",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Wisata Kintamani 1 Hari: Itinerary Kintamani untuk Pecinta Alam hingga Slow Travel",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "7 Keunikan Wisata Kalimantan yang Tak Boleh Dilewatkan",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "10 Satwa Endemik Indonesia dan Habitat Alaminya",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Panduan Wisata Kepulauan Seribu Jakarta: Pulau, Aktivitas, dan Cara Menuju",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "10 Aktivitas Seru di Bali yang Wajib Dicoba",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Rumah Honai: Arsitektur Tradisional Papua dan Makna Budayanya",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Upacara Ngaben di Bali: Prosesi, Jenis, dan Makna Filosofinya",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Rumah Adat Bugis: Filosofi, Makna, dan Cerminan Kehidupan Masyarakat Sulawesi",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Kenali 3 Jenis dan Manfaat Jamu Tradisional buat Kesehatan",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "10 Jenis Obat Alami dan Cara Menggunakannya Sesuai Kebutuhan",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Mengenal Makna Tari Kecak hingga Gerakan Penuh Filosofi",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Batik Jawa: Sejarah, Makna Motif, dan Perkembangannya",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Mengenal Pacu Jalur Lomba Dayung Khas Riau Yang Sarat Makna",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Ciri Khas dan Ragam Jenis Baju Adat Sulawesi Utara",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Rekomendasi Jenama Lokal Rendang Padang Kemasan dengan Cita Rasa yang Autentik",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "17 Makanan Indonesia Terbaik: Panduan Kuliner yang Wajib Dicoba",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Cicipi Lapis Legit, Warisan Rasa Khas Nusantara",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "13 Kuliner Khas Bali yang Harus Kamu Coba",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Dari Legendaris hingga Modern, Ini 10 Rekomendasi Restoran Padang di Jakarta",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Mengenal Jenis dan Tempat Wisata Kopi Indonesia",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "11 Pura Bali yang Wajib Dikunjungi dan Cara Menuju Lokasinya",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "10 Rumah Tradisional Indonesia dan Makna Budayanya",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Mengenal 5 Kain Khas Bali dan Maknanya, Yuk!",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "10 Destinasi Ikonik Kota Tua Jakarta yang Penuh Sejarah",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "10 Motif Batik Populer Indonesia yang Punya Filosofi Unik",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Candi Borobudur: Warisan Budaya Dunia UNESCO di Indonesia",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Mengulik Tempat Bersejarah di Semarang yang Kaya Akan Cerita",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "15 Spot Surfing Terbaik di Indonesia untuk Berbagai Level Peselancar",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "10 Aktivitas di Objek Wisata Lombok untuk Perjalanan Seru!",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "7 Hidden Gem Destinasi Wisata Danau Toba yang Jarang Diketahui",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "10 Pantai Pasir Putih di Bali yang Cocok untuk Healing dan Bersantai",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Kepulauan Karimunjawa, Jepara: Daya Tarik, Informasi Biaya, Akses, dan Objek Wisata Sekitar",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "5 Wisata Likupang, Destinasi Bahari dan Kuliner di Sulawesi Utara",
+   "px": 18
+  }
+ ],
+ "nav": [
+  "Destinasi",
+  "Pengalaman",
+  "Rencanakan Perjalanan Anda",
+  "Informasi",
+  "Aset Digital",
+  "Tentang Kami",
+  "Pelayanan dan Akuntabilitas",
+  "Kebijakan Privasi",
+  "Syarat & Ketentuan",
+  "Kebijakan Cookie",
+  "Hubungi kami",
+  "Facebook"
+ ],
+ "ctas": [
+  {
+   "text": "×",
+   "bg": "rgba(255, 255, 255, 0.2)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "9999px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "Jelajahi Indonesia bersama MaiA Selamat datang di Indonesia,",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(33, 37, 41)",
+   "radius": "20px",
+   "h": 335,
+   "above": true
+  },
+  {
+   "text": "Ngobrol dengan MaiA",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "40px",
+   "h": 59,
+   "above": true
+  },
+  {
+   "text": "ID-ID",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(123, 123, 123)",
+   "radius": "8px",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "Learn more",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 34,
+   "above": true
+  },
+  {
+   "text": "Learn more",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 34,
+   "above": true
+  },
+  {
+   "text": "Learn more",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 34,
+   "above": true
+  },
+  {
+   "text": "Learn more",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 34,
+   "above": true
+  },
+  {
+   "text": "Learn more",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 34,
+   "above": true
+  },
+  {
+   "text": "Learn more",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 34,
+   "above": true
+  },
+  {
+   "text": "Learn more",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 34,
+   "above": true
+  },
+  {
+   "text": "Learn more",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 34,
+   "above": true
+  },
+  {
+   "text": "Learn more",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 34,
+   "above": true
+  },
+  {
+   "text": "Learn more",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 34,
+   "above": true
+  },
+  {
+   "text": "Learn more",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 34,
+   "above": true
+  },
+  {
+   "text": "Learn more",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 34,
+   "above": true
+  },
+  {
+   "text": "Learn more",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 34,
+   "above": true
+  },
+  {
+   "text": "Learn more",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 34,
+   "above": true
+  },
+  {
+   "text": "Learn more",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 34,
+   "above": true
+  },
+  {
+   "text": "Learn more",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 34,
+   "above": true
+  },
+  {
+   "text": "Learn more",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 34,
+   "above": true
+  },
+  {
+   "text": "Learn more",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 34,
+   "above": true
+  },
+  {
+   "text": "Learn more",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 34,
+   "above": true
+  },
+  {
+   "text": "Learn more",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 34,
+   "above": true
+  },
+  {
+   "text": "Learn more",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 34,
+   "above": true
+  },
+  {
+   "text": "Learn more",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 34,
+   "above": true
+  },
+  {
+   "text": "Learn more",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 34,
+   "above": true
+  },
+  {
+   "text": "Learn more",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 34,
+   "above": true
+  }
+ ],
+ "prices": [
+  "Rp20,000,",
+  "Rp25.000,",
+  "Rp10.000",
+  "Rp15.000",
+  "Rp10.000.",
+  "Rp125.000",
+  "Rp85.000",
+  "Rp600.000",
+  "Rp50.000,",
+  "Rp150.000",
+  "Rp139.000",
+  "Rp75.000.",
+  "Rp30.000.",
+  "Rp100.000",
+  "Rp150.000.",
+  "Rp200.000",
+  "Rp41.000",
+  "Rp25.000",
+  "Rp50.000",
+  "Rp87.500"
+ ],
+ "forms": [],
+ "images": {
+  "count": 151,
+  "withAlt": 130,
+  "lazy": 90,
+  "svgInline": 67,
+  "video": 1,
+  "sample": [
+   {
+    "src": "https://www.indonesia.travel/asset/icon/ai-chatbot-sparks.svg",
+    "w": 25,
+    "h": 25,
+    "alt": "ai-icon"
+   },
+   {
+    "src": "https://www.indonesia.travel/asset/icon/ai-chatbot-sparks.svg",
+    "w": 20,
+    "h": 20,
+    "alt": "ai-icon"
+   },
+   {
+    "src": "https://www.indonesia.travel/asset/images/maia-popup.png",
+    "w": 344,
+    "h": 484,
+    "alt": "Maia"
+   },
+   {
+    "src": "https://www.indonesia.travel/contentassets/d49eb4d947464d91bd9e59de6b67c8be/visit-indonesia-black.png",
+    "w": 180,
+    "h": 21,
+    "alt": "Left Logo"
+   },
+   {
+    "src": "https://www.indonesia.travel/asset/flags/id.png",
+    "w": 18,
+    "h": 12,
+    "alt": ""
+   },
+   {
+    "src": "https://www.indonesia.travel/asset/icon/search.webp",
+    "w": 24,
+    "h": 24,
+    "alt": "Search icon"
+   },
+   {
+    "src": "https://www.indonesia.travel/contentassets/d49eb4d947464d91bd9e59de6b67c8be/logo-wonderful-indonesia-warna.png",
+    "w": 155,
+    "h": 64,
+    "alt": "Wonderful Indonesia Logo"
+   },
+   {
+    "src": "https://www.indonesia.travel/asset/icon/myprevimage-white.webp",
+    "w": 24,
+    "h": 24,
+    "alt": "image"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Playfair Display",
+  "headingPx": 48,
+  "headingWeight": "700",
+  "headingTransform": "none",
+  "body": "Manrope",
+  "bodyPx": 64,
+  "mono": [
+   "Manrope"
+  ],
+  "ratio": 0.8
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(33, 37, 41)",
+  "link": "rgb(0, 0, 0)",
+  "primaryCta": "rgba(255, 255, 255, 0.2)"
+ },
+ "surface": {
+  "radii": [
+   "4px x27",
+   "16px x22",
+   "6px x11",
+   "50% x2"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 280,
+  "cssAnimationRules": 30,
+  "keyframes": 43,
+  "keyframeNames": [
+   "progress-bar-stripes",
+   "spinner-border",
+   "spinner-grow",
+   "placeholder-glow",
+   "placeholder-wave",
+   "fadeOut",
+   "shimmer",
+   "pulse",
+   "fadeInUp",
+   "fadeOutDown",
+   "spin",
+   "blink"
+  ],
+  "transitionProps": [
+   "all x94",
+   "transform x67",
+   "none x42",
+   "opacity x40"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 2,
+  "libs": [
+   "Swiper"
+  ],
+  "videoAutoplay": 1,
+  "stickyElements": 0,
+  "scrollRevealElements": 2,
+  "hoverProbe": [
+   {
+    "el": "×",
+    "changes": {},
+    "transition": "opacity 0.2s, transform 0.2s"
+   },
+   {
+    "el": "Jelajahi Indonesia bersama MaiA\n\nSelamat",
+    "changes": {},
+    "transition": "transform 0.3s"
+   },
+   {
+    "el": "Ngobrol dengan MaiA",
+    "changes": {},
+    "transition": "background 0.2s, transform 0.2s, box-shadow 0.2s"
+   },
+   {
+    "el": "IMG.popup-image",
+    "changes": {},
+    "transition": "transform 0.5s 0.2s, opacity 0.5s 0.2s"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 32,
+  "stickyBottom": false
+ }
+}

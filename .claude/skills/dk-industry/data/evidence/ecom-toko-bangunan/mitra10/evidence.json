@@ -1,0 +1,399 @@
+{
+ "url": "https://www.mitra10.com",
+ "slug": "www-mitra10-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Mitra10 : Supermarket Bahan Bangunan",
+ "description": "Temukan segala kebutuhan renovasi rumah dan peralatan rumah tangga Anda di Mitra10. Supermarket bahan bangunan terpercaya dengan beragam produk berkualitas, mulai dari peralatan tukang, material bangunan seperti granit, perlengkapan toilet, hingga cat dan elektronik. Belanja sekarang dan wujudkan rumah impian Anda bersama Mitra10.",
+ "lang": "id",
+ "docHeight": 8188,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "jsx-2692409787",
+   "top": 193,
+   "height": 7566,
+   "heading": "Mitra10 : Supermarket Bahan Bangunan",
+   "words": 2606,
+   "images": 969,
+   "svgs": 293,
+   "bgImage": false,
+   "cards": 421,
+   "buttons": 256
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "jss129 react-draggable",
+   "top": 540,
+   "height": 85,
+   "heading": "",
+   "words": 1,
+   "images": 1,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "jss132 react-draggable",
+   "top": 640,
+   "height": 110,
+   "heading": "",
+   "words": 1,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "Paling Diminati #Mitra10Aja",
+   "px": 28
+  },
+  {
+   "tag": "h2",
+   "text": "Tebus Murah Special",
+   "px": 28
+  },
+  {
+   "tag": "h2",
+   "text": "Produk Terlaris #SelengkapItu",
+   "px": 28
+  },
+  {
+   "tag": "h2",
+   "text": "Elektronik #SemurahItu",
+   "px": 28
+  },
+  {
+   "tag": "h2",
+   "text": "Produk Pilihan",
+   "px": 28
+  },
+  {
+   "tag": "h2",
+   "text": "Ide & Inspirasi",
+   "px": 28
+  },
+  {
+   "tag": "h2",
+   "text": "Penawaran Saat Ini",
+   "px": 28
+  },
+  {
+   "tag": "h2",
+   "text": "Promo Partner",
+   "px": 28
+  },
+  {
+   "tag": "h2",
+   "text": "Shop by Brand",
+   "px": 28
+  },
+  {
+   "tag": "h2",
+   "text": "TOP BRANDS",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "Tips & Article",
+   "px": 28
+  },
+  {
+   "tag": "h2",
+   "text": "Cari Semua Kebutuhan Rumahmu di Mitra10",
+   "px": 24
+  }
+ ],
+ "nav": [
+  "Lacak Pesanan",
+  "Registrasi Member",
+  "Home",
+  "Categories",
+  "Shop By Brand",
+  "Promo Spesial",
+  "Tips & Trik",
+  "Our Service",
+  "Membership",
+  "Toko Terdekat",
+  "Tenth Avenue Mall"
+ ],
+ "ctas": [
+  {
+   "text": "X",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "5px",
+   "h": 24,
+   "above": true
+  },
+  {
+   "text": "MITRA10 Q-BIG",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0.87)",
+   "radius": "0px",
+   "h": 14,
+   "above": true
+  },
+  {
+   "text": "0",
+   "bg": "rgb(234, 236, 240)",
+   "color": "rgb(46, 123, 191)",
+   "radius": "9999px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "Masuk",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(46, 123, 191)",
+   "radius": "6px",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "Daftar",
+   "bg": "rgb(46, 123, 191)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "6px",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "Flashsale Minggu Ini",
+   "bg": "rgb(46, 48, 146)",
+   "color": "rgb(252, 252, 253)",
+   "radius": "4px",
+   "h": 46,
+   "above": false
+  },
+  {
+   "text": "Granit Sale",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(46, 48, 146)",
+   "radius": "4px",
+   "h": 46,
+   "above": false
+  },
+  {
+   "text": "Keramik Promo",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(46, 48, 146)",
+   "radius": "4px",
+   "h": 46,
+   "above": false
+  },
+  {
+   "text": "Produk Favorit",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(46, 48, 146)",
+   "radius": "4px",
+   "h": 46,
+   "above": false
+  },
+  {
+   "text": "Zehn+ Wastafel Cuci Piring Granite Bulat 8330 43X19 Cm Abu-A",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0.87)",
+   "radius": "0px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "Zehn+ Sink Granite Jumbo 1 Kolom M7644 76X44X22 Beige",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0.87)",
+   "radius": "0px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "Zehn+ Wastafel Cuci Piring Granite Dua Kolom 8375A 78x45x21 ",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0.87)",
+   "radius": "0px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "Zehn Sink Granite 2 Kolom NAD3355 Hitam",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0.87)",
+   "radius": "0px",
+   "h": 36,
+   "above": false
+  }
+ ],
+ "prices": [
+  "IDR 1,929,000",
+  "IDR 1,383,391",
+  "IDR 545,609",
+  "IDR 3,039,000",
+  "IDR 1,970,699",
+  "IDR 1,068,301",
+  "IDR 3,419,000",
+  "IDR 2,787,801",
+  "IDR 631,199",
+  "IDR 3,660,000",
+  "IDR 2,607,750",
+  "IDR 1,052,250",
+  "IDR 3,199,000",
+  "IDR 2,413,917",
+  "IDR 785,083",
+  "IDR 2,139,000",
+  "IDR 1,828,845",
+  "IDR 310,155",
+  "IDR 393,000",
+  "IDR 289,831"
+ ],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "email",
+     "name": "email",
+     "ph": "Masukkan email untuk berlangganan",
+     "label": "",
+     "inputmode": "email",
+     "required": false
+    }
+   ],
+   "action": ""
+  }
+ ],
+ "images": {
+  "count": 655,
+  "withAlt": 215,
+  "lazy": 64,
+  "svgInline": 329,
+  "video": 0,
+  "sample": [
+   {
+    "src": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTYwMCIgaGVpZ2h0PSI2OCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB2ZXJzaW9uPSIxLjEiLz4=",
+    "w": 1280,
+    "h": 54,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.getswift.asia/unsafe/1600x0/filters:format(webp):quality(80)/https://web.mitra10.com/media/wysiwyg/RT_2026_DESKTOP_3.png",
+    "w": 1280,
+    "h": 54,
+    "alt": "Image"
+   },
+   {
+    "src": "https://cdn.getswift.asia/unsafe/300x200/filters:format(webp):quality(100)/https://www.mitra10.com/assets/img/flag_id.png",
+    "w": 16,
+    "h": 12,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.getswift.asia/unsafe/0x0/filters:format(webp):quality(70)/https://www.mitra10.com/assets/img/logo_mitra10_small.png",
+    "w": 96,
+    "h": 35,
+    "alt": "Mitra10"
+   },
+   {
+    "src": "https://cdn.getswift.asia/unsafe/0x0/filters:format(webp):quality(70)/https://www.mitra10.com/assets/img/member.png",
+    "w": 68,
+    "h": 40,
+    "alt": "member"
+   },
+   {
+    "src": "https://cdn.getswift.asia/unsafe/1210x0/filters:format(webp):quality(70)/https://web.mitra10.com/media/weltpixel/owlcarouselslider/images/t/",
+    "w": 1210,
+    "h": 340,
+    "alt": "https://www.mitra10.com/blog/modus-penipuan-mitra10-terbaru"
+   },
+   {
+    "src": "https://cdn.getswift.asia/unsafe/1210x0/filters:format(webp):quality(70)/https://web.mitra10.com/media/weltpixel/owlcarouselslider/images/a/",
+    "w": 1210,
+    "h": 340,
+    "alt": "https://www.mitra10.com/catalogsearch/result?q=avian"
+   },
+   {
+    "src": "https://cdn.getswift.asia/unsafe/1210x0/filters:format(webp):quality(70)/https://web.mitra10.com/media/weltpixel/owlcarouselslider/images/s/",
+    "w": 1210,
+    "h": 341,
+    "alt": "https://www.mitra10.com/blog/shopvaganza-mitra10-2026"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Inter",
+  "headingPx": 28,
+  "headingWeight": "700",
+  "headingTransform": "none",
+  "body": "Roboto",
+  "bodyPx": 14,
+  "mono": [
+   "Inter",
+   "Roboto"
+  ],
+  "ratio": 2
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgba(0, 0, 0, 0.87)",
+  "link": "rgb(255, 255, 255)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "10px x39",
+   "12px x12",
+   "50% x9",
+   "4px x4"
+  ],
+  "shadows": [
+   "rgba(15, 23, 42, 0.08) 0px 1px 3px 0px x6",
+   "rgb(234, 236, 240) 0px 1px 4px 0px x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 43,
+  "cssAnimationRules": 88,
+  "keyframes": 167,
+  "keyframeNames": [
+   "MuiSkeleton-keyframes-pulse",
+   "MuiSkeleton-keyframes-wave",
+   "MuiTouchRipple-keyframes-enter",
+   "MuiTouchRipple-keyframes-exit",
+   "MuiTouchRipple-keyframes-pulsate",
+   "mui-auto-fill",
+   "mui-auto-fill-cancel",
+   "jss154",
+   "jss155",
+   "sk-bounce",
+   "sk-bounce",
+   "ym_bounce"
+  ],
+  "transitionProps": [
+   "all x14",
+   "color x7",
+   "transform x6",
+   "opacity x5"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 1,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 1,
+  "scrollRevealElements": 0,
+  "hoverProbe": []
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 28,
+  "stickyBottom": true
+ }
+}

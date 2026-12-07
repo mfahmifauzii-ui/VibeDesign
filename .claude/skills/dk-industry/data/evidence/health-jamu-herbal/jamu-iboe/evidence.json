@@ -1,0 +1,374 @@
+{
+ "url": "https://jamuiboe.com",
+ "slug": "jamuiboe-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Jamu IBOE - Pilihan Tepat Untuk Sehat Sejak 1910",
+ "description": "Your Partner in Healthy Living Since 1910",
+ "lang": "",
+ "docHeight": 6246,
+ "sections": [],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "JAMU IBOE",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "LATEST EVENT",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "Kunjungan Cak dan Ning Cilik Surabaya 2025 ke Iboe Griya Herba",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "LATEST NEWS",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "Padukan Rempah, Sayur & Buah, Minum Jamu dengan Gaya Baru",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Kreativitas & Inovasi Bikin Jamu IBOE Makin Eksis",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Jamu IBOE, Gaet Konsumen Dengan Jalan Lifestyle",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Peresmian Taman Toga Medika Kirana Jamu IBOE di RSUD Dr. Soetomo Surabaya",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Upcoming Events",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Promotions",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Health Info",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Polling",
+   "px": 24
+  }
+ ],
+ "nav": [],
+ "ctas": [
+  {
+   "text": "READ MORE",
+   "bg": "rgb(139, 21, 21)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 32,
+   "above": false
+  },
+  {
+   "text": "MORE PAST EVENTS",
+   "bg": "rgb(70, 81, 60)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 32,
+   "above": false
+  },
+  {
+   "text": "READ MORE",
+   "bg": "rgb(139, 21, 21)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 32,
+   "above": false
+  },
+  {
+   "text": "READ MORE",
+   "bg": "rgb(139, 21, 21)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 32,
+   "above": false
+  },
+  {
+   "text": "READ MORE",
+   "bg": "rgb(139, 21, 21)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 32,
+   "above": false
+  },
+  {
+   "text": "READ MORE",
+   "bg": "rgb(139, 21, 21)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 32,
+   "above": false
+  },
+  {
+   "text": "MORE NEWS",
+   "bg": "rgb(70, 81, 60)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 32,
+   "above": false
+  },
+  {
+   "text": "READ MORE",
+   "bg": "rgb(139, 21, 21)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 32,
+   "above": false
+  },
+  {
+   "text": "Submit Your Option",
+   "bg": "rgb(139, 21, 21)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 32,
+   "above": false
+  },
+  {
+   "text": "VIEW RESULT",
+   "bg": "rgb(139, 21, 21)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 32,
+   "above": false
+  },
+  {
+   "text": "Subscribe",
+   "bg": "rgb(179, 61, 61)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 26,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "hidden",
+     "name": "_method",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "data[Polling][option]",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "submit",
+     "name": "",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "/frontends/submit_polling"
+  },
+  {
+   "fields": [
+    {
+     "type": "hidden",
+     "name": "_method",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "email",
+     "name": "data[Registrasi][email]",
+     "ph": "Your E-mail Address...",
+     "label": "Daftarkan email anda untuk berlangganan ",
+     "inputmode": "",
+     "required": true
+    },
+    {
+     "type": "submit",
+     "name": "",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "/frontends/send_reg"
+  }
+ ],
+ "images": {
+  "count": 23,
+  "withAlt": 2,
+  "lazy": 0,
+  "svgInline": 0,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://jamuiboe.com/img/frontends/logo-small.png",
+    "w": 57,
+    "h": 35,
+    "alt": "Home"
+   },
+   {
+    "src": "https://jamuiboe.com/img/frontends/icons/fb-icon.gif",
+    "w": 24,
+    "h": 24,
+    "alt": ""
+   },
+   {
+    "src": "https://jamuiboe.com/img/frontends/icons/tw-icon.gif",
+    "w": 24,
+    "h": 24,
+    "alt": ""
+   },
+   {
+    "src": "https://jamuiboe.com/img/frontends/icons/instgram-icon.gif",
+    "w": 24,
+    "h": 24,
+    "alt": ""
+   },
+   {
+    "src": "https://jamuiboe.com/img/frontends/icons/ytube-icon.gif",
+    "w": 24,
+    "h": 24,
+    "alt": ""
+   },
+   {
+    "src": "https://jamuiboe.com/img/frontends/hds_20_trans.png",
+    "w": 100,
+    "h": 100,
+    "alt": "homedeliveryservice"
+   },
+   {
+    "src": "https://jamuiboe.com/img/frontends/shortcut-igh.jpg",
+    "w": 98,
+    "h": 50,
+    "alt": ""
+   },
+   {
+    "src": "https://jamuiboe.com/img/frontends/shortcut-ihb.jpg",
+    "w": 72,
+    "h": 50,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "GnuolaneRegular",
+  "headingPx": 32,
+  "headingWeight": "400",
+  "headingTransform": "uppercase",
+  "body": "Arial",
+  "bodyPx": 14,
+  "mono": [],
+  "ratio": 2.3
+ },
+ "colors": {
+  "bodyBg": "rgb(164, 178, 99)",
+  "bodyText": "rgb(51, 51, 51)",
+  "link": "rgb(255, 255, 255)",
+  "primaryCta": "rgb(139, 21, 21)"
+ },
+ "surface": {
+  "radii": [],
+  "shadows": [
+   "rgba(0, 0, 0, 0.5) 1px 1px 5px 0px x4"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 6,
+  "cssAnimationRules": 3,
+  "keyframes": 3,
+  "keyframeNames": [
+   "fb_transform",
+   "fb_transform",
+   "rotateSpinner"
+  ],
+  "transitionProps": [
+   "background x4",
+   "color x1",
+   "opacity x1"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "READ MORE",
+    "changes": {
+     "backgroundColor": [
+      "rgb(139, 21, 21)",
+      "rgb(0, 0, 0)"
+     ]
+    },
+    "transition": "background 0.2s"
+   },
+   {
+    "el": "MORE PAST EVENTS",
+    "changes": {
+     "backgroundColor": [
+      "rgb(70, 81, 60)",
+      "rgb(0, 0, 0)"
+     ]
+    },
+    "transition": "background 0.2s"
+   },
+   {
+    "el": "MORE NEWS",
+    "changes": {
+     "backgroundColor": [
+      "rgb(70, 81, 60)",
+      "rgb(0, 0, 0)"
+     ]
+    },
+    "transition": "background 0.2s"
+   },
+   {
+    "el": "VIEW RESULT",
+    "changes": {
+     "backgroundColor": [
+      "rgb(139, 21, 21)",
+      "rgb(0, 0, 0)"
+     ]
+    },
+    "transition": "background 0.2s"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 32,
+  "stickyBottom": false
+ }
+}

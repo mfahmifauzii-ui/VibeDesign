@@ -1,0 +1,485 @@
+{
+ "url": "https://aruna.id",
+ "slug": "aruna-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "The Largest Integrated Fisheries Commerce In Indonesia - Bahasa - Aruna",
+ "description": "Aruna adalah integrated fisheries commerce startup di Indonesia, yang berusaha mewujudkan ekosistem perikanan dan perdagangan hasil laut yang adil.",
+ "lang": "en",
+ "docHeight": 3428,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "",
+   "top": 392,
+   "height": 88,
+   "heading": "",
+   "words": 9,
+   "images": 11,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 8,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "section-home-hero",
+   "top": 0,
+   "height": 710,
+   "heading": "Perusahaan perikanan terintegrasi terbesar",
+   "words": 26,
+   "images": 9,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 13
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "section-home-quick",
+   "top": 710,
+   "height": 767,
+   "heading": "Apa saja yang Aruna Lakukan?",
+   "words": 283,
+   "images": 16,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 3,
+   "buttons": 7
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "section-home-info",
+   "top": 1517,
+   "height": 312,
+   "heading": "Aruna Dalam Angka",
+   "words": 16,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 4,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "div",
+   "cls": "section-title text-center",
+   "top": 1517,
+   "height": 43,
+   "heading": "Aruna Dalam Angka",
+   "words": 3,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "section-home-partnership",
+   "top": 1829,
+   "height": 921,
+   "heading": "Bergabung di Ekosistem Aruna",
+   "words": 28,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 6,
+   "tag": "div",
+   "cls": "section-bg",
+   "top": 1927,
+   "height": 54,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 7,
+   "tag": "footer",
+   "cls": "",
+   "top": 2750,
+   "height": 678,
+   "heading": "PT Aruna Jaya Nuswantara",
+   "words": 91,
+   "images": 12,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 16,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Apa saja yang Aruna Lakukan?",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "Kemitraan",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Produk",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Sustainability",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Kemitraan",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Produk",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Sustainability",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Kemitraan",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Aruna Dalam Angka",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "40,000 +",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "177 +",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "23 +",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "31 +",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Bergabung di Ekosistem Aruna",
+   "px": 40
+  },
+  {
+   "tag": "h3",
+   "text": "PT Aruna Jaya Nuswantara",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Kantor Pusat :",
+   "px": 16
+  }
+ ],
+ "nav": [
+  "Tentang Aruna",
+  "Produk",
+  "Sustainability",
+  "Berita",
+  "Karir",
+  "Hubungi Kami",
+  "ID"
+ ],
+ "ctas": [
+  {
+   "text": "Kegiatan Kami",
+   "bg": "rgb(243, 113, 37)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "32px",
+   "h": 56,
+   "above": true
+  },
+  {
+   "text": "Kegiatan Kami",
+   "bg": "rgb(243, 113, 37)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "32px",
+   "h": 56,
+   "above": true
+  },
+  {
+   "text": "Kegiatan Kami",
+   "bg": "rgb(243, 113, 37)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "32px",
+   "h": 56,
+   "above": true
+  },
+  {
+   "text": "Kegiatan Kami",
+   "bg": "rgb(243, 113, 37)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "32px",
+   "h": 56,
+   "above": true
+  },
+  {
+   "text": "Kegiatan Kami",
+   "bg": "rgb(243, 113, 37)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "32px",
+   "h": 56,
+   "above": true
+  },
+  {
+   "text": "Kegiatan Kami",
+   "bg": "rgb(243, 113, 37)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "32px",
+   "h": 56,
+   "above": true
+  },
+  {
+   "text": "Kegiatan Kami",
+   "bg": "rgb(243, 113, 37)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "32px",
+   "h": 56,
+   "above": true
+  },
+  {
+   "text": "Kegiatan Kami",
+   "bg": "rgb(243, 113, 37)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "32px",
+   "h": 56,
+   "above": true
+  },
+  {
+   "text": "Kegiatan Kami",
+   "bg": "rgb(243, 113, 37)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "32px",
+   "h": 56,
+   "above": true
+  },
+  {
+   "text": "Kunjungi Halaman",
+   "bg": "rgb(243, 113, 37)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "100px",
+   "h": 33,
+   "above": false
+  },
+  {
+   "text": "Kunjungi Halaman",
+   "bg": "rgb(243, 113, 37)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "100px",
+   "h": 33,
+   "above": false
+  },
+  {
+   "text": "Kunjungi Halaman",
+   "bg": "rgb(243, 113, 37)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "100px",
+   "h": 33,
+   "above": false
+  },
+  {
+   "text": "Kunjungi Halaman",
+   "bg": "rgb(243, 113, 37)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "100px",
+   "h": 33,
+   "above": false
+  },
+  {
+   "text": "Kunjungi Halaman",
+   "bg": "rgb(243, 113, 37)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "100px",
+   "h": 33,
+   "above": false
+  },
+  {
+   "text": "Kunjungi Halaman",
+   "bg": "rgb(243, 113, 37)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "100px",
+   "h": 33,
+   "above": false
+  },
+  {
+   "text": "Kunjungi Halaman",
+   "bg": "rgb(243, 113, 37)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "100px",
+   "h": 33,
+   "above": false
+  },
+  {
+   "text": "Gabung sekarang",
+   "bg": "rgb(243, 113, 37)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "32px",
+   "h": 56,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 38,
+  "withAlt": 35,
+  "lazy": 0,
+  "svgInline": 1,
+  "video": 2,
+  "sample": [
+   {
+    "src": "https://aruna.id/wp-content/uploads/2021/02/Aruna-Logo-Primary-Color_1.1.1.png",
+    "w": 120,
+    "h": 28,
+    "alt": "Aruna"
+   },
+   {
+    "src": "https://aruna.id/wp-content/themes/aruna_web_theme-aruna_web_theme_v1.12.0/polylang/id_ID.svg",
+    "w": 24,
+    "h": 25,
+    "alt": ""
+   },
+   {
+    "src": "https://aruna.id/wp-content/themes/aruna_web_theme-aruna_web_theme_v1.12.0/assets/images/slogan.png",
+    "w": 58,
+    "h": 58,
+    "alt": "Aruna"
+   },
+   {
+    "src": "https://aruna.id/wp-content/themes/aruna_web_theme-aruna_web_theme_v1.12.0/assets/icons/x-circle.svg",
+    "w": 32,
+    "h": 32,
+    "alt": "Close"
+   },
+   {
+    "src": "https://aruna.id/wp-content/uploads/2024/04/Aruna-Banner-Sustainability-Pledge-640-x-480.png",
+    "w": 480,
+    "h": 360,
+    "alt": ""
+   },
+   {
+    "src": "",
+    "w": 1280,
+    "h": 710,
+    "alt": "Aruna"
+   },
+   {
+    "src": "https://aruna.id/wp-content/uploads/2022/06/startup-perikanan-supplier-fish-seafood-supplier-indonesia.webp",
+    "w": 1280,
+    "h": 710,
+    "alt": "Aruna"
+   },
+   {
+    "src": "",
+    "w": 1280,
+    "h": 710,
+    "alt": "Aruna"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Aruna Sans Display",
+  "headingPx": 48,
+  "headingWeight": "800",
+  "headingTransform": "none",
+  "body": "Aruna Sans",
+  "bodyPx": 20,
+  "mono": [],
+  "ratio": 2.4
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(10, 37, 64)",
+  "primaryCta": "rgb(243, 113, 37)"
+ },
+ "surface": {
+  "radii": [
+   "32px x10",
+   "100px x7",
+   "20px x5",
+   "50% x1"
+  ],
+  "shadows": [
+   "rgba(36, 43, 75, 0.08) 0px 42px 84px 0px x4",
+   "rgb(238, 238, 238) 1px 1px 0px 0px x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 40,
+  "cssAnimationRules": 21,
+  "keyframes": 14,
+  "keyframeNames": [
+   "sbi-sk-scaleout",
+   "sbi-sk-scaleout",
+   "fa-spin",
+   "fa-spin",
+   "show-content-image",
+   "turn-on-visibility",
+   "turn-off-visibility",
+   "lightbox-zoom-in",
+   "lightbox-zoom-out",
+   "overlay-menu__fade-in-animation",
+   "spin",
+   "blink"
+  ],
+  "transitionProps": [
+   "all x23",
+   "opacity x9",
+   "transform x3",
+   "color x3"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 1,
+  "libs": [],
+  "videoAutoplay": 2,
+  "stickyElements": 0,
+  "scrollRevealElements": 3,
+  "hoverProbe": [
+   {
+    "el": "BUTTON.onesignal-bell-launcher-button",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 40,
+  "stickyBottom": true
+ }
+}
