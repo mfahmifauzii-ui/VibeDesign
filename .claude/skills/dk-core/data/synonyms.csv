@@ -166,3 +166,4 @@ generic,studio;sanggar,studio words: low weight (jenis usaha ditentukan kata di 
 syn,kursus mengemudi mobil;kursus setir mobil;kursus stir mobil;sekolah mengemudi mobil;kursus mengemudi;sekolah mengemudi;kursus setir;sekolah stir;kursus mobil;kursus nyetir;belajar mengemudi;belajar setir,v17.2: 5 brand diamati (dk-industry/data/benchmarks.csv)
 syn,kursus musik;sekolah musik;les musik;kursus vokal,v17.2: 5 brand diamati (dk-industry/data/benchmarks.csv)
 syn,kursus komputer;kursus menjahit;kursus masak;kursus keterampilan;pelatihan keterampilan;lpk;lkp;kursus tata boga,v17.2: 5 brand diamati (dk-industry/data/benchmarks.csv)
+syn,toko elektronik;toko hp;toko handphone;konter hp;toko gadget;handphone;smartphone;gadget;elektronik rumah tangga;service hp,v17.2: 5 brand diamati (dk-industry/data/benchmarks.csv)

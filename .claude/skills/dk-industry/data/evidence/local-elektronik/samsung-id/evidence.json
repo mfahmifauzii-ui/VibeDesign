@@ -1,0 +1,545 @@
+{
+ "url": "https://www.samsung.com/id/",
+ "slug": "www-samsung-com-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Samsung Indonesia | Mobile | TV | Home Appliances",
+ "description": "Samsung Store Indonesia membantu Anda menemukan jajaran produk elektronik dengan teknologi terkini termasuk smartphone, tablet, TV, peralatan rumah tangga.",
+ "lang": "id-ID",
+ "docHeight": 6443,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "section",
+   "cls": "hd08-hero-kv-home bg-white hd08-hero-kv-home--text-align-des",
+   "top": 94,
+   "height": 865,
+   "heading": "Holiday memories made here Holiday memories made here",
+   "words": 15,
+   "images": 2,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "co76-feature-kv bg-white co76-feature-kv--text-black co76-fe",
+   "top": 980,
+   "height": 720,
+   "heading": "Give more than a gift Give more than a gift",
+   "words": 24,
+   "images": 2,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "co73-feature-cards bg-white co73-feature-cards--column-4",
+   "top": 1700,
+   "height": 347,
+   "heading": "",
+   "words": 13,
+   "images": 4,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 22,
+   "buttons": 2
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "co76-feature-kv bg-white co76-feature-kv--text-black co76-fe",
+   "top": 2047,
+   "height": 720,
+   "heading": "",
+   "words": 13,
+   "images": 2,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "co73-feature-cards bg-white co73-feature-cards--column-4",
+   "top": 2767,
+   "height": 347,
+   "heading": "",
+   "words": 9,
+   "images": 4,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 22,
+   "buttons": 2
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "co76-feature-kv bg-white co76-feature-kv--text-black co76-fe",
+   "top": 3114,
+   "height": 720,
+   "heading": "",
+   "words": 15,
+   "images": 2,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "co73-feature-cards bg-white co73-feature-cards--column-4",
+   "top": 3834,
+   "height": 347,
+   "heading": "",
+   "words": 12,
+   "images": 4,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 22,
+   "buttons": 2
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "co78-recommended-product-carousel bg-white co78-recommended-",
+   "top": 4180,
+   "height": 692,
+   "heading": "Rekomendasi Produk",
+   "words": 78,
+   "images": 20,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 4
+  },
+  {
+   "i": 8,
+   "tag": "section",
+   "cls": "co75-explore-carousel bg-white co75-explore-carousel--active",
+   "top": 4872,
+   "height": 594,
+   "heading": "Explore the Stories",
+   "words": 19,
+   "images": 10,
+   "svgs": 5,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 7
+  },
+  {
+   "i": 9,
+   "tag": "footer",
+   "cls": "footer",
+   "top": 5751,
+   "height": 692,
+   "heading": "",
+   "words": 136,
+   "images": 0,
+   "svgs": 18,
+   "bgImage": false,
+   "cards": 62,
+   "buttons": 6
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "Holiday memories made here Holiday memories made here",
+   "px": 53
+  },
+  {
+   "tag": "h2",
+   "text": "Give more than a gift Give more than a gift",
+   "px": 50
+  },
+  {
+   "tag": "h2",
+   "text": "Rekomendasi Produk",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Explore the Stories",
+   "px": 36
+  }
+ ],
+ "nav": [
+  "Lihat Kebijakan Privasi kami di sini.",
+  "Terima",
+  "Shop",
+  "Phones & Tablets",
+  "Wearables",
+  "TV & AV",
+  "Appliances",
+  "Perangkat Suara",
+  "Monitor",
+  "Holiday",
+  "For Business",
+  "Troli"
+ ],
+ "ctas": [
+  {
+   "text": "Terima",
+   "bg": "rgb(33, 137, 255)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "17.7778px",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "close",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 28,
+   "above": true
+  },
+  {
+   "text": "Shop",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 41,
+   "above": true
+  },
+  {
+   "text": "Phones & Tablets",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 41,
+   "above": true
+  },
+  {
+   "text": "Wearables",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 41,
+   "above": true
+  },
+  {
+   "text": "TV & AV",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 41,
+   "above": true
+  },
+  {
+   "text": "Appliances",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 41,
+   "above": true
+  },
+  {
+   "text": "Perangkat Suara",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 41,
+   "above": true
+  },
+  {
+   "text": "Monitor",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 41,
+   "above": true
+  },
+  {
+   "text": "Dukungan",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 34,
+   "above": true
+  },
+  {
+   "text": "Cari Cari",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "Troli",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 238)",
+   "radius": "0px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "Login/Sign-Up",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "Learn more",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "17.7778px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "Buy Z Fold8",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "Buy S26 Ultra",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "17.7778px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "Buy",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "17.7778px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "View all",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "17.7778px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "Previous",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 122, 255)",
+   "radius": "50%",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "Next",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 122, 255)",
+   "radius": "50%",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "Putar Ulang Unpacked",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 26,
+   "above": false
+  },
+  {
+   "text": "Sebelumnya",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 122, 255)",
+   "radius": "50%",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "Berikutnya",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 122, 255)",
+   "radius": "50%",
+   "h": 36,
+   "above": false
+  }
+ ],
+ "prices": [
+  "Rp7.999.000",
+  "Rp6.649.000",
+  "Rp 150.000",
+  "Rp6.799.000",
+  "Rp25.499.000",
+  "Rp799.000",
+  "Rp6.499.000",
+  "Rp16.999.000",
+  "Rp1.469.000",
+  "Rp2.939.000",
+  "Rp 60.000",
+  "Rp2.999.000",
+  "Rp7.520.000",
+  "Rp4.199.000"
+ ],
+ "forms": [],
+ "images": {
+  "count": 39,
+  "withAlt": 12,
+  "lazy": 0,
+  "svgInline": 62,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://images.samsung.com/is/image/samsung/assets/id/gnb/2609/Shop_L1_Highlights_2-2.png?$300_208_PNG$",
+    "w": 132,
+    "h": 91,
+    "alt": ""
+   },
+   {
+    "src": "https://images.samsung.com/is/image/samsung/assets/id/gnb/2609/Shop_L1_Highlights_2-4.png?$300_208_PNG$",
+    "w": 132,
+    "h": 91,
+    "alt": ""
+   },
+   {
+    "src": "https://images.samsung.com/is/image/samsung/assets/id/gnb/2609/Shop_L1_Highlights_2-5.png?$300_208_PNG$",
+    "w": 132,
+    "h": 91,
+    "alt": ""
+   },
+   {
+    "src": "https://images.samsung.com/is/image/samsung/assets/id/gnb/GUF-300x208.jpg?$300_208_JPG$",
+    "w": 132,
+    "h": 91,
+    "alt": ""
+   },
+   {
+    "src": "https://images.samsung.com/is/image/samsung/assets/id/gnb/HoS-300x208.jpg.jpeg?$300_208_JPG$",
+    "w": 132,
+    "h": 91,
+    "alt": ""
+   },
+   {
+    "src": "https://images.samsung.com/is/image/samsung/assets/id/gnb/26_holiday_gnb-nav_300x208-2.jpg?$300_208_JPG$",
+    "w": 132,
+    "h": 91,
+    "alt": ""
+   },
+   {
+    "src": "https://images.samsung.com/is/image/samsung/assets/id/gnb/2609/TV_Video_L1_Full_bleed_2-2.png?$300_208_PNG$",
+    "w": 132,
+    "h": 91,
+    "alt": ""
+   },
+   {
+    "src": "https://images.samsung.com/is/image/samsung/assets/id/gnb/2609/ID_Appliances_L1_Highlights_2-5.png?$300_208_PNG$",
+    "w": 132,
+    "h": 91,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "SamsungOne",
+  "headingPx": 1,
+  "headingWeight": "700",
+  "headingTransform": "none",
+  "body": "SamsungOne",
+  "bodyPx": 12,
+  "mono": [
+   "SamsungOne"
+  ],
+  "ratio": 0.1
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(255, 255, 255)",
+  "primaryCta": "rgb(33, 137, 255)"
+ },
+ "surface": {
+  "radii": [
+   "17.7778px x5",
+   "50% x4"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 9,
+  "cssAnimationRules": 4,
+  "keyframes": 2,
+  "keyframeNames": [
+   "animation-1m8dus1",
+   "animation-1m8dus1"
+  ],
+  "transitionProps": [
+   "opacity x4",
+   "transform x4",
+   "none x3",
+   "bottom x1"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 13,
+  "libs": [
+   "Swiper"
+  ],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 75,
+  "hoverProbe": [
+   {
+    "el": "A.nv00-gnb-v5__logo",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Shop",
+    "changes": {},
+    "transition": "color 0.1s cubic-bezier(0.35, 0, 0.36, 1)"
+   },
+   {
+    "el": "Phones & Tablets",
+    "changes": {},
+    "transition": "color 0.1s cubic-bezier(0.35, 0, 0.36, 1)"
+   },
+   {
+    "el": "Wearables",
+    "changes": {},
+    "transition": "color 0.1s cubic-bezier(0.35, 0, 0.36, 1)"
+   },
+   {
+    "el": "TV & AV",
+    "changes": {},
+    "transition": "color 0.1s cubic-bezier(0.35, 0, 0.36, 1)"
+   },
+   {
+    "el": "Appliances",
+    "changes": {},
+    "transition": "color 0.1s cubic-bezier(0.35, 0, 0.36, 1)"
+   },
+   {
+    "el": "Perangkat Suara",
+    "changes": {},
+    "transition": "color 0.1s cubic-bezier(0.35, 0, 0.36, 1)"
+   },
+   {
+    "el": "Monitor",
+    "changes": {},
+    "transition": "color 0.1s cubic-bezier(0.35, 0, 0.36, 1)"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 1,
+  "stickyBottom": false
+ }
+}

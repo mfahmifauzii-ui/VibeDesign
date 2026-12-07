@@ -53,7 +53,7 @@ Alat (selesai, commit `729cd6c`):
 
 Isi:
 - **Pilot barbershop: selesai** (6 brand: Marco's Chop Shop, Barberia, Floyd's 99, Fellow Barber, Blind Barber, Truefitt & Hill). Baris `local-barbershop` di `products`, `colors`, `ui-reasoning`, sinonim, `font-context`, dua kasus tes.
-- **Batch 1: berjalan** (spa/pijat, optik, petshop, jasa pindahan, percetakan, studio interior, dan kursus keterampilan selesai; 4 industri tersisa. Interior: Vindo Design, Arsitag, Decorilla, Dekoruma, Archify. Kursus (diperluas ke keterampilan offline): Persemija, Ulisa, Purwacaraka Music Studio, Le Cordon Bleu, LPK MARS. Percetakan: PrimaGraphia, Percetakan.co.id, Gramedia Printing, MOO, Vistaprint. Pindahan: Raja Pindah, Dasmover, TheLorry, Lalamove, Media Mover, Bellhop. Petshop: Pet Kingdom, Petshop Indonesia, Jangki, Cingcing, Carisa, Sispet. Spa: Zen Family Spa, Sanje, Kokuo, Jari Menari, Bali Botanica, The Samaya. Optik: Optik Melawai, Optik Tunggal, Optik Internasional, OWNDAYS, Ace & Tate):  petshop, jasa pindahan, percetakan, studio desain interior, toko elektronik/HP, toko buku/hobi, dealer mobil bekas, rental perlengkapan pesta.
+- **Batch 1: berjalan** (spa/pijat, optik, petshop, jasa pindahan, percetakan, studio interior, kursus keterampilan, dan toko elektronik/HP selesai; 3 industri tersisa. Interior: Vindo Design, Arsitag, Decorilla, Dekoruma, Archify. Kursus (diperluas ke keterampilan offline): Persemija, Ulisa, Purwacaraka Music Studio, Le Cordon Bleu, LPK MARS. Elektronik/HP: iBox, Erafone, Electronic City, Samsung Indonesia, Xiaomi Indonesia. Percetakan: PrimaGraphia, Percetakan.co.id, Gramedia Printing, MOO, Vistaprint. Pindahan: Raja Pindah, Dasmover, TheLorry, Lalamove, Media Mover, Bellhop. Petshop: Pet Kingdom, Petshop Indonesia, Jangki, Cingcing, Carisa, Sispet. Spa: Zen Family Spa, Sanje, Kokuo, Jari Menari, Bali Botanica, The Samaya. Optik: Optik Melawai, Optik Tunggal, Optik Internasional, OWNDAYS, Ace & Tate):  petshop, jasa pindahan, percetakan, studio desain interior, toko elektronik/HP, toko buku/hobi, dealer mobil bekas, rental perlengkapan pesta.
 - **Batch 2: belum**: perbaiki ±16 brief yang selama ini cocok ke produk salah (daftar di bagian 1, temuan 2) dan brief 15 industri yang tidak tercakup (cleaning service, studio yoga, kursus musik, nail art, fotografer, peternakan, fotokopi, dll).
 - **Batch 3: belum**: validasi 177 produk lama terhadap benchmark, mulai dari kategori yang paling sering dipakai UMKM Indonesia. Produk lama tanpa benchmark ditandai di `benchmark.py report`.
 
@@ -106,7 +106,7 @@ Belum:
 |---|---|---|
 | Brief UMKM tidak tercakup atau ditolak | 15 dari 71 | 0 |
 | Brief UMKM cocok ke produk salah | ±16 dari 71 | 0 |
-| Produk dengan >= 5 brand teramati | 8 dari 185 (barbershop, spa, optik, petshop, pindahan, percetakan, interior, kursus) | 185 dari 185 (bertahap) |
+| Produk dengan >= 5 brand teramati | 9 dari 186 (barbershop, spa, optik, petshop, pindahan, percetakan, interior, kursus, elektronik) | 186 dari 186 (bertahap) |
 | Resep komposisi bersumber (kolom sumber terisi) | 0 dari 43 | 43 dari 43 |
 | Produk lama tanpa benchmark ditandai di `benchmark.py report` | belum ada laporan | selalu terlihat |
 
@@ -138,4 +138,5 @@ Perintah: `python .claude/skills/dk-industry/scripts/benchmark.py report`, `pyth
 | 2026-12-07 | Batch 1: industri jasa pindahan dari 6 brand teramati; celah suite brief 'jasa pindahan' tertutup | `8ef98b0` |
 | 2026-12-07 | Batch 1: industri percetakan dari 5 brand teramati | `4c26eb6` |
 | 2026-12-07 | Batch 1: industri studio interior dari 5 brand teramati; gerbang produk menolak brief yang hanya cocok lewat kata umum ('studio yoga'); 2 celah suite brief tertutup | `740b741` |
-| 2026-12-07 | Batch 1: kursus keterampilan offline (mengemudi, musik, masak, komputer) dari 5 brand teramati; 2 celah suite brief tertutup | (commit ini) |
+| 2026-12-07 | Batch 1: kursus keterampilan offline (mengemudi, musik, masak, komputer) dari 5 brand teramati; 2 celah suite brief tertutup | `d30317f` |
+| 2026-12-07 | Batch 1: toko elektronik/HP dari 5 brand teramati; catatan 'hindari' dari situs yang ramai atau berkontras rendah; 1 celah suite brief tertutup | (commit ini) |
