@@ -1,0 +1,521 @@
+{
+ "url": "https://persemija.com",
+ "slug": "persemija-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "PERSEMIJA – Sekolah Stir Mobil",
+ "description": "",
+ "lang": "id",
+ "docHeight": 4221,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "row",
+   "top": 462,
+   "height": 1161,
+   "heading": "KURSUS MOBIL MANUAL Belajar mobil manual dari Nol",
+   "words": 132,
+   "images": 13,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 3,
+   "buttons": 8
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "row",
+   "top": 1624,
+   "height": 285,
+   "heading": "",
+   "words": 102,
+   "images": 26,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "row",
+   "top": 1909,
+   "height": 1771,
+   "heading": "Simak dan ketahui Kode Warna Jalur Kiprok Tiger, Fungsi dan Kelebihannya",
+   "words": 680,
+   "images": 69,
+   "svgs": 5,
+   "bgImage": false,
+   "cards": 16,
+   "buttons": 5
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h3",
+   "text": "KURSUS MOBIL MANUAL Belajar mobil manual dari Nol",
+   "px": 22
+  },
+  {
+   "tag": "h3",
+   "text": "Selamat Datang di Kursus Mengemudi Persemija",
+   "px": 22
+  },
+  {
+   "tag": "h3",
+   "text": "Simak dan ketahui Kode Warna Jalur Kiprok Tiger, Fungsi dan Kelebihannya",
+   "px": 22
+  },
+  {
+   "tag": "h3",
+   "text": "Ciri-ciri Mobil Kamu Boros BBM",
+   "px": 22
+  },
+  {
+   "tag": "h3",
+   "text": "Info Persemija",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "LIVE belajar mobil matic di tanjakan",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "KURSUS MOBIL MANUAL Belajar mobil manual dari Nol",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Selamat Datang di Kursus Mengemudi Persemija",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Simak dan ketahui Kode Warna Jalur Kiprok Tiger, Fungsi dan Kelebihannya",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Ciri-ciri Mobil Kamu Boros BBM",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Cara Mengatur Spion Mobil yang Baik dan Benar",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Tips Aman Pemula Berkendara di Jalan Tol",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Matikan Mesin Kendaraan Saat Isi BBM di SPBU",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Waktu Ideal untuk Ganti Ban Mobil",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Song Persemija adalah Brand lagu Persemija Palmerah",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Popular Posts",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Kategori",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Label",
+   "px": 18
+  }
+ ],
+ "nav": [
+  "Beranda",
+  "Daftar",
+  "Brosur Katalog",
+  "Cabang Kami",
+  "Profile",
+  "Gallery",
+  "Faq",
+  "Index",
+  "Daftar Segera",
+  "Cabang Palmerah",
+  "Cabang Bsd",
+  "Cabang Rawa Belong"
+ ],
+ "ctas": [
+  {
+   "text": "×",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "50%",
+   "h": 26,
+   "above": true
+  },
+  {
+   "text": "×",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "50%",
+   "h": 26,
+   "above": true
+  },
+  {
+   "text": "KURSUS MOBIL MANUAL Belajar mobil manual dari Nol",
+   "bg": "rgba(0, 0, 0, 0.1)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 188,
+   "above": false
+  },
+  {
+   "text": "Selamat Datang di Kursus Mengemudi Persemija",
+   "bg": "rgba(0, 0, 0, 0.05)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 188,
+   "above": false
+  },
+  {
+   "text": "Simak dan ketahui Kode Warna Jalur Kiprok Tiger, Fungsi dan ",
+   "bg": "rgba(0, 0, 0, 0.05)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 188,
+   "above": false
+  },
+  {
+   "text": "Ciri-ciri Mobil Kamu Boros BBM",
+   "bg": "rgba(0, 0, 0, 0.05)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 188,
+   "above": false
+  },
+  {
+   "text": "Selengkapnya",
+   "bg": "rgb(57, 32, 201)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "2px",
+   "h": 37,
+   "above": false
+  },
+  {
+   "text": "×",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "50%",
+   "h": 34,
+   "above": true
+  }
+ ],
+ "prices": [
+  "Rp. 875.000"
+ ],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "text",
+     "name": "s",
+     "ph": "Pencarian",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "post_type[]",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "https://persemija.com/"
+  }
+ ],
+ "images": {
+  "count": 118,
+  "withAlt": 118,
+  "lazy": 103,
+  "svgInline": 28,
+  "video": 1,
+  "sample": [
+   {
+    "src": "https://persemija.com/wp-content/uploads/2020/07/cropped-persemija-logo-1.png",
+    "w": 355,
+    "h": 86,
+    "alt": "PERSEMIJA"
+   },
+   {
+    "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjULaHPxXp1V0WAK2xCRnOCQPF_Rm4K2H-0Wet4dl1gUljX7S7ypOxVtkmLpq0-zjCIdAzP36CHhvU_TPE",
+    "w": 160,
+    "h": 600,
+    "alt": "Example floating"
+   },
+   {
+    "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjULaHPxXp1V0WAK2xCRnOCQPF_Rm4K2H-0Wet4dl1gUljX7S7ypOxVtkmLpq0-zjCIdAzP36CHhvU_TPE",
+    "w": 160,
+    "h": 600,
+    "alt": "Example floating"
+   },
+   {
+    "src": "https://persemija.com/wp-content/uploads/2020/01/ptpersemija-80x80.jpg",
+    "w": 36,
+    "h": 36,
+    "alt": "Cabang Palmerah"
+   },
+   {
+    "src": "https://persemija.com/wp-content/uploads/2022/07/9-80x80.jpg",
+    "w": 36,
+    "h": 36,
+    "alt": "Cabang Duri Kosambi"
+   },
+   {
+    "src": "https://persemija.com/wp-content/uploads/2022/07/8-1-80x80.jpg",
+    "w": 36,
+    "h": 36,
+    "alt": "Cabang Arimbi Raya"
+   },
+   {
+    "src": "https://persemija.com/wp-content/uploads/2022/07/7-80x80.jpg",
+    "w": 36,
+    "h": 36,
+    "alt": "Cabang Kebayoran Lama"
+   },
+   {
+    "src": "https://persemija.com/wp-content/uploads/2022/07/6-80x80.jpg",
+    "w": 36,
+    "h": 36,
+    "alt": "Cabang Kemanggisan"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Poppins",
+  "headingPx": 18,
+  "headingWeight": "500",
+  "headingTransform": "none",
+  "body": "Poppins",
+  "bodyPx": 12,
+  "mono": [
+   "Poppins"
+  ],
+  "ratio": 1.5
+ },
+ "colors": {
+  "bodyBg": "rgb(248, 248, 248)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(0, 0, 0)",
+  "primaryCta": "rgb(255, 255, 255)"
+ },
+ "surface": {
+  "radii": [
+   "2px x74",
+   "50% x4",
+   "2px 2px 0px 0px x4"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0.2) 0px 0px 10px 0px x2",
+   "rgb(241, 196, 15) 0px -1px 0px 0px inset x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 30,
+  "cssAnimationRules": 26,
+  "keyframes": 31,
+  "keyframeNames": [
+   "growDot",
+   "growDot",
+   "grow",
+   "grow",
+   "wrong",
+   "wrong",
+   "correct",
+   "correct",
+   "bg-red",
+   "bg-red",
+   "bg-green",
+   "bg-green"
+  ],
+  "transitionProps": [
+   "all x25",
+   "none x1",
+   "background-color x1",
+   "transform x1"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 1,
+  "stickyElements": 4,
+  "scrollRevealElements": 1,
+  "hoverProbe": [
+   {
+    "el": "Beranda",
+    "changes": {},
+    "transition": "0.3s"
+   },
+   {
+    "el": "Daftar",
+    "changes": {
+     "boxShadow": [
+      "none",
+      "rgb(241, 196, 15) 0px -1px 0px 0px inset"
+     ],
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(241, 196, 15)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(241, 196, 15)"
+     ]
+    },
+    "transition": "0.3s"
+   },
+   {
+    "el": "Brosur Katalog",
+    "changes": {
+     "boxShadow": [
+      "none",
+      "rgb(241, 196, 15) 0px -1px 0px 0px inset"
+     ],
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(241, 196, 15)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(241, 196, 15)"
+     ]
+    },
+    "transition": "0.3s"
+   },
+   {
+    "el": "Cabang Kami",
+    "changes": {
+     "boxShadow": [
+      "none",
+      "rgb(241, 196, 15) 0px -1px 0px 0px inset"
+     ],
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(241, 196, 15)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(241, 196, 15)"
+     ]
+    },
+    "transition": "0.3s"
+   },
+   {
+    "el": "Profile",
+    "changes": {
+     "boxShadow": [
+      "none",
+      "rgb(241, 196, 15) 0px -1px 0px 0px inset"
+     ],
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(241, 196, 15)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(241, 196, 15)"
+     ]
+    },
+    "transition": "0.3s"
+   },
+   {
+    "el": "Gallery",
+    "changes": {
+     "boxShadow": [
+      "none",
+      "rgb(241, 196, 15) 0px -1px 0px 0px inset"
+     ],
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(241, 196, 15)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(241, 196, 15)"
+     ]
+    },
+    "transition": "0.3s"
+   },
+   {
+    "el": "Index",
+    "changes": {
+     "boxShadow": [
+      "none",
+      "rgb(241, 196, 15) 0px -1px 0px 0px inset"
+     ],
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(241, 196, 15)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(241, 196, 15)"
+     ]
+    },
+    "transition": "0.3s"
+   },
+   {
+    "el": "Selamat Datang di Kursus Mengemudi Perse",
+    "changes": {},
+    "transition": "0.2s ease-in-out"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 18,
+  "stickyBottom": false
+ }
+}

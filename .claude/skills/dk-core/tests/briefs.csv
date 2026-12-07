@@ -1,6 +1,6 @@
 brief,expect,status
 website barbershop pangkas rambut pria booking,local-barbershop,ok
-kursus mengemudi mobil,-,ok
+kursus mengemudi mobil,local-kursus,ok
 toko elektronik handphone,-,ok
 toko buku,-,ok
 jual beli mobil bekas,-,gap
@@ -8,7 +8,7 @@ bank sampah,-,gap
 rental tenda pesta,-,gap
 cleaning service rumah,-,gap
 studio yoga,-,ok
-kursus musik,-,ok
+kursus musik,local-kursus,ok
 nail art salon kuku,local-beauty,ok
 fotografer wedding,local-photography,gap
 peternakan ayam,-,ok

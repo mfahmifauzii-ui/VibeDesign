@@ -163,3 +163,6 @@ syn,jasa pindahan;pindahan;pindah rumah;pindah kantor;pindahan rumah;movers;movi
 syn,percetakan;cetak;digital printing;cetak online;kartu nama;brosur;spanduk;stiker;banner cetak;offset;fotokopi;print shop,v17.2: 5 brand diamati (dk-industry/data/benchmarks.csv)
 syn,studio interior;desain interior;interior design;interior designer;jasa interior;kitchen set;fit out;arsitek interior;dekorasi rumah,v17.2: 5 brand diamati (dk-industry/data/benchmarks.csv)
 generic,studio;sanggar,studio words: low weight (jenis usaha ditentukan kata di sebelahnya, bukan kata studio)
+syn,kursus mengemudi mobil;kursus setir mobil;kursus stir mobil;sekolah mengemudi mobil;kursus mengemudi;sekolah mengemudi;kursus setir;sekolah stir;kursus mobil;kursus nyetir;belajar mengemudi;belajar setir,v17.2: 5 brand diamati (dk-industry/data/benchmarks.csv)
+syn,kursus musik;sekolah musik;les musik;kursus vokal,v17.2: 5 brand diamati (dk-industry/data/benchmarks.csv)
+syn,kursus komputer;kursus menjahit;kursus masak;kursus keterampilan;pelatihan keterampilan;lpk;lkp;kursus tata boga,v17.2: 5 brand diamati (dk-industry/data/benchmarks.csv)
