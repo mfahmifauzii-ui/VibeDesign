@@ -1,0 +1,701 @@
+{
+ "url": "https://kopikenangan.com",
+ "slug": "kopikenangan-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "From Indonesia to the World",
+ "description": "Kopi Kenangan: lahir di Jakarta tahun 2017, kini 1.400+ gerai di 7 pasar. Cerita kami, sumber kopi, kepemimpinan, Kenangan AI, dan Kenangan Beans. From Indonesia to the World.",
+ "lang": "id-ID",
+ "docHeight": 7433,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "kk-ui nav",
+   "top": 0,
+   "height": 79,
+   "heading": "",
+   "words": 11,
+   "images": 3,
+   "svgs": 14,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 7
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "gh-hero",
+   "top": 79,
+   "height": 800,
+   "heading": "From Indonesia to the World.",
+   "words": 97,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 1,
+   "buttons": 2
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "section-line",
+   "top": 879,
+   "height": 914,
+   "heading": "Sistem yang lebih baik. Lebih banyak waktu untuk manusia.",
+   "words": 158,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 4,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "section-line",
+   "top": 1793,
+   "height": 1010,
+   "heading": "Satu sistem operasi yang terhubung.",
+   "words": 296,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 7
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "section-line",
+   "top": 2804,
+   "height": 701,
+   "heading": "Nilai-nilai kami, dijalani setiap hari.",
+   "words": 117,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 4,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "beans",
+   "top": 3505,
+   "height": 734,
+   "heading": "Cita rasa Indonesia, di setiap racikan.",
+   "words": 154,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 4,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "section-line",
+   "top": 4239,
+   "height": 1716,
+   "heading": "Bagaimana kami tumbuh. Satu demi satu outlet.",
+   "words": 369,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 9,
+   "buttons": 0
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "section-line",
+   "top": 5955,
+   "height": 602,
+   "heading": "Setiap kenangan punya tempatnya, di mana tempatmu?",
+   "words": 39,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 7
+  },
+  {
+   "i": 8,
+   "tag": "footer",
+   "cls": "kk-ui brand-footer",
+   "top": 6556,
+   "height": 877,
+   "heading": "",
+   "words": 131,
+   "images": 5,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "From Indonesia to the World.",
+   "px": 110
+  },
+  {
+   "tag": "h2",
+   "text": "Sistem yang lebih baik. Lebih banyak waktu untuk manusia.",
+   "px": 50
+  },
+  {
+   "tag": "h3",
+   "text": "Lebih sedikit pekerjaan manual",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Belajar jadi lebih mudah",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Operasional yang siap berkembang",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Satu sistem operasi yang terhubung.",
+   "px": 41
+  },
+  {
+   "tag": "h3",
+   "text": "Membantu tim mengelola volume.",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Membuat hal-hal dasar lebih mudah diakses.",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Merencanakan dengan informasi yang lebih baik.",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Mengurangi dokumen yang tidak perlu.",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Membuat pertanyaan rutin lebih mudah diselesaikan.",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Mengubah data menjadi konteks yang berguna.",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Biarkan orang fokus pada keahliannya.",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Nilai-nilai kami, dijalani setiap hari.",
+   "px": 50
+  },
+  {
+   "tag": "h3",
+   "text": "Kebanggaan Indonesia di setiap sangrai.",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Kopi specialty dengan harga sehari-hari.",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Rasa adalah yang utama.",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Cita rasa Indonesia, di setiap racikan.",
+   "px": 50
+  },
+  {
+   "tag": "h3",
+   "text": "Kenangan No. 7",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "Archipelago Reserve",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "Juwara Beans",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "Juwara Beans",
+   "px": 19
+  },
+  {
+   "tag": "h2",
+   "text": "Bagaimana kami tumbuh. Satu demi satu outlet.",
+   "px": 64
+  },
+  {
+   "tag": "h3",
+   "text": "Outlet pertama dibuka",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Sepuluh outlet. Satu tahun.",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Setiap cangkir dapat diakses secara digital",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Unicorn F&B pertama dari Asia Tenggara.",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Malaysia, cangkir pertama di luar negeri.",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Pembukaan outlet di Singapura dan Kenangan VIP diluncurkan.",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Filipina",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "India dan Australia",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Taipei. AI. Miliar cangkir berikutnya.",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Setiap kenangan punya tempatnya, di mana tempatmu?",
+   "px": 50
+  }
+ ],
+ "nav": [
+  "Menu",
+  "Outlet",
+  "Loyalty",
+  "Download Aplikasi",
+  "Terms & Conditions",
+  "Privacy & Policy"
+ ],
+ "ctas": [
+  {
+   "text": "Perusahaan Kami",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(58, 46, 36)",
+   "radius": "100px",
+   "h": 27,
+   "above": true
+  },
+  {
+   "text": "Jelajahi",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(58, 46, 36)",
+   "radius": "100px",
+   "h": 27,
+   "above": true
+  },
+  {
+   "text": "Indonesia",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(58, 46, 36)",
+   "radius": "100px",
+   "h": 33,
+   "above": true
+  },
+  {
+   "text": "Bahasa Indonesia",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(58, 46, 36)",
+   "radius": "100px",
+   "h": 33,
+   "above": true
+  },
+  {
+   "text": "Download Aplikasi",
+   "bg": "rgb(34, 24, 18)",
+   "color": "rgb(244, 238, 227)",
+   "radius": "100px",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "PESAN DALAM JUMLAH BESAR →",
+   "bg": "rgb(34, 24, 18)",
+   "color": "rgb(244, 238, 227)",
+   "radius": "999px",
+   "h": 51,
+   "above": true
+  },
+  {
+   "text": "BACA CERITA KAMI",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(34, 24, 18)",
+   "radius": "999px",
+   "h": 46,
+   "above": true
+  },
+  {
+   "text": "01 Dukungan rekrutmen",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(58, 46, 36)",
+   "radius": "0px",
+   "h": 64,
+   "above": false
+  },
+  {
+   "text": "02 Onboarding & pengetahuan",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(58, 46, 36)",
+   "radius": "0px",
+   "h": 64,
+   "above": false
+  },
+  {
+   "text": "03 Perkiraan & inventaris",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(58, 46, 36)",
+   "radius": "0px",
+   "h": 64,
+   "above": false
+  },
+  {
+   "text": "04 Pengadaan & administrasi",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(58, 46, 36)",
+   "radius": "0px",
+   "h": 64,
+   "above": false
+  },
+  {
+   "text": "05 Layanan pelanggan",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(58, 46, 36)",
+   "radius": "0px",
+   "h": 64,
+   "above": false
+  },
+  {
+   "text": "06 Business intelligence",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(58, 46, 36)",
+   "radius": "0px",
+   "h": 64,
+   "above": false
+  },
+  {
+   "text": "07 Pemberdayaan tim",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(58, 46, 36)",
+   "radius": "0px",
+   "h": 64,
+   "above": false
+  },
+  {
+   "text": "Indonesia KAMU DI SINI",
+   "bg": "rgb(236, 227, 211)",
+   "color": "rgb(58, 46, 36)",
+   "radius": "12px",
+   "h": 80,
+   "above": false
+  },
+  {
+   "text": "Singapore",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(58, 46, 36)",
+   "radius": "12px",
+   "h": 80,
+   "above": false
+  },
+  {
+   "text": "Malaysia",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(58, 46, 36)",
+   "radius": "12px",
+   "h": 80,
+   "above": false
+  },
+  {
+   "text": "Philippines SITUS SEGERA HADIR",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(58, 46, 36)",
+   "radius": "12px",
+   "h": 80,
+   "above": false
+  },
+  {
+   "text": "India",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(58, 46, 36)",
+   "radius": "12px",
+   "h": 81,
+   "above": false
+  },
+  {
+   "text": "台灣 (Taiwan) SITUS SEGERA HADIR",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(58, 46, 36)",
+   "radius": "12px",
+   "h": 81,
+   "above": false
+  },
+  {
+   "text": "Australia SITUS SEGERA HADIR",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(58, 46, 36)",
+   "radius": "12px",
+   "h": 81,
+   "above": false
+  },
+  {
+   "text": "Pengaturan Cookie",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(244, 238, 227, 0.75)",
+   "radius": "0px",
+   "h": 20,
+   "above": false
+  }
+ ],
+ "prices": [
+  "$1"
+ ],
+ "forms": [],
+ "images": {
+  "count": 14,
+  "withAlt": 10,
+  "lazy": 12,
+  "svgInline": 14,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://id-kk-web.oss-ap-southeast-5.aliyuncs.com/public/website/v2/site/logo-kopi-kenangan.webp",
+    "w": 138,
+    "h": 26,
+    "alt": "Kopi Kenangan"
+   },
+   {
+    "src": "https://id-kk-web.oss-ap-southeast-5.aliyuncs.com/public/website/v2/botol/nav-kopken-botol.webp",
+    "w": 49,
+    "h": 34,
+    "alt": "KopKen Botol"
+   },
+   {
+    "src": "https://id-kk-web.oss-ap-southeast-5.aliyuncs.com/public/website/v2/site/ai-automate.webp",
+    "w": 371,
+    "h": 159,
+    "alt": "Kios pemesanan digital di gerai Kopi Kenangan"
+   },
+   {
+    "src": "https://id-kk-web.oss-ap-southeast-5.aliyuncs.com/public/website/v2/site/ai-intelligence.webp",
+    "w": 371,
+    "h": 159,
+    "alt": "Barista menyerahkan segelas Kenangan"
+   },
+   {
+    "src": "https://id-kk-web.oss-ap-southeast-5.aliyuncs.com/public/website/v2/site/ai-scale.webp",
+    "w": 371,
+    "h": 159,
+    "alt": "Visualisasi jaringan gerai global"
+   },
+   {
+    "src": "https://id-kk-web.oss-ap-southeast-5.aliyuncs.com/public/website/v2/site/bean-the-founder.webp",
+    "w": 247,
+    "h": 161,
+    "alt": "Kenangan No. 7"
+   },
+   {
+    "src": "https://id-kk-web.oss-ap-southeast-5.aliyuncs.com/public/website/v2/site/bean-archipelago.webp",
+    "w": 247,
+    "h": 161,
+    "alt": "Archipelago Reserve"
+   },
+   {
+    "src": "https://id-kk-web.oss-ap-southeast-5.aliyuncs.com/public/website/v2/site/bean-volcano-bajawa.webp",
+    "w": 247,
+    "h": 161,
+    "alt": "Juwara Beans"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Fraunces",
+  "headingPx": 110,
+  "headingWeight": "300",
+  "headingTransform": "none",
+  "body": "Inter",
+  "bodyPx": 17,
+  "mono": [],
+  "ratio": 6.5
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(58, 46, 36)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "12px x7",
+   "14px x6",
+   "100px x5",
+   "16px x4"
+  ],
+  "shadows": [
+   "rgb(110, 36, 48) 0px 0px 0px 1px inset x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 98,
+  "cssAnimationRules": 23,
+  "keyframes": 13,
+  "keyframeNames": [
+   "fade-3df36658",
+   "rise-3df36658",
+   "brand-rise",
+   "ghPulse-7741b38c",
+   "ghLabelIn-7741b38c",
+   "tw-blink-9056ad71",
+   "fade-3df36658",
+   "rise-3df36658",
+   "ghPulse-7741b38c",
+   "ghLabelIn-7741b38c",
+   "tw-blink-9056ad71",
+   "brand-rise"
+  ],
+  "transitionProps": [
+   "transform x38",
+   "background x25",
+   "color x15",
+   "border-color x14"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 1,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 1,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "Perusahaan Kami",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgba(34, 24, 18, 0.06)"
+     ],
+     "opacity": [
+      "0.75",
+      "1"
+     ]
+    },
+    "transition": "opacity 0.2s, color 0.2s, background 0.2s"
+   },
+   {
+    "el": "Jelajahi",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgba(34, 24, 18, 0.06)"
+     ],
+     "opacity": [
+      "0.75",
+      "1"
+     ]
+    },
+    "transition": "opacity 0.2s, color 0.2s, background 0.2s"
+   },
+   {
+    "el": "A.botol-link",
+    "changes": {},
+    "transition": "opacity 0.2s, color 0.2s, background 0.2s"
+   },
+   {
+    "el": "Indonesia",
+    "changes": {
+     "borderColor": [
+      "rgba(34, 24, 18, 0.12)",
+      "rgb(110, 36, 48)"
+     ]
+    },
+    "transition": "border-color 0.2s"
+   },
+   {
+    "el": "Bahasa Indonesia",
+    "changes": {
+     "borderColor": [
+      "rgba(34, 24, 18, 0.12)",
+      "rgb(110, 36, 48)"
+     ]
+    },
+    "transition": "border-color 0.2s"
+   },
+   {
+    "el": "PESAN DALAM JUMLAH BESAR\n→",
+    "changes": {
+     "backgroundColor": [
+      "rgb(34, 24, 18)",
+      "rgb(110, 36, 48)"
+     ]
+    },
+    "transition": "background 0.2s, color 0.2s"
+   },
+   {
+    "el": "BACA CERITA KAMI",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(34, 24, 18)"
+     ],
+     "color": [
+      "rgb(34, 24, 18)",
+      "rgb(244, 238, 227)"
+     ]
+    },
+    "transition": "background 0.2s, color 0.2s"
+   },
+   {
+    "el": "PILAR · OTOMATISASI\nLebih sedikit pekerj",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 51,
+  "stickyBottom": false
+ }
+}

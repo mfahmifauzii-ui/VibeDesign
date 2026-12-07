@@ -1,0 +1,616 @@
+{
+ "url": "https://lunoxflorist.id",
+ "slug": "lunoxflorist-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Lunox Florist — Toko Bunga Online Premium Indonesia",
+ "description": "Toko bunga online premium Indonesia untuk bouquet, standing flower, hampers, dan dekorasi pernikahan. Same-day delivery Jakarta, Bandung, Surabaya, dan Bali.",
+ "lang": "id",
+ "docHeight": 9001,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "section",
+   "cls": "relative overflow-hidden border-b border-border/50 bg-linear",
+   "top": 118,
+   "height": 764,
+   "heading": "Bunga yang berbicara tanpa kata-kata.",
+   "words": 59,
+   "images": 1,
+   "svgs": 4,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "border-b border-border/50 bg-background",
+   "top": 882,
+   "height": 82,
+   "heading": "",
+   "words": 24,
+   "images": 0,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "pb-14 pt-10 md:pb-20 md:pt-14",
+   "top": 964,
+   "height": 988,
+   "heading": "Belanja berdasarkan kategori",
+   "words": 27,
+   "images": 8,
+   "svgs": 9,
+   "bgImage": false,
+   "cards": 8,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "bg-cream-dark/40 py-14 md:py-20",
+   "top": 1951,
+   "height": 685,
+   "heading": "Paling dicintai pelanggan kami",
+   "words": 70,
+   "images": 4,
+   "svgs": 5,
+   "bgImage": false,
+   "cards": 12,
+   "buttons": 4
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "py-14 md:py-20",
+   "top": 2636,
+   "height": 1350,
+   "heading": "Bunga untuk setiap momen",
+   "words": 60,
+   "images": 6,
+   "svgs": 6,
+   "bgImage": false,
+   "cards": 6,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "border-y border-border/50 bg-cream py-14 md:py-20",
+   "top": 3985,
+   "height": 687,
+   "heading": "Koleksi terbaru",
+   "words": 60,
+   "images": 4,
+   "svgs": 5,
+   "bgImage": false,
+   "cards": 12,
+   "buttons": 4
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "py-14 md:py-24",
+   "top": 4672,
+   "height": 753,
+   "heading": "Dekorasi untuk hari paling berkesan",
+   "words": 36,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "bg-cream-dark/50 py-14 md:py-20",
+   "top": 5425,
+   "height": 611,
+   "heading": "Dipercaya pelanggan di seluruh Indonesia",
+   "words": 61,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 3,
+   "buttons": 0
+  },
+  {
+   "i": 8,
+   "tag": "section",
+   "cls": "py-14 md:py-20",
+   "top": 6036,
+   "height": 656,
+   "heading": "Kirim ke seluruh Indonesia",
+   "words": 81,
+   "images": 0,
+   "svgs": 30,
+   "bgImage": false,
+   "cards": 30,
+   "buttons": 0
+  },
+  {
+   "i": 9,
+   "tag": "section",
+   "cls": "py-16 md:py-24 bg-cream-dark/50",
+   "top": 6692,
+   "height": 701,
+   "heading": "Pertanyaan yang sering ditanyakan.",
+   "words": 74,
+   "images": 0,
+   "svgs": 8,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Bunga yang berbicara tanpa kata-kata.",
+   "px": 64
+  },
+  {
+   "tag": "h2",
+   "text": "Buket Bunga Mawar Merah Putih Elegan",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Belanja berdasarkan kategori",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "Bouquet",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Flower Box",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Hampers",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Standing Flower",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Wedding",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Bunga Duka Cita",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Wisuda",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Custom",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Paling dicintai pelanggan kami",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "Buket Bunga Mawar Merah Putih Elegan",
+   "px": 17
+  },
+  {
+   "tag": "h3",
+   "text": "Buket Mawar Peach Blush Elegan",
+   "px": 17
+  },
+  {
+   "tag": "h3",
+   "text": "Buket Mawar Merah Besar Premium",
+   "px": 17
+  },
+  {
+   "tag": "h3",
+   "text": "Buket Mawar Putih Aksen Pink",
+   "px": 17
+  },
+  {
+   "tag": "h2",
+   "text": "Bunga untuk setiap momen",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "Romantis & Anniversary",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Ulang Tahun",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Grand Opening & Congratulations",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Wisuda & Kelulusan",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Pernikahan",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Duka Cita & Belasungkawa",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Koleksi terbaru",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "Buket Mawar Pastel Ivory Pink",
+   "px": 17
+  },
+  {
+   "tag": "h3",
+   "text": "Buket Mawar Merah Pink Romantic",
+   "px": 17
+  },
+  {
+   "tag": "h3",
+   "text": "Flower Box Birthday Surprise",
+   "px": 17
+  },
+  {
+   "tag": "h3",
+   "text": "Wedding Elegant White",
+   "px": 17
+  },
+  {
+   "tag": "h2",
+   "text": "Dekorasi untuk hari paling berkesan",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Dipercaya pelanggan di seluruh Indonesia",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Kirim ke seluruh Indonesia",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Pertanyaan yang sering ditanyakan.",
+   "px": 44
+  },
+  {
+   "tag": "h3",
+   "text": "Produk apa saja yang dijual di Lunox Florist?",
+   "px": 22
+  },
+  {
+   "tag": "h3",
+   "text": "Bagaimana cara memesan bunga di Lunox Florist?",
+   "px": 22
+  },
+  {
+   "tag": "h3",
+   "text": "Bagaimana cara mengetahui harga rangkaian bunga?",
+   "px": 22
+  },
+  {
+   "tag": "h3",
+   "text": "Apakah tersedia pengiriman same-day?",
+   "px": 22
+  },
+  {
+   "tag": "h3",
+   "text": "Apakah bunga bisa di-custom sesuai keinginan?",
+   "px": 22
+  },
+  {
+   "tag": "h3",
+   "text": "Apa saja metode pembayaran yang tersedia?",
+   "px": 22
+  }
+ ],
+ "nav": [
+  "Lunox Florist",
+  "TOKO BUNGA",
+  "SEMUA PRODUK",
+  "Favorit Saya",
+  "Mawar",
+  "Lily",
+  "Sunflower",
+  "Anggrek",
+  "Peony",
+  "Romantis",
+  "Ulang Tahun",
+  "Ucapan Selamat",
+  "Wisuda",
+  "Pernikahan"
+ ],
+ "ctas": [
+  {
+   "text": "KATEGORI",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(61, 46, 35)",
+   "radius": "0px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "JENIS BUNGA",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(61, 46, 35)",
+   "radius": "0px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "MOMEN",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(61, 46, 35)",
+   "radius": "0px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "LOKASI",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(61, 46, 35)",
+   "radius": "0px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "Cari",
+   "bg": "oklab(0.974837 0.00225791 0.0076108 / 0.5)",
+   "color": "rgb(61, 46, 35)",
+   "radius": "3.35544e+07px",
+   "h": 40,
+   "above": true
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 26,
+  "withAlt": 26,
+  "lazy": 23,
+  "svgInline": 89,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://lunoxflorist.id/lunoxflorist-logo.svg?dpl=dpl_7jFn7dGbaS88KjwPSu4xwBYM8ddP",
+    "w": 160,
+    "h": 24,
+    "alt": "Lunox Florist"
+   },
+   {
+    "src": "https://lunoxflorist.id/_next/image?url=%2Fimages%2Fbuket-bunga-webp%2F27.webp&w=640&q=50&dpl=dpl_7jFn7dGbaS88KjwPSu4xwBYM8ddP",
+    "w": 503,
+    "h": 503,
+    "alt": "Buket Bunga Mawar Merah Putih Elegan"
+   },
+   {
+    "src": "https://lunoxflorist.id/_next/image?url=%2Fimages%2Fbuket-bunga-webp%2F1.webp&w=384&q=50&dpl=dpl_7jFn7dGbaS88KjwPSu4xwBYM8ddP",
+    "w": 260,
+    "h": 260,
+    "alt": "Bouquet"
+   },
+   {
+    "src": "https://lunoxflorist.id/_next/image?url=%2Fimages%2Fbunga-meja-webp%2F2.webp&w=384&q=50&dpl=dpl_7jFn7dGbaS88KjwPSu4xwBYM8ddP",
+    "w": 260,
+    "h": 260,
+    "alt": "Flower Box"
+   },
+   {
+    "src": "https://lunoxflorist.id/_next/image?url=%2Fimages%2Fbuket-bunga-webp%2F5.webp&w=384&q=50&dpl=dpl_7jFn7dGbaS88KjwPSu4xwBYM8ddP",
+    "w": 260,
+    "h": 260,
+    "alt": "Hampers"
+   },
+   {
+    "src": "https://lunoxflorist.id/_next/image?url=%2Fimages%2Fstanding-flower-webp%2F1.webp&w=384&q=50&dpl=dpl_7jFn7dGbaS88KjwPSu4xwBYM8ddP",
+    "w": 260,
+    "h": 260,
+    "alt": "Standing Flower"
+   },
+   {
+    "src": "https://lunoxflorist.id/_next/image?url=%2Fimages%2Fbunga-meja-webp%2F3.webp&w=384&q=50&dpl=dpl_7jFn7dGbaS88KjwPSu4xwBYM8ddP",
+    "w": 260,
+    "h": 260,
+    "alt": "Wedding"
+   },
+   {
+    "src": "https://lunoxflorist.id/_next/image?url=%2Fimages%2Fkarangan-webp%2F1.webp&w=384&q=50&dpl=dpl_7jFn7dGbaS88KjwPSu4xwBYM8ddP",
+    "w": 260,
+    "h": 260,
+    "alt": "Bunga Duka Cita"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Playfair Display",
+  "headingPx": 64,
+  "headingWeight": "600",
+  "headingTransform": "none",
+  "body": "Manrope",
+  "bodyPx": 18,
+  "mono": [],
+  "ratio": 3.6
+ },
+ "colors": {
+  "bodyBg": "rgb(250, 246, 241)",
+  "bodyText": "rgb(61, 46, 35)",
+  "link": "rgb(61, 46, 35)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "3.35544e+07px x42",
+   "16px x17",
+   "12px x8",
+   "6px x4"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0 x68"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 14,
+  "cssAnimationRules": 20,
+  "keyframes": 18,
+  "keyframeNames": [
+   "lx-megamenu-in",
+   "lx-sticky-in",
+   "lx-toast-in",
+   "spin",
+   "pulse",
+   "enter",
+   "exit",
+   "accordion-down",
+   "accordion-up",
+   "petalFall",
+   "shimmer",
+   "swipe-out-left"
+  ],
+  "transitionProps": [
+   "transform x7",
+   "opacity x7",
+   "box-shadow x3",
+   "none x3"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 2,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "TOKO BUNGA",
+    "changes": {
+     "color": [
+      "rgb(61, 46, 35)",
+      "rgb(158, 68, 85)"
+     ]
+    },
+    "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0."
+   },
+   {
+    "el": "SEMUA PRODUK",
+    "changes": {
+     "color": [
+      "rgb(61, 46, 35)",
+      "rgb(158, 68, 85)"
+     ]
+    },
+    "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0."
+   },
+   {
+    "el": "KATEGORI",
+    "changes": {
+     "color": [
+      "rgb(61, 46, 35)",
+      "rgb(158, 68, 85)"
+     ]
+    },
+    "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0."
+   },
+   {
+    "el": "JENIS BUNGA",
+    "changes": {
+     "color": [
+      "rgb(61, 46, 35)",
+      "rgb(158, 68, 85)"
+     ]
+    },
+    "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0."
+   },
+   {
+    "el": "MOMEN",
+    "changes": {
+     "color": [
+      "rgb(61, 46, 35)",
+      "rgb(158, 68, 85)"
+     ]
+    },
+    "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0."
+   },
+   {
+    "el": "LOKASI",
+    "changes": {
+     "color": [
+      "rgb(61, 46, 35)",
+      "rgb(158, 68, 85)"
+     ]
+    },
+    "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0."
+   },
+   {
+    "el": "Cari",
+    "changes": {
+     "color": [
+      "rgb(61, 46, 35)",
+      "rgb(158, 68, 85)"
+     ],
+     "borderColor": [
+      "oklab(0.910263 0.0045563 0.0154287 / 0.6)",
+      "oklab(0.5093 0.118462 0.0223719 / 0.5)"
+     ]
+    },
+    "transition": "border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.15s cubic-bezier(0"
+   },
+   {
+    "el": "Bouquet\nBELANJA",
+    "changes": {
+     "boxShadow": [
+      "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(61, 46, 35, 0.04) 0px 1px 3px 0px",
+      "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(61, 46, 35, 0.2) 0px 20px 40px -16px"
+     ],
+     "borderColor": [
+      "oklab(0.910263 0.0045563 0.0154287 / 0.6)",
+      "oklab(0.5093 0.118462 0.0223719 / 0.4)"
+     ]
+    },
+    "transition": "border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.15s cubic-bezier(0"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 38,
+  "stickyBottom": false
+ }
+}

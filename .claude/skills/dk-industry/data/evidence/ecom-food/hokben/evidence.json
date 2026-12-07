@@ -1,0 +1,346 @@
+{
+ "url": "https://www.hokben.co.id",
+ "slug": "www-hokben-co-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "HokBen | Restoran Jepang Siap Saji Halal dan Terbaik di Indonesia",
+ "description": "HokBen - Restoran Cepat Saji autentik Jepang terfavorit dengan menu lezat dan halal. Nikmati promo terbaru dan temukan restoran HokBen terdekat di kota Anda.",
+ "lang": "en",
+ "docHeight": 2303,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "",
+   "top": 0,
+   "height": 187,
+   "heading": "",
+   "words": 16,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 10,
+   "buttons": 4
+  },
+  {
+   "i": 1,
+   "tag": "footer",
+   "cls": "footer",
+   "top": 1965,
+   "height": 120,
+   "heading": "",
+   "words": 47,
+   "images": 10,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 14,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h3",
+   "text": "RECOMMENDATION",
+   "px": 28
+  },
+  {
+   "tag": "h2",
+   "text": "Products will be delivered on time",
+   "px": 32
+  }
+ ],
+ "nav": [
+  "Login",
+  "ID",
+  "EN",
+  "Home",
+  "Menu",
+  "Outlet",
+  "Promotion",
+  "Corporate",
+  "News & Events",
+  "Contact Us",
+  "Order Now"
+ ],
+ "ctas": [
+  {
+   "text": "0",
+   "bg": "rgb(217, 19, 25)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "40px",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "Order Now",
+   "bg": "rgb(217, 19, 25)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "40px",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "Previous",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 512,
+   "above": true
+  },
+  {
+   "text": "Next",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 512,
+   "above": true
+  },
+  {
+   "text": "+ Order",
+   "bg": "rgb(255, 185, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "40px",
+   "h": 38,
+   "above": false
+  },
+  {
+   "text": "+ Order",
+   "bg": "rgb(255, 185, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "40px",
+   "h": 38,
+   "above": false
+  },
+  {
+   "text": "+ Order",
+   "bg": "rgb(255, 185, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "40px",
+   "h": 38,
+   "above": false
+  },
+  {
+   "text": "+ Order",
+   "bg": "rgb(255, 185, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "40px",
+   "h": 38,
+   "above": false
+  },
+  {
+   "text": "Order Now",
+   "bg": "rgb(217, 19, 25)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "40px",
+   "h": 38,
+   "above": false
+  },
+  {
+   "text": "Call Us Now!",
+   "bg": "rgb(217, 19, 25)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "40px",
+   "h": 38,
+   "above": false
+  }
+ ],
+ "prices": [
+  "Rp. 60.455",
+  "Rp. 55.000",
+  "Rp. 10.455"
+ ],
+ "forms": [
+  {
+   "fields": [],
+   "action": ""
+  }
+ ],
+ "images": {
+  "count": 17,
+  "withAlt": 7,
+  "lazy": 4,
+  "svgInline": 0,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://www.hokben.co.id/assets/img/logo_hokben_1.png",
+    "w": 150,
+    "h": 150,
+    "alt": "Logo Hokben"
+   },
+   {
+    "src": "https://hokben-images.s3.ap-southeast-3.amazonaws.com/slider/ee01b820406c38ce71fd32ea094db1d0-1780370998978",
+    "w": 1110,
+    "h": 512,
+    "alt": "IRODORI BENTO"
+   },
+   {
+    "src": "https://hokben-images.s3.ap-southeast-3.amazonaws.com/menu/7e764d8a5161329edb26d67dcc8eadd4-1766995048077",
+    "w": 308,
+    "h": 246,
+    "alt": "IRODORI BENTO 2                                   "
+   },
+   {
+    "src": "https://hokben-images.s3.ap-southeast-3.amazonaws.com/menu/c9c297e2b56b57f47a9466b77ed72125-1766995060156",
+    "w": 308,
+    "h": 246,
+    "alt": "IRODORI BENTO 3                                   "
+   },
+   {
+    "src": "https://hokben-images.s3.ap-southeast-3.amazonaws.com/menu/592fedee7c9cf9780e092e813f42ecbd-1731897193745",
+    "w": 308,
+    "h": 246,
+    "alt": "OKAYU NI TAMAGO                                   "
+   },
+   {
+    "src": "https://hokben-images.s3.ap-southeast-3.amazonaws.com/menu/a82c9e85d962c95b8b82d59d68f4dcb7-1748339634775",
+    "w": 308,
+    "h": 246,
+    "alt": "SPICY YAKIMESHI                                         "
+   },
+   {
+    "src": "https://www.hokben.co.id/assets/img/img_banner_2_6.png",
+    "w": 50,
+    "h": 59,
+    "alt": "img"
+   },
+   {
+    "src": "https://www.hokben.co.id/assets/img/hokbendelivery.png",
+    "w": 140,
+    "h": 100,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "NunitoExtraBold",
+  "headingPx": 32,
+  "headingWeight": "500",
+  "headingTransform": "none",
+  "body": "NunitoExtraBold",
+  "bodyPx": 16,
+  "mono": [],
+  "ratio": 2
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(33, 37, 41)",
+  "link": "rgb(255, 255, 255)",
+  "primaryCta": "rgb(217, 19, 25)"
+ },
+ "surface": {
+  "radii": [
+   "40px x8",
+   "20px x5",
+   "4px x4"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 36,
+  "cssAnimationRules": 87,
+  "keyframes": 172,
+  "keyframeNames": [
+   "fa-spin",
+   "fa-spin",
+   "progress-bar-stripes",
+   "progress-bar-stripes",
+   "spinner-border",
+   "spinner-border",
+   "spinner-grow",
+   "spinner-grow",
+   "bounce",
+   "bounce",
+   "flash",
+   "flash"
+  ],
+  "transitionProps": [
+   "none x14",
+   "border-color x6",
+   "box-shadow x6",
+   "background-color x5"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "Login",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "ID",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "EN",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "A.navbar-brand py-0 mr-0",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Home",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Menu",
+    "changes": {
+     "color": [
+      "rgba(0, 0, 0, 0.5)",
+      "rgba(0, 0, 0, 0.7)"
+     ],
+     "borderColor": [
+      "rgba(0, 0, 0, 0.5)",
+      "rgba(0, 0, 0, 0.7)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Outlet",
+    "changes": {
+     "color": [
+      "rgba(0, 0, 0, 0.5)",
+      "rgba(0, 0, 0, 0.7)"
+     ],
+     "borderColor": [
+      "rgba(0, 0, 0, 0.5)",
+      "rgba(0, 0, 0, 0.7)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Promotion",
+    "changes": {
+     "color": [
+      "rgba(0, 0, 0, 0.5)",
+      "rgba(0, 0, 0, 0.7)"
+     ],
+     "borderColor": [
+      "rgba(0, 0, 0, 0.5)",
+      "rgba(0, 0, 0, 0.7)"
+     ]
+    },
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 13,
+  "stickyBottom": false
+ }
+}

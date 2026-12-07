@@ -1,0 +1,484 @@
+{
+ "url": "https://www.pedjoeangbatik.com",
+ "slug": "www-pedjoeangbatik-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Pedjoeang Batik - Batik Tulis Eksklusif | Pedjoeang Batik",
+ "description": "Temukan keindahan batik tulis asli dengan desain elegan di Pedjoeang Batik, toko online yang menghadirkan karya seni tradisional untuk gaya modern Anda.",
+ "lang": "id",
+ "docHeight": 7613,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "block-header block-header--with-shadow",
+   "top": 2936,
+   "height": 65,
+   "heading": "",
+   "words": 5,
+   "images": 2,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 4,
+   "buttons": 3
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "block block--desktop-first-visible block--mobile-first-visib",
+   "top": 0,
+   "height": 838,
+   "heading": "Pedjoeang Batik",
+   "words": 14,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "block transition transition--slide transition--root-hidden",
+   "top": 838,
+   "height": 555,
+   "heading": "",
+   "words": 81,
+   "images": 4,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 7
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "block",
+   "top": 1393,
+   "height": 888,
+   "heading": "BATIK CATEGORY",
+   "words": 59,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "block",
+   "top": 2281,
+   "height": 919,
+   "heading": "",
+   "words": 10,
+   "images": 5,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "block",
+   "top": 3200,
+   "height": 2063,
+   "heading": "Authentic Batik",
+   "words": 54,
+   "images": 8,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "block",
+   "top": 5263,
+   "height": 1350,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "block transition transition--slide transition--root-hidden",
+   "top": 6613,
+   "height": 600,
+   "heading": "",
+   "words": 4,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 8,
+   "tag": "section",
+   "cls": "block",
+   "top": 7213,
+   "height": 400,
+   "heading": "",
+   "words": 15,
+   "images": 2,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Pedjoeang Batik",
+   "px": 90
+  },
+  {
+   "tag": "h3",
+   "text": "BATIK CATEGORY",
+   "px": 48
+  },
+  {
+   "tag": "h3",
+   "text": "Silk ATBM Fabric",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Cotton Primisima Fabric",
+   "px": 32
+  },
+  {
+   "tag": "h1",
+   "text": "Authentic Batik",
+   "px": 64
+  },
+  {
+   "tag": "h1",
+   "text": "Tailored for You",
+   "px": 64
+  }
+ ],
+ "nav": [
+  "Beranda",
+  "Shop",
+  "Tentang",
+  "Blog"
+ ],
+ "ctas": [
+  {
+   "text": "OUR COLLECTION",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 127, 244)",
+   "radius": "28px",
+   "h": 56,
+   "above": true
+  },
+  {
+   "text": "Learn More",
+   "bg": "rgb(0, 124, 232)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "28px",
+   "h": 56,
+   "above": true
+  },
+  {
+   "text": "1",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(26, 26, 26)",
+   "radius": "0px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "2",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(26, 26, 26)",
+   "radius": "0px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "3",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(26, 26, 26)",
+   "radius": "0px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "4",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(26, 26, 26)",
+   "radius": "0px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "34",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(26, 26, 26)",
+   "radius": "0px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "Learn more",
+   "bg": "rgb(0, 127, 244)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "31px",
+   "h": 59,
+   "above": true
+  },
+  {
+   "text": "Custom",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 127, 244)",
+   "radius": "31px",
+   "h": 75,
+   "above": true
+  },
+  {
+   "text": "Learn more",
+   "bg": "rgb(0, 127, 244)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "31px",
+   "h": 76,
+   "above": true
+  }
+ ],
+ "prices": [
+  "$260 / Rp4",
+  "$260.00",
+  "$215 / Rp3",
+  "$215.00",
+  "$255 / Rp4",
+  "$255.00"
+ ],
+ "forms": [],
+ "images": {
+  "count": 18,
+  "withAlt": 5,
+  "lazy": 9,
+  "svgInline": 12,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,fit=crop/Os6oV4WnTz9RQAiY/logo-batik-emas-tanpa-teks-9RsRwU2uAFweZZyL.png",
+    "w": 72,
+    "h": 41,
+    "alt": "Pedjoeang Batik logo"
+   },
+   {
+    "src": "https://cdn.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=375,fit=scale-down,q=100/cdn-ecommerce/store_01KQKQK669FQZK1GCGG0T8SW8K/assets/eb",
+    "w": 276,
+    "h": 276,
+    "alt": "Kain Batik Tulis Sutera ATBM || Kode : DMY 646 BTM | US$260 / Rp4.748.640"
+   },
+   {
+    "src": "https://cdn.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=375,fit=scale-down,q=100/cdn-ecommerce/store_01KQKQK669FQZK1GCGG0T8SW8K/assets/7d",
+    "w": 276,
+    "h": 276,
+    "alt": "Kain Batik Tulis Sutera ATBM || Kode : DMY 601 BTM | US$260 / Rp4.748.640"
+   },
+   {
+    "src": "https://cdn.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=375,fit=scale-down,q=100/cdn-ecommerce/store_01KQKQK669FQZK1GCGG0T8SW8K/assets/88",
+    "w": 276,
+    "h": 276,
+    "alt": "Kain Batik Tulis Sutera ATBM || Kode : MB 6 BTM | US$215 / Rp3.926.760"
+   },
+   {
+    "src": "https://cdn.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=375,fit=scale-down,q=100/cdn-ecommerce/store_01KQKQK669FQZK1GCGG0T8SW8K/assets/85",
+    "w": 276,
+    "h": 276,
+    "alt": "Kain Batik Tulis Sutera ATBM || Kode : FZA 395 BTM | US$255 / Rp4.657.320"
+   },
+   {
+    "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1024,h=662,fit=crop/Os6oV4WnTz9RQAiY/cb-g2oIp2qSmO1JWkUP.png",
+    "w": 840,
+    "h": 543,
+    "alt": ""
+   },
+   {
+    "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1024,h=669,fit=crop/Os6oV4WnTz9RQAiY/xc-46IJNGb1FcCTiDw6.png",
+    "w": 831,
+    "h": 543,
+    "alt": ""
+   },
+   {
+    "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,fit=crop/Os6oV4WnTz9RQAiY/img_7666.jpg-4Jhho3RDqbI9d1J4.jpeg",
+    "w": 1280,
+    "h": 800,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Outfit",
+  "headingPx": 90,
+  "headingWeight": "600",
+  "headingTransform": "none",
+  "body": "Inter",
+  "bodyPx": 18,
+  "mono": [
+   "DM Sans"
+  ],
+  "ratio": 5
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(29, 30, 32)",
+  "link": "rgb(29, 30, 32)",
+  "primaryCta": "rgb(255, 255, 255)"
+ },
+ "surface": {
+  "radii": [
+   "31px x3",
+   "28px x2",
+   "10px x2",
+   "100px x1"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0) 0px 0px 0px 0px x5",
+   "rgba(0, 0, 0, 0.15) 0px 4px 12px 0px x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 125,
+  "cssAnimationRules": 43,
+  "keyframes": 24,
+  "keyframeNames": [
+   "animate-gradient",
+   "loading-297de5e8",
+   "loading-297de5e8",
+   "loading-297de5e8",
+   "spin-38075d76",
+   "blink-f262cb26",
+   "blink",
+   "placeholder-shimmer-2b17c916",
+   "running-text-scroll-bffe1e28",
+   "shine-dc0bfe9d",
+   "spin-aa2ce0df",
+   "shine-675d79b5"
+  ],
+  "transitionProps": [
+   "opacity x38",
+   "transform x25",
+   "background-color x16",
+   "color x13"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 1,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 1,
+  "scrollRevealElements": 34,
+  "hoverProbe": [
+   {
+    "el": "Beranda",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Shop",
+    "changes": {
+     "textDecorationLine": [
+      "none",
+      "underline"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Tentang",
+    "changes": {
+     "textDecorationLine": [
+      "none",
+      "underline"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Blog",
+    "changes": {
+     "textDecorationLine": [
+      "none",
+      "underline"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "OUR COLLECTION",
+    "changes": {
+     "boxShadow": [
+      "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+      "none"
+     ],
+     "backgroundColor": [
+      "rgb(255, 255, 255)",
+      "rgb(0, 127, 244)"
+     ],
+     "color": [
+      "rgb(0, 127, 244)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "color 0.2s, border-color 0.2s, background-color 0.2s"
+   },
+   {
+    "el": "Learn More",
+    "changes": {
+     "boxShadow": [
+      "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+      "none"
+     ],
+     "backgroundColor": [
+      "rgb(0, 124, 232)",
+      "rgb(0, 127, 244)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(0, 127, 244)"
+     ]
+    },
+    "transition": "color 0.2s, border-color 0.2s, background-color 0.2s"
+   },
+   {
+    "el": "BUTTON.pagination__button",
+    "changes": {
+     "textDecorationLine": [
+      "none",
+      "underline"
+     ],
+     "filter": [
+      "none",
+      "brightness(0.8)"
+     ]
+    },
+    "transition": "color 0.3s ease-in-out"
+   },
+   {
+    "el": "1",
+    "changes": {},
+    "transition": "color 0.3s ease-in-out"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 40,
+  "stickyBottom": false
+ }
+}

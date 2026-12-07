@@ -1,0 +1,710 @@
+{
+ "url": "https://outerbloom.com",
+ "slug": "outerbloom-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Toko Bunga Online & Florist Outerbloom | Toko Bunga Papan & Hampers",
+ "description": "Rangkaian bunga, kado, hampers, cake, dan custom gift di Indonesia. Siapkan kejutan spesial untuk berbagi kebahagiaan. Pengiriman gratis, kualitas terbaik, same-day delivery, pengiriman ke Jakarta, Surabaya, Bandung, Semarang, Medan, & 50+ kota besar lainnya di Indonesia.",
+ "lang": "id",
+ "docHeight": 7189,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "section",
+   "cls": "shopify-section hero-wrapper section-wrapper",
+   "top": 0,
+   "height": 680,
+   "heading": "",
+   "words": 33,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "shopify-section section-wrapper",
+   "top": 680,
+   "height": 159,
+   "heading": "",
+   "words": 37,
+   "images": 0,
+   "svgs": 3,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "shopify-section section-wrapper",
+   "top": 839,
+   "height": 319,
+   "heading": "",
+   "words": 35,
+   "images": 8,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "div",
+   "cls": "shopify-section ui-test-product-list",
+   "top": 1158,
+   "height": 504,
+   "heading": "THE CHRISTMAS EDIT",
+   "words": 277,
+   "images": 77,
+   "svgs": 33,
+   "bgImage": false,
+   "cards": 64,
+   "buttons": 33
+  },
+  {
+   "i": 4,
+   "tag": "div",
+   "cls": "shopify-section",
+   "top": 1661,
+   "height": 528,
+   "heading": "CHRISTMAS CARNIVAL",
+   "words": 35,
+   "images": 4,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 5,
+   "tag": "div",
+   "cls": "shopify-section ui-test-product-list",
+   "top": 2189,
+   "height": 489,
+   "heading": "The Rosalie Bouquet",
+   "words": 5,
+   "images": 84,
+   "svgs": 29,
+   "bgImage": false,
+   "cards": 64,
+   "buttons": 29
+  },
+  {
+   "i": 6,
+   "tag": "div",
+   "cls": "shopify-section ui-test-product-list",
+   "top": 2678,
+   "height": 505,
+   "heading": "The Juliet Bouquet",
+   "words": 6,
+   "images": 53,
+   "svgs": 27,
+   "bgImage": false,
+   "cards": 64,
+   "buttons": 27
+  },
+  {
+   "i": 7,
+   "tag": "div",
+   "cls": "shopify-section ui-test-collection-list",
+   "top": 3183,
+   "height": 478,
+   "heading": "",
+   "words": 23,
+   "images": 10,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 25,
+   "buttons": 12
+  },
+  {
+   "i": 8,
+   "tag": "div",
+   "cls": "shopify-section section-wrapper",
+   "top": 3660,
+   "height": 733,
+   "heading": "",
+   "words": 49,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 3,
+   "buttons": 1
+  },
+  {
+   "i": 9,
+   "tag": "div",
+   "cls": "shopify-section section-wrapper",
+   "top": 4393,
+   "height": 230,
+   "heading": "",
+   "words": 36,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 10,
+   "tag": "div",
+   "cls": "shopify-section",
+   "top": 4623,
+   "height": 631,
+   "heading": "",
+   "words": 56,
+   "images": 4,
+   "svgs": 3,
+   "bgImage": false,
+   "cards": 13,
+   "buttons": 3
+  },
+  {
+   "i": 11,
+   "tag": "div",
+   "cls": "shopify-section",
+   "top": 5254,
+   "height": 496,
+   "heading": "",
+   "words": 32,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 12,
+   "tag": "div",
+   "cls": "shopify-section",
+   "top": 5750,
+   "height": 601,
+   "heading": "",
+   "words": 24,
+   "images": 2,
+   "svgs": 6,
+   "bgImage": false,
+   "cards": 6,
+   "buttons": 4
+  },
+  {
+   "i": 13,
+   "tag": "div",
+   "cls": "shopify-section",
+   "top": 6352,
+   "height": 369,
+   "heading": "",
+   "words": 14,
+   "images": 8,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 32,
+   "buttons": 1
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h3",
+   "text": "THE CHRISTMAS EDIT",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "CHRISTMAS CARNIVAL",
+   "px": 24
+  }
+ ],
+ "nav": [
+  "OCCASIONS",
+  "RECIPIENTS",
+  "COLLECTIONS",
+  "CORPORATE PROGRAM",
+  "SHOP BY BUDGET",
+  "Cart 0",
+  "Blogs",
+  "Tentang Kami",
+  "Kebijakan Privasi",
+  "Syarat & Ketentuan",
+  "Karir",
+  "Daftar Koleksi",
+  "Terms of Service"
+ ],
+ "ctas": [
+  {
+   "text": "SKIP TO CONTENT",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(33, 33, 33)",
+   "radius": "0px",
+   "h": 52,
+   "above": true
+  },
+  {
+   "text": "Search",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(33, 33, 33)",
+   "radius": "0px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "STEP INTO THE CARNIVAL",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(33, 33, 33)",
+   "radius": "0px",
+   "h": 52,
+   "above": true
+  },
+  {
+   "text": "SHOP FLOWERS & GIFTS",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 52,
+   "above": true
+  },
+  {
+   "text": "VIEW ALL",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(33, 33, 33)",
+   "radius": "0px",
+   "h": 24,
+   "above": true
+  },
+  {
+   "text": "PLAY VIDEO",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 400,
+   "above": true
+  },
+  {
+   "text": "STEP INTO THE CARNIVAL",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(33, 33, 33)",
+   "radius": "0px",
+   "h": 52,
+   "above": false
+  },
+  {
+   "text": "VIEW ALL",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(33, 33, 33)",
+   "radius": "0px",
+   "h": 24,
+   "above": false
+  },
+  {
+   "text": "VIEW ALL",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(33, 33, 33)",
+   "radius": "0px",
+   "h": 24,
+   "above": false
+  },
+  {
+   "text": "Forever Flower",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(33, 33, 33)",
+   "radius": "0px",
+   "h": 24,
+   "above": false
+  },
+  {
+   "text": "Buket Bunga Fresh",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(33, 33, 33)",
+   "radius": "0px",
+   "h": 24,
+   "above": false
+  },
+  {
+   "text": "Personalized Gift",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(33, 33, 33)",
+   "radius": "0px",
+   "h": 24,
+   "above": false
+  },
+  {
+   "text": "Parcel",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(33, 33, 33)",
+   "radius": "0px",
+   "h": 24,
+   "above": false
+  },
+  {
+   "text": "Papan Bunga",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(33, 33, 33)",
+   "radius": "0px",
+   "h": 24,
+   "above": false
+  },
+  {
+   "text": "SHOP NOW",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(33, 33, 33)",
+   "radius": "0px",
+   "h": 52,
+   "above": false
+  },
+  {
+   "text": "SEE MORE STORIES",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(33, 33, 33)",
+   "radius": "0px",
+   "h": 24,
+   "above": false
+  },
+  {
+   "text": "EXPLORE BUSINESS GIFTS",
+   "bg": "rgb(33, 33, 33)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 52,
+   "above": false
+  },
+  {
+   "text": "GET DIRECTIONS",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(33, 33, 33)",
+   "radius": "0px",
+   "h": 24,
+   "above": false
+  },
+  {
+   "text": "GET DIRECTIONS",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(33, 33, 33)",
+   "radius": "0px",
+   "h": 24,
+   "above": false
+  },
+  {
+   "text": "VIEW ALL CITIES",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(33, 33, 33)",
+   "radius": "0px",
+   "h": 24,
+   "above": false
+  },
+  {
+   "text": "+62 815 1423 4600",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 24,
+   "above": false
+  },
+  {
+   "text": "+62 21 57937918",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 24,
+   "above": false
+  },
+  {
+   "text": "Terms and Policies",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(255, 255, 255, 0.6)",
+   "radius": "0px",
+   "h": 24,
+   "above": false
+  }
+ ],
+ "prices": [
+  "Rp 585,000",
+  "Rp 435,000",
+  "Rp 785,000",
+  "Rp 635,000",
+  "Rp 1,185,000",
+  "Rp 985,000",
+  "Rp 1,985,000",
+  "Rp 1,785,000",
+  "Rp 3,085,000",
+  "Rp 2,785,000",
+  "Rp 4,195,000",
+  "Rp 3,895,000",
+  "Rp 10,335,000",
+  "Rp 9,835,000",
+  "Rp 1,685,000",
+  "Rp 1,485,000",
+  "Rp 5,285,000",
+  "Rp 4,985,000",
+  "Rp 2,585,000",
+  "Rp 2,385,000"
+ ],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "hidden",
+     "name": "form_type",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "utf8",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "email",
+     "name": "contact[email]",
+     "ph": "Email address",
+     "label": "Email",
+     "inputmode": "",
+     "required": true
+    }
+   ],
+   "action": "/contact#contact_form"
+  }
+ ],
+ "images": {
+  "count": 229,
+  "withAlt": 186,
+  "lazy": 179,
+  "svgInline": 138,
+  "video": 3,
+  "sample": [
+   {
+    "src": "https://outerbloom.com/cdn/shop/files/logo_outerbloom_2_1d666d15-1e3e-4d14-9f00-9c8e98c3bbab.png?height=16&v=1703241146",
+    "w": 171,
+    "h": 16,
+    "alt": "Outerbloom - Home"
+   },
+   {
+    "src": "https://outerbloom.com/cdn/shop/files/Christmas_Carnival_Hero_Desktop_1920x1080_6a9144b4-638b-4749-9c81-07f85e08de42.jpg?v=1794296319&width=",
+    "w": 1280,
+    "h": 680,
+    "alt": ""
+   },
+   {
+    "src": "https://outerbloom.com/cdn/shop/files/magnific__minimal-vector-line-art-icon-of-a-birthday-cake-wi__62096.svg?v=1782116584&width=48",
+    "w": 48,
+    "h": 48,
+    "alt": ""
+   },
+   {
+    "src": "https://outerbloom.com/cdn/shop/files/magnific__minimal-vector-line-art-icon-of-two-champagne-glas__62099.svg?v=1782116584&width=48",
+    "w": 48,
+    "h": 48,
+    "alt": ""
+   },
+   {
+    "src": "https://outerbloom.com/cdn/shop/files/magnific__minimal-vector-line-art-icon-of-a-graduation-cap-s__62097.svg?v=1782116584&width=48",
+    "w": 48,
+    "h": 48,
+    "alt": ""
+   },
+   {
+    "src": "https://outerbloom.com/cdn/shop/files/magnific__minimal-vector-line-art-icon-of-a-lily-white-flowe__62098.svg?v=1782116584&width=48",
+    "w": 48,
+    "h": 48,
+    "alt": ""
+   },
+   {
+    "src": "https://outerbloom.com/cdn/shop/files/magnific__minimal-vector-line-art-icon-of-a-ribbon-cutting-c__62100.svg?v=1782116584&width=48",
+    "w": 48,
+    "h": 48,
+    "alt": ""
+   },
+   {
+    "src": "https://outerbloom.com/cdn/shop/files/magnific__minimal-vector-line-art-icon-of-interlocking-weddi__62102.svg?v=1782117445&width=48",
+    "w": 48,
+    "h": 48,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Source Sans Pro",
+  "headingPx": 36,
+  "headingWeight": "600",
+  "headingTransform": "uppercase",
+  "body": "Source Sans Pro",
+  "bodyPx": 12,
+  "mono": [
+   "Source Sans Pro"
+  ],
+  "ratio": 3
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(33, 33, 33)",
+  "link": "rgb(33, 33, 33)",
+  "primaryCta": "rgb(255, 255, 255)"
+ },
+ "surface": {
+  "radii": [],
+  "shadows": [
+   "rgb(33, 33, 33) 0px 0px 0px 1px inset x2",
+   "rgb(255, 255, 255) 0px 0px 0px 1px inset x2"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 199,
+  "cssAnimationRules": 59,
+  "keyframes": 57,
+  "keyframeNames": [
+   "fadeInUp",
+   "travel-scale",
+   "travel-x",
+   "travel-y",
+   "grow",
+   "move-and-fade",
+   "slideInTopViewTransition",
+   "elementSlideInTop",
+   "elementSlideOutTop",
+   "elementSlideInBottom",
+   "elementSlideOutBottom",
+   "thumbnailsSlideInTop"
+  ],
+  "transitionProps": [
+   "opacity x28",
+   "background-color x16",
+   "none x10",
+   "border-color x10"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 3,
+  "libs": [],
+  "videoAutoplay": 3,
+  "stickyElements": 2,
+  "scrollRevealElements": 5,
+  "hoverProbe": [
+   {
+    "el": "SKIP TO CONTENT\n\n🎄 Pre-order your Christ",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "OCCASIONS",
+    "changes": {
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(33, 33, 33)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(33, 33, 33)"
+     ],
+     "textDecorationLine": [
+      "none",
+      "underline"
+     ]
+    },
+    "transition": "color 0.36s cubic-bezier(0.33, 1, 0.68, 1), border-color 0.36s cubic-bezier(0.33"
+   },
+   {
+    "el": "RECIPIENTS",
+    "changes": {
+     "color": [
+      "rgba(248, 248, 248, 0.99)",
+      "rgb(33, 33, 33)"
+     ],
+     "borderColor": [
+      "rgba(248, 248, 248, 0.99)",
+      "rgb(33, 33, 33)"
+     ],
+     "textDecorationLine": [
+      "none",
+      "underline"
+     ]
+    },
+    "transition": "color 0.36s cubic-bezier(0.33, 1, 0.68, 1), border-color 0.36s cubic-bezier(0.33"
+   },
+   {
+    "el": "COLLECTIONS",
+    "changes": {
+     "color": [
+      "rgba(91, 91, 91, 0.76)",
+      "rgb(33, 33, 33)"
+     ],
+     "borderColor": [
+      "rgba(91, 91, 91, 0.76)",
+      "rgb(33, 33, 33)"
+     ],
+     "textDecorationLine": [
+      "none",
+      "underline"
+     ]
+    },
+    "transition": "color 0.36s cubic-bezier(0.33, 1, 0.68, 1), border-color 0.36s cubic-bezier(0.33"
+   },
+   {
+    "el": "CORPORATE PROGRAM",
+    "changes": {
+     "color": [
+      "rgba(213, 213, 213, 0.925)",
+      "rgb(33, 33, 33)"
+     ],
+     "borderColor": [
+      "rgba(213, 213, 213, 0.925)",
+      "rgb(33, 33, 33)"
+     ],
+     "textDecorationLine": [
+      "none",
+      "underline"
+     ]
+    },
+    "transition": "color 0.36s cubic-bezier(0.33, 1, 0.68, 1), border-color 0.36s cubic-bezier(0.33"
+   },
+   {
+    "el": "SHOP BY BUDGET",
+    "changes": {
+     "color": [
+      "rgba(33, 33, 33, 0.7)",
+      "rgb(33, 33, 33)"
+     ],
+     "borderColor": [
+      "rgba(33, 33, 33, 0.7)",
+      "rgb(33, 33, 33)"
+     ],
+     "textDecorationLine": [
+      "none",
+      "underline"
+     ]
+    },
+    "transition": "color 0.36s cubic-bezier(0.33, 1, 0.68, 1), border-color 0.36s cubic-bezier(0.33"
+   },
+   {
+    "el": "BUTTON.button-unstyled header-actions",
+    "changes": {
+     "color": [
+      "rgb(33, 33, 33)",
+      "rgb(255, 255, 255)"
+     ],
+     "borderColor": [
+      "rgb(33, 33, 33)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "color 0.2975s cubic-bezier(0.33, 1, 0.68, 1) 0.0625s, border-color 0.2975s cubic"
+   },
+   {
+    "el": "BUTTON.account-button",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 28,
+  "stickyBottom": true
+ }
+}

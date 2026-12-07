@@ -1,0 +1,582 @@
+{
+ "url": "https://www.nasibox.co.id",
+ "slug": "www-nasibox-co-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Nasi Box Jakarta | By Bebek Dower",
+ "description": "Sedia Catering Nasi Box, Nasi Tumpeng, Snack Box di Jakarta Selatan. Bebas Ongkir dan bisa Invoicing. Yuk Order sekarang juga!",
+ "lang": "en",
+ "docHeight": 7557,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "style-header header-v1",
+   "top": 5,
+   "height": 70,
+   "heading": "",
+   "words": 8,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 5
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "occasion kardus",
+   "top": 463,
+   "height": 436,
+   "heading": "Paket Catering Favorit",
+   "words": 86,
+   "images": 5,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 5,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "tentang kardus",
+   "top": 2363,
+   "height": 590,
+   "heading": "About Bebek Dower",
+   "words": 130,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "testimoni kardus",
+   "top": 2953,
+   "height": 645,
+   "heading": "Apa Kata Customer Kami?",
+   "words": 174,
+   "images": 15,
+   "svgs": 2,
+   "bgImage": true,
+   "cards": 15,
+   "buttons": 2
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "kenapa kardus",
+   "top": 3598,
+   "height": 478,
+   "heading": "Why Bebek Dower?",
+   "words": 92,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 6,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "klien kardus",
+   "top": 4076,
+   "height": 344,
+   "heading": "Klien Perusahaan",
+   "words": 2,
+   "images": 16,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 16,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "kontak kardus",
+   "top": 4421,
+   "height": 750,
+   "heading": "Contact Us",
+   "words": 46,
+   "images": 8,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 7,
+   "buttons": 0
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "kardus peta",
+   "top": 5171,
+   "height": 408,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 8,
+   "tag": "section",
+   "cls": "kardus reviews",
+   "top": 5579,
+   "height": 634,
+   "heading": "",
+   "words": 2886,
+   "images": 117,
+   "svgs": 587,
+   "bgImage": false,
+   "cards": 580,
+   "buttons": 167
+  },
+  {
+   "i": 9,
+   "tag": "div",
+   "cls": "sc-dUbtfd hcxusP jf-reviews-section-composition jf-reviews-s",
+   "top": 5629,
+   "height": 534,
+   "heading": "",
+   "words": 2886,
+   "images": 117,
+   "svgs": 587,
+   "bgImage": false,
+   "cards": 580,
+   "buttons": 167
+  },
+  {
+   "i": 10,
+   "tag": "footer",
+   "cls": "nostylingboxs",
+   "top": 7084,
+   "height": 422,
+   "heading": "",
+   "words": 83,
+   "images": 11,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 15,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "Paket Catering Favorit",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "Nasi Kuning & Tumpeng Mini Special Promo",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "Syukuri Dengan Kebuli",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "Menu Baru Nasi Box",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "About Bebek Dower",
+   "px": 14
+  },
+  {
+   "tag": "h1",
+   "text": "Always a Good Idea - Pedasnya Bikin Dower",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Apa Kata Customer Kami?",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "Why Bebek Dower?",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "Klien Perusahaan",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "Contact Us",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "Berita",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "Nasi Box Atau Prasmanan Untuk Acara Kantor? Simak Perbandingan Biaya Dan Kepraktisannya",
+   "px": 13
+  },
+  {
+   "tag": "h3",
+   "text": "Rekomendasi Menu Nasi Box Ayam Untuk Meeting Dan Acara Kantor",
+   "px": 13
+  },
+  {
+   "tag": "h3",
+   "text": "Harga Nasi Box Untuk 50 Orang: Simulasi Budget Dan Pilihan Menu",
+   "px": 13
+  }
+ ],
+ "nav": [
+  "login",
+  "0",
+  "Telp & WA 0811 8120 0307",
+  "Selamat Datang",
+  "Point Delivery",
+  "Testimoni",
+  "Kontak",
+  "Franchise",
+  "Gratis Ongkir",
+  "Garansi",
+  "Blog",
+  "Katalog"
+ ],
+ "ctas": [
+  {
+   "text": "login",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 32, 62)",
+   "radius": "5px",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "Berikan Review",
+   "bg": "rgb(0, 123, 255)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3.75px",
+   "h": 25,
+   "above": false
+  },
+  {
+   "text": "—",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(10, 21, 81)",
+   "radius": "5px",
+   "h": 56,
+   "above": false
+  },
+  {
+   "text": "Read more",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 117, 227)",
+   "radius": "0px",
+   "h": 13,
+   "above": false
+  },
+  {
+   "text": "+2",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(10, 21, 81)",
+   "radius": "5px",
+   "h": 56,
+   "above": false
+  },
+  {
+   "text": "Read more",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 117, 227)",
+   "radius": "0px",
+   "h": 13,
+   "above": false
+  },
+  {
+   "text": "Read more",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 117, 227)",
+   "radius": "0px",
+   "h": 13,
+   "above": false
+  },
+  {
+   "text": "Read more",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 117, 227)",
+   "radius": "0px",
+   "h": 13,
+   "above": false
+  },
+  {
+   "text": "Read more",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 117, 227)",
+   "radius": "0px",
+   "h": 13,
+   "above": false
+  }
+ ],
+ "prices": [
+  "Rp 37.000",
+  "Rp 34.000",
+  "Rp 40.000",
+  "Rp 31.000",
+  "Rp 38.000",
+  "Rp 35.000",
+  "Rp 750.000",
+  "Rp 700.000",
+  "Rp 1.050.000",
+  "Rp 1.000.000",
+  "Rp 28.000",
+  "Rp 33.000",
+  "Rp 30.000",
+  "Rp 43.000",
+  "Rp 50.000",
+  "Rp 46.000",
+  "Rp 150.000",
+  "Rp 131.000",
+  "Rp 36.000",
+  "Rp 195.000"
+ ],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "text",
+     "name": "keyword",
+     "ph": "Cari nasi box apa kak?",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": ""
+  }
+ ],
+ "images": {
+  "count": 280,
+  "withAlt": 122,
+  "lazy": 125,
+  "svgInline": 607,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://www.nasibox.co.id/image-header/logo-nasibox.png",
+    "w": 70,
+    "h": 70,
+    "alt": ""
+   },
+   {
+    "src": "https://www.nasibox.co.id/image-upload/img-nasi-kuning.png",
+    "w": 113,
+    "h": 113,
+    "alt": ""
+   },
+   {
+    "src": "https://www.nasibox.co.id/image-upload/img-kebuli.png",
+    "w": 113,
+    "h": 113,
+    "alt": ""
+   },
+   {
+    "src": "https://www.nasibox.co.id/image-upload/img-jkt.png",
+    "w": 113,
+    "h": 113,
+    "alt": ""
+   },
+   {
+    "src": "https://www.nasibox.co.id/image-upload/img-bday.png",
+    "w": 113,
+    "h": 113,
+    "alt": ""
+   },
+   {
+    "src": "https://www.nasibox.co.id/image-upload/img-25k.png",
+    "w": 113,
+    "h": 113,
+    "alt": ""
+   },
+   {
+    "src": "https://www.nasibox.co.id/image-product/img552-1749968943.jpg",
+    "w": 190,
+    "h": 220,
+    "alt": ""
+   },
+   {
+    "src": "https://www.nasibox.co.id/image-product/img518-1741510521.jpg",
+    "w": 190,
+    "h": 220,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Open Sans",
+  "headingPx": 32,
+  "headingWeight": "700",
+  "headingTransform": "none",
+  "body": "Open Sans",
+  "bodyPx": 14,
+  "mono": [
+   "Open Sans"
+  ],
+  "ratio": 2.3
+ },
+ "colors": {
+  "bodyBg": "rgb(250, 250, 250)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(0, 32, 62)",
+  "primaryCta": "rgb(255, 255, 255)"
+ },
+ "surface": {
+  "radii": [
+   "5px 5px 0px 0px x39",
+   "50% x4",
+   "5px x1"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 160,
+  "cssAnimationRules": 102,
+  "keyframes": 111,
+  "keyframeNames": [
+   "progress-bar-stripes",
+   "progress-bar-stripes",
+   "hover-imagecategory",
+   "hover-imagecategory",
+   "fadeOut",
+   "fadeOut",
+   "empty",
+   "empty",
+   "fadeIn",
+   "fadeIn",
+   "fadeOut",
+   "fadeOut"
+  ],
+  "transitionProps": [
+   "all x88",
+   "transform x32",
+   "opacity x31",
+   "height x4"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 6,
+  "libs": [
+   "AOS"
+  ],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 6,
+  "hoverProbe": [
+   {
+    "el": "BUTTON.",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "BUTTON.btn btn-primary",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "login",
+    "changes": {
+     "color": [
+      "rgb(0, 32, 62)",
+      "rgb(226, 116, 1)"
+     ],
+     "borderColor": [
+      "rgb(0, 32, 62)",
+      "rgb(226, 116, 1)"
+     ]
+    },
+    "transition": "0.2s ease-in-out"
+   },
+   {
+    "el": "Selamat Datang",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(255, 255, 255)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "0.35s ease-out"
+   },
+   {
+    "el": "Point Delivery",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(255, 255, 255)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "0.35s ease-out"
+   },
+   {
+    "el": "Testimoni",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(255, 255, 255)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "0.35s ease-out"
+   },
+   {
+    "el": "Kontak",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(255, 255, 255)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "0.35s ease-out"
+   },
+   {
+    "el": "Franchise",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(255, 255, 255)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "0.35s ease-out"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 32,
+  "stickyBottom": false
+ }
+}

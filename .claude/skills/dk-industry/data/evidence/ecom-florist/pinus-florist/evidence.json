@@ -1,0 +1,775 @@
+{
+ "url": "https://pinus.florist",
+ "slug": "pinus-florist",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Toko Bunga Online Seluruh Wilayah Indonesia - Pinus Florist",
+ "description": "Beli bunga online di Pinus Florist website, toko online bunga lengkap di Indonesia. Pengiriman bunga, kue, dan gifts cepat ke 34 Provinsi Indonesia, Same Day Delivery. Pesan bunga Anda sekarang!",
+ "lang": "en-US",
+ "docHeight": 12072,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "page-main",
+   "top": 0,
+   "height": 12072,
+   "heading": "Florist dan Toko Bunga Online untuk Seluruh Wilayah Indonesia",
+   "words": 1127,
+   "images": 110,
+   "svgs": 24,
+   "bgImage": false,
+   "cards": 67,
+   "buttons": 141
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "rt-gotop js-gotop",
+   "top": 5497,
+   "height": 37,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "button",
+   "cls": "sf-btn",
+   "top": 5484,
+   "height": 56,
+   "heading": "",
+   "words": 1,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "div",
+   "cls": "sf-text-bubble",
+   "top": 5426,
+   "height": 46,
+   "heading": "",
+   "words": 4,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "div",
+   "cls": "sf-panel",
+   "top": 4764,
+   "height": 800,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "Florist dan Toko Bunga Online untuk Seluruh Wilayah Indonesia",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Pengiriman Cepat Ke 34 PROVINSI 542 KOTA",
+   "px": 34
+  },
+  {
+   "tag": "h2",
+   "text": "CUSTOMER REVIEWS",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "Happy Day Pink",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Wedding Gold",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Love Bond",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Blues Condolences",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Glorious Farewell",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Congratulations for Opening",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Wedding in Red",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Two Romantic Doves",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Reayy Standing Flower",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Bloom Season Flower",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Four Season Flower",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Memorable Flower",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Kumaira Flower",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Artificial Standing Flower 02",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Artificial Standing Flower 01",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Yellow in White Flower",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Rose in Bloom",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Leycca Flower",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Allysa Flower",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Mahiera Flower",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Gerrald Flower",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Momma Flower",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Hiraya Flower",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Eylora Flower",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Sophia’s Luxe",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Red Money Bouquet",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Prestige Flower",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Money Red Rose Bouquet",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Peti Mati 016",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Peti Mati 015",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Peti Mati 014",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Peti Mati 013",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Bunga Krans 04",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Bunga Krans 01",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Bunga Krans 03",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Bunga Krans 02",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Lucy Heart",
+   "px": 14
+  }
+ ],
+ "nav": [
+  "0"
+ ],
+ "ctas": [
+  {
+   "text": "GUNAKAN FILTER UNTUK MENEMUKAN PRODUK YANG SESUAI, KLIK DI S",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(102, 102, 102)",
+   "radius": "3px",
+   "h": 45,
+   "above": true
+  },
+  {
+   "text": "BUNGA PAPAN",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "41px",
+   "h": 45,
+   "above": true
+  },
+  {
+   "text": "BUY NOW",
+   "bg": "rgb(34, 34, 34)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 30,
+   "above": true
+  },
+  {
+   "text": "BUY NOW",
+   "bg": "rgb(34, 34, 34)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 30,
+   "above": true
+  },
+  {
+   "text": "BUY NOW",
+   "bg": "rgb(34, 34, 34)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 30,
+   "above": true
+  },
+  {
+   "text": "BUY NOW",
+   "bg": "rgb(34, 34, 34)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 30,
+   "above": true
+  },
+  {
+   "text": "BUY NOW",
+   "bg": "rgb(34, 34, 34)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 30,
+   "above": true
+  },
+  {
+   "text": "BUY NOW",
+   "bg": "rgb(34, 34, 34)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 30,
+   "above": true
+  },
+  {
+   "text": "BUY NOW",
+   "bg": "rgb(34, 34, 34)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 30,
+   "above": true
+  },
+  {
+   "text": "BUY NOW",
+   "bg": "rgb(34, 34, 34)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 30,
+   "above": true
+  },
+  {
+   "text": "SHOW ALL",
+   "bg": "rgb(47, 107, 69)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "2px",
+   "h": 33,
+   "above": true
+  },
+  {
+   "text": "STANDING FLOWER",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "41px",
+   "h": 45,
+   "above": true
+  },
+  {
+   "text": "BUY NOW",
+   "bg": "rgb(34, 34, 34)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 30,
+   "above": true
+  },
+  {
+   "text": "BUY NOW",
+   "bg": "rgb(34, 34, 34)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 30,
+   "above": true
+  },
+  {
+   "text": "BUY NOW",
+   "bg": "rgb(34, 34, 34)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 30,
+   "above": true
+  },
+  {
+   "text": "BUY NOW",
+   "bg": "rgb(34, 34, 34)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 30,
+   "above": true
+  },
+  {
+   "text": "BUY NOW",
+   "bg": "rgb(34, 34, 34)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 30,
+   "above": true
+  },
+  {
+   "text": "BUY NOW",
+   "bg": "rgb(34, 34, 34)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 30,
+   "above": true
+  },
+  {
+   "text": "BUY NOW",
+   "bg": "rgb(34, 34, 34)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 30,
+   "above": true
+  },
+  {
+   "text": "BUY NOW",
+   "bg": "rgb(34, 34, 34)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 30,
+   "above": true
+  },
+  {
+   "text": "SHOW ALL",
+   "bg": "rgb(47, 107, 69)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "2px",
+   "h": 33,
+   "above": true
+  },
+  {
+   "text": "BUNGA MEJA",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "41px",
+   "h": 45,
+   "above": true
+  },
+  {
+   "text": "BUY NOW",
+   "bg": "rgb(34, 34, 34)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 30,
+   "above": true
+  },
+  {
+   "text": "BUY NOW",
+   "bg": "rgb(34, 34, 34)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 30,
+   "above": true
+  },
+  {
+   "text": "BUY NOW",
+   "bg": "rgb(34, 34, 34)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 30,
+   "above": true
+  },
+  {
+   "text": "BUY NOW",
+   "bg": "rgb(34, 34, 34)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 30,
+   "above": true
+  },
+  {
+   "text": "SHOW ALL",
+   "bg": "rgb(47, 107, 69)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "2px",
+   "h": 33,
+   "above": true
+  },
+  {
+   "text": "KOLEKSI BUKET BUNGA FRESH",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(207, 108, 145)",
+   "radius": "38px",
+   "h": 45,
+   "above": true
+  },
+  {
+   "text": "BUY NOW",
+   "bg": "rgb(34, 34, 34)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 30,
+   "above": true
+  }
+ ],
+ "prices": [
+  "Rp1,500,000",
+  "Rp1,500,000.",
+  "Rp1,250,000",
+  "Rp1,250,000.",
+  "Rp1,350,000",
+  "Rp1,350,000.",
+  "Rp1,200,000",
+  "Rp1,200,000.",
+  "Rp685,000",
+  "Rp685,000.",
+  "Rp650,000",
+  "Rp650,000.",
+  "Rp899,000",
+  "Rp899,000.",
+  "Rp850,000",
+  "Rp850,000.",
+  "Rp1,889,000",
+  "Rp1,889,000.",
+  "Rp1,750,000",
+  "Rp1,750,000."
+ ],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "search",
+     "name": "s",
+     "ph": "Cari produk di sini",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "post_type",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "https://pinus.florist/"
+  }
+ ],
+ "images": {
+  "count": 109,
+  "withAlt": 107,
+  "lazy": 0,
+  "svgInline": 41,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://pinus.florist/wp-content/uploads/2021/12/logo-2-2-white.png",
+    "w": 225,
+    "h": 58,
+    "alt": "Pinus Florist"
+   },
+   {
+    "src": "https://pinus.florist/wp-content/uploads/2025/04/slide-6-2024-A.jpg",
+    "w": 620,
+    "h": 303,
+    "alt": "slide 6 2024 A"
+   },
+   {
+    "src": "https://pinus.florist/wp-content/uploads/2025/04/slide-6-2024-B.jpg",
+    "w": 620,
+    "h": 303,
+    "alt": "slide 6 2024 B"
+   },
+   {
+    "src": "https://pinus.florist/wp-content/uploads/2024/06/diskon-25.webp",
+    "w": 620,
+    "h": 324,
+    "alt": "Diskon Spesial Corporate Program"
+   },
+   {
+    "src": "https://pinus.florist/wp-content/uploads/2024/06/24JAM-PPINUS-1024x169.webp",
+    "w": 620,
+    "h": 102,
+    "alt": "pinusflorist-toko-bunga"
+   },
+   {
+    "src": "https://pinus.florist/wp-content/uploads/2025/04/Icon-Bunga-papan.jpg",
+    "w": 193,
+    "h": 193,
+    "alt": "Icon Bunga papan"
+   },
+   {
+    "src": "https://pinus.florist/wp-content/uploads/2021/10/standing-flowers-1-e1635388757296.jpg",
+    "w": 193,
+    "h": 193,
+    "alt": "standing flowers"
+   },
+   {
+    "src": "https://pinus.florist/wp-content/uploads/2021/10/hand-bouquet-e1635387955205.jpg",
+    "w": 193,
+    "h": 193,
+    "alt": "hand bouquet"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "-apple-system",
+  "headingPx": 24,
+  "headingWeight": "700",
+  "headingTransform": "none",
+  "body": "-apple-system",
+  "bodyPx": 11,
+  "mono": [
+   "-apple-system"
+  ],
+  "ratio": 2.2
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(85, 85, 85)",
+  "link": "rgb(255, 255, 255)",
+  "primaryCta": "rgb(255, 255, 255)"
+ },
+ "surface": {
+  "radii": [
+   "5px x24",
+   "2px x4",
+   "41px x3",
+   "0px 50px 50px 0px x1"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 98,
+  "cssAnimationRules": 82,
+  "keyframes": 143,
+  "keyframeNames": [
+   "swiper-preloader-spin",
+   "spin",
+   "spin",
+   "OverlayAnimation",
+   "Modal-animation",
+   "a",
+   "eicon-spin",
+   "fa-spin",
+   "fa-spin",
+   "spin",
+   "backInDown",
+   "backInDown"
+  ],
+  "transitionProps": [
+   "all x52",
+   "transform x22",
+   "opacity x15",
+   "background x5"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 0,
+  "libs": [
+   "Swiper"
+  ],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 84,
+  "hoverProbe": [
+   {
+    "el": "BUTTON.rt-search-form__btn",
+    "changes": {
+     "backgroundColor": [
+      "rgb(244, 165, 28)",
+      "rgb(252, 192, 27)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "BUNGA PAPAN",
+    "changes": {},
+    "transition": "0.3s"
+   },
+   {
+    "el": "Diskon 17%\nBUY NOW\nHappy Day Pink\nRated\n",
+    "changes": {
+     "boxShadow": [
+      "none",
+      "rgba(0, 0, 0, 0.05) 0px 1.75px 5.25px 0px, rgba(0, 0, 0, 0.1) 0px 7px 16.8px 0px"
+     ]
+    },
+    "transition": "0.2s"
+   },
+   {
+    "el": "BUY NOW",
+    "changes": {
+     "transform": [
+      "matrix(1, 0, 0, 1, 0, 30)",
+      "matrix(1, 0, 0, 1, 0, 0)"
+     ],
+     "boxShadow": [
+      "none",
+      "rgba(0, 0, 0, 0.05) 0px 1.75px 5.25px 0px, rgba(0, 0, 0, 0.1) 0px 7px 16.8px 0px"
+     ],
+     "backgroundColor": [
+      "rgb(34, 34, 34)",
+      "rgb(34, 188, 20)"
+     ]
+    },
+    "transition": "0.3s"
+   },
+   {
+    "el": "Diskon 11%\nBUY NOW\nWedding Gold\nRated\n4.",
+    "changes": {
+     "boxShadow": [
+      "none",
+      "rgba(0, 0, 0, 0.05) 0px 1.75px 5.25px 0px, rgba(0, 0, 0, 0.1) 0px 7px 16.8px 0px"
+     ]
+    },
+    "transition": "0.2s"
+   },
+   {
+    "el": "Diskon 5%\nBUY NOW\nLove Bond\nRated\n4.50\no",
+    "changes": {
+     "boxShadow": [
+      "none",
+      "rgba(0, 0, 0, 0.05) 0px 1.75px 5.25px 0px, rgba(0, 0, 0, 0.1) 0px 7px 16.8px 0px"
+     ]
+    },
+    "transition": "0.2s"
+   },
+   {
+    "el": "Diskon 5%\nBUY NOW\nBlues Condolences\nRate",
+    "changes": {
+     "boxShadow": [
+      "none",
+      "rgba(0, 0, 0, 0.05) 0px 1.75px 5.25px 0px, rgba(0, 0, 0, 0.1) 0px 7px 16.8px 0px"
+     ]
+    },
+    "transition": "0.2s"
+   },
+   {
+    "el": "Diskon 7%\nBUY NOW\nGlorious Farewell\nRate",
+    "changes": {
+     "boxShadow": [
+      "none",
+      "rgba(0, 0, 0, 0.05) 0px 1.75px 5.25px 0px, rgba(0, 0, 0, 0.1) 0px 7px 16.8px 0px"
+     ]
+    },
+    "transition": "0.2s"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 24,
+  "stickyBottom": false
+ }
+}
