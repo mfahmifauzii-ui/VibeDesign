@@ -1,0 +1,758 @@
+{
+ "url": "https://khalifahtour.com",
+ "slug": "khalifahtour-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Paket Umrah Bandung Resmi D/351/2004 | Khalifah Tour",
+ "description": "Travel umrah, haji khusus, dan halal tour resmi di Bandung. Izin D/351/2004, berpengalaman 21 tahun, bimbingan ibadah maksimal. Lihat jadwal dan harga terbaru.",
+ "lang": "id",
+ "docHeight": 6843,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "",
+   "top": 108,
+   "height": 560,
+   "heading": "Travel Umrah, Haji & Halal Tour Berpengalaman 21 Tahun",
+   "words": 23,
+   "images": 9,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 3,
+   "buttons": 15
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "kt-home-trust",
+   "top": 668,
+   "height": 65,
+   "heading": "",
+   "words": 17,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "kt-section kt-section-warm",
+   "top": 733,
+   "height": 505,
+   "heading": "Pilih Perjalanan yang Pas untuk Anda",
+   "words": 104,
+   "images": 8,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "kt-section kt-section-blush",
+   "top": 1239,
+   "height": 702,
+   "heading": "Dipercaya Jamaah Dibimbing Sepenuh Hati",
+   "words": 406,
+   "images": 9,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 57,
+   "buttons": 20
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "kt-band-plum",
+   "top": 1941,
+   "height": 579,
+   "heading": "Khalifah Care",
+   "words": 80,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "kt-section",
+   "top": 2520,
+   "height": 823,
+   "heading": "Cerita Perjalanan Jamaah Kami",
+   "words": 10,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "kt-section kt-section-warm",
+   "top": 3343,
+   "height": 629,
+   "heading": "Ini Kata Jamaah Kami",
+   "words": 6,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "kt-section",
+   "top": 3972,
+   "height": 538,
+   "heading": "Khalifah Partner",
+   "words": 31,
+   "images": 46,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 46,
+   "buttons": 0
+  },
+  {
+   "i": 8,
+   "tag": "section",
+   "cls": "kt-section",
+   "top": 4510,
+   "height": 552,
+   "heading": "Panduan dan Artikel dari Tim Kami",
+   "words": 115,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 3,
+   "buttons": 3
+  },
+  {
+   "i": 9,
+   "tag": "section",
+   "cls": "kt-section kt-section-warm",
+   "top": 5062,
+   "height": 522,
+   "heading": "Pertanyaan yang Sering Diajukan",
+   "words": 40,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 10,
+   "tag": "section",
+   "cls": "kt-section",
+   "top": 5584,
+   "height": 809,
+   "heading": "Konsultasikan Rencana Umrah Bersama Tour Consultant Kami",
+   "words": 87,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 2,
+   "buttons": 2
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Travel Umrah, Haji & Halal Tour Berpengalaman 21 Tahun",
+   "px": 44
+  },
+  {
+   "tag": "h2",
+   "text": "Pilih Perjalanan yang Pas untuk Anda",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Dipercaya Jamaah Dibimbing Sepenuh Hati",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "9D7N 22 Desember 2026 Umrah Affordable",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "10D8N 23 Desember 2026 Halal Tour Aqsa",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "9D7N 27 Desember 2026 Umrah Comfortable",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "9D7N 30 Desember 2026 Umrah Comfortable",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "11D9N 2 Januari 2027 Umrah Educareer",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "9D7N 6 Januari 2027 Umrah Affordable",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "9D7N 24 Januari 2027 Umrah Tasyakur",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "9D7N 4 Februari 2027 Umrah Munggah",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "9D7N 13 Februari 2027 Umrah Ramadan Comfort",
+   "px": 19
+  },
+  {
+   "tag": "h2",
+   "text": "Khalifah Care",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Cakap",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "Amanah",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "Responsif",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "Empati",
+   "px": 19
+  },
+  {
+   "tag": "h2",
+   "text": "Cerita Perjalanan Jamaah Kami",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Ini Kata Jamaah Kami",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Khalifah Partner",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Panduan dan Artikel dari Tim Kami",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Keutamaan Umrah Ramadan yang Perlu Diketahui Setiap Muslim",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Umrah dan Educareer: Menemukan Inspirasi Masa Depan di Tanah Suci",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Ubah Rindu yang Tertunda Jadi Cerita Paling Indah di Umrah & Hajj Festival",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Pertanyaan yang Sering Diajukan",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Konsultasikan Rencana Umrah Bersama Tour Consultant Kami",
+   "px": 34
+  },
+  {
+   "tag": "h3",
+   "text": "Isi data singkat, lanjut chat dengan tour consultant",
+   "px": 19
+  },
+  {
+   "tag": "h2",
+   "text": "Tour",
+   "px": 17
+  },
+  {
+   "tag": "h2",
+   "text": "Tentang Khalifah",
+   "px": 17
+  },
+  {
+   "tag": "h2",
+   "text": "Hubungi Kami",
+   "px": 17
+  }
+ ],
+ "nav": [
+  "UMRAH · HAJI · HALAL TOUR",
+  "Beranda",
+  "Umrah",
+  "Haji",
+  "Halal Tour",
+  "Jadwal & Harga",
+  "Tentang Kami",
+  "Artikel",
+  "Konsultasi"
+ ],
+ "ctas": [
+  {
+   "text": "Cari Jadwal",
+   "bg": "rgb(215, 0, 127)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "999px",
+   "h": 46,
+   "above": true
+  },
+  {
+   "text": "Lihat Detail",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(31, 36, 51)",
+   "radius": "999px",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "Tanya Tour",
+   "bg": "rgb(215, 0, 127)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "999px",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "Lihat Detail",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(31, 36, 51)",
+   "radius": "999px",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "Tanya Tour",
+   "bg": "rgb(215, 0, 127)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "999px",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "Lihat Detail",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(31, 36, 51)",
+   "radius": "999px",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "Tanya Tour",
+   "bg": "rgb(215, 0, 127)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "999px",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "Lihat Detail",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(31, 36, 51)",
+   "radius": "999px",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "Tanya Tour",
+   "bg": "rgb(215, 0, 127)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "999px",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "Lihat Detail",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(31, 36, 51)",
+   "radius": "999px",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "Tanya Tour",
+   "bg": "rgb(215, 0, 127)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "999px",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "Lihat Detail",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(31, 36, 51)",
+   "radius": "999px",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "Tanya Tour",
+   "bg": "rgb(215, 0, 127)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "999px",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "Lihat Detail",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(31, 36, 51)",
+   "radius": "999px",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "Tanya Tour",
+   "bg": "rgb(215, 0, 127)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "999px",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "Lihat Detail",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(31, 36, 51)",
+   "radius": "999px",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "Tanya Tour",
+   "bg": "rgb(215, 0, 127)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "999px",
+   "h": 38,
+   "above": true
+  }
+ ],
+ "prices": [
+  "Rp41 juta",
+  "Rp57,9 juta",
+  "Rp54,5 juta",
+  "Rp36 juta",
+  "Rp43,5 juta",
+  "Rp43 juta",
+  "Rp58,5 juta"
+ ],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "hidden",
+     "name": "category",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "year",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "month",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "https://khalifahtour.com/perjalanan/paket/index"
+  },
+  {
+   "fields": [
+    {
+     "type": "text",
+     "name": "name",
+     "ph": "Nama lengkap",
+     "label": "Nama *",
+     "inputmode": "",
+     "required": true
+    },
+    {
+     "type": "select-one",
+     "name": "packageInterest",
+     "ph": "",
+     "label": "Tour yang diminati (opsional) Belum tahu",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "select-one",
+     "name": "departurePlan",
+     "ph": "",
+     "label": "Rencana berangkat (opsional) Belum tahu ",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "textarea",
+     "name": "notes",
+     "ph": "mis. membawa orang tua, ingin berangkat berdua",
+     "label": "Catatan (opsional)",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "company",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": ""
+  }
+ ],
+ "images": {
+  "count": 63,
+  "withAlt": 34,
+  "lazy": 48,
+  "svgInline": 4,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://khalifahtour.com/addons/default/themes/khalifah2026reguler/img/logo-khalifah-21.png",
+    "w": 112,
+    "h": 51,
+    "alt": "Logo Khalifah Tour 21 tahun"
+   },
+   {
+    "src": "https://khalifahtour.com/files/thumb/bd1122f3e0bf9d7/1600/760/fit",
+    "w": 1280,
+    "h": 560,
+    "alt": "Rombongan jamaah Khalifah Tour"
+   },
+   {
+    "src": "https://khalifahtour.com/files/thumb/68b6c60ca1749d3/1600/760/fit",
+    "w": 1343,
+    "h": 587,
+    "alt": "Rombongan jamaah Khalifah Tour"
+   },
+   {
+    "src": "https://khalifahtour.com/files/thumb/ae50ab303d2ec32/1600/760/fit",
+    "w": 1280,
+    "h": 560,
+    "alt": "Rombongan jamaah Khalifah Tour"
+   },
+   {
+    "src": "https://khalifahtour.com/files/thumb/9af2224a3ed784e/1600/760/fit",
+    "w": 1280,
+    "h": 560,
+    "alt": "Rombongan jamaah Khalifah Tour"
+   },
+   {
+    "src": "",
+    "w": 1280,
+    "h": 560,
+    "alt": "Rombongan jamaah Khalifah Tour"
+   },
+   {
+    "src": "",
+    "w": 1280,
+    "h": 560,
+    "alt": "Rombongan jamaah Khalifah Tour"
+   },
+   {
+    "src": "",
+    "w": 1280,
+    "h": 560,
+    "alt": "Rombongan jamaah Khalifah Tour"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Work Sans",
+  "headingPx": 44,
+  "headingWeight": "700",
+  "headingTransform": "none",
+  "body": "Inter",
+  "bodyPx": 22,
+  "mono": [
+   "Inter",
+   "Work Sans"
+  ],
+  "ratio": 2
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(31, 36, 51)",
+  "link": "rgb(215, 0, 127)",
+  "primaryCta": "rgb(215, 0, 127)"
+ },
+ "surface": {
+  "radii": [
+   "16px x31",
+   "999px x30",
+   "12px x23",
+   "24px x9"
+  ],
+  "shadows": [
+   "rgba(27, 33, 48, 0.06) 0px 2px 12px -4px, rgba(27, 33, 48, 0 x32",
+   "rgba(215, 0, 127, 0.4) 0px 8px 24px -8px x11",
+   "rgba(15, 15, 20, 0.06) 0px 1px 3px 0px, rgba(15, 15, 20, 0.1 x10"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 117,
+  "cssAnimationRules": 14,
+  "keyframes": 12,
+  "keyframeNames": [
+   "fa-spin",
+   "fa-spin",
+   "progress-bar-stripes",
+   "progress-bar-stripes",
+   "animate",
+   "animate",
+   "kt-fade-up",
+   "kt-kenburns",
+   "kt-trust-roll",
+   "kt-qpulse",
+   "Spinner-module__spin--xFo7e",
+   "swiper-preloader-spin"
+  ],
+  "transitionProps": [
+   "all x61",
+   "none x8",
+   "transform x7",
+   "opacity x2"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 2,
+  "libs": [
+   "Swiper"
+  ],
+  "videoAutoplay": 0,
+  "stickyElements": 1,
+  "scrollRevealElements": 2,
+  "hoverProbe": [
+   {
+    "el": "Beranda",
+    "changes": {},
+    "transition": "background-color 0.12s, color 0.12s"
+   },
+   {
+    "el": "Umrah",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(233, 236, 243)"
+     ]
+    },
+    "transition": "background-color 0.12s, color 0.12s"
+   },
+   {
+    "el": "Haji",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(233, 236, 243)"
+     ]
+    },
+    "transition": "background-color 0.12s, color 0.12s"
+   },
+   {
+    "el": "Halal Tour",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(233, 236, 243)"
+     ]
+    },
+    "transition": "background-color 0.12s, color 0.12s"
+   },
+   {
+    "el": "Jadwal & Harga",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(233, 236, 243)"
+     ]
+    },
+    "transition": "background-color 0.12s, color 0.12s"
+   },
+   {
+    "el": "Tentang Kami",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(233, 236, 243)"
+     ]
+    },
+    "transition": "background-color 0.12s, color 0.12s"
+   },
+   {
+    "el": "Artikel",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(233, 236, 243)"
+     ]
+    },
+    "transition": "background-color 0.12s, color 0.12s"
+   },
+   {
+    "el": "Konsultasi",
+    "changes": {
+     "backgroundColor": [
+      "rgb(215, 0, 127)",
+      "rgb(168, 0, 95)"
+     ]
+    },
+    "transition": "background-color 0.12s"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 23,
+  "stickyBottom": true
+ }
+}

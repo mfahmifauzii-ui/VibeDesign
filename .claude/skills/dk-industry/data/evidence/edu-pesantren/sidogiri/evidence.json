@@ -1,0 +1,559 @@
+{
+ "url": "https://sidogiri.net",
+ "slug": "sidogiri-net",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Homepage - Pondok Pesantren Sidogiri",
+ "description": "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t",
+ "lang": "id",
+ "docHeight": 4974,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "site",
+   "top": 0,
+   "height": 4974,
+   "heading": "Penutupan ACS Semester Genap: Semangat Mengkaji Jangan Berhenti di Forum Formal",
+   "words": 1280,
+   "images": 76,
+   "svgs": 27,
+   "bgImage": false,
+   "cards": 109,
+   "buttons": 8
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "search-popup bg-transparent is-skin bg-light",
+   "top": -800,
+   "height": 800,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "ht-ctc ht-ctc-chat ctc-analytics ctc_wp_desktop style-2 ht_c",
+   "top": 740,
+   "height": 50,
+   "heading": "",
+   "words": 2,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h3",
+   "text": "Rakernas 2027, LAZ Sidogiri Perkuat Harmonisasi Tata Kelola Pusat dan Daerah",
+   "px": 15
+  },
+  {
+   "tag": "h3",
+   "text": "Diskusi Panel LPSI: Kupas Relevansi Tasawuf Syekh Ibnu ‘Athaillah di Era Modern",
+   "px": 15
+  },
+  {
+   "tag": "h3",
+   "text": "Talk Show Nasyith: Meneguhkan Tradisi, Menghidupkan Dakwah Melalui Media Digital",
+   "px": 15
+  },
+  {
+   "tag": "h3",
+   "text": "Kuliah Syariah Datangkan Assoc. Prof. Dr. Al-Habib Segaf bin Hasan Baharun, M.H.I. M.pd. dalam Gelaran Motivasi Semester II",
+   "px": 15
+  },
+  {
+   "tag": "h3",
+   "text": "Musamma 2026 Hadirkan Inovasi Penilaian Digital, Perkuat Evaluasi Kompetensi Santri",
+   "px": 15
+  },
+  {
+   "tag": "h3",
+   "text": "Penutupan ACS Semester Genap: Semangat Mengkaji Jangan Berhenti di Forum Formal",
+   "px": 15
+  },
+  {
+   "tag": "h3",
+   "text": "Rakernas 2027, LAZ Sidogiri Perkuat Harmonisasi Tata Kelola Pusat dan Daerah",
+   "px": 15
+  },
+  {
+   "tag": "h3",
+   "text": "Diskusi Panel LPSI: Kupas Relevansi Tasawuf Syekh Ibnu ‘Athaillah di Era Modern",
+   "px": 15
+  },
+  {
+   "tag": "h3",
+   "text": "Talk Show Nasyith: Meneguhkan Tradisi, Menghidupkan Dakwah Melalui Media Digital",
+   "px": 15
+  },
+  {
+   "tag": "h3",
+   "text": "Kuliah Syariah Datangkan Assoc. Prof. Dr. Al-Habib Segaf bin Hasan Baharun, M.H.I. M.pd. dalam Gelaran Motivasi Semester II",
+   "px": 15
+  },
+  {
+   "tag": "h3",
+   "text": "Musamma 2026 Hadirkan Inovasi Penilaian Digital, Perkuat Evaluasi Kompetensi Santri",
+   "px": 15
+  },
+  {
+   "tag": "h3",
+   "text": "Penutupan ACS Semester Genap: Semangat Mengkaji Jangan Berhenti di Forum Formal",
+   "px": 15
+  },
+  {
+   "tag": "h3",
+   "text": "Rakernas 2027, LAZ Sidogiri Perkuat Harmonisasi Tata Kelola Pusat dan Daerah",
+   "px": 15
+  },
+  {
+   "tag": "h3",
+   "text": "Diskusi Panel LPSI: Kupas Relevansi Tasawuf Syekh Ibnu ‘Athaillah di Era Modern",
+   "px": 15
+  },
+  {
+   "tag": "h3",
+   "text": "Talk Show Nasyith: Meneguhkan Tradisi, Menghidupkan Dakwah Melalui Media Digital",
+   "px": 15
+  },
+  {
+   "tag": "h3",
+   "text": "Kuliah Syariah Datangkan Assoc. Prof. Dr. Al-Habib Segaf bin Hasan Baharun, M.H.I. M.pd. dalam Gelaran Motivasi Semester II",
+   "px": 15
+  },
+  {
+   "tag": "h3",
+   "text": "Musamma 2026 Hadirkan Inovasi Penilaian Digital, Perkuat Evaluasi Kompetensi Santri",
+   "px": 15
+  },
+  {
+   "tag": "h3",
+   "text": "Pandangan Ulama terkait Maulid Nabi",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Nuansa Kesufian dalam Kehidupan KH. Noerhasan bin Nawawie",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Penutupan ACS Semester Genap: Semangat Mengkaji Jangan Berhenti di Forum Formal",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "Rakernas 2027, LAZ Sidogiri Perkuat Harmonisasi Tata Kelola Pusat dan Daerah",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "Diskusi Panel LPSI: Kupas Relevansi Tasawuf Syekh Ibnu ‘Athaillah di Era Modern",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "Talk Show Nasyith: Meneguhkan Tradisi, Menghidupkan Dakwah Melalui Media Digital",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "Kuliah Syariah Datangkan Assoc. Prof. Dr. Al-Habib Segaf bin Hasan Baharun, M.H.I. M.pd. dalam Gelaran Motivasi Semester II",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "Musamma 2026 Hadirkan Inovasi Penilaian Digital, Perkuat Evaluasi Kompetensi Santri",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "Diskusi Panel LPSI: Kupas Relevansi Tasawuf Syekh Ibnu ‘Athaillah di Era Modern",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Talk Show Nasyith: Meneguhkan Tradisi, Menghidupkan Dakwah Melalui Media Digital",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Penutupan ACS Semester Genap: Semangat Mengkaji Jangan Berhenti di Forum Formal",
+   "px": 21
+  },
+  {
+   "tag": "h3",
+   "text": "Rakernas 2027, LAZ Sidogiri Perkuat Harmonisasi Tata Kelola Pusat dan Daerah",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Diskusi Panel LPSI: Kupas Relevansi Tasawuf Syekh Ibnu ‘Athaillah di Era Modern",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Talk Show Nasyith: Meneguhkan Tradisi, Menghidupkan Dakwah Melalui Media Digital",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Kuliah Syariah Datangkan Assoc. Prof. Dr. Al-Habib Segaf bin Hasan Baharun, M.H.I. M.pd. dalam Gelaran Motivasi Semester II",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Niat Lurus dan Percaya Diri: Kisah Dua Juarawan Lomba Nasional Milad Sidogiri",
+   "px": 27
+  },
+  {
+   "tag": "h3",
+   "text": "Melestarikan Tradisi Keilmuan Salaf",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "LPBAA Sidogiri Buktikan Kualitas Santri Sidogiri Tingkat Tsanawiyah di Mathla’ UIN KHAS Jember",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Persiapan Dua Minggu, Tim Al-Banjari Sidogiri Pukau Ribuan Santri di Malam HSN 2026",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Hancurkan Dominasi Juara Bertahan, DK. Sidogiri Lumajang Raih Gelar Juara Umum Grand Muammar #5",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Zayyin, Kisah Reporter Kabar Milad dari Tengah Lapangan",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Penutupan ACS Semester Genap: Semangat Mengkaji Jangan Berhenti di Forum Formal",
+   "px": 21
+  },
+  {
+   "tag": "h3",
+   "text": "Rakernas 2027, LAZ Sidogiri Perkuat Harmonisasi Tata Kelola Pusat dan Daerah",
+   "px": 21
+  }
+ ],
+ "nav": [
+  "Sidogiri Media",
+  "Sidogiri Penerbit",
+  "Annajah Center Sidogiri",
+  "IASS Media",
+  "Laz Sidogiri",
+  "L-Kaf Sidogiri",
+  "STAISidogiri",
+  "Istinbat",
+  "Berita",
+  "Artikel",
+  "Profil",
+  "Santri dan Murid Baru",
+  "Kontak"
+ ],
+ "ctas": [
+  {
+   "text": "BERITA",
+   "bg": "rgb(28, 204, 140)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "6px",
+   "h": 24,
+   "above": true
+  },
+  {
+   "text": "BERITA",
+   "bg": "rgb(28, 204, 140)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "6px",
+   "h": 24,
+   "above": true
+  },
+  {
+   "text": "BERITA",
+   "bg": "rgb(28, 204, 140)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "6px",
+   "h": 24,
+   "above": true
+  },
+  {
+   "text": "BERITA",
+   "bg": "rgb(28, 204, 140)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "6px",
+   "h": 24,
+   "above": true
+  },
+  {
+   "text": "BERITA",
+   "bg": "rgb(28, 204, 140)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "6px",
+   "h": 24,
+   "above": true
+  },
+  {
+   "text": "BERITA",
+   "bg": "rgb(28, 204, 140)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "6px",
+   "h": 24,
+   "above": true
+  },
+  {
+   "text": "BERITA",
+   "bg": "rgb(28, 204, 140)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "6px",
+   "h": 24,
+   "above": false
+  },
+  {
+   "text": "BERITA",
+   "bg": "rgb(28, 204, 140)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "6px",
+   "h": 24,
+   "above": false
+  },
+  {
+   "text": "Search",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(28, 204, 140)",
+   "radius": "0px",
+   "h": 70,
+   "above": true
+  }
+ ],
+ "prices": [],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "search",
+     "name": "s",
+     "ph": "Enter keyword...",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "https://sidogiri.net/"
+  }
+ ],
+ "images": {
+  "count": 68,
+  "withAlt": 3,
+  "lazy": 0,
+  "svgInline": 30,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://sidogiri.net/wp-content/uploads/2024/02/Logo-Sidogiri.net-1-1.png",
+    "w": 150,
+    "h": 33,
+    "alt": "Pondok Pesantren Sidogiri"
+   },
+   {
+    "src": "https://sidogiri.net/wp-content/uploads/2026/12/RAKERNAS-2027-1024x576.jpg",
+    "w": 20,
+    "h": 20,
+    "alt": ""
+   },
+   {
+    "src": "https://sidogiri.net/wp-content/uploads/2024/02/Logo-Sidogiri.net-1-1.png",
+    "w": 150,
+    "h": 33,
+    "alt": "Pondok Pesantren Sidogiri"
+   },
+   {
+    "src": "data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==",
+    "w": 90,
+    "h": 90,
+    "alt": ""
+   },
+   {
+    "src": "data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==",
+    "w": 90,
+    "h": 90,
+    "alt": ""
+   },
+   {
+    "src": "https://sidogiri.net/wp-content/uploads/2026/12/MOTIVASI-KULIAH-SYARIAH-PPS-200x129.jpg",
+    "w": 90,
+    "h": 90,
+    "alt": ""
+   },
+   {
+    "src": "https://sidogiri.net/wp-content/uploads/2026/12/musa-200x127.jpg",
+    "w": 90,
+    "h": 90,
+    "alt": ""
+   },
+   {
+    "src": "https://sidogiri.net/wp-content/uploads/2026/12/ACS-768x512.jpg",
+    "w": 90,
+    "h": 90,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "",
+  "headingPx": 0,
+  "headingWeight": "",
+  "headingTransform": "",
+  "body": "Roboto",
+  "bodyPx": 16,
+  "mono": [],
+  "ratio": 0
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(32, 33, 36)",
+  "link": "rgb(0, 0, 0)",
+  "primaryCta": "rgb(28, 204, 140)"
+ },
+ "surface": {
+  "radii": [
+   "6px x6"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 55,
+  "cssAnimationRules": 10,
+  "keyframes": 6,
+  "keyframeNames": [
+   "sk-pulse",
+   "progress",
+   "s7",
+   "spin",
+   "spin",
+   "eicon-spin"
+  ],
+  "transitionProps": [
+   "all x24",
+   "opacity x9",
+   "transform x7",
+   "none x3"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 3,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 25,
+  "hoverProbe": [
+   {
+    "el": "Berita",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(28, 204, 140)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(28, 204, 140)"
+     ]
+    },
+    "transition": "0.25s linear"
+   },
+   {
+    "el": "Artikel",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(28, 204, 140)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(28, 204, 140)"
+     ]
+    },
+    "transition": "0.25s linear"
+   },
+   {
+    "el": "Profil",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(28, 204, 140)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(28, 204, 140)"
+     ]
+    },
+    "transition": "0.25s linear"
+   },
+   {
+    "el": "Santri dan Murid Baru",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(28, 204, 140)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(28, 204, 140)"
+     ]
+    },
+    "transition": "0.25s linear"
+   },
+   {
+    "el": "Kontak",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(28, 204, 140)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(28, 204, 140)"
+     ]
+    },
+    "transition": "0.25s linear"
+   },
+   {
+    "el": "ARTIKEL\nPandangan Ulama terkait Maulid N",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "ARTIKEL\nNuansa Kesufian dalam Kehidupan ",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "BERITA\nKuliah Syariah Datangkan Assoc. P",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 16,
+  "stickyBottom": true
+ }
+}

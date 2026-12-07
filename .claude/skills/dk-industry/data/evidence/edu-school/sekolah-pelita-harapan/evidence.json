@@ -1,0 +1,239 @@
+{
+ "url": "https://www.sph.edu",
+ "slug": "www-sph-edu",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Christian International School in Indonesia | SPH",
+ "description": "Christian international school in Indonesia offering IB & Cambridge programs from preschool to high school. Learn more about our programs here!",
+ "lang": "en",
+ "docHeight": 8719,
+ "sections": [],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Christian School with International Curriculum in Indonesia",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Transforming Minds and Hearts to Bless the Nation",
+   "px": 80
+  },
+  {
+   "tag": "h2",
+   "text": "SPH at a Glance",
+   "px": 56
+  },
+  {
+   "tag": "h2",
+   "text": "Strong Foundations in Christ for Lifelong Impact",
+   "px": 56
+  },
+  {
+   "tag": "h2",
+   "text": "Learning Journey",
+   "px": 56
+  },
+  {
+   "tag": "h3",
+   "text": "Early Childhood Education",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "Primary School",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "Middle School",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "High School",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Five Campuses,",
+   "px": 56
+  },
+  {
+   "tag": "h2",
+   "text": "One Mission",
+   "px": 56
+  },
+  {
+   "tag": "h3",
+   "text": "Lippo Village",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "Sentul City",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "Lippo Cikarang",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "Kemang Village",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "Pluit Village",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "Discover Our Stories of Impact",
+   "px": 56
+  },
+  {
+   "tag": "h3",
+   "text": "Mrs. Veronica",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "Nadia",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "Amelie-Anne",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "Our Graduates Around the Globe",
+   "px": 56
+  },
+  {
+   "tag": "h2",
+   "text": "Recent Blog Posts",
+   "px": 56
+  }
+ ],
+ "nav": [],
+ "ctas": [],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 46,
+  "withAlt": 39,
+  "lazy": 41,
+  "svgInline": 3,
+  "video": 1,
+  "sample": [
+   {
+    "src": "https://framerusercontent.com/images/IDjSpRG55Vk854fTLultHHFE.png?scale-down-to=512&width=2500&height=807",
+    "w": 170,
+    "h": 55,
+    "alt": "Christian International School Indonesia"
+   },
+   {
+    "src": "https://framerusercontent.com/images/ty1C8gJnX1bP5oelx62cA7sSluY.svg?width=40&height=40",
+    "w": 40,
+    "h": 40,
+    "alt": "icon entry point for Site Search"
+   },
+   {
+    "src": "https://framerusercontent.com/images/OPFx9C4oVQriDRRD2lvdrKjrfKw.webp?width=48&height=48",
+    "w": 24,
+    "h": 24,
+    "alt": ""
+   },
+   {
+    "src": "https://framerusercontent.com/images/XNIMWXE1TT96tdfeW6PJa9Bm5r4.webp?scale-down-to=512&width=960&height=642",
+    "w": 450,
+    "h": 320,
+    "alt": "Early Childhood Education"
+   },
+   {
+    "src": "https://framerusercontent.com/images/nfwCwwi729oKLgvXAdnLo8UWWkE.webp?scale-down-to=512&width=1200&height=800",
+    "w": 450,
+    "h": 320,
+    "alt": "Primary School"
+   },
+   {
+    "src": "https://framerusercontent.com/images/mt0Hz9G2iYd1HZxyUnLaDFebLk.webp?scale-down-to=512&width=1920&height=1280",
+    "w": 450,
+    "h": 320,
+    "alt": "Middle School"
+   },
+   {
+    "src": "https://framerusercontent.com/images/BpHkgZcZDO9p5bm04bCSeiaIE.webp?scale-down-to=512&width=1200&height=800",
+    "w": 450,
+    "h": 320,
+    "alt": "High School"
+   },
+   {
+    "src": "https://framerusercontent.com/images/OpDw0ixxMKLyfHWYCeStAL5Ar0U.jpg?width=587&height=601",
+    "w": 213,
+    "h": 300,
+    "alt": "overview lippo village"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Host Grotesk",
+  "headingPx": 24,
+  "headingWeight": "400",
+  "headingTransform": "none",
+  "body": "Host Grotesk",
+  "bodyPx": 16,
+  "mono": [],
+  "ratio": 1.5
+ },
+ "colors": {
+  "bodyBg": "rgb(250, 250, 245)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(0, 0, 238)",
+  "primaryCta": ""
+ },
+ "surface": {
+  "radii": [
+   "4px x35",
+   "10px x1"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 4,
+  "cssAnimationRules": 6,
+  "keyframes": 2,
+  "keyframeNames": [
+   "__framer-blink-input",
+   "__framer-editorbar-spinner-spin"
+  ],
+  "transitionProps": [
+   "color x1",
+   "opacity x1",
+   "unset x1",
+   "overflow x1"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 0,
+  "libs": [
+   "Framer Motion",
+   "Lenis/Locomotive"
+  ],
+  "videoAutoplay": 1,
+  "stickyElements": 1,
+  "scrollRevealElements": 40,
+  "hoverProbe": []
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 18,
+  "stickyBottom": false
+ }
+}

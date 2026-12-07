@@ -1,0 +1,128 @@
+{
+ "url": "https://www.alodokter.com",
+ "slug": "www-alodokter-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Alodokter - Info Kesehatan, Booking dan Chat Dokter",
+ "description": "App Kesehatan No. 1 di Indonesia. Dapatkan Info Kesehatan Terlengkap, Booking Online Rumah Sakit & Dokter, Chat Dokter 24 jam, dan Apotek Online Instan Diskon Ongkir.",
+ "lang": "id",
+ "docHeight": 3157,
+ "sections": [],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "Artikel Kesehatan",
+   "px": 16
+  }
+ ],
+ "nav": [
+  "Nutrisi",
+  "Diabetes",
+  "Jantung",
+  "Kesehatan Mulut",
+  "Kolesterol Tinggi",
+  "Diet",
+  "Kecantikan",
+  "Kulit",
+  "Kehamilan",
+  "Bayi",
+  "Demam"
+ ],
+ "ctas": [],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 0,
+  "withAlt": 0,
+  "lazy": 0,
+  "svgInline": 0,
+  "video": 0,
+  "sample": []
+ },
+ "fonts": {
+  "heading": "Lato",
+  "headingPx": 16,
+  "headingWeight": "700",
+  "headingTransform": "none",
+  "body": "Lato",
+  "bodyPx": 16,
+  "mono": [],
+  "ratio": 1
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(53, 112, 210)",
+  "primaryCta": ""
+ },
+ "surface": {
+  "radii": [
+   "100px x11"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 0,
+  "cssAnimationRules": 1,
+  "keyframes": 1,
+  "keyframeNames": [
+   "loading"
+  ],
+  "transitionProps": [],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 1,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "Login",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Nutrisi",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Diabetes",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Jantung",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Kesehatan Mulut",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Kolesterol Tinggi",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Diet",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Kecantikan",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 16,
+  "stickyBottom": false
+ }
+}

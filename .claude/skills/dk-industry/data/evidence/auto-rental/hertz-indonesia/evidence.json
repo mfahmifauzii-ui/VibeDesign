@@ -1,0 +1,357 @@
+{
+ "url": "https://www.hertz.co.id",
+ "slug": "www-hertz-co-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Hertz Car Hire: Car rental, Van Hire in UK, Europe & Worldwide",
+ "description": "Book car hire & van hire directly with Hertz car rental agency Online.Special offers & discounts available in 8000 locations of UK, Europe and worldwide.",
+ "lang": "id-ID",
+ "docHeight": 2500,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "",
+   "top": 0,
+   "height": 2500,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "cc-window f-cc-pref-window cc-banner cc-type-opt-in cc-theme",
+   "top": 764,
+   "height": 180,
+   "heading": "",
+   "words": 117,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 3
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "animated-background",
+   "top": 0,
+   "height": 1593,
+   "heading": "Memesan Mobil",
+   "words": 182,
+   "images": 19,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 14,
+   "buttons": 8
+  },
+  {
+   "i": 3,
+   "tag": "button",
+   "cls": "cmp-revoke-consent",
+   "top": 1593,
+   "height": 20,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Sewa Mobil Hertz. Ayo pergi!",
+   "px": 50
+  }
+ ],
+ "nav": [
+  "Penawaran Khusus",
+  "Lokasi",
+  "Hertz Gold+",
+  "Panduan Kendaraan",
+  "Produk & Layanan",
+  "Menyetir dengan Sopir",
+  "Reservations",
+  "Modify/Cancel",
+  "Penawaran Khusus",
+  "Join / Gold Overview",
+  "ID/ID"
+ ],
+ "ctas": [
+  {
+   "text": "Accept Cookies",
+   "bg": "rgb(48, 141, 255)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 34,
+   "above": true
+  },
+  {
+   "text": "Decline Cookies",
+   "bg": "rgb(48, 141, 255)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 34,
+   "above": true
+  },
+  {
+   "text": "Manage my Cookies",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(34, 34, 34)",
+   "radius": "0px",
+   "h": 32,
+   "above": true
+  },
+  {
+   "text": "Masuk/Daftar",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "Lanjutkan",
+   "bg": "rgb(255, 204, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "2px",
+   "h": 93,
+   "above": true
+  },
+  {
+   "text": "Daftar",
+   "bg": "rgb(255, 204, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "2px",
+   "h": 65,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "select-one",
+     "name": "new-locSelect",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "pickupLocation",
+     "ph": "",
+     "label": "Lokasi Pengambilan",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "checkbox",
+     "name": "returnAtDifferentLocationCheckbox",
+     "ph": "",
+     "label": "Kembalikan mobil ke lokasi hertz yang la",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "dropoffLocation",
+     "ph": "",
+     "label": "Lokasi drop-off",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "select-one",
+     "name": "pickupTime",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "select-one",
+     "name": "dropoffTime",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "pickupDay",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "dropoffDay",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "select-one",
+     "name": "selectedCarType",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": ""
+  }
+ ],
+ "images": {
+  "count": 10,
+  "withAlt": 2,
+  "lazy": 0,
+  "svgInline": 1,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://images.hertz.com/misc/overlay/hertz-logo-black.png",
+    "w": 96,
+    "h": 35,
+    "alt": ""
+   },
+   {
+    "src": "https://images.hertz.com/content/Intl/Misc/calendar.svg",
+    "w": 16,
+    "h": 21,
+    "alt": ""
+   },
+   {
+    "src": "https://images.hertz.com/content/Intl/Misc/car.svg",
+    "w": 16,
+    "h": 21,
+    "alt": ""
+   },
+   {
+    "src": "https://images.hertz.com/content/Intl/Misc/tag.svg",
+    "w": 16,
+    "h": 22,
+    "alt": ""
+   },
+   {
+    "src": "https://images.hertz.com/content/Intl/Misc/user.svg",
+    "w": 16,
+    "h": 22,
+    "alt": ""
+   },
+   {
+    "src": "https://images.hertz.com/content/Intl/Misc/globe.svg",
+    "w": 16,
+    "h": 21,
+    "alt": "Change Dialect"
+   },
+   {
+    "src": "https://images.hertz.com/content/dam/irac/Overlay/enUS/misc/infoIcon.png",
+    "w": 20,
+    "h": 20,
+    "alt": "Info"
+   },
+   {
+    "src": "https://images.hertz.com/content/dam/irac/Overlay/Asia/tiles/BlackFriday26_ID.jpg",
+    "w": 300,
+    "h": 250,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Open Sans",
+  "headingPx": 50,
+  "headingWeight": "400",
+  "headingTransform": "none",
+  "body": "Open Sans",
+  "bodyPx": 14,
+  "mono": [],
+  "ratio": 3.6
+ },
+ "colors": {
+  "bodyBg": "rgb(243, 244, 248)",
+  "bodyText": "rgb(34, 34, 34)",
+  "link": "rgb(34, 34, 34)",
+  "primaryCta": "rgb(48, 141, 255)"
+ },
+ "surface": {
+  "radii": [
+   "2px x2"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 25,
+  "cssAnimationRules": 1,
+  "keyframes": 2,
+  "keyframeNames": [
+   "checkmark-enter",
+   "checkmark-enter"
+  ],
+  "transitionProps": [
+   "all x8",
+   "opacity x5",
+   "padding-top x4",
+   "margin-top x2"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 5,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 1,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "Accept Cookies",
+    "changes": {
+     "backgroundColor": [
+      "rgb(48, 141, 255)",
+      "rgb(86, 179, 255)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Decline Cookies",
+    "changes": {
+     "backgroundColor": [
+      "rgb(48, 141, 255)",
+      "rgb(86, 179, 255)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Manage my Cookies",
+    "changes": {
+     "textDecorationLine": [
+      "none",
+      "underline"
+     ]
+    },
+    "transition": "0.003s ease-in-out"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 30,
+  "stickyBottom": true
+ }
+}

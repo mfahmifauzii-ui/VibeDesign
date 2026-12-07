@@ -1,0 +1,137 @@
+{
+ "url": "https://www.goapotik.com",
+ "slug": "www-goapotik-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "GoApotik | Apotik Online Lengkap dan Tepercaya",
+ "description": "GoApotik adalah apotik online terpercaya dengan obat, vitamin, suplemen, dan produk kesehatan lengkap. Pengiriman cepat, mudah, dan aman untuk keluarga Anda.",
+ "lang": "id",
+ "docHeight": 800,
+ "sections": [],
+ "headings": [],
+ "nav": [],
+ "ctas": [
+  {
+   "text": "Belanja Sekarang",
+   "bg": "rgb(0, 92, 185)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "9999px",
+   "h": 37,
+   "above": true
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 6,
+  "withAlt": 6,
+  "lazy": 6,
+  "svgInline": 0,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://www.goapotik.com/_next/static/media/logo-goapotik.ae3afa0b.svg",
+    "w": 108,
+    "h": 28,
+    "alt": "goapotik logo"
+   },
+   {
+    "src": "https://www.goapotik.com/_next/static/media/lang-id.8be389ca.svg",
+    "w": 20,
+    "h": 24,
+    "alt": "langid"
+   },
+   {
+    "src": "https://www.goapotik.com/_next/static/media/arrow-down.f81ec42b.svg",
+    "w": 17,
+    "h": 24,
+    "alt": "arrow"
+   },
+   {
+    "src": "https://www.goapotik.com/assets/image/home/cheap.svg",
+    "w": 64,
+    "h": 64,
+    "alt": "trusted"
+   },
+   {
+    "src": "https://www.goapotik.com/assets/image/home/arrow-rights.svg",
+    "w": 32,
+    "h": 32,
+    "alt": "arrow"
+   },
+   {
+    "src": "https://www.goapotik.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fmouse-scroll.48482229.webp&w=32&q=75",
+    "w": 24,
+    "h": 24,
+    "alt": "goapotik icon scroll"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "",
+  "headingPx": 0,
+  "headingWeight": "",
+  "headingTransform": "",
+  "body": "Poppins",
+  "bodyPx": 16,
+  "mono": [],
+  "ratio": 0
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(30, 30, 30)",
+  "link": "rgb(30, 30, 30)",
+  "primaryCta": "rgb(0, 92, 185)"
+ },
+ "surface": {
+  "radii": [
+   "9999px x1"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 22,
+  "cssAnimationRules": 37,
+  "keyframes": 36,
+  "keyframeNames": [
+   "Toastify__trackProgress",
+   "Toastify__bounceInRight",
+   "Toastify__bounceOutRight",
+   "Toastify__bounceInLeft",
+   "Toastify__bounceOutLeft",
+   "Toastify__bounceInUp",
+   "Toastify__bounceOutUp",
+   "Toastify__bounceInDown",
+   "Toastify__bounceOutDown",
+   "Toastify__zoomIn",
+   "Toastify__zoomOut",
+   "Toastify__flipIn"
+  ],
+  "transitionProps": [
+   "all x10",
+   "transform x7",
+   "opacity x7",
+   "box-shadow x3"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "Belanja Sekarang",
+    "changes": {},
+    "transition": "0.2s cubic-bezier(0.4, 0, 0.2, 1)"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 16,
+  "stickyBottom": false
+ }
+}

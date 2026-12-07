@@ -1,0 +1,399 @@
+{
+ "url": "https://dalwatravel.com",
+ "slug": "dalwatravel-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Dalwa Travel",
+ "description": "",
+ "lang": "",
+ "docHeight": 3857,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "hero_area",
+   "top": 0,
+   "height": 864,
+   "heading": "Kesempurnaan Ibadah Anda, Harapan Kami",
+   "words": 27,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 7,
+   "buttons": 6
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "why_section layout_padding",
+   "top": 864,
+   "height": 1126,
+   "heading": "Mengapa Harus Bersama Kami?",
+   "words": 151,
+   "images": 0,
+   "svgs": 5,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "product_section layout_padding",
+   "top": 1990,
+   "height": 801,
+   "heading": "Momen Perjalanan Kami",
+   "words": 9,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 1,
+   "buttons": 1
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "client_section layout_padding",
+   "top": 2791,
+   "height": 608,
+   "heading": "Cerita Jamaah",
+   "words": 41,
+   "images": 5,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 4,
+   "tag": "footer",
+   "cls": "",
+   "top": 3399,
+   "height": 382,
+   "heading": "",
+   "words": 30,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "div",
+   "cls": "footer_bottom",
+   "top": 3782,
+   "height": 59,
+   "heading": "",
+   "words": 16,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Kesempurnaan Ibadah Anda, Harapan Kami",
+   "px": 56
+  },
+  {
+   "tag": "h2",
+   "text": "Mengapa Harus Bersama Kami?",
+   "px": 56
+  },
+  {
+   "tag": "h3",
+   "text": "Momen Perjalanan Kami",
+   "px": 42
+  },
+  {
+   "tag": "h2",
+   "text": "Cerita Jamaah",
+   "px": 56
+  }
+ ],
+ "nav": [
+  "BERANDA (CURRENT)",
+  "PRODUK",
+  "GALERI",
+  "ARTIKEL",
+  "CONTACT",
+  "ABOUT US"
+ ],
+ "ctas": [
+  {
+   "text": "PRODUK",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(19, 19, 19)",
+   "radius": "5px",
+   "h": 34,
+   "above": true
+  },
+  {
+   "text": "GALERI",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(19, 19, 19)",
+   "radius": "5px",
+   "h": 34,
+   "above": true
+  },
+  {
+   "text": "ABOUT US",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(19, 19, 19)",
+   "radius": "5px",
+   "h": 34,
+   "above": true
+  },
+  {
+   "text": "KOSULTASI SEKARANG",
+   "bg": "rgb(247, 68, 78)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "30px",
+   "h": 52,
+   "above": true
+  },
+  {
+   "text": "LIHAT PAKET",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "30px",
+   "h": 52,
+   "above": true
+  },
+  {
+   "text": "Previous",
+   "bg": "rgb(0, 64, 124)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "100%",
+   "h": 50,
+   "above": false
+  },
+  {
+   "text": "Next",
+   "bg": "rgb(0, 64, 124)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "100%",
+   "h": 50,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 6,
+  "withAlt": 6,
+  "lazy": 0,
+  "svgInline": 5,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://dalwatravel.com/images/logo.png",
+    "w": 250,
+    "h": 64,
+    "alt": "#"
+   },
+   {
+    "src": "https://dalwatravel.com/admin/img/banner/685df95643147-about-us.jpg",
+    "w": 1280,
+    "h": 720,
+    "alt": "Background Slide"
+   },
+   {
+    "src": "https://dalwatravel.com/admin/img/banner/685df95642dc4-Haji%20Plus%202023.jpg",
+    "w": 555,
+    "h": 369,
+    "alt": "Gambar Utama Slide"
+   },
+   {
+    "src": "https://dalwatravel.com/admin/img/album/6a9688fce2a17-IMG_20260721_050933.jpg",
+    "w": 350,
+    "h": 263,
+    "alt": "Umroh 21 Juli 2026"
+   },
+   {
+    "src": "https://dalwatravel.com/admin/images/testimoni/685ded9f54d57-Farah%20Alisa%20Bina.jpg",
+    "w": 150,
+    "h": 100,
+    "alt": "Farah Alisa Bina"
+   },
+   {
+    "src": "https://dalwatravel.com/images/logo.png",
+    "w": 210,
+    "h": 54,
+    "alt": "#"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Playfair Display",
+  "headingPx": 56,
+  "headingWeight": "700",
+  "headingTransform": "none",
+  "body": "Montserrat",
+  "bodyPx": 18,
+  "mono": [],
+  "ratio": 3.1
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(12, 12, 12)",
+  "link": "rgb(0, 123, 255)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "5px x6",
+   "30px x2",
+   "15px x2",
+   "100% x2"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0.25) 0px 15px 35px 0px x1",
+   "rgba(0, 0, 0, 0.08) 0px 4px 15px 0px x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 45,
+  "cssAnimationRules": 7,
+  "keyframes": 9,
+  "keyframeNames": [
+   "progress-bar-stripes",
+   "progress-bar-stripes",
+   "spinner-border",
+   "spinner-border",
+   "spinner-grow",
+   "spinner-grow",
+   "fa-spin",
+   "fa-spin",
+   "fadeInAnimation"
+  ],
+  "transitionProps": [
+   "all x16",
+   "none x14",
+   "border-color x6",
+   "box-shadow x6"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "A.navbar-brand",
+    "changes": {
+     "color": [
+      "rgb(0, 123, 255)",
+      "rgb(0, 0, 0)"
+     ],
+     "borderColor": [
+      "rgb(0, 123, 255)",
+      "rgb(0, 0, 0)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "BERANDA\n(CURRENT)",
+    "changes": {},
+    "transition": "0.3s"
+   },
+   {
+    "el": "PRODUK",
+    "changes": {
+     "color": [
+      "rgb(19, 19, 19)",
+      "rgb(0, 64, 124)"
+     ],
+     "borderColor": [
+      "rgb(19, 19, 19)",
+      "rgb(0, 64, 124)"
+     ]
+    },
+    "transition": "0.3s"
+   },
+   {
+    "el": "GALERI",
+    "changes": {
+     "color": [
+      "rgb(19, 19, 19)",
+      "rgb(0, 64, 124)"
+     ],
+     "borderColor": [
+      "rgb(19, 19, 19)",
+      "rgb(0, 64, 124)"
+     ]
+    },
+    "transition": "0.3s"
+   },
+   {
+    "el": "ARTIKEL",
+    "changes": {
+     "color": [
+      "rgb(19, 19, 19)",
+      "rgb(0, 64, 124)"
+     ],
+     "borderColor": [
+      "rgb(19, 19, 19)",
+      "rgb(0, 64, 124)"
+     ]
+    },
+    "transition": "0.3s"
+   },
+   {
+    "el": "CONTACT",
+    "changes": {
+     "color": [
+      "rgb(19, 19, 19)",
+      "rgb(0, 64, 124)"
+     ],
+     "borderColor": [
+      "rgb(19, 19, 19)",
+      "rgb(0, 64, 124)"
+     ]
+    },
+    "transition": "0.3s"
+   },
+   {
+    "el": "ABOUT US",
+    "changes": {
+     "color": [
+      "rgb(19, 19, 19)",
+      "rgb(0, 64, 124)"
+     ],
+     "borderColor": [
+      "rgb(19, 19, 19)",
+      "rgb(0, 64, 124)"
+     ]
+    },
+    "transition": "0.3s"
+   },
+   {
+    "el": "KOSULTASI SEKARANG",
+    "changes": {
+     "backgroundColor": [
+      "rgb(247, 68, 78)",
+      "rgba(0, 0, 0, 0)"
+     ],
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(247, 68, 78)"
+     ]
+    },
+    "transition": "0.3s"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 56,
+  "stickyBottom": false
+ }
+}

@@ -1,0 +1,459 @@
+{
+ "url": "https://www.trac.astra.co.id/",
+ "slug": "www-trac-astra-co-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Liburan Akhir Tahun Rental Mobil Mulai Rp400 ribuan di TRAC",
+ "description": "Promo rental mobil untuk liburan akhir tahun mulai Rp400 ribuan per hari di TRAC, armada terawat, pengemudi profesional, aman dan nyaman untuk keluarga. Pesan sekarang!",
+ "lang": "id",
+ "docHeight": 6330,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "footer",
+   "cls": "pb-10 bg-[#F9F9F9] z-[51] relative",
+   "top": 5909,
+   "height": 421,
+   "heading": "",
+   "words": 67,
+   "images": 2,
+   "svgs": 5,
+   "bgImage": false,
+   "cards": 5,
+   "buttons": 1
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "Promo Spesial untuk Anda",
+   "px": 48
+  },
+  {
+   "tag": "h3",
+   "text": "Sunset Phinisi Trip Makassar mulai Rp 1 Jutaan",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "TRAC x Astra Half Marathon 2026: Rental Mobil Diskon Rp100.000",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "TRAC November Deals: Rental Mobil mulai Rp200 Ribuan",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Promo Nataru: Sewa Mobil Harian, Bulanan dan Sewa Bus TRAC Diskon hingga 25%",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "TRAC x Wonderful Indonesia: Diskon Rp100.000 untuk Sewa Mobil",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "TRAC Flash Deal Double Promo: Sewa Mobil Mulai Rp200 Ribuan",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "TRACxBank Saqu: Transaksi di TRAC Dapat Cashback hingga Rp500,000",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Spesial HUT ke-40, Layanan TRAC Diskon hingga 40%",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Diskon hingga Rp100,000 Airport Transfer TRAC di Bandara Jogja & Semarang",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Promo Harpelnas 2026: Rental Mobil & Sewa Bus TRAC mulai Rp199,000",
+   "px": 20
+  },
+  {
+   "tag": "h1",
+   "text": "Rental Kendaraan Terbaik Untuk Semua Kebutuhan Perjalanan",
+   "px": 48
+  }
+ ],
+ "nav": [],
+ "ctas": [
+  {
+   "text": "ID",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(75, 85, 99)",
+   "radius": "0px",
+   "h": 32,
+   "above": true
+  },
+  {
+   "text": "Personal",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "6px",
+   "h": 32,
+   "above": true
+  },
+  {
+   "text": "Personal Belum login",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 54,
+   "above": true
+  },
+  {
+   "text": "Bisnis Belum login",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 54,
+   "above": true
+  },
+  {
+   "text": "Masuk / Daftar TRACtoGo",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(67, 136, 238)",
+   "radius": "6px",
+   "h": 46,
+   "above": true
+  },
+  {
+   "text": "TRAC Car Rental",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 53,
+   "above": true
+  },
+  {
+   "text": "TRAC Airport Transfer",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(67, 136, 238)",
+   "radius": "8px",
+   "h": 53,
+   "above": true
+  },
+  {
+   "text": "TRAC Bus Rental",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(67, 136, 238)",
+   "radius": "8px",
+   "h": 53,
+   "above": true
+  },
+  {
+   "text": "TRAC Attractions",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(67, 136, 238)",
+   "radius": "8px",
+   "h": 53,
+   "above": true
+  },
+  {
+   "text": "Scheduled",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 54,
+   "above": true
+  },
+  {
+   "text": "Pick up now",
+   "bg": "rgb(240, 246, 254)",
+   "color": "rgb(158, 158, 158)",
+   "radius": "0px",
+   "h": 54,
+   "above": true
+  },
+  {
+   "text": "Jam",
+   "bg": "rgb(240, 246, 254)",
+   "color": "rgb(67, 136, 238)",
+   "radius": "9999px",
+   "h": 42,
+   "above": true
+  },
+  {
+   "text": "Harian",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(158, 158, 158)",
+   "radius": "9999px",
+   "h": 42,
+   "above": true
+  },
+  {
+   "text": "Cari",
+   "bg": "rgb(67, 136, 238)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 54,
+   "above": false
+  },
+  {
+   "text": "PRIBADI",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(244, 121, 32)",
+   "radius": "0px",
+   "h": 54,
+   "above": false
+  },
+  {
+   "text": "BISNIS",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(107, 114, 128)",
+   "radius": "0px",
+   "h": 54,
+   "above": false
+  },
+  {
+   "text": "Mobil Penumpang",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(244, 121, 32)",
+   "radius": "0px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "Bus",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(244, 121, 32)",
+   "radius": "0px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "4WD",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(244, 121, 32)",
+   "radius": "0px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "Mobil Komersial",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(244, 121, 32)",
+   "radius": "0px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "Truk",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(244, 121, 32)",
+   "radius": "0px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "Motor",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(244, 121, 32)",
+   "radius": "0px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "Lewati",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 32,
+   "above": true
+  },
+  {
+   "text": "Lewati",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(67, 136, 238)",
+   "radius": "0px",
+   "h": 32,
+   "above": true
+  },
+  {
+   "text": "Lanjut",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 32,
+   "above": true
+  },
+  {
+   "text": "Lanjut",
+   "bg": "rgb(67, 136, 238)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "6px",
+   "h": 32,
+   "above": true
+  }
+ ],
+ "prices": [
+  "Rp 1 Juta",
+  "Rp100.000",
+  "Rp200 Ribu",
+  "Rp500,000",
+  "Rp100,000",
+  "Rp199,000"
+ ],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "text",
+     "name": "",
+     "ph": "Masukan alamat email anda ",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": ""
+  }
+ ],
+ "images": {
+  "count": 69,
+  "withAlt": 54,
+  "lazy": 3,
+  "svgInline": 61,
+  "video": 0,
+  "sample": [
+   {
+    "src": "data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2724%27%20height=%2724%27/%3e",
+    "w": 24,
+    "h": 24,
+    "alt": ""
+   },
+   {
+    "src": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+    "w": 24,
+    "h": 24,
+    "alt": ""
+   },
+   {
+    "src": "data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2724%27%20height=%2724%27/%3e",
+    "w": 24,
+    "h": 24,
+    "alt": ""
+   },
+   {
+    "src": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+    "w": 24,
+    "h": 24,
+    "alt": ""
+   },
+   {
+    "src": "data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2724%27%20height=%2724%27/%3e",
+    "w": 24,
+    "h": 24,
+    "alt": ""
+   },
+   {
+    "src": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+    "w": 24,
+    "h": 24,
+    "alt": ""
+   },
+   {
+    "src": "data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2724%27%20height=%2724%27/%3e",
+    "w": 24,
+    "h": 24,
+    "alt": ""
+   },
+   {
+    "src": "https://www.trac.astra.co.id/_next/image?url=%2Fimages%2FIconAccountActive.svg&w=32&q=75",
+    "w": 24,
+    "h": 24,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Montserrat",
+  "headingPx": 48,
+  "headingWeight": "700",
+  "headingTransform": "none",
+  "body": "Montserrat",
+  "bodyPx": 14,
+  "mono": [],
+  "ratio": 3.4
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(0, 0, 0)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "16px x9",
+   "6px x5",
+   "8px x5",
+   "24px x2"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0.1) 0px 0px 10px 0px x9",
+   "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0 x2"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 22,
+  "cssAnimationRules": 5,
+  "keyframes": 9,
+  "keyframeNames": [
+   "fadeOut",
+   "flyIn",
+   "spin",
+   "slide-in",
+   "slide-out",
+   "swiper-preloader-spin",
+   "scroll",
+   "joyride-beacon-inner",
+   "joyride-beacon-outer"
+  ],
+  "transitionProps": [
+   "all x10",
+   "transform x5",
+   "opacity x4",
+   "color x3"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 3,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 1,
+  "hoverProbe": [
+   {
+    "el": "ID",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Lewati",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Lanjut",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 18,
+  "stickyBottom": false
+ }
+}

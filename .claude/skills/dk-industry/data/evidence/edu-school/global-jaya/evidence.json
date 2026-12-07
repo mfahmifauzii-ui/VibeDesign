@@ -1,0 +1,428 @@
+{
+ "url": "https://www.globaljaya.com",
+ "slug": "www-globaljaya-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Global Jaya School | IB Continuum School in Indonesia",
+ "description": "Global Jaya School is a prestigious International Baccalaureate Continuum School in Indonesia, offering PYP, MYP, and DP. Inquire today!",
+ "lang": "",
+ "docHeight": 4024,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "jub-block header-5 header-extra-class",
+   "top": 619,
+   "height": 108,
+   "heading": "",
+   "words": 8,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 6,
+   "buttons": 1
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "jub-block countdown-3 ",
+   "top": -2,
+   "height": 794,
+   "heading": "GATEWAY TO THE WORLD",
+   "words": 39,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "section-title spacing-bot-none    ",
+   "top": 194,
+   "height": 250,
+   "heading": "",
+   "words": 1,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "jub-block content-2 ",
+   "top": 792,
+   "height": 951,
+   "heading": "",
+   "words": 181,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 3,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "jub-block content-1 container-shadow",
+   "top": 1678,
+   "height": 573,
+   "heading": "AN INTERNATIONAL BACCALAUREATE CONTINUUM SCHOOL",
+   "words": 54,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "jub-block content-2 ",
+   "top": 2251,
+   "height": 356,
+   "heading": "A MILESTONE TO GLOBAL OPPORTUNITIES",
+   "words": 43,
+   "images": 40,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "jub-block content-2 side-gradient",
+   "top": 2607,
+   "height": 1050,
+   "heading": "GLOBAL RECOGNITION",
+   "words": 57,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "jub-block container-slideshow-1 news-updates-container",
+   "top": 2982,
+   "height": 540,
+   "heading": "SAT",
+   "words": 172,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 4
+  },
+  {
+   "i": 8,
+   "tag": "section",
+   "cls": "jub-block content-2 rotating-image",
+   "top": 3497,
+   "height": 374,
+   "heading": "CONNECT WITH US",
+   "words": 20,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 9,
+   "tag": "section",
+   "cls": "jub-block content-2 footer-shadow",
+   "top": 3871,
+   "height": 153,
+   "heading": "",
+   "words": 24,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "GATEWAY TO THE WORLD",
+   "px": 34
+  },
+  {
+   "tag": "h3",
+   "text": "AN INTERNATIONAL BACCALAUREATE CONTINUUM SCHOOL",
+   "px": 26
+  },
+  {
+   "tag": "h2",
+   "text": "A MILESTONE TO GLOBAL OPPORTUNITIES",
+   "px": 34
+  },
+  {
+   "tag": "h2",
+   "text": "GLOBAL RECOGNITION",
+   "px": 34
+  },
+  {
+   "tag": "h2",
+   "text": "NEWS UPDATES",
+   "px": 34
+  },
+  {
+   "tag": "h3",
+   "text": "SAT",
+   "px": 26
+  },
+  {
+   "tag": "h3",
+   "text": "THE 2025-2026 GLOBAL JAYA SCHOOL ANNUAL REPORT IS HERE!",
+   "px": 26
+  },
+  {
+   "tag": "h3",
+   "text": "SCHOOL TOUR",
+   "px": 26
+  },
+  {
+   "tag": "h2",
+   "text": "CONNECT WITH US",
+   "px": 34
+  }
+ ],
+ "nav": [
+  "About",
+  "Learning",
+  "Life",
+  "Community",
+  "Admission",
+  "Services and Facilities"
+ ],
+ "ctas": [
+  {
+   "text": "Learn More",
+   "bg": "rgb(237, 30, 37)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "Enrol Now",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(255, 255, 255, 0.87)",
+   "radius": "50px",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "Learn More",
+   "bg": "rgb(237, 30, 37)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 38,
+   "above": false
+  },
+  {
+   "text": "Learn More",
+   "bg": "rgb(237, 30, 37)",
+   "color": "rgba(255, 255, 255, 0.87)",
+   "radius": "50px",
+   "h": 38,
+   "above": false
+  },
+  {
+   "text": "Register Now",
+   "bg": "rgb(237, 30, 37)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 45,
+   "above": false
+  },
+  {
+   "text": "English",
+   "bg": "rgb(237, 30, 37)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 45,
+   "above": false
+  },
+  {
+   "text": "Bahasa",
+   "bg": "rgb(237, 30, 37)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 45,
+   "above": false
+  },
+  {
+   "text": "Make an Appointment",
+   "bg": "rgb(237, 30, 37)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Read KONTAK",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(237, 30, 37)",
+   "radius": "50px",
+   "h": 38,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "text",
+     "name": "menu-search",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "recaptcha_response",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": ""
+  }
+ ],
+ "images": {
+  "count": 67,
+  "withAlt": 67,
+  "lazy": 2,
+  "svgInline": 0,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://www.globaljaya.com/media/jub/images/default/GJS---White-01.png",
+    "w": 150,
+    "h": 71,
+    "alt": "Global Jaya School"
+   },
+   {
+    "src": "https://cdn.gtranslate.net/flags/24/en.png",
+    "w": 24,
+    "h": 24,
+    "alt": "en"
+   },
+   {
+    "src": "https://cdn.gtranslate.net/flags/24/id.png",
+    "w": 24,
+    "h": 24,
+    "alt": "id"
+   },
+   {
+    "src": "https://www.globaljaya.com/media/jub/images/default/blank_transparent.png",
+    "w": 444,
+    "h": 250,
+    "alt": "Your image"
+   },
+   {
+    "src": "https://www.globaljaya.com/media/jub/images/default/Asset-1SchoolTour-360.png",
+    "w": 59,
+    "h": 42,
+    "alt": "School Tour"
+   },
+   {
+    "src": "https://www.globaljaya.com/media/jub/images/default/pge-lite.jpg",
+    "w": 350,
+    "h": 280,
+    "alt": "Your image"
+   },
+   {
+    "src": "https://www.globaljaya.com/media/jub/images/default/3593-lite-2.jpg",
+    "w": 350,
+    "h": 280,
+    "alt": "Your image"
+   },
+   {
+    "src": "https://www.globaljaya.com/media/jub/images/default/3615-lite.jpg",
+    "w": 350,
+    "h": 280,
+    "alt": "Your image"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Helvetica",
+  "headingPx": 34,
+  "headingWeight": "600",
+  "headingTransform": "none",
+  "body": "Helvetica",
+  "bodyPx": 16,
+  "mono": [],
+  "ratio": 2.1
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(66, 66, 66)",
+  "link": "rgb(66, 66, 66)",
+  "primaryCta": "rgb(237, 30, 37)"
+ },
+ "surface": {
+  "radii": [
+   "50px x9",
+   "10px x3"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0) 0px 0px 1px 0px x3"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 223,
+  "cssAnimationRules": 157,
+  "keyframes": 303,
+  "keyframeNames": [
+   "joomla-alert-fade-in",
+   "joomla-alert-fade-out",
+   "fa-beat",
+   "fa-bounce",
+   "fa-fade",
+   "fa-beat-fade",
+   "fa-flip",
+   "fa-shake",
+   "fa-spin",
+   "progress-bar-stripes",
+   "spinner-border",
+   "spinner-grow"
+  ],
+  "transitionProps": [
+   "transform x84",
+   "none x35",
+   "color x24",
+   "box-shadow x19"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 3,
+  "libs": [
+   "Swiper"
+  ],
+  "videoAutoplay": 0,
+  "stickyElements": 1,
+  "scrollRevealElements": 52,
+  "hoverProbe": []
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 16,
+  "stickyBottom": false
+ }
+}

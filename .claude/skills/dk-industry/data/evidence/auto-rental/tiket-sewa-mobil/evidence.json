@@ -1,0 +1,464 @@
+{
+ "url": "https://www.traveloka.com/id-id/car-rental",
+ "slug": "www-traveloka-com-id-id-car-rental",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Rental Mobil Harga Murah Mulai Rp100rb/hari - Traveloka",
+ "description": "Sewa mobil lepas kunci atau dengan sopir di Jakarta, Surabaya, Jogja, Bali, Sumatra, Kalimantan & wilayah lainnya. Dapatkan promo murah!",
+ "lang": "id-id",
+ "docHeight": 7945,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "",
+   "top": 0,
+   "height": 7945,
+   "heading": "Rental dan Sewa Mobil Online Lepas Kunci dan Tanpa Sopir di Traveloka",
+   "words": 5620,
+   "images": 86,
+   "svgs": 28,
+   "bgImage": false,
+   "cards": 59,
+   "buttons": 5
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "",
+   "top": 816,
+   "height": 32,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "",
+   "top": 816,
+   "height": 32,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "div",
+   "cls": "css-1dbjc4n r-eqz5dr r-633pao r-u8s1d",
+   "top": 494,
+   "height": 24,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Rental dan Sewa Mobil Online Lepas Kunci dan Tanpa Sopir di Traveloka",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Temukan tarif carter rental mobil dan travel murah di Traveloka. Sewa harian mobil untuk berbagai wilayah di Indonesia",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Rental Mobil",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Ngurah Rai International Airport (DPS)",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Soekarno Hatta International Airport (CGK)",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Bandung Station",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Juanda International Airport (SUB)",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Yogyakarta Tugu Station",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Jakarta",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Bali",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Bandung",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Surabaya",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Yogyakarta",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Kuala Lumpur",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Sydney",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Melbourne",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Aceh Barat",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Aceh Barat Daya",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Aceh Besar",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Aceh Jaya",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Aceh Selatan",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Aceh Singkil",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Aceh Tamiang",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Aceh Tengah",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Aceh Tenggara",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Aceh Timur",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Aceh Utara",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Adelaide",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Adelaide International Airport (ADL)",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Adelaide Zoo",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Agam",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Alor",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Ambon",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Amsterdam",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Ang Thong",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Asahan",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Asmat",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Auckland",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Ayutthaya",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Balangan",
+   "px": 16
+  }
+ ],
+ "nav": [],
+ "ctas": [
+  {
+   "text": "Log In",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 48,
+   "above": true
+  },
+  {
+   "text": "Daftar",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 48,
+   "above": true
+  },
+  {
+   "text": "Cari Mobil Cari Mobil",
+   "bg": "rgb(255, 94, 31)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "6px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "Pelajari Lebih Lanjut",
+   "bg": "rgb(1, 148, 243)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "6px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Jadi Partner Traveloka",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 48,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 86,
+  "withAlt": 4,
+  "lazy": 25,
+  "svgInline": 28,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://d1785e74lyxkqq.cloudfront.net/_next/static/v4.6.0/9/97f3e7a54e9c6987283b78e016664776.svg",
+    "w": 135,
+    "h": 43,
+    "alt": ""
+   },
+   {
+    "src": "https://img.cnt.traveloka.com/tvlk/image/imageResource/2025/01/05/1736039010989-7595d02099b0647547a9e4e8ec19d408.png?tr=h-20,q-75,w-20",
+    "w": 20,
+    "h": 20,
+    "alt": ""
+   },
+   {
+    "src": "https://img.cnt.traveloka.com/tvlk/image/imageResource/2025/07/18/1752810787204-194494b6defeb6e2fe5331a263e66b4c.png?tr=h-230,q-75,w-476",
+    "w": 476,
+    "h": 230,
+    "alt": ""
+   },
+   {
+    "src": "https://d1785e74lyxkqq.cloudfront.net/_next/static/v4.6.0/b/bc7af1a40def6631573361dd4a4d5d8b.svg",
+    "w": 16,
+    "h": 16,
+    "alt": ""
+   },
+   {
+    "src": "https://d1785e74lyxkqq.cloudfront.net/_next/static/v4.6.0/d/dd5d23428e7c74b04da282cf2b93a78a.svg",
+    "w": 16,
+    "h": 16,
+    "alt": ""
+   },
+   {
+    "src": "https://d1785e74lyxkqq.cloudfront.net/_next/static/v4.6.0/3/3df85346fede5167d6d6996ab6e8ffbb.svg",
+    "w": 23,
+    "h": 23,
+    "alt": ""
+   },
+   {
+    "src": "https://d1785e74lyxkqq.cloudfront.net/_next/static/v4.6.0/a/af2be65d589477b98bbe5439f334db0e.svg",
+    "w": 23,
+    "h": 23,
+    "alt": ""
+   },
+   {
+    "src": "https://d1785e74lyxkqq.cloudfront.net/_next/static/v4.6.0/4/4deaaed992e0a2f0464f9ef66a55d0ed.svg",
+    "w": 23,
+    "h": 23,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Godwit",
+  "headingPx": 24,
+  "headingWeight": "700",
+  "headingTransform": "none",
+  "body": "MuseoSans",
+  "bodyPx": 16,
+  "mono": [],
+  "ratio": 1.5
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(0, 0, 0)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "6px x10"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 36,
+  "cssAnimationRules": 5,
+  "keyframes": 5,
+  "keyframeNames": [
+   "x1jn504y-B",
+   "x18re5ia-B",
+   "x1ixdufh-B",
+   "x132zhd8-B",
+   "xmkzvj2-B"
+  ],
+  "transitionProps": [
+   "all x19",
+   "transform x7",
+   "opacity x6",
+   "-webkit-transform x3"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 2,
+  "libs": [
+   "Swiper"
+  ],
+  "videoAutoplay": 0,
+  "stickyElements": 1,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "Log In",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Daftar",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Cari Mobil\nCari Mobil",
+    "changes": {
+     "backgroundColor": [
+      "rgb(255, 94, 31)",
+      "rgb(223, 68, 15)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Pelajari Lebih Lanjut",
+    "changes": {
+     "backgroundColor": [
+      "rgb(1, 148, 243)",
+      "rgb(0, 124, 232)"
+     ]
+    },
+    "transition": "0.1s ease-out"
+   },
+   {
+    "el": "Jadi Partner Traveloka",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 24,
+  "stickyBottom": false
+ }
+}
