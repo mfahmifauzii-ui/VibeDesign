@@ -1,0 +1,468 @@
+{
+ "url": "https://www.wysa.com",
+ "slug": "www-wysa-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Wysa - Everyday Mental Health",
+ "description": "Use Wysa to vent or just talk through negative thoughts and emotions. Let it help you cope with pandemic anxiety and lockdowns. It is anonymous, safe and free.",
+ "lang": "en",
+ "docHeight": 9134,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "",
+   "top": 0,
+   "height": 8690,
+   "heading": "We re-think how behavioral health works.",
+   "words": 1258,
+   "images": 44,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 28,
+   "buttons": 11
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "s-cookie-notification-bar",
+   "top": 1647,
+   "height": 153,
+   "heading": "",
+   "words": 24,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "ui inverted vertical footer segment",
+   "top": 8676,
+   "height": 458,
+   "heading": "",
+   "words": 44,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "We re-think how behavioral health works.",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "Care that fits every setting",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Support across the continuum",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Outcomes that matter",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Safer by design",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Always on, always there",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Human in the loop",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Trusted by millions worldwide",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Anonymous and secure",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Backed by research",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Built for scale",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Safer by design",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Always on, always there",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Human in the loop",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Trusted by millions worldwide",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Anonymous and secure",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Backed by research",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Built for scale",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Safer by design",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "11",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "105",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "45+",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "10x",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "91%",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "6 million",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "33%",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "1 billion",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Latest news",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "Wellcome Trust awards £5.3 miillion grant to Wysa Funding for digital mental health intervention for adolescent girls in India",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Wysa cited in Singapore Parliament for mental health support Named in parliamentary debate on digital mental health support for young people",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "AI-powered support nearly triples coaching session completion Peer-reviewed study published in JMIR finds significant uplift in engagement",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Wysa launches Dreamkit to expand mental health access in rural India A phygital approach to building emotional resilience in low-resource se",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Wysa named Top 10 winner at India AI Impact Summit 2026 Recognised among 1,350+ global applications in the AI for All category",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Wysa featured in Advanced Practitioner Mental Health textbook Case study for best practice in emerging digital mental health technology",
+   "px": 18
+  }
+ ],
+ "nav": [],
+ "ctas": [
+  {
+   "text": "Book Demo",
+   "bg": "rgb(231, 84, 44)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "1000px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "Learn more",
+   "bg": "rgb(231, 84, 44)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "1000px",
+   "h": 54,
+   "above": true
+  },
+  {
+   "text": "Visit April Health to learn more",
+   "bg": "rgb(205, 236, 100)",
+   "color": "rgba(0, 0, 0, 0.8)",
+   "radius": "1000px",
+   "h": 52,
+   "above": false
+  },
+  {
+   "text": "Visit Kins to learn more",
+   "bg": "rgb(231, 84, 44)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "1000px",
+   "h": 52,
+   "above": false
+  },
+  {
+   "text": "Get started",
+   "bg": "rgb(231, 84, 44)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "1000px",
+   "h": 52,
+   "above": false
+  },
+  {
+   "text": "Get started",
+   "bg": "rgb(231, 84, 44)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "1000px",
+   "h": 52,
+   "above": false
+  },
+  {
+   "text": "Get started",
+   "bg": "rgb(231, 84, 44)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "1000px",
+   "h": 52,
+   "above": false
+  },
+  {
+   "text": "Schedule a discovery call",
+   "bg": "rgb(231, 84, 44)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "1000px",
+   "h": 52,
+   "above": false
+  },
+  {
+   "text": "Accept",
+   "bg": "rgb(240, 240, 240)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 12,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 38,
+  "withAlt": 21,
+  "lazy": 0,
+  "svgInline": 0,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://custom-images.strikinglycdn.com/res/hrscywv4p/image/upload/c_limit,fl_lossy,h_300,w_300,f_auto,q_auto/4143764/325500_63061.png",
+    "w": 125,
+    "h": 60,
+    "alt": ""
+   },
+   {
+    "src": "https://custom-images.strikinglycdn.com/res/hrscywv4p/image/upload/c_limit,fl_lossy,h_9000,w_1200,f_auto,q_auto/16551177/204038_305491.png",
+    "w": 573,
+    "h": 188,
+    "alt": ""
+   },
+   {
+    "src": "https://custom-images.strikinglycdn.com/res/hrscywv4p/image/upload/c_limit,fl_lossy,h_9000,w_1200,f_auto,q_auto/16551177/840170_303534.png",
+    "w": 271,
+    "h": 217,
+    "alt": ""
+   },
+   {
+    "src": "https://custom-images.strikinglycdn.com/res/hrscywv4p/image/upload/c_limit,fl_lossy,h_9000,w_1200,f_auto,q_auto/16551177/277070_864496.png",
+    "w": 271,
+    "h": 217,
+    "alt": ""
+   },
+   {
+    "src": "https://custom-images.strikinglycdn.com/res/hrscywv4p/image/upload/c_limit,fl_lossy,h_9000,w_1200,f_auto,q_auto/16551177/66728_214463.png",
+    "w": 271,
+    "h": 217,
+    "alt": ""
+   },
+   {
+    "src": "https://custom-images.strikinglycdn.com/res/hrscywv4p/image/upload/c_limit,fl_lossy,h_9000,w_1200,f_auto,q_auto/16551177/121394_552678.png",
+    "w": 271,
+    "h": 217,
+    "alt": ""
+   },
+   {
+    "src": "https://custom-images.strikinglycdn.com/res/hrscywv4p/image/upload/c_limit,fl_lossy,h_9000,w_1200,f_auto,q_auto/16551177/686325_241974.png",
+    "w": 150,
+    "h": 75,
+    "alt": ""
+   },
+   {
+    "src": "https://custom-images.strikinglycdn.com/res/hrscywv4p/image/upload/c_limit,fl_lossy,h_9000,w_1200,f_auto,q_auto/16551177/402822_669510.png",
+    "w": 150,
+    "h": 75,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "open sans",
+  "headingPx": 28,
+  "headingWeight": "400",
+  "headingTransform": "none",
+  "body": "open sans",
+  "bodyPx": 19,
+  "mono": [
+   "open_sans"
+  ],
+  "ratio": 1.5
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(0, 0, 238)",
+  "primaryCta": "rgb(231, 84, 44)"
+ },
+ "surface": {
+  "radii": [
+   "1000px x8",
+   "8px x6",
+   "24px x3"
+  ],
+  "shadows": [
+   "rgba(255, 255, 255, 0.5) 0px 0px 1px 0px x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 50,
+  "cssAnimationRules": 229,
+  "keyframes": 273,
+  "keyframeNames": [
+   "antFadeIn",
+   "antFadeOut",
+   "antZoomIn",
+   "antZoomOut",
+   "antPickerSlideDownIn",
+   "antPickerSlideDownOut",
+   "antFadeIn",
+   "antFadeOut",
+   "antMoveDownIn",
+   "antMoveDownOut",
+   "antMoveLeftIn",
+   "antMoveLeftOut"
+  ],
+  "transitionProps": [
+   "all x14",
+   "height x11",
+   "opacity x11",
+   "none x11"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 9,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "Book Demo",
+    "changes": {},
+    "transition": "0.15s"
+   },
+   {
+    "el": "Learn more",
+    "changes": {},
+    "transition": "0.15s"
+   },
+   {
+    "el": "Visit April Health to learn more",
+    "changes": {},
+    "transition": "0.15s"
+   },
+   {
+    "el": "Visit Kins to learn more",
+    "changes": {},
+    "transition": "0.15s"
+   },
+   {
+    "el": "11 \n\nmillion lives covered",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "105 \n\ncountries",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "45+\n\npeer-reviewed publications",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "10x\n\naccess to mental health support",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 14,
+  "stickyBottom": true
+ }
+}

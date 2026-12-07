@@ -1,0 +1,447 @@
+{
+ "url": "https://ibunda.id",
+ "slug": "ibunda-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Ibunda.id - Konseling dengan psikolog profesional dan terpercaya",
+ "description": "Pusat konseling kesehatan mental terpercaya dengan layanan konseling gratis, online, offline bersama psikolog di Jakarta dan Bandung",
+ "lang": "id",
+ "docHeight": 5376,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "-mt-20",
+   "top": 64,
+   "height": 704,
+   "heading": "Konseling dengan Psikolog Profesional, Terbaik dan Terpercaya di Indonesia",
+   "words": 31,
+   "images": 3,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "container mx-auto px-4 lg:px-10 -mt-20 mb-32 relative z-10",
+   "top": 688,
+   "height": 188,
+   "heading": "",
+   "words": 33,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "container mx-auto px-4 lg:px-10 text-center mb-6",
+   "top": 1004,
+   "height": 104,
+   "heading": "",
+   "words": 15,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "bg-wellme-100 mb-32",
+   "top": 1132,
+   "height": 308,
+   "heading": "",
+   "words": 102,
+   "images": 5,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 5
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "container mx-auto px-4 lg:px-10 mb-32",
+   "top": 1568,
+   "height": 467,
+   "heading": "",
+   "words": 230,
+   "images": 10,
+   "svgs": 20,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "container mx-auto px-4 lg:px-10 mb-32",
+   "top": 2163,
+   "height": 480,
+   "heading": "",
+   "words": 154,
+   "images": 35,
+   "svgs": 14,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 14
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "container mx-auto px-4 lg:px-10 py-10 mb-32",
+   "top": 2771,
+   "height": 831,
+   "heading": "",
+   "words": 65,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "container mx-auto px-4 lg:px-10",
+   "top": 3730,
+   "height": 510,
+   "heading": "",
+   "words": 247,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 10
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Konseling dengan Psikolog Profesional, Terbaik dan Terpercaya di Indonesia",
+   "px": 36
+  }
+ ],
+ "nav": [
+  "Konseling",
+  "Tes Psikologi",
+  "Kolaborasi",
+  "List Psikolog",
+  "For Corporate",
+  "Booking Sesi",
+  "Konseling sekarang!",
+  "Booking Sesi",
+  "Tes Psikologis"
+ ],
+ "ctas": [
+  {
+   "text": "Masuk",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px 24px 24px 8px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "Individual Konseling yang dilakukan antara individu bersama ",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "12px",
+   "h": 106,
+   "above": true
+  },
+  {
+   "text": "Couple Konseling dengan Psikolog yang dilakukan antara pasan",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "12px",
+   "h": 106,
+   "above": true
+  },
+  {
+   "text": "Family Konseling keluarga yang melibatkan dua atau lebih ang",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "12px",
+   "h": 106,
+   "above": true
+  },
+  {
+   "text": "MHCU Paket asesmen untuk mengetahui kondisi mental terkait d",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "12px",
+   "h": 106,
+   "above": true
+  },
+  {
+   "text": "Hipnoterapi Konseling yang dilakukan bersama Psikolog berser",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "12px",
+   "h": 106,
+   "above": true
+  },
+  {
+   "text": "Selengkapnya",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(5, 59, 93)",
+   "radius": "0px",
+   "h": 20,
+   "above": false
+  },
+  {
+   "text": "Selengkapnya",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(5, 59, 93)",
+   "radius": "0px",
+   "h": 20,
+   "above": false
+  },
+  {
+   "text": "Selengkapnya",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(5, 59, 93)",
+   "radius": "0px",
+   "h": 20,
+   "above": false
+  },
+  {
+   "text": "Selengkapnya",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(5, 59, 93)",
+   "radius": "0px",
+   "h": 20,
+   "above": false
+  },
+  {
+   "text": "Selengkapnya",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(5, 59, 93)",
+   "radius": "0px",
+   "h": 20,
+   "above": false
+  },
+  {
+   "text": "Selengkapnya",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(5, 59, 93)",
+   "radius": "0px",
+   "h": 20,
+   "above": false
+  },
+  {
+   "text": "Selengkapnya",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(5, 59, 93)",
+   "radius": "0px",
+   "h": 20,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 47,
+  "withAlt": 47,
+  "lazy": 37,
+  "svgInline": 56,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://storage.googleapis.com/pendaftaran-production/logo/logo-ibunda.svg",
+    "w": 120,
+    "h": 27,
+    "alt": "Logo Ibunda.id"
+   },
+   {
+    "src": "https://storage.googleapis.com/pendaftaran-production/banner_cover/gxSOTttKoWLwFdLi8GPk0ACABMeHB2NXedDybQEW.webp",
+    "w": 1280,
+    "h": 704,
+    "alt": "Konseling dengan Psikolog Profesional"
+   },
+   {
+    "src": "https://storage.googleapis.com/pendaftaran-production/ibunda/default-haeder-ibunda-flip.webp",
+    "w": 1280,
+    "h": 704,
+    "alt": "Konseling dengan Psikolog Profesional"
+   },
+   {
+    "src": "https://storage.googleapis.com/pendaftaran-production/service/icon/6a273dad47ea0.svg",
+    "w": 48,
+    "h": 48,
+    "alt": "Individual"
+   },
+   {
+    "src": "https://storage.googleapis.com/pendaftaran-production/service/icon/6a273db74fe6d.svg",
+    "w": 48,
+    "h": 48,
+    "alt": "Couple"
+   },
+   {
+    "src": "https://storage.googleapis.com/pendaftaran-production/service/icon/6a273dbfd788b.svg",
+    "w": 48,
+    "h": 48,
+    "alt": "Family"
+   },
+   {
+    "src": "https://storage.googleapis.com/pendaftaran-production/service/icon/6a273dcac3722.svg",
+    "w": 48,
+    "h": 48,
+    "alt": "MHCU"
+   },
+   {
+    "src": "https://storage.googleapis.com/pendaftaran-production/service/icon/6a273dd176d0e.svg",
+    "w": 48,
+    "h": 48,
+    "alt": "Hipnoterapi"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Montserrat",
+  "headingPx": 36,
+  "headingWeight": "700",
+  "headingTransform": "none",
+  "body": "Montserrat",
+  "bodyPx": 16,
+  "mono": [],
+  "ratio": 2.3
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(255, 255, 255)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "9999px x31",
+   "12px x5",
+   "24px 8px 8px 24px x1",
+   "8px 24px 24px 8px x1"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 20,
+  "cssAnimationRules": 61,
+  "keyframes": 58,
+  "keyframeNames": [
+   "bounce",
+   "ping",
+   "pulse",
+   "spin",
+   "balloonFloatLeft",
+   "balloonFloatRight",
+   "flagSwayLeft",
+   "flagSwayRight",
+   "giftBob",
+   "logoMarquee",
+   "marquee",
+   "fade-in"
+  ],
+  "transitionProps": [
+   "transform x13",
+   "opacity x6",
+   "color x2",
+   "background-color x2"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 1,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 1,
+  "scrollRevealElements": 1,
+  "hoverProbe": [
+   {
+    "el": "A.",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Konseling",
+    "changes": {
+     "color": [
+      "rgb(98, 98, 98)",
+      "rgb(5, 59, 93)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Tes Psikologi",
+    "changes": {
+     "color": [
+      "rgb(98, 98, 98)",
+      "rgb(5, 59, 93)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Kolaborasi",
+    "changes": {
+     "color": [
+      "rgb(98, 98, 98)",
+      "rgb(5, 59, 93)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "List Psikolog",
+    "changes": {
+     "color": [
+      "rgb(98, 98, 98)",
+      "rgb(5, 59, 93)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "For Corporate",
+    "changes": {
+     "color": [
+      "rgb(98, 98, 98)",
+      "rgb(5, 59, 93)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Booking Sesi",
+    "changes": {
+     "filter": [
+      "none",
+      "brightness(1.1)"
+     ]
+    },
+    "transition": "0.3s cubic-bezier(0.4, 0, 0.2, 1)"
+   },
+   {
+    "el": "Masuk",
+    "changes": {
+     "filter": [
+      "none",
+      "brightness(1.1)"
+     ]
+    },
+    "transition": "0.3s cubic-bezier(0.4, 0, 0.2, 1)"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 24,
+  "stickyBottom": true
+ }
+}

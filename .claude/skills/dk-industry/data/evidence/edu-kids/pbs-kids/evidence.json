@@ -1,0 +1,306 @@
+{
+ "url": "https://pbskids.org",
+ "slug": "pbskids-org",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "PBS KIDS",
+ "description": "Educational games and videos from Daniel Tiger’s Neighborhood, Wild Kratts and other PBS KIDS shows!",
+ "lang": "en-US",
+ "docHeight": 1721,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "section",
+   "cls": "MastheadContentWrapper_outerWrapper__oDKFU ",
+   "top": 0,
+   "height": 589,
+   "heading": "Site Menu",
+   "words": 4,
+   "images": 8,
+   "svgs": 3,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "header",
+   "cls": "StandardHeader_outerWrapper__zM0jM StandardHeader_isTopLevel",
+   "top": 0,
+   "height": 186,
+   "heading": "Site Menu",
+   "words": 2,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "MastheadGamesVideosButtonsFeature_componentWrapper__RJvf5",
+   "top": 186,
+   "height": 403,
+   "heading": "",
+   "words": 2,
+   "images": 8,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "a",
+   "cls": "MastheadGamesVideosButtonsFeature_sectionButton__KoFyz Masth",
+   "top": 240,
+   "height": 275,
+   "heading": "",
+   "words": 1,
+   "images": 1,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "a",
+   "cls": "MastheadGamesVideosButtonsFeature_sectionButton__KoFyz Masth",
+   "top": 240,
+   "height": 275,
+   "heading": "",
+   "words": 1,
+   "images": 1,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "",
+   "top": 892,
+   "height": 322,
+   "heading": "Video Picks of the Week",
+   "words": 43,
+   "images": 3,
+   "svgs": 3,
+   "bgImage": false,
+   "cards": 6,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "footer",
+   "cls": "StandardFooter_mainContainer___qKjP",
+   "top": 1548,
+   "height": 173,
+   "heading": "",
+   "words": 15,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 6,
+   "buttons": 2
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "Video Picks of the Week",
+   "px": 32
+  }
+ ],
+ "nav": [
+  "PBS KIDS"
+ ],
+ "ctas": [
+  {
+   "text": "Previous Items",
+   "bg": "rgb(162, 32, 223)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px 16px 16px 0px",
+   "h": 112,
+   "above": true
+  },
+  {
+   "text": "Next Items",
+   "bg": "rgb(162, 32, 223)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "16px 0px 0px 16px",
+   "h": 112,
+   "above": true
+  },
+  {
+   "text": "Help",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(153, 207, 22)",
+   "radius": "0px",
+   "h": 17,
+   "above": false
+  },
+  {
+   "text": "Change Your Local Station",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 14,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 78,
+  "withAlt": 39,
+  "lazy": 70,
+  "svgInline": 8,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://cms-assets.prod.pbskids.org/global/Homepage-Assets/game_globalNav_02.svg",
+    "w": 275,
+    "h": 275,
+    "alt": "PBS Kids Games Icon"
+   },
+   {
+    "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiBwcm",
+    "w": 384,
+    "h": 384,
+    "alt": ""
+   },
+   {
+    "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiBwcm",
+    "w": 384,
+    "h": 391,
+    "alt": ""
+   },
+   {
+    "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiBwcm",
+    "w": 384,
+    "h": 391,
+    "alt": ""
+   },
+   {
+    "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiBwcm",
+    "w": 384,
+    "h": 391,
+    "alt": ""
+   },
+   {
+    "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiBwcm",
+    "w": 384,
+    "h": 391,
+    "alt": ""
+   },
+   {
+    "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiBwcm",
+    "w": 384,
+    "h": 391,
+    "alt": ""
+   },
+   {
+    "src": "https://cms-assets.prod.pbskids.org/global/Homepage-Assets/game_globalNav_02.svg",
+    "w": 275,
+    "h": 275,
+    "alt": "PBS Kids Videos Icon"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "pbsKidsHeadlineBold",
+  "headingPx": 16,
+  "headingWeight": "400",
+  "headingTransform": "none",
+  "body": "pbsSansBold",
+  "bodyPx": 19,
+  "mono": [],
+  "ratio": 0.8
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(0, 0, 0)",
+  "primaryCta": "rgb(162, 32, 223)"
+ },
+ "surface": {
+  "radii": [
+   "8px x3",
+   "0px 16px 16px 0px x1"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 93,
+  "cssAnimationRules": 26,
+  "keyframes": 28,
+  "keyframeNames": [
+   "vjs-spinner-show",
+   "vjs-spinner-spin",
+   "vjs-spinner-fade",
+   "fadeIn",
+   "fadeOut",
+   "fadeGrowBounce",
+   "jelly",
+   "jellySquish",
+   "jellySquishLite",
+   "zoomLeft",
+   "zoomRight",
+   "peekaboo"
+  ],
+  "transitionProps": [
+   "transform x45",
+   "box-shadow x16",
+   "none x10",
+   "opacity x9"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "A.StandardHeader_navIconButton__",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "BUTTON.\n        ArrowButton_baseStyle",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "24m\nminutes.\nFULL EPISODE\n\nWork It Out W",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "25m\nminutes.\nFULL EPISODE\n\nPhoebe & Jay\n",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "26m\nminutes.\nFULL EPISODE\n\nSid the Scien",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "ARTICLE.GameCard_gameCard__8NTt_",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 16,
+  "stickyBottom": true
+ }
+}

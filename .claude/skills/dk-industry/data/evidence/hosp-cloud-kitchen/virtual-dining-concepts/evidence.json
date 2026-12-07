@@ -1,0 +1,720 @@
+{
+ "url": "https://virtualdiningconcepts.com",
+ "slug": "virtualdiningconcepts-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Earn Extra Money - Virtual Dining Concepts",
+ "description": "Owning your own restaurant doesn't mean you have to go it alone. Join 7,000 others who trust VDC to help drive revenue and increase profits.",
+ "lang": "en",
+ "docHeight": 5286,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "section",
+   "cls": "hero-brand-quiz",
+   "top": 0,
+   "height": 962,
+   "heading": "ADD NEW FOOD BRANDS TO YOUR EXISTING KITCHEN",
+   "words": 86,
+   "images": 38,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 3,
+   "buttons": 3
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "",
+   "top": 962,
+   "height": 256,
+   "heading": "OUR CLIENTS",
+   "words": 46,
+   "images": 120,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "",
+   "top": 1218,
+   "height": 648,
+   "heading": "SOLUTIONS TO UPGRADE YOUR SALES",
+   "words": 38,
+   "images": 0,
+   "svgs": 3,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 3
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "",
+   "top": 1866,
+   "height": 564,
+   "heading": "TESTIMONIALS",
+   "words": 256,
+   "images": 2,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 6,
+   "buttons": 8
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "comparison-table dark",
+   "top": 2430,
+   "height": 556,
+   "heading": "EARN MORE, THE VDC WAY.",
+   "words": 36,
+   "images": 0,
+   "svgs": 9,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "",
+   "top": 2986,
+   "height": 542,
+   "heading": "SUPERCHARGE REVENUE",
+   "words": 86,
+   "images": 0,
+   "svgs": 13,
+   "bgImage": false,
+   "cards": 15,
+   "buttons": 1
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "",
+   "top": 3528,
+   "height": 691,
+   "heading": "FAQ",
+   "words": 40,
+   "images": 0,
+   "svgs": 5,
+   "bgImage": false,
+   "cards": 5,
+   "buttons": 1
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "dark",
+   "top": 4219,
+   "height": 474,
+   "heading": "GET YOUR RESTAURANT AN EXTRA MARKETING TEAM",
+   "words": 32,
+   "images": 0,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 4,
+   "buttons": 1
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "ADD NEW FOOD BRANDS TO YOUR EXISTING KITCHEN",
+   "px": 72
+  },
+  {
+   "tag": "h2",
+   "text": "FIND OUT WHICH BRAND IS PERFECT FOR YOUR KITCHEN!",
+   "px": 40
+  },
+  {
+   "tag": "h3",
+   "text": "Which best describes your business?",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "OUR CLIENTS",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "SOLUTIONS TO UPGRADE YOUR SALES",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "Double your delivery revenue",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Bring in a new audience",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Make more money out of your delivery business",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Robert & Mary Lisa",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Katherine",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Seif M.",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "William B.",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Carmen Cota",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "EARN MORE, THE VDC WAY.",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "SUPERCHARGE REVENUE",
+   "px": 72
+  },
+  {
+   "tag": "h2",
+   "text": "FAQ",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "GET YOUR RESTAURANT AN EXTRA MARKETING TEAM",
+   "px": 48
+  }
+ ],
+ "nav": [
+  "Virtual Dining Concepts VDC",
+  "About",
+  "How it Works",
+  "Pricing",
+  "Login (Opens in a new tab)",
+  "Get Sales",
+  "ABOUT",
+  "HOW IT WORKS",
+  "VIRTUAL BRANDS",
+  "ON MENU",
+  "TECHNOLOGY",
+  "CHOOSE A BRAND",
+  "BRAND QUIZ",
+  "BLOG"
+ ],
+ "ctas": [
+  {
+   "text": "Who We Serve",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(148, 148, 154)",
+   "radius": "4px",
+   "h": 34,
+   "above": true
+  },
+  {
+   "text": "Solutions",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(148, 148, 154)",
+   "radius": "4px",
+   "h": 34,
+   "above": true
+  },
+  {
+   "text": "Login (Opens in a new tab)",
+   "bg": "rgb(238, 253, 73)",
+   "color": "rgb(33, 33, 44)",
+   "radius": "32px",
+   "h": 42,
+   "above": true
+  },
+  {
+   "text": "Get Sales",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(253, 253, 253)",
+   "radius": "32px",
+   "h": 42,
+   "above": true
+  },
+  {
+   "text": "Virtual Brands",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(33, 33, 44)",
+   "radius": "32px",
+   "h": 42,
+   "above": true
+  },
+  {
+   "text": "On Menu",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(33, 33, 44)",
+   "radius": "32px",
+   "h": 42,
+   "above": true
+  },
+  {
+   "text": "AI for your restaurant",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(33, 33, 44)",
+   "radius": "32px",
+   "h": 42,
+   "above": true
+  },
+  {
+   "text": "Show slide 1 of 6: Robert & Mary Lisa",
+   "bg": "rgba(119, 16, 229, 0.3)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "10px",
+   "h": 20,
+   "above": false
+  },
+  {
+   "text": "Show slide 2 of 6: Katherine",
+   "bg": "rgb(119, 16, 229)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "10px",
+   "h": 20,
+   "above": false
+  },
+  {
+   "text": "Show slide 3 of 6: Black Rock Bar & Grill",
+   "bg": "rgba(119, 16, 229, 0.3)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "10px",
+   "h": 20,
+   "above": false
+  },
+  {
+   "text": "Show slide 4 of 6: Seif M.",
+   "bg": "rgba(119, 16, 229, 0.3)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "10px",
+   "h": 20,
+   "above": false
+  },
+  {
+   "text": "Show slide 5 of 6: William B.",
+   "bg": "rgba(119, 16, 229, 0.3)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "10px",
+   "h": 20,
+   "above": false
+  },
+  {
+   "text": "Show slide 6 of 6: Carmen Cota",
+   "bg": "rgba(119, 16, 229, 0.3)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "10px",
+   "h": 20,
+   "above": false
+  },
+  {
+   "text": "Get Sales",
+   "bg": "rgb(238, 253, 73)",
+   "color": "rgb(33, 33, 44)",
+   "radius": "32px",
+   "h": 42,
+   "above": false
+  },
+  {
+   "text": "Request Price",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(33, 33, 44)",
+   "radius": "32px",
+   "h": 42,
+   "above": false
+  },
+  {
+   "text": "View More",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(33, 33, 44)",
+   "radius": "32px",
+   "h": 42,
+   "above": false
+  },
+  {
+   "text": "Start Free Trial",
+   "bg": "rgb(119, 16, 229)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "32px",
+   "h": 42,
+   "above": false
+  },
+  {
+   "text": "Manage Consent Settings",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 64,
+   "above": false
+  }
+ ],
+ "prices": [
+  "$500"
+ ],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "email",
+     "name": "email",
+     "ph": "Email",
+     "label": "",
+     "inputmode": "",
+     "required": true
+    },
+    {
+     "type": "hidden",
+     "name": "oid",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "retURL",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "lead_source",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "lead_notes",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "sendEmail",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "saveDatabase",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "notifySlack",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "saveSalesforce",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "00N6g00000TtynR",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "00N4v00000CJO5u",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "00N4v00000CJO5z",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "00N4v00000CJO64",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "00NUy00000Blei1",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "turnstile_token",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "cf-turnstile-response",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": ""
+  }
+ ],
+ "images": {
+  "count": 64,
+  "withAlt": 63,
+  "lazy": 62,
+  "svgInline": 66,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://cdn.userway.org/widgetapp/images/sliders_wh.svg",
+    "w": 32,
+    "h": 32,
+    "alt": ""
+   },
+   {
+    "src": "https://joinvdc.com/_astro/bodega.fSHBTT1m_Z1npSFq.avif",
+    "w": 200,
+    "h": 152,
+    "alt": "The exterior of a bodega with a sign for MrBeast Burger and floating logos for U"
+   },
+   {
+    "src": "https://joinvdc.com/_astro/pile-of-food.BMcPQyLW_Z1VAuqs.avif",
+    "w": 450,
+    "h": 194,
+    "alt": "A pile of burgers, sandwiches, and fries from VDC brands"
+   },
+   {
+    "src": "https://joinvdc.com/_astro/pf-changs.DfMaN1_j_VhVJc.avif",
+    "w": 150,
+    "h": 48,
+    "alt": "PF Changs"
+   },
+   {
+    "src": "https://joinvdc.com/_astro/red-robin.CW6F3YJ0_1xXh6t.avif",
+    "w": 150,
+    "h": 48,
+    "alt": "Red Robin"
+   },
+   {
+    "src": "https://joinvdc.com/_astro/ruby-tuesday.BkZjdO6w_1jmLbJ.avif",
+    "w": 150,
+    "h": 48,
+    "alt": "Ruby Tuesday"
+   },
+   {
+    "src": "https://joinvdc.com/_astro/charleys.Bp4NFjgy_KoKAE.avif",
+    "w": 150,
+    "h": 48,
+    "alt": "Charleys"
+   },
+   {
+    "src": "https://joinvdc.com/_astro/smokey-bones.CMJG7RrW_Z22cgYB.avif",
+    "w": 150,
+    "h": 48,
+    "alt": "Smokey Bones"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Druk",
+  "headingPx": 72,
+  "headingWeight": "700",
+  "headingTransform": "uppercase",
+  "body": "sans-serif",
+  "bodyPx": 15,
+  "mono": [],
+  "ratio": 4.8
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(20, 20, 20)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "32px x9",
+   "10px x6",
+   "4px x5",
+   "999px x1"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0.3) 0px 16px 40px 0px x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 29,
+  "cssAnimationRules": 15,
+  "keyframes": 18,
+  "keyframeNames": [
+   "slideIn",
+   "slideOut",
+   "colorChange",
+   "carousel",
+   "gradientShift",
+   "slide-top",
+   "slide-top",
+   "scale-down-center",
+   "scale-down-center",
+   "wiggle",
+   "astroFadeInOut",
+   "astroFadeIn"
+  ],
+  "transitionProps": [
+   "transform x18",
+   "opacity x11",
+   "border-color x3",
+   "backdrop-filter x2"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 1,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 45,
+  "hoverProbe": [
+   {
+    "el": "About",
+    "changes": {
+     "borderColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(119, 16, 229)"
+     ]
+    },
+    "transition": "border-color 0.25s ease-in-out, backdrop-filter 0.25s ease-in-out"
+   },
+   {
+    "el": "How it Works",
+    "changes": {
+     "borderColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(119, 16, 229)"
+     ]
+    },
+    "transition": "border-color 0.25s ease-in-out, backdrop-filter 0.25s ease-in-out"
+   },
+   {
+    "el": "Who We Serve",
+    "changes": {
+     "borderColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(119, 16, 229)"
+     ]
+    },
+    "transition": "border-color 0.25s ease-in-out, backdrop-filter 0.25s ease-in-out"
+   },
+   {
+    "el": "Solutions",
+    "changes": {
+     "borderColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(119, 16, 229)"
+     ]
+    },
+    "transition": "border-color 0.25s ease-in-out, backdrop-filter 0.25s ease-in-out"
+   },
+   {
+    "el": "Pricing",
+    "changes": {
+     "borderColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(119, 16, 229)"
+     ]
+    },
+    "transition": "border-color 0.25s ease-in-out, backdrop-filter 0.25s ease-in-out"
+   },
+   {
+    "el": "Login\n(Opens in a new tab)",
+    "changes": {
+     "borderColor": [
+      "rgb(238, 253, 73)",
+      "rgb(119, 16, 229)"
+     ]
+    },
+    "transition": "border-color 0.25s ease-in-out, color 0.25s ease-in-out"
+   },
+   {
+    "el": "Get Sales",
+    "changes": {
+     "borderColor": [
+      "rgb(33, 33, 44)",
+      "rgb(238, 253, 73)"
+     ]
+    },
+    "transition": "border-color 0.25s ease-in-out, color 0.25s ease-in-out"
+   },
+   {
+    "el": "On Menu",
+    "changes": {
+     "borderColor": [
+      "rgb(33, 33, 44)",
+      "rgb(238, 253, 73)"
+     ]
+    },
+    "transition": "border-color 0.25s ease-in-out, color 0.25s ease-in-out"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 72,
+  "stickyBottom": true
+ }
+}

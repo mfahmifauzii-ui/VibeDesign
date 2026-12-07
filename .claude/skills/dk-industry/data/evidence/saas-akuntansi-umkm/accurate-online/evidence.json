@@ -1,0 +1,647 @@
+{
+ "url": "https://accurate.id",
+ "slug": "accurate-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Accurate Online: Software Akuntansi & Bisnis Online Terbaik",
+ "description": "Accurate adalah software akuntansi dan aplikasi bisnis online yang membantu Anda dalam efisiensi pengembangan usaha. Coba gratis sekarang!",
+ "lang": "id",
+ "docHeight": 7382,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "et_pb_section et_pb_section_0_tb_header et_section_regular e",
+   "top": 0,
+   "height": 90,
+   "heading": "Produk Accurate",
+   "words": 11,
+   "images": 111,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 5,
+   "buttons": 2
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "et_pb_section et_pb_section_0 atf-section et_pb_with_backgro",
+   "top": 85,
+   "height": 720,
+   "heading": "Kelola Bisnis Mudah, Accurate Solusinya!",
+   "words": 21,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "et_pb_section et_pb_section_2 et_section_regular",
+   "top": 805,
+   "height": 188,
+   "heading": "",
+   "words": 10,
+   "images": 24,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "div",
+   "cls": "et_pb_section et_pb_section_3 et_section_specialty",
+   "top": 993,
+   "height": 589,
+   "heading": "Satu Sistem Terintegrasi untuk Semua Kebutuhan Bisnis",
+   "words": 42,
+   "images": 5,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "div",
+   "cls": "et_pb_section et_pb_section_4 et_pb_with_background et_secti",
+   "top": 1582,
+   "height": 1041,
+   "heading": "Temukan Solusi Sesuai Kebutuhan Bisnis Anda",
+   "words": 80,
+   "images": 8,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 4
+  },
+  {
+   "i": 5,
+   "tag": "div",
+   "cls": "et_pb_row et_pb_row_4 no-lazy-section et_pb_equal_columns",
+   "top": 1738,
+   "height": 833,
+   "heading": "Kelola Bisnis Lebih Efisien",
+   "words": 74,
+   "images": 8,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 4
+  },
+  {
+   "i": 6,
+   "tag": "div",
+   "cls": "et_pb_section et_pb_section_5 et_section_regular",
+   "top": 2623,
+   "height": 730,
+   "heading": "Ekosistem Terbaik yang Tumbuh Bersama Bisnis",
+   "words": 72,
+   "images": 5,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 7,
+   "tag": "div",
+   "cls": "et_pb_section et_pb_section_6 et_section_regular",
+   "top": 3353,
+   "height": 552,
+   "heading": "Coba Accurate Sekarang!",
+   "words": 23,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 8,
+   "tag": "div",
+   "cls": "et_pb_section et_pb_section_7 et_pb_with_background et_secti",
+   "top": 3905,
+   "height": 955,
+   "heading": "Integrasi dengan Berbagai Sistem",
+   "words": 112,
+   "images": 37,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 9,
+   "tag": "div",
+   "cls": "et_pb_section et_pb_section_8 et_section_regular",
+   "top": 4861,
+   "height": 873,
+   "heading": "Dipercaya oleh Berbagai Sektor",
+   "words": 24,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 10,
+   "tag": "div",
+   "cls": "et_pb_section et_pb_section_10 et_section_regular",
+   "top": 5733,
+   "height": 379,
+   "heading": "Kata Mereka tentang Accurate",
+   "words": 15,
+   "images": 12,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 6
+  },
+  {
+   "i": 11,
+   "tag": "div",
+   "cls": "et_pb_section et_pb_section_23 et_pb_with_background et_sect",
+   "top": 6112,
+   "height": 361,
+   "heading": "Siap Wujudkan Bisnis Jadi Mudah?",
+   "words": 22,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 12,
+   "tag": "footer",
+   "cls": "et-l et-l--footer",
+   "top": 6473,
+   "height": 909,
+   "heading": "Terimakasih",
+   "words": 88,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 6,
+   "buttons": 1
+  },
+  {
+   "i": 13,
+   "tag": "div",
+   "cls": "et_pb_section et_pb_section_0_tb_footer et_section_regular",
+   "top": 6473,
+   "height": 909,
+   "heading": "Terimakasih",
+   "words": 88,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 6,
+   "buttons": 1
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Kelola Bisnis Mudah, Accurate Solusinya!",
+   "px": 38
+  },
+  {
+   "tag": "h2",
+   "text": "Satu Sistem Terintegrasi untuk Semua Kebutuhan Bisnis",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "Temukan Solusi Sesuai Kebutuhan Bisnis Anda",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "Kelola Bisnis Lebih Efisien",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Proses Orderan Lebih Cepat",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Pantau Bisnis Lebih Praktis",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Buat Pelanggan Ketagihan Belanja",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Ekosistem Terbaik yang Tumbuh Bersama Bisnis",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "Coba Accurate Sekarang!",
+   "px": 38
+  },
+  {
+   "tag": "h2",
+   "text": "Integrasi dengan Berbagai Sistem",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "Dipercaya oleh Berbagai Sektor",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "Kata Mereka tentang Accurate",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "Siap Wujudkan Bisnis Jadi Mudah?",
+   "px": 38
+  }
+ ],
+ "nav": [
+  "Produk ▾",
+  "Fitur ▾",
+  "Solusi ▾",
+  "Harga",
+  "Resources ▾",
+  "Login",
+  "Register"
+ ],
+ "ctas": [
+  {
+   "text": "Register",
+   "bg": "rgb(233, 30, 99)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "Diskusi Kebutuhan",
+   "bg": "rgb(237, 57, 105)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "12px",
+   "h": 45,
+   "above": true
+  },
+  {
+   "text": "Lihat Selengkapnya",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(237, 57, 105)",
+   "radius": "8px",
+   "h": 38,
+   "above": false
+  },
+  {
+   "text": "Lihat Selengkapnya",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(237, 57, 105)",
+   "radius": "8px",
+   "h": 38,
+   "above": false
+  },
+  {
+   "text": "Lihat Selengkapnya",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(237, 57, 105)",
+   "radius": "8px",
+   "h": 38,
+   "above": false
+  },
+  {
+   "text": "Lihat Selengkapnya",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(237, 57, 105)",
+   "radius": "8px",
+   "h": 38,
+   "above": false
+  },
+  {
+   "text": "Coba Sekarang",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(237, 57, 105)",
+   "radius": "12px",
+   "h": 45,
+   "above": false
+  },
+  {
+   "text": "Hubungi Kami",
+   "bg": "rgb(237, 57, 105)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "12px",
+   "h": 45,
+   "above": false
+  },
+  {
+   "text": "Lihat Selengkapnya",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(237, 57, 105)",
+   "radius": "12px",
+   "h": 49,
+   "above": false
+  },
+  {
+   "text": "Coba Sekarang",
+   "bg": "rgb(237, 57, 105)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "12px",
+   "h": 45,
+   "above": false
+  },
+  {
+   "text": "Jadwalkan Konsultasi",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(237, 57, 105)",
+   "radius": "12px",
+   "h": 45,
+   "above": false
+  },
+  {
+   "text": "Subscribe!",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(237, 57, 105)",
+   "radius": "6px",
+   "h": 47,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "text",
+     "name": "et_pb_signup_email",
+     "ph": "Surel",
+     "label": "Surel",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "et_pb_signup_provider",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "et_pb_signup_list_id",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "et_pb_signup_account_name",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "et_pb_signup_ip_address",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "et_pb_signup_checksum",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": ""
+  }
+ ],
+ "images": {
+  "count": 93,
+  "withAlt": 93,
+  "lazy": 0,
+  "svgInline": 0,
+  "video": 1,
+  "sample": [
+   {
+    "src": "https://accurate.id/wp-content/uploads/2024/09/logo-accurate-shadow2024.svg",
+    "w": 157,
+    "h": 30,
+    "alt": "Logo Accurate"
+   },
+   {
+    "src": "https://accurate.id/wp-content/uploads/2026/05/harusnya-gampang.svg",
+    "w": 160,
+    "h": 42,
+    "alt": "harusnya-gampang"
+   },
+   {
+    "src": "https://accurate.id/wp-content/uploads/2024/05/accurate.id-image-1.webp",
+    "w": 43,
+    "h": 18,
+    "alt": "accurate.id image 1"
+   },
+   {
+    "src": "https://accurate.id/wp-content/uploads/2024/05/accurate.id-boston.webp",
+    "w": 43,
+    "h": 18,
+    "alt": "accurate.id boston"
+   },
+   {
+    "src": "https://accurate.id/wp-content/uploads/2024/05/accurate.id-Java-kitchen.webp",
+    "w": 43,
+    "h": 18,
+    "alt": "accurate.id Java kitchen"
+   },
+   {
+    "src": "https://accurate.id/wp-content/uploads/2024/04/jiwagroup.webp",
+    "w": 64,
+    "h": 27,
+    "alt": "jiwagroup"
+   },
+   {
+    "src": "https://accurate.id/wp-content/uploads/2024/02/jntimg.webp",
+    "w": 43,
+    "h": 18,
+    "alt": "jntimg"
+   },
+   {
+    "src": "https://accurate.id/wp-content/uploads/2024/05/accurate.id-kenko.webp",
+    "w": 43,
+    "h": 18,
+    "alt": "accurate.id kenko"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Montserrat",
+  "headingPx": 38,
+  "headingWeight": "700",
+  "headingTransform": "none",
+  "body": "Montserrat",
+  "bodyPx": 15,
+  "mono": [],
+  "ratio": 2.5
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(89, 88, 88)",
+  "link": "rgb(237, 57, 105)",
+  "primaryCta": "rgb(233, 30, 99)"
+ },
+ "surface": {
+  "radii": [
+   "12px x6",
+   "3px x6",
+   "8px x5",
+   "6px x1"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 54,
+  "cssAnimationRules": 13,
+  "keyframes": 260,
+  "keyframeNames": [
+   "swiper-preloader-spin",
+   "lg-right-end",
+   "lg-right-end",
+   "lg-left-end",
+   "lg-left-end",
+   "fi-up-down",
+   "fi-up-down",
+   "fi-left-right",
+   "fi-left-right",
+   "pulse-aninmation",
+   "pulse-aninmation",
+   "animate"
+  ],
+  "transitionProps": [
+   "all x37",
+   "opacity x19",
+   "transform x7",
+   "color x5"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 0,
+  "libs": [
+   "Swiper"
+  ],
+  "videoAutoplay": 1,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "A.",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Produk\n▾",
+    "changes": {
+     "color": [
+      "rgb(18, 18, 18)",
+      "rgb(237, 57, 105)"
+     ],
+     "borderColor": [
+      "rgb(18, 18, 18)",
+      "rgb(237, 57, 105)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Fitur\n▾",
+    "changes": {
+     "color": [
+      "rgb(18, 18, 18)",
+      "rgb(237, 57, 105)"
+     ],
+     "borderColor": [
+      "rgb(18, 18, 18)",
+      "rgb(237, 57, 105)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Solusi\n▾",
+    "changes": {
+     "color": [
+      "rgb(18, 18, 18)",
+      "rgb(237, 57, 105)"
+     ],
+     "borderColor": [
+      "rgb(18, 18, 18)",
+      "rgb(237, 57, 105)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Harga",
+    "changes": {
+     "color": [
+      "rgb(18, 18, 18)",
+      "rgb(237, 57, 105)"
+     ],
+     "borderColor": [
+      "rgb(18, 18, 18)",
+      "rgb(237, 57, 105)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Resources\n▾",
+    "changes": {
+     "color": [
+      "rgb(18, 18, 18)",
+      "rgb(237, 57, 105)"
+     ],
+     "borderColor": [
+      "rgb(18, 18, 18)",
+      "rgb(237, 57, 105)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Login",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Register",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 25,
+  "stickyBottom": false
+ }
+}

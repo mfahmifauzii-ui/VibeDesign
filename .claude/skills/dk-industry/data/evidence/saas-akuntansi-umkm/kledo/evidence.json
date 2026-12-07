@@ -1,0 +1,613 @@
+{
+ "url": "https://kledo.com",
+ "slug": "kledo-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Aplikasi Akuntansi Online Terlengkap Harga Terjangkau - Kledo",
+ "description": "Aplikasi akuntansi online berbasis online terbaik dan fitur terlengkap di Indonesia. Hanya 159.900/bln, coba gratis sekarang",
+ "lang": "id-ID",
+ "docHeight": 9789,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "",
+   "top": 0,
+   "height": 91,
+   "heading": "",
+   "words": 9,
+   "images": 2,
+   "svgs": 47,
+   "bgImage": false,
+   "cards": 5,
+   "buttons": 5
+  },
+  {
+   "i": 1,
+   "tag": "article",
+   "cls": "",
+   "top": 91,
+   "height": 8380,
+   "heading": "Cara Lebih Baik Untuk Mengelola Keuangan Bisnismu",
+   "words": 752,
+   "images": 98,
+   "svgs": 13,
+   "bgImage": false,
+   "cards": 81,
+   "buttons": 29
+  },
+  {
+   "i": 2,
+   "tag": "footer",
+   "cls": "position-relative",
+   "top": 8592,
+   "height": 1197,
+   "heading": "",
+   "words": 127,
+   "images": 4,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 40,
+   "buttons": 1
+  },
+  {
+   "i": 3,
+   "tag": "div",
+   "cls": "alert fade show float pr-0 d-flex align-items-center",
+   "top": 694,
+   "height": 50,
+   "heading": "",
+   "words": 7,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 4,
+   "tag": "div",
+   "cls": "fixed-top popup bg-black-10",
+   "top": 0,
+   "height": 800,
+   "heading": "",
+   "words": 1,
+   "images": 1,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Cara Lebih Baik Untuk Mengelola Keuangan Bisnismu",
+   "px": 56
+  },
+  {
+   "tag": "h2",
+   "text": "Bebaskan Bisnismu dari Kerumitan Keuangan",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Otomatisasi Proses",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Laporan Keuangan Real-Time",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Integrasi Tanpa Batas",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Backup Otomatis",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Keuntungan Maksimal Dengan Pencatatan Optimal",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Alasan Memilih Aplikasi Akuntansi Kledo",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Aplikasi Akuntansi Berbasis Cloud",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Purchasing",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Pencatatan Biaya",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Stok & Inventori",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Invoicing",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Aset Tetap Otomatis",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "50+ Laporan Keuangan",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Sederhanakan Keuangan Bisnismu",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Mulai Dengan Mudah",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Impor Data Otomatis",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Setiap Transaksi Terintegrasi",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Akses Laporan Lengkap",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Bantuan Cepat & Efektif",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Dapatkan Harga Hemat Untuk Semua Fitur Hebat",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Apa Kata Mereka Tentang Kledo?",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Ferry Wiharsato",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Pria Bagus Adi Wijaya",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Mariana Ros Afianti",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Telah Diliput Oleh",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Pertanyaan yang sering ditanyakan",
+   "px": 32
+  }
+ ],
+ "nav": [
+  "Fitur",
+  "Solusi",
+  "Harga",
+  "Blog",
+  "Login",
+  "ID",
+  "EN",
+  "Coba Gratis"
+ ],
+ "ctas": [
+  {
+   "text": "Coba Gratis",
+   "bg": "rgb(71, 119, 244)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 39,
+   "above": true
+  },
+  {
+   "text": "Coba Gratis Sekarang",
+   "bg": "rgb(71, 119, 244)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 46,
+   "above": true
+  },
+  {
+   "text": "Jadwalkan Demo",
+   "bg": "rgb(255, 190, 61)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 46,
+   "above": true
+  },
+  {
+   "text": "Coba Gratis Sekarang",
+   "bg": "rgb(71, 119, 244)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 46,
+   "above": false
+  },
+  {
+   "text": "Mulai Dengan Mudah",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 29,
+   "above": false
+  },
+  {
+   "text": "Impor Data Otomatis",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 29,
+   "above": false
+  },
+  {
+   "text": "Setiap Transaksi Terintegrasi",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 29,
+   "above": false
+  },
+  {
+   "text": "Akses Laporan Lengkap",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 29,
+   "above": false
+  },
+  {
+   "text": "Bantuan Cepat & Efektif",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 29,
+   "above": false
+  },
+  {
+   "text": "Daftar Gratis Sekarang",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(85, 90, 100)",
+   "radius": "6px",
+   "h": 46,
+   "above": false
+  },
+  {
+   "text": "Coba Gratis Sekarang",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(85, 90, 100)",
+   "radius": "6px",
+   "h": 46,
+   "above": false
+  },
+  {
+   "text": "Coba Gratis Sekarang",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(85, 90, 100)",
+   "radius": "6px",
+   "h": 46,
+   "above": false
+  },
+  {
+   "text": "Coba Gratis Sekarang",
+   "bg": "rgb(71, 119, 244)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "6px",
+   "h": 46,
+   "above": false
+  },
+  {
+   "text": "Apakah benar Kledo gratis?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(113, 128, 150)",
+   "radius": "11px 11px 0px 0px",
+   "h": 72,
+   "above": false
+  },
+  {
+   "text": "Bagaimana perhitungan biaya Kledo?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(113, 128, 150)",
+   "radius": "11px 11px 0px 0px",
+   "h": 72,
+   "above": false
+  },
+  {
+   "text": "Apa yang dibutuhkan untuk menggunakan Kledo?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(113, 128, 150)",
+   "radius": "11px 11px 0px 0px",
+   "h": 72,
+   "above": false
+  },
+  {
+   "text": "Apakah ada biaya tambahan untuk bantuan personal Kledo?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(113, 128, 150)",
+   "radius": "11px 11px 0px 0px",
+   "h": 72,
+   "above": false
+  },
+  {
+   "text": "Apa itu aplikasi akuntansi?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(113, 128, 150)",
+   "radius": "11px 11px 0px 0px",
+   "h": 72,
+   "above": false
+  },
+  {
+   "text": "Apa fungsi aplikasi akuntansi untuk bisnis?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(113, 128, 150)",
+   "radius": "11px 11px 0px 0px",
+   "h": 72,
+   "above": false
+  },
+  {
+   "text": "Aplikasi akuntansi online atau desktop, mana yang lebih baik",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(113, 128, 150)",
+   "radius": "11px 11px 0px 0px",
+   "h": 72,
+   "above": false
+  },
+  {
+   "text": "Apakah ada software akuntansi gratis?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(113, 128, 150)",
+   "radius": "11px 11px 0px 0px",
+   "h": 72,
+   "above": false
+  },
+  {
+   "text": "Apa rekomendasi aplikasi akuntansi di Indonesia?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(113, 128, 150)",
+   "radius": "11px 11px 0px 0px",
+   "h": 72,
+   "above": false
+  },
+  {
+   "text": "Bagaimana cara memilih software akuntansi terbaik?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(113, 128, 150)",
+   "radius": "11px 11px 0px 0px",
+   "h": 72,
+   "above": false
+  },
+  {
+   "text": "Apa fitur wajib yang harus ada di aplikasi akuntansi?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(113, 128, 150)",
+   "radius": "11px 11px 0px 0px",
+   "h": 72,
+   "above": false
+  },
+  {
+   "text": "Amankah menggunakan Kledo?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(113, 128, 150)",
+   "radius": "11px 11px 0px 0px",
+   "h": 72,
+   "above": false
+  },
+  {
+   "text": "Kirim Pesan",
+   "bg": "rgb(255, 190, 61)",
+   "color": "rgb(21, 44, 91)",
+   "radius": "0px 6px 6px 0px",
+   "h": 58,
+   "above": false
+  },
+  {
+   "text": "X",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50%",
+   "h": 32,
+   "above": true
+  }
+ ],
+ "prices": [
+  "Rp 0",
+  "Rp 159.900",
+  "Rp 279.900",
+  "Rp 399.900"
+ ],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "text",
+     "name": "pesan",
+     "ph": "Isi pesan Anda",
+     "label": "",
+     "inputmode": "",
+     "required": true
+    },
+    {
+     "type": "number",
+     "name": "nomer",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "#"
+  }
+ ],
+ "images": {
+  "count": 100,
+  "withAlt": 100,
+  "lazy": 9,
+  "svgInline": 62,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://kledo.com/wp-content/themes/new-theme/assets2/img/brand/dark.svg",
+    "w": 94,
+    "h": 37,
+    "alt": "Logo Kledo"
+   },
+   {
+    "src": "https://kledo.com/wp-content/themes/new-theme/assets2/img/pages/homepage/hero.webp",
+    "w": 1110,
+    "h": 490,
+    "alt": "aplikasi akuntansi kledo"
+   },
+   {
+    "src": "https://kledo.com/wp-content/themes/new-theme/assets2/img/company-list/hadin-metavisi-akademika.webp",
+    "w": 128,
+    "h": 48,
+    "alt": "konsumen hadin-metavisi-akademika"
+   },
+   {
+    "src": "https://kledo.com/wp-content/themes/new-theme/assets2/img/company-list/idnetworkers.webp",
+    "w": 128,
+    "h": 48,
+    "alt": "konsumen idnetworkers"
+   },
+   {
+    "src": "https://kledo.com/wp-content/themes/new-theme/assets2/img/company-list/idwebhost.webp",
+    "w": 128,
+    "h": 48,
+    "alt": "konsumen idwebhost"
+   },
+   {
+    "src": "https://kledo.com/wp-content/themes/new-theme/assets2/img/company-list/kerjoo.webp",
+    "w": 128,
+    "h": 48,
+    "alt": "konsumen kerjoo"
+   },
+   {
+    "src": "https://kledo.com/wp-content/themes/new-theme/assets2/img/company-list/lee-green-suite.webp",
+    "w": 128,
+    "h": 48,
+    "alt": "konsumen lee-green-suite"
+   },
+   {
+    "src": "https://kledo.com/wp-content/themes/new-theme/assets2/img/company-list/lintas-nusa-express.webp",
+    "w": 128,
+    "h": 48,
+    "alt": "konsumen lintas-nusa-express"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Nunito",
+  "headingPx": 56,
+  "headingWeight": "700",
+  "headingTransform": "none",
+  "body": "Nunito",
+  "bodyPx": 12,
+  "mono": [
+   "Nunito"
+  ],
+  "ratio": 4.7
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(113, 128, 150)",
+  "link": "rgba(0, 138, 255, 0.9)",
+  "primaryCta": "rgb(71, 119, 244)"
+ },
+ "surface": {
+  "radii": [
+   "6px x8",
+   "8px x7",
+   "12px x6",
+   "999px x2"
+  ],
+  "shadows": [
+   "rgba(31, 45, 61, 0.05) 0px 0px 20px 0px x2",
+   "rgba(31, 45, 61, 0.12) 0px 1px 2px 0px x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 180,
+  "cssAnimationRules": 37,
+  "keyframes": 16,
+  "keyframeNames": [
+   "fa-spin",
+   "fa-spin",
+   "progress-bar-stripes",
+   "spinner-border",
+   "spinner-grow",
+   "show-dropdown",
+   "hide-dropdown",
+   "show-navbar-collapse",
+   "show-navbar-collapse",
+   "floating-lg",
+   "floating",
+   "floating-sm"
+  ],
+  "transitionProps": [
+   "none x72",
+   "all x54",
+   "opacity x30",
+   "transform x18"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 3,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 1,
+  "hoverProbe": [
+   {
+    "el": "BUTTON.btn-close-webinar",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 31,
+  "stickyBottom": false
+ }
+}

@@ -1,0 +1,529 @@
+{
+ "url": "https://www.betterhelp.com",
+ "slug": "www-betterhelp-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 202,
+ "title": "BetterHelp | Professional Therapy With A Licensed Therapist",
+ "description": "Get matched easily with a licensed, board-accredited therapist. More than 31000 therapists with 494 million+ counseling sessions are ready to help you!",
+ "lang": "en-US",
+ "docHeight": 7498,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "is-logged-out dark-bg",
+   "top": 0,
+   "height": 64,
+   "heading": "",
+   "words": 15,
+   "images": 2,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 6,
+   "buttons": 5
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "hero-wrapper even-taller-mobile home-illus-cta-btn-hero-wrap",
+   "top": 0,
+   "height": 800,
+   "heading": "You deserve to be happy.",
+   "words": 26,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 4
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "numbers",
+   "top": 800,
+   "height": 523,
+   "heading": "The world's largest therapy service. 100% online.",
+   "words": 46,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "counselor-feature",
+   "top": 1323,
+   "height": 702,
+   "heading": "Professional and qualified therapists who you can trust",
+   "words": 69,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "partners-temp",
+   "top": 2025,
+   "height": 224,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "steps",
+   "top": 2249,
+   "height": 1873,
+   "heading": "How it works",
+   "words": 98,
+   "images": 8,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "comparison-table-wrap dark-bg",
+   "top": 4122,
+   "height": 1144,
+   "heading": "BetterHelp vs. traditional in-office therapy",
+   "words": 216,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "testimonial-in-quotes dark-bg",
+   "top": 5265,
+   "height": 461,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 8,
+   "tag": "section",
+   "cls": "home-faq faq-right-collapse",
+   "top": 5725,
+   "height": 1029,
+   "heading": "Frequently asked questions",
+   "words": 59,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 9,
+   "tag": "section",
+   "cls": "home-gift",
+   "top": 6754,
+   "height": 448,
+   "heading": "Give the gift of a BetterHelp membership",
+   "words": 27,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 10,
+   "tag": "footer",
+   "cls": "",
+   "top": 7202,
+   "height": 296,
+   "heading": "",
+   "words": 55,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 21,
+   "buttons": 1
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "You deserve to be happy.",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "The world's largest therapy service. 100% online.",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "Professional and qualified therapists who you can trust",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "How it works",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "Get matched to the best therapist for you",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Communicate your way",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Therapy when you need it",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "BetterHelp vs. traditional in-office therapy",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "Frequently asked questions",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "Give the gift of a BetterHelp membership",
+   "px": 48
+  }
+ ],
+ "nav": [
+  "Skip to Main Content",
+  "Business",
+  "About",
+  "Advice",
+  "FAQ",
+  "Therapist jobs",
+  "Contact",
+  "Log in",
+  "Get started",
+  "Home",
+  "Business",
+  "About",
+  "FAQ"
+ ],
+ "ctas": [
+  {
+   "text": "Skip to Main Content",
+   "bg": "rgb(245, 247, 245)",
+   "color": "rgb(50, 83, 67)",
+   "radius": "100px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "Log in",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(245, 247, 245)",
+   "radius": "100px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "Get started",
+   "bg": "rgb(245, 247, 245)",
+   "color": "rgb(50, 83, 67)",
+   "radius": "100px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "Individual For myself",
+   "bg": "rgb(57, 122, 74)",
+   "color": "rgb(245, 247, 245)",
+   "radius": "10px",
+   "h": 288,
+   "above": true
+  },
+  {
+   "text": "Couples For me and my partner",
+   "bg": "rgb(69, 119, 119)",
+   "color": "rgb(245, 247, 245)",
+   "radius": "10px",
+   "h": 288,
+   "above": true
+  },
+  {
+   "text": "Teen For my child",
+   "bg": "rgb(167, 93, 0)",
+   "color": "rgb(245, 247, 245)",
+   "radius": "10px",
+   "h": 288,
+   "above": true
+  },
+  {
+   "text": "Get matched to a therapist",
+   "bg": "rgb(166, 222, 155)",
+   "color": "rgb(50, 83, 67)",
+   "radius": "100px",
+   "h": 56,
+   "above": false
+  },
+  {
+   "text": "Get started",
+   "bg": "rgb(166, 222, 155)",
+   "color": "rgb(50, 83, 67)",
+   "radius": "100px",
+   "h": 56,
+   "above": false
+  },
+  {
+   "text": "Gift a membership",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(50, 83, 67)",
+   "radius": "100px",
+   "h": 56,
+   "above": false
+  },
+  {
+   "text": "Sharing settings",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(57, 122, 74)",
+   "radius": "0px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "I agree",
+   "bg": "rgb(50, 83, 67)",
+   "color": "rgb(245, 247, 245)",
+   "radius": "100px",
+   "h": 40,
+   "above": true
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 15,
+  "withAlt": 9,
+  "lazy": 0,
+  "svgInline": 6,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://assets.betterhelp.com/brand/betterhelp/logo_reverse_medium-2024.png?v=79dcb964f7cd",
+    "w": 180,
+    "h": 25,
+    "alt": "BetterHelp Homepage"
+   },
+   {
+    "src": "https://assets.betterhelp.com/betterhelp_two/icons/chevron-down-2026.svg?v=79dcb964f7cd",
+    "w": 32,
+    "h": 32,
+    "alt": ""
+   },
+   {
+    "src": "https://assets.betterhelp.com/betterhelp_two/photos/therapists/g.campos.jpg?v=79dcb964f7cd",
+    "w": 267,
+    "h": 312,
+    "alt": "Therapist"
+   },
+   {
+    "src": "https://assets.betterhelp.com/betterhelp_two/photos/therapists/a.argianas.jpeg?v=79dcb964f7cd",
+    "w": 157,
+    "h": 118,
+    "alt": "Therapist"
+   },
+   {
+    "src": "https://assets.betterhelp.com/betterhelp_two/photos/therapists/p.casthely.jpg?v=79dcb964f7cd",
+    "w": 171,
+    "h": 162,
+    "alt": "Therapist"
+   },
+   {
+    "src": "https://assets.betterhelp.com/betterhelp_two/photos/therapists/k.bosin.jpeg?v=79dcb964f7cd",
+    "w": 107,
+    "h": 102,
+    "alt": "Therapist"
+   },
+   {
+    "src": "https://assets.betterhelp.com/betterhelp_two/photos/therapists/a.aguilar.jpeg?v=79dcb964f7cd",
+    "w": 150,
+    "h": 172,
+    "alt": "Therapist"
+   },
+   {
+    "src": "https://assets.betterhelp.com/betterhelp_two/photos/therapists/r.cheang.jpeg?v=79dcb964f7cd",
+    "w": 196,
+    "h": 148,
+    "alt": "Therapist"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Overpass",
+  "headingPx": 48,
+  "headingWeight": "300",
+  "headingTransform": "none",
+  "body": "Inter",
+  "bodyPx": 20,
+  "mono": [
+   "Inter",
+   "Overpass"
+  ],
+  "ratio": 2.4
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(74, 77, 74)",
+  "link": "rgb(50, 83, 67)",
+  "primaryCta": "rgb(245, 247, 245)"
+ },
+ "surface": {
+  "radii": [
+   "2px x8",
+   "100px x7",
+   "50% x5",
+   "10px x3"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 1,
+  "cssAnimationRules": 0,
+  "keyframes": 0,
+  "keyframeNames": [],
+  "transitionProps": [
+   "transform x1",
+   "visibility x1",
+   "opacity x1"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 14,
+  "libs": [
+   "AOS"
+  ],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 9,
+  "hoverProbe": [
+   {
+    "el": "Log in",
+    "changes": {
+     "color": [
+      "rgb(245, 247, 245)",
+      "rgb(166, 222, 155)"
+     ],
+     "borderColor": [
+      "rgb(245, 247, 245)",
+      "rgb(166, 222, 155)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Get started",
+    "changes": {
+     "backgroundColor": [
+      "rgb(245, 247, 245)",
+      "rgb(222, 246, 217)"
+     ],
+     "borderColor": [
+      "rgb(245, 247, 245)",
+      "rgb(222, 246, 217)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Individual\nFor myself",
+    "changes": {
+     "borderColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(245, 247, 245)"
+     ]
+    },
+    "transition": "border 0.3s, background-color 0.3s"
+   },
+   {
+    "el": "Couples\nFor me and my partner",
+    "changes": {
+     "borderColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(245, 247, 245)"
+     ]
+    },
+    "transition": "border 0.3s, background-color 0.3s"
+   },
+   {
+    "el": "Teen\nFor my child",
+    "changes": {
+     "borderColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(245, 247, 245)"
+     ]
+    },
+    "transition": "border 0.3s, background-color 0.3s"
+   },
+   {
+    "el": "DIV.down-arrow",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Get matched to a therapist",
+    "changes": {
+     "backgroundColor": [
+      "rgb(166, 222, 155)",
+      "rgb(57, 122, 74)"
+     ],
+     "color": [
+      "rgb(50, 83, 67)",
+      "rgb(245, 247, 245)"
+     ],
+     "borderColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(57, 122, 74)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Sharing settings",
+    "changes": {
+     "color": [
+      "rgb(57, 122, 74)",
+      "rgb(50, 83, 67)"
+     ]
+    },
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 29,
+  "stickyBottom": false
+ }
+}

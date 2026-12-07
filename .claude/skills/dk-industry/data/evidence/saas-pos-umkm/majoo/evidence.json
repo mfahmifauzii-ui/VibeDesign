@@ -1,0 +1,549 @@
+{
+ "url": "https://majoo.id",
+ "slug": "majoo-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Aplikasi POS Lengkap Pendukung UMKM Lebih Maju",
+ "description": "Software dan Aplikasi POS ( Point of sale ) untuk semua jenis usaha, membantu UMKM dengan fitur lengkap cocok untuk bisnis retail, jasa, fnb dan service. Konsultasi Sekarang Gratis",
+ "lang": "id",
+ "docHeight": 9945,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "section",
+   "cls": "mj-hero-sline-after mj-gradient-hero mj-bg-logo",
+   "top": 21,
+   "height": 916,
+   "heading": "Aplikasi Manajemen Bisnis, Operasional Serba Otomatis",
+   "words": 69,
+   "images": 5,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 3
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "mj-section-lg s-line-hr-top",
+   "top": 889,
+   "height": 1146,
+   "heading": "Fitur Canggih untuk Hemat Biaya dan Waktu Operasional",
+   "words": 97,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 9,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "container",
+   "top": 2035,
+   "height": 5901,
+   "heading": "Lebih dari 45.000 wirausaha di 600 kota sudah bertumbuh bersama majoo",
+   "words": 1316,
+   "images": 66,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 59,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "div",
+   "cls": "container",
+   "top": 7935,
+   "height": 573,
+   "heading": "Punya Pertanyaan? Kami Siap Membantu 24 Jam",
+   "words": 29,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 4,
+   "tag": "div",
+   "cls": "footer-menu prime",
+   "top": 8508,
+   "height": 489,
+   "heading": "Mulai majoo sekarang, GRATIS!",
+   "words": 26,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 5,
+   "tag": "div",
+   "cls": "main-footer",
+   "top": 8997,
+   "height": 948,
+   "heading": "",
+   "words": 180,
+   "images": 12,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 53,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Aplikasi Manajemen Bisnis, Operasional Serba Otomatis",
+   "px": 48
+  },
+  {
+   "tag": "h3",
+   "text": "Klinik Kecantikan & Kesehatan",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Fitur Canggih untuk Hemat Biaya dan Waktu Operasional",
+   "px": 48
+  },
+  {
+   "tag": "h3",
+   "text": "Persingkat Alur Pemesanan dengan Sistem Terintegrasi",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Pantau Performa Bisnis Hanya dari Genggaman",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Kembangkan Bisnis Offline dan Online Lebih Mudah",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Lebih dari 45.000 wirausaha di 600 kota sudah bertumbuh bersama majoo",
+   "px": 48
+  },
+  {
+   "tag": "h3",
+   "text": "SOLUSI BISNIS",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Pilihan Tepat Berbagai Jenis Bisnis",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "Food & Beverages",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "PRODUK PRIME",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Fitur Automasi majoo Prime untuk Kelola Bisnis Lebih Efisien",
+   "px": 48
+  },
+  {
+   "tag": "h3",
+   "text": "PRODUK PENDUKUNG",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Pelengkap Kebutuhan Bisnismu",
+   "px": 48
+  },
+  {
+   "tag": "h3",
+   "text": "majoo Omnichannel",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "majoo Consumer App",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "majoo Teams",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "majoo API",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "LAYANAN MAJOO",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Ekosistem Digital Lengkap untuk Tumbuhkan Bisnis",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "Kenapa Harus majoo?",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "Media Coverage",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "Apa itu Aplikasi POS?",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Manfaat Menggunakan Aplikasi POS",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Mengapa Aplikasi POS Penting Untuk Restoran?",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Mengapa Aplikasi POS Penting untuk Bisnis Retail?",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Manfaat Utama Menggunakan Aplikasi POS untuk Retail",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Fungsi Aplikasi POS untuk Bisnis",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Tips Cara Memilih Aplikasi POS yang Tepat",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Punya Pertanyaan? Kami Siap Membantu 24 Jam",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Mulai majoo sekarang, GRATIS!",
+   "px": 48
+  }
+ ],
+ "nav": [
+  "0811 500 460",
+  "DISKON 50% SEMUA PAKET MAJOO",
+  "Produk",
+  "Layanan",
+  "Solusi",
+  "Custom",
+  "Harga",
+  "Support",
+  "Demo majoo",
+  "Masuk",
+  "Coba Gratis"
+ ],
+ "ctas": [
+  {
+   "text": "Masuk",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(25, 109, 107)",
+   "radius": "8px",
+   "h": 35,
+   "above": true
+  },
+  {
+   "text": "Coba Gratis",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 35,
+   "above": true
+  },
+  {
+   "text": "Coba Gratis 14 Hari",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(41, 182, 179)",
+   "radius": "12px",
+   "h": 49,
+   "above": true
+  },
+  {
+   "text": "Jadwalkan Demo",
+   "bg": "rgb(4, 201, 158)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "12px",
+   "h": 49,
+   "above": true
+  },
+  {
+   "text": "Kenapa harus majoo?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "16px",
+   "h": 34,
+   "above": true
+  },
+  {
+   "text": "Jadwalkan Demo",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(245, 245, 245)",
+   "radius": "12px",
+   "h": 49,
+   "above": false
+  },
+  {
+   "text": "Hubungi Kami",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(41, 182, 179)",
+   "radius": "12px",
+   "h": 49,
+   "above": false
+  },
+  {
+   "text": "Coba Gratis 14 Hari",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(33, 146, 143)",
+   "radius": "12px",
+   "h": 49,
+   "above": false
+  },
+  {
+   "text": "Beli Paket Sekarang",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "12px",
+   "h": 49,
+   "above": false
+  },
+  {
+   "text": "0811 500 460",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 24,
+   "above": false
+  },
+  {
+   "text": "Hubungi Kami Online 24 Jam",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(33, 37, 41)",
+   "radius": "28px 28px 0px",
+   "h": 50,
+   "above": true
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 85,
+  "withAlt": 85,
+  "lazy": 34,
+  "svgInline": 0,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://portal-gcs-cdn.majoo.id/v2/icon/whatsapp-header.svg",
+    "w": 14,
+    "h": 14,
+    "alt": "logo header phone"
+   },
+   {
+    "src": "https://majoo.id/assets/local/images/logo/logo-anniv-7up.webp",
+    "w": 109,
+    "h": 40,
+    "alt": "logo majoo main"
+   },
+   {
+    "src": "https://portal-gcs-cdn.majoo.id/v2/retina/new-slider/hero-image-beauty-klinik-kecantikan-kesehatan.webp",
+    "w": 546,
+    "h": 640,
+    "alt": "Hero Image"
+   },
+   {
+    "src": "https://portal-gcs-cdn.majoo.id/v2/retina/img-retina-kelola-transaksi.webp",
+    "w": 354,
+    "h": 320,
+    "alt": "Produk"
+   },
+   {
+    "src": "https://portal-gcs-cdn.majoo.id/v2/retina/img-retina-kelola-karyawan.webp",
+    "w": 354,
+    "h": 320,
+    "alt": "Produk"
+   },
+   {
+    "src": "https://portal-gcs-cdn.majoo.id/v2/retina/img-retina-kelola-promo.webp",
+    "w": 354,
+    "h": 320,
+    "alt": "Produk"
+   },
+   {
+    "src": "https://portal-gcs-cdn.majoo.id/v2/vt/vt-testimony.jpg",
+    "w": 462,
+    "h": 260,
+    "alt": "VT Testimony"
+   },
+   {
+    "src": "https://portal-gcs-cdn.majoo.id/v2/icon/play-btn.svg",
+    "w": 48,
+    "h": 48,
+    "alt": "Icon Play"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Metropolis",
+  "headingPx": 48,
+  "headingWeight": "600",
+  "headingTransform": "none",
+  "body": "Open Sans",
+  "bodyPx": 14,
+  "mono": [],
+  "ratio": 3.4
+ },
+ "colors": {
+  "bodyBg": "rgb(246, 250, 242)",
+  "bodyText": "rgb(33, 37, 41)",
+  "link": "rgb(41, 182, 179)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "34px x22",
+   "24px x9",
+   "50px x8",
+   "30px 0px 0px 30px x8"
+  ],
+  "shadows": [
+   "rgba(161, 207, 126, 0.75) 0px 0px 25px 2px, rgba(16, 24, 40, x1",
+   "rgba(16, 24, 40, 0.1) 0px 4px 8px -2px, rgba(16, 24, 40, 0.0 x1",
+   "rgba(16, 24, 40, 0.06) 0px 1px 2px 0px, rgba(16, 24, 40, 0.1 x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 103,
+  "cssAnimationRules": 29,
+  "keyframes": 26,
+  "keyframeNames": [
+   "fa-spin",
+   "fa-spin",
+   "progress-bar-stripes",
+   "progress-bar-stripes",
+   "spinner-border",
+   "spinner-border",
+   "spinner-grow",
+   "spinner-grow",
+   "fading-out",
+   "fading-in",
+   "mj-loading-spin",
+   "notification-sliding"
+  ],
+  "transitionProps": [
+   "all x51",
+   "none x22",
+   "opacity x9",
+   "border-color x9"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 1,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "Masuk",
+    "changes": {
+     "color": [
+      "rgb(25, 109, 107)",
+      "rgb(41, 182, 179)"
+     ]
+    },
+    "transition": "0.15s ease-out"
+   },
+   {
+    "el": "Coba Gratis",
+    "changes": {
+     "transform": [
+      "none",
+      "matrix(1, 0, 0, 1, 0, 0)"
+     ]
+    },
+    "transition": "0.15s ease-out"
+   },
+   {
+    "el": "Coba Gratis 14 Hari",
+    "changes": {
+     "transform": [
+      "none",
+      "matrix(1, 0, 0, 1, 0, 0)"
+     ]
+    },
+    "transition": "0.15s ease-out"
+   },
+   {
+    "el": "Jadwalkan Demo",
+    "changes": {
+     "transform": [
+      "none",
+      "matrix(1, 0, 0, 1, 0, 0)"
+     ]
+    },
+    "transition": "0.15s ease-out"
+   },
+   {
+    "el": "Kenapa harus majoo?",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(129, 166, 101)"
+     ]
+    },
+    "transition": "0.15s ease-out"
+   },
+   {
+    "el": "Kasir Online\nKaryawan\nInventori\nPersingk",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Kasir Online\nKaryawan\nInventori",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Aplikasi Owner\nAnalisa Bisnis\nAkuntansi\n",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 34,
+  "stickyBottom": false
+ }
+}

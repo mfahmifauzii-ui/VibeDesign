@@ -1,0 +1,391 @@
+{
+ "url": "https://learn.khanacademy.org/khan-academy-kids/",
+ "slug": "learn-khanacademy-org-khan-academy-kids",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Free Learning App for Kids Ages 2-8 | Khan Academy Kids",
+ "description": "A free, 5-star rated (Common Sense Media) learning app for kids ages 2–8, with thousands of games, books, and lessons in reading, math, and SEL.",
+ "lang": "en",
+ "docHeight": 10255,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "section",
+   "cls": "hero-section",
+   "top": 0,
+   "height": 720,
+   "heading": "",
+   "words": 24,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "video",
+   "top": 720,
+   "height": 638,
+   "heading": "",
+   "words": 17,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "section-22",
+   "top": 800,
+   "height": 478,
+   "heading": "",
+   "words": 17,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "value-prop-section",
+   "top": 1358,
+   "height": 2472,
+   "heading": "",
+   "words": 135,
+   "images": 5,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "inside-the-app-section",
+   "top": 3830,
+   "height": 779,
+   "heading": "",
+   "words": 29,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "testimonial-section",
+   "top": 4609,
+   "height": 506,
+   "heading": "",
+   "words": 140,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 4
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "awards-section",
+   "top": 5115,
+   "height": 392,
+   "heading": "",
+   "words": 43,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "blog-section",
+   "top": 5507,
+   "height": 1035,
+   "heading": "",
+   "words": 109,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 7,
+   "buttons": 3
+  },
+  {
+   "i": 8,
+   "tag": "section",
+   "cls": "faqs-section",
+   "top": 6543,
+   "height": 2894,
+   "heading": "",
+   "words": 631,
+   "images": 13,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 25,
+   "buttons": 0
+  },
+  {
+   "i": 9,
+   "tag": "section",
+   "cls": "last-chance-section",
+   "top": 9437,
+   "height": 286,
+   "heading": "",
+   "words": 3,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 10,
+   "tag": "footer",
+   "cls": "ftr footer",
+   "top": 9723,
+   "height": 532,
+   "heading": "",
+   "words": 48,
+   "images": 8,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [],
+ "nav": [
+  "Schools & Districts",
+  "Contact Us",
+  "School Login"
+ ],
+ "ctas": [
+  {
+   "text": "Schools & Districts",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(34, 34, 34)",
+   "radius": "0px",
+   "h": 64,
+   "above": true
+  },
+  {
+   "text": "Resources",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(34, 34, 34)",
+   "radius": "0px",
+   "h": 64,
+   "above": true
+  },
+  {
+   "text": "School Login",
+   "bg": "rgb(10, 42, 102)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "12px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "Learn More",
+   "bg": "rgb(16, 157, 123)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "12px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Learn More",
+   "bg": "rgb(16, 157, 123)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "12px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Learn More",
+   "bg": "rgb(16, 157, 123)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "12px",
+   "h": 48,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 46,
+  "withAlt": 6,
+  "lazy": 35,
+  "svgInline": 0,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://cdn.prod.website-files.com/687556c5aa293822fea47666/687562ab8bc91cfd26247eb5_Kkids_Logo.webp",
+    "w": 250,
+    "h": 34,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.prod.website-files.com/687556c5aa293822fea47666/68756835c99ca016d6c51944_Icon_dropdown.svg",
+    "w": 14,
+    "h": 8,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.prod.website-files.com/687556c5aa293822fea47666/68756835c99ca016d6c51944_Icon_dropdown.svg",
+    "w": 14,
+    "h": 8,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.prod.website-files.com/687556c5aa293822fea47666/688017c5b68f20c16ba4a04e_Group%206386.webp",
+    "w": 173,
+    "h": 50,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.prod.website-files.com/687556c5aa293822fea47666/6876cf3b8e4fcab2b37686af_f9864c09-googe-play-button_1000000000000000000028.png",
+    "w": 173,
+    "h": 50,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.prod.website-files.com/687556c5aa293822fea47666/6876cf3b1c605387742ff2a7_f250b22c-amazon-appstore-button_1000000000000000000028.",
+    "w": 173,
+    "h": 50,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.prod.website-files.com/687556c5aa293822fea47666/68757cd6edfe70dc3f78b75b_Video_Button.svg",
+    "w": 83,
+    "h": 84,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.prod.website-files.com/687556c5aa293822fea47666/68757cd624116df361e3e384_ValueProp_thumbnail.webp",
+    "w": 700,
+    "h": 478,
+    "alt": "Young girl using the Khan Academy Kids app on a tablet to build early math skill"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "",
+  "headingPx": 0,
+  "headingWeight": "",
+  "headingTransform": "",
+  "body": "Plus Jakarta Sans",
+  "bodyPx": 16,
+  "mono": [],
+  "ratio": 0
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(51, 51, 51)",
+  "link": "rgb(51, 51, 51)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "12px x5",
+   "12px 12px 0px 0px x3",
+   "4px x1"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 20,
+  "cssAnimationRules": 3,
+  "keyframes": 1,
+  "keyframeNames": [
+   "spin"
+  ],
+  "transitionProps": [
+   "background-color x6",
+   "all x6",
+   "color x4",
+   "background x4"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 0,
+  "libs": [
+   "Webflow IX"
+  ],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "Schools & Districts",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Resources",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Contact Us",
+    "changes": {
+     "textDecorationLine": [
+      "none",
+      "underline"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "School Login",
+    "changes": {
+     "boxShadow": [
+      "none",
+      "rgb(20, 191, 150) -4px 4px 0px 0px"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "DIV.right-arrow w-slider-arrow-rig",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Closing the Kindergarten Readiness Gap i",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "A Columbus nonprofit brought Khan Academ",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Learn More",
+    "changes": {
+     "filter": [
+      "none",
+      "drop-shadow(rgb(10, 42, 102) -4px 4px 0px)"
+     ]
+    },
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 14,
+  "stickyBottom": false
+ }
+}

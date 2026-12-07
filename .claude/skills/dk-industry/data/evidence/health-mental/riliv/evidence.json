@@ -1,0 +1,743 @@
+{
+ "url": "https://riliv.co",
+ "slug": "riliv-co",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Aplikasi Meditasi, Cerita Tidur, Konseling Online",
+ "description": "Riliv",
+ "lang": "id",
+ "docHeight": 7250,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "sticky top-0 w-full z-50 border-b border-slate-200/70 bg-bac",
+   "top": 0,
+   "height": 75,
+   "heading": "",
+   "words": 9,
+   "images": 6,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 6
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "px-2 sm:px-3 lg:px-4 pt-2",
+   "top": 75,
+   "height": 763,
+   "heading": "Dukungan mental untuk setiap perjalanan hidup.",
+   "words": 30,
+   "images": 1,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "py-8 overflow-hidden",
+   "top": 838,
+   "height": 154,
+   "heading": "TELAH DIPERCAYA OLEH 300+ PERUSAHAAN DAN INSTITUSI DI INDONESIA",
+   "words": 9,
+   "images": 22,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "bg-grey-soft py-10 lg:py-20 px-4 lg:px-0",
+   "top": 992,
+   "height": 616,
+   "heading": "SOLUSI",
+   "words": 48,
+   "images": 0,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "py-10 lg:py-20 px-4 lg:px-0",
+   "top": 1608,
+   "height": 661,
+   "heading": "PRODUK",
+   "words": 351,
+   "images": 6,
+   "svgs": 6,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 12
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "wrapper py-10 lg:py-20 px-4 lg:px-0",
+   "top": 2269,
+   "height": 726,
+   "heading": "MODEL LAYANAN",
+   "words": 97,
+   "images": 1,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "wrapper py-10 lg:py-20 px-4 lg:px-0",
+   "top": 2995,
+   "height": 584,
+   "heading": "HASIL & DAMPAK",
+   "words": 62,
+   "images": 5,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "wrapper py-10 lg:py-20 px-4 lg:px-0",
+   "top": 3579,
+   "height": 460,
+   "heading": "APA YANG MEMBUAT RILIV BERBEDA",
+   "words": 65,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 8,
+   "tag": "section",
+   "cls": "bg-grey-soft",
+   "top": 4039,
+   "height": 600,
+   "heading": "DAMPAK NYATA",
+   "words": 255,
+   "images": 5,
+   "svgs": 7,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 7
+  },
+  {
+   "i": 9,
+   "tag": "section",
+   "cls": "py-10 lg:py-20 overflow-hidden",
+   "top": 4639,
+   "height": 549,
+   "heading": "687 KARYAWAN • 458 PERUSAHAN • 1.177 GURU • 74.706 MURID • 595 SEKOLAH",
+   "words": 419,
+   "images": 0,
+   "svgs": 12,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 10,
+   "tag": "section",
+   "cls": "py-10 lg:py-20 px-4 lg:px-0",
+   "top": 5188,
+   "height": 416,
+   "heading": "Siap membangun sistem kesejahteraan yang lebih efektif?",
+   "words": 19,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 11,
+   "tag": "section",
+   "cls": "py-10 lg:py-20 bg-grey-soft px-4 lg:px-0",
+   "top": 5604,
+   "height": 584,
+   "heading": "Insight dari Riliv",
+   "words": 78,
+   "images": 3,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 12,
+   "tag": "section",
+   "cls": "py-10 lg:py-20 wrapper px-4 lg:px-0",
+   "top": 6188,
+   "height": 749,
+   "heading": "PERTANYAAN YANG SERING DIAJUKAN",
+   "words": 71,
+   "images": 0,
+   "svgs": 12,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 6
+  },
+  {
+   "i": 13,
+   "tag": "footer",
+   "cls": "shadow-card",
+   "top": 6937,
+   "height": 313,
+   "heading": "",
+   "words": 53,
+   "images": 5,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Dukungan mental untuk setiap perjalanan hidup.",
+   "px": 42
+  },
+  {
+   "tag": "h2",
+   "text": "TELAH DIPERCAYA OLEH 300+ PERUSAHAAN DAN INSTITUSI DI INDONESIA",
+   "px": 13
+  },
+  {
+   "tag": "h2",
+   "text": "SOLUSI",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Satu platform untuk mendukung kesejahteraan mental secara menyeluruh",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "RILIV FOR PARTNER",
+   "px": 13
+  },
+  {
+   "tag": "h2",
+   "text": "PRODUK",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Dukungan sejak dini adalah kunci kesejahteraan yang berkelanjutan.",
+   "px": 28
+  },
+  {
+   "tag": "h2",
+   "text": "MODEL LAYANAN",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Psikolog Terbaik, Lebih Dekat dari Sebelumnya",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "Pendamping Profesional Tersertifikasi",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Pendampingan yang Tepat Sasaran",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Alur Dukungan yang Terstruktur",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Kerahasiaan yang Terjaga",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "HASIL & DAMPAK",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Ribuan pengguna merasakan manfaatnya",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "+63.7",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "96.2%",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "82.2%",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "4.49/5",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "4.61/5",
+   "px": 28
+  },
+  {
+   "tag": "h2",
+   "text": "APA YANG MEMBUAT RILIV BERBEDA",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Satu hal yang pasti: Anda hanya membayar layanan yang digunakan.",
+   "px": 28
+  },
+  {
+   "tag": "h2",
+   "text": "DAMPAK NYATA",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Bersama Riliv, organisasi meningkatkan kesejahteraan.",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "Risiko burnout menurun, engagement dan retensi meningkat.",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "2.000 karyawan terlayani. Hari sakit berkurang 40%.",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Burnout tenaga medis turun 45%. Kejadian krisis berkurang 3x.",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "68% adopsi platform. Sebelumnya nol akses kesehatan mental.",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "ROI 5x dari investasi kesehatan mental.",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "687 KARYAWAN • 458 PERUSAHAN • 1.177 GURU • 74.706 MURID • 595 SEKOLAH",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Apa kata mereka",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "RASA AMAN UNTUK BERCERITA",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "DUKUNGAN YANG LEBIH TERARAH",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "LEBIH MEMAHAMI DIRI SENDIRI",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "STRUCTURED FOLLOW-THROUGH",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "SELF-AWARENESS & CLARITY",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "FINANCIAL WELLNESS",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "RASA AMAN UNTUK BERCERITA",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "DUKUNGAN YANG LEBIH TERARAH",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "LEBIH MEMAHAMI DIRI SENDIRI",
+   "px": 12
+  }
+ ],
+ "nav": [
+  "Diawasi oleh",
+  "Glossary"
+ ],
+ "ctas": [
+  {
+   "text": "Solusi",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(4, 75, 119)",
+   "radius": "12px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "Resources",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(4, 75, 119)",
+   "radius": "12px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "Tentang Kami",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(4, 75, 119)",
+   "radius": "12px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "Masuk",
+   "bg": "rgb(8, 84, 162)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "24px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "IND",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(4, 75, 119)",
+   "radius": "100px",
+   "h": 34,
+   "above": true
+  },
+  {
+   "text": "Asesmen",
+   "bg": "rgb(8, 84, 162)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3.35544e+07px",
+   "h": 38,
+   "above": false
+  },
+  {
+   "text": "Konseling",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(4, 75, 119)",
+   "radius": "3.35544e+07px",
+   "h": 38,
+   "above": false
+  },
+  {
+   "text": "Ahli Profesional",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(4, 75, 119)",
+   "radius": "3.35544e+07px",
+   "h": 38,
+   "above": false
+  },
+  {
+   "text": "Event Kesejahteraan",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(4, 75, 119)",
+   "radius": "3.35544e+07px",
+   "h": 38,
+   "above": false
+  },
+  {
+   "text": "Pelatihan",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(4, 75, 119)",
+   "radius": "3.35544e+07px",
+   "h": 38,
+   "above": false
+  },
+  {
+   "text": "Dashboard Analytics",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(4, 75, 119)",
+   "radius": "3.35544e+07px",
+   "h": 38,
+   "above": false
+  },
+  {
+   "text": "Apa yang membuat Riliv EAP berbeda dari program bantuan kary",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(4, 75, 119)",
+   "radius": "0px",
+   "h": 72,
+   "above": false
+  },
+  {
+   "text": "Bagaimana Riliv meningkatkan hasil kesejahteraan karyawan da",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(4, 75, 119)",
+   "radius": "0px",
+   "h": 72,
+   "above": false
+  },
+  {
+   "text": "Apakah Riliv sulit untuk diterapkan di organisasi besar?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(4, 75, 119)",
+   "radius": "0px",
+   "h": 72,
+   "above": false
+  },
+  {
+   "text": "Jenis organisasi apa saja yang bekerja sama dengan Riliv?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(4, 75, 119)",
+   "radius": "0px",
+   "h": 72,
+   "above": false
+  },
+  {
+   "text": "Berapa lama sebelum kami melihat hasil yang terukur?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(4, 75, 119)",
+   "radius": "0px",
+   "h": 72,
+   "above": false
+  },
+  {
+   "text": "Bagaimana sistem harga Riliv EAP?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(4, 75, 119)",
+   "radius": "0px",
+   "h": 72,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 55,
+  "withAlt": 50,
+  "lazy": 29,
+  "svgInline": 48,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://riliv.co/logos/kemenkes.svg",
+    "w": 104,
+    "h": 24,
+    "alt": "Logo"
+   },
+   {
+    "src": "https://riliv.co/assets/ic-dropdown.svg",
+    "w": 16,
+    "h": 16,
+    "alt": "dropdown-icon"
+   },
+   {
+    "src": "https://riliv.co/assets/ic-dropdown.svg",
+    "w": 16,
+    "h": 16,
+    "alt": "dropdown-icon"
+   },
+   {
+    "src": "https://riliv.co/assets/ic-dropdown.svg",
+    "w": 16,
+    "h": 16,
+    "alt": "dropdown-icon"
+   },
+   {
+    "src": "https://riliv.co/assets/ic-dropdown.svg",
+    "w": 20,
+    "h": 20,
+    "alt": "droprown-icon"
+   },
+   {
+    "src": "https://riliv.co/_next/image?url=%2Fassets%2Ftesting%2FHero-lp.webp&w=640&q=75",
+    "w": 600,
+    "h": 531,
+    "alt": "hero"
+   },
+   {
+    "src": "https://riliv.co/assets/partners/meta.svg",
+    "w": 87,
+    "h": 40,
+    "alt": "partner-0"
+   },
+   {
+    "src": "https://riliv.co/assets/partners/fedex.svg",
+    "w": 57,
+    "h": 40,
+    "alt": "partner-1"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Rubik",
+  "headingPx": 42,
+  "headingWeight": "600",
+  "headingTransform": "none",
+  "body": "Rubik",
+  "bodyPx": 20,
+  "mono": [],
+  "ratio": 2.1
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(23, 23, 23)",
+  "link": "rgb(23, 23, 23)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "3.35544e+07px x21",
+   "16px x10",
+   "12px x5",
+   "24px x2"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0 x2"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 9,
+  "cssAnimationRules": 14,
+  "keyframes": 20,
+  "keyframeNames": [
+   "marquee-left",
+   "rating-marquee-left",
+   "tabSlideDown",
+   "spin",
+   "pulse",
+   "enter",
+   "exit",
+   "accordion-down",
+   "accordion-up",
+   "swipe-out-left",
+   "swipe-out-right",
+   "swipe-out-up"
+  ],
+  "transitionProps": [
+   "opacity x6",
+   "transform x4",
+   "box-shadow x2",
+   "none x2"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 1,
+  "scrollRevealElements": 13,
+  "hoverProbe": [
+   {
+    "el": "Solusi",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(247, 250, 252)"
+     ]
+    },
+    "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0."
+   },
+   {
+    "el": "Resources",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(247, 250, 252)"
+     ]
+    },
+    "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0."
+   },
+   {
+    "el": "Tentang Kami",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(247, 250, 252)"
+     ]
+    },
+    "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0."
+   },
+   {
+    "el": "Glossary",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(247, 250, 252)"
+     ]
+    },
+    "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0."
+   },
+   {
+    "el": "Masuk",
+    "changes": {
+     "opacity": [
+      "1",
+      "0.9"
+     ]
+    },
+    "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0."
+   },
+   {
+    "el": "IND",
+    "changes": {},
+    "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0."
+   },
+   {
+    "el": "Asesmen",
+    "changes": {},
+    "transition": "0.3s cubic-bezier(0.4, 0, 0.2, 1)"
+   },
+   {
+    "el": "Konseling",
+    "changes": {},
+    "transition": "0.3s cubic-bezier(0.4, 0, 0.2, 1)"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 32,
+  "stickyBottom": false
+ }
+}

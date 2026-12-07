@@ -1,0 +1,557 @@
+{
+ "url": "https://yummycorp.com",
+ "slug": "yummycorp-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Yummy Corp | Leader in Catering and Food Court Management",
+ "description": "We provide end-to-end catering food and beverage solutions for corporates, office buildings, schools, and hospitals. By choosing Yummy Corp, you're selected a food solutions partner committed to quality, innovation, and your success.",
+ "lang": "en",
+ "docHeight": 10573,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "section",
+   "cls": "ke5pl1 comp-lk89tpyf wixui-section fwXYgt",
+   "top": 0,
+   "height": 815,
+   "heading": "Catering delightful experiences",
+   "words": 19,
+   "images": 6,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "ke5pl1 comp-lk9lohn0 wixui-section fwXYgt",
+   "top": 815,
+   "height": 1477,
+   "heading": "SERVICES",
+   "words": 311,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "ke5pl1 comp-lk9qmvqv wixui-section fwXYgt",
+   "top": 2292,
+   "height": 2518,
+   "heading": "ABOUT",
+   "words": 212,
+   "images": 2,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "ke5pl1 comp-lk9roh65 wixui-section fwXYgt",
+   "top": 4810,
+   "height": 1032,
+   "heading": "APPROACH",
+   "words": 88,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "ke5pl1 comp-lk9tud8s wixui-section fwXYgt",
+   "top": 5842,
+   "height": 1117,
+   "heading": "BENEFITS",
+   "words": 123,
+   "images": 4,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "ke5pl1 comp-lk9tucuw wixui-section fwXYgt",
+   "top": 8734,
+   "height": 670,
+   "heading": "FAQ",
+   "words": 36,
+   "images": 0,
+   "svgs": 5,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 4
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "ke5pl1 comp-lkaw5i5t-container comp-lkaw5i5t wixui-section u",
+   "top": 9404,
+   "height": 826,
+   "heading": "Get in Touch",
+   "words": 31,
+   "images": 0,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "ke5pl1 comp-loml9tm7 wixui-section fwXYgt",
+   "top": 7424,
+   "height": 1310,
+   "heading": "TESTIMONIALS",
+   "words": 68,
+   "images": 36,
+   "svgs": 6,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 6
+  },
+  {
+   "i": 8,
+   "tag": "section",
+   "cls": "ke5pl1 comp-lomlhyd2 wixui-section fwXYgt",
+   "top": 6959,
+   "height": 465,
+   "heading": "CLIENTS",
+   "words": 6,
+   "images": 50,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 26
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Catering delightful experiences",
+   "px": 59
+  },
+  {
+   "tag": "h2",
+   "text": "SERVICES",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "Daily Food Catering Service",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Food Court Management",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Custom Branded Outlet",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Event and Meeting Packages",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "F&B Technology Management",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "ABOUT",
+   "px": 12
+  },
+  {
+   "tag": "h2",
+   "text": "APPROACH",
+   "px": 12
+  },
+  {
+   "tag": "h2",
+   "text": "BENEFITS",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "Quality",
+   "px": 33
+  },
+  {
+   "tag": "h3",
+   "text": "Innovation",
+   "px": 33
+  },
+  {
+   "tag": "h3",
+   "text": "Satisfaction",
+   "px": 33
+  },
+  {
+   "tag": "h3",
+   "text": "Sustainability",
+   "px": 33
+  },
+  {
+   "tag": "h2",
+   "text": "FAQ",
+   "px": 12
+  },
+  {
+   "tag": "h2",
+   "text": "Get in Touch",
+   "px": 62
+  },
+  {
+   "tag": "h2",
+   "text": "TESTIMONIALS",
+   "px": 12
+  },
+  {
+   "tag": "h2",
+   "text": "CLIENTS",
+   "px": 12
+  }
+ ],
+ "nav": [
+  "Services",
+  "About",
+  "FAQ",
+  "Insights",
+  "Contact Us",
+  "#comp-lk89smno_r_comp-lk89f01w svg [data",
+  "Services",
+  "About",
+  "FAQ",
+  "Insights"
+ ],
+ "ctas": [
+  {
+   "text": "Contact Us",
+   "bg": "rgb(49, 48, 47)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "1001px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "Say Hello",
+   "bg": "rgb(9, 23, 71)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "1001px",
+   "h": 50,
+   "above": true
+  },
+  {
+   "text": "What type of catering services does Yummy Corp provide?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 98,
+   "above": false
+  },
+  {
+   "text": "Can Yummy Corp cater to dietary restrictions and preferences",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 98,
+   "above": false
+  },
+  {
+   "text": "How does Yummy Corp maintain food quality and freshness?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 98,
+   "above": false
+  },
+  {
+   "text": "How much is your price?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 77,
+   "above": false
+  },
+  {
+   "text": "Get a quote",
+   "bg": "rgb(49, 48, 47)",
+   "color": "rgb(243, 242, 235)",
+   "radius": "100px",
+   "h": 48,
+   "above": false
+  }
+ ],
+ "prices": [
+  "Rp 25,000",
+  "Rp 30,000",
+  "Rp 40,000"
+ ],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "text",
+     "name": "form-field-input-fc80d133-d7c8-4464-c577-e43b82318d4a-comp-lkaym2sm-",
+     "ph": "",
+     "label": "First name*",
+     "inputmode": "",
+     "required": true
+    },
+    {
+     "type": "text",
+     "name": "form-field-input-3f9ef2f2-747b-48a9-4bbf-690999a83551-comp-lkaym2sm-",
+     "ph": "",
+     "label": "Contact No.*",
+     "inputmode": "",
+     "required": true
+    },
+    {
+     "type": "email",
+     "name": "form-field-input-8c0f84e3-8436-4400-4026-d81b4daa9604-comp-lkaym2sm-",
+     "ph": "",
+     "label": "Email*",
+     "inputmode": "",
+     "required": true
+    },
+    {
+     "type": "text",
+     "name": "form-field-input-8b34c122-acec-43f3-aae8-505b2f14ad2a-comp-lkaym2sm-",
+     "ph": "",
+     "label": "Organization Name",
+     "inputmode": "tel",
+     "required": false
+    },
+    {
+     "type": "checkbox",
+     "name": "How can we help?",
+     "ph": "",
+     "label": "Service inquiry",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "checkbox",
+     "name": "How can we help?",
+     "ph": "",
+     "label": "Brand partnership",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "checkbox",
+     "name": "How can we help?",
+     "ph": "",
+     "label": "Feedback / Complaints",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "checkbox",
+     "name": "How can we help?",
+     "ph": "",
+     "label": "Other",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "textarea",
+     "name": "form-field-input-44d89434-a716-4f74-158e-3a8a1e26c4be-comp-lkaym2sm-",
+     "ph": "",
+     "label": "Please let us know more details",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": ""
+  }
+ ],
+ "images": {
+  "count": 34,
+  "withAlt": 0,
+  "lazy": 6,
+  "svgInline": 26,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://static.wixstatic.com/media/5f2b65_042287018a314f05b570e15daceb5db4~mv2.jpg/v1/crop/x_1701,y_127,w_2144,h_1604/fill/w_230,h_172,fp_0.",
+    "w": 230,
+    "h": 172,
+    "alt": ""
+   },
+   {
+    "src": "https://static.wixstatic.com/media/5f2b65_611af24970dd4b77a32eb63306a10b04~mv2.png/v1/crop/x_128,y_131,w_833,h_800/fill/w_179,h_172,fp_0.50_",
+    "w": 179,
+    "h": 172,
+    "alt": ""
+   },
+   {
+    "src": "https://static.wixstatic.com/media/5f2b65_e4d69b86ce3b497f8df5a0a3a16b4de5~mv2.jpg/v1/crop/x_2089,y_329,w_1624,h_1557/fill/w_179,h_172,fp_0.",
+    "w": 179,
+    "h": 172,
+    "alt": ""
+   },
+   {
+    "src": "https://static.wixstatic.com/media/5f2b65_a87482194b814b2a8c06e96630fad68a~mv2.jpg/v1/crop/x_550,y_958,w_1913,h_3830/fill/w_162,h_325,fp_0.5",
+    "w": 162,
+    "h": 325,
+    "alt": ""
+   },
+   {
+    "src": "https://static.wixstatic.com/media/5f2b65_d545fd3db5a44d0891ca59f32fcb05bd~mv2.jpg/v1/fill/w_253,h_252,fp_0.50_0.50,lg_1,q_80,enc_avif,quali",
+    "w": 253,
+    "h": 252,
+    "alt": ""
+   },
+   {
+    "src": "https://static.wixstatic.com/media/5f2b65_43d26343e0b9410ead8973f7bf323a92~mv2.png/v1/fill/w_253,h_253,al_c,q_85,usm_0.66_1.00_0.01,enc_avif",
+    "w": 253,
+    "h": 253,
+    "alt": ""
+   },
+   {
+    "src": "https://static.wixstatic.com/media/5f2b65_c8cfb80eae6a4db68718a4283b63335c~mv2.jpg/v1/fill/w_537,h_303,al_c,q_80,usm_0.66_1.00_0.01,enc_avif",
+    "w": 537,
+    "h": 303,
+    "alt": ""
+   },
+   {
+    "src": "https://static.wixstatic.com/media/5f2b65_43e730191b71494f96560da0637c26a8~mv2.jpg/v1/fill/w_458,h_258,fp_0.50_0.78,lg_1,q_80,enc_avif,quali",
+    "w": 539,
+    "h": 303,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "wfont_3a46a9_36da01d541214433bfd76ed25a7ae4af",
+  "headingPx": 59,
+  "headingWeight": "400",
+  "headingTransform": "none",
+  "body": "wfont_3a46a9_5dc25f098dcf4d4d9403d9fb7672072e",
+  "bodyPx": 24,
+  "mono": [],
+  "ratio": 2.5
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(0, 0, 238)",
+  "primaryCta": "rgb(49, 48, 47)"
+ },
+ "surface": {
+  "radii": [
+   "999px x6",
+   "1001px x2",
+   "100px x1",
+   "50% x1"
+  ],
+  "shadows": [
+   "rgba(19, 25, 70, 0) 1.5px 3.71px 9px 0px x6",
+   "rgb(243, 242, 235) 0px 0px 0px 0px x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 422,
+  "cssAnimationRules": 63,
+  "keyframes": 42,
+  "keyframeNames": [
+   "slide-horizontal-new",
+   "slide-horizontal-old",
+   "slide-vertical-new",
+   "slide-vertical-old",
+   "out-in-new",
+   "out-in-old",
+   "itemDepth02233374943__fadeIn",
+   "itemDepth12472627565__fadeIn",
+   "SlideshowRepeater_none",
+   "SlideshowRepeater_slidePrevOut",
+   "SlideshowRepeater_slidePrevIn",
+   "SlideshowRepeater_slideNextOut"
+  ],
+  "transitionProps": [
+   "all x108",
+   "opacity x102",
+   "transform x82",
+   "visibility x64"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 4,
+  "scrollRevealElements": 18,
+  "hoverProbe": [
+   {
+    "el": "Services",
+    "changes": {},
+    "transition": "0.08s cubic-bezier(0, 0, 1, 1)"
+   },
+   {
+    "el": "About",
+    "changes": {},
+    "transition": "0.08s cubic-bezier(0, 0, 1, 1)"
+   },
+   {
+    "el": "FAQ",
+    "changes": {},
+    "transition": "0.08s cubic-bezier(0, 0, 1, 1)"
+   },
+   {
+    "el": "Insights",
+    "changes": {},
+    "transition": "0.08s cubic-bezier(0, 0, 1, 1)"
+   },
+   {
+    "el": "Contact Us",
+    "changes": {
+     "backgroundColor": [
+      "rgb(49, 48, 47)",
+      "rgb(96, 113, 158)"
+     ],
+     "borderColor": [
+      "rgb(49, 48, 47)",
+      "rgb(96, 113, 158)"
+     ]
+    },
+    "transition": "0.2s, visibility"
+   },
+   {
+    "el": "Say Hello",
+    "changes": {
+     "backgroundColor": [
+      "rgb(9, 23, 71)",
+      "rgb(49, 48, 47)"
+     ],
+     "borderColor": [
+      "rgba(0, 122, 94, 0)",
+      "rgba(49, 48, 47, 0)"
+     ]
+    },
+    "transition": "0.2s, visibility"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 45,
+  "stickyBottom": false
+ }
+}
