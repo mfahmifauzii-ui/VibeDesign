@@ -1,0 +1,1266 @@
+{
+ "url": "https://www.carro.co/id",
+ "slug": "www-carro-co-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Platform mobil Bekas Terbesar Di Indonesia | Carro Indonesia",
+ "description": "Pilih mobil bekas dari berbagai pilihan ✓ Mobil bekas berkualitas, telah diinspeksi dan bergaransi ✓ Pelayanan dan harga terbaik ✓ Baca review dan harga mobil terbaru 2023 ✓",
+ "lang": "id",
+ "docHeight": 3688,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "section",
+   "cls": "h-12.5 lg:h-16 top-0 left-0 right-0 z-10 shadow-[0_4px_10px_",
+   "top": 0,
+   "height": 64,
+   "heading": "Popular",
+   "words": 59,
+   "images": 18,
+   "svgs": 6,
+   "bgImage": false,
+   "cards": 20,
+   "buttons": 2
+  },
+  {
+   "i": 1,
+   "tag": "header",
+   "cls": "h-full px-2 flex items-center gap-2 page-container",
+   "top": 0,
+   "height": 64,
+   "heading": "Popular",
+   "words": 59,
+   "images": 18,
+   "svgs": 6,
+   "bgImage": false,
+   "cards": 20,
+   "buttons": 2
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "peer-focus:show dropdown-content transition-opacity! min-w-[",
+   "top": 53,
+   "height": 278,
+   "heading": "Popular",
+   "words": 19,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 12,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "peer-focus:show dropdown-content transform-none right-0 left",
+   "top": 53,
+   "height": 234,
+   "heading": "",
+   "words": 6,
+   "images": 9,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 3,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "dropdown-content min-w-[250px] rounded-xl bg-[#ff4c00] overf",
+   "top": 56,
+   "height": 52,
+   "heading": "",
+   "words": 3,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "peer-focus:show dropdown-content transform-none right-0 left",
+   "top": 53,
+   "height": 72,
+   "heading": "",
+   "words": 3,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 2,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "duration-300 w-[100vw] mx-[calc(-50vw+50%)] sticky top-0 z-1",
+   "top": 444,
+   "height": 84,
+   "heading": "",
+   "words": 2,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 1,
+   "buttons": 1
+  },
+  {
+   "i": 7,
+   "tag": "header",
+   "cls": "duration-300 transition-shadow relative w-full rounded-[11px",
+   "top": 456,
+   "height": 60,
+   "heading": "",
+   "words": 2,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 8,
+   "tag": "section",
+   "cls": "absolute right-4 top-0 bottom-0 my-auto flex items-center ga",
+   "top": 458,
+   "height": 56,
+   "heading": "",
+   "words": 2,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 9,
+   "tag": "section",
+   "cls": "",
+   "top": 244,
+   "height": 72,
+   "heading": "Semua Mobil",
+   "words": 6,
+   "images": 0,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 10,
+   "tag": "header",
+   "cls": "flex detail-page-container items-center py-3 gap-2 text-xs",
+   "top": 244,
+   "height": 40,
+   "heading": "Semua Mobil",
+   "words": 4,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 11,
+   "tag": "header",
+   "cls": "bg-neutral-100 overflow-hidden rounded-t-xl relative",
+   "top": 333,
+   "height": 216,
+   "heading": "",
+   "words": 1,
+   "images": 10,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 12,
+   "tag": "section",
+   "cls": "flex items-center gap-1",
+   "top": 662,
+   "height": 68,
+   "heading": "",
+   "words": 7,
+   "images": 0,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 13,
+   "tag": "header",
+   "cls": "bg-neutral-100 overflow-hidden rounded-t-xl relative",
+   "top": 333,
+   "height": 216,
+   "heading": "",
+   "words": 1,
+   "images": 10,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 14,
+   "tag": "section",
+   "cls": "flex items-center gap-1",
+   "top": 662,
+   "height": 68,
+   "heading": "",
+   "words": 8,
+   "images": 0,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 15,
+   "tag": "header",
+   "cls": "bg-neutral-100 overflow-hidden rounded-t-xl relative",
+   "top": 333,
+   "height": 216,
+   "heading": "",
+   "words": 1,
+   "images": 10,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 16,
+   "tag": "section",
+   "cls": "flex items-center gap-1",
+   "top": 662,
+   "height": 68,
+   "heading": "",
+   "words": 7,
+   "images": 0,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 17,
+   "tag": "header",
+   "cls": "bg-neutral-100 overflow-hidden rounded-t-xl relative",
+   "top": 768,
+   "height": 216,
+   "heading": "",
+   "words": 1,
+   "images": 10,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 18,
+   "tag": "section",
+   "cls": "flex items-center gap-1",
+   "top": 1097,
+   "height": 92,
+   "heading": "",
+   "words": 9,
+   "images": 0,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 19,
+   "tag": "header",
+   "cls": "bg-neutral-100 overflow-hidden rounded-t-xl relative",
+   "top": 768,
+   "height": 216,
+   "heading": "",
+   "words": 1,
+   "images": 10,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 20,
+   "tag": "section",
+   "cls": "flex items-center gap-1",
+   "top": 1097,
+   "height": 68,
+   "heading": "",
+   "words": 7,
+   "images": 0,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 21,
+   "tag": "header",
+   "cls": "bg-neutral-100 overflow-hidden rounded-t-xl relative",
+   "top": 768,
+   "height": 216,
+   "heading": "",
+   "words": 1,
+   "images": 10,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 22,
+   "tag": "section",
+   "cls": "flex items-center gap-1",
+   "top": 1097,
+   "height": 68,
+   "heading": "",
+   "words": 7,
+   "images": 0,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 23,
+   "tag": "header",
+   "cls": "bg-neutral-100 overflow-hidden rounded-t-xl relative",
+   "top": 1227,
+   "height": 216,
+   "heading": "",
+   "words": 1,
+   "images": 10,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 24,
+   "tag": "section",
+   "cls": "flex items-center gap-1",
+   "top": 1556,
+   "height": 68,
+   "heading": "",
+   "words": 7,
+   "images": 0,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 25,
+   "tag": "header",
+   "cls": "bg-neutral-100 overflow-hidden rounded-t-xl relative",
+   "top": 1227,
+   "height": 216,
+   "heading": "",
+   "words": 1,
+   "images": 10,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 26,
+   "tag": "section",
+   "cls": "flex items-center gap-1",
+   "top": 1556,
+   "height": 68,
+   "heading": "",
+   "words": 7,
+   "images": 0,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 27,
+   "tag": "header",
+   "cls": "bg-neutral-100 overflow-hidden rounded-t-xl relative",
+   "top": 1227,
+   "height": 216,
+   "heading": "",
+   "words": 1,
+   "images": 10,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 28,
+   "tag": "section",
+   "cls": "flex items-center gap-1",
+   "top": 1556,
+   "height": 92,
+   "heading": "",
+   "words": 9,
+   "images": 0,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 29,
+   "tag": "header",
+   "cls": "bg-neutral-100 overflow-hidden rounded-t-xl relative",
+   "top": 1686,
+   "height": 216,
+   "heading": "",
+   "words": 1,
+   "images": 10,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 30,
+   "tag": "section",
+   "cls": "flex items-center gap-1",
+   "top": 2015,
+   "height": 68,
+   "heading": "",
+   "words": 7,
+   "images": 0,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 31,
+   "tag": "header",
+   "cls": "bg-neutral-100 overflow-hidden rounded-t-xl relative",
+   "top": 1686,
+   "height": 216,
+   "heading": "",
+   "words": 1,
+   "images": 10,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 32,
+   "tag": "section",
+   "cls": "flex items-center gap-1",
+   "top": 2015,
+   "height": 68,
+   "heading": "",
+   "words": 7,
+   "images": 0,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 33,
+   "tag": "header",
+   "cls": "bg-neutral-100 overflow-hidden rounded-t-xl relative",
+   "top": 1686,
+   "height": 216,
+   "heading": "",
+   "words": 1,
+   "images": 10,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 34,
+   "tag": "section",
+   "cls": "flex items-center gap-1",
+   "top": 2015,
+   "height": 68,
+   "heading": "",
+   "words": 7,
+   "images": 0,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 35,
+   "tag": "header",
+   "cls": "bg-neutral-100 overflow-hidden rounded-t-xl relative",
+   "top": 2121,
+   "height": 216,
+   "heading": "",
+   "words": 1,
+   "images": 10,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 36,
+   "tag": "section",
+   "cls": "flex items-center gap-1",
+   "top": 2450,
+   "height": 68,
+   "heading": "",
+   "words": 7,
+   "images": 0,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 37,
+   "tag": "header",
+   "cls": "bg-neutral-100 overflow-hidden rounded-t-xl relative",
+   "top": 2121,
+   "height": 216,
+   "heading": "",
+   "words": 1,
+   "images": 10,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 38,
+   "tag": "section",
+   "cls": "flex items-center gap-1",
+   "top": 2450,
+   "height": 68,
+   "heading": "",
+   "words": 7,
+   "images": 0,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 39,
+   "tag": "header",
+   "cls": "bg-neutral-100 overflow-hidden rounded-t-xl relative",
+   "top": 2121,
+   "height": 216,
+   "heading": "",
+   "words": 1,
+   "images": 10,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h3",
+   "text": "Popular",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Lebih Banyak Merek",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Rp92.000.000Rp106.000.000 Rp14Jt",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Toyota Agya 1.0 G TRD MT 2016 Putih",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Rp210.000.000Rp220.000.000 Rp10Jt",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Toyota Yaris GR Sport AT 2021 Merah",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Rp215.000.000Rp235.000.000 Rp20Jt",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Toyota Veloz Q TSS AT 2021 Hitam",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Rp169.000.000Rp179.000.000 Rp10Jt",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Toyota Yaris G AT 2020 Putih",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Rp279.000.000Rp294.000.000 Rp15Jt",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Mitsubishi Xforce Ultimate AT 2023 Putih",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Rp188.000.000Rp206.000.000 Rp18Jt",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Daihatsu Terios R AT 2021 Silver",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Rp111.000.000Rp121.000.000 Rp10Jt",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Daihatsu Sigra X AT 2021 Abu-abu",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Rp159.000.000Rp172.000.000 Rp13Jt",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Toyota Avanza 1.3 G AT 2021 Silver",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Rp268.000.000Rp292.000.000 Rp24Jt",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Toyota Voxy 2.0 AT 2018 Hitam",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Rp167.000.000Rp184.000.000 Rp17Jt",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Honda Mobilio RS AT 2021 Hitam",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Rp126.000.000Rp141.000.000 Rp15Jt",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Honda Brio RS AT 2018 Silver",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Rp111.000.000Rp122.000.000 Rp11Jt",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Daihatsu Ayla 1.2 R MT 2022 Merah",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Rp207.000.000Rp222.000.000 Rp15Jt",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Honda HRV 1.5 E SE AT 2019 Hitam",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Rp99.000.000Rp112.000.000 Rp13Jt",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Toyota Calya G AT 2017 Silver",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Rp147.000.000Rp157.000.000 Rp10Jt",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Toyota Sienta V AT 2017 Orange",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Tidak menemukan mobil yang Anda cari?",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "LAYANAN KAMI",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "TENTANG CARRO",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "TEMUKAN KAMI DI",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Urutkan",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "Filter Lainnya",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "Filters",
+   "px": 14
+  }
+ ],
+ "nav": [
+  "Toyota",
+  "Honda",
+  "Daihatsu",
+  "Suzuki",
+  "Mitsubishi",
+  "Hyundai",
+  "Nissan",
+  "Wuling",
+  "Kia",
+  "BMW",
+  "Datsun",
+  "Mazda",
+  "Lihat Semua Mobil"
+ ],
+ "ctas": [
+  {
+   "text": "Daftar / Masuk",
+   "bg": "rgb(255, 76, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 52,
+   "above": true
+  },
+  {
+   "text": "Daftar / Masuk",
+   "bg": "rgb(255, 76, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 56,
+   "above": true
+  },
+  {
+   "text": "Brand & Model",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(54, 54, 54)",
+   "radius": "12px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "Jarak Tempuh",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(54, 54, 54)",
+   "radius": "12px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "Cicilan",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(54, 54, 54)",
+   "radius": "12px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "Harga",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(54, 54, 54)",
+   "radius": "12px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "Tahun",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(54, 54, 54)",
+   "radius": "12px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "Tampilan 360",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(54, 54, 54)",
+   "radius": "12px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "Ketersediaan",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(54, 54, 54)",
+   "radius": "12px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "Filter Lainnya",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(54, 54, 54)",
+   "radius": "12px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "Semua Lokasi",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 76, 0)",
+   "radius": "8px",
+   "h": 32,
+   "above": true
+  },
+  {
+   "text": "Terbaru",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(54, 54, 54)",
+   "radius": "12px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "Tampilkan Mobil Selebihnya",
+   "bg": "rgb(255, 76, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "12px",
+   "h": 44,
+   "above": false
+  },
+  {
+   "text": "Beritahu Saya",
+   "bg": "oklch(0.87 0 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 42,
+   "above": false
+  },
+  {
+   "text": "Terapkan",
+   "bg": "rgb(255, 76, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "12px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "Bahan Bakar",
+   "bg": "rgb(255, 237, 229)",
+   "color": "rgb(54, 54, 54)",
+   "radius": "0px",
+   "h": 70,
+   "above": true
+  },
+  {
+   "text": "Transmisi",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(54, 54, 54)",
+   "radius": "0px",
+   "h": 70,
+   "above": true
+  },
+  {
+   "text": "Tipe Bodi",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(54, 54, 54)",
+   "radius": "0px",
+   "h": 70,
+   "above": true
+  },
+  {
+   "text": "Tempat Duduk",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(54, 54, 54)",
+   "radius": "0px",
+   "h": 70,
+   "above": true
+  },
+  {
+   "text": "Warna",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(54, 54, 54)",
+   "radius": "0px",
+   "h": 70,
+   "above": true
+  },
+  {
+   "text": "Carro Eksklusif",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(54, 54, 54)",
+   "radius": "0px",
+   "h": 70,
+   "above": true
+  },
+  {
+   "text": "Bensin",
+   "bg": "rgb(247, 247, 247)",
+   "color": "rgb(161, 161, 161)",
+   "radius": "65px",
+   "h": 42,
+   "above": true
+  },
+  {
+   "text": "Diesel",
+   "bg": "rgb(247, 247, 247)",
+   "color": "rgb(161, 161, 161)",
+   "radius": "65px",
+   "h": 42,
+   "above": true
+  },
+  {
+   "text": "Elektrik",
+   "bg": "rgb(247, 247, 247)",
+   "color": "rgb(161, 161, 161)",
+   "radius": "65px",
+   "h": 42,
+   "above": true
+  },
+  {
+   "text": "Petrol With Hybrid",
+   "bg": "rgb(247, 247, 247)",
+   "color": "rgb(161, 161, 161)",
+   "radius": "65px",
+   "h": 42,
+   "above": true
+  },
+  {
+   "text": "Electric",
+   "bg": "rgb(247, 247, 247)",
+   "color": "rgb(161, 161, 161)",
+   "radius": "65px",
+   "h": 42,
+   "above": true
+  },
+  {
+   "text": "Hapus Semua",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(54, 54, 54)",
+   "radius": "12px",
+   "h": 42,
+   "above": true
+  },
+  {
+   "text": "Tampilkan 0 Mobil",
+   "bg": "rgb(255, 76, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "12px",
+   "h": 44,
+   "above": true
+  }
+ ],
+ "prices": [
+  "Rp92.000.000",
+  "Rp106.000.000",
+  "Rp14Jt",
+  "Rp1.955.700/bulan",
+  "Rp210.000.000",
+  "Rp220.000.000",
+  "Rp10Jt",
+  "Rp4.257.200/bulan",
+  "Rp215.000.000",
+  "Rp235.000.000",
+  "Rp20Jt",
+  "Rp4.354.700/bulan",
+  "Rp169.000.000",
+  "Rp179.000.000",
+  "Rp3.457.500/bulan",
+  "Rp279.000.000",
+  "Rp294.000.000",
+  "Rp15Jt",
+  "Rp5.603.000/bulan",
+  "Rp188.000.000"
+ ],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "text",
+     "name": "bhunt-full-name",
+     "ph": "Cth. Toyota Avanza 2020",
+     "label": "Merek, Model, dan Tahun *",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "bhunt-mobile-number",
+     "ph": "Cth. 081 234 5678",
+     "label": "No. Telepon*",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "checkbox",
+     "name": "bhunt-whatsapp-otp-checkbox",
+     "ph": "",
+     "label": "Terima OTP di WhatsApp",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": ""
+  }
+ ],
+ "images": {
+  "count": 103,
+  "withAlt": 103,
+  "lazy": 81,
+  "svgInline": 118,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://carro.co/cr-assets/book.webp",
+    "w": 16,
+    "h": 16,
+    "alt": "Blog"
+   },
+   {
+    "src": "https://cdn.carro.co/carro-webs/static/img/icons/office-icon.svg",
+    "w": 16,
+    "h": 16,
+    "alt": "Tentang Carro"
+   },
+   {
+    "src": "https://carro.co/cr-assets/flags/sg.svg",
+    "w": 51,
+    "h": 34,
+    "alt": "Carro Singapore"
+   },
+   {
+    "src": "https://carro.co/cr-assets/flags/my.svg",
+    "w": 51,
+    "h": 34,
+    "alt": "Carro Malaysia"
+   },
+   {
+    "src": "https://carro.co/cr-assets/flags/id.svg",
+    "w": 51,
+    "h": 34,
+    "alt": "Carro Indonesia"
+   },
+   {
+    "src": "https://carro.co/cr-assets/flags/th.svg",
+    "w": 51,
+    "h": 34,
+    "alt": "Carro Thailand"
+   },
+   {
+    "src": "https://carro.co/cr-assets/flags/jp.svg",
+    "w": 51,
+    "h": 34,
+    "alt": "Carro Japan"
+   },
+   {
+    "src": "https://carro.co/cr-assets/flags/hk.svg",
+    "w": 51,
+    "h": 34,
+    "alt": "Carro Hong Kong"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Poppins",
+  "headingPx": 12,
+  "headingWeight": "400",
+  "headingTransform": "none",
+  "body": "Poppins",
+  "bodyPx": 14,
+  "mono": [],
+  "ratio": 0.9
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(54, 54, 54)",
+  "link": "rgb(54, 54, 54)",
+  "primaryCta": "rgb(255, 76, 0)"
+ },
+ "surface": {
+  "radii": [
+   "12px x38",
+   "8px x1"
+  ],
+  "shadows": [
+   "rgba(161, 161, 161, 0.25) 0px 6px 6px 0px x15",
+   "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0 x14"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 1,
+  "cssAnimationRules": 2,
+  "keyframes": 8,
+  "keyframeNames": [
+   "skeleton-shimmer",
+   "fade-in",
+   "fade-in-scale-up",
+   "fade-in-scale-down",
+   "bounce-lg",
+   "slide-up",
+   "spin",
+   "hero-banner-shimmer"
+  ],
+  "transitionProps": [
+   "background x1"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 3,
+  "scrollRevealElements": 1,
+  "hoverProbe": [
+   {
+    "el": "Jual Mobil",
+    "changes": {
+     "color": [
+      "rgb(54, 54, 54)",
+      "rgb(255, 76, 0)"
+     ],
+     "borderColor": [
+      "rgb(54, 54, 54)",
+      "rgb(255, 76, 0)"
+     ]
+    },
+    "transition": "0.2s"
+   },
+   {
+    "el": "Carro Certified",
+    "changes": {
+     "color": [
+      "rgb(54, 54, 54)",
+      "rgb(255, 76, 0)"
+     ],
+     "borderColor": [
+      "rgb(54, 54, 54)",
+      "rgb(255, 76, 0)"
+     ]
+    },
+    "transition": "0.2s"
+   },
+   {
+    "el": "HUBUNGI KAMI\n021-50996789",
+    "changes": {
+     "color": [
+      "rgb(54, 54, 54)",
+      "rgb(255, 76, 0)"
+     ],
+     "borderColor": [
+      "rgb(54, 54, 54)",
+      "rgb(255, 76, 0)"
+     ]
+    },
+    "transition": "0.2s"
+   },
+   {
+    "el": "Alt\nK",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Brand & Model",
+    "changes": {
+     "backgroundColor": [
+      "rgb(255, 255, 255)",
+      "rgb(247, 247, 247)"
+     ]
+    },
+    "transition": "0.2s cubic-bezier(0.4, 0, 0.2, 1)"
+   },
+   {
+    "el": "Jarak Tempuh",
+    "changes": {
+     "backgroundColor": [
+      "rgb(255, 255, 255)",
+      "rgb(247, 247, 247)"
+     ]
+    },
+    "transition": "0.2s cubic-bezier(0.4, 0, 0.2, 1)"
+   },
+   {
+    "el": "Cicilan",
+    "changes": {
+     "backgroundColor": [
+      "rgb(255, 255, 255)",
+      "rgb(247, 247, 247)"
+     ]
+    },
+    "transition": "0.2s cubic-bezier(0.4, 0, 0.2, 1)"
+   },
+   {
+    "el": "Harga",
+    "changes": {
+     "backgroundColor": [
+      "rgb(255, 255, 255)",
+      "rgb(247, 247, 247)"
+     ]
+    },
+    "transition": "0.2s cubic-bezier(0.4, 0, 0.2, 1)"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 12,
+  "stickyBottom": false
+ }
+}

@@ -125,3 +125,5 @@ kursus komputer dan musik,local-kursus,id,
 toko elektronik handphone,local-elektronik,id,v17.2: katalog tidak punya toko elektronik
 toko gadget hp,local-elektronik,id,
 toko buku online,local-tokobuku,id,v17.2: katalog tidak punya toko buku
+jual beli mobil bekas,local-mobilbekas,id,v17.2: katalog hanya punya dealer mobil baru
+showroom mobil,auto-dealer,id,v17.2: dealer mobil baru tetap auto-dealer
