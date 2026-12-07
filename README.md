@@ -105,6 +105,8 @@ Buka `http://localhost:5173`. Satu perintah menjalankan UI dan server lokal.
 ```bash
 npm test      # server: project, migrasi, izin path, upload, pratinjau, prompt sistem, gerbang proses. Tanpa jaringan dan tanpa biaya.
 python .claude/skills/dk-core/scripts/selftest.py   # data dan skill (set DK_CHROME ke chrome.exe agar tes browser ikut jalan)
+python .claude/skills/dk-core/scripts/selftest.py --data   # hanya data CSV dan dokumen, tanpa browser (cepat)
+python .claude/skills/dk-industry/scripts/benchmark.py report   # industri mana yang sudah berbenchmark brand nyata
 ```
 
 ## Perintah di chat

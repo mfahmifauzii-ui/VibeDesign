@@ -53,7 +53,20 @@ Alat (selesai, commit `729cd6c`):
 
 Isi:
 - **Pilot barbershop: selesai** (6 brand: Marco's Chop Shop, Barberia, Floyd's 99, Fellow Barber, Blind Barber, Truefitt & Hill). Baris `local-barbershop` di `products`, `colors`, `ui-reasoning`, sinonim, `font-context`, dua kasus tes.
-- **Batch 1: selesai (12 industri)** (spa/pijat, optik, petshop, jasa pindahan, percetakan, studio interior, kursus keterampilan, toko elektronik/HP, toko buku, jual beli mobil bekas, dan rental perlengkapan pesta selesai. Interior: Vindo Design, Arsitag, Decorilla, Dekoruma, Archify. Kursus (diperluas ke keterampilan offline): Persemija, Ulisa, Purwacaraka Music Studio, Le Cordon Bleu, LPK MARS. Elektronik/HP: iBox, Erafone, Electronic City, Samsung Indonesia, Xiaomi Indonesia. Toko buku: Gramedia.com, Periplus, Kinokuniya Indonesia, Barnes & Noble, Book Outlet. Mobil bekas: Carsome, Carro, Carmudi, OTO.com, Moladin (terpisah dari `auto-dealer` yang untuk mobil baru). Rental pesta: Akusewa, Eventara, Rental Tenda Bandung, Alat Pesta Bandung, Party Reflections. Percetakan: PrimaGraphia, Percetakan.co.id, Gramedia Printing, MOO, Vistaprint. Pindahan: Raja Pindah, Dasmover, TheLorry, Lalamove, Media Mover, Bellhop. Petshop: Pet Kingdom, Petshop Indonesia, Jangki, Cingcing, Carisa, Sispet. Spa: Zen Family Spa, Sanje, Kokuo, Jari Menari, Bali Botanica, The Samaya. Optik: Optik Melawai, Optik Tunggal, Optik Internasional, OWNDAYS, Ace & Tate):  petshop, jasa pindahan, percetakan, studio desain interior, toko elektronik/HP, toko buku/hobi, dealer mobil bekas, rental perlengkapan pesta.
+- **Batch 1: selesai** (11 industri baru, masing-masing >= 5 brand teramati, screenshot dilihat sebelum kolom kualitatif ditulis; 2026-12-07):
+  - Spa/pijat: Zen Family Spa, Sanje, Kokuo, Jari Menari, Bali Botanica, The Samaya.
+  - Optik: Optik Melawai, Optik Tunggal, Optik Internasional, OWNDAYS, Ace & Tate.
+  - Petshop: Pet Kingdom, Petshop Indonesia, Jangki, Cingcing, Carisa, Sispet.
+  - Jasa pindahan: Raja Pindah, Dasmover, TheLorry, Lalamove, Media Mover, Bellhop.
+  - Percetakan: PrimaGraphia, Percetakan.co.id, Gramedia Printing, MOO, Vistaprint.
+  - Studio interior: Vindo Design, Arsitag, Decorilla, Dekoruma, Archify.
+  - Kursus keterampilan offline (diperluas dari mengemudi dan musik ke masak dan komputer karena situs sekolah mengemudi dan musik sulit dijangkau): Persemija, Ulisa, Purwacaraka Music Studio, Le Cordon Bleu, LPK MARS.
+  - Toko elektronik/HP: iBox, Erafone, Electronic City, Samsung Indonesia, Xiaomi Indonesia.
+  - Toko buku: Gramedia.com, Periplus, Kinokuniya Indonesia, Barnes & Noble, Book Outlet.
+  - Jual beli mobil bekas (terpisah dari `auto-dealer` yang untuk mobil baru): Carsome, Carro, Carmudi, OTO.com, Moladin.
+  - Rental perlengkapan pesta: Akusewa, Eventara, Rental Tenda Bandung, Alat Pesta Bandung, Party Reflections.
+  - Aturan yang dipakai: situs yang berantakan atau murahan tidak dijadikan model, hanya pelajaran anti-pola di kolom `ux` dan `anti_patterns` (MobilBekas.com, Mizanstore, BukaBuku, Global Pesta, Bintang Jaya, Suryajaya, Toko Gunung Agung). Domain yang dibajak situs judi (pranaspabali.com, hartonomall.com) dibuang. Situs yang memblokir, gagal SSL, atau tidak ada dicatat dan tidak dihitung.
+  - Temuan sampingan: gerbang produk kini menolak brief yang hanya cocok lewat kata umum ('studio yoga'); satu baris lama (`ecom-toko-bangunan`) hanya lolos kebetulan dan diperbaiki datanya.
 - **Batch 2: belum**: perbaiki ±16 brief yang selama ini cocok ke produk salah (daftar di bagian 1, temuan 2) dan brief 15 industri yang tidak tercakup (cleaning service, studio yoga, kursus musik, nail art, fotografer, peternakan, fotokopi, dll).
 - **Batch 3: belum**: validasi 177 produk lama terhadap benchmark, mulai dari kategori yang paling sering dipakai UMKM Indonesia. Produk lama tanpa benchmark ditandai di `benchmark.py report`.
 
@@ -78,7 +91,7 @@ Batas yang diketahui: aplikasi mobile hanya dipelajari dari teks situs dan halam
 - `style_priority` produk diisi dari benchmark, bukan menyalin urutan umum.
 
 ### Tahap 6: Kualitas gerbang dan tes (belum)
-- **Suite brief (sebagian selesai)**: `dk-core/tests/briefs.csv` (62 brief: 52 ok, 10 celah yang diketahui) terpasang di `selftest.py`; baris `ok` yang mundur atau `gap` yang diam-diam benar membuat tes gagal. Sisa: tambah ke 71+ brief dan perbaiki 10 celah lewat data produk (Tahap 2 Batch 2).
+- **Suite brief (sebagian selesai)**: `dk-core/tests/briefs.csv` (62 brief: 57 ok, 5 celah: bank sampah, cleaning service rumah, fotografer wedding, toko online fashion muslim, jasa service AC) terpasang di `selftest.py`; baris `ok` yang mundur atau `gap` yang diam-diam benar membuat tes gagal. Sisa: tambah ke 71+ brief dan tutup 5 celah lewat data produk (Tahap 2 Batch 2).
 - Perketat ambang pencocokan lemah. Selesai sebagian: brief yang hanya cocok lewat kata umum (mis. 'studio yoga') kini ditolak. Sisa: kasus cakupan 0,5 yang cocok lewat kata non-umum tetapi salah industri.
 - HF12/HF15 menilai isi lebih dalam (kesamaan layanan, bukan hanya kata kunci).
 - Uji ujung ke ujung di aplikasi VibeDesign (brief "buatin website barbershop dong") dan catat perilaku brain. Butuh kuota Claude CLI pemilik; jalankan hanya dengan izin.
@@ -92,7 +105,7 @@ Pembanding: UPM v2.15.0 (194 produk, 89 gaya, 1934 font, token warna lengkap, `D
 Selesai (2026-12-07):
 - `colors.csv`: +8 kolom (`on_primary`, `on_secondary`, `on_cta`, `on_error`, `muted`, `ring`, rasio kontras), dihitung dan diuji >= 4.5:1.
 - `ui-reasoning.csv`: 60 baris `pattern` boilerplate dan semua `checklist`/`key_effects` boilerplate diganti fakta unik per produk; kolom baru `decision_rules` (JSON), `severity`, `confidence` (`benchmarked:N` atau `catalog-unverified`), `source`. Temuan: sebelum ini dk kalah dari UPM di berkas ini.
-- `typography.csv`: +47 pasangan UPM (hanya yang kedua fontnya ada di katalog terkurasi).
+- `typography.csv`: +47 pasangan UPM (hanya yang kedua fontnya ada di katalog terkurasi), total 99 (ditambah `spa-calm-serif` dari benchmark spa).
 - `google-fonts-all.csv`: 1934 keluarga (domain `fontsall`); 206 font terkurasi tetap dipakai pemilih font karena punya kelas, nada, dan `body_ok`.
 Belum:
 - Cakupan produk: 29 dari 194 tipe UPM ditolak atau lemah di dk (mis. Marketing Agency, Parenting Tracker, Translator, Wardrobe Planner, Classifieds, Digital Signage). Menambah baris tanpa benchmark melanggar prinsip 1; perlu keputusan pemilik.
@@ -102,13 +115,16 @@ Belum:
 
 ## 3. Cara mengukur kemajuan
 
-| Ukuran | Awal (2026-12-07) | Target |
-|---|---|---|
-| Brief UMKM tidak tercakup atau ditolak | 15 dari 71 | 0 |
-| Brief UMKM cocok ke produk salah | ±16 dari 71 | 0 |
-| Produk dengan >= 5 brand teramati | 12 dari 189 (Batch 1 selesai: barbershop + 11 industri baru) | 189 dari 189 (bertahap) |
-| Resep komposisi bersumber (kolom sumber terisi) | 0 dari 43 | 43 dari 43 |
-| Produk lama tanpa benchmark ditandai di `benchmark.py report` | belum ada laporan | selalu terlihat |
+| Ukuran | Awal (2026-12-07) | Sekarang | Target |
+|---|---|---|---|
+| Celah di suite brief (`briefs.csv`) | 10 dari 62 | 5 dari 62 | 0 |
+| Brief UMKM tidak tercakup atau ditolak (daftar 71 asli, tidak tersimpan) | 15 dari 71 | belum diukur ulang | 0 |
+| Brief UMKM cocok ke produk salah (daftar 71 asli) | ±16 dari 71 | belum diukur ulang | 0 |
+| Produk dengan >= 5 brand teramati | 1 dari 178 | 12 dari 189 | 189 dari 189 (bertahap) |
+| Resep komposisi bersumber (kolom sumber terisi) | 0 dari 43 | 0 dari 43 | 43 dari 43 |
+| Produk lama tanpa benchmark ditandai | belum ada laporan | `ui-reasoning.confidence` (`benchmarked:N` atau `catalog-unverified`) dan `benchmark.py report` | selalu terlihat |
+
+Verifikasi terakhir (2026-12-07, setelah Batch 1): `selftest.py` penuh dengan Chrome 0 kegagalan tanpa SKIP (termasuk `scan.py` atas preview 189 produk dan tes browser), `npm test` lolos.
 
 Perintah: `python .claude/skills/dk-industry/scripts/benchmark.py report`, `python .claude/skills/dk-core/scripts/selftest.py --data` (data saja, cepat; tanpa `--data` termasuk browser), dan `npm test`.
 
@@ -142,4 +158,5 @@ Perintah: `python .claude/skills/dk-industry/scripts/benchmark.py report`, `pyth
 | 2026-12-07 | Batch 1: toko elektronik/HP dari 5 brand teramati; catatan 'hindari' dari situs yang ramai atau berkontras rendah; 1 celah suite brief tertutup | `123ae69` |
 | 2026-12-07 | Batch 1: toko buku dari 5 brand teramati; Mizanstore dan BukaBuku hanya jadi pelajaran 'hindari'; 1 celah suite brief tertutup | `ec5b3d5` |
 | 2026-12-07 | Batch 1: jual beli mobil bekas dari 5 brand teramati (terpisah dari auto-dealer); MobilBekas.com hanya pelajaran 'hindari'; 1 celah suite brief tertutup | `e428b1d` |
-| 2026-12-07 | Batch 1 selesai: rental perlengkapan pesta dari 5 brand teramati; Global Pesta, Bintang Jaya, Suryajaya hanya pelajaran 'hindari'; 1 celah suite brief tertutup | (commit ini) |
+| 2026-12-07 | Batch 1 selesai: rental perlengkapan pesta dari 5 brand teramati; Global Pesta, Bintang Jaya, Suryajaya hanya pelajaran 'hindari'; 1 celah suite brief tertutup | `e8c781b` |
+| 2026-12-07 | Verifikasi penuh Batch 1 (selftest dengan Chrome, npm test) dan pembaruan dokumentasi (CLAUDE.md, README, SKILL dk-industry dan dk-typography) | (commit ini) |
