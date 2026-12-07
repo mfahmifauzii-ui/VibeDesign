@@ -1,0 +1,1075 @@
+{
+ "url": "https://www.barnesandnoble.com",
+ "slug": "www-barnesandnoble-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Online Bookstore: Books, NOOK ebooks, Music, Movies & Toys | Barnes & Noble®",
+ "description": "Barnes & Noble’s online bookstore for books, NOOK ebooks & magazines. Shop music, movies, toys & games, too. Receive free shipping with your Barnes & Noble Membership.",
+ "lang": "en",
+ "docHeight": 13159,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "header hide-in-app",
+   "top": 0,
+   "height": 184,
+   "heading": "My Account",
+   "words": 62,
+   "images": 60,
+   "svgs": 57,
+   "bgImage": false,
+   "cards": 9,
+   "buttons": 15
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "carousel container",
+   "top": 645,
+   "height": 500,
+   "heading": "Bestsellers",
+   "words": 215,
+   "images": 13,
+   "svgs": 80,
+   "bgImage": false,
+   "cards": 102,
+   "buttons": 15
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "carousel container",
+   "top": 1185,
+   "height": 500,
+   "heading": "The New York Times' 10 Best Books of 2026",
+   "words": 163,
+   "images": 10,
+   "svgs": 62,
+   "bgImage": false,
+   "cards": 77,
+   "buttons": 12
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "carousel container",
+   "top": 1726,
+   "height": 478,
+   "heading": "Our Best New Fiction",
+   "words": 157,
+   "images": 14,
+   "svgs": 81,
+   "bgImage": false,
+   "cards": 107,
+   "buttons": 16
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "image-3up",
+   "top": 2244,
+   "height": 301,
+   "heading": "",
+   "words": 1,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "carousel container",
+   "top": 2586,
+   "height": 518,
+   "heading": "Signed & Special",
+   "words": 243,
+   "images": 14,
+   "svgs": 81,
+   "bgImage": false,
+   "cards": 107,
+   "buttons": 16
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "text-image-banner container--full-bleed",
+   "top": 3144,
+   "height": 227,
+   "heading": "",
+   "words": 1,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "carousel container",
+   "top": 3411,
+   "height": 496,
+   "heading": "Our Best New Nonfiction Books",
+   "words": 201,
+   "images": 13,
+   "svgs": 80,
+   "bgImage": false,
+   "cards": 100,
+   "buttons": 15
+  },
+  {
+   "i": 8,
+   "tag": "section",
+   "cls": "image-3up",
+   "top": 3947,
+   "height": 301,
+   "heading": "",
+   "words": 1,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 9,
+   "tag": "section",
+   "cls": "carousel container",
+   "top": 4289,
+   "height": 500,
+   "heading": "The Paperbacks of the Year",
+   "words": 213,
+   "images": 15,
+   "svgs": 92,
+   "bgImage": false,
+   "cards": 108,
+   "buttons": 17
+  },
+  {
+   "i": 10,
+   "tag": "section",
+   "cls": "image-3up",
+   "top": 4829,
+   "height": 301,
+   "heading": "",
+   "words": 1,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 11,
+   "tag": "section",
+   "cls": "more-subjects container",
+   "top": 5171,
+   "height": 194,
+   "heading": "More Subjects",
+   "words": 20,
+   "images": 9,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 12,
+   "tag": "section",
+   "cls": "carousel container",
+   "top": 5405,
+   "height": 500,
+   "heading": "Everyone's Talking About",
+   "words": 224,
+   "images": 14,
+   "svgs": 71,
+   "bgImage": false,
+   "cards": 105,
+   "buttons": 16
+  },
+  {
+   "i": 13,
+   "tag": "section",
+   "cls": "article-grid container--full-bleed",
+   "top": 5946,
+   "height": 475,
+   "heading": "What We're Reading Now",
+   "words": 274,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 40,
+   "buttons": 0
+  },
+  {
+   "i": 14,
+   "tag": "section",
+   "cls": "carousel container",
+   "top": 6461,
+   "height": 500,
+   "heading": "Recently Reviewed",
+   "words": 176,
+   "images": 14,
+   "svgs": 76,
+   "bgImage": false,
+   "cards": 100,
+   "buttons": 16
+  },
+  {
+   "i": 15,
+   "tag": "section",
+   "cls": "events container",
+   "top": 7001,
+   "height": 449,
+   "heading": "Featured Events",
+   "words": 186,
+   "images": 7,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 70,
+   "buttons": 2
+  },
+  {
+   "i": 16,
+   "tag": "section",
+   "cls": "carousel container",
+   "top": 7490,
+   "height": 500,
+   "heading": "Our Best New YA Books",
+   "words": 261,
+   "images": 14,
+   "svgs": 86,
+   "bgImage": false,
+   "cards": 117,
+   "buttons": 16
+  },
+  {
+   "i": 17,
+   "tag": "section",
+   "cls": "carousel container",
+   "top": 8031,
+   "height": 518,
+   "heading": "Our Best New Kids' Books",
+   "words": 272,
+   "images": 14,
+   "svgs": 76,
+   "bgImage": false,
+   "cards": 115,
+   "buttons": 16
+  },
+  {
+   "i": 18,
+   "tag": "section",
+   "cls": "text-image-banner container--full-bleed",
+   "top": 8589,
+   "height": 227,
+   "heading": "",
+   "words": 1,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 19,
+   "tag": "section",
+   "cls": "carousel container",
+   "top": 8856,
+   "height": 500,
+   "heading": "Coming Soon",
+   "words": 246,
+   "images": 14,
+   "svgs": 31,
+   "bgImage": false,
+   "cards": 99,
+   "buttons": 16
+  },
+  {
+   "i": 20,
+   "tag": "section",
+   "cls": "text-image-banner container--full-bleed",
+   "top": 9397,
+   "height": 227,
+   "heading": "",
+   "words": 1,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 21,
+   "tag": "section",
+   "cls": "image-3up",
+   "top": 9664,
+   "height": 301,
+   "heading": "",
+   "words": 1,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 22,
+   "tag": "section",
+   "cls": "carousel container",
+   "top": 10005,
+   "height": 518,
+   "heading": "Our Best eBooks",
+   "words": 166,
+   "images": 10,
+   "svgs": 62,
+   "bgImage": false,
+   "cards": 81,
+   "buttons": 12
+  },
+  {
+   "i": 23,
+   "tag": "section",
+   "cls": "text-image-banner container--full-bleed",
+   "top": 10563,
+   "height": 227,
+   "heading": "",
+   "words": 1,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 24,
+   "tag": "section",
+   "cls": "image-3up",
+   "top": 10830,
+   "height": 302,
+   "heading": "",
+   "words": 1,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 25,
+   "tag": "section",
+   "cls": "carousel container carousel--compact-dominant-media",
+   "top": 11172,
+   "height": 403,
+   "heading": "Our Best Audiobooks",
+   "words": 157,
+   "images": 10,
+   "svgs": 62,
+   "bgImage": false,
+   "cards": 93,
+   "buttons": 12
+  },
+  {
+   "i": 26,
+   "tag": "section",
+   "cls": "text-image-banner container--full-bleed",
+   "top": 11616,
+   "height": 227,
+   "heading": "",
+   "words": 1,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 27,
+   "tag": "section",
+   "cls": "container pt-1 pb-10 lg:pt-4 more-ways-to-explore",
+   "top": 11883,
+   "height": 584,
+   "heading": "Bookseller Favorites",
+   "words": 20,
+   "images": 40,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 28,
+   "tag": "footer",
+   "cls": "footer hide-in-app",
+   "top": 12736,
+   "height": 423,
+   "heading": "Help",
+   "words": 112,
+   "images": 12,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 34,
+   "buttons": 4
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "Bestsellers",
+   "px": 27
+  },
+  {
+   "tag": "h2",
+   "text": "The New York Times' 10 Best Books of 2026",
+   "px": 27
+  },
+  {
+   "tag": "h2",
+   "text": "Our Best New Fiction",
+   "px": 27
+  },
+  {
+   "tag": "h2",
+   "text": "Signed & Special",
+   "px": 27
+  },
+  {
+   "tag": "h2",
+   "text": "Our Best New Nonfiction Books",
+   "px": 27
+  },
+  {
+   "tag": "h2",
+   "text": "The Paperbacks of the Year",
+   "px": 27
+  },
+  {
+   "tag": "h2",
+   "text": "More Subjects",
+   "px": 27
+  },
+  {
+   "tag": "h2",
+   "text": "Everyone's Talking About",
+   "px": 27
+  },
+  {
+   "tag": "h2",
+   "text": "What We're Reading Now",
+   "px": 27
+  },
+  {
+   "tag": "h3",
+   "text": "Our Favorite Authors Recommend Great Books to Gift",
+   "px": 15
+  },
+  {
+   "tag": "h3",
+   "text": "The Best Narrative Nonfiction Books of 2026",
+   "px": 15
+  },
+  {
+   "tag": "h3",
+   "text": "The Best Science Fiction & Fantasy Books of 2026",
+   "px": 15
+  },
+  {
+   "tag": "h3",
+   "text": "The Best History Books of 2026",
+   "px": 15
+  },
+  {
+   "tag": "h2",
+   "text": "Recently Reviewed",
+   "px": 27
+  },
+  {
+   "tag": "h2",
+   "text": "Featured Events",
+   "px": 27
+  },
+  {
+   "tag": "h2",
+   "text": "Our Best New YA Books",
+   "px": 27
+  },
+  {
+   "tag": "h2",
+   "text": "Our Best New Kids' Books",
+   "px": 27
+  },
+  {
+   "tag": "h2",
+   "text": "Coming Soon",
+   "px": 27
+  },
+  {
+   "tag": "h2",
+   "text": "Our Best eBooks",
+   "px": 27
+  },
+  {
+   "tag": "h2",
+   "text": "Our Best Audiobooks",
+   "px": 27
+  },
+  {
+   "tag": "h2",
+   "text": "Bookseller Favorites",
+   "px": 27
+  },
+  {
+   "tag": "h3",
+   "text": "Fiction",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "Mystery & Thriller",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "Science Fiction & Fantasy",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "Romance",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "History",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "Cookbooks",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "Biography & Memoir",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "Puzzle & Game Books",
+   "px": 19
+  },
+  {
+   "tag": "h2",
+   "text": "Get to Know Barnes & Noble Online",
+   "px": 27
+  },
+  {
+   "tag": "h2",
+   "text": "Buy Books Online at BN.com, America’s Favorite Bookstore",
+   "px": 27
+  },
+  {
+   "tag": "h2",
+   "text": "Find a Barnes & Noble Bookstore Near Me",
+   "px": 27
+  },
+  {
+   "tag": "h2",
+   "text": "eBooks Delivered Straight to your NOOK Device or Mobile NOOK App.",
+   "px": 27
+  },
+  {
+   "tag": "h2",
+   "text": "Buy Audiobooks and Listen Anytime, Anywhere with our B&N NOOK App.",
+   "px": 27
+  },
+  {
+   "tag": "h2",
+   "text": "Your Destination for Movies, Music, Toys and More!",
+   "px": 27
+  },
+  {
+   "tag": "h2",
+   "text": "Become a Barnes & Noble Member for Exclusive Deals and Free Shipping Online.",
+   "px": 27
+  },
+  {
+   "tag": "h2",
+   "text": "Help",
+   "px": 19
+  },
+  {
+   "tag": "h2",
+   "text": "B&N Services",
+   "px": 19
+  },
+  {
+   "tag": "h2",
+   "text": "About Us",
+   "px": 19
+  },
+  {
+   "tag": "h2",
+   "text": "Stay in the Know",
+   "px": 19
+  }
+ ],
+ "nav": [
+  "Paper Source",
+  "Levenger",
+  "B&N Reads",
+  "Gift Cards",
+  "Stores & Events",
+  "Barnes & Noble",
+  "Join Membership",
+  "Bestsellers",
+  "Holiday Gift Guide",
+  "Books",
+  "New",
+  "eBooks & NOOK",
+  "Wishlist",
+  "Cart"
+ ],
+ "ctas": [
+  {
+   "text": "Search",
+   "bg": "rgb(0, 98, 138)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px 4px 4px 0px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "Join Membership",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 98, 138)",
+   "radius": "0px",
+   "h": 67,
+   "above": true
+  },
+  {
+   "text": "Sign In",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(35, 35, 35)",
+   "radius": "0px",
+   "h": 67,
+   "above": true
+  },
+  {
+   "text": "Kids & Teens",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 59,
+   "above": true
+  },
+  {
+   "text": "What to Read",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 59,
+   "above": true
+  },
+  {
+   "text": "Toys, Games & Gifts",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 59,
+   "above": true
+  },
+  {
+   "text": "Music & Movies",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 59,
+   "above": true
+  },
+  {
+   "text": "Previous",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(35, 35, 35)",
+   "radius": "0px",
+   "h": 11,
+   "above": true
+  },
+  {
+   "text": "Next",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(35, 35, 35)",
+   "radius": "0px",
+   "h": 11,
+   "above": true
+  },
+  {
+   "text": "See All",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 98, 138)",
+   "radius": "0px",
+   "h": 15,
+   "above": true
+  },
+  {
+   "text": "Quick Add",
+   "bg": "rgb(0, 98, 138)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3px",
+   "h": 32,
+   "above": false
+  },
+  {
+   "text": "Quick Add",
+   "bg": "rgb(0, 98, 138)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3px",
+   "h": 32,
+   "above": false
+  },
+  {
+   "text": "Quick Add",
+   "bg": "rgb(0, 98, 138)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3px",
+   "h": 32,
+   "above": false
+  },
+  {
+   "text": "Quick Add",
+   "bg": "rgb(0, 98, 138)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3px",
+   "h": 32,
+   "above": false
+  },
+  {
+   "text": "Quick Add",
+   "bg": "rgb(0, 98, 138)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3px",
+   "h": 32,
+   "above": false
+  },
+  {
+   "text": "Quick Add",
+   "bg": "rgb(0, 98, 138)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3px",
+   "h": 32,
+   "above": false
+  },
+  {
+   "text": "Quick Add",
+   "bg": "rgb(0, 98, 138)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3px",
+   "h": 32,
+   "above": false
+  },
+  {
+   "text": "Quick Add",
+   "bg": "rgb(0, 98, 138)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3px",
+   "h": 32,
+   "above": false
+  },
+  {
+   "text": "Quick Add",
+   "bg": "rgb(0, 98, 138)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3px",
+   "h": 32,
+   "above": false
+  },
+  {
+   "text": "Quick Add",
+   "bg": "rgb(0, 98, 138)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3px",
+   "h": 32,
+   "above": false
+  },
+  {
+   "text": "Quick Add",
+   "bg": "rgb(0, 98, 138)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3px",
+   "h": 32,
+   "above": false
+  },
+  {
+   "text": "Quick Add",
+   "bg": "rgb(0, 98, 138)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3px",
+   "h": 32,
+   "above": false
+  },
+  {
+   "text": "Quick Add",
+   "bg": "rgb(0, 98, 138)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3px",
+   "h": 32,
+   "above": false
+  },
+  {
+   "text": "Shop Now",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 98, 138)",
+   "radius": "0px",
+   "h": 15,
+   "above": false
+  },
+  {
+   "text": "Quick Add",
+   "bg": "rgb(0, 98, 138)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3px",
+   "h": 32,
+   "above": false
+  },
+  {
+   "text": "Quick Add",
+   "bg": "rgb(0, 98, 138)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3px",
+   "h": 32,
+   "above": false
+  },
+  {
+   "text": "Quick Add",
+   "bg": "rgb(0, 98, 138)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3px",
+   "h": 32,
+   "above": false
+  },
+  {
+   "text": "Quick Add",
+   "bg": "rgb(0, 98, 138)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3px",
+   "h": 32,
+   "above": false
+  }
+ ],
+ "prices": [
+  "$60",
+  "$29.00",
+  "$19.99",
+  "$25.00",
+  "$30.00",
+  "$32.00",
+  "$11.19",
+  "$15.99",
+  "$24.99",
+  "$29.99",
+  "$18.99",
+  "$17.99",
+  "$18.00",
+  "$35.00",
+  "$26.99",
+  "$27.00",
+  "$28.00",
+  "$26.00",
+  "$33.00",
+  "$38.00"
+ ],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "search",
+     "name": "q",
+     "ph": "Search by Title, Author, Keyword, ISBN",
+     "label": "Search query",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "/search"
+  },
+  {
+   "fields": [
+    {
+     "type": "email",
+     "name": "email",
+     "ph": "Enter your email address",
+     "label": "Email Address",
+     "inputmode": "",
+     "required": true
+    }
+   ],
+   "action": "/api/newsletter"
+  }
+ ],
+ "images": {
+  "count": 251,
+  "withAlt": 244,
+  "lazy": 230,
+  "svgInline": 1031,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://cdn.sanity.io/images/uecy4ntd/production/6ec0f0b028e82e4aa4dd44714b41c2ea9228bdd8-20x20.svg",
+    "w": 20,
+    "h": 20,
+    "alt": "B&N Reads"
+   },
+   {
+    "src": "https://cdn.sanity.io/images/uecy4ntd/production/3a8546ba66273926945e64e70162e579baa537da-20x20.svg",
+    "w": 20,
+    "h": 20,
+    "alt": "Gift Cards"
+   },
+   {
+    "src": "https://cdn.shopify.com/s/files/1/0674/5433/7265/files/global_stores_73f0c8f9-7901-47f2-9771-39e8c4a22635.svg?v=1793724056&width=28&height=2",
+    "w": 28,
+    "h": 28,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.shopify.com/s/files/1/0674/5433/7265/files/BN-HolidayLogo2026_Site.png?v=1793725394&width=472&height=40&crop=center",
+    "w": 236,
+    "h": 20,
+    "alt": "Barnes & Noble"
+   },
+   {
+    "src": "https://cdn.shopify.com/s/files/1/0674/5433/7265/files/31280_GlobalNav_Membership_12_00_24.jpg?v=1795009337&width=1280&quality=75",
+    "w": 1280,
+    "h": 71,
+    "alt": "Barnes & Noble Premium Membership - Extra 10% Off & Earn Rewards Plus Exclusive "
+   },
+   {
+    "src": "https://cdn.shopify.com/s/files/1/0674/5433/7265/files/3980_BB_HGG_HolidayGiftGuidewProduct_Oct26_38560282-61a1-4d93-ae78-b91f373610c1.jpg?v",
+    "w": 1280,
+    "h": 344,
+    "alt": "The Barnes & Noble Holiday Gift Guide | Find the Perfect Gift| Shop Now "
+   },
+   {
+    "src": "https://cdn.shopify.com/s/files/1/0674/5433/7265/files/9781668224632_p0.jpg?v=1792591903&width=200&height=304&crop=center",
+    "w": 151,
+    "h": 248,
+    "alt": "Whale Harbor (2026 B&N Book of the Year)"
+   },
+   {
+    "src": "https://cdn.shopify.com/s/files/1/0674/5433/7265/files/9798217223138_p0.jpg?v=1789569346&width=200&height=199&crop=center",
+    "w": 151,
+    "h": 248,
+    "alt": "Is This a Plum? A Peek-Through Picture Book (2026 B&N Children's Gift Book of th"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "kepler",
+  "headingPx": 31,
+  "headingWeight": "400",
+  "headingTransform": "none",
+  "body": "montserrat",
+  "bodyPx": 14,
+  "mono": [
+   "montserrat"
+  ],
+  "ratio": 2.2
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(35, 35, 35)",
+  "link": "rgb(0, 98, 138)",
+  "primaryCta": "rgb(0, 98, 138)"
+ },
+ "surface": {
+  "radii": [
+   "3px x12",
+   "0px 4px 4px 0px x1"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 13,
+  "cssAnimationRules": 2,
+  "keyframes": 4,
+  "keyframeNames": [
+   "spin",
+   "onetrust-fade-in",
+   "slide-down-custom",
+   "slide-down-custom"
+  ],
+  "transitionProps": [
+   "all x11",
+   "transform x2",
+   "opacity x1"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 9,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 1,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "BUTTON.predictive-search-form__button",
+    "changes": {
+     "backgroundColor": [
+      "rgb(0, 98, 138)",
+      "rgb(0, 80, 112)"
+     ]
+    },
+    "transition": "background-color 0.15s cubic-bezier(0.5, 0, 0.3, 1), color 0.4s cubic-bezier(0.5"
+   },
+   {
+    "el": "Join Membership",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Sign In",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Sign In and Earn Rewards",
+    "changes": {
+     "backgroundColor": [
+      "rgb(0, 98, 138)",
+      "rgb(0, 80, 112)"
+     ]
+    },
+    "transition": "font-size 0.4s ease-in-out, padding 0.4s ease-in-out, background-color 0.15s cub"
+   },
+   {
+    "el": "Bestsellers",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Holiday Gift Guide",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Books",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Kids & Teens",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 31,
+  "stickyBottom": true
+ }
+}

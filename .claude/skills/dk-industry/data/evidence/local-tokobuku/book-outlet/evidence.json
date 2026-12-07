@@ -1,0 +1,738 @@
+{
+ "url": "https://bookoutlet.com",
+ "slug": "bookoutlet-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Browse Discounted Books Online - Book Outlet",
+ "description": "Save 50% off list prices on your next favorite read. Shop and enjoy Book Outlet's wide range of kids, teens and adult books delivered straight to your doorstep.",
+ "lang": "en",
+ "docHeight": 4305,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "section",
+   "cls": "shopify-section image-with-text-section",
+   "top": 219,
+   "height": 454,
+   "heading": "$10* off a $50+ Haul",
+   "words": 44,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "shopify-section benefit-cards-section",
+   "top": 737,
+   "height": 75,
+   "heading": "Sign Up for Emails",
+   "words": 62,
+   "images": 0,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 21,
+   "buttons": 2
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "shopify-section rich-text-section",
+   "top": 876,
+   "height": 78,
+   "heading": "Our Best Books of the Year",
+   "words": 9,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "shopify-section product-carousel-section",
+   "top": 1019,
+   "height": 516,
+   "heading": "",
+   "words": 207,
+   "images": 30,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 195,
+   "buttons": 17
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "shopify-section columns-section",
+   "top": 1599,
+   "height": 417,
+   "heading": "Books Published in 2026",
+   "words": 51,
+   "images": 4,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 2,
+   "buttons": 2
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "shopify-section rich-text-section",
+   "top": 2080,
+   "height": 78,
+   "heading": "Your Daily Dose of Fresh Finds",
+   "words": 10,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "shopify-section constructor-recommendations-section",
+   "top": 2222,
+   "height": 538,
+   "heading": "",
+   "words": 109,
+   "images": 15,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 180,
+   "buttons": 17
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "shopify-section columns-section",
+   "top": 2824,
+   "height": 309,
+   "heading": "Books for the Holiday Season",
+   "words": 69,
+   "images": 6,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 3,
+   "buttons": 2
+  },
+  {
+   "i": 8,
+   "tag": "section",
+   "cls": "shopify-section rich-text-section",
+   "top": 3198,
+   "height": 166,
+   "heading": "Shelf-Made Rewards: Earn More, Save More",
+   "words": 28,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "$10* off a $50+ Haul",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "Use code HAUL10 at checkout",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Sign Up for Emails",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Enjoy Free Shipping†",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Sign Up for Texts",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Our Best Books of the Year",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Books Published in 2026",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Goodreads Choice Awards 2026",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Your Daily Dose of Fresh Finds",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Books for the Holiday Season",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Curated Kids' Book Sets†",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Brain Game Books",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Shelf-Made Rewards: Earn More, Save More",
+   "px": 28
+  },
+  {
+   "tag": "h2",
+   "text": "Be the First to Know",
+   "px": 24
+  }
+ ],
+ "nav": [
+  "Log in",
+  "0",
+  "Book Categories",
+  "Fiction",
+  "Nonfiction",
+  "Teens & Young Adult",
+  "Kids",
+  "Discount Aisle",
+  "Bundles",
+  "About Us",
+  "About Our Books",
+  "Our Pricing"
+ ],
+ "ctas": [
+  {
+   "text": "Manage Preferences",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(68, 73, 80)",
+   "radius": "4px",
+   "h": 34,
+   "above": true
+  },
+  {
+   "text": "Close this consent banner",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50%",
+   "h": 24,
+   "above": true
+  },
+  {
+   "text": "✧ Ask Dash",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(147, 0, 0)",
+   "radius": "999px",
+   "h": 22,
+   "above": true
+  },
+  {
+   "text": "USD",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(26, 26, 26)",
+   "radius": "4px",
+   "h": 24,
+   "above": true
+  },
+  {
+   "text": "Take Me to the Books",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(105, 0, 0)",
+   "radius": "4px",
+   "h": 50,
+   "above": true
+  },
+  {
+   "text": "Add to Cart",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(26, 26, 26)",
+   "radius": "4px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Add to Cart",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(26, 26, 26)",
+   "radius": "4px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Add to Cart",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(26, 26, 26)",
+   "radius": "4px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Add to Cart",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(26, 26, 26)",
+   "radius": "4px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Add to Cart",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(26, 26, 26)",
+   "radius": "4px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Add to Cart",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(26, 26, 26)",
+   "radius": "4px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Add to Cart",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(26, 26, 26)",
+   "radius": "4px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Add to Cart",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(26, 26, 26)",
+   "radius": "4px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Add to Cart",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(26, 26, 26)",
+   "radius": "4px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Add to Cart",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(26, 26, 26)",
+   "radius": "4px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Add to Cart",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(26, 26, 26)",
+   "radius": "4px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Add to Cart",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(26, 26, 26)",
+   "radius": "4px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Add to Cart",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(26, 26, 26)",
+   "radius": "4px",
+   "h": 48,
+   "above": false
+  }
+ ],
+ "prices": [
+  "$10",
+  "$50",
+  "$5",
+  "$25",
+  "$35",
+  "$8.49",
+  "$19.99",
+  "$9.99",
+  "$29.99",
+  "$10.99",
+  "$32.99",
+  "$30.00",
+  "$8.99",
+  "$11.99",
+  "$32.00",
+  "$12.99",
+  "$22.99",
+  "$7.99",
+  "$19.00",
+  "$7.49"
+ ],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "search",
+     "name": "q",
+     "ph": "Search the store…",
+     "label": "Search",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "/search"
+  },
+  {
+   "fields": [
+    {
+     "type": "hidden",
+     "name": "form_type",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "utf8",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "_method",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "return_to",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "select-one",
+     "name": "country_code",
+     "ph": "",
+     "label": "Country/region",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "/localization"
+  },
+  {
+   "fields": [
+    {
+     "type": "hidden",
+     "name": "id",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "quantity",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "/cart/add"
+  },
+  {
+   "fields": [
+    {
+     "type": "hidden",
+     "name": "id",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "quantity",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "/cart/add"
+  },
+  {
+   "fields": [
+    {
+     "type": "hidden",
+     "name": "id",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "quantity",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "/cart/add"
+  },
+  {
+   "fields": [
+    {
+     "type": "hidden",
+     "name": "id",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "quantity",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "/cart/add"
+  }
+ ],
+ "images": {
+  "count": 39,
+  "withAlt": 23,
+  "lazy": 38,
+  "svgInline": 106,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://bookoutlet.com/cdn/shop/files/Logo.png?v=1786076027&width=150",
+    "w": 150,
+    "h": 29,
+    "alt": "Book Outlet"
+   },
+   {
+    "src": "https://cdn.shopify.com/static/images/flags/us.svg?width=32",
+    "w": 20,
+    "h": 20,
+    "alt": ""
+   },
+   {
+    "src": "https://bookoutlet.com/cdn/shop/files/Home-Hero-10off50.png?v=1796142519&width=560",
+    "w": 461,
+    "h": 358,
+    "alt": "$10[sup]*[/sup] off a $50+ Haul"
+   },
+   {
+    "src": "https://bookoutlet.com/cdn/shop/files/9780316573757-l.jpg?v=1785871518&width=240",
+    "w": 195,
+    "h": 293,
+    "alt": ""
+   },
+   {
+    "src": "https://bookoutlet.com/cdn/shop/files/9781250405401-l.jpg?v=1785867824&width=240",
+    "w": 195,
+    "h": 293,
+    "alt": ""
+   },
+   {
+    "src": "https://bookoutlet.com/cdn/shop/files/9781682816752-l.jpg?v=1785884147&width=240",
+    "w": 195,
+    "h": 293,
+    "alt": ""
+   },
+   {
+    "src": "https://bookoutlet.com/cdn/shop/files/9781538759226-l.jpg?v=1785884217&width=240",
+    "w": 195,
+    "h": 293,
+    "alt": ""
+   },
+   {
+    "src": "https://bookoutlet.com/cdn/shop/files/9781538778494-l.jpg?v=1785880642&width=240",
+    "w": 195,
+    "h": 293,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Oswald",
+  "headingPx": 48,
+  "headingWeight": "400",
+  "headingTransform": "none",
+  "body": "Muli",
+  "bodyPx": 16,
+  "mono": [
+   "Muli"
+  ],
+  "ratio": 3
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(26, 26, 26)",
+  "link": "rgb(255, 255, 255)",
+  "primaryCta": "rgb(255, 255, 255)"
+ },
+ "surface": {
+  "radii": [
+   "4px x32",
+   "50% x1",
+   "2px x1",
+   "999px x1"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 96,
+  "cssAnimationRules": 54,
+  "keyframes": 93,
+  "keyframeNames": [
+   "delay-overflow",
+   "osano-cm-cross-device-notice-countdown",
+   "osano-load-scale",
+   "spin",
+   "ping",
+   "pulse",
+   "bounce",
+   "asa-caret",
+   "asa-pending-dot-1",
+   "asa-pending-dot-2",
+   "asa-pending-dot-3",
+   "recs-section-in"
+  ],
+  "transitionProps": [
+   "opacity x21",
+   "none x19",
+   "transform x17",
+   "visibility x14"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 1,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 3,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "Manage Preferences",
+    "changes": {
+     "backgroundColor": [
+      "rgb(255, 255, 255)",
+      "rgb(235, 235, 235)"
+     ]
+    },
+    "transition": "background-color 0.2s ease-out"
+   },
+   {
+    "el": "BUTTON.header__search-submit",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "✧\nAsk Dash",
+    "changes": {
+     "borderColor": [
+      "rgb(200, 200, 200)",
+      "rgb(209, 40, 47)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "USD",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Book Categories",
+    "changes": {
+     "color": [
+      "rgb(26, 26, 26)",
+      "rgb(209, 40, 47)"
+     ],
+     "borderColor": [
+      "rgb(26, 26, 26)",
+      "rgb(209, 40, 47)"
+     ],
+     "textDecorationLine": [
+      "none",
+      "underline"
+     ]
+    },
+    "transition": "color 0.15s"
+   },
+   {
+    "el": "New",
+    "changes": {
+     "textDecorationLine": [
+      "none",
+      "underline"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "New Arrivals",
+    "changes": {
+     "textDecorationLine": [
+      "none",
+      "underline"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Recently Published",
+    "changes": {
+     "textDecorationLine": [
+      "none",
+      "underline"
+     ]
+    },
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 48,
+  "stickyBottom": true
+ }
+}

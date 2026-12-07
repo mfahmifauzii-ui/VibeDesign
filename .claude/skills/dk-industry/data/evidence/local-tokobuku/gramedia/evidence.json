@@ -1,0 +1,614 @@
+{
+ "url": "https://www.gramedia.com",
+ "slug": "www-gramedia-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Toko Buku Online Terbesar | Gramedia.com",
+ "description": "Toko Buku Online Gramedia menyediakan aneka buku berkualitas dan terlengkap. Nikmati promo buku murah dengan pengiriman beragam",
+ "lang": "id",
+ "docHeight": 5341,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "fixed top-0 z-40 w-full bg-white",
+   "top": 0,
+   "height": 133,
+   "heading": "",
+   "words": 21,
+   "images": 1,
+   "svgs": 5,
+   "bgImage": false,
+   "cards": 3,
+   "buttons": 6
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "",
+   "top": 1073,
+   "height": 232,
+   "heading": "",
+   "words": 4,
+   "images": 3,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "",
+   "top": 1353,
+   "height": 188,
+   "heading": "",
+   "words": 16,
+   "images": 5,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 3,
+   "tag": "div",
+   "cls": "best-product-prev-button gm-slider-prev absolute left-[-15px",
+   "top": 1797,
+   "height": 40,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 4,
+   "tag": "div",
+   "cls": "best-product-next-button gm-slider-next absolute right-[-15p",
+   "top": 1797,
+   "height": 40,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "pb-4",
+   "top": 2957,
+   "height": 232,
+   "heading": "",
+   "words": 30,
+   "images": 10,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "m-container relative mx-auto grid h-[274px] grid-cols-3 grid",
+   "top": 3237,
+   "height": 274,
+   "heading": "",
+   "words": 1,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "windows",
+   "top": 3559,
+   "height": 491,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 8,
+   "tag": "section",
+   "cls": "",
+   "top": 4101,
+   "height": 414,
+   "heading": "",
+   "words": 219,
+   "images": 5,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 9,
+   "tag": "footer",
+   "cls": "mt-10 w-full min-w-max border-t-[1px] border-neutral-150",
+   "top": 4965,
+   "height": 375,
+   "heading": "Produk Gramedia",
+   "words": 57,
+   "images": 7,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 4,
+   "buttons": 0
+  },
+  {
+   "i": 10,
+   "tag": "section",
+   "cls": "m-container mx-auto flex items-center p-5",
+   "top": 4966,
+   "height": 80,
+   "heading": "",
+   "words": 9,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 11,
+   "tag": "section",
+   "cls": "flex items-center border-t-[1px] border-neutral-150 bg-neutr",
+   "top": 5046,
+   "height": 237,
+   "heading": "Produk Gramedia",
+   "words": 42,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 4,
+   "buttons": 0
+  },
+  {
+   "i": 12,
+   "tag": "section",
+   "cls": "flex items-center bg-neutral-50 px-4",
+   "top": 5283,
+   "height": 57,
+   "heading": "",
+   "words": 6,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "Eversac Backpack Junio Omega Black",
+   "px": 12
+  },
+  {
+   "tag": "h2",
+   "text": "Kukiko Keychain Plush Corn Yx25815",
+   "px": 12
+  },
+  {
+   "tag": "h2",
+   "text": "Piknik Backpack Capetown Grey",
+   "px": 12
+  },
+  {
+   "tag": "h2",
+   "text": "Kukiko Keychain Plush Flower Bear White Yx24237",
+   "px": 12
+  },
+  {
+   "tag": "h2",
+   "text": "Eversac Backpack X Pakai Lagi",
+   "px": 12
+  },
+  {
+   "tag": "h2",
+   "text": "Eversac Backpack Junio Omega Navy Army Khaki",
+   "px": 12
+  },
+  {
+   "tag": "h2",
+   "text": "Kukiko Keychain Plush Fries Yx23722",
+   "px": 12
+  },
+  {
+   "tag": "h2",
+   "text": "Eversac Office Nero Backpack Primo",
+   "px": 12
+  },
+  {
+   "tag": "h2",
+   "text": "Eversac Backpack Junio Ultra Black",
+   "px": 12
+  },
+  {
+   "tag": "h2",
+   "text": "Eversac Backpack Junio Retro Black",
+   "px": 12
+  },
+  {
+   "tag": "h2",
+   "text": "Best Leaders With The Right Mindset : Jurus Ampuh Mengalahkan Ego, Menavigasi Tim, dan Mengembangkan Bisnis",
+   "px": 12
+  },
+  {
+   "tag": "h2",
+   "text": "0 MDPL",
+   "px": 12
+  },
+  {
+   "tag": "h2",
+   "text": "3726 MDPL",
+   "px": 12
+  },
+  {
+   "tag": "h2",
+   "text": "Novel Cantik Itu Luka",
+   "px": 12
+  },
+  {
+   "tag": "h2",
+   "text": "The Let Them Theory",
+   "px": 12
+  },
+  {
+   "tag": "h2",
+   "text": "Rumah: Sebuah Novel",
+   "px": 12
+  },
+  {
+   "tag": "h2",
+   "text": "Keajaiban Toko Kelontong Namiya",
+   "px": 12
+  },
+  {
+   "tag": "h2",
+   "text": "Funiculi Funicula (Kōhī Ga Samenai Uchi Ni---Before the Coffee Gets Cold)",
+   "px": 12
+  },
+  {
+   "tag": "h2",
+   "text": "Dompet Ayah Sepatu Ibu",
+   "px": 12
+  },
+  {
+   "tag": "h2",
+   "text": "Di Tanah Lada",
+   "px": 12
+  },
+  {
+   "tag": "h2",
+   "text": "Gramedia paper bag 2 side M 2025",
+   "px": 12
+  },
+  {
+   "tag": "h2",
+   "text": "Kertas HVS Paper One Fc A4 80Gsm 500 Sheets",
+   "px": 12
+  },
+  {
+   "tag": "h2",
+   "text": "Eversac Shopping Bag Nongnoi Pikkumi",
+   "px": 12
+  },
+  {
+   "tag": "h2",
+   "text": "Gramedia Shopping Bag",
+   "px": 12
+  },
+  {
+   "tag": "h2",
+   "text": "Pilot - Pulpen Balliner BL-5M Warna Hitam",
+   "px": 12
+  },
+  {
+   "tag": "h2",
+   "text": "Pilot Balliner - Pulpen BL-5M Warna Biru",
+   "px": 12
+  },
+  {
+   "tag": "h2",
+   "text": "Highlighter Zebra FM-1 Mix 3 Colour",
+   "px": 12
+  },
+  {
+   "tag": "h2",
+   "text": "Kertas HVS Sidu A4 75Gsm",
+   "px": 12
+  },
+  {
+   "tag": "h2",
+   "text": "QMAN Sanrio Pompompurin Music On The Beach",
+   "px": 12
+  },
+  {
+   "tag": "h2",
+   "text": "QMAN Sanrio Hello Kitty Sunbath",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "Produk Gramedia",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Informasi Berbelanja",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Tentang Gramedia",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Lainnya",
+   "px": 16
+  }
+ ],
+ "nav": [
+  "Promo",
+  "Toko Kami",
+  "Hubungi Kami",
+  "Laut Bercerita",
+  "Eversac Backpack Junio Re",
+  "Kukiko Vinlaa Puzzle Wish",
+  "Pulpen Estudee Chiiku"
+ ],
+ "ctas": [
+  {
+   "text": "Kategori",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(45, 48, 51)",
+   "radius": "12px",
+   "h": 47,
+   "above": true
+  },
+  {
+   "text": "Masuk",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(45, 48, 51)",
+   "radius": "12px",
+   "h": 46,
+   "above": true
+  },
+  {
+   "text": "Daftar",
+   "bg": "rgb(0, 96, 174)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "12px",
+   "h": 46,
+   "above": true
+  }
+ ],
+ "prices": [
+  "Rp171.600",
+  "Rp429.000",
+  "Rp24.500",
+  "Rp49.000",
+  "Rp189.500",
+  "Rp379.000",
+  "Rp29.950",
+  "Rp59.900",
+  "Rp175.600",
+  "Rp439.000",
+  "Rp159.600",
+  "Rp399.000",
+  "Rp214.500",
+  "Rp98.000",
+  "Rp84.000",
+  "Rp105.000",
+  "Rp79.600",
+  "Rp99.500",
+  "Rp100.000",
+  "Rp125.000"
+ ],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "text",
+     "name": "",
+     "ph": "Cari Produk, Judul Buku, atau Penulis",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": ""
+  }
+ ],
+ "images": {
+  "count": 90,
+  "withAlt": 79,
+  "lazy": 77,
+  "svgInline": 140,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://static.gramedia.net/_next/static/media/gramedia-logo.99895790.png",
+    "w": 183,
+    "h": 40,
+    "alt": "Gramedia Logo"
+   },
+   {
+    "src": "https://image.gramedia.net/rs:fill:800:400/q:75/f:webp/plain/https://cdn.gramedia.com/uploads/banner/r8ub1do7d4.jpg",
+    "w": 816,
+    "h": 400,
+    "alt": "Pre Order Pokemon Booster Pack Aura Badai"
+   },
+   {
+    "src": "https://image.gramedia.net/rs:fill:800:400/q:75/f:webp/plain/https://cdn.gramedia.com/uploads/banner/v4ye5657en.jpg",
+    "w": 816,
+    "h": 400,
+    "alt": "12.12 Year End Sale!"
+   },
+   {
+    "src": "https://image.gramedia.net/rs:fill:800:400/q:75/f:webp/plain/https://cdn.gramedia.com/uploads/banner/b6pore92t8.jpg",
+    "w": 816,
+    "h": 400,
+    "alt": "Promo HEBAT Nov-Des"
+   },
+   {
+    "src": "https://image.gramedia.net/rs:fill:800:400/q:75/f:webp/plain/https://cdn.gramedia.com/uploads/banner/1816z2aev3.jpg",
+    "w": 816,
+    "h": 400,
+    "alt": "Year End Sale"
+   },
+   {
+    "src": "https://image.gramedia.net/rs:fill:800:400/q:75/f:webp/plain/https://cdn.gramedia.com/uploads/banner/xvxtv8bt9-.jpeg",
+    "w": 816,
+    "h": 400,
+    "alt": "Pantone Available Now at Gramedia.com"
+   },
+   {
+    "src": "https://image.gramedia.net/rs:fill:800:400/el:true/q:75/f:webp/plain/https://cdn.gramedia.com/uploads/banner/umcz--ou1n.jpg",
+    "w": 384,
+    "h": 192,
+    "alt": "Product image"
+   },
+   {
+    "src": "https://image.gramedia.net/rs:fill:800:400/el:true/q:75/f:webp/plain/https://cdn.gramedia.com/uploads/banner/-46c6-6i-5.jpg",
+    "w": 384,
+    "h": 192,
+    "alt": "Product image"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "urbanist",
+  "headingPx": 12,
+  "headingWeight": "500",
+  "headingTransform": "none",
+  "body": "urbanist",
+  "bodyPx": 12,
+  "mono": [
+   "urbanist"
+  ],
+  "ratio": 1
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(45, 48, 51)",
+  "primaryCta": "rgb(255, 255, 255)"
+ },
+ "surface": {
+  "radii": [
+   "10000px x13",
+   "12px x3",
+   "24px x3",
+   "16px x2"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0 x12"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 20,
+  "cssAnimationRules": 1,
+  "keyframes": 2,
+  "keyframeNames": [
+   "nprogress-spinner",
+   "nprogress-spinner"
+  ],
+  "transitionProps": [
+   "none x6",
+   "visibility x4",
+   "opacity x4",
+   "z-index x4"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 8,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 1,
+  "hoverProbe": [
+   {
+    "el": "Kategori",
+    "changes": {
+     "backgroundColor": [
+      "rgb(255, 255, 255)",
+      "rgb(241, 242, 242)"
+     ]
+    },
+    "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0."
+   },
+   {
+    "el": "BUTTON.flex items-center rounded-infi",
+    "changes": {
+     "backgroundColor": [
+      "rgb(255, 255, 255)",
+      "rgb(241, 242, 242)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Masuk",
+    "changes": {
+     "borderColor": [
+      "rgb(198, 201, 204)",
+      "rgb(45, 48, 51)"
+     ]
+    },
+    "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0."
+   },
+   {
+    "el": "Daftar",
+    "changes": {
+     "backgroundColor": [
+      "rgb(0, 96, 174)",
+      "rgb(0, 58, 104)"
+     ]
+    },
+    "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0."
+   },
+   {
+    "el": "BUTTON.home_ebookLink__33oii relative",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "BUTTON.group/item flex items-center j",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Saya Mengerti",
+    "changes": {
+     "backgroundColor": [
+      "rgb(0, 96, 174)",
+      "rgb(0, 58, 104)"
+     ]
+    },
+    "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0."
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 16,
+  "stickyBottom": true
+ }
+}

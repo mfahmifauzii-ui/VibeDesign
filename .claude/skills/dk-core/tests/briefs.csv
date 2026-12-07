@@ -2,7 +2,7 @@ brief,expect,status
 website barbershop pangkas rambut pria booking,local-barbershop,ok
 kursus mengemudi mobil,local-kursus,ok
 toko elektronik handphone,local-elektronik,ok
-toko buku,-,ok
+toko buku,local-tokobuku,ok
 jual beli mobil bekas,-,gap
 bank sampah,-,gap
 rental tenda pesta,-,gap

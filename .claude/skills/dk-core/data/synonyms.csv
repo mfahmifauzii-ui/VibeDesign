@@ -167,3 +167,4 @@ syn,kursus mengemudi mobil;kursus setir mobil;kursus stir mobil;sekolah mengemud
 syn,kursus musik;sekolah musik;les musik;kursus vokal,v17.2: 5 brand diamati (dk-industry/data/benchmarks.csv)
 syn,kursus komputer;kursus menjahit;kursus masak;kursus keterampilan;pelatihan keterampilan;lpk;lkp;kursus tata boga,v17.2: 5 brand diamati (dk-industry/data/benchmarks.csv)
 syn,toko elektronik;toko hp;toko handphone;konter hp;toko gadget;handphone;smartphone;gadget;elektronik rumah tangga;service hp,v17.2: 5 brand diamati (dk-industry/data/benchmarks.csv)
+syn,toko buku;buku online;bookstore;toko buku online;novel;penerbit buku;buku bacaan;perpustakaan buku,v17.2: 5 brand diamati (dk-industry/data/benchmarks.csv)
