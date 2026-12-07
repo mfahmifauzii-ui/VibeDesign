@@ -175,7 +175,8 @@ def product_confidence(query, res):
     tot = sum(qt.values()) or 1.0
     cov = sum(w for t, w in qt.items() if t in have) / tot
     ratio = res[0][0] / res[1][0] if len(res) > 1 and res[1][0] else 9.9
-    return (ratio < 1.05 and cov < 0.75), cov, [t for t in qt if t not in have]
+    only_generic = not any(w >= 1.0 and t in have for t, w in qt.items())  # 'studio yoga' cocok hanya lewat kata umum 'studio'
+    return ((ratio < 1.05 and cov < 0.75) or only_generic), cov, [t for t in qt if t not in have]
 
 
 INDUSTRY_COLS = ["slug", "name", "category", "decision_profile", "three_second_question", "primary_action", "regulation_trust",

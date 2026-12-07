@@ -1,0 +1,304 @@
+{
+ "url": "https://www.dekoruma.com",
+ "slug": "www-dekoruma-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Toko Furniture Dekoruma - No. 1 Furniture dan Custom Interior",
+ "description": "Toko Furniture, Jasa Desain Interior, dan Jual Beli Properti Terbaik di Dekoruma, No. 1 Furniture dan Custom Interior",
+ "lang": "id",
+ "docHeight": 4379,
+ "sections": [],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Furnitur & Aksesoris Modern Premium & Japandi",
+   "px": 25
+  },
+  {
+   "tag": "h2",
+   "text": "Brand Eksklusif Dekoruma",
+   "px": 21
+  },
+  {
+   "tag": "h2",
+   "text": "Desain Interior Sesuai Ruangan",
+   "px": 25
+  },
+  {
+   "tag": "h2",
+   "text": "Desain Interior Sesuai Gaya",
+   "px": 25
+  }
+ ],
+ "nav": [],
+ "ctas": [
+  {
+   "text": "Masuk atau Daftar",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "0px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "dikirim ke Kebayoran Baru, Jakarta Selatan",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "0px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "Tenzo Living Premium Modern Furniture 4.8 (50+ Penjualan)",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "0px",
+   "h": 299,
+   "above": false
+  },
+  {
+   "text": "Heim Studio Furnitur Bergaya Japandi 4.9 (24K Ulasan)",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "0px",
+   "h": 299,
+   "above": false
+  },
+  {
+   "text": "Dänari Aksesoris Rumah Estetik 5.0 (14K Ulasan)",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "0px",
+   "h": 299,
+   "above": false
+  },
+  {
+   "text": "Linöri Koleksi Produk Tekstil 4.9 (11K Ulasan)",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "0px",
+   "h": 299,
+   "above": false
+  },
+  {
+   "text": "Lunova Elevated Sleep Experience 4.8 (5 Ulasan)",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "0px",
+   "h": 299,
+   "above": false
+  },
+  {
+   "text": "Sleep Care Pilihan Kasur Terbaik 4.8 (974 Ulasan)",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "0px",
+   "h": 299,
+   "above": false
+  },
+  {
+   "text": "Daftar",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "0px",
+   "h": 50,
+   "above": true
+  },
+  {
+   "text": "Top Kategori Furnitur",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "0px",
+   "h": 50,
+   "above": false
+  },
+  {
+   "text": "Top Kategori Interior",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "0px",
+   "h": 50,
+   "above": false
+  },
+  {
+   "text": "Top Kategori Furniture Japandi",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "0px",
+   "h": 50,
+   "above": false
+  },
+  {
+   "text": "Top Kategori Area",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "0px",
+   "h": 50,
+   "above": false
+  }
+ ],
+ "prices": [
+  "Rp75,000 K"
+ ],
+ "forms": [],
+ "images": {
+  "count": 99,
+  "withAlt": 54,
+  "lazy": 0,
+  "svgInline": 16,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://media.dekoruma.com/logo/dekoruma-retail-black-2.png?auto=webp&dpr=1&fit=crop&height=32&optimize=medium&quality=60&width=138",
+    "w": 138,
+    "h": 32,
+    "alt": ""
+   },
+   {
+    "src": "https://media.dekoruma.com/merchant-central/assets/banners/2026/12/6ca41602-f5f8-4500-a02b-5ded44d65f3b.jpg?auto=webp&crop=1440%2C1094%2Cx0%",
+    "w": 351,
+    "h": 267,
+    "alt": "Opening DEC"
+   },
+   {
+    "src": "https://media.dekoruma.com/merchant-central/assets/banners/2026/11/d7c9ac71-590d-4157-ae71-73d60ac05157.jpg?auto=webp&crop=1440%2C1094%2Cx0%",
+    "w": 351,
+    "h": 267,
+    "alt": "Thematic"
+   },
+   {
+    "src": "https://media.dekoruma.com/merchant-central/assets/banners/2026/11/da7c92c1-689b-4bf7-9fd1-f7551d30167b.jpg?auto=webp&crop=1440%2C1094%2Cx0%",
+    "w": 351,
+    "h": 267,
+    "alt": "Thematic"
+   },
+   {
+    "src": "https://media.dekoruma.com/merchant-central/assets/banners/2026/11/07b1f901-5230-4e08-92a1-b3a025ce6957.jpg?auto=webp&crop=1440%2C1094%2Cx0%",
+    "w": 351,
+    "h": 267,
+    "alt": "Thematic"
+   },
+   {
+    "src": "https://media.dekoruma.com/merchant-central/assets/banners/2026/12/e14b554e-c5bc-482b-96d8-74be21f95d4a.jpg?auto=webp&crop=1440%2C1094%2Cx0%",
+    "w": 351,
+    "h": 267,
+    "alt": "Thematic"
+   },
+   {
+    "src": "https://media.dekoruma.com/merchant-central/assets/banners/2026/11/27420b0f-d3e4-4d2d-873d-e4e11a2cb598.jpg?auto=webp&crop=1440%2C1094%2Cx0%",
+    "w": 351,
+    "h": 267,
+    "alt": "Thematic"
+   },
+   {
+    "src": "https://media.dekoruma.com/merchant-central/assets/banners/2026/11/a65b1bd4-a462-48e5-96be-57f0f559b55a.jpg?auto=webp&crop=1440%2C1094%2Cx0%",
+    "w": 351,
+    "h": 267,
+    "alt": "Thematic"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Circular",
+  "headingPx": 25,
+  "headingWeight": "700",
+  "headingTransform": "none",
+  "body": "Helvetica Neue",
+  "bodyPx": 15,
+  "mono": [],
+  "ratio": 1.7
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(51, 51, 51)",
+  "link": "rgb(51, 51, 51)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "12px x7",
+   "3px x1"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0.16) 0px 2px 2px 0px, rgba(0, 0, 0, 0.08) 0px x8"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 21,
+  "cssAnimationRules": 6,
+  "keyframes": 10,
+  "keyframeNames": [
+   "_3EPlzRa7NZM5fnUSTiCuzo",
+   "_3EPlzRa7NZM5fnUSTiCuzo",
+   "_1cuat9nj9Q4dWGx2qxB8J4",
+   "_1cuat9nj9Q4dWGx2qxB8J4",
+   "_1y1fLXI46m3srknxD7q2kL",
+   "_1y1fLXI46m3srknxD7q2kL",
+   "_1YjdhcZg5JakkEtkEWNbaH",
+   "_1YjdhcZg5JakkEtkEWNbaH",
+   "fb_transform",
+   "rotateSpinner"
+  ],
+  "transitionProps": [
+   "all x11",
+   "opacity x7",
+   "border-color x1",
+   "border x1"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 1,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "Masuk atau Daftar",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "dikirim ke Kebayoran Baru, Jakarta Selat",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "DIV.card mvxs",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Tenzo Living\nPremium Modern Furniture\n4.",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Heim Studio\nFurnitur Bergaya Japandi\n4.9",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Dänari\nAksesoris Rumah Estetik\n5.0 (14K ",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Linöri\nKoleksi Produk Tekstil\n4.9 (11K U",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Lunova\nElevated Sleep Experience\n4.8 (5 ",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 25,
+  "stickyBottom": true
+ }
+}

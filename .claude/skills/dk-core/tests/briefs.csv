@@ -1,8 +1,8 @@
 brief,expect,status
 website barbershop pangkas rambut pria booking,local-barbershop,ok
 kursus mengemudi mobil,-,ok
-toko elektronik handphone,-,gap
-toko buku,-,gap
+toko elektronik handphone,-,ok
+toko buku,-,ok
 jual beli mobil bekas,-,gap
 bank sampah,-,gap
 rental tenda pesta,-,gap
@@ -17,7 +17,7 @@ spa pijat refleksi,local-spa,ok
 optik kacamata,local-optik,ok
 petshop grooming kucing,local-petshop,ok
 jasa pindahan rumah,local-pindahan,ok
-studio desain interior,-,ok
+studio desain interior,local-interior,ok
 toko bangunan material,ecom-toko-bangunan,ok
 laundry kiloan,local-laundry,ok
 bengkel motor,auto-bengkel-motor,ok

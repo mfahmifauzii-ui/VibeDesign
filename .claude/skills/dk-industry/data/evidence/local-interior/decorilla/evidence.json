@@ -1,0 +1,862 @@
+{
+ "url": "https://www.decorilla.com",
+ "slug": "www-decorilla-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Online Interior Design Services | 2 Designers & 3D | Decorilla",
+ "description": "Compare design concepts from 2 expert interior designers, see your room in realistic 3D, and save up to 45% on furniture. Start your project today.",
+ "lang": "en",
+ "docHeight": 8330,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "dec-vanilla header-sticky-top header-menu",
+   "top": 43,
+   "height": 59,
+   "heading": "",
+   "words": 23,
+   "images": 0,
+   "svgs": 17,
+   "bgImage": false,
+   "cards": 8,
+   "buttons": 8
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "top-hero top-hero-layout-small-content-2 has-top-rated-banne",
+   "top": 45,
+   "height": 715,
+   "heading": "Online Interior Design by Top Experts",
+   "words": 9,
+   "images": 3,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "decorilla-page-section",
+   "top": 857,
+   "height": 513,
+   "heading": "How it Works: Our Easy Process",
+   "words": 17,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "package-includes-section decorilla-page-section  ",
+   "top": 1467,
+   "height": 219,
+   "heading": "Work Online With The Finest Interior Designers",
+   "words": 41,
+   "images": 0,
+   "svgs": 10,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "decorilla-page-section  ",
+   "top": 1783,
+   "height": 320,
+   "heading": "",
+   "words": 17,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "decorilla-page-section ",
+   "top": 2200,
+   "height": 700,
+   "heading": "Modern Coastal Living Room and Bedroom Makeover",
+   "words": 585,
+   "images": 30,
+   "svgs": 50,
+   "bgImage": false,
+   "cards": 10,
+   "buttons": 21
+  },
+  {
+   "i": 6,
+   "tag": "div",
+   "cls": "container pricing-section-container",
+   "top": 3036,
+   "height": 744,
+   "heading": "Show me the flat rate price for a:",
+   "words": 109,
+   "images": 1,
+   "svgs": 17,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 42
+  },
+  {
+   "i": 7,
+   "tag": "div",
+   "cls": "pricing-section-partial",
+   "top": 3036,
+   "height": 744,
+   "heading": "Show me the flat rate price for a:",
+   "words": 109,
+   "images": 1,
+   "svgs": 17,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 42
+  },
+  {
+   "i": 8,
+   "tag": "section",
+   "cls": "decorilla-page-section row pricing-row",
+   "top": 3036,
+   "height": 496,
+   "heading": "Show me the flat rate price for a:",
+   "words": 64,
+   "images": 0,
+   "svgs": 16,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 42
+  },
+  {
+   "i": 9,
+   "tag": "div",
+   "cls": "currency-switch-section",
+   "top": 3120,
+   "height": 70,
+   "heading": "",
+   "words": 3,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 10,
+   "tag": "div",
+   "cls": "row pricing-section",
+   "top": 3200,
+   "height": 332,
+   "heading": "",
+   "words": 45,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 11,
+   "tag": "section",
+   "cls": "row custom-pricing-row d-none d-md-block",
+   "top": 3583,
+   "height": 197,
+   "heading": "Need A Little Extra Help?",
+   "words": 45,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 12,
+   "tag": "section",
+   "cls": "pay-it-for-itself decorilla-page-section section-has-backgro",
+   "top": 3877,
+   "height": 962,
+   "heading": "Decorilla Pays for Itself",
+   "words": 21,
+   "images": 27,
+   "svgs": 3,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 13,
+   "tag": "section",
+   "cls": "decorilla-page-section ",
+   "top": 4936,
+   "height": 156,
+   "heading": "Explore Real Spaces We've Transformed",
+   "words": 20,
+   "images": 360,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 12
+  },
+  {
+   "i": 14,
+   "tag": "section",
+   "cls": "container welcome-point-row decorilla-page-section ",
+   "top": 5288,
+   "height": 218,
+   "heading": "Save Time",
+   "words": 59,
+   "images": 0,
+   "svgs": 3,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 15,
+   "tag": "section",
+   "cls": "decorilla-page-section  ",
+   "top": 5603,
+   "height": 691,
+   "heading": "Happy Clients. Beautiful Designs.",
+   "words": 175,
+   "images": 14,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 4,
+   "buttons": 0
+  },
+  {
+   "i": 16,
+   "tag": "section",
+   "cls": "faq-section-ren decorilla-page-section",
+   "top": 6391,
+   "height": 509,
+   "heading": "Questions, answered.",
+   "words": 82,
+   "images": 0,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 4
+  },
+  {
+   "i": 17,
+   "tag": "section",
+   "cls": " decorilla-page-section split-banner-section",
+   "top": 6997,
+   "height": 540,
+   "heading": "Think you can't afford beautiful interior design? Think again.",
+   "words": 12,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 18,
+   "tag": "section",
+   "cls": "as-seen-in-section decorilla-page-section full-width padding",
+   "top": 7634,
+   "height": 250,
+   "heading": "Featured & Trusted By",
+   "words": 4,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 19,
+   "tag": "footer",
+   "cls": "dec-vanilla",
+   "top": 7884,
+   "height": 446,
+   "heading": "",
+   "words": 65,
+   "images": 0,
+   "svgs": 13,
+   "bgImage": false,
+   "cards": 23,
+   "buttons": 1
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Online Interior Design by Top Experts",
+   "px": 70
+  },
+  {
+   "tag": "h2",
+   "text": "How it Works: Our Easy Process",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "Choose from unique design concepts from multiple accomplished online interior designers",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Work Online With The Finest Interior Designers",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "Get award-winning personalized online interior design help",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Show me the flat rate price for a:",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "Need A Little Extra Help?",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "Decorilla Pays for Itself",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "We pass our discounts from 350+ furniture brands directly on to you.",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Explore Real Spaces We've Transformed",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "Save Time",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Save Money",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Convenient & Stress Free",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Happy Clients. Beautiful Designs.",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "Our customers love our professional virtual interior design services and here is why. SEE MORE REVIEWS",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Questions, answered.",
+   "px": 46
+  },
+  {
+   "tag": "h2",
+   "text": "How long does the design take?",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "How will my designer know my style?",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "Can I keep pieces I already own?",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "What if I don’t love my design?",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "Think you can't afford beautiful interior design? Think again.",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "Featured & Trusted By",
+   "px": 32
+  }
+ ],
+ "nav": [
+  "HOW IT WORKS",
+  "PORTFOLIO",
+  "STYLE QUIZ",
+  "BLOG",
+  "LOG IN",
+  "GET STARTED",
+  "EN",
+  "NO NEW NOTIFICATIONS - SEE ALL",
+  "GO TO NOTIFICATION SETTINGS",
+  "The Team",
+  "Company",
+  "Reviews",
+  "Pricing"
+ ],
+ "ctas": [
+  {
+   "text": "GET STARTED",
+   "bg": "rgb(51, 51, 51)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "10px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "EN",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 57,
+   "above": true
+  },
+  {
+   "text": "START MY TRANSFORMATION",
+   "bg": "rgb(209, 195, 152)",
+   "color": "rgb(17, 17, 17)",
+   "radius": "10px",
+   "h": 49,
+   "above": true
+  },
+  {
+   "text": "Hallway/Entry",
+   "bg": "rgba(255, 255, 255, 0)",
+   "color": "rgb(138, 124, 86)",
+   "radius": "0px",
+   "h": 45,
+   "above": true
+  },
+  {
+   "text": "US ($)",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "10px",
+   "h": 34,
+   "above": true
+  },
+  {
+   "text": "START A PROJECT NOW",
+   "bg": "rgb(209, 195, 152)",
+   "color": "rgb(17, 17, 17)",
+   "radius": "10px",
+   "h": 49,
+   "above": true
+  },
+  {
+   "text": "LIVING ROOM",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "0px",
+   "h": 21,
+   "above": false
+  },
+  {
+   "text": "DINING ROOM",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "0px",
+   "h": 21,
+   "above": false
+  },
+  {
+   "text": "COMBINED LIVING/DINING",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "0px",
+   "h": 21,
+   "above": false
+  },
+  {
+   "text": "BEDROOM",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "0px",
+   "h": 21,
+   "above": false
+  },
+  {
+   "text": "BATHROOM",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "0px",
+   "h": 21,
+   "above": false
+  },
+  {
+   "text": "OFFICE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "0px",
+   "h": 21,
+   "above": false
+  },
+  {
+   "text": "KITCHEN",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "0px",
+   "h": 21,
+   "above": false
+  },
+  {
+   "text": "HALLWAY",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "0px",
+   "h": 21,
+   "above": false
+  },
+  {
+   "text": "KIDS",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "0px",
+   "h": 21,
+   "above": false
+  },
+  {
+   "text": "OUTDOOR",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "0px",
+   "h": 21,
+   "above": false
+  },
+  {
+   "text": "BUSINESS",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "0px",
+   "h": 21,
+   "above": false
+  },
+  {
+   "text": "OTHER",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "0px",
+   "h": 21,
+   "above": false
+  },
+  {
+   "text": "VIEW PORTFOLIO",
+   "bg": "rgb(209, 195, 152)",
+   "color": "rgb(17, 17, 17)",
+   "radius": "10px",
+   "h": 49,
+   "above": false
+  },
+  {
+   "text": "How long does the design take?",
+   "bg": "rgba(255, 255, 255, 0)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "0px",
+   "h": 79,
+   "above": false
+  },
+  {
+   "text": "How will my designer know my style?",
+   "bg": "rgba(255, 255, 255, 0)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "0px",
+   "h": 94,
+   "above": false
+  },
+  {
+   "text": "Can I keep pieces I already own?",
+   "bg": "rgba(255, 255, 255, 0)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "0px",
+   "h": 94,
+   "above": false
+  },
+  {
+   "text": "What if I don’t love my design?",
+   "bg": "rgba(255, 255, 255, 0)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "0px 0px 10px 10px",
+   "h": 94,
+   "above": false
+  },
+  {
+   "text": "SCHEDULE A CONSULTATION",
+   "bg": "rgb(209, 195, 152)",
+   "color": "rgb(17, 17, 17)",
+   "radius": "10px",
+   "h": 49,
+   "above": false
+  }
+ ],
+ "prices": [
+  "$120",
+  "$599",
+  "$479",
+  "$859",
+  "$739",
+  "$1,099",
+  "$979",
+  "$1,980",
+  "$119/h",
+  "$500/h"
+ ],
+ "forms": [],
+ "images": {
+  "count": 44,
+  "withAlt": 44,
+  "lazy": 42,
+  "svgInline": 117,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://cdn.decorilla.com/imgp/jpg/ac553f93-1ec5-40d0-9142-fc39457481b2/Contemporary-living-room-results-by-Decorilla-online-interior-design",
+    "w": 1280,
+    "h": 715,
+    "alt": "Contemporary living room results by Decorilla online interior design help"
+   },
+   {
+    "src": "https://cdn.decorilla.com/images/400/37dfdfc7-1b27-42ea-9f8e-d36341a053d3/Top-Rated-by-Forbes.png?cv=1&quality=70",
+    "w": 124,
+    "h": 161,
+    "alt": "Top Rated by Forbes"
+   },
+   {
+    "src": "https://cdn.decorilla.com/images/1600/c6673df8-9b4c-4f47-adab-e96978885f08/How-Online-Interior-Design-Works.jpeg?cv=1&quality=80",
+    "w": 970,
+    "h": 415,
+    "alt": "How Online Interior Design Works"
+   },
+   {
+    "src": "https://cdn.decorilla.com/imgp/jpg/d28e76cb-139a-49e3-83c8-ccadfd1a99aa/Martha-Stewart-virtual-interior-design-review.jpg?width=200&quality=",
+    "w": 180,
+    "h": 180,
+    "alt": "testimonial user profile photo"
+   },
+   {
+    "src": "https://cdn.decorilla.com/images/800/a67d9ab3-931b-48e2-b62a-1a833d41b424/Martha-Stewart-Decorilla-Online-Interior-Design-Review.png?cv=1&qu",
+    "w": 238,
+    "h": 27,
+    "alt": "Martha Stewart Decorilla Online Interior Design Review"
+   },
+   {
+    "src": "https://cdn.decorilla.com/s3cdn/static/img/home/brands/Anthropologie-Interior-Design-Services.png?width=250&quality=70",
+    "w": 220,
+    "h": 20,
+    "alt": "Anthropologie Interior Design With Decorilla"
+   },
+   {
+    "src": "https://cdn.decorilla.com/imgp/png/ccb1d253-b085-4741-8dbd-0fd59a31e38e/Perigold-Interior-Design-Services.png?width=250&quality=70",
+    "w": 171,
+    "h": 20,
+    "alt": "Perigold Interior Design With Decorilla"
+   },
+   {
+    "src": "https://cdn.decorilla.com/s3cdn/static/img/home/brands/The-Shade-Store-Interior-Design-Services.png?width=250&quality=70",
+    "w": 58,
+    "h": 38,
+    "alt": "The Shade Store Interior Design With Decorilla"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Ethereal",
+  "headingPx": 70,
+  "headingWeight": "300",
+  "headingTransform": "none",
+  "body": "proxima-nova",
+  "bodyPx": 14,
+  "mono": [
+   "proxima-nova"
+  ],
+  "ratio": 5
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(51, 51, 51)",
+  "link": "rgb(138, 124, 86)",
+  "primaryCta": "rgb(51, 51, 51)"
+ },
+ "surface": {
+  "radii": [
+   "10px x8",
+   "50px x4",
+   "98px x1",
+   "0px 0px 10px 10px x1"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0.25) 0px 4px 4px 0px x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 84,
+  "cssAnimationRules": 5,
+  "keyframes": 6,
+  "keyframeNames": [
+   "fa-spin",
+   "fa-spin",
+   "progress-bar-stripes",
+   "spinner-border",
+   "spinner-grow",
+   "cart-badge-bounce"
+  ],
+  "transitionProps": [
+   "none x34",
+   "background-color x9",
+   "border-color x8",
+   "opacity x8"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 22,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "HOW IT WORKS",
+    "changes": {
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(51, 51, 51)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(51, 51, 51)"
+     ]
+    },
+    "transition": "text-shadow 0.2s"
+   },
+   {
+    "el": "PORTFOLIO",
+    "changes": {
+     "color": [
+      "rgb(100, 100, 100)",
+      "rgb(51, 51, 51)"
+     ],
+     "borderColor": [
+      "rgb(100, 100, 100)",
+      "rgb(51, 51, 51)"
+     ]
+    },
+    "transition": "text-shadow 0.2s"
+   },
+   {
+    "el": "STYLE QUIZ",
+    "changes": {
+     "color": [
+      "rgb(241, 241, 241)",
+      "rgb(51, 51, 51)"
+     ],
+     "borderColor": [
+      "rgb(241, 241, 241)",
+      "rgb(51, 51, 51)"
+     ]
+    },
+    "transition": "text-shadow 0.2s"
+   },
+   {
+    "el": "BLOG",
+    "changes": {
+     "color": [
+      "rgb(68, 68, 68)",
+      "rgb(51, 51, 51)"
+     ],
+     "borderColor": [
+      "rgb(68, 68, 68)",
+      "rgb(51, 51, 51)"
+     ]
+    },
+    "transition": "text-shadow 0.2s"
+   },
+   {
+    "el": "LOG IN",
+    "changes": {
+     "color": [
+      "rgb(69, 69, 69)",
+      "rgb(51, 51, 51)"
+     ],
+     "borderColor": [
+      "rgb(69, 69, 69)",
+      "rgb(51, 51, 51)"
+     ]
+    },
+    "transition": "text-shadow 0.2s"
+   },
+   {
+    "el": "GET STARTED",
+    "changes": {
+     "backgroundColor": [
+      "rgb(51, 51, 51)",
+      "rgb(138, 124, 86)"
+     ],
+     "borderColor": [
+      "rgb(51, 51, 51)",
+      "rgb(177, 159, 111)"
+     ]
+    },
+    "transition": "background-color 0.2s, border-color 0.2s"
+   },
+   {
+    "el": "EN",
+    "changes": {
+     "color": [
+      "rgb(76, 76, 76)",
+      "rgb(51, 51, 51)"
+     ],
+     "borderColor": [
+      "rgb(76, 76, 76)",
+      "rgb(51, 51, 51)"
+     ]
+    },
+    "transition": "text-shadow 0.2s"
+   },
+   {
+    "el": "START MY TRANSFORMATION",
+    "changes": {
+     "backgroundColor": [
+      "rgb(209, 195, 152)",
+      "rgb(138, 124, 86)"
+     ],
+     "color": [
+      "rgb(17, 17, 17)",
+      "rgb(255, 255, 255)"
+     ],
+     "borderColor": [
+      "rgb(209, 195, 152)",
+      "rgb(138, 124, 86)"
+     ]
+    },
+    "transition": "color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s "
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 48,
+  "stickyBottom": false
+ }
+}
