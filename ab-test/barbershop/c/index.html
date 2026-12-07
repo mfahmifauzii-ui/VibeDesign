@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kang Cukur - Barbershop Kemang</title>
+<meta name="description" content="Barbershop di Kemang. Potong rambut, cukur jenggot, booking online.">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Work+Sans:wght@300;400;500;600;700&display=swap');
+/* tokens dari ui-ux-pro-max: design-system/kang-cukur/tokens.css */
+:root{
+--color-primary:#F59E0B;--color-on-primary:#0F172A;--color-secondary:#FBBF24;--color-accent:#2563EB;--color-on-accent:#FFFFFF;
+--color-background:#FFFBEB;--color-foreground:#78350F;--color-card:#FFFFFF;--color-muted:#F1F2EF;--color-muted-foreground:#475569;--color-border:#FDE68A;--color-ring:#000000;
+--font-heading:Outfit,sans-serif;--font-body:"Work Sans",sans-serif;
+--space-xs:4px;--space-sm:8px;--space-md:16px;--space-lg:24px;--space-xl:32px;--space-2xl:48px;--space-3xl:64px;
+--shadow-sm:0 1px 2px rgba(0,0,0,.05);--shadow-md:0 4px 6px rgba(0,0,0,.1);--shadow-lg:0 10px 15px rgba(0,0,0,.1)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--color-background);color:var(--color-foreground);font:400 16px/1.6 var(--font-body)}
+h1,h2,h3{font-family:var(--font-heading);margin:0;line-height:1.15}
+.wrap{max-width:1120px;margin:0 auto;padding:0 var(--space-lg)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--color-ring);outline-offset:2px}
+header{position:sticky;top:0;background:rgba(255,251,235,.95);border-bottom:1px solid var(--color-border);z-index:10}
+header .wrap{display:flex;justify-content:space-between;align-items:center;min-height:64px}
+.logo{font:700 22px var(--font-heading);text-decoration:none;display:flex;gap:8px;align-items:center}
+.logo svg{width:24px;height:24px;stroke:var(--color-primary)}
+nav{display:flex;gap:4px}
+nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;text-decoration:none;font-weight:500;cursor:pointer;transition:color 200ms ease}
+nav a:hover{color:var(--color-accent)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:12px 24px;border-radius:8px;border:2px solid transparent;font:600 16px var(--font-body);text-decoration:none;cursor:pointer;transition:all 200ms ease}
+.btn-primary{background:var(--color-accent);color:var(--color-on-accent)}
+.btn-primary:hover{opacity:.9;transform:translateY(-1px)}
+.btn-secondary{background:transparent;color:var(--color-foreground);border-color:var(--color-primary)}
+.btn-secondary:hover{background:var(--color-primary);color:var(--color-on-primary)}
+.hero{padding:var(--space-3xl) 0 96px}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:var(--space-2xl);align-items:center}
+.hero h1{font-size:clamp(2.5rem,5vw,4rem);font-weight:700;letter-spacing:-.02em}
+.hero h1 span{color:var(--color-primary)}
+.hero p{font-size:18px;color:var(--color-muted-foreground);max-width:32em;margin:var(--space-lg) 0 var(--space-xl)}
+.hero .acts{display:flex;gap:var(--space-md);flex-wrap:wrap}
+.hero-art{background:var(--color-primary);border-radius:12px;aspect-ratio:1;display:grid;place-items:center;box-shadow:var(--shadow-lg)}
+.hero-art svg{width:56%;stroke:var(--color-on-primary)}
+section{padding:96px 0}
+.head{max-width:36em;margin-bottom:var(--space-2xl)}
+.head h2{font-size:clamp(1.8rem,3vw,2.5rem);font-weight:600}
+.head p{color:var(--color-muted-foreground);margin:var(--space-sm) 0 0}
+.features{background:var(--color-card)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--space-lg)}
+.card{background:var(--color-background);border:1px solid var(--color-border);border-radius:12px;padding:var(--space-lg);box-shadow:var(--shadow-md);transition:all 200ms ease}
+.card:hover{box-shadow:var(--shadow-lg);transform:translateY(-2px)}
+.ic{width:48px;height:48px;border-radius:8px;background:var(--color-primary);display:grid;place-items:center;margin-bottom:var(--space-md)}
+.ic svg{width:24px;height:24px;stroke:var(--color-on-primary);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.card h3{font-size:20px;font-weight:600;margin-bottom:var(--space-sm)}
+.card p{margin:0;color:var(--color-muted-foreground)}
+.price-list{list-style:none;margin:0;padding:0;border:1px solid var(--color-border);border-radius:12px;overflow:hidden;background:var(--color-card)}
+.price-list li{display:flex;justify-content:space-between;align-items:center;gap:var(--space-md);padding:20px var(--space-lg);border-bottom:1px solid var(--color-border);transition:background 200ms ease}
+.price-list li:last-child{border-bottom:0}
+.price-list li:hover{background:var(--color-background)}
+.price-list b{font:600 18px var(--font-heading);display:block}
+.price-list span{color:var(--color-muted-foreground);font-size:15px}
+.price-list .rp{font:600 20px var(--font-heading);white-space:nowrap;font-variant-numeric:tabular-nums}
+.team .card{text-align:center}
+.team .ic{margin:0 auto var(--space-md);width:64px;height:64px;border-radius:50%}
+.team .ic svg{width:32px;height:32px}
+.cta{background:var(--color-primary);color:var(--color-on-primary);text-align:center}
+.cta h2{font-size:clamp(1.8rem,3.5vw,2.75rem);font-weight:700}
+.cta p{margin:var(--space-md) auto var(--space-xl);max-width:32em}
+.cta .btn-primary{background:var(--color-on-primary);color:#fff}
+.cta .btn-primary:hover{background:var(--color-accent)}
+.info{display:flex;flex-wrap:wrap;gap:var(--space-xl);justify-content:center;margin-top:var(--space-xl);font-weight:500}
+footer{padding:var(--space-xl) 0;color:var(--color-muted-foreground);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:var(--space-md)}
+@media (max-width:800px){.hero .wrap,.grid3{grid-template-columns:1fr}.hero-art{max-width:320px}nav .hm{display:none}section{padding:64px 0}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+</style></head><body>
+<header><div class="wrap">
+ <a class="logo" href="#"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/></svg>Kang Cukur</a>
+ <nav aria-label="Utama"><a class="hm" href="#layanan">Layanan</a><a class="hm" href="#harga">Harga</a><a class="hm" href="#barber">Barber</a><a href="#kontak">Kontak</a></nav>
+</div></header>
+<main>
+<section class="hero"><div class="wrap">
+ <div><h1>Potongan rapi, <span>harga jelas.</span></h1>
+ <p>Barbershop di Kemang dengan tiga barber berpengalaman. Potong rambut, cukur jenggot, dan perawatan pria dalam suasana nyaman.</p>
+ <div class="acts"><a class="btn btn-primary" href="https://wa.me/6281200000000">Booking via WhatsApp</a><a class="btn btn-secondary" href="#harga">Lihat harga</a></div></div>
+ <div class="hero-art" role="img" aria-label="Ilustrasi gunting"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.2" stroke-linecap="round" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/></svg></div>
+</div></section>
+
+<section class="features" id="layanan"><div class="wrap">
+ <div class="head"><h2>Layanan</h2><p>Tiga layanan inti, dikerjakan satu barber dari awal sampai selesai.</p></div>
+ <div class="grid3">
+  <div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/></svg></div><h3>Potong rambut</h3><p>Fade, klasik, atau modern sesuai bentuk wajah, selesai dengan styling pomade.</p></div>
+  <div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17h18M5 17l2-9h10l2 9M9 8V5h6v3"/></svg></div><h3>Cukur jenggot</h3><p>Handuk panas dan pisau cukur lurus untuk hasil bersih dan kulit tidak iritasi.</p></div>
+  <div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c3 4 6 6 6 10a6 6 0 0 1-12 0c0-4 3-6 6-10z"/></svg></div><h3>Keramas &amp; pijat</h3><p>Keramas dan pijat kepala 10 menit untuk menutup kunjungan dengan nyaman.</p></div>
+ </div></div></section>
+
+<section id="harga"><div class="wrap">
+ <div class="head"><h2>Daftar harga</h2><p>Harga di sini sama dengan harga di kasir.</p></div>
+ <ul class="price-list">
+  <li><div><b>Potong</b><span>30 menit, styling pomade</span></div><span class="rp">Rp45.000</span></li>
+  <li><div><b>Cukur jenggot</b><span>25 menit, handuk panas</span></div><span class="rp">Rp35.000</span></li>
+  <li><div><b>Potong + cukur</b><span>45 menit</span></div><span class="rp">Rp70.000</span></li>
+  <li><div><b>Paket komplit</b><span>70 menit, termasuk keramas dan pijat</span></div><span class="rp">Rp95.000</span></li>
+ </ul></div></section>
+
+<section class="features team" id="barber"><div class="wrap">
+ <div class="head"><h2>Barber kami</h2><p>Pilih barber sesuai kebutuhanmu.</p></div>
+ <div class="grid3">
+  <div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 4-7 8-7s7 2 8 7"/></svg></div><h3>Bang Ridho</h3><p>Spesialis fade dan taper, 9 tahun pengalaman.</p></div>
+  <div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 4-7 8-7s7 2 8 7"/></svg></div><h3>Kang Yusuf</h3><p>Spesialis potongan klasik, 14 tahun pengalaman.</p></div>
+  <div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 4-7 8-7s7 2 8 7"/></svg></div><h3>Mas Dimas</h3><p>Spesialis jenggot dan cukur, 6 tahun pengalaman.</p></div>
+ </div></div></section>
+
+<section class="cta" id="kontak"><div class="wrap">
+ <h2>Siap tampil rapi?</h2><p>Booking lewat WhatsApp, balasan dalam beberapa menit selama jam buka.</p>
+ <a class="btn btn-primary" href="https://wa.me/6281200000000">Booking sekarang</a>
+ <div class="info"><span>Jl. Kemang Raya No. 12, Jakarta Selatan</span><span>Setiap hari 10.00-21.00</span></div>
+</div></section>
+</main>
+<footer><div class="wrap"><span>© 2026 Kang Cukur · Contoh pratinjau desain</span><span>Harga contoh</span></div></footer>
+</body></html>

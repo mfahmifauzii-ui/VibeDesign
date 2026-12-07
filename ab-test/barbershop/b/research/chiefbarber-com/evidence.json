@@ -1,0 +1,7 @@
+{
+ "url": "https://chiefbarber.com",
+ "slug": "chiefbarber-com",
+ "checked": "2026-12-07",
+ "status": "blocked",
+ "reason": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://chiefbarber.com/"
+}

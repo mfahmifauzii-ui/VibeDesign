@@ -1,0 +1,142 @@
+{
+ "url": "https://marcoschopshop.com/stores",
+ "slug": "marcoschopshop-com-stores",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Marco's Chop Shop",
+ "description": "Tempat Potong Rambut Pria Premium terbaik. Memiliki Hair Stylist Profesional dan Hasil Pangkas Memuaskan.",
+ "lang": "",
+ "docHeight": 5403,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "MuiPaper-root-31 MuiAppBar-root-20 MuiAppBar-positionFixed-2",
+   "top": 0,
+   "height": 90,
+   "heading": "",
+   "words": 4,
+   "images": 1,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  }
+ ],
+ "headings": [],
+ "nav": [
+  "About",
+  "Gallery",
+  "Stores",
+  "Services"
+ ],
+ "ctas": [],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 36,
+  "withAlt": 36,
+  "lazy": 0,
+  "svgInline": 36,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://marcoschopshop.com/static/marco-logo-43189a8be3a249c271f09072e922f5da.svg",
+    "w": 131,
+    "h": 64,
+    "alt": "Marco Chopshop"
+   },
+   {
+    "src": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLz",
+    "w": 24,
+    "h": 24,
+    "alt": "phone-number-icon"
+   },
+   {
+    "src": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLz",
+    "w": 24,
+    "h": 24,
+    "alt": "mobile-number-icon"
+   },
+   {
+    "src": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLz",
+    "w": 24,
+    "h": 24,
+    "alt": "phone-number-icon"
+   },
+   {
+    "src": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLz",
+    "w": 24,
+    "h": 24,
+    "alt": "mobile-number-icon"
+   },
+   {
+    "src": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLz",
+    "w": 24,
+    "h": 24,
+    "alt": "phone-number-icon"
+   },
+   {
+    "src": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLz",
+    "w": 24,
+    "h": 24,
+    "alt": "mobile-number-icon"
+   },
+   {
+    "src": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLz",
+    "w": 24,
+    "h": 24,
+    "alt": "phone-number-icon"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "",
+  "headingPx": 0,
+  "headingWeight": "",
+  "headingTransform": "",
+  "body": "roosevelt02",
+  "bodyPx": 56,
+  "mono": [],
+  "ratio": 0
+ },
+ "colors": {
+  "bodyBg": "rgb(250, 250, 250)",
+  "bodyText": "rgba(0, 0, 0, 0.87)",
+  "link": "rgb(255, 255, 255)",
+  "primaryCta": ""
+ },
+ "surface": {
+  "radii": [],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 4,
+  "cssAnimationRules": 3,
+  "keyframes": 3,
+  "keyframeNames": [
+   "MuiTouchRipple-keyframes-enter-594",
+   "MuiTouchRipple-keyframes-exit-595",
+   "MuiTouchRipple-keyframes-pulsate-596"
+  ],
+  "transitionProps": [
+   "background-color x2",
+   "box-shadow x1",
+   "fill x1"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": []
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 14,
+  "stickyBottom": false
+ }
+}
