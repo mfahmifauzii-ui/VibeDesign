@@ -1,0 +1,666 @@
+{
+ "url": "https://albatech.id",
+ "slug": "albatech-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Alba Tech | Software House Jakarta for Web, Mobile Apps & Custom Software",
+ "description": "Software House Jakarta for websites, mobile apps and custom software. Alba Tech (PT Alba Digital Teknologi) builds, launches and maintains it for your business.",
+ "lang": "en",
+ "docHeight": 8320,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "nav ",
+   "top": 0,
+   "height": 92,
+   "heading": "",
+   "words": 13,
+   "images": 1,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "stage",
+   "top": 0,
+   "height": 2400,
+   "heading": "WEBSITE DEVELOPMENT, MOBILE APPS & CUSTOM SOFTWARE.",
+   "words": 98,
+   "images": 7,
+   "svgs": 8,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 9
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "apps",
+   "top": 2400,
+   "height": 715,
+   "heading": "MOBILE APP PROJECTS.",
+   "words": 85,
+   "images": 6,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 4
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "metrics in",
+   "top": 3115,
+   "height": 457,
+   "heading": "SIX YEARS OF BUILDING SOFTWARE FOR REAL BUSINESSES.",
+   "words": 49,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "clients",
+   "top": 3572,
+   "height": 335,
+   "heading": "TRUSTED BY",
+   "words": 10,
+   "images": 40,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "services",
+   "top": 3907,
+   "height": 1602,
+   "heading": "WHAT WE BUILD",
+   "words": 142,
+   "images": 23,
+   "svgs": 12,
+   "bgImage": false,
+   "cards": 27,
+   "buttons": 6
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "process",
+   "top": 5509,
+   "height": 636,
+   "heading": "HOW WE WORK",
+   "words": 109,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 4,
+   "buttons": 0
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "faq",
+   "top": 6145,
+   "height": 694,
+   "heading": "GOT QUESTIONS?",
+   "words": 255,
+   "images": 0,
+   "svgs": 3,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 7
+  },
+  {
+   "i": 8,
+   "tag": "section",
+   "cls": "cta",
+   "top": 6839,
+   "height": 700,
+   "heading": "HAVE A PROJECT IN MIND?",
+   "words": 17,
+   "images": 0,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 9,
+   "tag": "footer",
+   "cls": "foot",
+   "top": 7539,
+   "height": 781,
+   "heading": "NAVIGATE",
+   "words": 88,
+   "images": 1,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 17,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "WEBSITE DEVELOPMENT, MOBILE APPS & CUSTOM SOFTWARE.",
+   "px": 70
+  },
+  {
+   "tag": "h2",
+   "text": "MOBILE APP PROJECTS.",
+   "px": 44
+  },
+  {
+   "tag": "h2",
+   "text": "SIX YEARS OF BUILDING SOFTWARE FOR REAL BUSINESSES.",
+   "px": 45
+  },
+  {
+   "tag": "h2",
+   "text": "TRUSTED BY",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "WHAT WE BUILD",
+   "px": 56
+  },
+  {
+   "tag": "h3",
+   "text": "Website Development",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "BATTLE-TESTED TECH. COMMUNITY-BACKED. NO HYPE.",
+   "px": 29
+  },
+  {
+   "tag": "h2",
+   "text": "HOW WE WORK",
+   "px": 56
+  },
+  {
+   "tag": "h3",
+   "text": "Discovery & Requirements",
+   "px": 25
+  },
+  {
+   "tag": "h3",
+   "text": "Planning & Proposal",
+   "px": 25
+  },
+  {
+   "tag": "h3",
+   "text": "Development & Testing",
+   "px": 25
+  },
+  {
+   "tag": "h3",
+   "text": "Launch & Support",
+   "px": 25
+  },
+  {
+   "tag": "h2",
+   "text": "GOT QUESTIONS?",
+   "px": 51
+  },
+  {
+   "tag": "h2",
+   "text": "HAVE A PROJECT IN MIND?",
+   "px": 123
+  },
+  {
+   "tag": "h3",
+   "text": "NAVIGATE",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "SERVICES",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "FREE TOOLS",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "CONTACT",
+   "px": 14
+  }
+ ],
+ "nav": [
+  "About",
+  "Services",
+  "Portfolio",
+  "FAQ",
+  "Contact",
+  "Audit Website Gratis",
+  "Buat Website Gratis",
+  "Let's Discuss",
+  "Websites",
+  "Mobile apps",
+  "Websites",
+  "Mobile apps"
+ ],
+ "ctas": [
+  {
+   "text": "Let's Discuss",
+   "bg": "rgb(255, 194, 13)",
+   "color": "rgb(23, 26, 53)",
+   "radius": "999px",
+   "h": 46,
+   "above": true
+  },
+  {
+   "text": "Let's Discuss",
+   "bg": "rgb(255, 194, 13)",
+   "color": "rgb(23, 26, 53)",
+   "radius": "999px",
+   "h": 52,
+   "above": true
+  },
+  {
+   "text": "View Our Projects",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "999px",
+   "h": 52,
+   "above": true
+  },
+  {
+   "text": "Open project details: SUN Education 01 SUN Education Course ",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(194, 208, 234)",
+   "radius": "0px",
+   "h": 178,
+   "above": true
+  },
+  {
+   "text": "Open project details: Pilipili 02 Pilipili E-commerce websit",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(194, 208, 234)",
+   "radius": "0px",
+   "h": 223,
+   "above": true
+  },
+  {
+   "text": "Open project details: Casa Dei Montessori 03 Casa Dei Montes",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(194, 208, 234)",
+   "radius": "0px",
+   "h": 185,
+   "above": true
+  },
+  {
+   "text": "Open project details: Platinum Adi Sentosa 04 Platinum Adi S",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(194, 208, 234)",
+   "radius": "0px",
+   "h": 212,
+   "above": true
+  },
+  {
+   "text": "Open the Alba project showcase: OUTO",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(194, 208, 234)",
+   "radius": "40px",
+   "h": 587,
+   "above": true
+  },
+  {
+   "text": "Explore Our Work",
+   "bg": "rgb(255, 194, 13)",
+   "color": "rgb(23, 26, 53)",
+   "radius": "999px",
+   "h": 52,
+   "above": true
+  },
+  {
+   "text": "View All Projects",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "999px",
+   "h": 41,
+   "above": true
+  },
+  {
+   "text": "01 B2B wholesale · iOS & Android ILIOS B2B Ordering App B2B ",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(194, 208, 234)",
+   "radius": "0px",
+   "h": 163,
+   "above": false
+  },
+  {
+   "text": "02 Education · Mobile app SUN Education App Consumer-facing ",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(194, 208, 234)",
+   "radius": "0px",
+   "h": 163,
+   "above": false
+  },
+  {
+   "text": "01 Website Development",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(194, 208, 234)",
+   "radius": "0px",
+   "h": 72,
+   "above": false
+  },
+  {
+   "text": "02 Mobile App Development",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(194, 208, 234)",
+   "radius": "0px",
+   "h": 72,
+   "above": false
+  },
+  {
+   "text": "03 Digital Products & Custom Software",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(194, 208, 234)",
+   "radius": "0px",
+   "h": 72,
+   "above": false
+  },
+  {
+   "text": "04 CMS Development",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(194, 208, 234)",
+   "radius": "0px",
+   "h": 72,
+   "above": false
+  },
+  {
+   "text": "05 Payment Gateway Integration",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(194, 208, 234)",
+   "radius": "0px",
+   "h": 72,
+   "above": false
+  },
+  {
+   "text": "06 Maintenance & Support",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(194, 208, 234)",
+   "radius": "0px",
+   "h": 72,
+   "above": false
+  },
+  {
+   "text": "Ask us anything",
+   "bg": "rgb(23, 26, 53)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "999px",
+   "h": 58,
+   "above": false
+  },
+  {
+   "text": "01 How much does a website or app cost?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 62,
+   "above": false
+  },
+  {
+   "text": "02 How long does a project take?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(23, 26, 53)",
+   "radius": "0px",
+   "h": 62,
+   "above": false
+  },
+  {
+   "text": "03 What does your development process look like?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(23, 26, 53)",
+   "radius": "0px",
+   "h": 62,
+   "above": false
+  },
+  {
+   "text": "04 How many revisions are included?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(23, 26, 53)",
+   "radius": "0px",
+   "h": 62,
+   "above": false
+  },
+  {
+   "text": "05 Do you provide maintenance and support after launch?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(23, 26, 53)",
+   "radius": "0px",
+   "h": 62,
+   "above": false
+  },
+  {
+   "text": "06 Can you work on our existing website or system?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(23, 26, 53)",
+   "radius": "0px",
+   "h": 62,
+   "above": false
+  },
+  {
+   "text": "Let's Discuss Your Project",
+   "bg": "rgb(255, 194, 13)",
+   "color": "rgb(23, 26, 53)",
+   "radius": "999px",
+   "h": 70,
+   "above": false
+  },
+  {
+   "text": "hello@albatech.id",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(194, 208, 234)",
+   "radius": "0px",
+   "h": 22,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 64,
+  "withAlt": 46,
+  "lazy": 56,
+  "svgInline": 41,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://albatech.id/images/v2/cfbfa93a7bb6f5f31f38437ae732bea4.webp",
+    "w": 106,
+    "h": 58,
+    "alt": "Alba Tech logo"
+   },
+   {
+    "src": "https://albatech.id/images/v2/9f791ec0e015d6c93f1844c40f0bd392.webp",
+    "w": 241,
+    "h": 160,
+    "alt": "Homepage of SUN Education"
+   },
+   {
+    "src": "https://albatech.id/images/v2/0204e59c2f3311ad40e8c572c424161f.webp",
+    "w": 297,
+    "h": 200,
+    "alt": "Homepage of Pilipili"
+   },
+   {
+    "src": "https://albatech.id/images/v2/a4b05378120e916a213843b73b9786fa.webp",
+    "w": 250,
+    "h": 165,
+    "alt": "Homepage of Casa Dei Montessori"
+   },
+   {
+    "src": "https://albatech.id/images/v2/77de67e0c74ece6eda3ee6bcf1fbf16c.webp",
+    "w": 155,
+    "h": 254,
+    "alt": ""
+   },
+   {
+    "src": "https://albatech.id/images/v2/2ad8bdec7aecba2ab1a355696075eca3.webp",
+    "w": 284,
+    "h": 187,
+    "alt": "Homepage of Platinum Adi Sentosa"
+   },
+   {
+    "src": "https://albatech.id/images/v2/e8793fca152611270325f17725410265.webp",
+    "w": 400,
+    "h": 300,
+    "alt": "Homepage of OUTO"
+   },
+   {
+    "src": "https://albatech.id/images/v2/8973133c1ee9087c7cb3c874c3408d4a.webp",
+    "w": 85,
+    "h": 54,
+    "alt": "Alba Tech logo"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Montserrat",
+  "headingPx": 70,
+  "headingWeight": "800",
+  "headingTransform": "uppercase",
+  "body": "DM Sans",
+  "bodyPx": 15,
+  "mono": [],
+  "ratio": 4.7
+ },
+ "colors": {
+  "bodyBg": "rgb(23, 26, 53)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(255, 194, 13)",
+  "primaryCta": "rgb(255, 194, 13)"
+ },
+ "surface": {
+  "radii": [
+   "999px x14",
+   "16.3363px x4",
+   "20.944px x2",
+   "26.18px x1"
+  ],
+  "shadows": [
+   "rgba(255, 255, 255, 0.85) 0px 0px 0px 1.5px inset x2",
+   "rgba(3, 4, 16, 0.85) 0px 18px 34px -14px, rgba(255, 194, 13, x1",
+   "rgba(3, 4, 16, 0.75) 0px 16px 34px -12px, rgba(255, 255, 255 x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 58,
+  "cssAnimationRules": 31,
+  "keyframes": 19,
+  "keyframeNames": [
+   "spin",
+   "ping",
+   "fadeIn",
+   "zoomIn",
+   "marq",
+   "upIn",
+   "lapIn",
+   "lidOpen",
+   "scrReveal",
+   "scrOn",
+   "exploreIn",
+   "pwIn"
+  ],
+  "transitionProps": [
+   "transform x24",
+   "color x14",
+   "box-shadow x10",
+   "opacity x9"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 3,
+  "scrollRevealElements": 41,
+  "hoverProbe": [
+   {
+    "el": "About",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Services",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Portfolio",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Contact",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Audit Website Gratis",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Buat Website Gratis",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Let's Discuss",
+    "changes": {
+     "transform": [
+      "none",
+      "matrix(1, 0, 0, 1, 0, -2)"
+     ],
+     "backgroundColor": [
+      "rgb(255, 194, 13)",
+      "rgb(255, 214, 92)"
+     ]
+    },
+    "transition": "transform 0.25s cubic-bezier(0.2, 0.8, 0.2, 1), background 0.2s, color 0.2s, box"
+   },
+   {
+    "el": "View Our Projects",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(255, 255, 255)"
+     ],
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(23, 26, 53)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(23, 26, 53)"
+     ]
+    },
+    "transition": "transform 0.25s cubic-bezier(0.2, 0.8, 0.2, 1), background 0.2s, color 0.2s, box"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 32,
+  "stickyBottom": false
+ }
+}

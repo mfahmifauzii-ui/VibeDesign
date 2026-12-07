@@ -1,0 +1,428 @@
+{
+ "url": "https://suitmedia.com",
+ "slug": "suitmedia-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Digital Agency Indonesia | Digital Consulting | Suitmedia",
+ "description": "Drive measurable growth with Suitmedia, Indonesia’s digital consulting firm. We combine strategy, creativity, and technology to scale enterprises.",
+ "lang": "en",
+ "docHeight": 4501,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "section",
+   "cls": "bg-[#010104] h-[93vh] md:h-screen overflow-hidden relative",
+   "top": 0,
+   "height": 800,
+   "heading": "Unlock Your Business Potential with Digital Transformation",
+   "words": 40,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "container mx-auto py-6 md:py-10",
+   "top": 800,
+   "height": 702,
+   "heading": "Strategic Digital Solutions for Your Businesses",
+   "words": 208,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "container mx-auto py-6 md:py-10",
+   "top": 1502,
+   "height": 1348,
+   "heading": "Driving Tangible Results for Leading Enterprises",
+   "words": 136,
+   "images": 18,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 54,
+   "buttons": 1
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "container mx-auto py-6 md:py-10",
+   "top": 2850,
+   "height": 556,
+   "heading": "Trusted by Leading Indonesian Enterprises",
+   "words": 8,
+   "images": 18,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "container mx-auto py-6 md:py-10",
+   "top": 3406,
+   "height": 525,
+   "heading": "Expert Insights on Digital Transformation in Indonesia",
+   "words": 67,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 20,
+   "buttons": 1
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Unlock Your Business Potential with Digital Transformation",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "Suitmedia is a leading Indonesian digital agency, driving proven results in technology and marketing for enterprise clients.",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Strategic Digital Solutions for Your Businesses",
+   "px": 40
+  },
+  {
+   "tag": "h3",
+   "text": "Strategy",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Creative",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Technology",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Communication",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Driving Tangible Results for Leading Enterprises",
+   "px": 40
+  },
+  {
+   "tag": "h3",
+   "text": "Bali United: Driving Fan Loyalty via Interactive Mobile",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Toyota: From a Machine to Trusted Friend With AI Chatbot",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Under Armour: Scaling Product Launches via Strategic Ads",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Indonesia Re: Social Media Management",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Institut Teknologi Bandung: Academic Mobile App Development",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "EMC: Mobile App Features Enhancement",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "EIGER: Unifying Fragmented Retail via Omnichannel Systems",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Universitas Pelita Harapan: Student Experience App",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Sharp Electronics: Social Media Management",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Trusted by Leading Indonesian Enterprises",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "Expert Insights on Digital Transformation in Indonesia",
+   "px": 40
+  },
+  {
+   "tag": "h3",
+   "text": "Evaluasi Business Strategy untuk Transformasi Digital",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Strategi Menekan Customer Acquisition Cost",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Software Integration untuk Nilai Bisnis AI",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Fondasi Enterprise AI Integration untuk Bisnis",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Ready to Transform Your Digital Presence? Let's Talk.",
+   "px": 40
+  }
+ ],
+ "nav": [
+  "Work",
+  "Insights",
+  "Contact"
+ ],
+ "ctas": [
+  {
+   "text": "Contact",
+   "bg": "rgb(249, 101, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "6px",
+   "h": 42,
+   "above": true
+  },
+  {
+   "text": "Explore Our Success Stories",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(249, 101, 0)",
+   "radius": "6px",
+   "h": 50,
+   "above": false
+  },
+  {
+   "text": "Explore Our Partnerships",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(249, 101, 0)",
+   "radius": "6px",
+   "h": 50,
+   "above": false
+  },
+  {
+   "text": "Read the Latest Insights",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(249, 101, 0)",
+   "radius": "6px",
+   "h": 50,
+   "above": false
+  },
+  {
+   "text": "Get a Free Consultation",
+   "bg": "rgb(249, 101, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "6px",
+   "h": 42,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 47,
+  "withAlt": 47,
+  "lazy": 44,
+  "svgInline": 14,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://suitmedia.com/_ipx/w_100&f_webp&q_100/assets/img/site-logo.png",
+    "w": 100,
+    "h": 40,
+    "alt": "Suitmedia Digital Agency"
+   },
+   {
+    "src": "https://suitmedia.com/_ipx/f_webp/https://suitmedia.static-assets.id/strapi/homepage_background_6e12ac4c7b.png",
+    "w": 1280,
+    "h": 800,
+    "alt": "Sky"
+   },
+   {
+    "src": "https://suitmedia.com/_ipx/f_webp&s_510x699/https://suitmedia.static-assets.id/strapi/Rocket-8ed7e1f1d6.png",
+    "w": 510,
+    "h": 734,
+    "alt": "Rocket.png"
+   },
+   {
+    "src": "https://suitmedia.com/_ipx/w_28&f_webp/https://suitmedia.static-assets.id/strapi/strategy_69a99a29e9.svg",
+    "w": 28,
+    "h": 28,
+    "alt": "Strategy"
+   },
+   {
+    "src": "https://suitmedia.com/_ipx/w_28&f_webp/https://suitmedia.static-assets.id/strapi/creative_a5590cf422.svg",
+    "w": 28,
+    "h": 28,
+    "alt": "Creative"
+   },
+   {
+    "src": "https://suitmedia.com/_ipx/w_28&f_webp/https://suitmedia.static-assets.id/strapi/technology_636b330fcb.svg",
+    "w": 28,
+    "h": 29,
+    "alt": "Technology"
+   },
+   {
+    "src": "https://suitmedia.com/_ipx/w_28&f_webp/https://suitmedia.static-assets.id/strapi/communication_dfd8dfa501.svg",
+    "w": 28,
+    "h": 28,
+    "alt": "Communication"
+   },
+   {
+    "src": "https://suitmedia.com/_ipx/f_webp&s_419x236/https://suitmedia.static-assets.id/strapi/baliutd-51b129fb65.webp",
+    "w": 359,
+    "h": 202,
+    "alt": "Article image"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Inter",
+  "headingPx": 48,
+  "headingWeight": "500",
+  "headingTransform": "none",
+  "body": "Inter",
+  "bodyPx": 16,
+  "mono": [
+   "Inter"
+  ],
+  "ratio": 3
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(255, 103, 0)",
+  "primaryCta": "rgb(249, 101, 0)"
+ },
+ "surface": {
+  "radii": [
+   "8px x13",
+   "6px x7"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 49,
+  "cssAnimationRules": 10,
+  "keyframes": 10,
+  "keyframeNames": [
+   "pulse",
+   "pulse",
+   "vSelectSpinner",
+   "swiper-preloader-spin",
+   "baseloader-9807652d",
+   "widerwidth-48546bed",
+   "swiper-preloader-spin",
+   "spinning-abe797fe",
+   "baseloader-9807652d",
+   "widerwidth-48546bed"
+  ],
+  "transitionProps": [
+   "all x20",
+   "transform x18",
+   "opacity x11",
+   "background-color x5"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "A.router-link-active router-link",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Work",
+    "changes": {
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(249, 101, 0)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Insights",
+    "changes": {
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(249, 101, 0)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Contact",
+    "changes": {
+     "backgroundColor": [
+      "rgb(249, 101, 0)",
+      "rgb(251, 163, 102)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Bali United: Driving Fan Loyalty via Int",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "DIV.rounded-lg overflow-hidden mb-",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "DIV.card-overlay absolute w-full h",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Developing interactive all-in-one mobile",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 22,
+  "stickyBottom": false
+ }
+}
