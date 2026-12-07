@@ -127,7 +127,7 @@ _rs = list(csv.DictReader(open(SKILLS / "dk-industry/data/ui-reasoning.csv", enc
 check(not [r["product_slug"] for r in _rs if "clear hierarchy, real data" in r["pattern"] or r["checklist"].startswith("Checklist: 3-second")], "ui-reasoning.csv: tanpa pattern/checklist boilerplate")
 check(all(r.get("confidence") and r.get("decision_rules") and json.loads(r["decision_rules"]) for r in _rs), "ui-reasoning.csv: confidence + decision_rules (JSON) terisi")
 check(len(S.load("fontsall")[0]) >= 1900, "google-fonts-all.csv memuat katalog penuh (>= 1900 keluarga)")
-for q in ["optik kacamata minus", "kursus mengemudi"]:
+for q in ["petshop grooming kucing", "kursus mengemudi"]:
     check(product_conf_weak(q), f"weak-product gate flags uncovered brief: '{q}'")
 # v17.1: industry.json (industry born from research) - validator, rejection cases, end-to-end build
 SAMPLE = json.loads((SKILLS / "dk-core" / "tests" / "industry-sample.json").read_text(encoding="utf-8"))

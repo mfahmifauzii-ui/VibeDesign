@@ -1,0 +1,444 @@
+{
+ "url": "https://www.aceandtate.com",
+ "slug": "www-aceandtate-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Quality Prescription Glasses from €145 | Ace & Tate",
+ "description": "In Amsterdam designed glasses from €145. ",
+ "lang": "en",
+ "docHeight": 5425,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "c-iReiCg c-iZJWw",
+   "top": 36,
+   "height": 800,
+   "heading": "",
+   "words": 3,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "c-iReiCg c-hEEZZI",
+   "top": 836,
+   "height": 640,
+   "heading": "",
+   "words": 8,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "c-iReiCg c-hEEZZI",
+   "top": 1476,
+   "height": 86,
+   "heading": "",
+   "words": 2,
+   "images": 0,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 3,
+   "tag": "div",
+   "cls": "c-iReiCg c-hEEZZI",
+   "top": 1562,
+   "height": 378,
+   "heading": "",
+   "words": 8,
+   "images": 4,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 4,
+   "buttons": 2
+  },
+  {
+   "i": 4,
+   "tag": "div",
+   "cls": "c-iReiCg c-hEEZZI",
+   "top": 1940,
+   "height": 427,
+   "heading": "",
+   "words": 6,
+   "images": 3,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 5,
+   "tag": "div",
+   "cls": "c-iReiCg c-iZJWw",
+   "top": 2366,
+   "height": 428,
+   "heading": "",
+   "words": 9,
+   "images": 2,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 6,
+   "tag": "div",
+   "cls": "c-iReiCg c-iZJWw",
+   "top": 2794,
+   "height": 854,
+   "heading": "",
+   "words": 7,
+   "images": 3,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 7,
+   "tag": "div",
+   "cls": "c-iReiCg c-hEEZZI",
+   "top": 3648,
+   "height": 640,
+   "heading": "",
+   "words": 8,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "Subscribe to our newsletter and be the first to know about all things Ace & Tate.",
+   "px": 43
+  },
+  {
+   "tag": "h3",
+   "text": "We're here to help",
+   "px": 32
+  }
+ ],
+ "nav": [],
+ "ctas": [
+  {
+   "text": "Deny",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(17, 17, 17)",
+   "radius": "9999px",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "Allow selection",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(17, 17, 17)",
+   "radius": "9999px",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "Allow all",
+   "bg": "rgb(17, 17, 17)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "9999px",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "Free eye test",
+   "bg": "rgb(188, 47, 32)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "9999px",
+   "h": 46,
+   "above": true
+  },
+  {
+   "text": "on",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "2px",
+   "h": 20,
+   "above": false
+  },
+  {
+   "text": "Sign me up",
+   "bg": "rgb(0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "9999px",
+   "h": 46,
+   "above": false
+  },
+  {
+   "text": "Glasses",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 32,
+   "above": false
+  },
+  {
+   "text": "Sunglasses",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 32,
+   "above": false
+  },
+  {
+   "text": "Products",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 32,
+   "above": false
+  },
+  {
+   "text": "Services",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 32,
+   "above": false
+  },
+  {
+   "text": "About us",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 32,
+   "above": false
+  },
+  {
+   "text": "Help",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 32,
+   "above": false
+  },
+  {
+   "text": "Netherlands",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "9999px",
+   "h": 20,
+   "above": false
+  },
+  {
+   "text": "English",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "9999px",
+   "h": 20,
+   "above": false
+  },
+  {
+   "text": "Netherlands",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "6px",
+   "h": 46,
+   "above": true
+  },
+  {
+   "text": "English",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "6px",
+   "h": 46,
+   "above": true
+  },
+  {
+   "text": "Continue",
+   "bg": "rgb(0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "9999px",
+   "h": 46,
+   "above": true
+  }
+ ],
+ "prices": [],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "email",
+     "name": "email",
+     "ph": "Enter your email address",
+     "label": "Email*",
+     "inputmode": "",
+     "required": true
+    },
+    {
+     "type": "checkbox",
+     "name": "",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": ""
+  }
+ ],
+ "images": {
+  "count": 21,
+  "withAlt": 20,
+  "lazy": 20,
+  "svgInline": 25,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://ctfassets.aceandtate.com/cdn-cgi/image/fit=scale-down,quality=75,width=1920/utaji99zkvj6/6mXU7aUu6iIhRfIZrk9dTC/3063d6ab68912816d705",
+    "w": 1280,
+    "h": 800,
+    "alt": "Holiday Collection "
+   },
+   {
+    "src": "https://ctfassets.aceandtate.com/cdn-cgi/image/fit=scale-down,quality=75,width=1920/utaji99zkvj6/38mcsotq34hYx7SCMTkLTq/91001f2f6dad184d26ac",
+    "w": 256,
+    "h": 131,
+    "alt": "Happy Holidays"
+   },
+   {
+    "src": "https://ctfassets.aceandtate.com/cdn-cgi/image/fit=scale-down,quality=75,width=1920/utaji99zkvj6/c6io0VGwUoMVQSMdce8RC/2d5ab533a382c60457cbd",
+    "w": 640,
+    "h": 640,
+    "alt": "Special offers deskt"
+   },
+   {
+    "src": "https://ctfassets.aceandtate.com/cdn-cgi/image/fit=scale-down,quality=75,width=1920/utaji99zkvj6/4T8cYiW80efnJbdZ545xAL/dff65d6b33461746e068",
+    "w": 640,
+    "h": 640,
+    "alt": "NEW ET MKT"
+   },
+   {
+    "src": "https://images.aceandtate.com/image/upload/c_fill,h_384,w_384,q_100/:spree/public/spree/products/23477/original/carmen-medium-black-sun-flat",
+    "w": 290,
+    "h": 290,
+    "alt": "Ace & Tate Sunglasses | Oval Acetate in Black"
+   },
+   {
+    "src": "https://images.aceandtate.com/image/upload/c_fill,h_384,w_384,q_100/:spree/public/spree/products/23641/original/jude-medium-americano-flat.j",
+    "w": 290,
+    "h": 290,
+    "alt": "Ace & Tate Glasses | Round Acetate in Black, Brown"
+   },
+   {
+    "src": "https://images.aceandtate.com/image/upload/c_fill,h_384,w_384,q_100/:spree/public/spree/products/24043/original/salome-black-sun-flat.jpg",
+    "w": 290,
+    "h": 290,
+    "alt": "Ace & Tate Sunglasses | Round Acetate in Black"
+   },
+   {
+    "src": "https://images.aceandtate.com/image/upload/c_fill,h_384,w_384,q_100/:spree/public/spree/products/23646/original/tori-medium-sepia-flat.jpg",
+    "w": 290,
+    "h": 290,
+    "alt": "Ace & Tate Glasses | Oval Acetate in Brown"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "AmperSans",
+  "headingPx": 43,
+  "headingWeight": "500",
+  "headingTransform": "none",
+  "body": "AmperSans",
+  "bodyPx": 14,
+  "mono": [],
+  "ratio": 3.1
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(20, 20, 20)",
+  "primaryCta": "rgb(255, 255, 255)"
+ },
+ "surface": {
+  "radii": [
+   "9999px x9",
+   "2px x2",
+   "6px x2"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 34,
+  "cssAnimationRules": 8,
+  "keyframes": 13,
+  "keyframeNames": [
+   "swiper-preloader-spin",
+   "ribbon-blink-10",
+   "ribbon-blink-10",
+   "ribbon-blink-15",
+   "ribbon-blink-15",
+   "ribbon-blink-5",
+   "ribbon-blink-5",
+   "dvoAGX",
+   "dvoAGX",
+   "dhTILg",
+   "dhTILg",
+   "hLOrmQ"
+  ],
+  "transitionProps": [
+   "all x20",
+   "opacity x7",
+   "transform x3",
+   "border-bottom x3"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 3,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "BUTTON.Button__StyledButton-sc-vo5k92",
+    "changes": {
+     "backgroundColor": [
+      "rgba(255, 255, 255, 0.5)",
+      "rgba(0, 0, 0, 0.2)"
+     ],
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "0.15s ease-out"
+   },
+   {
+    "el": "Continue",
+    "changes": {
+     "backgroundColor": [
+      "rgb(0, 0, 0)",
+      "rgba(0, 0, 0, 0.75)"
+     ]
+    },
+    "transition": "0.15s ease-out"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 18,
+  "stickyBottom": false
+ }
+}

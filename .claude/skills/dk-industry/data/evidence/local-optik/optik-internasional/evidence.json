@@ -1,0 +1,347 @@
+{
+ "url": "https://www.optikinternasional.com",
+ "slug": "www-optikinternasional-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Home - Optik Internasional - Kacamata, Lensa Kontak & Optik Terpercaya",
+ "description": "Optik International - Temukan frame, sunglass, reading glass, hearing aid dan softlens di Optik Internasional. Pilih koleksi berbagai brand untuk kebutuhan sehari-hari, tersedia layanan BPJS.",
+ "lang": "id",
+ "docHeight": 7208,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "fade-list transition-all delay-500 ease-in-out !opacity-100 ",
+   "top": 120,
+   "height": 580,
+   "heading": "",
+   "words": 1,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "w-full",
+   "top": 740,
+   "height": 464,
+   "heading": "",
+   "words": 1,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "w-full bg-accent overflow-x-hidden",
+   "top": 1244,
+   "height": 44,
+   "heading": "",
+   "words": 140,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "div",
+   "cls": "fade-list transition-all delay-500 ease-in-out !opacity-100 ",
+   "top": 1328,
+   "height": 609,
+   "heading": "",
+   "words": 1,
+   "images": 5,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 5
+  },
+  {
+   "i": 4,
+   "tag": "div",
+   "cls": "fade-list transition-all delay-500 ease-in-out !opacity-100 ",
+   "top": 1977,
+   "height": 580,
+   "heading": "",
+   "words": 1,
+   "images": 8,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 8
+  },
+  {
+   "i": 5,
+   "tag": "div",
+   "cls": "fade-list transition-all delay-500 ease-in-out !opacity-100 ",
+   "top": 2597,
+   "height": 773,
+   "heading": "",
+   "words": 1,
+   "images": 4,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 4
+  },
+  {
+   "i": 6,
+   "tag": "div",
+   "cls": "fade-list transition-all delay-500 ease-in-out !opacity-100 ",
+   "top": 3410,
+   "height": 580,
+   "heading": "",
+   "words": 1,
+   "images": 4,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 4
+  },
+  {
+   "i": 7,
+   "tag": "div",
+   "cls": "fade-list transition-all delay-500 ease-in-out !opacity-100 ",
+   "top": 4030,
+   "height": 580,
+   "heading": "",
+   "words": 1,
+   "images": 4,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 4
+  },
+  {
+   "i": 8,
+   "tag": "div",
+   "cls": "fade-list transition-all delay-500 ease-in-out !opacity-100 ",
+   "top": 4650,
+   "height": 580,
+   "heading": "",
+   "words": 1,
+   "images": 4,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 4
+  },
+  {
+   "i": 9,
+   "tag": "div",
+   "cls": "fade-list transition-all delay-500 ease-in-out !opacity-100 ",
+   "top": 5270,
+   "height": 580,
+   "heading": "",
+   "words": 1,
+   "images": 2,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 10,
+   "tag": "div",
+   "cls": "py-12 px-4",
+   "top": 5890,
+   "height": 356,
+   "heading": "",
+   "words": 5,
+   "images": 56,
+   "svgs": 10,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 5
+  },
+  {
+   "i": 11,
+   "tag": "div",
+   "cls": "w-full",
+   "top": 6286,
+   "height": 545,
+   "heading": "",
+   "words": 1710,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 26,
+   "buttons": 3
+  }
+ ],
+ "headings": [],
+ "nav": [],
+ "ctas": [
+  {
+   "text": "Masuk",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "8px",
+   "h": 26,
+   "above": true
+  },
+  {
+   "text": "Daftar",
+   "bg": "rgb(32, 42, 54)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 26,
+   "above": true
+  }
+ ],
+ "prices": [
+  "Rp 100.000"
+ ],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "text",
+     "name": "",
+     "ph": "Your Email Address",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": ""
+  }
+ ],
+ "images": {
+  "count": 55,
+  "withAlt": 47,
+  "lazy": 0,
+  "svgInline": 34,
+  "video": 3,
+  "sample": [
+   {
+    "src": "data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27265%27%20height=%2765%27/%3e",
+    "w": 265,
+    "h": 65,
+    "alt": ""
+   },
+   {
+    "src": "https://www.optikinternasional.com/logo.png",
+    "w": 265,
+    "h": 65,
+    "alt": "logo"
+   },
+   {
+    "src": "https://media.goapp.co.id/135216864426056/image/content/contentfield/158924327016008.webp?w=1920&q=75",
+    "w": 1160,
+    "h": 580,
+    "alt": "Promo Spesial 100"
+   },
+   {
+    "src": "https://media.goapp.co.id/135216864426056/image/content/contentfield/153222115484232.webp?w=1920&q=85",
+    "w": 208,
+    "h": 208,
+    "alt": "Round"
+   },
+   {
+    "src": "https://media.goapp.co.id/135216864426056/image/content/contentfield/153222119623752.webp?w=1920&q=85",
+    "w": 208,
+    "h": 208,
+    "alt": "Oval"
+   },
+   {
+    "src": "https://media.goapp.co.id/135216864426056/image/content/contentfield/153222125071432.webp?w=1920&q=85",
+    "w": 208,
+    "h": 208,
+    "alt": "Square"
+   },
+   {
+    "src": "https://media.goapp.co.id/135216864426056/image/content/contentfield/153222132785224.webp?w=1920&q=85",
+    "w": 208,
+    "h": 208,
+    "alt": "Rectangle"
+   },
+   {
+    "src": "https://media.goapp.co.id/135216864426056/image/content/contentfield/153222143395400.webp?w=1920&q=85",
+    "w": 208,
+    "h": 208,
+    "alt": "Cat Eye"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "",
+  "headingPx": 0,
+  "headingWeight": "",
+  "headingTransform": "",
+  "body": "sans-serif",
+  "bodyPx": 16,
+  "mono": [],
+  "ratio": 0
+ },
+ "colors": {
+  "bodyBg": "rgb(239, 239, 239)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(0, 0, 0)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "12px x29",
+   "9999px x12",
+   "8px x3",
+   "20px 20px 0px 0px x1"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0 x6"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 8,
+  "cssAnimationRules": 34,
+  "keyframes": 37,
+  "keyframeNames": [
+   "marquee",
+   "marquee-left",
+   "react-loading-skeleton",
+   "Toastify__trackProgress",
+   "Toastify__bounceInRight",
+   "Toastify__bounceOutRight",
+   "Toastify__bounceInLeft",
+   "Toastify__bounceOutLeft",
+   "Toastify__bounceInUp",
+   "Toastify__bounceOutUp",
+   "Toastify__bounceInDown",
+   "Toastify__bounceOutDown"
+  ],
+  "transitionProps": [
+   "transform x3",
+   "color x2",
+   "background-color x2",
+   "border-color x2"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 1,
+  "scrollRevealElements": 30,
+  "hoverProbe": [
+   {
+    "el": "Join Now",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 16,
+  "stickyBottom": false
+ }
+}

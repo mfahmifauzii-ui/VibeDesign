@@ -1,0 +1,21 @@
+# https://www.optikmelawai.com (observed 2026-12-07)
+- Urutan section (UI Craft/konten):
+
+- Judul: h1 14px Epilogue / body 14px Epilogue (rasio 1), weight 400
+- CTA di layar pertama: ARTIKEL, BACK, BATAL, ENG, HAPUS, HAPUS DARI LIST WISHLIST, HEARING AID, IND, KACAMATA, LAINNYA, LENSA, LENSA KONTAK, LOKASI, OK, PROMOSI, TAMBAHKAN KE WISHLIST
+- Nav: LOKASI, TRANSACTION, VOUCHER, SHIPMENT
+- Harga yang tampil: RP. 940.000, RP. 440.000, RP. 1.605.000, RP. 350.000, RP. 585.000, RP. 545.000, RP. 1.835.000, RP. 400.000, RP. 920.000, RP. 695.000
+- Form: 4 form, field: date, email, number, password, select-one, text, textarea
+- Gambar: 375 img (364 beralt), 6 svg inline, 0 video
+- Permukaan: radius 9999px x4; bayangan rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0 x5
+- Motion: 58 aturan transition, 114 aturan animation, 99 keyframes (marquee, out, in, shimmer, placeholderShimmer, fade-in); pustaka: tidak terdeteksi; reduced-motion: True; elemen muncul saat scroll: 12; sticky: 1
+- Hover (diukur):
+  - A.: tidak ada perubahan
+  - KACAMATA: color rgb(0, 0, 0) -> rgb(181, 31, 31), borderColor rgb(0, 0, 0) rgb(0 -> rgb(181, 31, 31)
+  - LENSA: color rgb(0, 0, 0) -> rgb(181, 31, 31), borderColor rgb(0, 0, 0) rgb(0 -> rgb(181, 31, 31)
+  - LENSA KONTAK: color rgb(0, 0, 0) -> rgb(181, 31, 31), borderColor rgb(0, 0, 0) rgb(0 -> rgb(181, 31, 31)
+  - HEARING AID: color rgb(0, 0, 0) -> rgb(181, 31, 31), borderColor rgb(0, 0, 0) rgb(0 -> rgb(181, 31, 31)
+  - LAINNYA: color rgb(0, 0, 0) -> rgb(181, 31, 31), borderColor rgb(0, 0, 0) rgb(0 -> rgb(181, 31, 31)
+  - PROMOSI: color rgb(0, 0, 0) -> rgb(181, 31, 31), borderColor rgb(0, 0, 0) rgb(0 -> rgb(181, 31, 31)
+  - ARTIKEL: color rgb(0, 0, 0) -> rgb(181, 31, 31), borderColor rgb(0, 0, 0) rgb(0 -> rgb(181, 31, 31)
+- Mobile: overflow-x False, h1 14px, bar bawah tetap False
