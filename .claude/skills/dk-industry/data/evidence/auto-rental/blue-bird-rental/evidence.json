@@ -1,0 +1,461 @@
+{
+ "url": "https://www.bluebirdgroup.com",
+ "slug": "www-bluebirdgroup-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Bluebird Group - Solusi Semua Perjalanan",
+ "description": "Bluebird Group merupakan perusahaan transportasi yang menyediakan taksi, transportasi online, travel, hingga bus pariwisata dengan berbagai tipe sesuai kebutuhan Anda.",
+ "lang": "en",
+ "docHeight": 4528,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "navbar navbar-header navbar-header-fixed bg-blue-2 tx-white ",
+   "top": 786,
+   "height": 62,
+   "heading": "",
+   "words": 12,
+   "images": 18,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 9,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "position-relative",
+   "top": 62,
+   "height": 639,
+   "heading": "",
+   "words": 2,
+   "images": 12,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 6,
+   "buttons": 4
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "content",
+   "top": 802,
+   "height": 797,
+   "heading": "",
+   "words": 8,
+   "images": 5,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "d-flex flex-column align-items-center bg-blue content overfl",
+   "top": 1599,
+   "height": 538,
+   "heading": "Promo",
+   "words": 3,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 6
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "content overflow-hidden",
+   "top": 2138,
+   "height": 584,
+   "heading": "News",
+   "words": 37,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 6
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "content overflow-hidden",
+   "top": 2722,
+   "height": 889,
+   "heading": "Blog",
+   "words": 65,
+   "images": 8,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 7
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "content",
+   "top": 3611,
+   "height": 364,
+   "heading": "Explore your interests",
+   "words": 20,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 17,
+   "buttons": 2
+  },
+  {
+   "i": 7,
+   "tag": "footer",
+   "cls": "bg-blue-2",
+   "top": 3975,
+   "height": 553,
+   "heading": "",
+   "words": 73,
+   "images": 22,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 27,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h3",
+   "text": "Info Tentang Bluebird",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Promo",
+   "px": 48
+  },
+  {
+   "tag": "h3",
+   "text": "News",
+   "px": 48
+  },
+  {
+   "tag": "h3",
+   "text": "Blog",
+   "px": 48
+  },
+  {
+   "tag": "h3",
+   "text": "Bigbird Bus & Hiace Charter: Safe and Comfort...",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Silverbird Executive Taxi: Premium Business &...",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Bluebird Group: All-in-One Wedding Transporta...",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Bluebird Kirim: Secure Same-Day Delivery Solu...",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Explore your interests",
+   "px": 24
+  }
+ ],
+ "nav": [
+  "EN",
+  "ID",
+  "Home",
+  "About Us",
+  "Products",
+  "Promo",
+  "Sustainability",
+  "EZPoint",
+  "Contact Us",
+  "Career"
+ ],
+ "ctas": [
+  {
+   "text": "Start Chatting",
+   "bg": "rgb(13, 90, 166)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "30px",
+   "h": 52,
+   "above": false
+  },
+  {
+   "text": "Previous",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 639,
+   "above": true
+  },
+  {
+   "text": "Next",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 639,
+   "above": true
+  },
+  {
+   "text": "See all",
+   "bg": "rgb(0, 184, 212)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 38,
+   "above": false
+  },
+  {
+   "text": "See all",
+   "bg": "rgb(0, 184, 212)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 38,
+   "above": false
+  },
+  {
+   "text": "See all",
+   "bg": "rgb(0, 184, 212)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 38,
+   "above": false
+  },
+  {
+   "text": "Goldenbird",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(47, 82, 150)",
+   "radius": "4px",
+   "h": 39,
+   "above": false
+  },
+  {
+   "text": "Bigbird",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(179, 182, 192)",
+   "radius": "4px",
+   "h": 39,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "text",
+     "name": "inputname",
+     "ph": "Type your name",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "tel",
+     "name": "inputPhone",
+     "ph": "Type phone number",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": ""
+  }
+ ],
+ "images": {
+  "count": 44,
+  "withAlt": 39,
+  "lazy": 0,
+  "svgInline": 3,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://d1edrlpyc25xu0.cloudfront.net/benac-tidhnnizvtcex9p/image/upload/niyAo0MzkG/Picture1.png",
+    "w": 24,
+    "h": 24,
+    "alt": ""
+   },
+   {
+    "src": "https://www.bluebirdgroup.com/asset/logo-bluebird-group.svg",
+    "w": 130,
+    "h": 41,
+    "alt": "logo-brand"
+   },
+   {
+    "src": "https://www.bluebirdgroup.com/asset/icons/ic_search-inactive.png",
+    "w": 20,
+    "h": 20,
+    "alt": ""
+   },
+   {
+    "src": "https://www.bluebirdgroup.com/storage/banners/6a631784b9933.jpg",
+    "w": 1280,
+    "h": 639,
+    "alt": "Banner"
+   },
+   {
+    "src": "https://www.bluebirdgroup.com/asset/icons/ic_left-arrow.png",
+    "w": 12,
+    "h": 20,
+    "alt": "Prev"
+   },
+   {
+    "src": "https://www.bluebirdgroup.com/storage/armadaservicetype/67724b974f817.png",
+    "w": 127,
+    "h": 127,
+    "alt": "logo taxi service"
+   },
+   {
+    "src": "https://www.bluebirdgroup.com/storage/armadaservicetype/67724b7ca3d8e.png",
+    "w": 127,
+    "h": 127,
+    "alt": "logo car rental"
+   },
+   {
+    "src": "https://www.bluebirdgroup.com/storage/armadaservicetype/6a2faa043d325.png",
+    "w": 127,
+    "h": 115,
+    "alt": "logo Airport Transfer"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Montserrat",
+  "headingPx": 35,
+  "headingWeight": "500",
+  "headingTransform": "none",
+  "body": "Inter",
+  "bodyPx": 14,
+  "mono": [],
+  "ratio": 2.5
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(0, 23, 55)",
+  "link": "rgb(163, 163, 163)",
+  "primaryCta": "rgb(13, 90, 166)"
+ },
+ "surface": {
+  "radii": [
+   "4px x7",
+   "100% x6",
+   "4.8px x4",
+   "30px x1"
+  ],
+  "shadows": [
+   "rgb(128, 128, 128) 1px 1px 0px 0px x6",
+   "rgba(51, 51, 51, 0.07) 0px 7px 17px 0px x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 120,
+  "cssAnimationRules": 14,
+  "keyframes": 11,
+  "keyframeNames": [
+   "fa-spin",
+   "stripes",
+   "stripes",
+   "rotate",
+   "rotate",
+   "fadeOut",
+   "progress-bar-stripes",
+   "spinner-border",
+   "spinner-grow",
+   "shimmer",
+   "spin"
+  ],
+  "transitionProps": [
+   "none x52",
+   "all x43",
+   "opacity x10",
+   "border-color x8"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 4,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 1,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "Previous",
+    "changes": {
+     "opacity": [
+      "0.5",
+      "0.9"
+     ]
+    },
+    "transition": "opacity 0.15s"
+   },
+   {
+    "el": "Next",
+    "changes": {
+     "opacity": [
+      "0.5",
+      "0.9"
+     ]
+    },
+    "transition": "opacity 0.15s"
+   },
+   {
+    "el": "BUTTON.btn customPrevBtn",
+    "changes": {},
+    "transition": "color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s "
+   },
+   {
+    "el": "Taxi Service\n\nCar Rental\n\nAirport Transf",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "BUTTON.btn customNextBtn",
+    "changes": {},
+    "transition": "color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s "
+   },
+   {
+    "el": "See all",
+    "changes": {
+     "backgroundColor": [
+      "rgb(0, 184, 212)",
+      "rgb(0, 151, 174)"
+     ],
+     "borderColor": [
+      "rgb(0, 184, 212)",
+      "rgb(0, 140, 161)"
+     ]
+    },
+    "transition": "color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s "
+   },
+   {
+    "el": "Goldenbird",
+    "changes": {},
+    "transition": "color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s "
+   },
+   {
+    "el": "Bigbird",
+    "changes": {
+     "color": [
+      "rgb(179, 182, 192)",
+      "rgb(1, 104, 250)"
+     ]
+    },
+    "transition": "color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s "
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 35,
+  "stickyBottom": false
+ }
+}

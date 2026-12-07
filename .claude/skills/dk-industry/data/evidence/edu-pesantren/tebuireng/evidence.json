@@ -1,0 +1,399 @@
+{
+ "url": "https://tebuireng.online",
+ "slug": "tebuireng-online",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Tebuireng Online | Media Informasi Pesantren",
+ "description": "",
+ "lang": "id",
+ "docHeight": 6721,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "tdm-popup-modal-wrap tdm-popup-modal-over-screen",
+   "top": 0,
+   "height": 800,
+   "heading": "",
+   "words": 1103,
+   "images": 12,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "td-scroll-up",
+   "top": 826,
+   "height": 40,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "td-menu-background",
+   "top": 0,
+   "height": 904,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "div",
+   "cls": "td-theme-wrap",
+   "top": 0,
+   "height": 6721,
+   "heading": "Tebuireng Online",
+   "words": 920,
+   "images": 22,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 7,
+   "buttons": 4
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Tebuireng Online",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Ikapete Jatim Luncurkan Program 100 Pengusaha Santri dan Resmikan Toserba di Gresik",
+   "px": 48
+  },
+  {
+   "tag": "h3",
+   "text": "Tanamkan Budaya Peduli Lingkungan, MTs Sains Tebuireng Putri Kesamben Sabet Adiwiyata Nasional",
+   "px": 48
+  },
+  {
+   "tag": "h3",
+   "text": "Parade Seni Santri Walisongo Angkat Keberagaman Budaya Nusantara",
+   "px": 48
+  },
+  {
+   "tag": "h3",
+   "text": "Jelang Temu Alumni Nasional IV IKAPWS, Panitia Perkuat Koordinasi dan Soliditas",
+   "px": 48
+  },
+  {
+   "tag": "h3",
+   "text": "Hidup dalam Kendali Algoritma",
+   "px": 48
+  },
+  {
+   "tag": "h3",
+   "text": "Menghidupkan Semangat Resolusi Jihad di Tengah Tantangan Zaman",
+   "px": 25
+  },
+  {
+   "tag": "h3",
+   "text": "Cangkrukan, Ukhuwah, dan Masa Depan UMKM Nahdliyin",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Hadratussyaikh KH. Hasyim Asy’ari dalam Sejarah Umat Islam",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Menjaga Tradisi di Tengah Arus Modernisasi",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Pesantren Tebuireng Salurkan Donasi untuk Pesantren Al Khoziny Sidoarjo",
+   "px": 17
+  },
+  {
+   "tag": "h3",
+   "text": "Tradisi Zikir Fida bagi Mayit, Manfaat dan Hukumnya",
+   "px": 17
+  },
+  {
+   "tag": "h3",
+   "text": "Hukum dan Tata Cara Khitan, Lengkap dengan Dalilnya",
+   "px": 17
+  },
+  {
+   "tag": "h3",
+   "text": "Wirid dan Doa Setelah Sholat Fardhu Pesantren Tebuireng",
+   "px": 17
+  },
+  {
+   "tag": "h3",
+   "text": "Lirik, Terjemah, dan Makna Syair Lir Ilir",
+   "px": 17
+  },
+  {
+   "tag": "h3",
+   "text": "Harmoni Resiliensi Mental dan Dimensi Wus’ah Al Qur’an",
+   "px": 21
+  },
+  {
+   "tag": "h3",
+   "text": "Pemikiran Ibnu Sina dan Perkembangan Ilmu Kedokteran Masa Kini",
+   "px": 21
+  },
+  {
+   "tag": "h3",
+   "text": "Apakah Nabi Khidir Masih Hidup? Begini Penjelasan Al-Quran dan Hadis",
+   "px": 21
+  },
+  {
+   "tag": "h3",
+   "text": "Pitutur Jawa dalam Serat Wulang Reh: Mengapa Manusia Tidak Pernah Puas?",
+   "px": 21
+  },
+  {
+   "tag": "h3",
+   "text": "Bersuci dengan Water Sprayer: Menguji Enam Fase Metodologi Fikih Murunah",
+   "px": 21
+  },
+  {
+   "tag": "h3",
+   "text": "Bagaimana Agar Allah Membalas Cinta Kita",
+   "px": 21
+  },
+  {
+   "tag": "h3",
+   "text": "Kewajiban Mempelajari Ilmu Tajwid bagi Semua Umat Islam",
+   "px": 21
+  },
+  {
+   "tag": "h3",
+   "text": "Musa Melawan Fir’aun: Bukan Kemenangan yang Diminta, Melainkan Agar Ingat Allah",
+   "px": 21
+  },
+  {
+   "tag": "h3",
+   "text": "Membumikan Tafaqquh Fiddin di Era Modern",
+   "px": 21
+  },
+  {
+   "tag": "h3",
+   "text": "Wasiat untuk Generasi Santri",
+   "px": 21
+  },
+  {
+   "tag": "h3",
+   "text": "Ikapete Jatim Luncurkan Program 100 Pengusaha Santri dan Resmikan Toserba di Gresik",
+   "px": 21
+  },
+  {
+   "tag": "h3",
+   "text": "SDI Tebuireng Juara 2 Sekolah Role Model SRC Provinsi Jawa Timur",
+   "px": 21
+  },
+  {
+   "tag": "h3",
+   "text": "Siswa SDI Tebuireng Borong 5 Piala Kompetisi di Mojokerto",
+   "px": 21
+  },
+  {
+   "tag": "h3",
+   "text": "Pemikiran Ibnu Sina dan Perkembangan Ilmu Kedokteran Masa Kini",
+   "px": 21
+  },
+  {
+   "tag": "h3",
+   "text": "Apakah Nabi Khidir Masih Hidup? Begini Penjelasan Al-Quran dan Hadis",
+   "px": 21
+  },
+  {
+   "tag": "h3",
+   "text": "Sudah Tunangan, Bolehkah Sedekat Itu? Memahami Hukum Khitbah dalam Islam",
+   "px": 21
+  },
+  {
+   "tag": "h3",
+   "text": "Refleksi Khataman Al-Qur’an di Tengah Dentuman Petasan",
+   "px": 21
+  },
+  {
+   "tag": "h3",
+   "text": "Waspada Merayakan Hari Raya dengan Petasan, Ini Hukumnya",
+   "px": 21
+  },
+  {
+   "tag": "h3",
+   "text": "Hidup dalam Kendali Algoritma",
+   "px": 21
+  },
+  {
+   "tag": "h3",
+   "text": "Menjadikan Rumah dan Sekolah sebagai Oase Karakter Anak",
+   "px": 21
+  },
+  {
+   "tag": "h3",
+   "text": "Belum Bisa Memaafkan Orang yang Menyakiti? Ini Pandangan Islam",
+   "px": 21
+  },
+  {
+   "tag": "h3",
+   "text": "Santri Jatuh Cinta, Bagaimana Islam Mengatur Batas Pergaulan?",
+   "px": 21
+  },
+  {
+   "tag": "h3",
+   "text": "Wasiat untuk Generasi Santri",
+   "px": 21
+  },
+  {
+   "tag": "h3",
+   "text": "Jika Esok Tak Ada Lagi Sapa Guru",
+   "px": 21
+  },
+  {
+   "tag": "h3",
+   "text": "Tulisan yang Mulai Usang",
+   "px": 21
+  }
+ ],
+ "nav": [],
+ "ctas": [
+  {
+   "text": "Lihat Semua",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 255)",
+   "radius": "0px",
+   "h": 18,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 29,
+  "withAlt": 12,
+  "lazy": 16,
+  "svgInline": 0,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://tebuireng.online/wp-content/uploads/2025/02/image-2.png",
+    "w": 299,
+    "h": 311,
+    "alt": ""
+   },
+   {
+    "src": "https://tebuireng.online/wp-content/uploads/2025/02/image-4.png",
+    "w": 291,
+    "h": 379,
+    "alt": ""
+   },
+   {
+    "src": "https://tebuireng.online/wp-content/uploads/2025/02/image-6.png",
+    "w": 297,
+    "h": 342,
+    "alt": ""
+   },
+   {
+    "src": "https://tebuireng.online/wp-content/uploads/2025/02/image-8.png",
+    "w": 311,
+    "h": 281,
+    "alt": ""
+   },
+   {
+    "src": "https://tebuireng.online/wp-content/uploads/2025/02/image-10.png",
+    "w": 300,
+    "h": 261,
+    "alt": ""
+   },
+   {
+    "src": "https://tebuireng.online/wp-content/uploads/2025/02/image-12.png",
+    "w": 299,
+    "h": 312,
+    "alt": ""
+   },
+   {
+    "src": "https://tebuireng.online/wp-content/uploads/2025/02/image-14.png",
+    "w": 293,
+    "h": 293,
+    "alt": ""
+   },
+   {
+    "src": "https://tebuireng.online/wp-content/uploads/2025/02/image-16.png",
+    "w": 293,
+    "h": 293,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Plus Jakarta Sans",
+  "headingPx": 14,
+  "headingWeight": "400",
+  "headingTransform": "none",
+  "body": "Plus Jakarta Sans",
+  "bodyPx": 14,
+  "mono": [],
+  "ratio": 1
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(0, 0, 255)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 237,
+  "cssAnimationRules": 33,
+  "keyframes": 33,
+  "keyframeNames": [
+   "tds-s-content-spinner",
+   "tds-s-content-spinner",
+   "fa-spin",
+   "fa-spin",
+   "fullspin",
+   "fullspin",
+   "td_fadeInRight",
+   "td_fadeInRight",
+   "td_fadeInLeft",
+   "td_fadeInLeft",
+   "td_fadeInDown",
+   "td_fadeInDown"
+  ],
+  "transitionProps": [
+   "all x100",
+   "opacity x50",
+   "background-color x26",
+   "transform x24"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": []
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 14,
+  "stickyBottom": true
+ }
+}

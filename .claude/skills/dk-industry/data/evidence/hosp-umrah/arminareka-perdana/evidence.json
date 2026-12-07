@@ -1,0 +1,806 @@
+{
+ "url": "https://www.arminareka.co.id",
+ "slug": "www-arminareka-co-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Arminareka Perdana | Travel Umroh dan Haji Terbesar di Indonesia",
+ "description": "Arminareka Perdana Menyajikan pelayanan umroh dan haji plus dengan mengedepankan kualitas dan kepuasan jamaah.",
+ "lang": "en-US",
+ "docHeight": 8159,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "section",
+   "cls": "elementor-section elementor-top-section elementor-element el",
+   "top": 0,
+   "height": 56,
+   "heading": "",
+   "words": 8,
+   "images": 10,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 3,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "elementor-section elementor-inner-section elementor-element ",
+   "top": 1,
+   "height": 54,
+   "heading": "",
+   "words": 8,
+   "images": 5,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 3,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "header",
+   "cls": "minimal-header clr",
+   "top": 3204,
+   "height": 83,
+   "heading": "",
+   "words": 12,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 7,
+   "buttons": 1
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "elementor-section elementor-top-section elementor-element el",
+   "top": 140,
+   "height": 657,
+   "heading": "Arminareka",
+   "words": 13,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "elementor-section elementor-top-section elementor-element el",
+   "top": 797,
+   "height": 527,
+   "heading": "Populer",
+   "words": 20,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "elementor-section elementor-inner-section elementor-element ",
+   "top": 807,
+   "height": 75,
+   "heading": "Populer",
+   "words": 4,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "elementor-section elementor-inner-section elementor-element ",
+   "top": 882,
+   "height": 432,
+   "heading": "",
+   "words": 16,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "elementor-section elementor-inner-section elementor-element ",
+   "top": 892,
+   "height": 206,
+   "heading": "",
+   "words": 6,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 8,
+   "tag": "section",
+   "cls": "elementor-section elementor-inner-section elementor-element ",
+   "top": 1098,
+   "height": 206,
+   "heading": "",
+   "words": 6,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 9,
+   "tag": "section",
+   "cls": "elementor-section elementor-top-section elementor-element el",
+   "top": 1324,
+   "height": 563,
+   "heading": "Bersama Arminareka",
+   "words": 109,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 10,
+   "tag": "section",
+   "cls": "elementor-section elementor-inner-section elementor-element ",
+   "top": 1384,
+   "height": 443,
+   "heading": "Bersama Arminareka",
+   "words": 109,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 11,
+   "tag": "section",
+   "cls": "elementor-section elementor-top-section elementor-element el",
+   "top": 1887,
+   "height": 4544,
+   "heading": "Paket Umroh",
+   "words": 58,
+   "images": 22,
+   "svgs": 14,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 23
+  },
+  {
+   "i": 12,
+   "tag": "section",
+   "cls": "elementor-section elementor-inner-section elementor-element ",
+   "top": 1927,
+   "height": 74,
+   "heading": "",
+   "words": 2,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 13,
+   "tag": "section",
+   "cls": "elementor-section elementor-inner-section elementor-element ",
+   "top": 2001,
+   "height": 633,
+   "heading": "Paket Umroh",
+   "words": 2,
+   "images": 12,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 8
+  },
+  {
+   "i": 14,
+   "tag": "section",
+   "cls": "elementor-section elementor-inner-section elementor-element ",
+   "top": 2634,
+   "height": 896,
+   "heading": "Paket Umrah Embarkasi Jakarta",
+   "words": 4,
+   "images": 6,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 4
+  },
+  {
+   "i": 15,
+   "tag": "section",
+   "cls": "elementor-section elementor-inner-section elementor-element ",
+   "top": 3530,
+   "height": 891,
+   "heading": "Paket Umrah Embarkasi Keberangkatan Jakarta, Surabaya, Medan, Pekam Baru, Palembang, Solo, Balikpapan & Makasar",
+   "words": 14,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 16,
+   "tag": "section",
+   "cls": "elementor-section elementor-inner-section elementor-element ",
+   "top": 4421,
+   "height": 864,
+   "heading": "Paket Haji",
+   "words": 2,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 17,
+   "tag": "section",
+   "cls": "elementor-section elementor-inner-section elementor-element ",
+   "top": 5285,
+   "height": 72,
+   "heading": "",
+   "words": 2,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 18,
+   "tag": "section",
+   "cls": "elementor-section elementor-inner-section elementor-element ",
+   "top": 5357,
+   "height": 129,
+   "heading": "",
+   "words": 2,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 19,
+   "tag": "section",
+   "cls": "elementor-section elementor-inner-section elementor-element ",
+   "top": 5486,
+   "height": 905,
+   "heading": "TOP AGENT",
+   "words": 30,
+   "images": 2,
+   "svgs": 10,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 10
+  },
+  {
+   "i": 20,
+   "tag": "section",
+   "cls": "elementor-section elementor-top-section elementor-element el",
+   "top": 6431,
+   "height": 446,
+   "heading": "Mengapa Umroh / Haji bersama kami?",
+   "words": 61,
+   "images": 0,
+   "svgs": 3,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 21,
+   "tag": "section",
+   "cls": "elementor-section elementor-inner-section elementor-element ",
+   "top": 6471,
+   "height": 116,
+   "heading": "Mengapa Umroh / Haji bersama kami?",
+   "words": 14,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 22,
+   "tag": "section",
+   "cls": "elementor-section elementor-inner-section elementor-element ",
+   "top": 6587,
+   "height": 250,
+   "heading": "",
+   "words": 47,
+   "images": 0,
+   "svgs": 3,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 23,
+   "tag": "section",
+   "cls": "elementor-section elementor-top-section elementor-element el",
+   "top": 6877,
+   "height": 562,
+   "heading": "Legalitas PT Aminareka Perdana",
+   "words": 118,
+   "images": 1,
+   "svgs": 7,
+   "bgImage": false,
+   "cards": 7,
+   "buttons": 0
+  },
+  {
+   "i": 24,
+   "tag": "section",
+   "cls": "elementor-section elementor-inner-section elementor-element ",
+   "top": 6917,
+   "height": 482,
+   "heading": "Legalitas PT Aminareka Perdana",
+   "words": 118,
+   "images": 1,
+   "svgs": 7,
+   "bgImage": false,
+   "cards": 7,
+   "buttons": 0
+  },
+  {
+   "i": 25,
+   "tag": "section",
+   "cls": "elementor-section elementor-top-section elementor-element el",
+   "top": 7439,
+   "height": 358,
+   "heading": "Butuh bantuan?",
+   "words": 21,
+   "images": 0,
+   "svgs": 3,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 26,
+   "tag": "section",
+   "cls": "elementor-section elementor-inner-section elementor-element ",
+   "top": 7479,
+   "height": 116,
+   "heading": "Butuh bantuan?",
+   "words": 10,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 27,
+   "tag": "section",
+   "cls": "elementor-section elementor-inner-section elementor-element ",
+   "top": 7595,
+   "height": 162,
+   "heading": "",
+   "words": 11,
+   "images": 0,
+   "svgs": 3,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 28,
+   "tag": "footer",
+   "cls": "elementor elementor-15 elementor-location-footer",
+   "top": 7797,
+   "height": 362,
+   "heading": "Kontak Info",
+   "words": 75,
+   "images": 1,
+   "svgs": 5,
+   "bgImage": false,
+   "cards": 19,
+   "buttons": 0
+  },
+  {
+   "i": 29,
+   "tag": "section",
+   "cls": "elementor-section elementor-top-section elementor-element el",
+   "top": 7797,
+   "height": 304,
+   "heading": "Kontak Info",
+   "words": 69,
+   "images": 1,
+   "svgs": 5,
+   "bgImage": false,
+   "cards": 19,
+   "buttons": 0
+  },
+  {
+   "i": 30,
+   "tag": "section",
+   "cls": "elementor-section elementor-inner-section elementor-element ",
+   "top": 7842,
+   "height": 239,
+   "heading": "Kontak Info",
+   "words": 69,
+   "images": 1,
+   "svgs": 5,
+   "bgImage": false,
+   "cards": 19,
+   "buttons": 0
+  },
+  {
+   "i": 31,
+   "tag": "section",
+   "cls": "elementor-section elementor-top-section elementor-element el",
+   "top": 8101,
+   "height": 58,
+   "heading": "",
+   "words": 6,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Arminareka",
+   "px": 42
+  },
+  {
+   "tag": "h3",
+   "text": "Populer",
+   "px": 21
+  },
+  {
+   "tag": "h3",
+   "text": "Bersama Arminareka",
+   "px": 23
+  },
+  {
+   "tag": "h3",
+   "text": "Paket Umroh",
+   "px": 21
+  },
+  {
+   "tag": "h3",
+   "text": "Paket Umrah Embarkasi Jakarta",
+   "px": 21
+  },
+  {
+   "tag": "h3",
+   "text": "Paket Umrah Embarkasi Keberangkatan Jakarta, Surabaya, Medan, Pekam Baru, Palembang, Solo, Balikpapan & Makasar",
+   "px": 21
+  },
+  {
+   "tag": "h3",
+   "text": "Paket Haji",
+   "px": 21
+  },
+  {
+   "tag": "h3",
+   "text": "TOP AGENT",
+   "px": 23
+  },
+  {
+   "tag": "h3",
+   "text": "Muri",
+   "px": 23
+  },
+  {
+   "tag": "h3",
+   "text": "Mengapa Umroh / Haji bersama kami?",
+   "px": 23
+  },
+  {
+   "tag": "h3",
+   "text": "Legalitas PT Aminareka Perdana",
+   "px": 23
+  },
+  {
+   "tag": "h3",
+   "text": "Butuh bantuan?",
+   "px": 23
+  },
+  {
+   "tag": "h2",
+   "text": "Kontak Info",
+   "px": 17
+  },
+  {
+   "tag": "h2",
+   "text": "Link Cepat",
+   "px": 17
+  },
+  {
+   "tag": "h2",
+   "text": "Perusahaan",
+   "px": 17
+  },
+  {
+   "tag": "h2",
+   "text": "Support",
+   "px": 17
+  }
+ ],
+ "nav": [
+  "Beranda",
+  "Pricelist",
+  "Tentang Kami",
+  "Pendaftaran Online",
+  "Galeri",
+  "Hubungi Kami",
+  "Toggle website search"
+ ],
+ "ctas": [
+  {
+   "text": "Lihat semua",
+   "bg": "rgba(1, 49, 128, 0)",
+   "color": "rgb(122, 122, 122)",
+   "radius": "3px",
+   "h": 46,
+   "above": true
+  },
+  {
+   "text": "Download Pricelist",
+   "bg": "rgb(1, 49, 128)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "1px",
+   "h": 52,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 26,
+  "withAlt": 20,
+  "lazy": 3,
+  "svgInline": 38,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://arminareka.co.id/wp-content/plugins/gtranslate/flags/svg/id.svg",
+    "w": 24,
+    "h": 24,
+    "alt": "id"
+   },
+   {
+    "src": "https://arminareka.co.id/wp-content/uploads/2025/05/arminareka-perdana-logo.webp",
+    "w": 164,
+    "h": 82,
+    "alt": "Arminareka Perdana | Travel Umroh dan Haji Terbesar di Indonesia"
+   },
+   {
+    "src": "https://arminareka.co.id/wp-content/uploads/2025/05/PAKET-UMRAH-4.webp",
+    "w": 363,
+    "h": 516,
+    "alt": "PAKET UMRAH-4"
+   },
+   {
+    "src": "https://arminareka.co.id/wp-content/uploads/2025/05/PAKET-UMRAH-5.webp",
+    "w": 363,
+    "h": 516,
+    "alt": "PAKET UMRAH-5"
+   },
+   {
+    "src": "https://arminareka.co.id/wp-content/uploads/2025/05/PAKET-UMRAH-6.webp",
+    "w": 363,
+    "h": 516,
+    "alt": "PAKET UMRAH-6"
+   },
+   {
+    "src": "https://arminareka.co.id/wp-content/uploads/2025/05/PAKET-UMRAH-1.webp",
+    "w": 363,
+    "h": 516,
+    "alt": "PAKET UMRAH-1"
+   },
+   {
+    "src": "https://arminareka.co.id/wp-content/uploads/2025/05/PAKET-UMRAH-2.webp",
+    "w": 363,
+    "h": 516,
+    "alt": "PAKET UMRAH-2"
+   },
+   {
+    "src": "https://arminareka.co.id/wp-content/uploads/2025/05/PAKET-UMRAH-3.webp",
+    "w": 363,
+    "h": 516,
+    "alt": "PAKET UMRAH-3"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Lato",
+  "headingPx": 42,
+  "headingWeight": "600",
+  "headingTransform": "none",
+  "body": "Lato",
+  "bodyPx": 17,
+  "mono": [],
+  "ratio": 2.5
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(74, 74, 74)",
+  "link": "rgb(51, 51, 51)",
+  "primaryCta": "rgba(1, 49, 128, 0)"
+ },
+ "surface": {
+  "radii": [
+   "3px x1",
+   "1px x1",
+   "2px x1"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 149,
+  "cssAnimationRules": 36,
+  "keyframes": 33,
+  "keyframeNames": [
+   "fa-beat",
+   "fa-bounce",
+   "fa-fade",
+   "fa-beat-fade",
+   "fa-flip",
+   "fa-shake",
+   "fa-spin",
+   "blink",
+   "blink",
+   "blink",
+   "blink",
+   "reveal"
+  ],
+  "transitionProps": [
+   "all x57",
+   "opacity x23",
+   "color x23",
+   "background x22"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 0,
+  "libs": [
+   "Swiper"
+  ],
+  "videoAutoplay": 0,
+  "stickyElements": 1,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "Beranda",
+    "changes": {
+     "color": [
+      "rgb(85, 85, 85)",
+      "rgb(19, 175, 240)"
+     ],
+     "borderColor": [
+      "rgb(85, 85, 85)",
+      "rgb(19, 175, 240)"
+     ]
+    },
+    "transition": "0.3s"
+   },
+   {
+    "el": "Pricelist",
+    "changes": {
+     "color": [
+      "rgb(85, 85, 85)",
+      "rgb(19, 175, 240)"
+     ],
+     "borderColor": [
+      "rgb(85, 85, 85)",
+      "rgb(19, 175, 240)"
+     ]
+    },
+    "transition": "0.3s"
+   },
+   {
+    "el": "Tentang Kami",
+    "changes": {
+     "color": [
+      "rgb(85, 85, 85)",
+      "rgb(19, 175, 240)"
+     ],
+     "borderColor": [
+      "rgb(85, 85, 85)",
+      "rgb(19, 175, 240)"
+     ]
+    },
+    "transition": "0.3s"
+   },
+   {
+    "el": "Pendaftaran Online",
+    "changes": {
+     "color": [
+      "rgb(85, 85, 85)",
+      "rgb(19, 175, 240)"
+     ],
+     "borderColor": [
+      "rgb(85, 85, 85)",
+      "rgb(19, 175, 240)"
+     ]
+    },
+    "transition": "0.3s"
+   },
+   {
+    "el": "Galeri",
+    "changes": {
+     "color": [
+      "rgb(85, 85, 85)",
+      "rgb(19, 175, 240)"
+     ],
+     "borderColor": [
+      "rgb(85, 85, 85)",
+      "rgb(19, 175, 240)"
+     ]
+    },
+    "transition": "0.3s"
+   },
+   {
+    "el": "Hubungi Kami",
+    "changes": {
+     "color": [
+      "rgb(85, 85, 85)",
+      "rgb(19, 175, 240)"
+     ],
+     "borderColor": [
+      "rgb(85, 85, 85)",
+      "rgb(19, 175, 240)"
+     ]
+    },
+    "transition": "0.3s"
+   },
+   {
+    "el": "Toggle website search",
+    "changes": {
+     "color": [
+      "rgb(85, 85, 85)",
+      "rgb(19, 175, 240)"
+     ],
+     "borderColor": [
+      "rgb(85, 85, 85)",
+      "rgb(19, 175, 240)"
+     ]
+    },
+    "transition": "0.3s"
+   },
+   {
+    "el": "Lihat semua",
+    "changes": {
+     "color": [
+      "rgb(122, 122, 122)",
+      "rgb(246, 136, 31)"
+     ],
+     "borderColor": [
+      "rgb(122, 122, 122)",
+      "rgb(246, 136, 31)"
+     ]
+    },
+    "transition": "0.3s"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 28,
+  "stickyBottom": false
+ }
+}

@@ -1,0 +1,460 @@
+{
+ "url": "https://www.avis.com",
+ "slug": "www-avis-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Car Rentals from Avis | Book Online & Save Now",
+ "description": "Reserve your next car rental online with Avis and save. A large selection of vehicles available & with the Avis Signature Series you can travel in style.",
+ "lang": "en-US",
+ "docHeight": 5893,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "",
+   "top": 0,
+   "height": 64,
+   "heading": "BOOK YOUR CAR RENTAL THIS WINTER.",
+   "words": 68,
+   "images": 1,
+   "svgs": 19,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 10
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "MuiGrid2-root MuiGrid2-container MuiGrid2-direction-xs-row M",
+   "top": 64,
+   "height": 4998,
+   "heading": "GO STRAIGHT TO YOUR CAR",
+   "words": 242,
+   "images": 21,
+   "svgs": 9,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "",
+   "top": 5062,
+   "height": 831,
+   "heading": "",
+   "words": 134,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "BOOK YOUR CAR RENTAL THIS WINTER.",
+   "px": 64
+  },
+  {
+   "tag": "h3",
+   "text": "GO STRAIGHT TO YOUR CAR",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "WHAT YOU SEE IS WHAT YOU PAY",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "PLANS CHANGE. THAT'S OKAY.",
+   "px": 28
+  },
+  {
+   "tag": "h2",
+   "text": "MORE TIME GOING. LESS TIME WAITING.",
+   "px": 64
+  },
+  {
+   "tag": "h2",
+   "text": "GOOD PLANS. GREAT WINTER SAVINGS.",
+   "px": 64
+  },
+  {
+   "tag": "h2",
+   "text": "MORE EASE. MORE REWARDS. NO DOWNSIDE.​",
+   "px": 64
+  },
+  {
+   "tag": "h2",
+   "text": "WHERE TO NEXT?",
+   "px": 64
+  },
+  {
+   "tag": "h2",
+   "text": "THE AVIS APP. TRAVEL, SIMPLIFIED.​",
+   "px": 64
+  },
+  {
+   "tag": "h2",
+   "text": "Sign in to get your best rates",
+   "px": 20
+  }
+ ],
+ "nav": [
+  "Book",
+  "Avis Preferred"
+ ],
+ "ctas": [
+  {
+   "text": "Manage Booking",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "2px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "Business Rentals",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "2px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "Deals",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "2px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "EN",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "2px",
+   "h": 28,
+   "above": true
+  },
+  {
+   "text": "Sign in or Join",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "2px",
+   "h": 15,
+   "above": true
+  },
+  {
+   "text": "Residency : US",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(115, 109, 109)",
+   "radius": "2px",
+   "h": 24,
+   "above": true
+  },
+  {
+   "text": "Apply Wizard Number",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(115, 109, 109)",
+   "radius": "2px",
+   "h": 24,
+   "above": true
+  },
+  {
+   "text": "Add Discount",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(115, 109, 109)",
+   "radius": "2px",
+   "h": 24,
+   "above": true
+  },
+  {
+   "text": "Show cars",
+   "bg": "rgb(212, 0, 42)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 65,
+   "above": true
+  },
+  {
+   "text": "CITIES",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "AIRPORTS",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(255, 255, 255, 0.8)",
+   "radius": "0px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Manage Preferences",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(212, 0, 42)",
+   "radius": "2px",
+   "h": 43,
+   "above": true
+  },
+  {
+   "text": "Decline Optional",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(212, 0, 42)",
+   "radius": "2px",
+   "h": 43,
+   "above": true
+  },
+  {
+   "text": "Agree",
+   "bg": "rgb(212, 0, 42)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "2px",
+   "h": 43,
+   "above": true
+  },
+  {
+   "text": "Sign in",
+   "bg": "rgb(212, 0, 42)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 40,
+   "above": true
+  }
+ ],
+ "prices": [],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "text",
+     "name": "_r_c_",
+     "ph": "Enter pick-up location or delivery address",
+     "label": "Enter pick-up location or delivery addre",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "checkbox",
+     "name": "",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "_r_e_",
+     "ph": "Select dates",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "_r_g_",
+     "ph": "Select dates",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "ageSelect",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": ""
+  }
+ ],
+ "images": {
+  "count": 22,
+  "withAlt": 21,
+  "lazy": 18,
+  "svgInline": 35,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://images.avis.com/is/content/abggwebprod/Logo-1?fmt=png-alpha&bfc=on",
+    "w": 76,
+    "h": 32,
+    "alt": "Logo.svg"
+   },
+   {
+    "src": "https://images.avis.com/is/image/abggwebprod/avis-globalweb-firstv2r2-1440x720:16-9?wid=1440&hei=609&bfc=on",
+    "w": 1280,
+    "h": 609,
+    "alt": "avis-globalweb-firstv2r2-1440x720.jpg"
+   },
+   {
+    "src": "https://images.avis.com/is/image/abggwebprod/Avis_First_H_1cp_rev_rgb_noboundingbox?fmt=png-alpha&bfc=on",
+    "w": 173,
+    "h": 24,
+    "alt": "brand logo"
+   },
+   {
+    "src": "https://images.avis.com/is/image/abggwebprod/avis-globalweb-clockicon-white?fmt=png-alpha&bfc=on",
+    "w": 32,
+    "h": 32,
+    "alt": "DELIVERED TO YOU"
+   },
+   {
+    "src": "https://images.avis.com/is/image/abggwebprod/avis-globalweb-caricon-white?fmt=png-alpha&bfc=on",
+    "w": 32,
+    "h": 32,
+    "alt": "PREMIUM VEHICLES"
+   },
+   {
+    "src": "https://images.avis.com/is/content/abggwebprod/icon--contact-customer-services_white?fmt=png-alpha&bfc=on",
+    "w": 32,
+    "h": 32,
+    "alt": "PERSONAL CONCIERGE SUPPORT"
+   },
+   {
+    "src": "https://images.avis.com/is/image/abggwebprod/avis-offers-wintersale26:9-16?fmt=png-alpha&wid=558&hei=752&bfc=on",
+    "w": 552,
+    "h": 752,
+    "alt": "1287114916"
+   },
+   {
+    "src": "https://images.avis.com/is/image/abggwebprod/uk-avis-wintersale-global-web-hp-promo-558x414:16-9?fmt=png-alpha&wid=558&hei=344&bfc=on",
+    "w": 552,
+    "h": 344,
+    "alt": "uk-avis-wintersale-global-web-hp-promo-558x414.jpg"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Avis Headline",
+  "headingPx": 64,
+  "headingWeight": "400",
+  "headingTransform": "uppercase",
+  "body": "Avis Sans",
+  "bodyPx": 28,
+  "mono": [],
+  "ratio": 2.3
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(212, 0, 42)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "2px x13",
+   "4px x7",
+   "8px x4",
+   "50% x2"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0.2) 0px 3px 1px -2px, rgba(0, 0, 0, 0.14) 0px x3"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 101,
+  "cssAnimationRules": 27,
+  "keyframes": 35,
+  "keyframeNames": [
+   "rdp-slide_in_left",
+   "rdp-slide_in_right",
+   "rdp-slide_out_left",
+   "rdp-slide_out_right",
+   "rdp-fade_in",
+   "rdp-fade_out",
+   "ot-banner-reveal",
+   "mui-auto-fill",
+   "mui-auto-fill",
+   "mui-auto-fill-cancel",
+   "mui-auto-fill-cancel",
+   "mui-auto-fill"
+  ],
+  "transitionProps": [
+   "background-color x34",
+   "box-shadow x30",
+   "border-color x26",
+   "all x19"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 1,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "Manage Preferences",
+    "changes": {
+     "opacity": [
+      "1",
+      "0.9"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Decline Optional",
+    "changes": {
+     "opacity": [
+      "1",
+      "0.9"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Agree",
+    "changes": {
+     "opacity": [
+      "1",
+      "0.9"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Sign in",
+    "changes": {
+     "backgroundColor": [
+      "rgb(212, 0, 42)",
+      "rgb(145, 0, 29)"
+     ]
+    },
+    "transition": "background-color 0.25s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.25s cubic-bezi"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 40,
+  "stickyBottom": false
+ }
+}

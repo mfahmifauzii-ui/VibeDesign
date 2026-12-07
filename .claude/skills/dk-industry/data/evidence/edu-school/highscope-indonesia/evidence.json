@@ -1,0 +1,460 @@
+{
+ "url": "https://highscope.or.id",
+ "slug": "highscope-or-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Highscope Indonesia",
+ "description": " Early Childhood Program, We facilitate learning by creating a supportive environment that builds sincere relationships, and helps young children learn about the world and how to relate to others. ",
+ "lang": "en-US",
+ "docHeight": 4946,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "nav",
+   "cls": "",
+   "top": 0,
+   "height": 140,
+   "heading": "",
+   "words": 40,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 6,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "button",
+   "cls": "",
+   "top": 710,
+   "height": 70,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "main-slider slider slick-initialized slick-slider slick-dott",
+   "top": 0,
+   "height": 710,
+   "heading": "",
+   "words": 16,
+   "images": 5,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 2,
+   "buttons": 4
+  },
+  {
+   "i": 3,
+   "tag": "div",
+   "cls": "content intro-home content-mobile text-center",
+   "top": 710,
+   "height": 734,
+   "heading": "",
+   "words": 341,
+   "images": 7,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 4,
+   "tag": "div",
+   "cls": "content",
+   "top": 1444,
+   "height": 627,
+   "heading": "",
+   "words": 29,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "div",
+   "cls": "content content-mobile text-center",
+   "top": 2071,
+   "height": 193,
+   "heading": "",
+   "words": 2,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "div",
+   "cls": "content content-mobile text-center",
+   "top": 2264,
+   "height": 406,
+   "heading": "",
+   "words": 1,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 7,
+   "tag": "div",
+   "cls": "content content-mobile text-center",
+   "top": 2670,
+   "height": 737,
+   "heading": "",
+   "words": 94,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 8,
+   "tag": "div",
+   "cls": "content content-mobile text-center",
+   "top": 3407,
+   "height": 566,
+   "heading": "",
+   "words": 8,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 9,
+   "tag": "div",
+   "cls": "content content-mobile text-center",
+   "top": 3973,
+   "height": 320,
+   "heading": "",
+   "words": 64,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  }
+ ],
+ "headings": [],
+ "nav": [
+  "Contact",
+  "About",
+  "Academic Program",
+  "Network of Schools",
+  "Admissions",
+  "News & Events",
+  "SHIELDS"
+ ],
+ "ctas": [
+  {
+   "text": "Previous",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 19,
+   "above": true
+  },
+  {
+   "text": "Next",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 19,
+   "above": true
+  },
+  {
+   "text": "1",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "2",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "Previous",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 19,
+   "above": false
+  },
+  {
+   "text": "Next",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 19,
+   "above": false
+  },
+  {
+   "text": "Previous",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 19,
+   "above": false
+  },
+  {
+   "text": "Next",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 19,
+   "above": false
+  },
+  {
+   "text": "Previous",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 41,
+   "above": false
+  },
+  {
+   "text": "Next",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 41,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 21,
+  "withAlt": 6,
+  "lazy": 0,
+  "svgInline": 0,
+  "video": 6,
+  "sample": [
+   {
+    "src": "https://highscope.or.id/assets/img/eng-lang.png",
+    "w": 18,
+    "h": 18,
+    "alt": ""
+   },
+   {
+    "src": "https://highscope.or.id/assets/img/eng-lang.png",
+    "w": 18,
+    "h": 18,
+    "alt": ""
+   },
+   {
+    "src": "https://highscope.or.id/assets/img/idn-lang.png",
+    "w": 18,
+    "h": 18,
+    "alt": ""
+   },
+   {
+    "src": "https://highscope.or.id/assets/img/search.png",
+    "w": 13,
+    "h": 18,
+    "alt": ""
+   },
+   {
+    "src": "https://highscope.or.id/images/slider/1-948201.webp",
+    "w": 1280,
+    "h": 574,
+    "alt": "highscope Indonesia"
+   },
+   {
+    "src": "https://highscope.or.id/images/slider/22-971343.jpeg",
+    "w": 1280,
+    "h": 574,
+    "alt": "Open House"
+   },
+   {
+    "src": "https://highscope.or.id/images/slider/1-948201.webp",
+    "w": 1280,
+    "h": 574,
+    "alt": "highscope Indonesia"
+   },
+   {
+    "src": "https://highscope.or.id/images/slider/22-971343.jpeg",
+    "w": 1280,
+    "h": 574,
+    "alt": "Open House"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "",
+  "headingPx": 0,
+  "headingWeight": "",
+  "headingTransform": "",
+  "body": "catamaranregular",
+  "bodyPx": 14,
+  "mono": [],
+  "ratio": 0
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(0, 0, 238)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 36,
+  "cssAnimationRules": 79,
+  "keyframes": 156,
+  "keyframeNames": [
+   "bounce",
+   "bounce",
+   "flash",
+   "flash",
+   "pulse",
+   "pulse",
+   "rubberBand",
+   "rubberBand",
+   "shake",
+   "shake",
+   "headShake",
+   "headShake"
+  ],
+  "transitionProps": [
+   "all x31",
+   "opacity x2",
+   "transform x2",
+   "none x1"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 2,
+  "hoverProbe": [
+   {
+    "el": "A.icontopbar hide",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "A.icontopbar",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Contact",
+    "changes": {
+     "opacity": [
+      "1",
+      "0.5"
+     ]
+    },
+    "transition": "0.19s cubic-bezier(0.25, 0.25, 0.75, 0.75)"
+   },
+   {
+    "el": "A.",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "About",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(4, 166, 225)"
+     ],
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(255, 255, 255)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "0.2s cubic-bezier(0.25, 0.25, 0.75, 0.75)"
+   },
+   {
+    "el": "Academic Program",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(4, 166, 225)"
+     ],
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(255, 255, 255)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "0.2s cubic-bezier(0.25, 0.25, 0.75, 0.75)"
+   },
+   {
+    "el": "Network of Schools",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(4, 166, 225)"
+     ],
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(255, 255, 255)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "0.2s cubic-bezier(0.25, 0.25, 0.75, 0.75)"
+   },
+   {
+    "el": "Admissions",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(4, 166, 225)"
+     ],
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(255, 255, 255)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "0.2s cubic-bezier(0.25, 0.25, 0.75, 0.75)"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 16,
+  "stickyBottom": false
+ }
+}

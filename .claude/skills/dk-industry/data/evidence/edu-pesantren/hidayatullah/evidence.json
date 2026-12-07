@@ -1,0 +1,395 @@
+{
+ "url": "https://hidayatullah.or.id",
+ "slug": "hidayatullah-or-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Website Resmi Hidayatullah | Website Resmi Hidayatullah",
+ "description": "",
+ "lang": "id",
+ "docHeight": 6491,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "tdm-popup-modal-wrap tdm-popup-modal-over-screen",
+   "top": 0,
+   "height": 800,
+   "heading": "Breaking News tvHid",
+   "words": 3,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "td-scroll-up",
+   "top": 826,
+   "height": 40,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "td-menu-background",
+   "top": 0,
+   "height": 904,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "div",
+   "cls": "td-theme-wrap",
+   "top": 0,
+   "height": 6491,
+   "heading": "Medicine PRO",
+   "words": 678,
+   "images": 11,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 10,
+   "buttons": 5
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h3",
+   "text": "Breaking News tvHid",
+   "px": 18
+  },
+  {
+   "tag": "h1",
+   "text": "CoronavirusMedicine PRO",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "PERNYATAAN SIKAP DEWAN PENGURUS PUSAT (DPP) HIDAYATULLAH ATAS ESKALASI KERUSUHAN DAN KONFLIK KEMANUSIAAN DI PAPUA",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "Pesan Persatuan dari Ketua Umum DPP Hidayatullah, Apa Relevansinya Bagi Keberlanjutan?",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "Wamenlu Ungkap Mental Insider dan Proyeksi Indonesia Menuju Lima Besar Ekonomi Dunia",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "KH. Hamim Thohari Dorong Kader Akselerasi Gerakan Dakwah dengan Semangat Fastabiqul Khairat",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "Rakernas II Resmi Ditutup, Hidayatullah Perkuat Sinergi Kebangsaan dan Pengabdian Umat",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "KH. Abdurrahman Muhammad Tekankan Kerja Terstruktur Berlandaskan Cinta dalam Rakernas II Hidayatullah",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "PERNYATAAN SIKAP DEWAN PENGURUS PUSAT (DPP) HIDAYATULLAH ATAS ESKALASI KERUSUHAN DAN KONFLIK KEMANUSIAAN DI PAPUA",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Memupuk Syukur, Menjalani Perjalanan, dan Menghasilkan Karya",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "KH. Abdurrahman Muhammad Tekankan Kerja Terstruktur Berlandaskan Cinta dalam Rakernas II Hidayatullah",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "KH. Naspi Arsyad; Hidayatullah Konsisten Menjadi Mitra Strategis Pemerintah Membangun Bangsa",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Memupuk Syukur, Menjalani Perjalanan, dan Menghasilkan Karya",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "PERNYATAAN SIKAP DEWAN PENGURUS PUSAT (DPP) HIDAYATULLAH ATAS ESKALASI KERUSUHAN DAN KONFLIK KEMANUSIAAN DI PAPUA",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Rakernas II Resmi Ditutup, Hidayatullah Perkuat Sinergi Kebangsaan dan Pengabdian Umat",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Penjajahan Ilmu dan Kemerdekaan",
+   "px": 23
+  },
+  {
+   "tag": "h3",
+   "text": "Ketika Berbeda Pendapat, Perhatikanlah Adab!",
+   "px": 23
+  },
+  {
+   "tag": "h3",
+   "text": "Sapuan Semeru Duka Semua",
+   "px": 23
+  },
+  {
+   "tag": "h3",
+   "text": "Ketidaktahuan Tujuan Hidup Awal Kesia-siaan",
+   "px": 23
+  },
+  {
+   "tag": "h3",
+   "text": "Peran Kampus Hidayatullah dan Refleksi Penyucian Jiwa",
+   "px": 23
+  },
+  {
+   "tag": "h3",
+   "text": "Keajaiban Daya Spiritual",
+   "px": 23
+  },
+  {
+   "tag": "h3",
+   "text": "Tokoh",
+   "px": 26
+  },
+  {
+   "tag": "h3",
+   "text": "Teladan Kebaikan Pak Haji Sumyadi",
+   "px": 25
+  },
+  {
+   "tag": "h3",
+   "text": "Lebih Dekat dengan Keluarga Haji Darman, Penghibah Tanah Kampus Induk Hidayatullah",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Dai Senior Hidayatullah di Papua Ustadz Al Djufri Muhammad Berpulang",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Ustadz Khairil Mewariskan Seni Leadership yang Mengasuh dengan Hati",
+   "px": 25
+  },
+  {
+   "tag": "h3",
+   "text": "Ragam Nusantara",
+   "px": 26
+  },
+  {
+   "tag": "h3",
+   "text": "Walikota Resmikan Rusun Santri Ponpes Hidayatullah Bontang",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Santri Hidayatullah Semarakkan Tahun Baru Islam",
+   "px": 25
+  },
+  {
+   "tag": "h3",
+   "text": "Ketua Umum Hidayatullah Hadiri Peringatan Hari Nasional Arab Saudi",
+   "px": 25
+  },
+  {
+   "tag": "h3",
+   "text": "Kunjungan Daerah DPW Maluku Utara Membangun Dakwah dari Pinggiran",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Di Ujung Selatan Nusakambangan, Sinergi Pembinaan Warga Binaan Menemukan Energi Baru",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Hidayatullah Solo Tasyakuran Pendirian Masjid Al Musafirin",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Halaqah di Masjid Hidayaturrahman Motivasi Umat untuk Perkuat Doa dan Semangat Iman",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Nusakambangan Menyapa Indonesia: Menyalakan Harapan, Menguatkan Perubahan di Balik Tembok Pemasyarakatan",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Dari Surabaya, Cahaya Dakwah Hidayatullah Siap Menyala ke Pelosok Negeri",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "BP2P Papua 2 Tanam Pohon di Ponpes Hidayatullah Manokwari",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Indeks Berita Terkini",
+   "px": 26
+  },
+  {
+   "tag": "h3",
+   "text": "Tragedi Kendari-Papua, KH Naspi Arsyad Serukan Rekonsiliasi dan Perlindungan Warga Harus Menjadi Prioritas",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "KH. Hamim Thohari Dorong Kader Akselerasi Gerakan Dakwah dengan Semangat Fastabiqul Khairat",
+   "px": 18
+  }
+ ],
+ "nav": [],
+ "ctas": [
+  {
+   "text": "TONTON TVHID DI SINI",
+   "bg": "rgb(221, 51, 51)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 55,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 6,
+  "withAlt": 6,
+  "lazy": 0,
+  "svgInline": 4,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://hidayatullah.or.id/wp-content/uploads/2023/03/Hidayatullah.or_.id_.png",
+    "w": 254,
+    "h": 52,
+    "alt": "Logo"
+   },
+   {
+    "src": "https://hidayatullah.or.id/wp-content/uploads/2025/12/peduli-bencana.png",
+    "w": 728,
+    "h": 188,
+    "alt": "spot_img"
+   },
+   {
+    "src": "https://hidayatullah.or.id/wp-content/uploads/2023/11/iklanportraithio.gif",
+    "w": 319,
+    "h": 609,
+    "alt": "spot_img"
+   },
+   {
+    "src": "https://hidayatullah.or.id/wp-content/uploads/2023/07/728ads.gif",
+    "w": 728,
+    "h": 90,
+    "alt": "spot_img"
+   },
+   {
+    "src": "https://hidayatullah.or.id/wp-content/uploads/2023/08/bmhmhr.png",
+    "w": 319,
+    "h": 319,
+    "alt": "spot_img"
+   },
+   {
+    "src": "https://hidayatullah.or.id/wp-content/uploads/2023/07/Logo-All-Platform.png",
+    "w": 56,
+    "h": 43,
+    "alt": "Logo"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Roboto",
+  "headingPx": 32,
+  "headingWeight": "400",
+  "headingTransform": "none",
+  "body": "Pinyon Script",
+  "bodyPx": 35,
+  "mono": [],
+  "ratio": 0.9
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(90, 214, 2)",
+  "primaryCta": "rgb(221, 51, 51)"
+ },
+ "surface": {
+  "radii": [],
+  "shadows": [
+   "rgb(238, 238, 34) 0px 0px 0px 0px inset x26"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 283,
+  "cssAnimationRules": 18,
+  "keyframes": 26,
+  "keyframeNames": [
+   "tds-s-content-spinner",
+   "tds-s-content-spinner",
+   "fa-spin",
+   "fa-spin",
+   "fullspin",
+   "fullspin",
+   "td_fadeInRight",
+   "td_fadeInRight",
+   "td_fadeInLeft",
+   "td_fadeInLeft",
+   "td_fadeInDown",
+   "td_fadeInDown"
+  ],
+  "transitionProps": [
+   "all x168",
+   "opacity x40",
+   "color x20",
+   "transform x19"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 1,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "A.tdb-head-search-btn dropdown-t",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 32,
+  "stickyBottom": true
+ }
+}

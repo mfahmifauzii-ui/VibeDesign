@@ -1,0 +1,358 @@
+{
+ "url": "https://www.apotek-k24.com",
+ "slug": "www-apotek-k24-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Apotek K-24",
+ "description": "Apotek K-24 adalah waralaba apotek terbaik yang ada di Indonesia. Nama dari Apotek K-24 ini mempunyai arti KOMPLIT OBATNYA dan BUKA 24 JAM non-stop. Sama seperti namanya, Sobat Sehat tidak perlu ragu untuk datang ke Apotek K-24.",
+ "lang": "en",
+ "docHeight": 3026,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "home-achievement-section",
+   "top": 603,
+   "height": 305,
+   "heading": "PENGHARGAAN",
+   "words": 80,
+   "images": 12,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 71,
+   "buttons": 2
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "PENGHARGAAN",
+   "px": 22
+  },
+  {
+   "tag": "h3",
+   "text": "Franchise Marketing Award (IFMA) 2026",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Franchise Market Leader Award 2026",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Top Brand Award 2026",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Top Indonesia Original Brand 2026",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Indonesia MarComm & CorComm Dream Team 2026",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "IFBC Franchise Excellence",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Franchise of The Year Award 2026",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Top Franchise Platinum Award 2026",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Most Supporting Franchise & Inspiring Franchise Founder",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Top Social Media Sentiment Award 2025",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "TOP Brand 2025",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Indonesia Franchise Marketing Award 2025",
+   "px": 14
+  },
+  {
+   "tag": "h1",
+   "text": "APOTEK K-24",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "AMAN",
+   "px": 23
+  },
+  {
+   "tag": "h2",
+   "text": "NYAMAN",
+   "px": 23
+  },
+  {
+   "tag": "h2",
+   "text": "MENGUNTUNGKAN",
+   "px": 23
+  },
+  {
+   "tag": "h1",
+   "text": "MARI BEKERJASAMA DENGAN KAMI",
+   "px": 36
+  },
+  {
+   "tag": "h1",
+   "text": "BERITA K-24",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "Dapatkan Info & Promo Terbaru",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Layanan Apotek K-24",
+   "px": 20
+  }
+ ],
+ "nav": [],
+ "ctas": [
+  {
+   "text": "Previous",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "23px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "Next",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "23px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "‹",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(17, 24, 39)",
+   "radius": "50%",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "›",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(17, 24, 39)",
+   "radius": "50%",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "Profil Selengkapnya",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 161, 58)",
+   "radius": "5px",
+   "h": 34,
+   "above": false
+  },
+  {
+   "text": "Penghargaan",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 161, 58)",
+   "radius": "5px",
+   "h": 34,
+   "above": false
+  },
+  {
+   "text": "Hubungi Sekarang",
+   "bg": "rgb(0, 161, 58)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "10px",
+   "h": 44,
+   "above": false
+  },
+  {
+   "text": "Isi Formulir",
+   "bg": "rgb(0, 161, 58)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "10px",
+   "h": 44,
+   "above": false
+  },
+  {
+   "text": "Baca Selengkapnya",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 161, 58)",
+   "radius": "5px",
+   "h": 34,
+   "above": false
+  },
+  {
+   "text": "Daftar Sekarang →",
+   "bg": "rgb(245, 197, 24)",
+   "color": "rgb(26, 26, 26)",
+   "radius": "0px",
+   "h": 46,
+   "above": false
+  }
+ ],
+ "prices": [
+  "Rp50 Juta",
+  "Rp50.000.000 k"
+ ],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "text",
+     "name": "subscribe_email",
+     "ph": "Masukkan email Anda",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": ""
+  }
+ ],
+ "images": {
+  "count": 18,
+  "withAlt": 16,
+  "lazy": 14,
+  "svgInline": 7,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://www.apotek-k24.com/themes/sanaroo_new/images/logok24-mini.png",
+    "w": 95,
+    "h": 70,
+    "alt": "company-logo"
+   },
+   {
+    "src": "https://www.apotek-k24.com/themes/sanaroo_new/images/bpom.png",
+    "w": 66,
+    "h": 14,
+    "alt": "link-bpom"
+   },
+   {
+    "src": "https://www.apotek-k24.com/images/icon_pop_up.png",
+    "w": 639,
+    "h": 371,
+    "alt": ""
+   },
+   {
+    "src": "https://www.apotek-k24.com/images/gallery/16777494720260819035959yunita.isnaCORPORATE%20IMAGE%202026.jpg.jpeg.webp",
+    "w": 1240,
+    "h": 400,
+    "alt": "Apotek K-24 Terima Corporate Image Award 2026"
+   },
+   {
+    "src": "https://www.apotek-k24.com/images/penghargaan/16777488420260909105431yunita.isnaLOGO%20IFMA%202026.png",
+    "w": 130,
+    "h": 130,
+    "alt": "Franchise Marketing Award (IFMA) 2026"
+   },
+   {
+    "src": "https://www.apotek-k24.com/images/penghargaan/16777488420260909105522yunita.isnaLOGO%20FRANCHISE%20&%20BO%20MARKET%20LEADER%202026.png",
+    "w": 130,
+    "h": 130,
+    "alt": "Franchise Market Leader Award 2026"
+   },
+   {
+    "src": "https://www.apotek-k24.com/images/penghargaan/16777494720260714024032yunita.isnaTOP%20BRAND%20100.png",
+    "w": 130,
+    "h": 130,
+    "alt": "Top Brand Award 2026"
+   },
+   {
+    "src": "https://www.apotek-k24.com/images/penghargaan/16777494720260714024119yunita.isnaTOP%20IOB.png",
+    "w": 130,
+    "h": 130,
+    "alt": "Top Indonesia Original Brand 2026"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "CaviarDreams",
+  "headingPx": 40,
+  "headingWeight": "600",
+  "headingTransform": "none",
+  "body": "Roboto",
+  "bodyPx": 13,
+  "mono": [],
+  "ratio": 3.1
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(51, 51, 51)",
+  "link": "rgb(51, 51, 51)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "12px x12",
+   "999px x12",
+   "50% x8",
+   "6px x5"
+  ],
+  "shadows": [
+   "rgba(255, 255, 255, 0.2) 0px 1px 0px 0px inset, rgba(0, 0, 0 x3",
+   "rgba(0, 0, 0, 0.18) 0px 2px 8px 0px x2",
+   "rgb(51, 51, 51) 1px 1px 1px 1px x1",
+   "rgba(0, 0, 0, 0.25) 0px 2px 8px 0px x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 60,
+  "cssAnimationRules": 6,
+  "keyframes": 9,
+  "keyframeNames": [
+   "progress-bar-stripes",
+   "progress-bar-stripes",
+   "fadeEffect",
+   "fadeEffect",
+   "progress-bar-stripes",
+   "progress-bar-stripes",
+   "fa-spin",
+   "fa-spin",
+   "k24-offline-spin"
+  ],
+  "transitionProps": [
+   "all x31",
+   "opacity x4",
+   "background x4",
+   "border x3"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 2,
+  "hoverProbe": []
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 40,
+  "stickyBottom": false
+ }
+}

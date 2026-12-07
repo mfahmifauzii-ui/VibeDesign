@@ -1,0 +1,368 @@
+{
+ "url": "https://www.al-zaytun.sch.id",
+ "slug": "www-al-zaytun-sch-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Ma'had Al-Zaytun",
+ "description": "",
+ "lang": "",
+ "docHeight": 4423,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "",
+   "top": 0,
+   "height": 202,
+   "heading": "",
+   "words": 3,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 1,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "header",
+   "cls": "",
+   "top": 202,
+   "height": 865,
+   "heading": "Pusat Pendidikan Pengembangan Budaya Toleransi dan Perdamaian Menuju Masyarakat Sehat, Cerdas, dan Manusiawi",
+   "words": 63,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "tiles",
+   "top": 1201,
+   "height": 636,
+   "heading": "PERESMIAN",
+   "words": 132,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 6,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "tiles",
+   "top": 1962,
+   "height": 954,
+   "heading": "SISTEM PENDIDIKAN TERPADU",
+   "words": 30,
+   "images": 9,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 9,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "footer",
+   "cls": "",
+   "top": 3121,
+   "height": 1302,
+   "heading": "KONTAK",
+   "words": 76,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "",
+   "top": 3201,
+   "height": 482,
+   "heading": "KONTAK",
+   "words": 43,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "",
+   "top": 3201,
+   "height": 482,
+   "heading": "",
+   "words": 18,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Pusat Pendidikan Pengembangan Budaya Toleransi dan Perdamaian Menuju Masyarakat Sehat, Cerdas, dan Manusiawi",
+   "px": 44
+  },
+  {
+   "tag": "h2",
+   "text": "PROFIL MA'HAD AL-ZAYTUN",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "PERESMIAN",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "VISI DAN MISI",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "ARAH DAN TUJUAN",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "MOTTO",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "CIRI KHAS",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "SISTEM PENDIDIKAN TERPADU",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "PESANTREN SPIRIT BUT MODERN SYSTEM",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "AREA PENDIDIKAN YANG LUAS DAN KONDUSIF",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "BASTHOTAN FI AL‐'ILMI WA AL‐JISMI",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "INTERNATIONAL LANGUAGE",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "BOARDING SCHOOL",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "KOMUNITAS SISWA NUSANTARA DAN DUNIA",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "INTERNATIONAL QUALIFICATION",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "KONTAK",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "GOOGLE MAPS",
+   "px": 18
+  }
+ ],
+ "nav": [
+  "MA'HAD AL-ZAYTUN",
+  "MENU"
+ ],
+ "ctas": [
+  {
+   "text": "DAFTAR ONLINE",
+   "bg": "rgb(88, 88, 88)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 45,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 17,
+  "withAlt": 0,
+  "lazy": 0,
+  "svgInline": 0,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://www.al-zaytun.sch.id/images/az.png",
+    "w": 32,
+    "h": 32,
+    "alt": ""
+   },
+   {
+    "src": "https://www.al-zaytun.sch.id/images/luas01.jpg",
+    "w": 1008,
+    "h": 505,
+    "alt": ""
+   },
+   {
+    "src": "https://www.al-zaytun.sch.id/images/pic01.jpg",
+    "w": 323,
+    "h": 298,
+    "alt": ""
+   },
+   {
+    "src": "https://www.al-zaytun.sch.id/images/pic02.jpg",
+    "w": 323,
+    "h": 298,
+    "alt": ""
+   },
+   {
+    "src": "https://www.al-zaytun.sch.id/images/pic03.jpg",
+    "w": 323,
+    "h": 298,
+    "alt": ""
+   },
+   {
+    "src": "https://www.al-zaytun.sch.id/images/pic04.jpg",
+    "w": 323,
+    "h": 298,
+    "alt": ""
+   },
+   {
+    "src": "https://www.al-zaytun.sch.id/images/pic05.jpg",
+    "w": 323,
+    "h": 298,
+    "alt": ""
+   },
+   {
+    "src": "https://www.al-zaytun.sch.id/images/pic06.jpg",
+    "w": 323,
+    "h": 298,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Source Sans Pro",
+  "headingPx": 44,
+  "headingWeight": "700",
+  "headingTransform": "none",
+  "body": "Source Sans Pro",
+  "bodyPx": 16,
+  "mono": [],
+  "ratio": 2.8
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(88, 88, 88)",
+  "link": "rgb(88, 88, 88)",
+  "primaryCta": "rgb(88, 88, 88)"
+ },
+ "surface": {
+  "radii": [
+   "4px x33"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 16,
+  "cssAnimationRules": 1,
+  "keyframes": 0,
+  "keyframeNames": [],
+  "transitionProps": [
+   "opacity x9",
+   "transform x5",
+   "background-color x4",
+   "color x3"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "MENU",
+    "changes": {
+     "color": [
+      "rgb(88, 88, 88)",
+      "rgb(242, 132, 158)"
+     ],
+     "borderColor": [
+      "rgb(88, 88, 88)",
+      "rgb(242, 132, 158)"
+     ]
+    },
+    "transition": "border-bottom-color 0.2s, color 0.2s"
+   },
+   {
+    "el": "PERESMIAN\n\nPembangunan Al-Zaytun dimulak",
+    "changes": {},
+    "transition": "transform 0.5s, opacity 0.5s"
+   },
+   {
+    "el": "VISI DAN MISI\n\nPerbaikan kualitas pendid",
+    "changes": {},
+    "transition": "transform 0.5s, opacity 0.5s"
+   },
+   {
+    "el": "ARAH DAN TUJUAN\n\nMempersiapkan peserta d",
+    "changes": {},
+    "transition": "transform 0.5s, opacity 0.5s"
+   },
+   {
+    "el": "MOTTO\n\nMendidik dan membangun semata-mat",
+    "changes": {},
+    "transition": "transform 0.5s, opacity 0.5s"
+   },
+   {
+    "el": "ARTICLE.style5",
+    "changes": {},
+    "transition": "transform 0.5s, opacity 0.5s"
+   },
+   {
+    "el": "ARTICLE.style6",
+    "changes": {},
+    "transition": "transform 0.5s, opacity 0.5s"
+   },
+   {
+    "el": "SISTEM PENDIDIKAN TERPADU",
+    "changes": {},
+    "transition": "transform 0.5s, opacity 0.5s"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 32,
+  "stickyBottom": false
+ }
+}

@@ -1,0 +1,21 @@
+# https://darunnajah.com (observed 2026-12-07)
+- Urutan section (UI Craft/konten):
+  1. [81px] (tanpa judul) | gambar 4, svg 0, kartu 6, tombol 5
+- Judul: h1 40px Inter / body 16px Inter (rasio 2.5), weight 700
+- CTA di layar pertama: 
+- Nav: Profil, Berita, Media Sosial, Daftar, Lokasi, Brosur
+- Harga yang tampil: (tidak ada di halaman ini)
+- Form: 0 form, field: 
+- Gambar: 17 img (3 beralt), 2 svg inline, 0 video
+- Permukaan: radius 8px x3, 5px x1; bayangan 
+- Motion: 163 aturan transition, 22 aturan animation, 12 keyframes (show-content-image, turn-on-visibility, turn-off-visibility, lightbox-zoom-in, lightbox-zoom-out, fade); pustaka: tidak terdeteksi; reduced-motion: True; elemen muncul saat scroll: 0; sticky: 1
+- Hover (diukur):
+  - Profil: tidak ada perubahan
+  - Berita: tidak ada perubahan
+  - Media Sosial: tidak ada perubahan
+  - Daftar: tidak ada perubahan
+  - Lokasi: tidak ada perubahan
+  - Brosur: tidak ada perubahan
+  - SPAN.cs-header__search-toggle: tidak ada perubahan
+  - Berita Lainnya: transform none -> matrix(1, 0, 0, 1,, backgroundColor rgb(97, 206, 112) -> rgb(35, 164, 85)
+- Mobile: overflow-x False, h1 28px, bar bawah tetap False
