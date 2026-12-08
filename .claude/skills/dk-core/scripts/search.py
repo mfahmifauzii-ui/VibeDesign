@@ -447,32 +447,26 @@ def research_md(ds, proj):
 - Source level: (isi: observed | user-provided | memory-unverified) | Tanggal cek: (isi)
 - Jenis: (isi: langsung = situs bisnis yang menjual layanan yang sama | direktori = situs yang mendaftar banyak bisnis | artikel = daftar/ulasan; hanya 'langsung' dihitung sebagai kompetitor)
 - Evidence: (isi: folder hasil `observe.py`, mis. research/nama-situs; wajib bila observed. Situs tidak bisa dibuka: ganti dengan `Blocked-reason: <pesan error>`)
-- Konten & urutan section: (isi: salin dari observed.md; headline, CTA, harga, urutan section, apa yang kurang)
-- Pain Point: (isi: hambatan emosional/biaya/waktu/risiko yang spesifik)
-- User Flow: (isi: langkah nyata dari masuk sampai tujuan, termasuk cabang dan batal)
-- UI Craft: (isi: layout, hierarki, permukaan, radius, tipografi, ikon)
-- UX Micro-Mechanics: (isi: format input, picker, validasi, state loading/empty/error, struk)
+- Struktur konten & urutan section: (isi: salin dari observed.md; headline, CTA, harga, urutan section, apa yang sengaja tidak ditampilkan)
+- Layout: (isi: grid, hierarki, kerapatan, whitespace, pola navigasi, perilaku mobile)
+- UI Craft: (isi: permukaan, radius, warna, ikon, perlakuan foto/ilustrasi)
 - Motion & micro-animation: (isi: salin hover/transition/keyframes/pustaka terukur dari observed.md; apa yang terasa hidup dan apa yang mati)
-- Typography: (isi: font judul + body, kelas, rasio h1/body)""" for i in (1, 2, 3))
+- Typography: (isi: font judul + body, pairing, kelas, rasio h1/body)
+- Stack & keyword: (isi: framework/CMS/pustaka dari observed.md; title, H1/H2, label nav, wording CTA)
+- Penilaian: (isi: Ikuti | Adaptasi | JANGAN ikuti per aspek + satu kalimat alasan; yang jelek atau tidak cocok ditandai JANGAN ikuti)""" for i in (1, 2, 3))
     return f"""# RESEARCH.md - {proj}
 
 > Protokol dk-competitor. Minimal 3 kompetitor nyata di industri {p.get('name')}. Setiap temuan memakai tingkat sumber: observed (kamu membuka situsnya sesi ini, catat URL + tanggal), user-provided, memory-unverified. Jangan mengarang angka kompetitor. Hapus semua teks `(isi ...)` setelah diisi. Tambahkan kompetitor ke-4/5 bila perlu.
 
 ## Konteks industri
 - Pertanyaan 3 detik pengguna: {p.get('three_second_question')}
-- Keraguan utama pengguna (isi dari riset, bukan tebakan): (isi)
 {blocks}
 
-## Suara pengguna (pain point dari sumber nyata)
-Ambil dari ulasan App Store / Play Store / G2 / Google Maps / forum (WebSearch + WebFetch). Minimal 3 baris, tiap baris memakai URL sumber. Jangan menulis keluhan yang tidak kamu lihat.
-- Keluhan: (isi) | Sumber: (isi URL) | Dampak ke desain: (isi)
-- Keluhan: (isi) | Sumber: (isi URL) | Dampak ke desain: (isi)
-- Keluhan: (isi) | Sumber: (isi URL) | Dampak ke desain: (isi)
-
-## Peta pembeda
-- 3 klise yang dihindari: (isi)
-- 2 celah yang diisi (jadi Signature Move atau alur UX): (isi)
-- Peta tipografi: kelas font yang sudah dimiliki segmen vs kelas yang belum dipakai siapa pun: (isi)
+## Rangkuman
+- Pola yang diikuti atau diadaptasi (sumber): (isi)
+- Pola yang JANGAN diikuti dan alasannya: (isi)
+- Peta pasangan font: kelas font yang sudah dimiliki segmen vs kelas yang belum dipakai siapa pun: (isi)
+- Keyword dan nada bahasa segmen: (isi)
 
 ## Status riset
 Research status: (isi: observed | user-provided | memory-unverified | skipped-by-user)
@@ -798,7 +792,7 @@ def master_md(ds, proj, seed):
 - 2 Gaps: (isi)
 - Signature Move type: {p.get('signature_move_type')}
 - Signature visual (wajib 1): (isi: elemen khas yang diingat, dibuat dengan SVG/CSS, tampil di layar pertama, beri atribut data-signature; ambil bahan dari objek di bagian 8)
-- Keputusan dari riset (v17, wajib >= 3; layout dan konten diturunkan dari kompetitor + pain point, resep di bawah hanya cadangan):
+- Keputusan dari riset (v17, wajib >= 3; layout dan konten diturunkan dari kompetitor dan referensi, resep di bawah hanya cadangan):
   - Keputusan konten: (isi) <- bukti: (isi nama kompetitor + file evidence atau URL keluhan)
   - Keputusan layout: (isi) <- bukti: (isi nama kompetitor + file evidence atau URL keluhan)
   - Keputusan motion: (isi) <- bukti: (isi hover/transition terukur dari observed.md)

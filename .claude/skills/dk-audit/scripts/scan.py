@@ -726,7 +726,7 @@ class Scan:
         mt = m.read_text(encoding="utf-8", errors="ignore")
         if re.search(r"^- Research status:\s*skipped-by-user", mt, re.M):
             return
-        # Jalur menengah: riset ringan (>= 1 kompetitor bertingkat sumber, tanpa bukti observe.py dan suara pengguna),
+        # Jalur menengah: riset ringan (>= 1 kompetitor bertingkat sumber, tanpa bukti observe.py),
         # >= 1 keputusan ber-bukti, >= 1 gambar nyata. Gerbang anti-monoton HF9-HF11 tetap sama.
         self.menengah = bool(re.search(r"^- Jalur:\s*menengah", mt, re.M))
         need = 1 if self.menengah else 3
@@ -838,9 +838,6 @@ class Scan:
                 self.add("HF12", rs, 1, f"{name}: bukan observed dan tanpa 'Blocked-reason:' (kenapa situs tidak dibuka? tulis pesan error nyata)")
         if ok < 2:
             self.add("HF12", rs, 1, f"hanya {ok} kompetitor observed dengan bukti (min 2 dari 3). Jalankan observe.py; bila semua situs diblokir, tulis Blocked-reason di tiap kompetitor dan Research status: memory-unverified")
-        voices = [l for l in rt.splitlines() if l.startswith("- Keluhan:") and "(isi" not in l and re.search(r"Sumber:\s*https?://", l)]
-        if len(voices) < 3:
-            self.add("HF12", rs, 1, f"bagian 'Suara pengguna' hanya punya {len(voices)} keluhan bersumber URL (min 3)")
 
     def research_decisions(self, m):
         mt = m.read_text(encoding="utf-8", errors="ignore")

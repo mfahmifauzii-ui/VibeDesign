@@ -90,6 +90,16 @@ EXTRACT_JS = r"""
   L('Rive', /rive/i.test(scripts)); L('Webflow IX', w.Webflow || document.querySelector('[data-w-id]'));
   out.motion = { cssTransitionRules: trans, cssAnimationRules: anims, keyframes: kf, keyframeNames: kfNames, transitionProps: top(transProps), hasReducedMotionBlock: reduced, unreadableSheets: unreadable, libs,
     videoAutoplay: document.querySelectorAll('video[autoplay]').length, stickyElements: [...document.querySelectorAll('*')].filter(e => getComputedStyle(e).position === 'sticky').length };
+  const meta = n => (document.querySelector('meta[name="' + n + '"],meta[property="' + n + '"]') || {}).content || '';
+  const html = document.documentElement.outerHTML.slice(0, 400000);
+  const st = []; const S = (n, c) => c && st.push(n);
+  S('Next.js', w.__NEXT_DATA__ || /\/_next\//.test(html)); S('Nuxt', w.__NUXT__ || /\/_nuxt\//.test(html)); S('React', document.querySelector('[data-reactroot]') || w.React);
+  S('Vue', w.Vue || document.querySelector('[data-v-app]')); S('Angular', document.querySelector('[ng-version]')); S('Astro', document.querySelector('astro-island'));
+  S('WordPress', /wp-content|wp-includes/.test(html)); S('Elementor', /elementor/.test(html)); S('Webflow', document.documentElement.hasAttribute('data-wf-site'));
+  S('Wix', /wixstatic/.test(html)); S('Squarespace', /squarespace/i.test(html)); S('Framer', /framerusercontent/.test(html)); S('Shopify', w.Shopify); S('jQuery', w.jQuery); S('Bootstrap', /bootstrap/i.test(scripts));
+  const ld = [...document.querySelectorAll('script[type="application/ld+json"]')].map(x => { try { const j = JSON.parse(x.textContent); return [].concat(j['@graph'] || j).map(y => [].concat(y['@type'] || []).join('/')).join(', '); } catch (e) { return ''; } }).filter(Boolean);
+  out.stack = { generator: meta('generator'), detected: st, jsonLd: ld.slice(0, 6) };
+  out.seo = { keywordsMeta: meta('keywords'), canonical: (document.querySelector('link[rel=canonical]') || {}).href || '', hreflang: [...document.querySelectorAll('link[rel=alternate][hreflang]')].map(l => l.hreflang).slice(0, 12), ogTitle: meta('og:title') };
   return out;
 }
 """
@@ -232,6 +242,8 @@ def summary(ev):
 - Gambar: {ev['images']['count']} img ({ev['images']['withAlt']} beralt), {ev['images']['svgInline']} svg inline, {ev['images']['video']} video
 - Permukaan: radius {', '.join(s['radii'])}; bayangan {', '.join(s['shadows'][:2])}
 - Motion: {m['cssTransitionRules']} aturan transition, {m['cssAnimationRules']} aturan animation, {m['keyframes']} keyframes ({', '.join(m['keyframeNames'][:6])}); pustaka: {', '.join(m['libs']) or 'tidak terdeteksi'}; reduced-motion: {m['hasReducedMotionBlock']}; elemen muncul saat scroll: {m['scrollRevealElements']}; sticky: {m['stickyElements']}
+- Stack (cara membangun): {', '.join(ev.get('stack', {}).get('detected', []) + m['libs']) or 'tidak terdeteksi'}; generator: {ev.get('stack', {}).get('generator') or '-'}; JSON-LD: {', '.join(ev.get('stack', {}).get('jsonLd', [])) or '-'}
+- Keyword/SEO: title "{ev.get('title', '')[:90]}"; description "{ev.get('description', '')[:140]}"; meta keywords: {ev.get('seo', {}).get('keywordsMeta') or '-'}; hreflang: {', '.join(ev.get('seo', {}).get('hreflang', [])) or '-'}
 - Hover (diukur):
 {hov}
 - Mobile: overflow-x {ev['mobile']['overflowX']}, h1 {ev['mobile']['h1Px']}px, bar bawah tetap {ev['mobile']['stickyBottom']}
