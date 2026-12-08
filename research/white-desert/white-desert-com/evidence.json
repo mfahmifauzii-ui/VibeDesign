@@ -1,0 +1,657 @@
+{
+ "url": "https://white-desert.com",
+ "slug": "white-desert-com",
+ "checked": "2026-12-08",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Luxury Adventures in Antarctica | White Desert",
+ "description": "White Desert is the world’s leading luxury Antarctic expedition company, offering once-in-a-lifetime journeys to the South Pole and Emperor Penguins",
+ "lang": "en",
+ "docHeight": 18492,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "home-section",
+   "top": 1600,
+   "height": 698,
+   "heading": "VAST, MAJESTIC AND UNIMAGINABLY BEAUTIFUL — SETTING FOOT IN ANTARCTICA’S FABLED INTERIOR REMAINS A RARE AND EXTRAORDINAR",
+   "words": 21,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "padding-top-large-bottom-medium m-pb-625 bg-white",
+   "top": 1600,
+   "height": 698,
+   "heading": "VAST, MAJESTIC AND UNIMAGINABLY BEAUTIFUL — SETTING FOOT IN ANTARCTICA’S FABLED INTERIOR REMAINS A RARE AND EXTRAORDINAR",
+   "words": 21,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "tall-parallax-banner ",
+   "top": 2298,
+   "height": 1200,
+   "heading": "",
+   "words": 66,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "padding-top-large-bottom-medium bg-white",
+   "top": 3498,
+   "height": 480,
+   "heading": "OUR TRIPS",
+   "words": 2,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "h3",
+   "cls": "section-title",
+   "top": 3783,
+   "height": 53,
+   "heading": "",
+   "words": 2,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "div",
+   "cls": "scribble-el title-section_svg",
+   "top": 3825,
+   "height": 88,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "padding-none bg-transparent",
+   "top": 3978,
+   "height": 680,
+   "heading": "Baby Penguins & Blue Tunnels",
+   "words": 172,
+   "images": 5,
+   "svgs": 5,
+   "bgImage": false,
+   "cards": 66,
+   "buttons": 5
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "padding-large bg-transparent",
+   "top": 4658,
+   "height": 849,
+   "heading": "",
+   "words": 60,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 8,
+   "tag": "div",
+   "cls": "ct-antartica_section",
+   "top": 13907,
+   "height": 380,
+   "heading": "CPT – WFR",
+   "words": 3,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 9,
+   "tag": "section",
+   "cls": "padding-none bg-dark",
+   "top": 15088,
+   "height": 2548,
+   "heading": "TO THE END OF THE EARTH",
+   "words": 95,
+   "images": 3,
+   "svgs": 7,
+   "bgImage": false,
+   "cards": 2,
+   "buttons": 2
+  },
+  {
+   "i": 10,
+   "tag": "section",
+   "cls": "basic-banner",
+   "top": 16836,
+   "height": 800,
+   "heading": "START PLANNING YOUR ADVENTURE",
+   "words": 7,
+   "images": 1,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "ANTARCTICA",
+   "px": 228
+  },
+  {
+   "tag": "h3",
+   "text": "VAST, MAJESTIC AND UNIMAGINABLY BEAUTIFUL — SETTING FOOT IN ANTARCTICA’S FABLED INTERIOR REMAINS A RARE AND EXTRAORDINARY EXPERIENCE.",
+   "px": 37
+  },
+  {
+   "tag": "h3",
+   "text": "OUR TRIPS",
+   "px": 53
+  },
+  {
+   "tag": "h3",
+   "text": "Baby Penguins & Blue Tunnels",
+   "px": 37
+  },
+  {
+   "tag": "h3",
+   "text": "South Pole & Penguins",
+   "px": 37
+  },
+  {
+   "tag": "h3",
+   "text": "South Pole & Blue Rivers",
+   "px": 37
+  },
+  {
+   "tag": "h3",
+   "text": "The Long Stay",
+   "px": 37
+  },
+  {
+   "tag": "h3",
+   "text": "Antarctica in a Day",
+   "px": 37
+  },
+  {
+   "tag": "h2",
+   "text": "OUR CAMPS",
+   "px": 124
+  },
+  {
+   "tag": "h3",
+   "text": "WHICHAWAY",
+   "px": 37
+  },
+  {
+   "tag": "h3",
+   "text": "ECHO",
+   "px": 37
+  },
+  {
+   "tag": "h3",
+   "text": "EXPLORER",
+   "px": 37
+  },
+  {
+   "tag": "h2",
+   "text": "CPT – WFR",
+   "px": 284
+  },
+  {
+   "tag": "h3",
+   "text": "TO THE END OF THE EARTH",
+   "px": 37
+  },
+  {
+   "tag": "h3",
+   "text": "05:30 HRS",
+   "px": 37
+  },
+  {
+   "tag": "h3",
+   "text": "4,220 KM / 2,610 MI",
+   "px": 37
+  },
+  {
+   "tag": "h3",
+   "text": "-5°C / 23° F",
+   "px": 37
+  },
+  {
+   "tag": "h3",
+   "text": "START PLANNING YOUR ADVENTURE",
+   "px": 37
+  },
+  {
+   "tag": "h3",
+   "text": "HOW IT WORKS",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "1. Consultation",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "2. Confirmation",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "3. Planning",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "4. On-Boarding",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "5. Safety Briefing",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "6. Departure",
+   "px": 16
+  }
+ ],
+ "nav": [
+  "Rates",
+  "Enquire"
+ ],
+ "ctas": [
+  {
+   "text": "Experience",
+   "bg": "rgba(31, 42, 68, 0.2)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "2px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "Operation",
+   "bg": "rgba(31, 42, 68, 0.2)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "2px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "About",
+   "bg": "rgba(31, 42, 68, 0.2)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "2px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "Rates",
+   "bg": "rgba(31, 42, 68, 0.15)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "1.77778px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "Enquire",
+   "bg": "rgba(31, 42, 68, 0.15)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "1.77778px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "Watch Film",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 39,
+   "above": true
+  },
+  {
+   "text": "Watch Film",
+   "bg": "rgb(239, 239, 239)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "1.77778px",
+   "h": 156,
+   "above": false
+  },
+  {
+   "text": "Get in touch",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "1.77778px",
+   "h": 44,
+   "above": false
+  },
+  {
+   "text": "How it works Close",
+   "bg": "rgb(255, 126, 21)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3.55555px 3.55555px 0px 0px",
+   "h": 180,
+   "above": true
+  },
+  {
+   "text": "book a call directly",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 126, 21)",
+   "radius": "0px",
+   "h": 15,
+   "above": true
+  },
+  {
+   "text": "Watch Film",
+   "bg": "rgb(239, 239, 239)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "1.77778px",
+   "h": 98,
+   "above": false
+  },
+  {
+   "text": "Dates & Rates",
+   "bg": "rgb(243, 241, 236)",
+   "color": "rgb(31, 42, 68)",
+   "radius": "1.77778px",
+   "h": 98,
+   "above": false
+  },
+  {
+   "text": "Enquire now",
+   "bg": "rgb(243, 241, 236)",
+   "color": "rgb(31, 42, 68)",
+   "radius": "1.77778px",
+   "h": 98,
+   "above": false
+  },
+  {
+   "text": "Newsletter Signup",
+   "bg": "rgb(243, 241, 236)",
+   "color": "rgb(31, 42, 68)",
+   "radius": "1.77778px",
+   "h": 98,
+   "above": false
+  },
+  {
+   "text": "Accept",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(31, 42, 68)",
+   "radius": "0px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "Reject",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(31, 42, 68)",
+   "radius": "0px",
+   "h": 40,
+   "above": true
+  }
+ ],
+ "prices": [
+  "$75,250",
+  "$115,500",
+  "$110,500",
+  "$16,500"
+ ],
+ "forms": [],
+ "images": {
+  "count": 26,
+  "withAlt": 23,
+  "lazy": 21,
+  "svgInline": 56,
+  "video": 1,
+  "sample": [
+   {
+    "src": "https://white-desert.com/_next/image?url=%2Fimages%2FWhiteDesertAntarcticaActivities02.jpg&w=640&q=75",
+    "w": 168,
+    "h": 190,
+    "alt": "Video preview"
+   },
+   {
+    "src": "https://white-desert.com/_next/image?url=%2Fimages%2Fcloud-1-cropped.png&w=1920&q=75",
+    "w": 1280,
+    "h": 800,
+    "alt": "Clouds overlay"
+   },
+   {
+    "src": "https://white-desert.com/_next/image?url=%2Fimages%2Fcloud-2-full.png&w=1920&q=75",
+    "w": 1280,
+    "h": 800,
+    "alt": "Clouds overlay 2"
+   },
+   {
+    "src": "https://white-desert.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fkq9qn5zn%2Fproduction%2F1a56d4190cee89b1fa408978753d1558a50d",
+    "w": 1280,
+    "h": 1200,
+    "alt": ""
+   },
+   {
+    "src": "https://white-desert.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fkq9qn5zn%2Fproduction%2F16add1ee0bdc16862dc37b826abb1600887e",
+    "w": 640,
+    "h": 680,
+    "alt": "Baby Penguins & Blue Tunnels"
+   },
+   {
+    "src": "https://white-desert.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fkq9qn5zn%2Fproduction%2Ffc3d4887c37b05526119edbc5db9d18a0b03",
+    "w": 640,
+    "h": 680,
+    "alt": "South Pole & Penguins"
+   },
+   {
+    "src": "https://white-desert.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fkq9qn5zn%2Fproduction%2F545ecd31bdf0cdd5605316894111fb0f197e",
+    "w": 640,
+    "h": 680,
+    "alt": "South Pole & Blue Rivers"
+   },
+   {
+    "src": "https://white-desert.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fkq9qn5zn%2Fproduction%2F0554de84a6e2cfa68bff6d38a7d7e1c97565",
+    "w": 640,
+    "h": 680,
+    "alt": "The Long Stay"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Oswald",
+  "headingPx": 228,
+  "headingWeight": "400",
+  "headingTransform": "uppercase",
+  "body": "Cardinal Classic Long",
+  "bodyPx": 16,
+  "mono": [],
+  "ratio": 14.3
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(31, 42, 68)",
+  "link": "rgb(255, 255, 255)",
+  "primaryCta": "rgba(31, 42, 68, 0.2)"
+ },
+ "surface": {
+  "radii": [
+   "1.77778px x11",
+   "2px x8",
+   "5.33333px x5",
+   "3.55555px x1"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 65,
+  "cssAnimationRules": 8,
+  "keyframes": 6,
+  "keyframeNames": [
+   "page-exit",
+   "page-enter",
+   "reveal-opacity",
+   "reveal-transform",
+   "fadeIn",
+   "pulsed"
+  ],
+  "transitionProps": [
+   "opacity x11",
+   "none x3",
+   "transform x3",
+   "pointer-events x2"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 0,
+  "libs": [
+   "Lenis/Locomotive"
+  ],
+  "videoAutoplay": 1,
+  "stickyElements": 3,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "Experience",
+    "changes": {
+     "backgroundColor": [
+      "rgba(31, 42, 68, 0.2)",
+      "rgb(255, 126, 21)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(255, 126, 21)"
+     ]
+    },
+    "transition": "0.3s cubic-bezier(0.5, 1, 0.89, 1)"
+   },
+   {
+    "el": "Operation",
+    "changes": {
+     "backgroundColor": [
+      "rgba(31, 42, 68, 0.2)",
+      "rgb(255, 126, 21)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(255, 126, 21)"
+     ]
+    },
+    "transition": "0.3s cubic-bezier(0.5, 1, 0.89, 1)"
+   },
+   {
+    "el": "About",
+    "changes": {
+     "backgroundColor": [
+      "rgba(31, 42, 68, 0.2)",
+      "rgb(255, 126, 21)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(255, 126, 21)"
+     ]
+    },
+    "transition": "0.3s cubic-bezier(0.5, 1, 0.89, 1)"
+   },
+   {
+    "el": "Rates",
+    "changes": {
+     "backgroundColor": [
+      "rgba(31, 42, 68, 0.15)",
+      "rgb(255, 126, 21)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(255, 126, 21)"
+     ]
+    },
+    "transition": "0.3s cubic-bezier(0.5, 1, 0.89, 1)"
+   },
+   {
+    "el": "Enquire",
+    "changes": {
+     "backgroundColor": [
+      "rgba(31, 42, 68, 0.15)",
+      "rgb(255, 126, 21)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(255, 126, 21)"
+     ]
+    },
+    "transition": "0.3s cubic-bezier(0.5, 1, 0.89, 1)"
+   },
+   {
+    "el": "Watch Film",
+    "changes": {
+     "borderColor": [
+      "rgba(255, 255, 255, 0.2) rgb(255, 255, 255)",
+      "rgba(255, 255, 255, 0) rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "0.3s cubic-bezier(0.5, 1, 0.89, 1)"
+   },
+   {
+    "el": "Baby Penguins & Blue Tunnels\nUS $75,250\n",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "DIV.card-flick_image",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "stack": {
+  "generator": "",
+  "detected": [
+   "Next.js"
+  ],
+  "jsonLd": [
+   "Organization, WebSite, ImageObject, WebPage"
+  ]
+ },
+ "seo": {
+  "keywordsMeta": "",
+  "canonical": "https://white-desert.com/",
+  "hreflang": [],
+  "ogTitle": "Luxury Adventures in Antarctica | White Desert"
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 80,
+  "stickyBottom": true
+ }
+}
