@@ -1,6 +1,6 @@
 ---
 name: dk-motion-charts-icons
-description: Motion presets, chart types, and icon system. Use when user asks for animation, motion, Motion.dev, GSAP, transition, easing, chart, grafik, dashboard chart, bar chart, line chart, donut, or icons, ikon apa, icon pack, Lucide, Phosphor. Use when building dashboards, data screens, or animated interactions. Do NOT trigger for static layout alone.
+description: Motion presets, chart types, and icon system. Use when user asks for animation, motion, Motion.dev, Lenis, smooth scroll, GSAP, transition, easing, chart, grafik, dashboard chart, bar chart, line chart, donut, or icons, ikon apa, icon pack, Lucide, Phosphor. Use when building dashboards, data screens, or animated interactions. Do NOT trigger for static layout alone.
 ---
 
 # DK Motion + Charts + Icons
@@ -31,6 +31,14 @@ Library utama untuk animasi di app React VibeDesign: paket `motion` (gratis, sud
 - Non-React / HTML hasil generate: `import { animate, inView, scroll, stagger, hover, press } from "https://cdn.jsdelivr.net/npm/motion@latest/+esm"` (ESM) atau `motion/mini` (~2 KB, WAAPI). Tetap sediakan CSS fallback + blok `prefers-reduced-motion` agar HF9 lolos.
 - Default transform/opacity (pengecualian blur/clip-path di atas); durasi & easing ikut aturan di bawah (`ease: [0.16, 1, 0.3, 1]`). Reduced motion: `useReducedMotion()` atau `MotionConfig reducedMotion="user"`.
 - Motion+ (Cursor, AnimateNumber, Ticker, Carousel) berbayar dan butuh token lisensi: jangan dipakai tanpa izin user.
+
+### Smooth scroll (Lenis)
+Pasangan Motion untuk halaman bergaya editorial/hospitality/agensi: scroll berinersia (meluncur, melambat pelan, tidak berhenti mendadak). Wajib dipakai bila referensi teramati memakainya (`observe.py` mencetak "Lenis/Locomotive" di Stack) atau user meminta scroll "fluid". Paket `lenis` (gratis, sudah di package.json).
+- React: `import Lenis from "lenis"`; HTML: `const { default: Lenis } = await import("https://cdn.jsdelivr.net/npm/lenis@1/+esm")`.
+- Pola: `const lenis = new Lenis({ lerp: 0.075, wheelMultiplier: 0.9, smoothWheel: true }); const raf = t => { lenis.raf(t); requestAnimationFrame(raf) }; requestAnimationFrame(raf)`. Sentuhan tetap native (jangan `syncTouch` kecuali perlu).
+- `scroll()` Motion tetap bisa dipakai karena Lenis memicu event scroll asli; sticky/pinned section berjalan normal.
+- Anchor `#id`: cegat klik lalu `lenis.scrollTo(el, { offset: -tinggiHeader, duration: 1.6 })`. Dialog/menu modal: `lenis.stop()` saat buka, `lenis.start()` saat tutup. CSS: `html.lenis, html.lenis body{height:auto} .lenis.lenis-smooth{scroll-behavior:auto!important} .lenis.lenis-stopped{overflow:hidden}`.
+- Matikan (jangan dibuat) bila `prefers-reduced-motion: reduce`; bungkus import dalam try/catch sehingga scroll native tetap jalan bila CDN gagal.
 
 ### Tier
 - Subtle: fade, geser tipis 8-12px, skala lembut 0,98-1,0. Untuk data, keuangan, kesehatan.
