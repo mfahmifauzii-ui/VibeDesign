@@ -19,7 +19,7 @@ python3 SKILLS/dk-core/scripts/search.py "card hover" --domain motion
 ### Aturan
 - Tier datang dari motion-sets.csv menurut kategori produk (design-system mencetaknya): Subtle untuk fintech/kesehatan/hukum dan sejenisnya, Standard untuk SaaS/e-commerce/edtech dan sisanya, Complex untuk gaming/acara/agensi (satu momen sinematik per halaman).
 - **Motion wajib di setiap halaman yang dibuat**: setiap preset di MASTER.md bagian 9 harus ada di halaman. Satu file HTML tanpa bundler: implementasikan dengan CSS `transition`/`@keyframes` + `IntersectionObserver` kecil, pakai `css_fallback` sebagai panduan dan `gsap_code` sebagai acuan nilai. scan.py HF9 menggagalkan halaman dengan kurang dari 3 transition, tanpa animasi masuk, atau tanpa blok `prefers-reduced-motion`.
-- Animasikan HANYA transform / opacity. Jangan animasikan properti layout (width/height/top/left) demi performa.
+- Default animasikan transform / opacity. Jangan animasikan properti layout (width/height/top/left) demi performa. Pengecualian terkontrol: `filter: blur` (teks/foto yang sedang masuk, sebentar) dan `clip-path`/radius/mask (kapsul, lengkung, kata bermasker) boleh bila ada referensi nyata; catat sebagai `Keputusan motion: ... <- bukti: ...` di MASTER.md, uji di HP kelas menengah, dan jadikan fade pendek di reduced-motion. Preset di CSV adalah titik awal, bukan pagar.
 - Hormati prefers-reduced-motion: sediakan versi ringan, tanpa parallax / tanpa gerak berat yang berjalan sendiri.
 - Durasi: 150-300ms untuk umpan balik UI, 300-500ms untuk transisi tampilan. Jangan 1000ms+ untuk umpan balik tombol.
 - Easing: pakai easing token. Default tenang: cubic-bezier(0.16, 1, 0.3, 1). Jangan pegas memantul untuk mewah/fintech/hukum.
@@ -29,7 +29,7 @@ python3 SKILLS/dk-core/scripts/search.py "card hover" --domain motion
 Library utama untuk animasi di app React VibeDesign: paket `motion` (gratis, sudah terpasang di package.json). Acuan nilai tetap dari motion.csv; terjemahkan `gsap_code` ke Motion, bukan menambah GSAP.
 - React: `import { motion, AnimatePresence, useReducedMotion } from "motion/react"`. Masuk: `initial/whileInView/viewport={{ once: true }}`; hover/press: `whileHover/whileTap`; FLIP & reorder: prop `layout`; keluar: `AnimatePresence`.
 - Non-React / HTML hasil generate: `import { animate, inView, scroll, stagger, hover, press } from "https://cdn.jsdelivr.net/npm/motion@latest/+esm"` (ESM) atau `motion/mini` (~2 KB, WAAPI). Tetap sediakan CSS fallback + blok `prefers-reduced-motion` agar HF9 lolos.
-- Hanya animasikan transform/opacity; durasi & easing ikut aturan di bawah (`ease: [0.16, 1, 0.3, 1]`). Reduced motion: `useReducedMotion()` atau `MotionConfig reducedMotion="user"`.
+- Default transform/opacity (pengecualian blur/clip-path di atas); durasi & easing ikut aturan di bawah (`ease: [0.16, 1, 0.3, 1]`). Reduced motion: `useReducedMotion()` atau `MotionConfig reducedMotion="user"`.
 - Motion+ (Cursor, AnimateNumber, Ticker, Carousel) berbayar dan butuh token lisensi: jangan dipakai tanpa izin user.
 
 ### Tier

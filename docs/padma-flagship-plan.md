@@ -118,10 +118,10 @@ Catatan: 3 video Casa Momo direkam di HP (titik abu-abu yang terlihat adalah ind
 4. **Build** mobile-first satu halaman, audit `scan.py` target 0 Hard-Fail.
 5. **Ubud** menyusul dengan template sama dan token hijau.
 
-## 6. Keputusan yang saya butuhkan
-1. Setuju moodboard dibenahi (2.1) dan warna Gold/Stone dikoreksi (2.4)?
-2. Momen besar: kata **HOME** atau **RETURN**?
-3. Fakta Semarang dan Karawang untuk jangkar indera (2.2).
-4. URL `padmahotels.com/ubud` atau sub-domain?
-5. Foto/video asli Padma sudah ada, atau build awal pakai placeholder?
-6. Boleh pengecualian blur/`clip-path` di aturan motion skill (4.3)?
+## 6. Keputusan (terkunci)
+1. Moodboard flagship dibenahi, Gold/Stone dikoreksi: setuju.
+2. Momen besar: **HOME**.
+3. Jangkar indera Semarang/Karawang: belum ada fakta; build memakai placeholder netral ("TBD") sampai diisi.
+4. URL: `padmahotels.com/ubud`.
+5. Aset: placeholder (bukan untuk rilis).
+6. Pengecualian blur/`clip-path`: sudah masuk template MASTER.md dan skill.
