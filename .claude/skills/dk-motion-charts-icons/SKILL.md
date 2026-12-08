@@ -1,6 +1,6 @@
 ---
 name: dk-motion-charts-icons
-description: Motion presets, chart types, and icon system. Use when user asks for animation, motion, GSAP, transition, easing, chart, grafik, dashboard chart, bar chart, line chart, donut, or icons, ikon apa, icon pack, Lucide, Phosphor. Use when building dashboards, data screens, or animated interactions. Do NOT trigger for static layout alone.
+description: Motion presets, chart types, and icon system. Use when user asks for animation, motion, Motion.dev, GSAP, transition, easing, chart, grafik, dashboard chart, bar chart, line chart, donut, or icons, ikon apa, icon pack, Lucide, Phosphor. Use when building dashboards, data screens, or animated interactions. Do NOT trigger for static layout alone.
 ---
 
 # DK Motion + Charts + Icons
@@ -18,12 +18,19 @@ python3 SKILLS/dk-core/scripts/search.py "card hover" --domain motion
 
 ### Aturan
 - Tier datang dari motion-sets.csv menurut kategori produk (design-system mencetaknya): Subtle untuk fintech/kesehatan/hukum dan sejenisnya, Standard untuk SaaS/e-commerce/edtech dan sisanya, Complex untuk gaming/acara/agensi (satu momen sinematik per halaman).
-- **Motion wajib di setiap halaman yang dibuat**: setiap preset di MASTER.md bagian 9 harus ada di halaman. Satu file HTML tidak memuat GSAP, jadi implementasikan dengan CSS `transition`/`@keyframes` + `IntersectionObserver` kecil, pakai `css_fallback` sebagai panduan dan `gsap_code` sebagai acuan nilai. scan.py HF9 menggagalkan halaman dengan kurang dari 3 transition, tanpa animasi masuk, atau tanpa blok `prefers-reduced-motion`.
+- **Motion wajib di setiap halaman yang dibuat**: setiap preset di MASTER.md bagian 9 harus ada di halaman. Satu file HTML tanpa bundler: implementasikan dengan CSS `transition`/`@keyframes` + `IntersectionObserver` kecil, pakai `css_fallback` sebagai panduan dan `gsap_code` sebagai acuan nilai. scan.py HF9 menggagalkan halaman dengan kurang dari 3 transition, tanpa animasi masuk, atau tanpa blok `prefers-reduced-motion`.
 - Animasikan HANYA transform / opacity. Jangan animasikan properti layout (width/height/top/left) demi performa.
 - Hormati prefers-reduced-motion: sediakan versi ringan, tanpa parallax / tanpa gerak berat yang berjalan sendiri.
 - Durasi: 150-300ms untuk umpan balik UI, 300-500ms untuk transisi tampilan. Jangan 1000ms+ untuk umpan balik tombol.
 - Easing: pakai easing token. Default tenang: cubic-bezier(0.16, 1, 0.3, 1). Jangan pegas memantul untuk mewah/fintech/hukum.
 - Cuplikan GSAP di CSV memuat catatan framework + Do/Dont + catatan performa. Pakai itu, JANGAN menulis GSAP dari ingatan.
+
+### Motion (motion.dev)
+Library utama untuk animasi di app React VibeDesign: paket `motion` (gratis, sudah terpasang di package.json). Acuan nilai tetap dari motion.csv; terjemahkan `gsap_code` ke Motion, bukan menambah GSAP.
+- React: `import { motion, AnimatePresence, useReducedMotion } from "motion/react"`. Masuk: `initial/whileInView/viewport={{ once: true }}`; hover/press: `whileHover/whileTap`; FLIP & reorder: prop `layout`; keluar: `AnimatePresence`.
+- Non-React / HTML hasil generate: `import { animate, inView, scroll, stagger, hover, press } from "https://cdn.jsdelivr.net/npm/motion@latest/+esm"` (ESM) atau `motion/mini` (~2 KB, WAAPI). Tetap sediakan CSS fallback + blok `prefers-reduced-motion` agar HF9 lolos.
+- Hanya animasikan transform/opacity; durasi & easing ikut aturan di bawah (`ease: [0.16, 1, 0.3, 1]`). Reduced motion: `useReducedMotion()` atau `MotionConfig reducedMotion="user"`.
+- Motion+ (Cursor, AnimateNumber, Ticker, Carousel) berbayar dan butuh token lisensi: jangan dipakai tanpa izin user.
 
 ### Tier
 - Subtle: fade, geser tipis 8-12px, skala lembut 0,98-1,0. Untuk data, keuangan, kesehatan.
