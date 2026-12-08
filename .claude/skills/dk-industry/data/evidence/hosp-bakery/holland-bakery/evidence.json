@@ -1,0 +1,620 @@
+{
+ "url": "https://www.hollandbakery.co.id",
+ "slug": "www-hollandbakery-co-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Holland Bakery",
+ "description": "",
+ "lang": "en",
+ "docHeight": 8080,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "nav",
+   "cls": "navbar navbar-expand-lg navbar-holland ",
+   "top": 0,
+   "height": 70,
+   "heading": "",
+   "words": 12,
+   "images": 1,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 10,
+   "buttons": 13
+  },
+  {
+   "i": 1,
+   "tag": "header",
+   "cls": "",
+   "top": 93,
+   "height": 394,
+   "heading": "",
+   "words": 1,
+   "images": 10,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 5,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "container-fluid ",
+   "top": 517,
+   "height": 1592,
+   "heading": "Shop By Categories",
+   "words": 22,
+   "images": 11,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 55,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "container-fluid product-home",
+   "top": 2108,
+   "height": 1508,
+   "heading": "Featured Menu",
+   "words": 150,
+   "images": 12,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 60,
+   "buttons": 12
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "s-promo container-fluid hidden-sm-down",
+   "top": 3616,
+   "height": 698,
+   "heading": "Special Promo",
+   "words": 6,
+   "images": 10,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "container-fluid",
+   "top": 4354,
+   "height": 876,
+   "heading": "Choose Your Moment",
+   "words": 14,
+   "images": 7,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 30,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "ig-feed container-fluid p-0 mt-5 hidden-sm-down",
+   "top": 5279,
+   "height": 427,
+   "heading": "",
+   "words": 25,
+   "images": 9,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 10,
+   "buttons": 0
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "container-fluid ig-user hidden-sm-down",
+   "top": 5745,
+   "height": 556,
+   "heading": "What They Said",
+   "words": 568,
+   "images": 32,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 112,
+   "buttons": 0
+  },
+  {
+   "i": 8,
+   "tag": "section",
+   "cls": "container-fluid news-promo hidden-sm-down",
+   "top": 6341,
+   "height": 1387,
+   "heading": "News",
+   "words": 211,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 12,
+   "buttons": 3
+  },
+  {
+   "i": 9,
+   "tag": "footer",
+   "cls": "container-fluid",
+   "top": 7878,
+   "height": 202,
+   "heading": "",
+   "words": 15,
+   "images": 5,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 10,
+   "tag": "div",
+   "cls": "hbw-root is-lead-gated",
+   "top": 8,
+   "height": 772,
+   "heading": "Sebelum memulai chat",
+   "words": 33,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 6
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "Shop By Categories",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Featured Menu",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Special Promo",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Choose Your Moment",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "COFFEE BREAK",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "GATHERING",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "SNACKS",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "DESSERT",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "BIRTHDAY",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "BREAKFAST",
+   "px": 28
+  },
+  {
+   "tag": "h2",
+   "text": "What They Said",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "News",
+   "px": 32
+  }
+ ],
+ "nav": [
+  "Menu",
+  "Social",
+  "Store",
+  "News & Promo",
+  "Choose Your Moment",
+  "FAQ",
+  "About Us"
+ ],
+ "ctas": [
+  {
+   "text": "add to cart",
+   "bg": "rgb(229, 66, 38)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 35,
+   "above": false
+  },
+  {
+   "text": "add to cart",
+   "bg": "rgb(229, 66, 38)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 35,
+   "above": false
+  },
+  {
+   "text": "add to cart",
+   "bg": "rgb(229, 66, 38)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 35,
+   "above": false
+  },
+  {
+   "text": "add to cart",
+   "bg": "rgb(229, 66, 38)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 35,
+   "above": false
+  },
+  {
+   "text": "add to cart",
+   "bg": "rgb(229, 66, 38)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 35,
+   "above": false
+  },
+  {
+   "text": "add to cart",
+   "bg": "rgb(229, 66, 38)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 35,
+   "above": false
+  },
+  {
+   "text": "add to cart",
+   "bg": "rgb(229, 66, 38)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 35,
+   "above": false
+  },
+  {
+   "text": "add to cart",
+   "bg": "rgb(229, 66, 38)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 35,
+   "above": false
+  },
+  {
+   "text": "add to cart",
+   "bg": "rgb(229, 66, 38)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 35,
+   "above": false
+  },
+  {
+   "text": "add to cart",
+   "bg": "rgb(229, 66, 38)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 35,
+   "above": false
+  },
+  {
+   "text": "add to cart",
+   "bg": "rgb(229, 66, 38)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 35,
+   "above": false
+  },
+  {
+   "text": "add to cart",
+   "bg": "rgb(229, 66, 38)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 35,
+   "above": false
+  },
+  {
+   "text": "Read More",
+   "bg": "rgb(229, 66, 38)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 38,
+   "above": false
+  },
+  {
+   "text": "Read More",
+   "bg": "rgb(229, 66, 38)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 38,
+   "above": false
+  },
+  {
+   "text": "Read More",
+   "bg": "rgb(229, 66, 38)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 38,
+   "above": false
+  }
+ ],
+ "prices": [
+  "Rp. 21.400",
+  "Rp. 19.500",
+  "Rp. 19.600",
+  "Rp. 17.900",
+  "Rp. 20.100",
+  "Rp. 18.300",
+  "Rp. 28.400",
+  "Rp. 25.900",
+  "Rp. 31.700",
+  "Rp. 28.900",
+  "Rp. 20.700",
+  "Rp. 18.900",
+  "Rp. 16.700",
+  "Rp. 15.200",
+  "Rp. 13.300",
+  "Rp. 12.100",
+  "Rp. 17.000",
+  "Rp. 15.500",
+  "Rp. 12.500",
+  "Rp. 11.400"
+ ],
+ "forms": [],
+ "images": {
+  "count": 90,
+  "withAlt": 69,
+  "lazy": 0,
+  "svgInline": 2,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://www.hollandbakery.co.id/addons/default/themes/holland/img/logo-new.jpg",
+    "w": 105,
+    "h": 50,
+    "alt": ""
+   },
+   {
+    "src": "https://www.hollandbakery.co.id/uploads/banner/image/a905e7baf2783682b7c4b12171e3678f.jpeg",
+    "w": 1280,
+    "h": 394,
+    "alt": "desktop Home Banner"
+   },
+   {
+    "src": "https://www.hollandbakery.co.id/uploads/banner/image/88895b4a4e5f3e82a6d2e723eb3be60a.jpeg",
+    "w": 1280,
+    "h": 394,
+    "alt": "desktop Home Banner"
+   },
+   {
+    "src": "https://www.hollandbakery.co.id/uploads/katalog/image/241ff6387e4bcec28ef2b102d63c688c.jpeg",
+    "w": 295,
+    "h": 198,
+    "alt": "Card image"
+   },
+   {
+    "src": "https://www.hollandbakery.co.id/uploads/katalog/image/b80efe104d597f69e43a2879c3eead71.jpg",
+    "w": 295,
+    "h": 295,
+    "alt": "Card image"
+   },
+   {
+    "src": "https://www.hollandbakery.co.id/uploads/katalog/image/7215eae81dce219eeba8a4a665f9fd3a.jpg",
+    "w": 295,
+    "h": 295,
+    "alt": "Card image"
+   },
+   {
+    "src": "https://www.hollandbakery.co.id/uploads/katalog/image/e16399ea085bc5edccce945d8a4d61d8.jpg",
+    "w": 295,
+    "h": 295,
+    "alt": "Card image"
+   },
+   {
+    "src": "https://www.hollandbakery.co.id/uploads/katalog/image/a7ed05f947ce512234c71639eaa2d4a9.jpg",
+    "w": 295,
+    "h": 295,
+    "alt": "Card image"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "playballs",
+  "headingPx": 49,
+  "headingWeight": "500",
+  "headingTransform": "none",
+  "body": "halvetica-md",
+  "bodyPx": 13,
+  "mono": [],
+  "ratio": 3.8
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(33, 37, 41)",
+  "link": "rgb(230, 66, 39)",
+  "primaryCta": "rgb(229, 66, 38)"
+ },
+ "surface": {
+  "radii": [
+   "3px x11",
+   "4px x10",
+   "3px 3px 0px 0px x10",
+   "100% x5"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 47,
+  "cssAnimationRules": 13,
+  "keyframes": 19,
+  "keyframeNames": [
+   "progress-bar-stripes",
+   "progress-bar-stripes",
+   "fadeOut",
+   "fadeOut",
+   "fadeOut",
+   "fadeOut",
+   "loader",
+   "mouse",
+   "mouse",
+   "rotate-center",
+   "rotate-center",
+   "fb_transform"
+  ],
+  "transitionProps": [
+   "opacity x18",
+   "border-color x7",
+   "box-shadow x7",
+   "all x7"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 4,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 1,
+  "scrollRevealElements": 2,
+  "hoverProbe": [
+   {
+    "el": "A.navbar-brand-holland",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(230, 66, 39)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(230, 66, 39)"
+     ],
+     "textDecorationLine": [
+      "none",
+      "underline"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Social",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(230, 66, 39)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(230, 66, 39)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Store",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(230, 66, 39)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(230, 66, 39)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "News & Promo",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(230, 66, 39)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(230, 66, 39)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Choose Your Moment",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(230, 66, 39)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(230, 66, 39)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "FAQ",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(230, 66, 39)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(230, 66, 39)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "About Us",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(230, 66, 39)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(230, 66, 39)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "A.nav-link active",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(230, 66, 39)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(230, 66, 39)"
+     ]
+    },
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 24,
+  "stickyBottom": false
+ }
+}

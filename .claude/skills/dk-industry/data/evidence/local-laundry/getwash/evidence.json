@@ -1,0 +1,733 @@
+{
+ "url": "https://getwashlaundry.id/en",
+ "slug": "getwashlaundry-id-en",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "The Best Dry Cleaner & Laundry in Indonesia | Getwash",
+ "description": "Garment care, refined. Getwash offers 50+ services, advanced equipment, eco-friendly laundry, and complimentary pick-up and delivery across Indonesia",
+ "lang": "en",
+ "docHeight": 6626,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "section",
+   "cls": "mx-auto max-w-7xl px-4 py-8",
+   "top": 3229,
+   "height": 374,
+   "heading": "What They Say About Getwash Laundry",
+   "words": 931,
+   "images": 13,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 13
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "bg-white px-4 py-6 dark:bg-card md:py-10",
+   "top": 3604,
+   "height": 371,
+   "heading": "Where's your laundry right now?",
+   "words": 38,
+   "images": 0,
+   "svgs": 8,
+   "bgImage": false,
+   "cards": 9,
+   "buttons": 1
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "bg-white px-4 py-6 dark:bg-card md:py-10",
+   "top": 4410,
+   "height": 397,
+   "heading": "Find your nearest outlet",
+   "words": 26,
+   "images": 0,
+   "svgs": 13,
+   "bgImage": false,
+   "cards": 3,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "footer",
+   "cls": "bg-white dark:bg-card",
+   "top": 6124,
+   "height": 502,
+   "heading": "Services",
+   "words": 96,
+   "images": 8,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 32,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Getwash Laundry One Stop Solution For All Cleaning Needs",
+   "px": 31
+  },
+  {
+   "tag": "h2",
+   "text": "Why Choose Getwash Laundry?",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "7-Stage Complete Garment Care",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Guaranteed Quality",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Support from Professional Team",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Affordable Pricing",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Family Safe",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Efficiency in Time, Water & Electricity",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Convenient Online Tracking",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Best After Sales Support",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "Getwash Laundry Services",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Dry Cleaning",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Wet Cleaning",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Express Laundry",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Signature Shoe Care",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Bedcover Cleaning",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Curtains Cleaning",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Maison de Bag",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Laundry B2B",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "Getwash Laundry Products",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Seitz - Blutol",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Seitz - Ferrol",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Seitz - Quickol",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Seitz - Lacol",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Seitz - Purasol",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Seitz - Colorsol",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "Discover Our Expert Laundry Process",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Item Collection",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Inspection",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Documentation",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Stain Treatment",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Cleaning Process",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Drying",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Pressing",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Hand Finishing",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Final QC",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Packaging",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Delivery",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "Our Customers",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "What They Say About Getwash Laundry",
+   "px": 24
+  }
+ ],
+ "nav": [
+  "Home",
+  "About",
+  "Services",
+  "Products",
+  "Business",
+  "Tracking",
+  "Contact"
+ ],
+ "ctas": [
+  {
+   "text": "🇺🇸",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(27, 25, 24)",
+   "radius": "4.4px",
+   "h": 26,
+   "above": true
+  },
+  {
+   "text": "Toggle theme",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(27, 25, 24)",
+   "radius": "4.4px",
+   "h": 29,
+   "above": true
+  },
+  {
+   "text": "Login",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(27, 25, 24)",
+   "radius": "4.4px",
+   "h": 29,
+   "above": true
+  },
+  {
+   "text": "Laundry Now",
+   "bg": "rgb(249, 75, 31)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "9999px",
+   "h": 42,
+   "above": true
+  },
+  {
+   "text": "Order via WhatsApp",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(249, 75, 31)",
+   "radius": "9999px",
+   "h": 42,
+   "above": true
+  },
+  {
+   "text": "View All",
+   "bg": "rgb(249, 75, 31)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "9999px",
+   "h": 32,
+   "above": false
+  },
+  {
+   "text": "View All",
+   "bg": "rgb(249, 75, 31)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "9999px",
+   "h": 32,
+   "above": false
+  },
+  {
+   "text": "Read More",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(249, 75, 31)",
+   "radius": "0px",
+   "h": 35,
+   "above": false
+  },
+  {
+   "text": "Read More",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(249, 75, 31)",
+   "radius": "0px",
+   "h": 35,
+   "above": false
+  },
+  {
+   "text": "Read More",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(249, 75, 31)",
+   "radius": "0px",
+   "h": 35,
+   "above": false
+  },
+  {
+   "text": "Read More",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(249, 75, 31)",
+   "radius": "0px",
+   "h": 35,
+   "above": false
+  },
+  {
+   "text": "Read More",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(249, 75, 31)",
+   "radius": "0px",
+   "h": 35,
+   "above": false
+  },
+  {
+   "text": "Read More",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(249, 75, 31)",
+   "radius": "0px",
+   "h": 35,
+   "above": false
+  },
+  {
+   "text": "Read More",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(249, 75, 31)",
+   "radius": "0px",
+   "h": 35,
+   "above": false
+  },
+  {
+   "text": "Read More",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(249, 75, 31)",
+   "radius": "0px",
+   "h": 35,
+   "above": false
+  },
+  {
+   "text": "Read More",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(249, 75, 31)",
+   "radius": "0px",
+   "h": 35,
+   "above": false
+  },
+  {
+   "text": "Read More",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(249, 75, 31)",
+   "radius": "0px",
+   "h": 35,
+   "above": false
+  },
+  {
+   "text": "Read More",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(249, 75, 31)",
+   "radius": "0px",
+   "h": 35,
+   "above": false
+  },
+  {
+   "text": "Read More",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(249, 75, 31)",
+   "radius": "0px",
+   "h": 35,
+   "above": false
+  },
+  {
+   "text": "Read More",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(249, 75, 31)",
+   "radius": "0px",
+   "h": 35,
+   "above": false
+  },
+  {
+   "text": "Track my order",
+   "bg": "rgb(249, 75, 31)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "32px",
+   "h": 32,
+   "above": false
+  },
+  {
+   "text": "What are Getwash's opening hours?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(27, 25, 24)",
+   "radius": "0px",
+   "h": 45,
+   "above": false
+  },
+  {
+   "text": "What services does Getwash offer?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(27, 25, 24)",
+   "radius": "0px",
+   "h": 45,
+   "above": false
+  },
+  {
+   "text": "How much do Getwash services cost?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(27, 25, 24)",
+   "radius": "0px",
+   "h": 45,
+   "above": false
+  }
+ ],
+ "prices": [
+  "Rp 45.000",
+  "Rp 30.000",
+  "Rp 50.000",
+  "Rp 300.000",
+  "Rp 35.000",
+  "Rp 350.000",
+  "Rp 10.000",
+  "Rp 1.250.000",
+  "Rp 750.000",
+  "Rp 1.700.000",
+  "Rp30,000",
+  "Rp45,000",
+  "Rp50,000",
+  "Rp70,000",
+  "Rp100,000",
+  "Rp350,000",
+  "Rp10,000",
+  "Rp15,000",
+  "Rp300,000,",
+  "Rp70,000,"
+ ],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "email",
+     "name": "email",
+     "ph": "Enter your email",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": ""
+  }
+ ],
+ "images": {
+  "count": 106,
+  "withAlt": 84,
+  "lazy": 103,
+  "svgInline": 409,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://getwashlaundry.id/_next/image?url=%2Flogo-light.webp&w=384&q=75",
+    "w": 148,
+    "h": 22,
+    "alt": "Getwash Laundry"
+   },
+   {
+    "src": "https://getwashlaundry.id/_next/image?url=https%3A%2F%2Fcdn.getwashlaundry.id%2Fhomepage%2Fbanner%2Fa24e7875d8c34948.webp&w=828&q=75",
+    "w": 449,
+    "h": 161,
+    "alt": "Banner 1"
+   },
+   {
+    "src": "https://getwashlaundry.id/_next/image?url=https%3A%2F%2Fcdn.getwashlaundry.id%2Fhomepage%2Fbanner%2Fcb5abbb0f64eb60c.webp&w=828&q=75",
+    "w": 503,
+    "h": 181,
+    "alt": "Banner 2"
+   },
+   {
+    "src": "https://getwashlaundry.id/_next/image?url=https%3A%2F%2Fcdn.getwashlaundry.id%2Fhomepage%2Fbanner%2Fcac0f8688c9497d4.webp&w=828&q=75",
+    "w": 611,
+    "h": 219,
+    "alt": "Banner 3"
+   },
+   {
+    "src": "https://getwashlaundry.id/_next/image?url=https%3A%2F%2Fcdn.getwashlaundry.id%2Fhomepage%2Fbanner%2F92f45a018c3d5d9e.webp&w=828&q=75",
+    "w": 503,
+    "h": 181,
+    "alt": "Banner 4"
+   },
+   {
+    "src": "https://getwashlaundry.id/_next/image?url=https%3A%2F%2Fcdn.getwashlaundry.id%2Fhomepage%2Fbanner%2F88e51139b43ff14b.webp&w=828&q=75",
+    "w": 449,
+    "h": 161,
+    "alt": "Banner 5"
+   },
+   {
+    "src": "https://getwashlaundry.id/_next/image?url=https%3A%2F%2Fcdn.getwashlaundry.id%2Fhomepage%2Fbanner%2F0b132105b2cb403c.webp&w=828&q=75",
+    "w": 449,
+    "h": 161,
+    "alt": "Banner 6"
+   },
+   {
+    "src": "https://getwashlaundry.id/icons/quality-badge.svg",
+    "w": 19,
+    "h": 19,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "DM Sans",
+  "headingPx": 31,
+  "headingWeight": "700",
+  "headingTransform": "none",
+  "body": "DM Sans",
+  "bodyPx": 13,
+  "mono": [],
+  "ratio": 2.4
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 235, 230)",
+  "bodyText": "rgb(27, 25, 24)",
+  "link": "rgb(27, 25, 24)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "6.4px x32",
+   "19.2px x14",
+   "9999px x10",
+   "24px x8"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0 x29"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 31,
+  "cssAnimationRules": 38,
+  "keyframes": 33,
+  "keyframeNames": [
+   "pulse",
+   "spin",
+   "enter",
+   "exit",
+   "outlet-pin-float",
+   "outlet-pulse",
+   "hero-truck-trip",
+   "hero-pickup-arrive",
+   "hero-float",
+   "track-up",
+   "track-shake",
+   "track-fade"
+  ],
+  "transitionProps": [
+   "opacity x12",
+   "transform x12",
+   "box-shadow x7",
+   "background-color x5"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 0,
+  "libs": [
+   "Lenis/Locomotive"
+  ],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 17,
+  "hoverProbe": [
+   {
+    "el": "A.flex h-10 items-center",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "🇺🇸",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(232, 212, 221)"
+     ],
+     "color": [
+      "rgb(27, 25, 24)",
+      "rgb(40, 37, 36)"
+     ]
+    },
+    "transition": "0.2s cubic-bezier(0.4, 0, 0.2, 1)"
+   },
+   {
+    "el": "Login",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(232, 212, 221)"
+     ],
+     "color": [
+      "rgb(27, 25, 24)",
+      "rgb(40, 37, 36)"
+     ]
+    },
+    "transition": "0.2s cubic-bezier(0.4, 0, 0.2, 1)"
+   },
+   {
+    "el": "Pickup & Delivery Service\nGetwash Laundr",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "DIV.relative mx-auto w-full max-w-",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Laundry Now",
+    "changes": {
+     "transform": [
+      "none",
+      "matrix(1, 0, 0, 1, 0, -4)"
+     ],
+     "boxShadow": [
+      "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 1px 3px 0px, rgba(0, 0, 0, 0.1) 0px 1px 2px -1px",
+      "rgba(0, 0, 0, 0.25) 0px 14px 28px -14px"
+     ],
+     "backgroundColor": [
+      "rgb(249, 75, 31)",
+      "rgba(249, 75, 31, 0.9)"
+     ]
+    },
+    "transition": "transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s cubic-bezier(0."
+   },
+   {
+    "el": "Order via WhatsApp",
+    "changes": {
+     "transform": [
+      "none",
+      "matrix(1, 0, 0, 1, 0, -4)"
+     ],
+     "boxShadow": [
+      "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.05) 0px 1px 2px 0px",
+      "rgba(0, 0, 0, 0.25) 0px 14px 28px -14px"
+     ],
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(232, 212, 221)"
+     ],
+     "color": [
+      "rgb(249, 75, 31)",
+      "rgb(40, 37, 36)"
+     ]
+    },
+    "transition": "transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s cubic-bezier(0."
+   },
+   {
+    "el": "7-Stage Complete Garment Care\n\nMeticulou",
+    "changes": {
+     "transform": [
+      "none",
+      "matrix(1, 0, 0, 1, 0, -4)"
+     ],
+     "boxShadow": [
+      "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.1) 0px 2px 4px -2px",
+      "rgba(0, 0, 0, 0.25) 0px 14px 28px -14px"
+     ]
+    },
+    "transition": "transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s cubic-bezier(0."
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 19,
+  "stickyBottom": true
+ }
+}

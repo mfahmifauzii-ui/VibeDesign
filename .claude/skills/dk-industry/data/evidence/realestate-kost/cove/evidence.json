@@ -1,0 +1,753 @@
+{
+ "url": "https://www.cove.id",
+ "slug": "www-cove-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Sewa Kost Eksklusif – Cove",
+ "description": "Hunian di kawasan strategis dengan kontrak yang fleksibel, praktis, dan akses komunitas tak terbatas. Temukan kost eksklusif idaman Anda bersama Cove sekarang juga!",
+ "lang": "id",
+ "docHeight": 9578,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "relative bg-neutral-100",
+   "top": 140,
+   "height": 640,
+   "heading": "",
+   "words": 23,
+   "images": 2,
+   "svgs": 6,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 5
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "desktop:w-[1040px] relative mx-auto flex rounded-b-3xl bg-wh",
+   "top": 780,
+   "height": 56,
+   "heading": "",
+   "words": 6,
+   "images": 0,
+   "svgs": 3,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "desktop:container tablet:mt-16 desktop:mt-20 mt-10",
+   "top": 916,
+   "height": 490,
+   "heading": "rasakan pengalaman co-living modern dan aesthetic",
+   "words": 21,
+   "images": 11,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "bg-cove-yellow/10 tablet:mt-16 tablet:py-16 desktop:mt-20 de",
+   "top": 1486,
+   "height": 609,
+   "heading": "cinta tempat tinggal Anda",
+   "words": 41,
+   "images": 10,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "tablet:mt-16 desktop:mt-20 desktop:flex desktop:gap-16 mt-10",
+   "top": 2175,
+   "height": 673,
+   "heading": "dapatkan penawaran terbaik kami",
+   "words": 743,
+   "images": 197,
+   "svgs": 105,
+   "bgImage": false,
+   "cards": 114,
+   "buttons": 152
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "bg-cove-yellow/10 tablet:mt-16 tablet:py-16 desktop:mt-20 de",
+   "top": 2928,
+   "height": 460,
+   "heading": "pilihan tepat sesuai gaya hidupmu",
+   "words": 17,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "relative mt-10 tablet:mt-16 desktop:mt-20",
+   "top": 3468,
+   "height": 312,
+   "heading": "pilihan properti untuk tiap budget",
+   "words": 51,
+   "images": 0,
+   "svgs": 6,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "bg-cove-yellow/10 tablet:mt-16 tablet:py-16 desktop:mt-20 de",
+   "top": 3860,
+   "height": 744,
+   "heading": "bertemu teman satu frekuensi",
+   "words": 92,
+   "images": 1,
+   "svgs": 9,
+   "bgImage": false,
+   "cards": 5,
+   "buttons": 3
+  },
+  {
+   "i": 8,
+   "tag": "section",
+   "cls": "tablet:mt-16 desktop:mt-20 desktop:flex desktop:gap-12 conta",
+   "top": 4684,
+   "height": 416,
+   "heading": "dapatkan teman baru dan berbagai benefit",
+   "words": 50,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 9,
+   "tag": "section",
+   "cls": "bg-cove-yellow/10 tablet:mt-16 tablet:py-16 desktop:mt-20 de",
+   "top": 5180,
+   "height": 748,
+   "heading": "ikuti kami",
+   "words": 841,
+   "images": 10,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 10,
+   "tag": "section",
+   "cls": "tablet:mt-16 desktop:mt-20 mt-10",
+   "top": 6008,
+   "height": 325,
+   "heading": "pertanyaan umum",
+   "words": 160,
+   "images": 0,
+   "svgs": 5,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 11,
+   "tag": "section",
+   "cls": "tablet:pb-16 desktop:pt-[5.5rem] tablet:mt-16 desktop:mt-20 ",
+   "top": 6413,
+   "height": 732,
+   "heading": "hunian praktis untuk karyawan",
+   "words": 65,
+   "images": 4,
+   "svgs": 9,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 12,
+   "tag": "section",
+   "cls": "tablet:py-20 bg-[url('/images/hero-section/home-cta.jpg')] b",
+   "top": 7145,
+   "height": 532,
+   "heading": "maksimalkan potensi properti Anda bersama Cove",
+   "words": 28,
+   "images": 0,
+   "svgs": 2,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 13,
+   "tag": "section",
+   "cls": "mt-10 tablet:mb-16 tablet:mt-16 desktop:mt-20",
+   "top": 7757,
+   "height": 300,
+   "heading": "media ternama yang meliput kami",
+   "words": 5,
+   "images": 9,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "rasakan pengalaman co-living modern dan aesthetic",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "cinta tempat tinggal Anda",
+   "px": 48
+  },
+  {
+   "tag": "h3",
+   "text": "Cove Estira",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Cove Zeidan House",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Cove Kiisa Residen",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Cove Art de Kost",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Cove Arunara",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Cove Limora",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Cove Svasa",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Cove Indrakila",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Cove Valtari",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "The Isvara by Cove",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "dapatkan penawaran terbaik kami",
+   "px": 48
+  },
+  {
+   "tag": "h3",
+   "text": "Cove Estira",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Cove Estira",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Cove Serayu Kencana",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Cove Zeidan House",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Cove Serayu Kencana",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Cove Zeidan House",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Cove Quary",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Cove Maya",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Cove Zeidan House",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Cove Veranda",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Cove Aira",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Cove Veranda",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Cove Zetland",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Cove Albi Living",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Cove Sanmara",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Cove Zetland",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Cove Aira",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Cove Sanmara",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Cove Puwista",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Cove Asaya Living",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "pilihan tepat sesuai gaya hidupmu",
+   "px": 48
+  },
+  {
+   "tag": "h3",
+   "text": "dengan kamar mandi luar",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "dengan kamar mandi dalam",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "kamar studio",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "unit apartemen",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "pilihan properti untuk tiap budget",
+   "px": 48
+  },
+  {
+   "tag": "h3",
+   "text": "basics",
+   "px": 16
+  }
+ ],
+ "nav": [
+  "cari hunian",
+  "lokasi",
+  "kenapa Cove",
+  "komunitas"
+ ],
+ "ctas": [
+  {
+   "text": "pemilik properti",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "oklch(0.439 0 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "per bulan",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "oklch(0.439 0 0)",
+   "radius": "3.35544e+07px",
+   "h": 28,
+   "above": true
+  },
+  {
+   "text": "per malam",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "oklch(0.439 0 0)",
+   "radius": "3.35544e+07px",
+   "h": 28,
+   "above": true
+  },
+  {
+   "text": "syariah",
+   "bg": "oklch(0.97 0 0)",
+   "color": "oklch(0.439 0 0)",
+   "radius": "8px",
+   "h": 24,
+   "above": true
+  },
+  {
+   "text": "pelajar",
+   "bg": "oklch(0.97 0 0)",
+   "color": "oklch(0.439 0 0)",
+   "radius": "8px",
+   "h": 24,
+   "above": true
+  },
+  {
+   "text": "untuk profesional",
+   "bg": "oklch(0.97 0 0)",
+   "color": "oklch(0.439 0 0)",
+   "radius": "8px",
+   "h": 24,
+   "above": true
+  },
+  {
+   "text": "showcase",
+   "bg": "oklch(0.97 0 0)",
+   "color": "oklch(0.439 0 0)",
+   "radius": "8px",
+   "h": 24,
+   "above": true
+  },
+  {
+   "text": "khusus wanita",
+   "bg": "oklch(0.97 0 0)",
+   "color": "oklch(0.439 0 0)",
+   "radius": "8px",
+   "h": 24,
+   "above": true
+  },
+  {
+   "text": "kost",
+   "bg": "oklch(0.97 0 0)",
+   "color": "oklch(0.439 0 0)",
+   "radius": "8px",
+   "h": 24,
+   "above": true
+  },
+  {
+   "text": "rumah tapak",
+   "bg": "oklch(0.97 0 0)",
+   "color": "oklch(0.439 0 0)",
+   "radius": "8px",
+   "h": 24,
+   "above": true
+  },
+  {
+   "text": "syariah",
+   "bg": "oklch(0.97 0 0)",
+   "color": "oklch(0.439 0 0)",
+   "radius": "8px",
+   "h": 24,
+   "above": true
+  },
+  {
+   "text": "pelajar",
+   "bg": "oklch(0.97 0 0)",
+   "color": "oklch(0.439 0 0)",
+   "radius": "8px",
+   "h": 24,
+   "above": true
+  },
+  {
+   "text": "untuk profesional",
+   "bg": "oklch(0.97 0 0)",
+   "color": "oklch(0.439 0 0)",
+   "radius": "8px",
+   "h": 24,
+   "above": true
+  },
+  {
+   "text": "showcase",
+   "bg": "oklch(0.97 0 0)",
+   "color": "oklch(0.439 0 0)",
+   "radius": "8px",
+   "h": 24,
+   "above": true
+  },
+  {
+   "text": "khusus wanita",
+   "bg": "oklch(0.97 0 0)",
+   "color": "oklch(0.439 0 0)",
+   "radius": "8px",
+   "h": 24,
+   "above": true
+  },
+  {
+   "text": "kost",
+   "bg": "oklch(0.97 0 0)",
+   "color": "oklch(0.439 0 0)",
+   "radius": "8px",
+   "h": 24,
+   "above": true
+  },
+  {
+   "text": "rumah tapak",
+   "bg": "oklch(0.97 0 0)",
+   "color": "oklch(0.439 0 0)",
+   "radius": "8px",
+   "h": 24,
+   "above": true
+  }
+ ],
+ "prices": [
+  "IDR\n1,250,000\n/ bulan",
+  "IDR\n1,800,000\n/ bulan",
+  "IDR\n1,500,000\n/ bulan",
+  "IDR\n2,150,000\n/ bulan",
+  "IDR\n1,550,000\n/ bulan",
+  "IDR\n1,700,000\n/ bulan",
+  "IDR\n1,600,000\n/ bulan",
+  "IDR\n2,000,000\n/ bulan",
+  "IDR\n2,100,000\n/ bulan",
+  "IDR\n2,600,000\n/ bulan",
+  "IDR\n1,900,000\n/ bulan",
+  "IDR\n2,700,000\n/ bulan",
+  "IDR\n2,500,000\n/ bulan",
+  "IDR\n2,750,000\n/ bulan",
+  "IDR\n2,400,000\n/ bulan",
+  "IDR\n2,200,000\n/ bulan",
+  "IDR\n2,450,000\n/ bulan",
+  "IDR\n2,250,000\n/ bulan",
+  "IDR\n3,000,000\n/ bulan",
+  "IDR\n2,850,000\n/ bulan"
+ ],
+ "forms": [],
+ "images": {
+  "count": 252,
+  "withAlt": 252,
+  "lazy": 208,
+  "svgInline": 176,
+  "video": 2,
+  "sample": [
+   {
+    "src": "https://cove.id/_next/static/media/sofa.8c2021d4.svg",
+    "w": 40,
+    "h": 40,
+    "alt": "furnitur lengkap"
+   },
+   {
+    "src": "https://cove.id/_next/static/media/spray.cbce0e35.svg",
+    "w": 40,
+    "h": 40,
+    "alt": "housekeeping"
+   },
+   {
+    "src": "https://cove.id/_next/static/media/flexible-contracts.07645b5c.svg",
+    "w": 40,
+    "h": 40,
+    "alt": "kontrak fleksibel"
+   },
+   {
+    "src": "https://cove.id/_next/static/media/wifi.0c22b451.svg",
+    "w": 40,
+    "h": 40,
+    "alt": "wi-fi cepat"
+   },
+   {
+    "src": "https://cove.id/_next/static/media/wrench-and-screwdriver.d2872852.svg",
+    "w": 40,
+    "h": 40,
+    "alt": "maintenance"
+   },
+   {
+    "src": "https://cove.id/_next/static/media/party-garland.6db2e987.svg",
+    "w": 40,
+    "h": 40,
+    "alt": "event & promo"
+   },
+   {
+    "src": "https://cove.id/images/card-game-friends.jpg",
+    "w": 513,
+    "h": 321,
+    "alt": "indonesia's community"
+   },
+   {
+    "src": "https://cove.id/_next/static/media/trip-rising-star-award.95ffd40a.png",
+    "w": 192,
+    "h": 48,
+    "alt": "trip.com rising star award 2026"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Montserrat",
+  "headingPx": 48,
+  "headingWeight": "900",
+  "headingTransform": "none",
+  "body": "Montserrat",
+  "bodyPx": 14,
+  "mono": [],
+  "ratio": 3.4
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "oklch(0.439 0 0)",
+  "link": "oklch(0.439 0 0)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "8px x33",
+   "3.35544e+07px x11"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0 x4"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 8,
+  "cssAnimationRules": 6,
+  "keyframes": 19,
+  "keyframeNames": [
+   "width",
+   "spin",
+   "ping",
+   "pulse",
+   "bounce",
+   "marquee",
+   "maplibregl-spin",
+   "maplibregl-user-location-dot-pulse",
+   "nprogress-spinner",
+   "nprogress-spinner",
+   "react-loading-skeleton",
+   "swiper-preloader-spin"
+  ],
+  "transitionProps": [
+   "opacity x4",
+   "transform x4",
+   "height x1",
+   "right x1"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 2,
+  "stickyElements": 1,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "A.outline-none shrink-0 fill-cov",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "cari hunian",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(104, 91, 199)"
+     ],
+     "color": [
+      "rgb(104, 91, 199)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0."
+   },
+   {
+    "el": "lokasi",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "kenapa Cove",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "komunitas",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "pemilik properti",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "BUTTON.desktop:px-3 desktop:py-0 py-3",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "BUTTON.tablet:flex absolute top-1/2 l",
+    "changes": {
+     "opacity": [
+      "0.7",
+      "1"
+     ]
+    },
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 14,
+  "stickyBottom": false
+ }
+}

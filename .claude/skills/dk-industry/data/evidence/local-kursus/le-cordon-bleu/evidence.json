@@ -1,0 +1,537 @@
+{
+ "url": "https://www.cordonbleu.edu",
+ "slug": "www-cordonbleu-edu",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Home | Le Cordon Bleu",
+ "description": "Le Cordon Bleu - A Worldwide Leader in Gastronomy, Hospitality and Management",
+ "lang": "en",
+ "docHeight": 5917,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "site-header site-header--fixed site-header--scroll-up",
+   "top": 1621,
+   "height": 110,
+   "heading": "Refine your search",
+   "words": 10,
+   "images": 4,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 10,
+   "buttons": 15
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "bg-video compact",
+   "top": 110,
+   "height": 600,
+   "heading": "Le Cordon Bleu",
+   "words": 61,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "two-column-layout content-right content-block resizable-text",
+   "top": 710,
+   "height": 811,
+   "heading": "Programmes",
+   "words": 94,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 3,
+   "tag": "div",
+   "cls": "two-column-layout content-block resizable-text white fade-bg",
+   "top": 1521,
+   "height": 964,
+   "heading": "Welcome",
+   "words": 137,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "div",
+   "cls": "two-column-layout content-alt content-block resizable-text ",
+   "top": 2485,
+   "height": 443,
+   "heading": "La Boutique",
+   "words": 79,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "div",
+   "cls": "",
+   "top": 2928,
+   "height": 975,
+   "heading": "Testimonials",
+   "words": 421,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 11,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "div",
+   "cls": "",
+   "top": 3904,
+   "height": 919,
+   "heading": "News & Events",
+   "words": 113,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 3,
+   "buttons": 4
+  },
+  {
+   "i": 7,
+   "tag": "div",
+   "cls": "footer-strip",
+   "top": 4823,
+   "height": 109,
+   "heading": "",
+   "words": 3,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 8,
+   "tag": "div",
+   "cls": "footer-navigation-panel",
+   "top": 4932,
+   "height": 962,
+   "heading": "",
+   "words": 43,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 8
+  },
+  {
+   "i": 9,
+   "tag": "div",
+   "cls": "",
+   "top": 5894,
+   "height": 23,
+   "heading": "",
+   "words": 11,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Le Cordon Bleu",
+   "px": 80
+  },
+  {
+   "tag": "h2",
+   "text": "Programmes",
+   "px": 54
+  },
+  {
+   "tag": "h2",
+   "text": "Welcome",
+   "px": 54
+  },
+  {
+   "tag": "h2",
+   "text": "La Boutique",
+   "px": 54
+  },
+  {
+   "tag": "h2",
+   "text": "Testimonials",
+   "px": 54
+  },
+  {
+   "tag": "h2",
+   "text": "News & Events",
+   "px": 54
+  },
+  {
+   "tag": "h3",
+   "text": "CORD Café wins Best Breakfast Award 2026",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Food & Travel Cookery School of the Year 2026",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Teaching the Teachers",
+   "px": 24
+  }
+ ],
+ "nav": [
+  "Brochures",
+  "About Us",
+  "News & Events",
+  "Contact",
+  "CORD Café wins Best Breakfast Award 2026",
+  "Food & Travel Cookery School of the Year",
+  "Teaching the Teachers"
+ ],
+ "ctas": [
+  {
+   "text": "Courses",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(55, 55, 55)",
+   "radius": "0px",
+   "h": 110,
+   "above": true
+  },
+  {
+   "text": "Locations",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(55, 55, 55)",
+   "radius": "0px",
+   "h": 110,
+   "above": true
+  },
+  {
+   "text": "EN",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(55, 55, 55)",
+   "radius": "0px",
+   "h": 110,
+   "above": true
+  },
+  {
+   "text": "Search",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(55, 55, 55)",
+   "radius": "0px",
+   "h": 110,
+   "above": true
+  },
+  {
+   "text": "0",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(55, 55, 55)",
+   "radius": "0px",
+   "h": 110,
+   "above": true
+  },
+  {
+   "text": "Explore Programmes",
+   "bg": "rgb(136, 119, 79)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 53,
+   "above": true
+  },
+  {
+   "text": "View All",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(136, 119, 79)",
+   "radius": "50px",
+   "h": 53,
+   "above": false
+  },
+  {
+   "text": "READ MORE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(136, 119, 79)",
+   "radius": "0px",
+   "h": 25,
+   "above": false
+  },
+  {
+   "text": "READ MORE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(136, 119, 79)",
+   "radius": "0px",
+   "h": 25,
+   "above": false
+  },
+  {
+   "text": "READ MORE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(136, 119, 79)",
+   "radius": "0px",
+   "h": 25,
+   "above": false
+  },
+  {
+   "text": "RECEIVE OUR COMMUNICATIONS",
+   "bg": "rgb(136, 119, 79)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 53,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 11,
+  "withAlt": 11,
+  "lazy": 0,
+  "svgInline": 6,
+  "video": 1,
+  "sample": [
+   {
+    "src": "https://static.cordonbleu.edu/Files/MediaFile/78897.svg",
+    "w": 200,
+    "h": 54,
+    "alt": "Le Cordon Bleu Logo"
+   },
+   {
+    "src": "https://www.cordonbleu.edu/assets/images/logo-white.png",
+    "w": 250,
+    "h": 75,
+    "alt": "lcb logo"
+   },
+   {
+    "src": "https://static.cordonbleu.edu/Files/MediaFile/28021.jpg",
+    "w": 156,
+    "h": 156,
+    "alt": "Daron"
+   },
+   {
+    "src": "https://static.cordonbleu.edu/Files/MediaFile/31322.jpg",
+    "w": 156,
+    "h": 156,
+    "alt": "le-cordon-bleu-paris-ecole-art-culinaire-ancien-etudiant-paula-passos"
+   },
+   {
+    "src": "https://static.cordonbleu.edu/Files/MediaFile/32372.jpg",
+    "w": 156,
+    "h": 156,
+    "alt": "LCBD_web4_pock"
+   },
+   {
+    "src": "https://static.cordonbleu.edu/Files/MediaFile/32766.jpg",
+    "w": 156,
+    "h": 156,
+    "alt": "Kenta Nakano"
+   },
+   {
+    "src": "https://static.cordonbleu.edu/Files/MediaFile/34589.jpg",
+    "w": 156,
+    "h": 156,
+    "alt": "Testimonio2-250x250"
+   },
+   {
+    "src": "https://static.cordonbleu.edu/Files/MediaFile/33435.jpg",
+    "w": 156,
+    "h": 156,
+    "alt": "madison2"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Georgia",
+  "headingPx": 80,
+  "headingWeight": "700",
+  "headingTransform": "none",
+  "body": "Noto Sans",
+  "bodyPx": 16,
+  "mono": [
+   "Noto Sans"
+  ],
+  "ratio": 5
+ },
+ "colors": {
+  "bodyBg": "rgb(252, 252, 252)",
+  "bodyText": "rgb(55, 55, 55)",
+  "link": "rgb(136, 119, 79)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "50% x6",
+   "20px x5",
+   "50px x3",
+   "8px x3"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 25,
+  "cssAnimationRules": 4,
+  "keyframes": 7,
+  "keyframeNames": [
+   "onetrust-fade-in",
+   "slide-down-custom",
+   "slide-down-custom",
+   "otFloatingBtnIntro",
+   "otFloatingBtnImageIntro",
+   "fb_transform",
+   "rotateSpinner"
+  ],
+  "transitionProps": [
+   "all x16",
+   "background-color x4",
+   "color x2",
+   "opacity x1"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 4,
+  "libs": [
+   "AOS"
+  ],
+  "videoAutoplay": 1,
+  "stickyElements": 2,
+  "scrollRevealElements": 16,
+  "hoverProbe": [
+   {
+    "el": "Courses",
+    "changes": {
+     "color": [
+      "rgb(55, 55, 55)",
+      "rgb(0, 32, 91)"
+     ],
+     "borderColor": [
+      "rgb(55, 55, 55)",
+      "rgb(0, 32, 91)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Locations",
+    "changes": {
+     "color": [
+      "rgb(55, 55, 55)",
+      "rgb(0, 32, 91)"
+     ],
+     "borderColor": [
+      "rgb(55, 55, 55)",
+      "rgb(0, 32, 91)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Brochures",
+    "changes": {
+     "color": [
+      "rgb(55, 55, 55)",
+      "rgb(0, 32, 91)"
+     ],
+     "borderColor": [
+      "rgb(55, 55, 55)",
+      "rgb(0, 32, 91)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "About Us",
+    "changes": {
+     "color": [
+      "rgb(55, 55, 55)",
+      "rgb(0, 32, 91)"
+     ],
+     "borderColor": [
+      "rgb(55, 55, 55)",
+      "rgb(0, 32, 91)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "News & Events",
+    "changes": {
+     "color": [
+      "rgb(55, 55, 55)",
+      "rgb(0, 32, 91)"
+     ],
+     "borderColor": [
+      "rgb(55, 55, 55)",
+      "rgb(0, 32, 91)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Contact",
+    "changes": {
+     "color": [
+      "rgb(55, 55, 55)",
+      "rgb(0, 32, 91)"
+     ],
+     "borderColor": [
+      "rgb(55, 55, 55)",
+      "rgb(0, 32, 91)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "EN",
+    "changes": {
+     "color": [
+      "rgb(55, 55, 55)",
+      "rgb(0, 32, 91)"
+     ],
+     "borderColor": [
+      "rgb(55, 55, 55)",
+      "rgb(0, 32, 91)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "BUTTON.util-bar__trigger util-bar__tr",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(242, 244, 247)"
+     ],
+     "color": [
+      "rgb(55, 55, 55)",
+      "rgb(0, 32, 91)"
+     ],
+     "borderColor": [
+      "rgb(55, 55, 55)",
+      "rgb(0, 32, 91)"
+     ]
+    },
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 37,
+  "stickyBottom": false
+ }
+}

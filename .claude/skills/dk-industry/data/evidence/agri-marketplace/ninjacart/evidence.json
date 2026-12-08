@@ -1,0 +1,299 @@
+{
+ "url": "https://ninjacart.com",
+ "slug": "ninjacart-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Ninjacart - India's Most Trusted Agritech Brand",
+ "description": "Ninjacart is India's largest agritech company creating better lives for agri citizens across the globe. Discover our mission and innovations.",
+ "lang": "en-US",
+ "docHeight": 8263,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "",
+   "top": 0,
+   "height": 116,
+   "heading": "",
+   "words": 14,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 7,
+   "buttons": 12
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "elementor-element elementor-element-6dcfa18b e-con-full anim",
+   "top": 3237,
+   "height": 162,
+   "heading": "",
+   "words": 14,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 7,
+   "buttons": 3
+  },
+  {
+   "i": 2,
+   "tag": "footer",
+   "cls": "",
+   "top": 7785,
+   "height": 478,
+   "heading": "",
+   "words": 84,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Agri-Tech Startup Program To Accelerate Your Startup Journey",
+   "px": 29
+  },
+  {
+   "tag": "h3",
+   "text": "Proud Participant",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Best DevOps Team",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Agri Company of the Year",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Input Retailers",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Supply Chain Management – To Build or To Buy?",
+   "px": 40
+  }
+ ],
+ "nav": [
+  "About Us",
+  "Products",
+  "Ninja Ventures",
+  "Careers",
+  "Media",
+  "Blog",
+  "Contact Us",
+  "Linkedin",
+  "Instagram",
+  "Youtube",
+  "Facebook"
+ ],
+ "ctas": [
+  {
+   "text": "Products",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "0px",
+   "h": 46,
+   "above": true
+  },
+  {
+   "text": "Ninja Ventures",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "0px",
+   "h": 46,
+   "above": true
+  },
+  {
+   "text": "Apply Now",
+   "bg": "rgb(0, 47, 135)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "Read About Us",
+   "bg": "rgb(251, 156, 36)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "128px",
+   "h": 58,
+   "above": true
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 75,
+  "withAlt": 72,
+  "lazy": 40,
+  "svgInline": 4,
+  "video": 1,
+  "sample": [
+   {
+    "src": "https://ninjacart.com/wp-content/uploads/2023/10/cropped-Group-207-1.png",
+    "w": 147,
+    "h": 34,
+    "alt": "Ninjacart Logo"
+   },
+   {
+    "src": "https://ninjacart.com/wp-content/uploads/2024/12/main-banaer5.png",
+    "w": 1280,
+    "h": 600,
+    "alt": ""
+   },
+   {
+    "src": "https://ninjacart.com/wp-content/uploads/2024/12/Asset-11.png",
+    "w": 490,
+    "h": 501,
+    "alt": ""
+   },
+   {
+    "src": "https://ninjacart.com/wp-content/uploads/2023/10/G20-BW.png",
+    "w": 123,
+    "h": 71,
+    "alt": "Proud Participant of G20"
+   },
+   {
+    "src": "https://ninjacart.com/wp-content/uploads/2023/10/quantic-logo-white-600x203-1.png",
+    "w": 131,
+    "h": 44,
+    "alt": "Quantic - Best DevOps Team"
+   },
+   {
+    "src": "https://ninjacart.com/wp-content/uploads/2023/10/Vccircle.png",
+    "w": 129,
+    "h": 41,
+    "alt": "Vccircle - Agri Company of the Year"
+   },
+   {
+    "src": "https://ninjacart.com/wp-content/uploads/2023/10/Asset-1-2-1536x248.png",
+    "w": 1280,
+    "h": 200,
+    "alt": ""
+   },
+   {
+    "src": "https://ninjacart.com/wp-content/uploads/2023/10/Group-53900-2.png",
+    "w": 171,
+    "h": 322,
+    "alt": "8 Lakh+ Farmers"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Montserrat",
+  "headingPx": 29,
+  "headingWeight": "700",
+  "headingTransform": "none",
+  "body": "-apple-system",
+  "bodyPx": 16,
+  "mono": [],
+  "ratio": 1.8
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(51, 51, 51)",
+  "link": "rgb(204, 51, 102)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "20px x18",
+   "50% x4",
+   "10px x3",
+   "30px x2"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 386,
+  "cssAnimationRules": 74,
+  "keyframes": 91,
+  "keyframeNames": [
+   "fa-spin",
+   "fa-spin",
+   "eicon-spin",
+   "hvr-ripple-out",
+   "hvr-ripple-out",
+   "spin",
+   "spin",
+   "a",
+   "fadeInUp",
+   "swiper-preloader-spin",
+   "bdt-spinner-rotate",
+   "bdt-spinner-dash"
+  ],
+  "transitionProps": [
+   "transform x127",
+   "all x110",
+   "opacity x97",
+   "background-color x40"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 1,
+  "libs": [
+   "Swiper"
+  ],
+  "videoAutoplay": 1,
+  "stickyElements": 0,
+  "scrollRevealElements": 5,
+  "hoverProbe": [
+   {
+    "el": "About Us",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Products",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Ninjacart",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Ninja Mandi",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Ninja Kisan",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Ninja Kirana",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Ninja Global",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Ninja Ventures",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 9,
+  "stickyBottom": false
+ }
+}

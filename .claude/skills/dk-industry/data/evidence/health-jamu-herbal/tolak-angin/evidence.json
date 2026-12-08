@@ -1,0 +1,201 @@
+{
+ "url": "https://www.tolakangin.co.id",
+ "slug": "www-tolakangin-co-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Tolak Angin - Website Official - Orang Pintar Minum Tolak Angin",
+ "description": "Tolak Angin adalah jamu herbal terpercaya untuk menjaga daya tahan tubuh, meredakan masuk angin, mual, dan kelelahan. Praktis, higienis, dan halal.",
+ "lang": "en",
+ "docHeight": 2709,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "section",
+   "cls": "xis-hd-banner-section position-relative",
+   "top": 0,
+   "height": 882,
+   "heading": "",
+   "words": 1,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "xis-hd-about-section position-relative",
+   "top": 882,
+   "height": 732,
+   "heading": "",
+   "words": 1,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "xis-hd-pricing-section position-relative sec-3",
+   "top": 1609,
+   "height": 1100,
+   "heading": "VARIAN TOLAK ANGIN UNTUK SETIAP KEBUTUHAN",
+   "words": 11,
+   "images": 19,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 3
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "",
+   "px": 85
+  },
+  {
+   "tag": "h2",
+   "text": "VARIAN TOLAK ANGIN UNTUK SETIAP KEBUTUHAN",
+   "px": 75
+  }
+ ],
+ "nav": [],
+ "ctas": [
+  {
+   "text": "sidomunculstore.com",
+   "bg": "rgb(94, 28, 28)",
+   "color": "rgb(254, 238, 58)",
+   "radius": "22px",
+   "h": 79,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 6,
+  "withAlt": 3,
+  "lazy": 0,
+  "svgInline": 0,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://www.tolakangin.co.id/assets/img/bg-atas-nicsap-1.jpg",
+    "w": 1280,
+    "h": 882,
+    "alt": ""
+   },
+   {
+    "src": "https://www.tolakangin.co.id/assets/img/bg-tengah-nicsap.jpg",
+    "w": 1280,
+    "h": 720,
+    "alt": ""
+   },
+   {
+    "src": "https://www.tolakangin.co.id/assets/img/bg-3.jpg",
+    "w": 1280,
+    "h": 720,
+    "alt": ""
+   },
+   {
+    "src": "https://www.tolakangin.co.id/assets/img/grs2.png",
+    "w": 300,
+    "h": 755,
+    "alt": "garis merah"
+   },
+   {
+    "src": "https://www.tolakangin.co.id/assets/img/ta-product.png",
+    "w": 478,
+    "h": 269,
+    "alt": "Tolak Angin"
+   },
+   {
+    "src": "https://www.tolakangin.co.id/assets/img/ta-batuk.png",
+    "w": 399,
+    "h": 224,
+    "alt": "Tolak Angin"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Anton",
+  "headingPx": 85,
+  "headingWeight": "500",
+  "headingTransform": "none",
+  "body": "Plus Jakarta Sans",
+  "bodyPx": 26,
+  "mono": [],
+  "ratio": 3.3
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 229, 45)",
+  "bodyText": "rgb(168, 187, 255)",
+  "link": "rgb(254, 238, 58)",
+  "primaryCta": "rgb(94, 28, 28)"
+ },
+ "surface": {
+  "radii": [
+   "11px x5",
+   "42px x5",
+   "20px x2",
+   "22px x1"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 123,
+  "cssAnimationRules": 117,
+  "keyframes": 210,
+  "keyframeNames": [
+   "progress-bar-stripes",
+   "progress-bar-stripes",
+   "fa-spin",
+   "fa-spin",
+   "bounce",
+   "bounce",
+   "flash",
+   "flash",
+   "pulse",
+   "pulse",
+   "rubberBand",
+   "rubberBand"
+  ],
+  "transitionProps": [
+   "none x46",
+   "all x28",
+   "opacity x13",
+   "transform x13"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 4,
+  "libs": [
+   "Swiper"
+  ],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "sidomunculstore.com",
+    "changes": {
+     "backgroundColor": [
+      "rgb(94, 28, 28)",
+      "rgb(128, 39, 39)"
+     ]
+    },
+    "transition": "0.5s"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 16,
+  "stickyBottom": false
+ }
+}

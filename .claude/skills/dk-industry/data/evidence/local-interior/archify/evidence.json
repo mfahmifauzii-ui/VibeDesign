@@ -1,0 +1,393 @@
+{
+ "url": "https://www.archify.com/id",
+ "slug": "www-archify-com-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Archify - Architectural, Interior Products and Design Inspiration Platform",
+ "description": "Temukan produk arsitektural dan interior serta jasa profesional desain interior, arsitek, kontraktor, dll. Lihat juga desain arsitektur dan interior di Archify",
+ "lang": "id",
+ "docHeight": 4189,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "space-header",
+   "top": 0,
+   "height": 150,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "new-main-container",
+   "top": 150,
+   "height": 3697,
+   "heading": "Search, Save & Specify architectural products & building materials",
+   "words": 698,
+   "images": 153,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 137,
+   "buttons": 13
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "",
+   "top": 3847,
+   "height": 342,
+   "heading": "",
+   "words": 52,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 17,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "div",
+   "cls": "go2933276541 go2369186930",
+   "top": 0,
+   "height": 800,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Search, Save & Specify architectural products & building materials",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "Are you a product supplier or manufacturer? Create your Archify profile today",
+   "px": 32
+  }
+ ],
+ "nav": [
+  "Products",
+  "Brands",
+  "Professionals",
+  "Projects",
+  "Inspiration",
+  "Articles",
+  "Education",
+  "Events",
+  "Login",
+  "Sign Up for Free"
+ ],
+ "ctas": [
+  {
+   "text": "Login",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(189, 189, 191)",
+   "radius": "0px",
+   "h": 15,
+   "above": true
+  },
+  {
+   "text": "Sign Up for Free",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(189, 189, 191)",
+   "radius": "0px",
+   "h": 15,
+   "above": true
+  },
+  {
+   "text": "Sign Up for Free",
+   "bg": "rgb(0, 57, 255)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3px",
+   "h": 30,
+   "above": true
+  },
+  {
+   "text": "Browse Products",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(33, 31, 33)",
+   "radius": "3px",
+   "h": 50,
+   "above": true
+  },
+  {
+   "text": "Browse Brands",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(33, 31, 33)",
+   "radius": "3px",
+   "h": 50,
+   "above": true
+  },
+  {
+   "text": "View All Products",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(2, 117, 216)",
+   "radius": "0px",
+   "h": 30,
+   "above": false
+  },
+  {
+   "text": "View All Products",
+   "bg": "rgb(0, 57, 255)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "6px",
+   "h": 30,
+   "above": false
+  },
+  {
+   "text": "View All Brands",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(2, 117, 216)",
+   "radius": "0px",
+   "h": 30,
+   "above": false
+  },
+  {
+   "text": "View All Brands",
+   "bg": "rgb(0, 57, 255)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "6px",
+   "h": 30,
+   "above": false
+  },
+  {
+   "text": "Get Started",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(2, 117, 216)",
+   "radius": "0px",
+   "h": 50,
+   "above": false
+  },
+  {
+   "text": "Get Started",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(33, 31, 33)",
+   "radius": "3px",
+   "h": 50,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 155,
+  "withAlt": 155,
+  "lazy": 0,
+  "svgInline": 0,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://www.archify.com/assets/img/svg/global-logo-archify.svg?v=1.1.1",
+    "w": 110,
+    "h": 31,
+    "alt": "Logo"
+   },
+   {
+    "src": "https://www.archify.com/assets/img/svg/general-search.svg",
+    "w": 15,
+    "h": 15,
+    "alt": "Search Icon"
+   },
+   {
+    "src": "https://www.archify.com/assets/img/svg/flag/flag-id.svg",
+    "w": 17,
+    "h": 17,
+    "alt": "Archify - id"
+   },
+   {
+    "src": "https://www.archify.com/assets/img/svg/arrow-down-small.svg",
+    "w": 10,
+    "h": 10,
+    "alt": "arrow-down-small"
+   },
+   {
+    "src": "https://www.archify.com/assets/img/close.png",
+    "w": 10,
+    "h": 10,
+    "alt": "close icon"
+   },
+   {
+    "src": "https://www.archify.com/assets/img/svg/search-icon-white.svg",
+    "w": 20,
+    "h": 20,
+    "alt": "icon search white"
+   },
+   {
+    "src": "https://www.archify.com/assets/img/svg/icon-general-arrow-left-grey.svg",
+    "w": 20,
+    "h": 20,
+    "alt": "icon arrow left"
+   },
+   {
+    "src": "https://www.archify.com/assets/img/svg/icon-general-arrow-right-blue.svg",
+    "w": 20,
+    "h": 20,
+    "alt": "icon arrow right"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "WorkSans-SemiBold",
+  "headingPx": 48,
+  "headingWeight": "500",
+  "headingTransform": "none",
+  "body": "WorkSans-Medium",
+  "bodyPx": 20,
+  "mono": [],
+  "ratio": 2.4
+ },
+ "colors": {
+  "bodyBg": "rgb(249, 249, 249)",
+  "bodyText": "rgb(41, 43, 44)",
+  "link": "rgb(2, 117, 216)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "3px x3",
+   "0px 6px 6px 0px x1",
+   "6px x1"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 67,
+  "cssAnimationRules": 12,
+  "keyframes": 23,
+  "keyframeNames": [
+   "progress-bar-stripes",
+   "progress-bar-stripes",
+   "fa-spin",
+   "fa-spin",
+   "play",
+   "fadeOut",
+   "noty_modal_in",
+   "noty_modal_in",
+   "noty_modal_out",
+   "noty_modal_out",
+   "noty_modal_out",
+   "noty_anim_in"
+  ],
+  "transitionProps": [
+   "opacity x26",
+   "transform x19",
+   "all x14",
+   "box-shadow x14"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "Sign Up for Free",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "BUTTON.",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Browse Products",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Browse Brands",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "View All Products",
+    "changes": {
+     "color": [
+      "rgb(2, 117, 216)",
+      "rgb(1, 76, 140)"
+     ],
+     "borderColor": [
+      "rgb(2, 117, 216)",
+      "rgb(1, 76, 140)"
+     ],
+     "textDecorationLine": [
+      "none",
+      "underline"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "View All Brands",
+    "changes": {
+     "color": [
+      "rgb(2, 117, 216)",
+      "rgb(1, 76, 140)"
+     ],
+     "borderColor": [
+      "rgb(2, 117, 216)",
+      "rgb(1, 76, 140)"
+     ],
+     "textDecorationLine": [
+      "none",
+      "underline"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Get Started",
+    "changes": {
+     "color": [
+      "rgb(2, 117, 216)",
+      "rgb(1, 76, 140)"
+     ],
+     "borderColor": [
+      "rgb(2, 117, 216)",
+      "rgb(1, 76, 140)"
+     ],
+     "textDecorationLine": [
+      "none",
+      "underline"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "DIV.news-card-img",
+    "changes": {
+     "color": [
+      "rgb(2, 117, 216)",
+      "rgb(1, 76, 140)"
+     ],
+     "borderColor": [
+      "rgb(2, 117, 216)",
+      "rgb(1, 76, 140)"
+     ]
+    },
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 35,
+  "stickyBottom": true
+ }
+}

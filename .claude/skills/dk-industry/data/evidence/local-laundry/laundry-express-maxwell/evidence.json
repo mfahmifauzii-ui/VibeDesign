@@ -1,0 +1,352 @@
+{
+ "url": "https://www.laundryexpressmaxwell.com",
+ "slug": "www-laundryexpressmaxwell-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Laundry Express 24 Jam, Kilat 3 Jam, 6 Jam, 12 Jam - Laundry Express Maxwell - 0821 1921 932",
+ "description": "Laundry Express 24 Jam, Tersedia Paket Kilat 3 Jam, 6 Jam, 12 Jam, Laundry Karpet, Sprei, Sepatu, Hubungi Laundry Express 24 Jakarta Terdekat 0821 1921 932",
+ "lang": "id",
+ "docHeight": 7203,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "",
+   "top": 0,
+   "height": 149,
+   "heading": "",
+   "words": 26,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 7,
+   "buttons": 2
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "elementor elementor-67",
+   "top": 149,
+   "height": 5075,
+   "heading": "Tentang Laundry Express 24 Jam Maxwell",
+   "words": 305,
+   "images": 24,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "footer",
+   "cls": "",
+   "top": 5224,
+   "height": 1979,
+   "heading": "Butuh Layanan Pick Up?",
+   "words": 355,
+   "images": 7,
+   "svgs": 30,
+   "bgImage": false,
+   "cards": 33,
+   "buttons": 1
+  },
+  {
+   "i": 3,
+   "tag": "div",
+   "cls": "wws-popup-container wws-popup-container--position",
+   "top": 3256,
+   "height": 57,
+   "heading": "",
+   "words": 6,
+   "images": 2,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "Mengapa Memilih Laundry Express Maxwell?",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "Buka 24 Jam Non-Stop",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Paket Kilat Super Cepat",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Kualitas Terjamin",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Harga Kompetitif",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Bersih, Kilat, Gratis Antar Jemput",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Daftar Harga",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Butuh Layanan Pick Up?",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Apa Kata Mereka Yang Telah Menggunakan Layanan Kami",
+   "px": 36
+  }
+ ],
+ "nav": [
+  "Jl. Keamanan No.47, RT.1/RW.7, Keagungan",
+  "+62 877-3812-1730",
+  "Beranda",
+  "Layanan",
+  "Pricelist",
+  "Artikel",
+  "Kontak",
+  "Request Pick Up"
+ ],
+ "ctas": [
+  {
+   "text": "Request Pick Up",
+   "bg": "rgb(0, 100, 190)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "5px",
+   "h": 39,
+   "above": true
+  },
+  {
+   "text": "Request Pick Up",
+   "bg": "rgb(5, 167, 38)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "10px",
+   "h": 42,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 16,
+  "withAlt": 0,
+  "lazy": 6,
+  "svgInline": 32,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://www.laundryexpressmaxwell.com/wp-content/uploads/2025/03/logo-maxwell-laundry-express-horisontal.png",
+    "w": 326,
+    "h": 85,
+    "alt": ""
+   },
+   {
+    "src": "https://www.laundryexpressmaxwell.com/wp-content/uploads/2026/10/Header-Laundry-Express-Maxwell-Nomor-Baru-yang-ketiga-kalinya-1536x747.jpg",
+    "w": 1280,
+    "h": 623,
+    "alt": ""
+   },
+   {
+    "src": "https://www.laundryexpressmaxwell.com/wp-content/uploads/2025/03/ilustrasi-laundry-express-maxwell02.png",
+    "w": 800,
+    "h": 800,
+    "alt": ""
+   },
+   {
+    "src": "https://www.laundryexpressmaxwell.com/wp-content/uploads/2025/03/washing-machine_3003984.png",
+    "w": 80,
+    "h": 80,
+    "alt": ""
+   },
+   {
+    "src": "https://www.laundryexpressmaxwell.com/wp-content/uploads/2025/03/laundry_8948988.png",
+    "w": 80,
+    "h": 80,
+    "alt": ""
+   },
+   {
+    "src": "https://www.laundryexpressmaxwell.com/wp-content/uploads/2025/03/iron_2175620.png",
+    "w": 80,
+    "h": 80,
+    "alt": ""
+   },
+   {
+    "src": "https://www.laundryexpressmaxwell.com/wp-content/uploads/2025/03/dry-cleaning_2042370.png",
+    "w": 80,
+    "h": 80,
+    "alt": ""
+   },
+   {
+    "src": "https://www.laundryexpressmaxwell.com/wp-content/uploads/2025/03/timer_16222879.png",
+    "w": 80,
+    "h": 80,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Manrope",
+  "headingPx": 36,
+  "headingWeight": "900",
+  "headingTransform": "none",
+  "body": "Manrope",
+  "bodyPx": 16,
+  "mono": [
+   "Manrope"
+  ],
+  "ratio": 2.3
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(3, 43, 86)",
+  "link": "rgb(3, 43, 86)",
+  "primaryCta": "rgb(0, 100, 190)"
+ },
+ "surface": {
+  "radii": [
+   "5px x7",
+   "50% x6",
+   "10px x1"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0.1) 0px 0px 0px 0px x6"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 263,
+  "cssAnimationRules": 59,
+  "keyframes": 621,
+  "keyframeNames": [
+   "fa-beat",
+   "fa-beat",
+   "fa-bounce",
+   "fa-bounce",
+   "fa-fade",
+   "fa-fade",
+   "fa-beat-fade",
+   "fa-beat-fade",
+   "fa-flip",
+   "fa-flip",
+   "fa-shake",
+   "fa-shake"
+  ],
+  "transitionProps": [
+   "all x92",
+   "opacity x62",
+   "background x51",
+   "border-radius x50"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "Layanan",
+    "changes": {
+     "transform": [
+      "none",
+      "matrix(1, 0, 0, 1, 0, -7.99576)"
+     ],
+     "color": [
+      "rgb(3, 43, 86)",
+      "rgb(22, 101, 248)"
+     ],
+     "borderColor": [
+      "rgb(3, 43, 86)",
+      "rgb(22, 101, 248)"
+     ]
+    },
+    "transition": "0.4s"
+   },
+   {
+    "el": "Pricelist",
+    "changes": {
+     "transform": [
+      "none",
+      "matrix(1, 0, 0, 1, 0, -7.98274)"
+     ],
+     "color": [
+      "rgb(3, 43, 86)",
+      "rgb(22, 101, 248)"
+     ],
+     "borderColor": [
+      "rgb(3, 43, 86)",
+      "rgb(22, 101, 248)"
+     ]
+    },
+    "transition": "0.4s"
+   },
+   {
+    "el": "Artikel",
+    "changes": {
+     "transform": [
+      "none",
+      "matrix(1, 0, 0, 1, 0, -7.99115)"
+     ],
+     "color": [
+      "rgb(3, 43, 86)",
+      "rgb(22, 101, 248)"
+     ],
+     "borderColor": [
+      "rgb(3, 43, 86)",
+      "rgb(22, 101, 248)"
+     ]
+    },
+    "transition": "0.4s"
+   },
+   {
+    "el": "Kontak",
+    "changes": {
+     "transform": [
+      "none",
+      "matrix(1, 0, 0, 1, 0, -7.99672)"
+     ],
+     "color": [
+      "rgb(3, 43, 86)",
+      "rgb(22, 101, 248)"
+     ],
+     "borderColor": [
+      "rgb(3, 43, 86)",
+      "rgb(22, 101, 248)"
+     ]
+    },
+    "transition": "0.4s"
+   },
+   {
+    "el": "Request Pick Up",
+    "changes": {
+     "backgroundColor": [
+      "rgb(0, 100, 190)",
+      "rgb(255, 60, 0)"
+     ]
+    },
+    "transition": "0.3s"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 36,
+  "stickyBottom": false
+ }
+}

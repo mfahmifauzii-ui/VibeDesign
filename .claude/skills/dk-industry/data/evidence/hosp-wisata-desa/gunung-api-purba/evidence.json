@@ -1,0 +1,424 @@
+{
+ "url": "https://gunungapipurba.com",
+ "slug": "gunungapipurba-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "GunungApiPurba.com : Situs Informasi Kawasan Ekowisata Gunung Api Purba, Desa Wisata Nglanggeran, Patuk, Gunungkidul, D I Yogyakarta",
+ "description": "GunungApiPurba.com : Situs Informasi Kawasan Ekowisata Gunung Api Purba, Desa Wisata Nglanggeran, Patuk, Gunungkidul, D I Yogyakarta",
+ "lang": "en",
+ "docHeight": 2646,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "nav",
+   "cls": "navbar navbar-custom navbar-fixed-top",
+   "top": 0,
+   "height": 50,
+   "heading": "",
+   "words": 14,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 10,
+   "buttons": 2
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "main",
+   "top": 50,
+   "height": 2596,
+   "heading": "TEMPAT WISATA SPESIAL",
+   "words": 370,
+   "images": 21,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 21,
+   "buttons": 6
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "VIpgJd-ZVi9od-aZ2wEe-wOHMyf",
+   "top": -1000,
+   "height": 104,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "TEMPAT WISATA SPESIAL",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "AIR TERJUN KEDUNG KANDANG",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "EMBUNG NGLANGGERAN",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "PUNCAK GUNUNG API PURBA",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "TULISAN TERBARU",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "PROGRAM LIVE IN DI DESA WISATA NGLANGGERAN SEMAKIN DIMINATI",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "RELASI KONSERVASI DI KAMPUNG PITU",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "NGLANGGERAN MOUNTAIN BIKE 2023",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "BERLANGGANAN INFO TERBARU KAMI",
+   "px": 16
+  }
+ ],
+ "nav": [
+  "GAP",
+  "HOME",
+  "PROFIL",
+  "WISATA",
+  "ANEKA WISATA",
+  "PAKET WISATA",
+  "GALERI",
+  "SARAN",
+  "MEMBER",
+  "CARI",
+  "PILIH BAHASA​▼"
+ ],
+ "ctas": [
+  {
+   "text": "Previous",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 666,
+   "above": true
+  },
+  {
+   "text": "Next",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 666,
+   "above": true
+  },
+  {
+   "text": "DETAIL",
+   "bg": "rgb(229, 229, 229)",
+   "color": "rgb(17, 17, 17)",
+   "radius": "4px",
+   "h": 34,
+   "above": false
+  },
+  {
+   "text": "DETAIL",
+   "bg": "rgb(229, 229, 229)",
+   "color": "rgb(17, 17, 17)",
+   "radius": "4px",
+   "h": 34,
+   "above": false
+  },
+  {
+   "text": "DETAIL",
+   "bg": "rgb(229, 229, 229)",
+   "color": "rgb(17, 17, 17)",
+   "radius": "4px",
+   "h": 34,
+   "above": false
+  },
+  {
+   "text": "SUBMIT",
+   "bg": "rgb(229, 229, 229)",
+   "color": "rgb(17, 17, 17)",
+   "radius": "0px 2px 2px 0px",
+   "h": 34,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "email",
+     "name": "email",
+     "ph": "Tuliskan email Anda",
+     "label": "",
+     "inputmode": "",
+     "required": true
+    }
+   ],
+   "action": ""
+  }
+ ],
+ "images": {
+  "count": 16,
+  "withAlt": 15,
+  "lazy": 0,
+  "svgInline": 5,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://www.google.com/images/cleardot.gif",
+    "w": 19,
+    "h": 19,
+    "alt": ""
+   },
+   {
+    "src": "https://gunungapipurba.com/storage/96de8b9b-bafe-424d-9941-6df17c6da2ff/conversions/0810c5d626790ac188004bdd18c338-img-large.jpg",
+    "w": 740,
+    "h": 370,
+    "alt": "Desa Wisata Nglanggeran menjadi Desa Wisata Terbaik UNWTO 2021"
+   },
+   {
+    "src": "https://gunungapipurba.com/storage/96de89da-350d-42d5-92fa-12c5bd957ef2/conversions/6c7b30970414f0e9577b6c8e05f46c-img-medium.jpg",
+    "w": 360,
+    "h": 192,
+    "alt": "Air Terjun Kedung Kandang"
+   },
+   {
+    "src": "https://gunungapipurba.com/storage/96de89d8-6fb8-42f7-b019-df1b5b3b7149/conversions/198ba7dc9ecc307f0d596562076f0a-img-medium.jpg",
+    "w": 360,
+    "h": 192,
+    "alt": "Embung Nglanggeran"
+   },
+   {
+    "src": "https://gunungapipurba.com/storage/96de8d4c-43f6-4ff0-b1ce-2c663861bcf9/conversions/timthumb-img-medium.jpg",
+    "w": 360,
+    "h": 192,
+    "alt": "Puncak Gunung Api Purba"
+   },
+   {
+    "src": "https://gunungapipurba.com/storage/9e0b8c4b-de28-404b-8c3c-e9e2146ab8eb/conversions/Live-In-Xin-Zhong-1-img-medium.jpg",
+    "w": 360,
+    "h": 192,
+    "alt": "Program Live In di Desa Wisata Nglanggeran Semakin Diminati"
+   },
+   {
+    "src": "https://gunungapipurba.com/storage/9d5feca2-9b3b-4e33-b909-4ea7e45a60ce/conversions/IMG_20241031_123641-img-medium.jpg",
+    "w": 360,
+    "h": 192,
+    "alt": "Relasi Konservasi di Kampung Pitu"
+   },
+   {
+    "src": "https://gunungapipurba.com/storage/99e4b319-346d-440c-9f2e-b468e06da500/conversions/Nglanggeran-MTB-2023-Header-ok-img-medium.jpg",
+    "w": 360,
+    "h": 192,
+    "alt": "Nglanggeran Mountain Bike 2023"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Roboto Condensed",
+  "headingPx": 30,
+  "headingWeight": "400",
+  "headingTransform": "uppercase",
+  "body": "Open Sans",
+  "bodyPx": 12,
+  "mono": [],
+  "ratio": 2.5
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(102, 102, 102)",
+  "link": "rgb(255, 255, 255)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "10px x7",
+   "4px x3",
+   "0px 2px 2px 0px x1"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 17,
+  "cssAnimationRules": 67,
+  "keyframes": 132,
+  "keyframeNames": [
+   "progress-bar-stripes",
+   "progress-bar-stripes",
+   "spin",
+   "spin",
+   "bounce",
+   "bounce",
+   "flash",
+   "flash",
+   "pulse",
+   "pulse",
+   "rubberBand",
+   "rubberBand"
+  ],
+  "transitionProps": [
+   "all x7",
+   "transform x3",
+   "height x2",
+   "border-color x1"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 1,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 3,
+  "hoverProbe": [
+   {
+    "el": "GAP",
+    "changes": {},
+    "transition": "0.125s ease-in-out"
+   },
+   {
+    "el": "HOME",
+    "changes": {
+     "color": [
+      "rgba(255, 255, 255, 0.7)",
+      "rgb(255, 255, 255)"
+     ],
+     "borderColor": [
+      "rgba(255, 255, 255, 0.7)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "0.125s ease-in-out"
+   },
+   {
+    "el": "PROFIL",
+    "changes": {
+     "color": [
+      "rgba(255, 255, 255, 0.7)",
+      "rgb(255, 255, 255)"
+     ],
+     "borderColor": [
+      "rgba(255, 255, 255, 0.7)",
+      "rgb(51, 122, 183)"
+     ]
+    },
+    "transition": "0.125s ease-in-out"
+   },
+   {
+    "el": "LOKASI",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgba(255, 255, 255, 0.1)"
+     ],
+     "color": [
+      "rgba(255, 255, 255, 0.7)",
+      "rgb(255, 255, 255)"
+     ],
+     "borderColor": [
+      "rgba(255, 255, 255, 0.7) rgba(255, 255, 255, 0.7) rgba(73, 71, 71, 0.3)",
+      "rgb(255, 255, 255) rgb(255, 255, 255) rgba(73, 71, 71, 0.3)"
+     ]
+    },
+    "transition": "0.125s ease-in-out"
+   },
+   {
+    "el": "KLIPING BERITA",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgba(255, 255, 255, 0.1)"
+     ],
+     "color": [
+      "rgba(255, 255, 255, 0.7)",
+      "rgb(255, 255, 255)"
+     ],
+     "borderColor": [
+      "rgba(255, 255, 255, 0.7) rgba(255, 255, 255, 0.7) rgba(73, 71, 71, 0.3)",
+      "rgb(255, 255, 255) rgb(255, 255, 255) rgba(73, 71, 71, 0.3)"
+     ]
+    },
+    "transition": "0.125s ease-in-out"
+   },
+   {
+    "el": "PENGHARGAAN",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgba(255, 255, 255, 0.1)"
+     ],
+     "color": [
+      "rgba(255, 255, 255, 0.7)",
+      "rgb(255, 255, 255)"
+     ],
+     "borderColor": [
+      "rgba(255, 255, 255, 0.7) rgba(255, 255, 255, 0.7) rgba(73, 71, 71, 0.3)",
+      "rgb(255, 255, 255) rgb(255, 255, 255) rgba(73, 71, 71, 0.3)"
+     ]
+    },
+    "transition": "0.125s ease-in-out"
+   },
+   {
+    "el": "POTENSI DAN DAYA TARIK",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgba(255, 255, 255, 0.1)"
+     ],
+     "color": [
+      "rgba(255, 255, 255, 0.7)",
+      "rgb(255, 255, 255)"
+     ],
+     "borderColor": [
+      "rgba(255, 255, 255, 0.7) rgba(255, 255, 255, 0.7) rgba(73, 71, 71, 0.3)",
+      "rgb(255, 255, 255) rgb(255, 255, 255) rgba(73, 71, 71, 0.3)"
+     ]
+    },
+    "transition": "0.125s ease-in-out"
+   },
+   {
+    "el": "AKTIFITAS MASYARAKAT",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgba(255, 255, 255, 0.1)"
+     ],
+     "color": [
+      "rgba(255, 255, 255, 0.7)",
+      "rgb(255, 255, 255)"
+     ],
+     "borderColor": [
+      "rgba(255, 255, 255, 0.7) rgba(255, 255, 255, 0.7) rgba(73, 71, 71, 0.3)",
+      "rgb(255, 255, 255) rgb(255, 255, 255) rgba(73, 71, 71, 0.3)"
+     ]
+    },
+    "transition": "0.125s ease-in-out"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 12,
+  "stickyBottom": false
+ }
+}

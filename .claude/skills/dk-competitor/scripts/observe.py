@@ -244,8 +244,11 @@ def main():
     ap.add_argument("--out", default="research", help="folder bukti (default research/)")
     ap.add_argument("--video", action="store_true", help="rekam scroll 1280 ke scroll.webm")
     ap.add_argument("--hover", type=int, default=8, help="jumlah elemen yang di-hover untuk ukur micro-interaction")
-    ap.add_argument("--timeout", type=int, default=25000)
+    ap.add_argument("--timeout", type=int, default=25000, help="batas buka halaman dalam MILIDETIK (default 25000 = 25 detik). Nilai < 1000 dianggap detik dan dikali 1000")
     a = ap.parse_args()
+    if 0 < a.timeout < 1000:
+        print(f"PERINGATAN: --timeout dalam milidetik; {a.timeout} dibaca {a.timeout} detik ({a.timeout * 1000} ms)", file=sys.stderr)
+        a.timeout *= 1000
     bad = 0
     for u in a.urls:
         try:

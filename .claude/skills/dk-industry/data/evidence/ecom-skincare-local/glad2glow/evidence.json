@@ -1,0 +1,818 @@
+{
+ "url": "https://glad2glow.com",
+ "slug": "glad2glow-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Glad2Glow",
+ "description": "Temukan Glad2Glow. Bahan alami dan formulasi aman untuk semua jenis kulit. Belanja rangkaian lengkap produk esensial perawatan kulit dan riasan kami. Mari bersinar bersama!",
+ "lang": "id",
+ "docHeight": 5527,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "aside",
+   "cls": "shopify-section shopify-section-group-header-group shopify-s",
+   "top": 0,
+   "height": 52,
+   "heading": "",
+   "words": 2,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "header",
+   "cls": "shopify-section shopify-section-group-header-group shopify-s",
+   "top": 52,
+   "height": 103,
+   "heading": "Glad2Glow",
+   "words": 18,
+   "images": 31,
+   "svgs": 13,
+   "bgImage": false,
+   "cards": 5,
+   "buttons": 37
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "anchor",
+   "top": 155,
+   "height": 4933,
+   "heading": "Best Sellers",
+   "words": 930,
+   "images": 251,
+   "svgs": 45,
+   "bgImage": false,
+   "cards": 20,
+   "buttons": 49
+  },
+  {
+   "i": 3,
+   "tag": "div",
+   "cls": "shopify-section shopify-section-group-footer-group shopify-s",
+   "top": 5088,
+   "height": 439,
+   "heading": "",
+   "words": 62,
+   "images": 31,
+   "svgs": 19,
+   "bgImage": false,
+   "cards": 10,
+   "buttons": 34
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Glad2Glow",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Best Sellers",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Worth the Hype",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "FACE-TO-BODY SKINCARE",
+   "px": 38
+  },
+  {
+   "tag": "h2",
+   "text": "More To Love",
+   "px": 33
+  },
+  {
+   "tag": "h2",
+   "text": "GLOW-READY MAKEUP",
+   "px": 38
+  },
+  {
+   "tag": "h2",
+   "text": "Your Hot Takes",
+   "px": 36
+  }
+ ],
+ "nav": [
+  "TERLARIS",
+  "Semua Produk",
+  "Toko",
+  "Berdandan",
+  "Build your bundle",
+  "Glad2Glow",
+  "Keranjang 0"
+ ],
+ "ctas": [
+  {
+   "text": "Indonesia (IDR Rp)",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 26,
+   "above": true
+  },
+  {
+   "text": "Indonesia",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 26,
+   "above": true
+  },
+  {
+   "text": "Buletin",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "Get 10% OFF",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(225, 91, 129)",
+   "radius": "0px",
+   "h": 120,
+   "above": true
+  },
+  {
+   "text": "Ke slide 1",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(17, 17, 17)",
+   "radius": "0px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "Ke slide 2",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(17, 17, 17)",
+   "radius": "0px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "Ke slide 3",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(17, 17, 17)",
+   "radius": "0px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "SETS",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(17, 17, 17)",
+   "radius": "0px",
+   "h": 33,
+   "above": false
+  },
+  {
+   "text": "PERAWATAN KULIT",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(17, 17, 17)",
+   "radius": "0px",
+   "h": 33,
+   "above": false
+  },
+  {
+   "text": "RIASAN",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(17, 17, 17)",
+   "radius": "0px",
+   "h": 33,
+   "above": false
+  },
+  {
+   "text": "❯",
+   "bg": "rgb(245, 219, 223)",
+   "color": "rgb(207, 58, 82)",
+   "radius": "50%",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Add To Cart",
+   "bg": "rgb(245, 219, 223)",
+   "color": "rgb(207, 58, 82)",
+   "radius": "8px",
+   "h": 44,
+   "above": false
+  },
+  {
+   "text": "Add To Cart",
+   "bg": "rgb(245, 219, 223)",
+   "color": "rgb(207, 58, 82)",
+   "radius": "8px",
+   "h": 44,
+   "above": false
+  },
+  {
+   "text": "Add To Cart",
+   "bg": "rgb(245, 219, 223)",
+   "color": "rgb(207, 58, 82)",
+   "radius": "8px",
+   "h": 44,
+   "above": false
+  },
+  {
+   "text": "Add To Cart",
+   "bg": "rgb(245, 219, 223)",
+   "color": "rgb(207, 58, 82)",
+   "radius": "8px",
+   "h": 44,
+   "above": false
+  },
+  {
+   "text": "Add To Cart",
+   "bg": "rgb(245, 219, 223)",
+   "color": "rgb(207, 58, 82)",
+   "radius": "8px",
+   "h": 44,
+   "above": false
+  },
+  {
+   "text": "Add To Cart",
+   "bg": "rgb(245, 219, 223)",
+   "color": "rgb(207, 58, 82)",
+   "radius": "8px",
+   "h": 44,
+   "above": false
+  },
+  {
+   "text": "Add To Cart",
+   "bg": "rgb(245, 219, 223)",
+   "color": "rgb(207, 58, 82)",
+   "radius": "8px",
+   "h": 44,
+   "above": false
+  },
+  {
+   "text": "Add To Cart",
+   "bg": "rgb(245, 219, 223)",
+   "color": "rgb(207, 58, 82)",
+   "radius": "8px",
+   "h": 44,
+   "above": false
+  },
+  {
+   "text": "Add To Cart",
+   "bg": "rgb(245, 219, 223)",
+   "color": "rgb(207, 58, 82)",
+   "radius": "8px",
+   "h": 44,
+   "above": false
+  }
+ ],
+ "prices": [
+  "Rp 704.000,00",
+  "Rp 782.000,00",
+  "Rp 261.000,00",
+  "Rp 224.000,00",
+  "Rp 442.000,00",
+  "Rp 465.000,00",
+  "Rp 522.000,00",
+  "Rp 280.000,00",
+  "Rp 186.000,00",
+  "Rp 242.000,00",
+  "Rp 299.000,00",
+  "IDR\n00"
+ ],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "hidden",
+     "name": "form_type",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "utf8",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "_method",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "return_to",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "country_code",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "locale_code",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "/localization"
+  },
+  {
+   "fields": [
+    {
+     "type": "hidden",
+     "name": "form_type",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "utf8",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "quantity",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "id",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "product-id",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "section-id",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "/cart/add"
+  },
+  {
+   "fields": [
+    {
+     "type": "hidden",
+     "name": "form_type",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "utf8",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "quantity",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "id",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "product-id",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "section-id",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "/cart/add"
+  },
+  {
+   "fields": [
+    {
+     "type": "hidden",
+     "name": "form_type",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "utf8",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "quantity",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "id",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "product-id",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "section-id",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "/cart/add"
+  },
+  {
+   "fields": [
+    {
+     "type": "hidden",
+     "name": "form_type",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "utf8",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "quantity",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "id",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "product-id",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "section-id",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "/cart/add"
+  },
+  {
+   "fields": [
+    {
+     "type": "hidden",
+     "name": "form_type",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "utf8",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "quantity",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "id",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "product-id",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "section-id",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "/cart/add"
+  }
+ ],
+ "images": {
+  "count": 71,
+  "withAlt": 65,
+  "lazy": 68,
+  "svgInline": 94,
+  "video": 2,
+  "sample": [
+   {
+    "src": "https://id.glad2glow.com/cdn/shop/files/logo-svg-fixed.svg?v=1790740883&width=280",
+    "w": 140,
+    "h": 35,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.shopify.com/static/images/flags/id.svg?width=16",
+    "w": 16,
+    "h": 12,
+    "alt": "Indonesia"
+   },
+   {
+    "src": "https://id.glad2glow.com/cdn/shop/files/G2G-209-PC-2878x1200.png?v=1791870473&width=1400",
+    "w": 1280,
+    "h": 534,
+    "alt": ""
+   },
+   {
+    "src": "https://id.glad2glow.com/cdn/shop/files/G2G-2111_2113_2114-3pcs-AI.png?v=1791531932&width=300",
+    "w": 210,
+    "h": 210,
+    "alt": "#Color_Berry Pearl Trio"
+   },
+   {
+    "src": "https://id.glad2glow.com/cdn/shop/files/G2G-2111_2113_2112-3pcs-AI.png?v=1791531941&width=300",
+    "w": 210,
+    "h": 210,
+    "alt": "#Color_Berry Peach Trio"
+   },
+   {
+    "src": "https://id.glad2glow.com/cdn/shop/files/G2G-271_272.jpg?v=1791971119&width=300",
+    "w": 210,
+    "h": 210,
+    "alt": "Body Serum Collection – Niacinamide, Retinol or Duo Set"
+   },
+   {
+    "src": "https://id.glad2glow.com/cdn/shop/files/G2G-27U_31U.jpg?v=1777343529&width=300",
+    "w": 210,
+    "h": 210,
+    "alt": "Glad2Glow Mugwort and Volcano Clay Stick Duo Set"
+   },
+   {
+    "src": "https://id.glad2glow.com/cdn/shop/files/G2G-20900_87.jpg?v=1777347261&width=300",
+    "w": 210,
+    "h": 210,
+    "alt": "Skin Tint Samarkan Noda Sempurna + Setting Spray Matte Tahan Sepanjang Hari"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Jost",
+  "headingPx": 32,
+  "headingWeight": "700",
+  "headingTransform": "none",
+  "body": "Jost",
+  "bodyPx": 16,
+  "mono": [
+   "Jost"
+  ],
+  "ratio": 2
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(17, 17, 17)",
+  "link": "rgb(17, 17, 17)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "8px x13",
+   "4px x9",
+   "50% x3"
+  ],
+  "shadows": [
+   "color(srgb 0 0 0 / 0.12) 0px 11.2px 28.8px 0px, color(srgb 1 x2",
+   "rgba(0, 0, 0, 0.1) 0px 4px 10px 0px x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 135,
+  "cssAnimationRules": 22,
+  "keyframes": 18,
+  "keyframeNames": [
+   "shopify-rotator",
+   "shopify-dash",
+   "acceleratedCheckoutLoadingSkeleton",
+   "textUnderlinedAnimatedKeyframes",
+   "spinnerRotate",
+   "spinnerDash",
+   "spinnerColor",
+   "translateFull",
+   "navigationItemAnimation",
+   "shopTheLookDotKeyframe",
+   "slideshowProgressBarAnimation",
+   "g2g-bundle-image-loading"
+  ],
+  "transitionProps": [
+   "opacity x69",
+   "transform x56",
+   "visibility x40",
+   "background x11"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 1,
+  "libs": [
+   "Lottie"
+  ],
+  "videoAutoplay": 0,
+  "stickyElements": 2,
+  "scrollRevealElements": 14,
+  "hoverProbe": [
+   {
+    "el": "TERLARIS",
+    "changes": {
+     "opacity": [
+      "1",
+      "0.7"
+     ]
+    },
+    "transition": "opacity 0.25s ease-in-out"
+   },
+   {
+    "el": "Semua Produk",
+    "changes": {
+     "opacity": [
+      "1",
+      "0.7"
+     ]
+    },
+    "transition": "opacity 0.25s ease-in-out"
+   },
+   {
+    "el": "Toko",
+    "changes": {
+     "opacity": [
+      "1",
+      "0.7"
+     ]
+    },
+    "transition": "opacity 0.25s ease-in-out"
+   },
+   {
+    "el": "BELANJA BERDASARKAN KATEGORI",
+    "changes": {
+     "opacity": [
+      "1",
+      "0.7"
+     ]
+    },
+    "transition": "opacity 0.25s ease-in-out"
+   },
+   {
+    "el": "Riasan",
+    "changes": {
+     "opacity": [
+      "1",
+      "0.7"
+     ]
+    },
+    "transition": "opacity 0.25s ease-in-out"
+   },
+   {
+    "el": "Eksfoliator & Masker",
+    "changes": {
+     "opacity": [
+      "1",
+      "0.7"
+     ]
+    },
+    "transition": "opacity 0.25s ease-in-out"
+   },
+   {
+    "el": "Pelembap",
+    "changes": {
+     "opacity": [
+      "1",
+      "0.7"
+     ]
+    },
+    "transition": "opacity 0.25s ease-in-out"
+   },
+   {
+    "el": "Pembersih Wajah",
+    "changes": {
+     "opacity": [
+      "1",
+      "0.7"
+     ]
+    },
+    "transition": "opacity 0.25s ease-in-out"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 30,
+  "stickyBottom": true
+ }
+}

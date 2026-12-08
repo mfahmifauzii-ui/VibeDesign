@@ -1,0 +1,535 @@
+{
+ "url": "https://clubspark.lta.org.uk",
+ "slug": "clubspark-lta-org-uk",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Clubspark for LTA",
+ "description": "",
+ "lang": "en-GB",
+ "docHeight": 4928,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "section",
+   "cls": "flex flex-col items-center overflow-hidden bg-blue px-gutter",
+   "top": 70,
+   "height": 581,
+   "heading": "Save time, reduce admin and grow your tennis business",
+   "words": 40,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 3,
+   "buttons": 2
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "flex flex-col items-center bg-gradient-intro px-gutter-xs py",
+   "top": 651,
+   "height": 402,
+   "heading": "Trusted by British tennis venues and coaches",
+   "words": 155,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "flex flex-col items-center bg-white px-gutter-xs py-section-",
+   "top": 1054,
+   "height": 660,
+   "heading": "",
+   "words": 1,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "flex flex-col items-center bg-white px-gutter-xs py-section-",
+   "top": 1715,
+   "height": 851,
+   "heading": "Everything in one place",
+   "words": 72,
+   "images": 12,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 5,
+   "buttons": 6
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "flex flex-col items-center gap-stack-md bg-section-texture p",
+   "top": 2565,
+   "height": 1065,
+   "heading": "Built for venues or coaching businesses of all sizes",
+   "words": 114,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 2,
+   "buttons": 2
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "flex flex-col items-center bg-white px-gutter-xs py-section-",
+   "top": 3630,
+   "height": 328,
+   "heading": "",
+   "words": 62,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 1,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "flex flex-col items-center bg-white px-gutter-xs py-section-",
+   "top": 3959,
+   "height": 533,
+   "heading": "Frequently asked questions",
+   "words": 24,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 4
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "flex flex-col items-center bg-slate px-gutter-xs py-section-",
+   "top": 4492,
+   "height": 305,
+   "heading": "Run your venue or your coaching business from one place, for free.",
+   "words": 20,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Save time, reduce admin and grow your tennis business",
+   "px": 54
+  },
+  {
+   "tag": "h2",
+   "text": "Trusted by British tennis venues and coaches",
+   "px": 35
+  },
+  {
+   "tag": "h2",
+   "text": "Everything in one place",
+   "px": 35
+  },
+  {
+   "tag": "h3",
+   "text": "Website",
+   "px": 35
+  },
+  {
+   "tag": "h2",
+   "text": "Built for venues or coaching businesses of all sizes",
+   "px": 35
+  },
+  {
+   "tag": "h3",
+   "text": "Clubspark for LTA registered venues",
+   "px": 26
+  },
+  {
+   "tag": "h3",
+   "text": "Clubspark for LTA Accredited coaches",
+   "px": 26
+  },
+  {
+   "tag": "h2",
+   "text": "Frequently asked questions",
+   "px": 35
+  },
+  {
+   "tag": "h3",
+   "text": "Who is this offer for?",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "What's included in the free licence?",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Can I use my own domain?",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "What support is available?",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Run your venue or your coaching business from one place, for free.",
+   "px": 35
+  }
+ ],
+ "nav": [
+  "Sign in",
+  "Register",
+  "Terms",
+  "Privacy",
+  "Support (opens in a new tab)"
+ ],
+ "ctas": [
+  {
+   "text": "Sign in",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(16, 24, 49)",
+   "radius": "1000px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "Register",
+   "bg": "rgb(0, 38, 175)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "1000px",
+   "h": 42,
+   "above": true
+  },
+  {
+   "text": "Register as a venue",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(16, 24, 49)",
+   "radius": "1000px",
+   "h": 58,
+   "above": true
+  },
+  {
+   "text": "Register as a coach",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "1000px",
+   "h": 58,
+   "above": true
+  },
+  {
+   "text": "Website",
+   "bg": "rgb(99, 255, 143)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "1000px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Bookings",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(39, 47, 69)",
+   "radius": "1000px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Coaching",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(39, 47, 69)",
+   "radius": "1000px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Events",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(39, 47, 69)",
+   "radius": "1000px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Membership",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(39, 47, 69)",
+   "radius": "1000px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Communications",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(39, 47, 69)",
+   "radius": "1000px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Register as a venue",
+   "bg": "rgb(0, 38, 175)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "1000px",
+   "h": 60,
+   "above": false
+  },
+  {
+   "text": "Register as a coach",
+   "bg": "rgb(0, 38, 175)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "1000px",
+   "h": 60,
+   "above": false
+  },
+  {
+   "text": "Who is this offer for?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(16, 24, 49)",
+   "radius": "0px",
+   "h": 88,
+   "above": false
+  },
+  {
+   "text": "What's included in the free licence?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(16, 24, 49)",
+   "radius": "0px",
+   "h": 88,
+   "above": false
+  },
+  {
+   "text": "Can I use my own domain?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(16, 24, 49)",
+   "radius": "0px",
+   "h": 88,
+   "above": false
+  },
+  {
+   "text": "What support is available?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(16, 24, 49)",
+   "radius": "0px",
+   "h": 88,
+   "above": false
+  },
+  {
+   "text": "Register as a venue",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(16, 24, 49)",
+   "radius": "1000px",
+   "h": 58,
+   "above": false
+  },
+  {
+   "text": "Register as a coach",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "1000px",
+   "h": 58,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 12,
+  "withAlt": 11,
+  "lazy": 8,
+  "svgInline": 0,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://clubspark.lta.org.uk/marketing/clubspark-logo.svg",
+    "w": 140,
+    "h": 40,
+    "alt": "Clubspark"
+   },
+   {
+    "src": "https://clubspark.lta.org.uk/marketing/lta-logo.svg",
+    "w": 117,
+    "h": 40,
+    "alt": "LTA, Tennis for Britain"
+   },
+   {
+    "src": "https://clubspark.lta.org.uk/marketing/hero-photo-800.webp",
+    "w": 610,
+    "h": 441,
+    "alt": "A smiling player holding a racket on a tennis court, with others playing behind "
+   },
+   {
+    "src": "https://clubspark.lta.org.uk/marketing/hero-overcard-stats.webp",
+    "w": 281,
+    "h": 115,
+    "alt": "Clubspark dashboard summary: total revenue, paid and unpaid amounts in pounds, a"
+   },
+   {
+    "src": "https://clubspark.lta.org.uk/marketing/hero-overcard-booking.webp",
+    "w": 305,
+    "h": 177,
+    "alt": "Booking sheet for Tennis 1 and Padel 1, with a booking, community coaching and o"
+   },
+   {
+    "src": "https://clubspark.lta.org.uk/marketing/placeholder-overcard-coaching-subscription.webp",
+    "w": 183,
+    "h": 201,
+    "alt": "Coaching subscription card with a four-week free trial and set-up button"
+   },
+   {
+    "src": "https://clubspark.lta.org.uk/marketing/video-play.webp",
+    "w": 960,
+    "h": 540,
+    "alt": "Two players smiling on a bench at a tennis club, alongside the Clubspark venue d"
+   },
+   {
+    "src": "https://clubspark.lta.org.uk/marketing/play-button.svg",
+    "w": 115,
+    "h": 115,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Lexend",
+  "headingPx": 54,
+  "headingWeight": "600",
+  "headingTransform": "none",
+  "body": "Lexend",
+  "bodyPx": 18,
+  "mono": [],
+  "ratio": 3
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(16, 24, 49)",
+  "link": "rgb(0, 38, 175)",
+  "primaryCta": "rgb(255, 255, 255)"
+ },
+ "surface": {
+  "radii": [
+   "1000px x14",
+   "12px x4",
+   "24px x2",
+   "16px x2"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0 x6"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 0,
+  "cssAnimationRules": 0,
+  "keyframes": 9,
+  "keyframeNames": [
+   "reveal",
+   "slide-in",
+   "slide-out",
+   "tab-fade-out",
+   "tab-fade-in",
+   "spin",
+   "overcard-enter",
+   "accordion-open",
+   "accordion-close"
+  ],
+  "transitionProps": [],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 1,
+  "scrollRevealElements": 8,
+  "hoverProbe": [
+   {
+    "el": "Sign in",
+    "changes": {
+     "backgroundColor": [
+      "rgb(255, 255, 255)",
+      "rgb(237, 244, 248)"
+     ]
+    },
+    "transition": "color 0.2s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.2s cubic-bezier(0.4,"
+   },
+   {
+    "el": "Register",
+    "changes": {
+     "backgroundColor": [
+      "rgb(0, 38, 175)",
+      "rgb(0, 87, 255)"
+     ],
+     "borderColor": [
+      "rgb(0, 38, 175)",
+      "rgb(0, 87, 255)"
+     ]
+    },
+    "transition": "color 0.2s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.2s cubic-bezier(0.4,"
+   },
+   {
+    "el": "Register as a venue",
+    "changes": {
+     "backgroundColor": [
+      "rgb(255, 255, 255)",
+      "rgb(237, 244, 248)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(16, 24, 49)"
+     ]
+    },
+    "transition": "color 0.2s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.2s cubic-bezier(0.4,"
+   },
+   {
+    "el": "Register as a coach",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "oklab(0.999994 0.0000455678 0.0000200868 / 0.1)"
+     ]
+    },
+    "transition": "color 0.2s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.2s cubic-bezier(0.4,"
+   },
+   {
+    "el": "DIV.absolute overflow-hidden round",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "BUTTON.group absolute inset-0 flex cu",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Website",
+    "changes": {},
+    "transition": "background-color 0.2s, border-color 0.2s, color 0.2s"
+   },
+   {
+    "el": "Bookings",
+    "changes": {
+     "backgroundColor": [
+      "rgb(255, 255, 255)",
+      "rgb(234, 236, 240)"
+     ]
+    },
+    "transition": "background-color 0.2s, border-color 0.2s, color 0.2s"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 32,
+  "stickyBottom": false
+ }
+}

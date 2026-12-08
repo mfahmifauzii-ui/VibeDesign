@@ -1,0 +1,493 @@
+{
+ "url": "https://playtomic.io",
+ "slug": "playtomic-io",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Join the community and book courts online in one app | Playtomic",
+ "description": "Find courts, meet players, and join matches with the Playtomic app. Join the largest padel & tennis community and start playing today!",
+ "lang": "en",
+ "docHeight": 4940,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "relative w-full",
+   "top": 56,
+   "height": 552,
+   "heading": "Find courts and players near you",
+   "words": 14,
+   "images": 2,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "flex w-full justify-center grow",
+   "top": 608,
+   "height": 1535,
+   "heading": "What is Playtomic?",
+   "words": 251,
+   "images": 2,
+   "svgs": 10,
+   "bgImage": false,
+   "cards": 9,
+   "buttons": 13
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "relative w-full",
+   "top": 2143,
+   "height": 629,
+   "heading": "Playtomic for players",
+   "words": 92,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 6,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "div",
+   "cls": "flex w-full justify-center",
+   "top": 2772,
+   "height": 1311,
+   "heading": "Connect with our app",
+   "words": 173,
+   "images": 5,
+   "svgs": 15,
+   "bgImage": false,
+   "cards": 6,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "div",
+   "cls": "flex w-full justify-center ui-bg-primary-default",
+   "top": 4083,
+   "height": 429,
+   "heading": "They talk about us",
+   "words": 72,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Find courts and players near you",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "What is Playtomic?",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "Featured clubs near you",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "URBAN PADEL GADING SERPONG",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "TAP CLUB SERPONG",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Holywings Padel Club: QBIG",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "URBAN PADEL BINTARO",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Double Padel",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Hundeschläger Arena",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Jogja Sport Society",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Mandala Racquet Club (MEMBERS ONLY)",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "the racket co. - Tanjong Pagar",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Playtomic for players",
+   "px": 48
+  },
+  {
+   "tag": "h3",
+   "text": "Find",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Book",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Join the community",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Connect with our app",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "Playtomic for clubs",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "Inspiring testimonies",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "They talk about us",
+   "px": 30
+  }
+ ],
+ "nav": [
+  "Playtomic Logo",
+  "Blog",
+  "Download our app",
+  "About us",
+  "Work with us",
+  "Global padel report",
+  "Legal conditions",
+  "Privacy policy",
+  "Cookies policy",
+  "Whistleblowing channel"
+ ],
+ "ctas": [
+  {
+   "text": "For players",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 22,
+   "above": true
+  },
+  {
+   "text": "For clubs",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 22,
+   "above": true
+  },
+  {
+   "text": "EN",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 22,
+   "above": true
+  },
+  {
+   "text": "Book now",
+   "bg": "rgb(51, 95, 255)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3.35544e+07px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Book now",
+   "bg": "rgb(51, 95, 255)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3.35544e+07px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Book now",
+   "bg": "rgb(51, 95, 255)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3.35544e+07px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Book now",
+   "bg": "rgb(51, 95, 255)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3.35544e+07px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Book now",
+   "bg": "rgb(51, 95, 255)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3.35544e+07px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Book now",
+   "bg": "rgb(51, 95, 255)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3.35544e+07px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Book now",
+   "bg": "rgb(51, 95, 255)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3.35544e+07px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Book now",
+   "bg": "rgb(51, 95, 255)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3.35544e+07px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Book now",
+   "bg": "rgb(51, 95, 255)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3.35544e+07px",
+   "h": 40,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "text",
+     "name": "q",
+     "ph": "Address, club, city...",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "/search"
+  }
+ ],
+ "images": {
+  "count": 16,
+  "withAlt": 0,
+  "lazy": 7,
+  "svgInline": 79,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://a.storyblok.com/f/320069/2194x719/7e53cda358/playtomic-homepage-hero.png/m/1920x0/filters:quality(80)",
+    "w": 1265,
+    "h": 552,
+    "alt": ""
+   },
+   {
+    "src": "https://a.storyblok.com/f/320069/544x533/1112518634/playtomic-homepage-1.png/m/1080x0/filters:quality(80)",
+    "w": 464,
+    "h": 455,
+    "alt": ""
+   },
+   {
+    "src": "https://a.storyblok.com/f/320069/2716x739/4eae11b673/energy-blue-with-stroke-background.svg/m/1920x0/filters:quality(80)",
+    "w": 1265,
+    "h": 629,
+    "alt": ""
+   },
+   {
+    "src": "https://a.storyblok.com/f/320069/546x532/6ebeb750a0/playtomic-homepage-2.png/m/1080x0/filters:quality(80)",
+    "w": 347,
+    "h": 338,
+    "alt": ""
+   },
+   {
+    "src": "https://a.storyblok.com/f/320069/510x512/3d4587b57f/club-admin-operating-manager-system.png/m/1080x0/filters:quality(80)",
+    "w": 358,
+    "h": 359,
+    "alt": ""
+   },
+   {
+    "src": "https://a.storyblok.com/f/320069/250x250/8b4e16eef3/miguel-angel-r-upp.webp/m/64x0/filters:quality(80)",
+    "w": 56,
+    "h": 56,
+    "alt": ""
+   },
+   {
+    "src": "https://a.storyblok.com/f/320069/250x250/90f346b6e1/marta-b-upp.webp/m/64x0/filters:quality(80)",
+    "w": 56,
+    "h": 56,
+    "alt": ""
+   },
+   {
+    "src": "https://a.storyblok.com/f/320069/250x250/f25f0139b0/miguel-angel-n-upp.webp/m/64x0/filters:quality(80)",
+    "w": 56,
+    "h": 56,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "inter",
+  "headingPx": 48,
+  "headingWeight": "700",
+  "headingTransform": "none",
+  "body": "inter",
+  "bodyPx": 48,
+  "mono": [],
+  "ratio": 1
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(14, 36, 51)",
+  "link": "rgb(51, 95, 255)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "16px x24",
+   "3.35544e+07px x18"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 2,
+  "cssAnimationRules": 1,
+  "keyframes": 5,
+  "keyframeNames": [
+   "spin",
+   "pulse",
+   "scroll-fade_horizontal-scrollable-items-fade-start-in__HGPjD",
+   "scroll-fade_horizontal-scrollable-items-fade-end-out__qrXq6",
+   "indeterminate_indeterminate__Me1Lt"
+  ],
+  "transitionProps": [
+   "opacity x1",
+   "transform x1"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 1,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "For players",
+    "changes": {
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(204, 255, 0)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(204, 255, 0)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "For clubs",
+    "changes": {
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(204, 255, 0)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(204, 255, 0)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Blog",
+    "changes": {
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(204, 255, 0)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "EN",
+    "changes": {
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(204, 255, 0)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(204, 255, 0)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Image not found\nURBAN PADEL GADING SERPO",
+    "changes": {},
+    "transition": "0.15s cubic-bezier(0.4, 0, 0.2, 1)"
+   },
+   {
+    "el": "Image not found\nTAP CLUB SERPONG\nJl. Sym",
+    "changes": {},
+    "transition": "0.15s cubic-bezier(0.4, 0, 0.2, 1)"
+   },
+   {
+    "el": "Image not found\nHolywings Padel Club: QB",
+    "changes": {},
+    "transition": "0.15s cubic-bezier(0.4, 0, 0.2, 1)"
+   },
+   {
+    "el": "Image not found\nURBAN PADEL BINTARO\nJl. ",
+    "changes": {},
+    "transition": "0.15s cubic-bezier(0.4, 0, 0.2, 1)"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 36,
+  "stickyBottom": false
+ }
+}

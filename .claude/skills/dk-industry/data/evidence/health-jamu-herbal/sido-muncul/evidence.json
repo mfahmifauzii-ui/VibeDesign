@@ -1,0 +1,650 @@
+{
+ "url": "https://www.sidomuncul.co.id",
+ "slug": "www-sidomuncul-co-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "PT Industri Jamu Dan Farmasi Sido Muncul Tbk.",
+ "description": "Sido Muncul adalah produsen jamu dan obat herbal modern dengan pangsa pasar terbesar di Indonesia. Sido Muncul adalah produsen Tolak Angin, Kuku Bima Ener-G! dan lebih dari 300 produk lainnya.",
+ "lang": "en",
+ "docHeight": 800,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "header",
+   "top": 0,
+   "height": 80,
+   "heading": "Tentang",
+   "words": 13,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 13,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "modal-disclaimer",
+   "top": 3000,
+   "height": 800,
+   "heading": "Himbauan",
+   "words": 4,
+   "images": 10,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 2,
+   "buttons": 3
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "fullpage-wrapper",
+   "top": 0,
+   "height": 800,
+   "heading": "Segarkan Hari Anda",
+   "words": 836,
+   "images": 35,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 12,
+   "buttons": 30
+  },
+  {
+   "i": 3,
+   "tag": "footer",
+   "cls": "",
+   "top": 800,
+   "height": 220,
+   "heading": "",
+   "words": 18,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h3",
+   "text": "Himbauan",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "Segarkan Hari Anda",
+   "px": 40
+  },
+  {
+   "tag": "h3",
+   "text": "BAHAN-BAHAN ALAMI",
+   "px": 60
+  },
+  {
+   "tag": "h3",
+   "text": "Proper Emas KHLK Lengkapi Pencapaian Sido Muncul Di 2020",
+   "px": 40
+  },
+  {
+   "tag": "h3",
+   "text": "Membantu Pencernaan & Daya Tahan Tubuh",
+   "px": 40
+  },
+  {
+   "tag": "h3",
+   "text": "Nutrisi Olahraga",
+   "px": 40
+  },
+  {
+   "tag": "h3",
+   "text": "Tingkatkan Kualitas Hidup Anda",
+   "px": 40
+  },
+  {
+   "tag": "h3",
+   "text": "Segarkan Hari Anda",
+   "px": 40
+  },
+  {
+   "tag": "h3",
+   "text": "BAHAN-BAHAN ALAMI",
+   "px": 60
+  },
+  {
+   "tag": "h3",
+   "text": "Proper Emas KHLK Lengkapi Pencapaian Sido Muncul Di 2020",
+   "px": 40
+  },
+  {
+   "tag": "h3",
+   "text": "Membantu Pencernaan & Daya Tahan Tubuh",
+   "px": 40
+  },
+  {
+   "tag": "h3",
+   "text": "Nutrisi Olahraga",
+   "px": 40
+  },
+  {
+   "tag": "h3",
+   "text": "Tingkatkan Kualitas Hidup Anda",
+   "px": 40
+  },
+  {
+   "tag": "h3",
+   "text": "Segarkan Hari Anda",
+   "px": 40
+  },
+  {
+   "tag": "h1",
+   "text": "DARI PETANI HINGGA PRODUKSI",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "Mitra Kami",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "Laboratorium Kami",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "Proses Ekstraksi",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "Proses Produksi",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "Kendali Mutu Kami",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "Komitmen Kami",
+   "px": 28
+  },
+  {
+   "tag": "h1",
+   "text": "HUBUNGAN INVESTOR",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "Menciptakan Nilai bagi Pemegang Saham",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "[SIDO]",
+   "px": 25
+  },
+  {
+   "tag": "h1",
+   "text": "336",
+   "px": 45
+  },
+  {
+   "tag": "h3",
+   "text": "Pengumuman Emiten",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "Update Investor",
+   "px": 28
+  },
+  {
+   "tag": "h1",
+   "text": "KEBERLANJUTAN",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "Pelestarian Lingkungan",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "Bisnis yang Inklusif",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "Kesejahteraan Pegawai",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "Produk Berintegritas",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "Pengadaan Berkelanjutan",
+   "px": 28
+  },
+  {
+   "tag": "h1",
+   "text": "PRODUK KAMI",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "TOLAK ANGIN",
+   "px": 28
+  },
+  {
+   "tag": "h2",
+   "text": "KUKU BIMA ENER-G!",
+   "px": 28
+  },
+  {
+   "tag": "h2",
+   "text": "SUSU JAHE SIDO MUNCUL",
+   "px": 28
+  },
+  {
+   "tag": "h2",
+   "text": "KOPI JAHE SIDO MUNCUL",
+   "px": 28
+  },
+  {
+   "tag": "h2",
+   "text": "SIDO MUNCUL C-1000",
+   "px": 28
+  },
+  {
+   "tag": "h2",
+   "text": "SARI KUNYIT SOFT CAPSULE",
+   "px": 28
+  }
+ ],
+ "nav": [
+  "BERANDA",
+  "TENTANG",
+  "PRODUK",
+  "INOVASI",
+  "KEBERLANJUTAN",
+  "INVESTOR",
+  "KARIR",
+  "BERITA TERKINI",
+  "HUBUNGI KAMI",
+  "ID",
+  "EN"
+ ],
+ "ctas": [
+  {
+   "text": "×",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(130, 64, 26)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "1",
+   "bg": "rgb(231, 212, 32)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "50%",
+   "h": 12,
+   "above": false
+  },
+  {
+   "text": "2",
+   "bg": "rgb(130, 64, 26)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "50%",
+   "h": 12,
+   "above": false
+  },
+  {
+   "text": "Previous",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 60,
+   "above": true
+  },
+  {
+   "text": "Next",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 60,
+   "above": true
+  },
+  {
+   "text": "1",
+   "bg": "rgb(231, 212, 32)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "50%",
+   "h": 12,
+   "above": true
+  },
+  {
+   "text": "2",
+   "bg": "rgb(130, 64, 26)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "50%",
+   "h": 12,
+   "above": true
+  },
+  {
+   "text": "3",
+   "bg": "rgb(130, 64, 26)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "50%",
+   "h": 12,
+   "above": true
+  },
+  {
+   "text": "4",
+   "bg": "rgb(130, 64, 26)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "50%",
+   "h": 12,
+   "above": true
+  },
+  {
+   "text": "5",
+   "bg": "rgb(130, 64, 26)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "50%",
+   "h": 12,
+   "above": true
+  },
+  {
+   "text": "6",
+   "bg": "rgb(130, 64, 26)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "50%",
+   "h": 12,
+   "above": true
+  },
+  {
+   "text": "Previous",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 60,
+   "above": false
+  },
+  {
+   "text": "Next",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 60,
+   "above": false
+  },
+  {
+   "text": "1",
+   "bg": "rgb(231, 212, 32)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "50%",
+   "h": 12,
+   "above": false
+  },
+  {
+   "text": "2",
+   "bg": "rgb(130, 64, 26)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "50%",
+   "h": 12,
+   "above": false
+  },
+  {
+   "text": "3",
+   "bg": "rgb(130, 64, 26)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "50%",
+   "h": 12,
+   "above": false
+  },
+  {
+   "text": "4",
+   "bg": "rgb(130, 64, 26)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "50%",
+   "h": 12,
+   "above": false
+  },
+  {
+   "text": "5",
+   "bg": "rgb(130, 64, 26)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "50%",
+   "h": 12,
+   "above": false
+  },
+  {
+   "text": "6",
+   "bg": "rgb(130, 64, 26)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "50%",
+   "h": 12,
+   "above": false
+  },
+  {
+   "text": "Selengkapnya",
+   "bg": "rgb(130, 64, 26)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 47,
+   "above": false
+  },
+  {
+   "text": "Selengkapnya",
+   "bg": "rgb(130, 64, 26)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 47,
+   "above": false
+  },
+  {
+   "text": "Selengkapnya",
+   "bg": "rgb(130, 64, 26)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 47,
+   "above": false
+  },
+  {
+   "text": "Selengkapnya",
+   "bg": "rgb(130, 64, 26)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 47,
+   "above": false
+  },
+  {
+   "text": "Selengkapnya",
+   "bg": "rgb(130, 64, 26)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 47,
+   "above": false
+  },
+  {
+   "text": "Selengkapnya",
+   "bg": "rgb(130, 64, 26)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 47,
+   "above": false
+  },
+  {
+   "text": "Selengkapnya",
+   "bg": "rgb(130, 64, 26)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 47,
+   "above": false
+  },
+  {
+   "text": "Selengkapnya",
+   "bg": "rgb(130, 64, 26)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 47,
+   "above": false
+  },
+  {
+   "text": "Selengkapnya",
+   "bg": "rgb(130, 64, 26)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 47,
+   "above": false
+  },
+  {
+   "text": "Selengkapnya",
+   "bg": "rgb(130, 64, 26)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 47,
+   "above": false
+  },
+  {
+   "text": "Selengkapnya",
+   "bg": "rgb(130, 64, 26)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 47,
+   "above": false
+  }
+ ],
+ "prices": [
+  "Rp 540"
+ ],
+ "forms": [],
+ "images": {
+  "count": 42,
+  "withAlt": 0,
+  "lazy": 0,
+  "svgInline": 0,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://www.sidomuncul.co.id/assets/images/logo-sidomuncul-75.png",
+    "w": 165,
+    "h": 93,
+    "alt": ""
+   },
+   {
+    "src": "https://www.sidomuncul.co.id/assets/images/Himbauan-03_landscape.jpg",
+    "w": 1060,
+    "h": 596,
+    "alt": ""
+   },
+   {
+    "src": "https://www.sidomuncul.co.id/assets/images/Himbauan-01_landscape.jpg",
+    "w": 1060,
+    "h": 596,
+    "alt": ""
+   },
+   {
+    "src": "https://www.sidomuncul.co.id/assets/images/Himbauan-03_landscape.jpg",
+    "w": 1060,
+    "h": 596,
+    "alt": ""
+   },
+   {
+    "src": "https://www.sidomuncul.co.id/assets/images/Himbauan-01_landscape.jpg",
+    "w": 1060,
+    "h": 596,
+    "alt": ""
+   },
+   {
+    "src": "https://www.sidomuncul.co.id/assets/images/Himbauan-03_landscape.jpg",
+    "w": 1060,
+    "h": 596,
+    "alt": ""
+   },
+   {
+    "src": "https://www.sidomuncul.co.id/assets/images/production/production_01.jpg",
+    "w": 743,
+    "h": 604,
+    "alt": ""
+   },
+   {
+    "src": "https://www.sidomuncul.co.id/assets/images/production/production_02.jpg",
+    "w": 743,
+    "h": 604,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Montserrat",
+  "headingPx": 36,
+  "headingWeight": "500",
+  "headingTransform": "uppercase",
+  "body": "Montserrat",
+  "bodyPx": 16,
+  "mono": [
+   "Montserrat"
+  ],
+  "ratio": 2.3
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(130, 64, 26)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "50% x24",
+   "50px x12"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 50,
+  "cssAnimationRules": 88,
+  "keyframes": 157,
+  "keyframeNames": [
+   "progress-bar-stripes",
+   "progress-bar-stripes",
+   "fa-spin",
+   "fa-spin",
+   "bounce",
+   "bounce",
+   "flash",
+   "flash",
+   "pulse",
+   "pulse",
+   "rubberBand",
+   "rubberBand"
+  ],
+  "transitionProps": [
+   "all x22",
+   "transform x15",
+   "opacity x8",
+   "none x5"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 1,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 2,
+  "hoverProbe": []
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 24,
+  "stickyBottom": false
+ }
+}

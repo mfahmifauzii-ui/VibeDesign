@@ -1,0 +1,83 @@
+{
+ "url": "https://reeftechnology.com",
+ "slug": "reeftechnology-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "REEF | Home - REEF",
+ "description": "Start a local business with REEF. Operators launch and scale food, delivery, and service businesses using built-in demand, infrastructure, and AI technology.",
+ "lang": "en-US",
+ "docHeight": 800,
+ "sections": [],
+ "headings": [],
+ "nav": [],
+ "ctas": [],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 0,
+  "withAlt": 0,
+  "lazy": 0,
+  "svgInline": 6,
+  "video": 0,
+  "sample": []
+ },
+ "fonts": {
+  "heading": "",
+  "headingPx": 0,
+  "headingWeight": "",
+  "headingTransform": "",
+  "body": "Open Sans",
+  "bodyPx": 12,
+  "mono": [],
+  "ratio": 0
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(255, 120, 209)",
+  "primaryCta": ""
+ },
+ "surface": {
+  "radii": [],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 90,
+  "cssAnimationRules": 24,
+  "keyframes": 23,
+  "keyframeNames": [
+   "spin",
+   "spinner",
+   "ep-yt-playlist-spin",
+   "ep-smugmug-shimmer",
+   "spin",
+   "ep-gr-suggestion-shimmer",
+   "ep-gr-spin",
+   "ep-gr-indeterminate",
+   "cmplz-fadein",
+   "eicon-spin",
+   "blink",
+   "elementor-animation-pulse"
+  ],
+  "transitionProps": [
+   "all x36",
+   "transform x14",
+   "opacity x13",
+   "background x11"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": []
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 14,
+  "stickyBottom": false
+ }
+}

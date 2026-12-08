@@ -1,0 +1,621 @@
+{
+ "url": "https://www.rukita.co",
+ "slug": "www-rukita-co",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Sewa Coliving, Kost Eksklusif & Apartemen — Full Service, Fully Furnished",
+ "description": "Sewa kost eksklusif, coliving, apartemen & corporate housing full service. Sudah termasuk laundry, cleaning, WiFi, dan fully furnished. Booking online sekarang.",
+ "lang": "id",
+ "docHeight": 7551,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "fixed left-0 right-[calc(100%-100vw)] top-0 z-40",
+   "top": 0,
+   "height": 72,
+   "heading": "",
+   "words": 22,
+   "images": 2,
+   "svgs": 26,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 5
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "",
+   "top": 5160,
+   "height": 394,
+   "heading": "Pencapaian Kami",
+   "words": 87,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "",
+   "top": 5578,
+   "height": 124,
+   "heading": "Diliput Oleh",
+   "words": 2,
+   "images": 10,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "footer",
+   "cls": "rkt-hidden-app",
+   "top": 6738,
+   "height": 813,
+   "heading": "",
+   "words": 91,
+   "images": 11,
+   "svgs": 10,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Kost, Coliving, Apartemen",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Sewa hunian impian untuk setiap fase kehidupan",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Rukita Jasmine Kerobokan Bali",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Rukita Griya D'ARD Putra Sleman",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Rukita Terazza Pettarani Makassar",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Rukita D'Arfi Dharmahusada Surabaya",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Rukita Tlogomas Putra Malang",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Rukita Twelve Putri Pisok STAN Bintaro",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Rukita Avaya Kebon Jeruk",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Rukita Yubaru 8 Ketileng Semarang",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Rukita Senayan House",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Rukita Sunset Road Coliving Kuta Bali",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "Cari berdasarkan brand",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Hunian Rukita",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Rukita Jasmine Kerobokan Bali",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Rukita Griya D'ARD Putra Sleman",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Rukita Terazza Pettarani Makassar",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Rukita D'Arfi Dharmahusada Surabaya",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Rukita Tlogomas Putra Malang",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Rukita Twelve Putri Pisok STAN Bintaro",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Rukita Avaya Kebon Jeruk",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Rukita Yubaru 8 Ketileng Semarang",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Rukita Senayan House",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Rukita Sunset Road Coliving Kuta Bali",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "Promo berlangsung",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Cari hunian sesuai budgetmu",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Rukita Avaya Kebon Jeruk",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Rukita Maison Meruya",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Rukita Aruna Pejaten",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Rukita West Skyline Pos Pengumben",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Rukita Agate Permai Pluit 2",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Rukita Widjaya Kebon Jeruk",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Uma Kost Griya Tambora",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Rukita Evergreen Tawakal Tomang",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "Cari Kost Coliving Sesuai Lokasimu",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Area Apartemen Terpopuler",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Keuntungan Tinggal di Rukita",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Pencapaian Kami",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Diliput Oleh",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Temukan Kost Rukita di Kotamu!",
+   "px": 16
+  }
+ ],
+ "nav": [
+  "Kost Jakarta Selatan",
+  "Kost Tebet",
+  "Kost Setiabudi",
+  "Kost Bintaro",
+  "Kost Kuningan",
+  "Kost Cipete",
+  "Kost Kemang",
+  "Kost Kebayoran Lama",
+  "Kost Jakarta Pusat",
+  "Kost Benhil",
+  "Kost Cempaka Putih",
+  "Kost Menteng",
+  "Kost Kemayoran"
+ ],
+ "ctas": [
+  {
+   "text": "ID",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 32,
+   "above": true
+  },
+  {
+   "text": "Masuk / Daftar",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 32,
+   "above": true
+  },
+  {
+   "text": "Cari lokasi, nama gedung atau landmark",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 64,
+   "above": true
+  },
+  {
+   "text": "Cari lokasi, nama gedung atau landmark",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 64,
+   "above": true
+  },
+  {
+   "text": "Kost Coliving",
+   "bg": "rgb(250, 249, 246)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "12px 12px 0px 0px",
+   "h": 64,
+   "above": true
+  },
+  {
+   "text": "Apartemen",
+   "bg": "rgb(231, 225, 209)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 64,
+   "above": true
+  },
+  {
+   "text": "Populer",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 60,
+   "above": true
+  },
+  {
+   "text": "Terbaru",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 60,
+   "above": true
+  },
+  {
+   "text": "Dekat MRT",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 60,
+   "above": true
+  },
+  {
+   "text": "UI",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 60,
+   "above": true
+  },
+  {
+   "text": "Trisakti",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 60,
+   "above": true
+  },
+  {
+   "text": "Binus Anggrek",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 60,
+   "above": true
+  },
+  {
+   "text": "Binus FX",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 60,
+   "above": true
+  },
+  {
+   "text": "UB Malang",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 60,
+   "above": true
+  },
+  {
+   "text": "UN Malang",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 60,
+   "above": true
+  },
+  {
+   "text": "UM Malang",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 60,
+   "above": true
+  },
+  {
+   "text": "UNDIP",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 60,
+   "above": true
+  },
+  {
+   "text": "Dekat KRL",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 60,
+   "above": true
+  }
+ ],
+ "prices": [
+  "Rp5.918.000",
+  "Rp5.658.000 /bulan",
+  "Rp2.168.000",
+  "Rp1.951.200 /bulan",
+  "Rp1.918.000",
+  "Rp1.726.200 /bulan",
+  "Rp2.468.000",
+  "Rp2.221.200 /bulan",
+  "Rp1.418.000",
+  "Rp1.276.200 /bulan",
+  "Rp1.218.000",
+  "Rp1.096.200 /bulan",
+  "Rp2.318.000",
+  "Rp2.086.200 /bulan",
+  "Rp1.718.000",
+  "Rp1.546.200 /bulan",
+  "Rp3.768.000 /bulan",
+  "Rp5.568.000",
+  "Rp4.878.000 /bulan"
+ ],
+ "forms": [],
+ "images": {
+  "count": 189,
+  "withAlt": 188,
+  "lazy": 185,
+  "svgInline": 371,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://images.rukita.co/web/static/img/rukita-w-v2-unresized.svg?tr=w-240%2Cc-at_max%2Cq-100",
+    "w": 70,
+    "h": 26,
+    "alt": "Rukita's Logo"
+   },
+   {
+    "src": "https://images.rukita.co/web/static/img/home-v2/20261202/student-rewards-desktop.png?tr=w-1440%2Cc-at_max%2Cq-83",
+    "w": 1280,
+    "h": 600,
+    "alt": "Home Hero Slider"
+   },
+   {
+    "src": "https://images.rukita.co/web/static/img/home-v2/311026/stay-more-save-more-desktop.jpg?tr=w-1440%2Cc-at_max%2Cq-83",
+    "w": 1280,
+    "h": 600,
+    "alt": "Home Hero Slider"
+   },
+   {
+    "src": "https://images.rukita.co/web/static/img/home-v2/270926/rukita-deluxe-vivara-menteng-desktop.jpg?tr=w-1440%2Cc-at_max%2Cq-83",
+    "w": 1280,
+    "h": 600,
+    "alt": "Home Hero Slider"
+   },
+   {
+    "src": "https://images.rukita.co/web/static/img/home-v2/270926/rukita-in-bali-desktop.jpg?tr=w-1920%2Cc-at_max%2Cq-83",
+    "w": 1280,
+    "h": 600,
+    "alt": "Home Hero Slider"
+   },
+   {
+    "src": "https://images.rukita.co/web/static/img/home-v2/271126/jasmine-kerobokan-bali-desktop.jpg?tr=w-1920%2Cc-at_max%2Cq-83",
+    "w": 1280,
+    "h": 600,
+    "alt": "Home Hero Slider"
+   },
+   {
+    "src": "https://images.rukita.co/web/static/img/home-v2/240726/rukita-deluxe-nismara-abdul-majid-desktop.jpg?tr=w-1920%2Cc-at_max%2Cq-83",
+    "w": 1280,
+    "h": 600,
+    "alt": "Home Hero Slider"
+   },
+   {
+    "src": "https://images.rukita.co/web/static/img/home-v2/240726/community-desktop.jpg?tr=w-1920%2Cc-at_max%2Cq-83",
+    "w": 1280,
+    "h": 600,
+    "alt": "Home Hero Slider"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Rubik",
+  "headingPx": 36,
+  "headingWeight": "500",
+  "headingTransform": "none",
+  "body": "Rubik",
+  "bodyPx": 16,
+  "mono": [
+   "Rubik"
+  ],
+  "ratio": 2.3
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(0, 0, 0)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "8px x27",
+   "9999px x20",
+   "12px 12px 0px 0px x3",
+   "20px x3"
+  ],
+  "shadows": [
+   "rgb(255, 255, 255) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px x28",
+   "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0 x6",
+   "rgba(0, 0, 0, 0.1) 0px 0px 15px 0px x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 25,
+  "cssAnimationRules": 31,
+  "keyframes": 26,
+  "keyframeNames": [
+   "accordion-close",
+   "accordion-open",
+   "badge-shine",
+   "badge-slide-in",
+   "badge-slide-out",
+   "flash-sale-arrow",
+   "flash-sale-shine",
+   "gradient-x",
+   "map-button-collapse",
+   "marquee",
+   "marquee2",
+   "notification-highlight"
+  ],
+  "transitionProps": [
+   "opacity x13",
+   "transform x8",
+   "background-color x3",
+   "box-shadow x3"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 14,
+  "hoverProbe": [
+   {
+    "el": "A.border-0 border-transparent !o",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "ID",
+    "changes": {},
+    "transition": "0.2s cubic-bezier(0.4, 0, 0.2, 1)"
+   },
+   {
+    "el": "Masuk / Daftar",
+    "changes": {},
+    "transition": "0.2s cubic-bezier(0.4, 0, 0.2, 1)"
+   },
+   {
+    "el": "Kost Coliving",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Apartemen",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Populer",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Terbaru",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Dekat MRT",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 36,
+  "stickyBottom": false
+ }
+}

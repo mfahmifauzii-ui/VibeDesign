@@ -1,0 +1,1076 @@
+{
+ "url": "https://www.carmudi.co.id",
+ "slug": "www-carmudi-co-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Situs Jual Beli Mobil Motor #1 se-Indonesia | Carmudi Indonesia",
+ "description": "Beli Mobil dan Motor Bekas Bisa Kredit ✓ Daftar Harga Mobil dan Motor Terkini 2026 ✓ Baca Review Mobil dan Motor Lengkap 2026 ✓ Mobil Terasuransi",
+ "lang": "id",
+ "docHeight": 6304,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "nav",
+   "cls": "header   one-whole  transition--default  js-desktop-menu  js",
+   "top": 0,
+   "height": 162,
+   "heading": "",
+   "words": 26,
+   "images": 0,
+   "svgs": 26,
+   "bgImage": false,
+   "cards": 11,
+   "buttons": 4
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "relative",
+   "top": 162,
+   "height": 470,
+   "heading": "",
+   "words": 7,
+   "images": 5,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "container  container-classified",
+   "top": 632,
+   "height": 369,
+   "heading": "",
+   "words": 38,
+   "images": 1,
+   "svgs": 6,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 10
+  },
+  {
+   "i": 3,
+   "tag": "a",
+   "cls": "btn  btn--floating  btn--feedback  text--uppercase",
+   "top": 470,
+   "height": 151,
+   "heading": "",
+   "words": 3,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "home__section  home__carsentro  home__cycle-slide",
+   "top": 1081,
+   "height": 291,
+   "heading": "Bursa Mobil Bekas Carsentro",
+   "words": 6,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 6,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "home__section  home__new-cars  home__newcar-popular   home__",
+   "top": 1452,
+   "height": 331,
+   "heading": "Model Mobil Baru Terbaru",
+   "words": 858,
+   "images": 154,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 765,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "home__section  home__used-cars  home__cycle-slide  flush  so",
+   "top": 1863,
+   "height": 398,
+   "heading": "Direkomendasikan untuk Anda",
+   "words": 380,
+   "images": 31,
+   "svgs": 64,
+   "bgImage": false,
+   "cards": 150,
+   "buttons": 64
+  },
+  {
+   "i": 7,
+   "tag": "div",
+   "cls": "home__section  home__section--minisites",
+   "top": 2341,
+   "height": 134,
+   "heading": "HOT DEAL",
+   "words": 13,
+   "images": 4,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 9,
+   "buttons": 0
+  },
+  {
+   "i": 8,
+   "tag": "section",
+   "cls": "banner  banner--newcar  palm-hard  js-banner-newcar",
+   "top": 2554,
+   "height": 522,
+   "heading": "PENAWARAN MOBIL BARU",
+   "words": 67,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 9,
+   "tag": "section",
+   "cls": "home__section  home__brands  home__brands-newcar",
+   "top": 3156,
+   "height": 619,
+   "heading": "Cari Mobil Baru Berdasarkan Merek",
+   "words": 34,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 29,
+   "buttons": 0
+  },
+  {
+   "i": 10,
+   "tag": "section",
+   "cls": "home__section  home__new-cars  home__newcar-popular   home__",
+   "top": 3855,
+   "height": 331,
+   "heading": "Model Mobil Baru Paling Populer",
+   "words": 763,
+   "images": 139,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 690,
+   "buttons": 0
+  },
+  {
+   "i": 11,
+   "tag": "section",
+   "cls": "home__section  home__used-cars  home__cycle-slide  flush  so",
+   "top": 4266,
+   "height": 398,
+   "heading": "Direkomendasikan untuk Anda",
+   "words": 302,
+   "images": 31,
+   "svgs": 64,
+   "bgImage": false,
+   "cards": 150,
+   "buttons": 64
+  },
+  {
+   "i": 12,
+   "tag": "div",
+   "cls": "home__section  home__popular-search  home__new-popular-searc",
+   "top": 4673,
+   "height": 1172,
+   "heading": "Pencarian Terpopuler",
+   "words": 403,
+   "images": 0,
+   "svgs": 8,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 13,
+   "tag": "footer",
+   "cls": "footer  fill--primary-light  soft--ends",
+   "top": 5866,
+   "height": 438,
+   "heading": "",
+   "words": 58,
+   "images": 0,
+   "svgs": 16,
+   "bgImage": false,
+   "cards": 30,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "Bursa Mobil Bekas Carsentro",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Model Mobil Baru Terbaru",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "VS HEV",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "4 EV",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "ZS EV",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "CloudEV",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Almaz",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "4 EV",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "HS",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Y Plus",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Kona Electric",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Cyberster",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Prius HEV",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Serena e-POWER",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Everest",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Ranger",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Ranger Raptor",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "VS HEV",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "L100 EV",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "TIGGO 5X",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "ATTO 3",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Dolphin",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Seal",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "BinguoEV",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "OMODA 5",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "HS",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Alvez",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "4 EV",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "TIGGO 8 PRO",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Almaz Hybrid",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Stargazer",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Ioniq 5",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Cortez",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "TIGGO 7 PRO",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Air EV",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Almaz",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Formo Max",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "HS",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "C3",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "C5",
+   "px": 16
+  }
+ ],
+ "nav": [
+  "Bahasa Indonesia",
+  "English",
+  "Masuk",
+  "Daftar",
+  "Jual Mobil Anda",
+  "Beranda",
+  "Mobil Baru",
+  "Mobil Bekas",
+  "Motor",
+  "Carsentro",
+  "Berita Otomotif",
+  "Produk Finansial",
+  "Iklankan dengan kami"
+ ],
+ "ctas": [
+  {
+   "text": "Jual Mobil Anda",
+   "bg": "rgb(254, 129, 4)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "Mobil Baru",
+   "bg": "rgb(1, 75, 170)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px 4px 0px 0px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "Mobil Bekas",
+   "bg": "rgb(1, 98, 221)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px 4px 0px 0px",
+   "h": 45,
+   "above": true
+  },
+  {
+   "text": "Motor",
+   "bg": "rgb(1, 75, 170)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px 4px 0px 0px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "Mobil Baru",
+   "bg": "rgb(1, 75, 170)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px 4px 0px 0px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "Mobil Bekas",
+   "bg": "rgb(1, 75, 170)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px 4px 0px 0px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Motor",
+   "bg": "rgb(1, 75, 170)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px 4px 0px 0px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Berita",
+   "bg": "rgb(1, 75, 170)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px 4px 0px 0px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Cari Mobil",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 42,
+   "above": true
+  },
+  {
+   "text": "Cari",
+   "bg": "rgb(254, 129, 4)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "Cari",
+   "bg": "rgb(254, 129, 4)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "Cari",
+   "bg": "rgb(254, 129, 4)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "YUK, IKUTI SURVEY",
+   "bg": "rgb(1, 98, 221)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px 0px 4px 4px",
+   "h": 151,
+   "above": true
+  },
+  {
+   "text": "Tampilkan Semua Mobil",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(1, 98, 221)",
+   "radius": "4px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "Whatsapp",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Whatsapp",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Whatsapp",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Whatsapp",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Whatsapp",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Whatsapp",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Whatsapp",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 40,
+   "above": false
+  }
+ ],
+ "prices": [
+  "Rp 389.000.000",
+  "Rp 0",
+  "Rp 395.000.000",
+  "Rp 453.000.000",
+  "Rp 398.800.000",
+  "Rp 303.500.000",
+  "Rp 438.000.000",
+  "Rp 460.800.000",
+  "Rp 550.800.000",
+  "Rp 415.000.000",
+  "Rp 475.000.000\nK",
+  "Rp 499.000.000",
+  "Rp 590.000.000",
+  "Rp 1.688.000.000",
+  "Rp 698.000.000",
+  "Rp 635.000.000",
+  "Rp 778.000.000",
+  "Rp 871.000.000",
+  "Rp 481.000.000",
+  "Rp 731.000.000"
+ ],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "hidden",
+     "name": "vehicle_type",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "select-one",
+     "name": "type",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "",
+     "ph": "Semua Kondisi",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "select-one",
+     "name": "make",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "",
+     "ph": "Merek",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "select-one",
+     "name": "model",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "",
+     "ph": "Model",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "model_group",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "select-one",
+     "name": "state",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "",
+     "ph": "Semua Lokasi",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "min_price",
+     "ph": "Min",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "max_price",
+     "ph": "Maks",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "vehicle_type",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "keyword",
+     "ph": "Apa yang sedang Anda cari? ",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "",
+     "ph": "Apa yang sedang Anda cari? ",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "/mobil-bekas-dijual/indonesia"
+  },
+  {
+   "fields": [
+    {
+     "type": "checkbox",
+     "name": "info__options[]",
+     "ph": "",
+     "label": "Apakah kendaraan ini masih ada?",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "checkbox",
+     "name": "info__options[]",
+     "ph": "",
+     "label": "Saya ingin melihat kendaraan ini.",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "checkbox",
+     "name": "info__options[]",
+     "ph": "",
+     "label": "Apakah bisa dicicil?",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "checkbox",
+     "name": "info__options[]",
+     "ph": "",
+     "label": "Berapa harga terbaik yang bisa diberikan",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "checkbox",
+     "name": "info__options[]",
+     "ph": "",
+     "label": "Dimana lokasi Anda?",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "textarea",
+     "name": "additonal_message",
+     "ph": "Pesan/pertanyaan tambahan untuk penjual.",
+     "label": "Pesan/pertanyaan tambahan untuk penjual.",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "checkbox",
+     "name": "terms",
+     "ph": "",
+     "label": "Jika Anda ingin melanjutkan harap menyet",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "full_name",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "email",
+     "name": "email",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "phone",
+     "ph": "contoh. 0811234567",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "_csrf",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "profileId",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "sellerId",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "listingId",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "location",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "userId",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "/ajax/profileupdatewithlead"
+  }
+ ],
+ "images": {
+  "count": 364,
+  "withAlt": 359,
+  "lazy": 0,
+  "svgInline": 227,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://img4.icarcdn.com/6291/desktop_id-cmd-desktop-bsd-junction-pik-2_000000006291_309f1ac3_a062_4c6e_9325_a34fe85a8dbe.jpg",
+    "w": 1280,
+    "h": 470,
+    "alt": "Banner"
+   },
+   {
+    "src": "https://carmudi.icarcdn.com/images/qualified/icon_mobkas_berkualitas.webp",
+    "w": 20,
+    "h": 20,
+    "alt": ""
+   },
+   {
+    "src": "https://carmudi.icarcdn.com/images/carsentro/thumb/yogyakarta.jpg",
+    "w": 246,
+    "h": 223,
+    "alt": "Yogyakarta"
+   },
+   {
+    "src": "https://carmudi.icarcdn.com/images/carsentro/thumb/bogor.jpg",
+    "w": 246,
+    "h": 223,
+    "alt": "Bogor"
+   },
+   {
+    "src": "https://trenotomotif.com/ncs/images/MG/VS/MGVSThumbnail.jpg",
+    "w": 255,
+    "h": 180,
+    "alt": "VS HEV"
+   },
+   {
+    "src": "https://static.carmudi.co.id/BgBCgVDYHxDdtkL0bzusqFo5FXA=/900x405/https://trenotomotif.com/ncs/images/MG/MG4EV/MG4EVThumbnail.jpg",
+    "w": 255,
+    "h": 180,
+    "alt": "4 EV"
+   },
+   {
+    "src": "https://trenotomotif.com/ncs/images/MG/ZSEV/MGZEEVThumbnail.jpg",
+    "w": 255,
+    "h": 180,
+    "alt": "ZS EV"
+   },
+   {
+    "src": "https://trenotomotif.com/ncs/images/wuling/CloudEV/CloudEVThumbnail.jpg",
+    "w": 255,
+    "h": 180,
+    "alt": "CloudEV"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Roboto",
+  "headingPx": 24,
+  "headingWeight": "500",
+  "headingTransform": "none",
+  "body": "Roboto",
+  "bodyPx": 13,
+  "mono": [
+   "Roboto"
+  ],
+  "ratio": 1.8
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(102, 102, 102)",
+  "link": "rgb(255, 255, 255)",
+  "primaryCta": "rgb(254, 129, 4)"
+ },
+ "surface": {
+  "radii": [
+   "4px x28",
+   "4px 4px 0px 0px x27",
+   "100px x5",
+   "0px 0px 4px 4px x1"
+  ],
+  "shadows": [
+   "rgba(52, 66, 81, 0.1) 0px 2px 4px 0px, rgba(52, 66, 81, 0.1) x22",
+   "rgb(227, 88, 5) 0px 2px 0px 0px x3"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 6,
+  "cssAnimationRules": 0,
+  "keyframes": 0,
+  "keyframeNames": [],
+  "transitionProps": [
+   "all x2",
+   "background-color x2",
+   "height x1",
+   "width x1"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 3,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "A.header__logo-big  hidden  soft",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Jual Mobil Anda",
+    "changes": {},
+    "transition": "0.4s ease-out"
+   },
+   {
+    "el": "Mobil Baru",
+    "changes": {
+     "color": [
+      "rgb(87, 106, 127)",
+      "rgb(1, 98, 221)"
+     ],
+     "borderColor": [
+      "rgb(87, 106, 127)",
+      "rgb(1, 98, 221)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Mobil Bekas",
+    "changes": {
+     "color": [
+      "rgb(87, 106, 127)",
+      "rgb(1, 98, 221)"
+     ],
+     "borderColor": [
+      "rgb(87, 106, 127)",
+      "rgb(1, 98, 221)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Motor",
+    "changes": {
+     "color": [
+      "rgb(87, 106, 127)",
+      "rgb(1, 98, 221)"
+     ],
+     "borderColor": [
+      "rgb(87, 106, 127)",
+      "rgb(1, 98, 221)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Berita Otomotif",
+    "changes": {
+     "color": [
+      "rgb(87, 106, 127)",
+      "rgb(1, 98, 221)"
+     ],
+     "borderColor": [
+      "rgb(87, 106, 127)",
+      "rgb(1, 98, 221)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Iklankan dengan kami",
+    "changes": {
+     "color": [
+      "rgb(87, 106, 127)",
+      "rgb(1, 98, 221)"
+     ],
+     "borderColor": [
+      "rgb(87, 106, 127)",
+      "rgb(1, 98, 221)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Cari Mobil",
+    "changes": {},
+    "transition": "0.4s ease-out"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 13,
+  "stickyBottom": false
+ }
+}

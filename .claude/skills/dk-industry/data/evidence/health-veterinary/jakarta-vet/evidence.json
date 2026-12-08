@@ -1,0 +1,355 @@
+{
+ "url": "https://jakartavet.com",
+ "slug": "jakartavet-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Dokter Hewan, Dokter Hewan Jakarta, Veterinarian, Vet | Jakartavet",
+ "description": "JakartaVet adalah praktek dokter hewan di Jakarta, memiliki cabang di Gambir dan Kelapa Gading dan Cempaka Putih.",
+ "lang": "en",
+ "docHeight": 4682,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "nav",
+   "cls": "navbar navbar-expand-lg",
+   "top": 0,
+   "height": 84,
+   "heading": "",
+   "words": 9,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 7,
+   "buttons": 2
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "",
+   "top": 0,
+   "height": 4079,
+   "heading": "",
+   "words": 541,
+   "images": 40,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 14,
+   "buttons": 5
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "",
+   "top": 710,
+   "height": 65,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 5,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 3
+  },
+  {
+   "i": 3,
+   "tag": "div",
+   "cls": "default-section type-footer",
+   "top": 4079,
+   "height": 603,
+   "heading": "",
+   "words": 135,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [],
+ "nav": [
+  "Home",
+  "About",
+  "Service",
+  "Career",
+  "Contact",
+  "Queueing",
+  "Login / Booking"
+ ],
+ "ctas": [
+  {
+   "text": "Login / Booking",
+   "bg": "rgb(0, 26, 110)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "25px",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "Queue Now",
+   "bg": "rgb(0, 26, 110)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "25px",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "Check Queue",
+   "bg": "rgb(0, 26, 110)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "25px",
+   "h": 38,
+   "above": false
+  },
+  {
+   "text": "About Us",
+   "bg": "rgb(0, 26, 110)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "25px",
+   "h": 38,
+   "above": false
+  },
+  {
+   "text": "Previous",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": false
+  },
+  {
+   "text": "Next",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 29,
+  "withAlt": 29,
+  "lazy": 0,
+  "svgInline": 5,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://jakartavet.com/assets/upload/full/logo.png",
+    "w": 183,
+    "h": 40,
+    "alt": "logo"
+   },
+   {
+    "src": "https://jakartavet.com/assets/upload/full/banner.png",
+    "w": 880,
+    "h": 641,
+    "alt": "background-banner"
+   },
+   {
+    "src": "https://jakartavet.com/assets/upload/full/icon1.png",
+    "w": 45,
+    "h": 25,
+    "alt": "benefit-icon"
+   },
+   {
+    "src": "https://jakartavet.com/assets/upload/full/icon2.png",
+    "w": 45,
+    "h": 25,
+    "alt": "benefit-icon"
+   },
+   {
+    "src": "https://jakartavet.com/assets/upload/full/icon3.png",
+    "w": 45,
+    "h": 25,
+    "alt": "benefit-icon"
+   },
+   {
+    "src": "https://jakartavet.com/assets/upload/full/icon4.png",
+    "w": 45,
+    "h": 25,
+    "alt": "benefit-icon"
+   },
+   {
+    "src": "https://jakartavet.com/assets/upload/full/queueing.png",
+    "w": 640,
+    "h": 720,
+    "alt": "queueing-image"
+   },
+   {
+    "src": "https://jakartavet.com/assets/upload/full/icon5-3d678.png",
+    "w": 35,
+    "h": 35,
+    "alt": "service-icon"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "",
+  "headingPx": 0,
+  "headingWeight": "",
+  "headingTransform": "",
+  "body": "-apple-system",
+  "bodyPx": 16,
+  "mono": [],
+  "ratio": 0
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(33, 37, 41)",
+  "link": "rgb(0, 123, 255)",
+  "primaryCta": "rgb(0, 26, 110)"
+ },
+ "surface": {
+  "radii": [
+   "25px x4",
+   "50% x3"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 100,
+  "cssAnimationRules": 95,
+  "keyframes": 184,
+  "keyframeNames": [
+   "inputHighlighter",
+   "inputHighlighter",
+   "float",
+   "animate",
+   "marquee",
+   "shrink",
+   "rotate-out",
+   "rotate-out",
+   "rotate-in",
+   "rotate-in",
+   "progress-bar-stripes",
+   "progress-bar-stripes"
+  ],
+  "transitionProps": [
+   "all x51",
+   "opacity x20",
+   "transform x12",
+   "none x11"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 0,
+  "libs": [
+   "GSAP"
+  ],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "A.logo",
+    "changes": {
+     "color": [
+      "rgb(0, 123, 255)",
+      "rgb(0, 86, 179)"
+     ],
+     "borderColor": [
+      "rgb(0, 123, 255)",
+      "rgb(0, 86, 179)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Home",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "About",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(0, 26, 110)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(0, 26, 110)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Service",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(0, 26, 110)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(0, 26, 110)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "MEDICAL CHECK UP",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(0, 26, 110)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(0, 26, 110)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "INPATIENT AND OUTPATIENT SERVICE",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(0, 26, 110)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(0, 26, 110)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "VACCINATION",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(0, 26, 110)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(0, 26, 110)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "DENTISTRY",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(0, 26, 110)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(0, 26, 110)"
+     ]
+    },
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 16,
+  "stickyBottom": false
+ }
+}

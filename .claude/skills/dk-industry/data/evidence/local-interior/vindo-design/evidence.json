@@ -1,0 +1,271 @@
+{
+ "url": "https://www.vindodesign.com",
+ "slug": "www-vindodesign-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Vindo Design – Architecture & Interior Studio in Jakarta",
+ "description": "Modern tropical architecture, interiors and renovations in Jakarta since 2007.",
+ "lang": "en",
+ "docHeight": 2839,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "section",
+   "cls": "relative h-svh min-h-[560px] overflow-hidden bg-ink text-whi",
+   "top": 0,
+   "height": 800,
+   "heading": "DV HOUSE ALAM SUTERA",
+   "words": 12,
+   "images": 0,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 5
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "mx-auto grid max-w-[1440px] gap-10 px-5 py-24 md:grid-cols-1",
+   "top": 800,
+   "height": 789,
+   "heading": "Modern tropical architecture and interiors, shaped around the people who live in them.",
+   "words": 125,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "bg-denim text-cream",
+   "top": 1589,
+   "height": 548,
+   "heading": "OUR PROCESS",
+   "words": 60,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 4,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "DV HOUSE ALAM SUTERA",
+   "px": 60
+  },
+  {
+   "tag": "h2",
+   "text": "Modern tropical architecture and interiors, shaped around the people who live in them.",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "OUR PROCESS",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "FIRST MEETING",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "DESIGN PROPOSAL",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "DESIGN PHASE",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "HANDOVER",
+   "px": 12
+  },
+  {
+   "tag": "h2",
+   "text": "Let’s design your space together.",
+   "px": 60
+  }
+ ],
+ "nav": [
+  "PROJECTS",
+  "RESIDENTIAL",
+  "COMMERCIAL",
+  "STUDIO",
+  "CONTACT",
+  "GET AN ESTIMATE"
+ ],
+ "ctas": [],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 3,
+  "withAlt": 2,
+  "lazy": 1,
+  "svgInline": 3,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://vindodesign.com/images/vindo/vindo_logo_white.png",
+    "w": 99,
+    "h": 28,
+    "alt": "Vindo Design"
+   },
+   {
+    "src": "https://vindodesign.com/images/owner.jpg",
+    "w": 270,
+    "h": 360,
+    "alt": "Portrait of Eduardus Tri A.W, principal designer of Vindo Design Studio"
+   },
+   {
+    "src": "https://vindodesign.com/images/vindo/whatsapp-24.png",
+    "w": 24,
+    "h": 24,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Cormorant Garamond",
+  "headingPx": 60,
+  "headingWeight": "500",
+  "headingTransform": "uppercase",
+  "body": "Jost",
+  "bodyPx": 12,
+  "mono": [],
+  "ratio": 5
+ },
+ "colors": {
+  "bodyBg": "oklch(1 0 0)",
+  "bodyText": "oklch(0.145 0 0)",
+  "link": "rgb(249, 249, 249)",
+  "primaryCta": ""
+ },
+ "surface": {
+  "radii": [
+   "3.35544e+07px x3"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0 x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 9,
+  "cssAnimationRules": 9,
+  "keyframes": 12,
+  "keyframeNames": [
+   "spin",
+   "pulse",
+   "enter",
+   "exit",
+   "swipe-out-left",
+   "swipe-out-right",
+   "swipe-out-up",
+   "swipe-out-down",
+   "sonner-fade-in",
+   "sonner-fade-out",
+   "sonner-spin",
+   "nprogress-spinner"
+  ],
+  "transitionProps": [
+   "opacity x6",
+   "transform x4",
+   "box-shadow x2",
+   "none x2"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 1,
+  "hoverProbe": [
+   {
+    "el": "PROJECTS",
+    "changes": {
+     "color": [
+      "rgb(79, 80, 83)",
+      "rgb(255, 255, 255)"
+     ],
+     "borderColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0."
+   },
+   {
+    "el": "RESIDENTIAL",
+    "changes": {
+     "borderColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0."
+   },
+   {
+    "el": "COMMERCIAL",
+    "changes": {
+     "borderColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0."
+   },
+   {
+    "el": "STUDIO",
+    "changes": {
+     "borderColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0."
+   },
+   {
+    "el": "CONTACT",
+    "changes": {
+     "borderColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0."
+   },
+   {
+    "el": "BUTTON.grid size-11 shrink-0 place-it",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(255, 255, 255)"
+     ],
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(46, 48, 51)"
+     ]
+    },
+    "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0."
+   },
+   {
+    "el": "BUTTON.flex h-6 w-8 items-center",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 36,
+  "stickyBottom": false
+ }
+}

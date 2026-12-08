@@ -1,0 +1,993 @@
+{
+ "url": "https://www.acehardware.co.id",
+ "slug": "www-acehardware-co-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "ACE Hardware Indonesia",
+ "description": "",
+ "lang": "en",
+ "docHeight": 4567,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "shopify-section",
+   "top": 178,
+   "height": 451,
+   "heading": "Special Offer Up to 50% Elevate Your Outdoor Living.",
+   "words": 80,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 24
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "shopify-section",
+   "top": 628,
+   "height": 241,
+   "heading": "Shop by Department",
+   "words": 22,
+   "images": 12,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 36,
+   "buttons": 2
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "shopify-section",
+   "top": 870,
+   "height": 501,
+   "heading": "Recommended For You",
+   "words": 144,
+   "images": 16,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 73,
+   "buttons": 14
+  },
+  {
+   "i": 3,
+   "tag": "div",
+   "cls": "shopify-section",
+   "top": 1370,
+   "height": 432,
+   "heading": "Advanced Formulas, Flawless Finish.",
+   "words": 12,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 6,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "div",
+   "cls": "shopify-section",
+   "top": 1802,
+   "height": 497,
+   "heading": "Shop Best Sellers",
+   "words": 148,
+   "images": 159,
+   "svgs": 24,
+   "bgImage": false,
+   "cards": 72,
+   "buttons": 160
+  },
+  {
+   "i": 5,
+   "tag": "div",
+   "cls": "shopify-section",
+   "top": 2299,
+   "height": 509,
+   "heading": "Home to the Brands You Love",
+   "words": 9,
+   "images": 0,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 18,
+   "buttons": 2
+  },
+  {
+   "i": 6,
+   "tag": "div",
+   "cls": "shopify-section",
+   "top": 2808,
+   "height": 345,
+   "heading": "Curated for Modern Spaces",
+   "words": 6,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 7,
+   "tag": "div",
+   "cls": "shopify-section",
+   "top": 3153,
+   "height": 603,
+   "heading": "More Reasons to Love Ace",
+   "words": 91,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 18,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "Special Offer Up to 50% Elevate Your Outdoor Living.",
+   "px": 44
+  },
+  {
+   "tag": "h2",
+   "text": "Smart Plumbing Solutions for Every Home.",
+   "px": 44
+  },
+  {
+   "tag": "h2",
+   "text": "Premium Houseware for Smarter Living.",
+   "px": 44
+  },
+  {
+   "tag": "h2",
+   "text": "Safe and Smart Electrical Solutions.",
+   "px": 44
+  },
+  {
+   "tag": "h2",
+   "text": "Heavy Duty Space Savers",
+   "px": 44
+  },
+  {
+   "tag": "h2",
+   "text": "Power Tools Built for Any Task.",
+   "px": 44
+  },
+  {
+   "tag": "h2",
+   "text": "Next-Gen Home Appliances",
+   "px": 44
+  },
+  {
+   "tag": "h2",
+   "text": "Paint and Supplies for Instant Makeovers.",
+   "px": 44
+  },
+  {
+   "tag": "h2",
+   "text": "High-Performance Sealants & Adhesives.",
+   "px": 44
+  },
+  {
+   "tag": "h2",
+   "text": "Ultimate Comfort For Your Pets.",
+   "px": 44
+  },
+  {
+   "tag": "h2",
+   "text": "Premium Protection For Your Ride.",
+   "px": 44
+  },
+  {
+   "tag": "h2",
+   "text": "Shop by Department",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Recommended For You",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "ACE 3.5MM STEREO PLUG - PLUG BLACK 4M",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "ACE COAX INLINE FML TO FML 5-900MHZ",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "MILWAUKEE M12 LED SPOT LIGHT-BARE UNIT",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "ACE 3.5MM STEREO PLUG - 3.5MM JCK 15.2CM",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "ACE RECHARGEABLE LED FLASHLIGHT PLASTIC",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "ACE CABLE TIES YELLOW 20.31CM 50LB 100S",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "ACE CABLE TIES WHITE 20.31CM 50LB 100S",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "ACE CABLE TIES BLACK 20.31CM 50LB 100S",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "ACE CABLE TIES BLACK 20.31CM 75LB 100S",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "BROCO (B) STOP KONTAK 2LUBANG (CP)",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "ACE CABLE TIES WHITE 20.31CM 75LB 100S",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "VIVAN SOCKET 3*AC+2 USB A+C 1.8M GREY",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Advanced Formulas, Flawless Finish.",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Precision Tools, Effortless Results.",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Shop Best Sellers",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "ACE 3.5MM STEREO PLUG - PLUG BLACK 4M",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "ACE SCREWDRIVER SET PRECISION MEDIUM 6S",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "GMARK BBQ GRILL GLOVES",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "ACE COAX INLINE FML TO FML 5-900MHZ",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "RYU VACUUM CLEANER RVC15L",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "ACE METRIC SOCKET SET 3/8IN DRIVE 20S",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "GMARK 3 BURNER GAS GRILL",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "GMARK POLYPROP GRILL SCRUBBER 15X9X6.5CM",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "PANASONIC ELECTRIC FAN F-ES4022-K BLCK",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "GMARK 3IN1 S/STEEL GRILL BRUSH 44CM",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "MILWAUKEE M12 LED SPOT LIGHT-BARE UNIT",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "TOKYO1 TONGS 66 152480 30CM",
+   "px": 14
+  }
+ ],
+ "nav": [
+  "Login/Register",
+  "0 My Cart",
+  "Outdoor",
+  "Plumbing",
+  "Housewares",
+  "Electrical",
+  "Hardware",
+  "Hand and Power Tools",
+  "Appliances",
+  "Paint and Supplies",
+  "Chemicals",
+  "Pet",
+  "Automotive"
+ ],
+ "ctas": [
+  {
+   "text": "EN",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 12,
+   "above": true
+  },
+  {
+   "text": "ID",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 12,
+   "above": true
+  },
+  {
+   "text": "Hello there! Login/Register",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 30,
+   "above": true
+  },
+  {
+   "text": "Outdoor",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 16,
+   "above": true
+  },
+  {
+   "text": "Plumbing",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 16,
+   "above": true
+  },
+  {
+   "text": "Housewares",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 16,
+   "above": true
+  },
+  {
+   "text": "Electrical",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 16,
+   "above": true
+  },
+  {
+   "text": "Hardware",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 16,
+   "above": true
+  },
+  {
+   "text": "Hand and Power Tools",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 16,
+   "above": true
+  },
+  {
+   "text": "Appliances",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 16,
+   "above": true
+  },
+  {
+   "text": "Paint and Supplies",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 16,
+   "above": true
+  },
+  {
+   "text": "Chemicals",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 16,
+   "above": true
+  },
+  {
+   "text": "Pet",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 16,
+   "above": true
+  },
+  {
+   "text": "Automotive",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 16,
+   "above": true
+  },
+  {
+   "text": "EN",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 14,
+   "above": true
+  },
+  {
+   "text": "ID",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 14,
+   "above": true
+  },
+  {
+   "text": "Outdoor",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 52,
+   "above": true
+  },
+  {
+   "text": "Artificial Greenary & Plants",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 16,
+   "above": true
+  },
+  {
+   "text": "Camping & Outdoor Equipment",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 16,
+   "above": true
+  },
+  {
+   "text": "Coolers & Jugs",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 16,
+   "above": true
+  },
+  {
+   "text": "Gardening Tools & Accessories",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 16,
+   "above": true
+  },
+  {
+   "text": "Grills & Accessories",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 16,
+   "above": true
+  },
+  {
+   "text": "Hand Tools",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 16,
+   "above": true
+  },
+  {
+   "text": "Hoses, Fitting & Accessories",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 16,
+   "above": true
+  },
+  {
+   "text": "Insecticides & Pest Control",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 16,
+   "above": true
+  },
+  {
+   "text": "Outdoor Furnitures",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 16,
+   "above": true
+  },
+  {
+   "text": "Pots, Seeds & Seedling Beds",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 16,
+   "above": true
+  },
+  {
+   "text": "Sporting Goods",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 16,
+   "above": true
+  },
+  {
+   "text": "Artificial Greenary & Plants",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 52,
+   "above": true
+  }
+ ],
+ "prices": [
+  "Rp1,000,000",
+  "Rp 34.900",
+  "Rp 19.900",
+  "Rp 1.799.000",
+  "Rp 69.900",
+  "Rp 59.900",
+  "Rp 79.900",
+  "Rp 49.900",
+  "Rp 249.900",
+  "Rp 89.900",
+  "Rp 349.900",
+  "Rp 989.900",
+  "Rp 179.900",
+  "Rp 4.999.000",
+  "Rp 24.900",
+  "Rp 1.349.000",
+  "Rp 54.900"
+ ],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "hidden",
+     "name": "form_type",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "utf8",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "_method",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "return_to",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "return_to",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "/localization"
+  },
+  {
+   "fields": [
+    {
+     "type": "hidden",
+     "name": "type",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "options[prefix]",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "search",
+     "name": "q",
+     "ph": "What can we help you find?",
+     "label": "Search",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "/search"
+  },
+  {
+   "fields": [
+    {
+     "type": "hidden",
+     "name": "form_type",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "utf8",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "_method",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "return_to",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "return_to",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "/localization"
+  },
+  {
+   "fields": [
+    {
+     "type": "hidden",
+     "name": "id",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "quantity",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "properties[_reward_points]",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "/cart/add"
+  },
+  {
+   "fields": [
+    {
+     "type": "hidden",
+     "name": "id",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "quantity",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "properties[_reward_points]",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "/cart/add"
+  },
+  {
+   "fields": [
+    {
+     "type": "hidden",
+     "name": "id",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "quantity",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "properties[_reward_points]",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "/cart/add"
+  }
+ ],
+ "images": {
+  "count": 54,
+  "withAlt": 39,
+  "lazy": 46,
+  "svgInline": 396,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://acehardware.co.id/cdn/shop/files/ACE_Hardware_Logo_1.svg?v=1778674717&width=165",
+    "w": 66,
+    "h": 40,
+    "alt": "ACE Hardware Indonesia"
+   },
+   {
+    "src": "https://acehardware.co.id/cdn/shop/files/by_MAP_logo_1_1.png?v=1783650976",
+    "w": 75,
+    "h": 25,
+    "alt": ""
+   },
+   {
+    "src": "https://acehardware.co.id/cdn/shop/files/01._Outdoor_1080x1080_Icon_732aa7b9-9b94-478c-b07b-5b8e2444fd6d.png?v=1785205395&width=165",
+    "w": 147,
+    "h": 147,
+    "alt": "Outdoor"
+   },
+   {
+    "src": "https://acehardware.co.id/cdn/shop/files/02._Plumbing_1080x1080_Icon_358131d8-d913-4980-9061-07efbb6d821a.png?v=1785205426&width=165",
+    "w": 147,
+    "h": 147,
+    "alt": "Plumbing"
+   },
+   {
+    "src": "https://acehardware.co.id/cdn/shop/files/03._Housewares_1080x1080_Icon_569c0126-1ca8-4b77-ad25-5cc4e61829b7.png?v=1785205460&width=165",
+    "w": 147,
+    "h": 147,
+    "alt": "Housewares"
+   },
+   {
+    "src": "https://acehardware.co.id/cdn/shop/files/04.Electrical_1080x1080_Icon_8ff7f88c-86b8-4bd0-9675-ad64883eefd1.png?v=1785205491&width=165",
+    "w": 147,
+    "h": 147,
+    "alt": "Electrical"
+   },
+   {
+    "src": "https://acehardware.co.id/cdn/shop/files/05.Hardware_1080x1080_Icon_ad77f829-67f1-4f2d-89c6-5cd1815cc1fc.png?v=1785205523&width=165",
+    "w": 147,
+    "h": 147,
+    "alt": "Hardware"
+   },
+   {
+    "src": "https://acehardware.co.id/cdn/shop/files/06._Hand_And_Power_Tool_1080x1080_Icon_a4e55c77-4c0a-494d-a530-51ceb3efdc66.png?v=1785205550&width=",
+    "w": 147,
+    "h": 147,
+    "alt": "Hand & Power Tools"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Roboto",
+  "headingPx": 44,
+  "headingWeight": "700",
+  "headingTransform": "none",
+  "body": "Roboto",
+  "bodyPx": 12,
+  "mono": [
+   "Roboto"
+  ],
+  "ratio": 3.7
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(0, 0, 0)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 45,
+  "cssAnimationRules": 4,
+  "keyframes": 5,
+  "keyframeNames": [
+   "mobile-search-slide-down",
+   "swiper-preloader-spin",
+   "jdgm-spin",
+   "jdgm-spin",
+   "spin"
+  ],
+  "transitionProps": [
+   "transform x9",
+   "opacity x7",
+   "height x2",
+   "filter x1"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 0,
+  "libs": [
+   "Swiper"
+  ],
+  "videoAutoplay": 0,
+  "stickyElements": 2,
+  "scrollRevealElements": 2,
+  "hoverProbe": [
+   {
+    "el": "BUTTON.header-search__btn",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Hello there!\nLogin/Register",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "DIV.swiper-button-prev",
+    "changes": {
+     "transform": [
+      "none",
+      "matrix(1.06, 0, 0, 1.06, 0, 0)"
+     ],
+     "boxShadow": [
+      "rgba(0, 0, 0, 0.08) 0px 3px 15px 0px",
+      "rgba(0, 0, 0, 0.12) 0px 4px 18px 0px"
+     ]
+    },
+    "transition": "transform 0.15s, box-shadow 0.15s"
+   },
+   {
+    "el": "DIV.swiper-button-next",
+    "changes": {
+     "transform": [
+      "none",
+      "matrix(1.06, 0, 0, 1.06, 0, 0)"
+     ],
+     "boxShadow": [
+      "rgba(0, 0, 0, 0.08) 0px 3px 15px 0px",
+      "rgba(0, 0, 0, 0.12) 0px 4px 18px 0px"
+     ]
+    },
+    "transition": "transform 0.15s, box-shadow 0.15s"
+   },
+   {
+    "el": "BUTTON.carousel-arrow carousel-arrow-",
+    "changes": {
+     "transform": [
+      "none",
+      "matrix(1.06, 0, 0, 1.06, 0, 0)"
+     ],
+     "boxShadow": [
+      "rgba(0, 0, 0, 0.08) 0px 3px 15px 0px",
+      "rgba(0, 0, 0, 0.12) 0px 4px 18px 0px"
+     ]
+    },
+    "transition": "background 0.15s, color 0.15s, box-shadow 0.15s, transform 0.15s"
+   },
+   {
+    "el": "DIV.category-card__image",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Hand & Power Tools",
+    "changes": {
+     "textDecorationLine": [
+      "none",
+      "underline"
+     ]
+    },
+    "transition": "color 0.15s"
+   },
+   {
+    "el": "Paints & Supplies",
+    "changes": {
+     "textDecorationLine": [
+      "none",
+      "underline"
+     ]
+    },
+    "transition": "color 0.15s"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 14,
+  "stickyBottom": false
+ }
+}

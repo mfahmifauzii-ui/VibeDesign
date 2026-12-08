@@ -1,0 +1,674 @@
+{
+ "url": "https://percetakan.co.id",
+ "slug": "percetakan-co-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Pusat Percetakan Jakarta: Cetak Online, Proses Cepat, Bergaransi - Pusat Percetakan Jakarta",
+ "description": "PERCETAKAN.CO.ID - Percetakan online di Jakarta yang menerima cetak brosur, stiker, sticky note custom, dan kebutuhan lainnya.",
+ "lang": "id",
+ "docHeight": 5604,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "site-header header-main-layout-1 ast-primary-menu-enabled as",
+   "top": 0,
+   "height": 147,
+   "heading": "",
+   "words": 22,
+   "images": 2,
+   "svgs": 6,
+   "bgImage": false,
+   "cards": 5,
+   "buttons": 3
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "site-header-above-section-left site-header-section ast-flex ",
+   "top": 10,
+   "height": 21,
+   "heading": "",
+   "words": 12,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "site-header-above-section-right site-header-section ast-flex",
+   "top": 10,
+   "height": 21,
+   "heading": "",
+   "words": 2,
+   "images": 0,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "div",
+   "cls": "site-header-primary-section-left site-header-section ast-fle",
+   "top": 56,
+   "height": 75,
+   "heading": "",
+   "words": 1,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "div",
+   "cls": "site-header-primary-section-right site-header-section ast-fl",
+   "top": 56,
+   "height": 75,
+   "heading": "",
+   "words": 8,
+   "images": 0,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 5,
+   "buttons": 2
+  },
+  {
+   "i": 5,
+   "tag": "footer",
+   "cls": "site-footer",
+   "top": 4976,
+   "height": 628,
+   "heading": "Kontak",
+   "words": 51,
+   "images": 2,
+   "svgs": 15,
+   "bgImage": false,
+   "cards": 13,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "div",
+   "cls": "site-footer-primary-section-1 site-footer-section site-foote",
+   "top": 5053,
+   "height": 394,
+   "heading": "Kontak",
+   "words": 18,
+   "images": 1,
+   "svgs": 3,
+   "bgImage": false,
+   "cards": 3,
+   "buttons": 0
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "widget widget_block",
+   "top": 5053,
+   "height": 211,
+   "heading": "",
+   "words": 14,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 8,
+   "tag": "section",
+   "cls": "widget astra-widget-list-icons",
+   "top": 5309,
+   "height": 138,
+   "heading": "Kontak",
+   "words": 4,
+   "images": 0,
+   "svgs": 3,
+   "bgImage": false,
+   "cards": 3,
+   "buttons": 0
+  },
+  {
+   "i": 9,
+   "tag": "div",
+   "cls": "site-footer-primary-section-2 site-footer-section site-foote",
+   "top": 5053,
+   "height": 238,
+   "heading": "Layanan Kami",
+   "words": 21,
+   "images": 0,
+   "svgs": 7,
+   "bgImage": false,
+   "cards": 7,
+   "buttons": 0
+  },
+  {
+   "i": 10,
+   "tag": "section",
+   "cls": "widget astra-widget-list-icons",
+   "top": 5053,
+   "height": 238,
+   "heading": "Layanan Kami",
+   "words": 21,
+   "images": 0,
+   "svgs": 7,
+   "bgImage": false,
+   "cards": 7,
+   "buttons": 0
+  },
+  {
+   "i": 11,
+   "tag": "div",
+   "cls": "site-footer-primary-section-3 site-footer-section site-foote",
+   "top": 5053,
+   "height": 130,
+   "heading": "Informasi",
+   "words": 7,
+   "images": 0,
+   "svgs": 3,
+   "bgImage": false,
+   "cards": 3,
+   "buttons": 0
+  },
+  {
+   "i": 12,
+   "tag": "section",
+   "cls": "widget astra-widget-list-icons",
+   "top": 5053,
+   "height": 130,
+   "heading": "Informasi",
+   "words": 7,
+   "images": 0,
+   "svgs": 3,
+   "bgImage": false,
+   "cards": 3,
+   "buttons": 0
+  },
+  {
+   "i": 13,
+   "tag": "div",
+   "cls": "site-footer-primary-section-4 site-footer-section site-foote",
+   "top": 5053,
+   "height": 135,
+   "heading": "",
+   "words": 1,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 14,
+   "tag": "section",
+   "cls": "widget widget_media_image",
+   "top": 5053,
+   "height": 135,
+   "heading": "",
+   "words": 1,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 15,
+   "tag": "div",
+   "cls": "site-footer-below-section-1 site-footer-section site-footer-",
+   "top": 5549,
+   "height": 21,
+   "heading": "",
+   "words": 5,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 16,
+   "tag": "div",
+   "cls": "site-footer-below-section-2 site-footer-section site-footer-",
+   "top": 5549,
+   "height": 21,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Jasa Percetakan Jakarta Online & Terpercaya",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Kenapa Memilih Percetakan.co.id?",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "Kualitas Terjamin",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Proses Cepat & Tepat",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Pemesanan Online",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Layanan Percetakan Lengkap Proses Cepat",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "Cetak Brosur",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Cetak Poster",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Cetak Sticky Notes",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Corporate",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Marketing",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Publishing",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Jasa Percetakan Murah Jakarta Kualitas Premium",
+   "px": 28
+  },
+  {
+   "tag": "h2",
+   "text": "Pilihan Bahan Kertas & Standar Produksi Kami",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "Standard Papers",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Premium & Fancy",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Finishing Touch",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Percetakan Online Jakarta Order Mudah Tanpa Macet",
+   "px": 28
+  },
+  {
+   "tag": "h2",
+   "text": "FAQ's",
+   "px": 28
+  },
+  {
+   "tag": "h2",
+   "text": "Solusi Percetakan Terdekat di Jakarta",
+   "px": 26
+  },
+  {
+   "tag": "h2",
+   "text": "Kontak",
+   "px": 22
+  },
+  {
+   "tag": "h2",
+   "text": "Layanan Kami",
+   "px": 22
+  },
+  {
+   "tag": "h2",
+   "text": "Informasi",
+   "px": 22
+  }
+ ],
+ "nav": [
+  "Facebook",
+  "Instagram",
+  "Beranda",
+  "Layanan Percetakan",
+  "Tentang Kami",
+  "Kontak",
+  "Blog",
+  "Cari"
+ ],
+ "ctas": [
+  {
+   "text": "Cari",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(220, 0, 106)",
+   "radius": "0px",
+   "h": 25,
+   "above": true
+  },
+  {
+   "text": "CEK KATALOG",
+   "bg": "rgb(41, 41, 41)",
+   "color": "rgb(247, 247, 247)",
+   "radius": "5px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "HUBUNGI KAMI",
+   "bg": "rgb(243, 246, 246)",
+   "color": "rgb(41, 41, 41)",
+   "radius": "5px",
+   "h": 46,
+   "above": true
+  },
+  {
+   "text": "LIHAT DETAIL",
+   "bg": "rgb(41, 41, 41)",
+   "color": "rgb(247, 247, 247)",
+   "radius": "5px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "LIHAT DETAIL",
+   "bg": "rgb(41, 41, 41)",
+   "color": "rgb(247, 247, 247)",
+   "radius": "5px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "LIHAT DETAIL",
+   "bg": "rgb(41, 41, 41)",
+   "color": "rgb(247, 247, 247)",
+   "radius": "5px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "CEK PERCETAKAN LENGKAP",
+   "bg": "rgb(243, 246, 246)",
+   "color": "rgb(41, 41, 41)",
+   "radius": "5px",
+   "h": 46,
+   "above": false
+  },
+  {
+   "text": "HUBUNGI KAMI",
+   "bg": "rgb(243, 211, 0)",
+   "color": "rgb(41, 41, 41)",
+   "radius": "5px",
+   "h": 44,
+   "above": false
+  },
+  {
+   "text": "HUBUNGI KAMI",
+   "bg": "rgb(243, 246, 246)",
+   "color": "rgb(41, 41, 41)",
+   "radius": "5px",
+   "h": 46,
+   "above": false
+  },
+  {
+   "text": "Hubungi Kami",
+   "bg": "rgb(37, 211, 102)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "999px",
+   "h": 52,
+   "above": true
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 8,
+  "withAlt": 4,
+  "lazy": 4,
+  "svgInline": 22,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://percetakan.co.id/wp-content/uploads/2026/05/Logo-Percetakan.co_.id_-300x75.png",
+    "w": 300,
+    "h": 75,
+    "alt": "Logo Percetakan.co.id"
+   },
+   {
+    "src": "https://percetakan.co.id/wp-content/uploads/2025/12/percetakan-jakarta.webp",
+    "w": 573,
+    "h": 382,
+    "alt": "percetakan jakarta"
+   },
+   {
+    "src": "https://percetakan.co.id/wp-content/uploads/2025/12/cetak-brosur.jpg",
+    "w": 321,
+    "h": 269,
+    "alt": ""
+   },
+   {
+    "src": "https://percetakan.co.id/wp-content/uploads/2025/12/cetak-poster.webp",
+    "w": 321,
+    "h": 269,
+    "alt": ""
+   },
+   {
+    "src": "https://percetakan.co.id/wp-content/uploads/2025/12/cetak-sticky-notes.webp",
+    "w": 321,
+    "h": 269,
+    "alt": ""
+   },
+   {
+    "src": "https://percetakan.co.id/wp-content/uploads/2025/12/jasa-percetakan-terdekat-jakarta-1024x1024.webp",
+    "w": 563,
+    "h": 563,
+    "alt": "jasa percetakan terdekat jakarta"
+   },
+   {
+    "src": "https://percetakan.co.id/wp-content/uploads/2024/06/Logo-Percetakan-300x300.webp",
+    "w": 100,
+    "h": 100,
+    "alt": "Logo Percetakan"
+   },
+   {
+    "src": "https://percetakan.co.id/wp-content/uploads/2023/05/pembayaran-300x207.png",
+    "w": 195,
+    "h": 135,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Poppins",
+  "headingPx": 32,
+  "headingWeight": "600",
+  "headingTransform": "none",
+  "body": "Plus Jakarta Sans",
+  "bodyPx": 12,
+  "mono": [],
+  "ratio": 2.7
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(79, 79, 79)",
+  "link": "rgb(220, 0, 106)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "5px x8",
+   "10px x3",
+   "999px x1"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0.22) 0px 4px 14px 0px x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 73,
+  "cssAnimationRules": 14,
+  "keyframes": 8,
+  "keyframeNames": [
+   "spin",
+   "blink",
+   "a",
+   "eicon-spin",
+   "fa-spin",
+   "fa-spin",
+   "fa-spin",
+   "fa-spin"
+  ],
+  "transitionProps": [
+   "all x23",
+   "color x16",
+   "fill x7",
+   "transform x6"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 1,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "Layanan Percetakan",
+    "changes": {
+     "color": [
+      "rgb(79, 79, 79)",
+      "rgb(53, 134, 255)"
+     ],
+     "borderColor": [
+      "rgb(79, 79, 79)",
+      "rgb(53, 134, 255)"
+     ]
+    },
+    "transition": "0.2s linear"
+   },
+   {
+    "el": "Tentang Kami",
+    "changes": {
+     "color": [
+      "rgb(79, 79, 79)",
+      "rgb(53, 134, 255)"
+     ],
+     "borderColor": [
+      "rgb(79, 79, 79)",
+      "rgb(53, 134, 255)"
+     ]
+    },
+    "transition": "0.2s linear"
+   },
+   {
+    "el": "Kontak",
+    "changes": {
+     "color": [
+      "rgb(79, 79, 79)",
+      "rgb(53, 134, 255)"
+     ],
+     "borderColor": [
+      "rgb(79, 79, 79)",
+      "rgb(53, 134, 255)"
+     ]
+    },
+    "transition": "0.2s linear"
+   },
+   {
+    "el": "Blog",
+    "changes": {
+     "color": [
+      "rgb(79, 79, 79)",
+      "rgb(53, 134, 255)"
+     ],
+     "borderColor": [
+      "rgb(79, 79, 79)",
+      "rgb(53, 134, 255)"
+     ]
+    },
+    "transition": "0.2s linear"
+   },
+   {
+    "el": "CEK KATALOG",
+    "changes": {
+     "color": [
+      "rgb(247, 247, 247)",
+      "rgb(255, 255, 255)"
+     ],
+     "borderColor": [
+      "rgb(0, 80, 199)",
+      "rgb(53, 134, 255)"
+     ]
+    },
+    "transition": "0.3s"
+   },
+   {
+    "el": "HUBUNGI KAMI",
+    "changes": {},
+    "transition": "0.3s"
+   },
+   {
+    "el": "LIHAT DETAIL",
+    "changes": {
+     "color": [
+      "rgb(247, 247, 247)",
+      "rgb(255, 255, 255)"
+     ],
+     "borderColor": [
+      "rgb(0, 80, 199)",
+      "rgb(53, 134, 255)"
+     ]
+    },
+    "transition": "0.3s"
+   },
+   {
+    "el": "CEK PERCETAKAN LENGKAP",
+    "changes": {},
+    "transition": "0.3s"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 30,
+  "stickyBottom": false
+ }
+}

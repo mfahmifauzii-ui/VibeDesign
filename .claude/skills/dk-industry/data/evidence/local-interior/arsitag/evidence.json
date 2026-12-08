@@ -1,0 +1,694 @@
+{
+ "url": "https://www.arsitag.com",
+ "slug": "www-arsitag-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Marketplace Jasa Arsitek, Interior Desain, dan Kontraktor terbaik di Indonesia",
+ "description": "Arsitag adalah platform online terbesar untuk mencari inspirasi desain, informasi dan profesional terbaik untuk home improvement di Indonesia.",
+ "lang": "id",
+ "docHeight": 5634,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "section",
+   "cls": "",
+   "top": 0,
+   "height": 800,
+   "heading": "Marketplace jasa desain & bangun pertama dan terpercaya di Indonesia",
+   "words": 22,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "col-xs-12",
+   "top": 800,
+   "height": 468,
+   "heading": "Bangun kebutuhan anda dengan Arsitag",
+   "words": 64,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "h2",
+   "cls": "text-center light bold section-title",
+   "top": 845,
+   "height": 43,
+   "heading": "",
+   "words": 5,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "col-xs-12 mt64 pb64",
+   "top": 1332,
+   "height": 1350,
+   "heading": "Cara kerja Arsitag",
+   "words": 69,
+   "images": 9,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 4,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "h2",
+   "cls": "text-center light bold section-title",
+   "top": 1377,
+   "height": 43,
+   "heading": "",
+   "words": 3,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "span",
+   "cls": "arsitag-home-section-title",
+   "top": 1377,
+   "height": 43,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "div",
+   "cls": "col-xs-12 how-step-odd how-step-section",
+   "top": 1470,
+   "height": 245,
+   "heading": "Konsultasi",
+   "words": 14,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 1,
+   "buttons": 0
+  },
+  {
+   "i": 7,
+   "tag": "div",
+   "cls": "col-xs-12 how-step-even how-step-section",
+   "top": 1715,
+   "height": 245,
+   "heading": "Dapatkan penawaran",
+   "words": 17,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 1,
+   "buttons": 0
+  },
+  {
+   "i": 8,
+   "tag": "div",
+   "cls": "col-xs-12 how-step-odd how-step-section",
+   "top": 1960,
+   "height": 245,
+   "heading": "Bayar dan pantau",
+   "words": 15,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 1,
+   "buttons": 0
+  },
+  {
+   "i": 9,
+   "tag": "div",
+   "cls": "col-xs-12 how-step-even how-step-section",
+   "top": 2205,
+   "height": 245,
+   "heading": "Proyek selesai",
+   "words": 17,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 1,
+   "buttons": 0
+  },
+  {
+   "i": 10,
+   "tag": "div",
+   "cls": "col-xs-12 how-step-last how-step-section",
+   "top": 2450,
+   "height": 168,
+   "heading": "",
+   "words": 3,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 11,
+   "tag": "section",
+   "cls": "col-xs-12",
+   "top": 2682,
+   "height": 506,
+   "heading": "",
+   "words": 15,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 12,
+   "tag": "section",
+   "cls": "col-xs-12 pt16 pb16",
+   "top": 3188,
+   "height": 760,
+   "heading": "Daftar Proyek Berjalan",
+   "words": 67,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 13,
+   "tag": "h2",
+   "cls": "text-center light bold section-title",
+   "top": 3249,
+   "height": 43,
+   "heading": "",
+   "words": 3,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 14,
+   "tag": "section",
+   "cls": "col-xs-12 pt16 pb16",
+   "top": 3949,
+   "height": 764,
+   "heading": "Testimoni Pengguna",
+   "words": 281,
+   "images": 23,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 15,
+   "tag": "h2",
+   "cls": "text-center light bold section-title",
+   "top": 4010,
+   "height": 43,
+   "heading": "",
+   "words": 2,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 16,
+   "tag": "section",
+   "cls": "pt16 pb16",
+   "top": 800,
+   "height": 4136,
+   "heading": "Official Partner",
+   "words": 2,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 17,
+   "tag": "h2",
+   "cls": "text-center light bold section-title",
+   "top": 861,
+   "height": 3895,
+   "heading": "",
+   "words": 2,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 18,
+   "tag": "section",
+   "cls": "pt16 pb16",
+   "top": 4936,
+   "height": 334,
+   "heading": "Media Partner",
+   "words": 2,
+   "images": 32,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 19,
+   "tag": "h2",
+   "cls": "text-center light bold section-title",
+   "top": 4997,
+   "height": 43,
+   "heading": "",
+   "words": 2,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 20,
+   "tag": "section",
+   "cls": "",
+   "top": 5270,
+   "height": 300,
+   "heading": "",
+   "words": 9,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 21,
+   "tag": "footer",
+   "cls": "new-footer",
+   "top": 5570,
+   "height": 63,
+   "heading": "",
+   "words": 23,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 10,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Marketplace jasa desain & bangun pertama dan terpercaya di Indonesia",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Bangun kebutuhan anda dengan Arsitag",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Cara kerja Arsitag",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "Konsultasi",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Dapatkan penawaran",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Bayar dan pantau",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Proyek selesai",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Daftar Proyek Berjalan",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Testimoni Pengguna",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Official Partner",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Media Partner",
+   "px": 36
+  }
+ ],
+ "nav": [
+  "Daftar",
+  "Masuk",
+  "Portofolio Desain",
+  "Daftar Penyedia Jasa",
+  "Daftar Proyek",
+  "Cara Kerja Arsitag"
+ ],
+ "ctas": [
+  {
+   "text": "Portofolio Desain",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(77, 77, 79)",
+   "radius": "0px",
+   "h": 48,
+   "above": true
+  },
+  {
+   "text": "Daftar Penyedia Jasa",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(77, 77, 79)",
+   "radius": "0px",
+   "h": 48,
+   "above": true
+  },
+  {
+   "text": "Daftar Proyek",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(77, 77, 79)",
+   "radius": "0px",
+   "h": 48,
+   "above": true
+  },
+  {
+   "text": "Cara Kerja Arsitag",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(77, 77, 79)",
+   "radius": "0px",
+   "h": 48,
+   "above": true
+  },
+  {
+   "text": "Dapatkan Penawaran Terbaik",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 55,
+   "above": true
+  },
+  {
+   "text": "Lihat Proyek Berjalan",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 55,
+   "above": false
+  },
+  {
+   "text": "Dapatkan Penawaran Terbaik",
+   "bg": "rgba(0, 0, 0, 0.17)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3px",
+   "h": 52,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "text",
+     "name": "tag",
+     "ph": "Cari Penyedia Jasa, Artikel atau Portofolio Desain",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "search_type",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "https://www.arsitag.com/search"
+  }
+ ],
+ "images": {
+  "count": 57,
+  "withAlt": 57,
+  "lazy": 31,
+  "svgInline": 1,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://storage.googleapis.com/arsitag-assets/ab/logo-header.svg",
+    "w": 39,
+    "h": 42,
+    "alt": "Logo Arsitag arsitag.com portal jasa arsitek, interior design, kontraktor, renov"
+   },
+   {
+    "src": "data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyB3aWR0aD0iOTZweCIgaGVpZ2h0PSI5NnB4IiB2aWV3Qm94PSIwIDAgOT",
+    "w": 96,
+    "h": 96,
+    "alt": "Jaminan proyek selesai"
+   },
+   {
+    "src": "data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyB3aWR0aD0iOTZweCIgaGVpZ2h0PSI5NnB4IiB2aWV3Qm94PSIwIDAgOT",
+    "w": 96,
+    "h": 96,
+    "alt": "Tanpa ada biaya tambahan jasa desain bangun"
+   },
+   {
+    "src": "data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyB3aWR0aD0iOTZweCIgaGVpZ2h0PSI5NnB4IiB2aWV3Qm94PSIwIDAgOT",
+    "w": 96,
+    "h": 96,
+    "alt": "Marketplace jasa desain bangun Indonesia"
+   },
+   {
+    "src": "https://www.arsitag.com/images/howitworks/icon-consult.svg",
+    "w": 49,
+    "h": 49,
+    "alt": "Konsultasi"
+   },
+   {
+    "src": "https://www.arsitag.com/images/howitworks/icon-propose.svg",
+    "w": 49,
+    "h": 49,
+    "alt": "Dapatkan penawaran"
+   },
+   {
+    "src": "https://www.arsitag.com/images/howitworks/icon-monitor.svg",
+    "w": 49,
+    "h": 49,
+    "alt": "Bayar dan pantau"
+   },
+   {
+    "src": "https://www.arsitag.com/images/howitworks/icon-finish.svg",
+    "w": 49,
+    "h": 49,
+    "alt": "Proyek Selesai"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Lato",
+  "headingPx": 24,
+  "headingWeight": "500",
+  "headingTransform": "none",
+  "body": "Lato",
+  "bodyPx": 15,
+  "mono": [],
+  "ratio": 1.6
+ },
+ "colors": {
+  "bodyBg": "rgb(250, 249, 249)",
+  "bodyText": "rgb(77, 77, 79)",
+  "link": "rgb(77, 77, 79)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "50% x5",
+   "4px x3",
+   "5px x2",
+   "3px x1"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 199,
+  "cssAnimationRules": 106,
+  "keyframes": 168,
+  "keyframeNames": [
+   "blink",
+   "blink",
+   "progress-bar-stripes",
+   "progress-bar-stripes",
+   "dropdown-spin",
+   "dropdown-spin",
+   "passing-through",
+   "passing-through",
+   "slide-in",
+   "slide-in",
+   "pulse",
+   "pulse"
+  ],
+  "transitionProps": [
+   "all x80",
+   "opacity x40",
+   "transform x22",
+   "left x13"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 3,
+  "libs": [
+   "Swiper"
+  ],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 4,
+  "hoverProbe": [
+   {
+    "el": "Daftar",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Masuk",
+    "changes": {
+     "color": [
+      "rgb(77, 77, 79)",
+      "rgb(237, 63, 35)"
+     ],
+     "borderColor": [
+      "rgb(77, 77, 79)",
+      "rgb(237, 63, 35)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "A.navbar-brand logo",
+    "changes": {
+     "color": [
+      "rgb(119, 119, 119)",
+      "rgb(94, 94, 94)"
+     ],
+     "borderColor": [
+      "rgb(119, 119, 119)",
+      "rgb(94, 94, 94)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "BUTTON.btn btn-default submit-search",
+    "changes": {
+     "color": [
+      "rgb(51, 51, 51)",
+      "rgb(109, 110, 112)"
+     ],
+     "borderColor": [
+      "rgb(204, 204, 204) rgb(51, 51, 51) rgb(204, 204, 204) rgb(204, 204, 204)",
+      "rgb(137, 139, 141) rgb(109, 110, 112) rgb(137, 139, 141) rgb(137, 139, 141)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Portofolio Desain",
+    "changes": {
+     "color": [
+      "rgb(77, 77, 79)",
+      "rgb(237, 63, 35)"
+     ],
+     "borderColor": [
+      "rgb(77, 77, 79)",
+      "rgb(237, 63, 35)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Daftar Penyedia Jasa",
+    "changes": {
+     "color": [
+      "rgb(77, 77, 79)",
+      "rgb(237, 63, 35)"
+     ],
+     "borderColor": [
+      "rgb(77, 77, 79)",
+      "rgb(237, 63, 35)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Daftar Proyek",
+    "changes": {
+     "color": [
+      "rgb(77, 77, 79)",
+      "rgb(237, 63, 35)"
+     ],
+     "borderColor": [
+      "rgb(77, 77, 79)",
+      "rgb(237, 63, 35)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Cara Kerja Arsitag",
+    "changes": {
+     "color": [
+      "rgb(77, 77, 79)",
+      "rgb(237, 63, 35)"
+     ],
+     "borderColor": [
+      "rgb(77, 77, 79)",
+      "rgb(237, 63, 35)"
+     ]
+    },
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 16,
+  "stickyBottom": true
+ }
+}

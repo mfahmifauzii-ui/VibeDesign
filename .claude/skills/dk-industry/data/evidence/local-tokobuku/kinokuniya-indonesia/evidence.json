@@ -1,0 +1,464 @@
+{
+ "url": "https://www.kinokuniya.co.id",
+ "slug": "www-kinokuniya-co-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Kinokuniya Indonesia",
+ "description": "",
+ "lang": "en",
+ "docHeight": 3795,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "section",
+   "cls": "shopify-section section",
+   "top": 129,
+   "height": 448,
+   "heading": "",
+   "words": 56,
+   "images": 3,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 6
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "shopify-section section",
+   "top": 577,
+   "height": 567,
+   "heading": "Best Seller",
+   "words": 45,
+   "images": 5,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 46,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "shopify-section section",
+   "top": 1144,
+   "height": 535,
+   "heading": "New Arrival",
+   "words": 46,
+   "images": 5,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 46,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "shopify-section section",
+   "top": 1679,
+   "height": 570,
+   "heading": "Must Have!",
+   "words": 61,
+   "images": 5,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 46,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "shopify-section",
+   "top": 2249,
+   "height": 601,
+   "heading": "Event on Kinokuniya!",
+   "words": 36,
+   "images": 0,
+   "svgs": 5,
+   "bgImage": false,
+   "cards": 34,
+   "buttons": 2
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "shopify-section",
+   "top": 2850,
+   "height": 699,
+   "heading": "Kinokuniya Update!",
+   "words": 37,
+   "images": 1,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 13,
+   "buttons": 2
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "",
+   "px": 42
+  },
+  {
+   "tag": "h2",
+   "text": "Best Seller",
+   "px": 42
+  },
+  {
+   "tag": "h3",
+   "text": "The Art of Spending Money by Housel, Morgan - 9798217048601",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Haunting Adeline by H. D. Carlton - 9781638932468",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Atomic Habits by James Clear - 9781847941831",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Phantom Busters, Vol. 1 - 9781974757831",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Why Nations Fail by Daron Acemoglu & James A. Robinson - 9780307719225",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "New Arrival",
+   "px": 42
+  },
+  {
+   "tag": "h3",
+   "text": "Chinese Medicine for the Mind by Nina Cheng - 9780760391259",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "The Neuroscience of Manifesting by Sabina Brennan - 9781398716261",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "A Midnight Pastry Shop Called Hwawoldang by Lee Onhwa - 9780241776858",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Super-Frog Saves Tokyo by Haruki Murakami - 9781787304710",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Choujin X Vol. 10 - 9781974758821",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "Must Have!",
+   "px": 42
+  },
+  {
+   "tag": "h3",
+   "text": "What If? 2: Additional Serious Scientific Answers to Absurd Hypothetical Questions by Randall Munroe - 9781399811149",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Superman: Birthright: DC Compact Comics Edition by by Mark Waid - 9781799501916",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "My Time with God by Joyce Meyer - 9781455560141",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Woman at Point Zero by Nawal El Saadawi - 9780755651481",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "How To Win Friends & Influence People by Dale Carnegie - 9781439199190",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "Event on Kinokuniya!",
+   "px": 42
+  },
+  {
+   "tag": "h3",
+   "text": "Blog post",
+   "px": 25
+  },
+  {
+   "tag": "h3",
+   "text": "Blog post",
+   "px": 25
+  },
+  {
+   "tag": "h3",
+   "text": "Blog post",
+   "px": 25
+  },
+  {
+   "tag": "h2",
+   "text": "Kinokuniya Update!",
+   "px": 42
+  },
+  {
+   "tag": "h3",
+   "text": "Kinokuniya Summer Promo",
+   "px": 25
+  }
+ ],
+ "nav": [
+  "HOME",
+  "WHAT'S ON",
+  "CORPORATE INFORMATION",
+  "CONTACT US"
+ ],
+ "ctas": [
+  {
+   "text": "Skip to content",
+   "bg": "rgb(183, 172, 162)",
+   "color": "rgb(38, 38, 38)",
+   "radius": "7px",
+   "h": 47,
+   "above": true
+  },
+  {
+   "text": "CATEGORY",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(38, 38, 38, 0.75)",
+   "radius": "0px",
+   "h": 42,
+   "above": true
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 20,
+  "withAlt": 17,
+  "lazy": 3,
+  "svgInline": 42,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://www.kinokuniya.co.id/cdn/shop/files/Kino_Biru.png?v=1770345613&width=210",
+    "w": 210,
+    "h": 45,
+    "alt": "Kinokuniya Indonesia"
+   },
+   {
+    "src": "https://www.kinokuniya.co.id/cdn/shop/files/REVAMP_Kino_Homebanner_MAPCLUB_1920x702_c7f7e6e0-f8a5-4fa6-9cbe-e44bcbec6dae.jpg?v=1770376750&wi",
+    "w": 1100,
+    "h": 402,
+    "alt": ""
+   },
+   {
+    "src": "https://www.kinokuniya.co.id/cdn/shop/files/MAPCLUB-New_Member_1920x702.jpg_1.jpg?v=1776830792&width=1500",
+    "w": 1100,
+    "h": 402,
+    "alt": ""
+   },
+   {
+    "src": "https://www.kinokuniya.co.id/cdn/shop/files/MAPCLUB-Member_Day_1920x702.jpg_1.jpg?v=1776830758&width=1500",
+    "w": 1100,
+    "h": 402,
+    "alt": ""
+   },
+   {
+    "src": "https://www.kinokuniya.co.id/cdn/shop/files/408208f59a8c4f4bb9e6bfedf694b22a_tplv-aphluv4xwc-origin-jpeg.jpg?v=1770349134&width=360",
+    "w": 190,
+    "h": 243,
+    "alt": "The Art of Spending Money by Housel, Morgan - 9798217048601"
+   },
+   {
+    "src": "https://www.kinokuniya.co.id/cdn/shop/files/91ia6lWKwGL._SL1500.jpg?v=1770349111&width=360",
+    "w": 190,
+    "h": 243,
+    "alt": "Haunting Adeline by H. D. Carlton - 9781638932468"
+   },
+   {
+    "src": "https://www.kinokuniya.co.id/cdn/shop/files/817HaeblezL._SL1500.jpg?v=1770349113&width=360",
+    "w": 190,
+    "h": 243,
+    "alt": "Atomic Habits by James Clear - 9781847941831"
+   },
+   {
+    "src": "https://www.kinokuniya.co.id/cdn/shop/files/71heGQGXjpL._SL1500.jpg?v=1770349113&width=360",
+    "w": 190,
+    "h": 243,
+    "alt": "Phantom Busters, Vol. 1 - 9781974757831"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "DM Sans",
+  "headingPx": 42,
+  "headingWeight": "500",
+  "headingTransform": "none",
+  "body": "Jost",
+  "bodyPx": 16,
+  "mono": [
+   "Jost"
+  ],
+  "ratio": 2.6
+ },
+ "colors": {
+  "bodyBg": "rgb(244, 244, 244)",
+  "bodyText": "rgba(43, 44, 45, 0.75)",
+  "link": "rgb(38, 38, 38)",
+  "primaryCta": "rgb(183, 172, 162)"
+ },
+ "surface": {
+  "radii": [
+   "8px x16",
+   "7px x1"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 77,
+  "cssAnimationRules": 19,
+  "keyframes": 11,
+  "keyframeNames": [
+   "translateAnnouncementSlideIn",
+   "translateAnnouncementSlideOut",
+   "animateMenuOpen",
+   "animateAmbient",
+   "slideIn",
+   "fadeIn",
+   "rotator",
+   "dash",
+   "indeterminateAnimation",
+   "appear-down",
+   "animateLocalization"
+  ],
+  "transitionProps": [
+   "transform x8",
+   "none x4",
+   "opacity x4",
+   "text-decoration-thickness x1"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 1,
+  "scrollRevealElements": 27,
+  "hoverProbe": [
+   {
+    "el": "HOME",
+    "changes": {
+     "color": [
+      "rgba(38, 38, 38, 0.75)",
+      "rgb(38, 38, 38)"
+     ],
+     "borderColor": [
+      "rgba(38, 38, 38, 0.75)",
+      "rgb(38, 38, 38)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "CATEGORY",
+    "changes": {
+     "color": [
+      "rgba(38, 38, 38, 0.75)",
+      "rgb(38, 38, 38)"
+     ],
+     "borderColor": [
+      "rgba(38, 38, 38, 0.75)",
+      "rgb(38, 38, 38)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "WHAT'S ON",
+    "changes": {
+     "color": [
+      "rgba(38, 38, 38, 0.75)",
+      "rgb(38, 38, 38)"
+     ],
+     "borderColor": [
+      "rgba(38, 38, 38, 0.75)",
+      "rgb(38, 38, 38)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "CORPORATE INFORMATION",
+    "changes": {
+     "color": [
+      "rgba(38, 38, 38, 0.75)",
+      "rgb(38, 38, 38)"
+     ],
+     "borderColor": [
+      "rgba(38, 38, 38, 0.75)",
+      "rgb(38, 38, 38)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "CONTACT US",
+    "changes": {
+     "color": [
+      "rgba(38, 38, 38, 0.75)",
+      "rgb(38, 38, 38)"
+     ],
+     "borderColor": [
+      "rgba(38, 38, 38, 0.75)",
+      "rgb(38, 38, 38)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "SUMMARY.header__icon header__icon--sea",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "BUTTON.slider-button slider-button--p",
+    "changes": {
+     "color": [
+      "rgba(43, 44, 45, 0.75)",
+      "rgb(43, 44, 45)"
+     ],
+     "borderColor": [
+      "rgba(43, 44, 45, 0.75)",
+      "rgb(43, 44, 45)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "BUTTON.slider-counter__link slider-co",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 32,
+  "stickyBottom": false
+ }
+}

@@ -1,0 +1,509 @@
+{
+ "url": "https://akusewa.com",
+ "slug": "akusewa-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Akusewa | Sewa Perlengkapan Event - Jasa Event Organizer Jakarta - Akusewa",
+ "description": "TELAH DIPERCAYA OLEH",
+ "lang": "en-US",
+ "docHeight": 5731,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "website-wrapper",
+   "top": 0,
+   "height": 5731,
+   "heading": "SEWA ALAT EVENT PALING LENGKAP DI INDONESIA",
+   "words": 723,
+   "images": 332,
+   "svgs": 18,
+   "bgImage": false,
+   "cards": 13,
+   "buttons": 26
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "wd-close-side wd-fill",
+   "top": 1362,
+   "height": 800,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "a",
+   "cls": "scrollToTop button-show",
+   "top": 2092,
+   "height": 50,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "div",
+   "cls": "mobile-nav wd-side-hidden wd-side-hidden-nav wd-left wd-open",
+   "top": 1362,
+   "height": 800,
+   "heading": "",
+   "words": 17,
+   "images": 78,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 11,
+   "buttons": 1
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h3",
+   "text": "SEWA ALAT EVENT PALING LENGKAP DI INDONESIA",
+   "px": 47
+  },
+  {
+   "tag": "h2",
+   "text": "“WUJUDKAN EVENT IMPIANMU BERSAMA KAMI!”",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "TIM PROFESIONAL DENGAN PENGALAMAN LEBIH DARI 10 TAHUN",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "DARI PERSIAPAN, DESAIN, SAMPAI PELAKSANAAN, SEMUANYA KITA URUS.",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "DIPERCAYA BANYAK PERUSAHAAN LOKAL SAMPAI INTERNASIONAL",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "PORTOFOLIO PROYEK AKUSEWA",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Kick Off Talenta Wirausaha BSI",
+   "px": 13
+  },
+  {
+   "tag": "h2",
+   "text": "Ramadhan Jazz Festival 13th",
+   "px": 13
+  },
+  {
+   "tag": "h2",
+   "text": "Awarding Talenta Wirasusaha BSI",
+   "px": 13
+  },
+  {
+   "tag": "h2",
+   "text": "Ramadhan Jazz Festival 14th",
+   "px": 13
+  },
+  {
+   "tag": "h2",
+   "text": "Grand Launching INA-CRC",
+   "px": 13
+  },
+  {
+   "tag": "h2",
+   "text": "ALPHA JWC VENTURES - AIIP",
+   "px": 13
+  },
+  {
+   "tag": "h2",
+   "text": "HUT Pia Ardhya Garini ke-66",
+   "px": 13
+  },
+  {
+   "tag": "h2",
+   "text": "Kick Off Talenta Wirausaha BSI",
+   "px": 13
+  },
+  {
+   "tag": "h2",
+   "text": "Ramadhan Jazz Festival 13th",
+   "px": 13
+  },
+  {
+   "tag": "h2",
+   "text": "Awarding Talenta Wirasusaha BSI",
+   "px": 13
+  },
+  {
+   "tag": "h2",
+   "text": "Ramadhan Jazz Festival 14th",
+   "px": 13
+  },
+  {
+   "tag": "h2",
+   "text": "Grand Launching INA-CRC",
+   "px": 13
+  },
+  {
+   "tag": "h2",
+   "text": "ALPHA JWC VENTURES - AIIP",
+   "px": 13
+  },
+  {
+   "tag": "h2",
+   "text": "HUT Pia Ardhya Garini ke-66",
+   "px": 13
+  },
+  {
+   "tag": "h2",
+   "text": "Kick Off Talenta Wirausaha BSI",
+   "px": 13
+  },
+  {
+   "tag": "h2",
+   "text": "Ramadhan Jazz Festival 13th",
+   "px": 13
+  },
+  {
+   "tag": "h2",
+   "text": "Awarding Talenta Wirasusaha BSI",
+   "px": 13
+  },
+  {
+   "tag": "h2",
+   "text": "KATEGORI PRODUK PILIHAN",
+   "px": 24
+  }
+ ],
+ "nav": [
+  "0811-8881-6688",
+  "KONSULTASI GRATIS!"
+ ],
+ "ctas": [
+  {
+   "text": "SEARCH",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(118, 118, 118)",
+   "radius": "0px",
+   "h": 46,
+   "above": true
+  },
+  {
+   "text": "0811-8881-6688",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "0px",
+   "h": 19,
+   "above": true
+  },
+  {
+   "text": "KONSULTASI GRATIS!",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "0px",
+   "h": 42,
+   "above": true
+  },
+  {
+   "text": "KLIK DI SINI UNTUK PILIH PRODUK TERBAIK KAMI",
+   "bg": "rgb(166, 235, 34)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "0px",
+   "h": 42,
+   "above": true
+  },
+  {
+   "text": "HUBUNGI KAMI SEKARANG",
+   "bg": "rgb(166, 235, 34)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "0px",
+   "h": 42,
+   "above": true
+  },
+  {
+   "text": "KONSULTASI GRATIS SEKARANG!",
+   "bg": "rgb(166, 235, 34)",
+   "color": "rgb(62, 62, 62)",
+   "radius": "0px",
+   "h": 42,
+   "above": false
+  },
+  {
+   "text": "LEBIH LANJUT",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "0px",
+   "h": 42,
+   "above": false
+  },
+  {
+   "text": "KONSULTASI GRATIS!",
+   "bg": "rgb(166, 235, 34)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "3px",
+   "h": 39,
+   "above": false
+  },
+  {
+   "text": "SEARCH",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(118, 118, 118)",
+   "radius": "0px",
+   "h": 70,
+   "above": true
+  },
+  {
+   "text": "👋 Hai! Ada yang bisa Kami bantu?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "50%",
+   "h": 54,
+   "above": true
+  }
+ ],
+ "prices": [
+  "Rp 850,000",
+  "Rp 200,000",
+  "Rp 500,000",
+  "Rp 350,000",
+  "Rp 400,000",
+  "Rp 300,000",
+  "Rp 2,250,000"
+ ],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "text",
+     "name": "s",
+     "ph": "Mau Sewa Apa Hari Ini?",
+     "label": "Search",
+     "inputmode": "",
+     "required": true
+    },
+    {
+     "type": "hidden",
+     "name": "post_type",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "https://akusewa.com/"
+  },
+  {
+   "fields": [
+    {
+     "type": "text",
+     "name": "s",
+     "ph": "Mau Sewa Apa Hari Ini?",
+     "label": "Search",
+     "inputmode": "",
+     "required": true
+    },
+    {
+     "type": "hidden",
+     "name": "post_type",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "https://akusewa.com/"
+  }
+ ],
+ "images": {
+  "count": 150,
+  "withAlt": 107,
+  "lazy": 32,
+  "svgInline": 28,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://akusewa.com/wp-content/uploads/al_opt_content/IMAGE/akusewa.com/wp-content/uploads/2024/08/LOGO-AKUSEWA-MANTAP-1536.png.bv.webp",
+    "w": 176,
+    "h": 42,
+    "alt": ""
+   },
+   {
+    "src": "https://akusewa.com/wp-content/uploads/al_opt_content/IMAGE/akusewa.com/wp-content/uploads/2024/09/phone-call-1.png.webp.bv.webp",
+    "w": 16,
+    "h": 16,
+    "alt": ""
+   },
+   {
+    "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDI0IDU5OSIgd2lkdGg9IjEwMjQiIGhlaWdodD0iNT",
+    "w": 97,
+    "h": 57,
+    "alt": "PDIP"
+   },
+   {
+    "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDI0IDU5OSIgd2lkdGg9IjEwMjQiIGhlaWdodD0iNT",
+    "w": 97,
+    "h": 57,
+    "alt": "Ricma"
+   },
+   {
+    "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDI0IDU5OSIgd2lkdGg9IjEwMjQiIGhlaWdodD0iNT",
+    "w": 97,
+    "h": 57,
+    "alt": "Rostro"
+   },
+   {
+    "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDI0IDU5OSIgd2lkdGg9IjEwMjQiIGhlaWdodD0iNT",
+    "w": 97,
+    "h": 57,
+    "alt": "Samsung_logo_blue"
+   },
+   {
+    "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDI0IDU5OSIgd2lkdGg9IjEwMjQiIGhlaWdodD0iNT",
+    "w": 97,
+    "h": 57,
+    "alt": "Tokopedia"
+   },
+   {
+    "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDI0IDU5OSIgd2lkdGg9IjEwMjQiIGhlaWdodD0iNT",
+    "w": 97,
+    "h": 57,
+    "alt": "WARDAHHH"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Inter",
+  "headingPx": 24,
+  "headingWeight": "600",
+  "headingTransform": "uppercase",
+  "body": "Inter",
+  "bodyPx": 22,
+  "mono": [],
+  "ratio": 1.1
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(118, 118, 118)",
+  "link": "rgb(51, 51, 51)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "10px x8"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 166,
+  "cssAnimationRules": 63,
+  "keyframes": 123,
+  "keyframeNames": [
+   "loading-default",
+   "loading-default",
+   "loading-bars",
+   "loading-bars",
+   "loading-trail-1",
+   "loading-trail-1",
+   "loading-trail-2",
+   "loading-trail-2",
+   "loading-pulse",
+   "loading-pulse",
+   "loading-dots",
+   "loading-dots"
+  ],
+  "transitionProps": [
+   "all x51",
+   "opacity x38",
+   "transform x35",
+   "inherit x12"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 0,
+  "libs": [
+   "Swiper"
+  ],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 4,
+  "hoverProbe": [
+   {
+    "el": "SEARCH",
+    "changes": {},
+    "transition": "color 0.25s, background-color 0.25s, border-color 0.25s, box-shadow 0.25s, opaci"
+   },
+   {
+    "el": "KONSULTASI GRATIS!",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(233, 233, 233)"
+     ]
+    },
+    "transition": "color 0.25s, background-color 0.25s, border-color 0.25s, box-shadow 0.25s, opaci"
+   },
+   {
+    "el": "SEWA ALAT EVENT PALING LENGKAP\n DI INDON",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "KLIK DI SINI UNTUK PILIH PRODUK TERBAIK ",
+    "changes": {},
+    "transition": "color 0.25s, background-color 0.25s, border-color 0.25s, box-shadow 0.25s, opaci"
+   },
+   {
+    "el": "HUBUNGI KAMI SEKARANG",
+    "changes": {},
+    "transition": "color 0.25s, background-color 0.25s, border-color 0.25s, box-shadow 0.25s, opaci"
+   },
+   {
+    "el": "KONSULTASI GRATIS SEKARANG!",
+    "changes": {},
+    "transition": "color 0.25s, background-color 0.25s, border-color 0.25s, box-shadow 0.25s, opaci"
+   },
+   {
+    "el": "LEBIH LANJUT",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(233, 233, 233)"
+     ]
+    },
+    "transition": "color 0.25s, background-color 0.25s, border-color 0.25s, box-shadow 0.25s, opaci"
+   },
+   {
+    "el": "A.scrollToTop button-show",
+    "changes": {
+     "color": [
+      "rgb(51, 51, 51)",
+      "rgb(118, 118, 118)"
+     ],
+     "borderColor": [
+      "rgb(51, 51, 51)",
+      "rgb(118, 118, 118)"
+     ]
+    },
+    "transition": "0.25s"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 14,
+  "stickyBottom": true
+ }
+}

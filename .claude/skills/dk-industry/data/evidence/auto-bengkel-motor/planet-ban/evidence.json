@@ -1,0 +1,494 @@
+{
+ "url": "https://www.planetban.com",
+ "slug": "www-planetban-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Planet Ban | Ganti Ban, Oli, dan Servis Motor",
+ "description": "Planet Ban adalah jaringan bengkel motor modern di Indonesia yang menyediakan layanan ganti ban, oli, dan servis rasa mesin baru. Cepat, murah, dan terpercaya.",
+ "lang": "",
+ "docHeight": 800,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "c-section d-flex gap8px col-12 justify-content-lg-center ove",
+   "top": 1885,
+   "height": 38,
+   "heading": "",
+   "words": 5,
+   "images": 0,
+   "svgs": 3,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "selected c-section-item d-flex gap4px align-items-center jus",
+   "top": 1885,
+   "height": 38,
+   "heading": "",
+   "words": 2,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "span",
+   "cls": "t-section-tag color-neutralWhite",
+   "top": 1898,
+   "height": 12,
+   "heading": "",
+   "words": 2,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "div",
+   "cls": "c-section-item d-flex gap4px align-items-center justify-cont",
+   "top": 1885,
+   "height": 38,
+   "heading": "",
+   "words": 2,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "span",
+   "cls": "t-section-tag color-neutralWhite",
+   "top": 1898,
+   "height": 12,
+   "heading": "",
+   "words": 2,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "div",
+   "cls": "c-section-item d-flex gap4px align-items-center justify-cont",
+   "top": 1885,
+   "height": 38,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "span",
+   "cls": "t-section-tag color-neutralWhite",
+   "top": 1898,
+   "height": 12,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 7,
+   "tag": "div",
+   "cls": "c-section d-flex gap8px col-12 justify-content-lg-center ove",
+   "top": 2701,
+   "height": 38,
+   "heading": "",
+   "words": 6,
+   "images": 0,
+   "svgs": 3,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 8,
+   "tag": "div",
+   "cls": "selected green c-section-item d-flex gap4px align-items-cent",
+   "top": 2701,
+   "height": 38,
+   "heading": "",
+   "words": 2,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 9,
+   "tag": "span",
+   "cls": "t-section-tag color-neutralWhite",
+   "top": 2714,
+   "height": 12,
+   "heading": "",
+   "words": 2,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 10,
+   "tag": "div",
+   "cls": "green c-section-item d-flex gap4px align-items-center justif",
+   "top": 2701,
+   "height": 38,
+   "heading": "",
+   "words": 2,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 11,
+   "tag": "span",
+   "cls": "t-section-tag color-neutralWhite",
+   "top": 2714,
+   "height": 12,
+   "heading": "",
+   "words": 2,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 12,
+   "tag": "div",
+   "cls": "green c-section-item d-flex gap4px align-items-center justif",
+   "top": 2701,
+   "height": 38,
+   "heading": "",
+   "words": 2,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 13,
+   "tag": "span",
+   "cls": "t-section-tag color-neutralWhite",
+   "top": 2714,
+   "height": 12,
+   "heading": "",
+   "words": 2,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 14,
+   "tag": "div",
+   "cls": "c-section d-flex gap8px col-12 justify-content-lg-center ove",
+   "top": 3510,
+   "height": 38,
+   "heading": "",
+   "words": 5,
+   "images": 0,
+   "svgs": 3,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 15,
+   "tag": "div",
+   "cls": "selected c-section-item d-flex gap4px align-items-center jus",
+   "top": 3510,
+   "height": 38,
+   "heading": "",
+   "words": 2,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 16,
+   "tag": "span",
+   "cls": "t-section-tag color-neutralWhite",
+   "top": 3523,
+   "height": 12,
+   "heading": "",
+   "words": 2,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 17,
+   "tag": "div",
+   "cls": "c-section-item d-flex gap4px align-items-center justify-cont",
+   "top": 3510,
+   "height": 38,
+   "heading": "",
+   "words": 2,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 18,
+   "tag": "span",
+   "cls": "t-section-tag color-neutralWhite",
+   "top": 3523,
+   "height": 12,
+   "heading": "",
+   "words": 2,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 19,
+   "tag": "div",
+   "cls": "c-section-item d-flex gap4px align-items-center justify-cont",
+   "top": 3510,
+   "height": 38,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 20,
+   "tag": "span",
+   "cls": "t-section-tag color-neutralWhite",
+   "top": 3523,
+   "height": 12,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [],
+ "nav": [],
+ "ctas": [],
+ "prices": [
+  "Rp 57.000",
+  "Rp 931.000",
+  "Rp 456.000",
+  "Rp 99.000",
+  "Rp 105.000",
+  "Rp 78.000",
+  "Rp 248.000",
+  "Rp 378.000",
+  "Rp 259.000",
+  "Rp 328.000",
+  "Rp 65.000",
+  "Rp 32.000",
+  "Rp100 ribu"
+ ],
+ "forms": [],
+ "images": {
+  "count": 52,
+  "withAlt": 29,
+  "lazy": 0,
+  "svgInline": 32,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://planetban.com/logo-footer.svg",
+    "w": 86,
+    "h": 53,
+    "alt": ""
+   },
+   {
+    "src": "https://planetban.com/logo.svg",
+    "w": 83,
+    "h": 40,
+    "alt": "Planet Ban"
+   },
+   {
+    "src": "https://planetban.com/icon-cross.svg",
+    "w": 17,
+    "h": 40,
+    "alt": "Close"
+   },
+   {
+    "src": "https://storage.googleapis.com/planet-ban-website/content/images/desktop-promo-banner-1792567258630.png",
+    "w": 1280,
+    "h": 800,
+    "alt": ""
+   },
+   {
+    "src": "https://storage.googleapis.com/planet-ban-website/content/images/desktop-promo-banner-1795590057309.png",
+    "w": 1280,
+    "h": 800,
+    "alt": ""
+   },
+   {
+    "src": "https://storage.googleapis.com/planet-ban-website/content/images/desktop-promo-banner-1792740670240.png",
+    "w": 1280,
+    "h": 800,
+    "alt": ""
+   },
+   {
+    "src": "https://storage.googleapis.com/planet-ban-website/content/images/desktop-promo-banner-1790862757200.png",
+    "w": 1280,
+    "h": 800,
+    "alt": ""
+   },
+   {
+    "src": "https://storage.googleapis.com/planet-ban-website/content/images/desktop-promo-banner-1790076871475.png",
+    "w": 1280,
+    "h": 800,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "",
+  "headingPx": 0,
+  "headingWeight": "",
+  "headingTransform": "",
+  "body": "Inter",
+  "bodyPx": 14,
+  "mono": [
+   "Inter"
+  ],
+  "ratio": 0
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(33, 37, 41)",
+  "link": "rgb(0, 0, 0)",
+  "primaryCta": ""
+ },
+ "surface": {
+  "radii": [
+   "16px x26",
+   "16px 16px 0px 0px x26",
+   "20px x4",
+   "10px x3"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 233,
+  "cssAnimationRules": 74,
+  "keyframes": 53,
+  "keyframeNames": [
+   "progress-bar-stripes",
+   "spinner-border",
+   "spinner-grow",
+   "placeholder-glow",
+   "placeholder-wave",
+   "b-skeleton-animate-wave",
+   "b-skeleton-animate-fade",
+   "b-skeleton-animate-throb",
+   "b-icon-animation-cylon",
+   "b-icon-animation-cylon-vertical",
+   "b-icon-animation-fade",
+   "b-icon-animation-spin"
+  ],
+  "transitionProps": [
+   "none x107",
+   "opacity x30",
+   "transform x29",
+   "border-color x22"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 1,
+  "hoverProbe": [
+   {
+    "el": "BUTTON.cta-cart__wrapper btn btn-link",
+    "changes": {
+     "color": [
+      "rgb(13, 110, 253)",
+      "rgb(10, 88, 202)"
+     ]
+    },
+    "transition": "color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s "
+   },
+   {
+    "el": "Diskon Harga\n\nMICHELIN TL PILOT STREET 2",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "MICHELIN TL PILOT STREET 2 130/70-17 R",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "PIRELLI TL DIABLO ROSSO SPORT 90/80 - 14",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "PRESA TUBELESS PS-588 90/80-14\n\nRp\n\n310.",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "PRESA TUBELESS PS-588 90/80-14",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Diskon Harga\n\nMICHELIN TL PILOT STREET 9",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "MICHELIN TL PILOT STREET 90/80-14",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 16,
+  "stickyBottom": false
+ }
+}

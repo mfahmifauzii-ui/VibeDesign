@@ -1,0 +1,938 @@
+{
+ "url": "https://www.elitehavens.com",
+ "slug": "www-elitehavens-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Luxury Villa Rentals in Asia - Elite Havens",
+ "description": "Discover the finest luxury villas for rent in Asia's top destinations. Experience unrivaled service and total privacy. Explore our collection and book today!",
+ "lang": "en",
+ "docHeight": 6929,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "",
+   "top": 0,
+   "height": 121,
+   "heading": "IndonesiaExplore Indonesia",
+   "words": 5,
+   "images": 8,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 6,
+   "buttons": 5
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "big-slideshow",
+   "top": 0,
+   "height": 640,
+   "heading": "",
+   "words": 18,
+   "images": 15,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 4
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "luxuryrental",
+   "top": 640,
+   "height": 211,
+   "heading": "Luxury Villas for Rent, Curated by Local Experts",
+   "words": 33,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "elite",
+   "top": 951,
+   "height": 500,
+   "heading": "HAVENS AREN’T PLACES TO SHELTER FROM THE WORLD. THEY’RE PLACES TO EMBRACE IT.",
+   "words": 43,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "hand-picked",
+   "top": 1451,
+   "height": 784,
+   "heading": "HAND-PICKED BY ELITE HAVENS",
+   "words": 704,
+   "images": 132,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 176,
+   "buttons": 46
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "promotions",
+   "top": 2235,
+   "height": 866,
+   "heading": "PROMOTIONS",
+   "words": 547,
+   "images": 16,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 18
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "tagline",
+   "top": 3101,
+   "height": 124,
+   "heading": "YOUR JOURNEY TO TOTAL FREEDOM STARTS HERE",
+   "words": 7,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "destinations",
+   "top": 3225,
+   "height": 705,
+   "heading": "BALI",
+   "words": 71,
+   "images": 9,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 8
+  },
+  {
+   "i": 8,
+   "tag": "section",
+   "cls": "delights",
+   "top": 3929,
+   "height": 789,
+   "heading": "BE INSPIRED",
+   "words": 38,
+   "images": 12,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 9,
+   "tag": "section",
+   "cls": "elitehavens-difference",
+   "top": 4719,
+   "height": 535,
+   "heading": "THE ELITE HAVENS DIFFERENCE",
+   "words": 154,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 10,
+   "tag": "section",
+   "cls": "delights",
+   "top": 5254,
+   "height": 667,
+   "heading": "THE ELITE MAGAZINE",
+   "words": 312,
+   "images": 11,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 11,
+   "tag": "section",
+   "cls": "subscribe",
+   "top": 5921,
+   "height": 583,
+   "heading": "EXTRAORDINARY EXPERIENCES, RIGHT TO YOUR INBOX.",
+   "words": 666,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 4,
+   "buttons": 1
+  },
+  {
+   "i": 12,
+   "tag": "footer",
+   "cls": "",
+   "top": 6504,
+   "height": 359,
+   "heading": "",
+   "words": 89,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 19,
+   "buttons": 0
+  },
+  {
+   "i": 13,
+   "tag": "section",
+   "cls": "descriptions",
+   "top": 6881,
+   "height": 30,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 1,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Luxury Villas for Rent, Curated by Local Experts",
+   "px": 35
+  },
+  {
+   "tag": "h2",
+   "text": "Discover exceptional villas in Bali, Phuket, Koh Samui, Niseko, Lombok, Nusa Lembongan, Goa and the Maldives, thoughtfully curated and perso",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "HAVENS AREN’T PLACES TO SHELTER FROM THE WORLD. THEY’RE PLACES TO EMBRACE IT.",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "HAND-PICKED BY ELITE HAVENS",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "Infinity View",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Laguna Waters",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Malaiwana - Villa Rodnaya",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Veyla Natai Residences - Veyla - Sea Villa",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Villa Abiente",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Villa Aiko",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Villa Asada",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Villa Asante",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Villa Semarapura",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Villa Waimarie",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Villa Zelie",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Baan Paa Talee Estate",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Baan Surin Sawan",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Casa Alma",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Casa Evaliza",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Dea Villas",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Dea Villas - Villa Amy",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Dea Villas - Villa Radha",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Dea Villas - Villa Sarasvati",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Dea Villas - Villa Sati",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Des Indes I",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Des Indes II",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Infinity View",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Laguna Waters",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Malaiwana - Villa Rodnaya",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Veyla Natai Residences - Veyla - Sea Villa",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Villa Abiente",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Villa Aiko",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Villa Asada",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Villa Asante",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Villa Semarapura",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Villa Waimarie",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Villa Zelie",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Baan Paa Talee Estate",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Baan Surin Sawan",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Casa Alma",
+   "px": 20
+  }
+ ],
+ "nav": [
+  "VILLAS",
+  "EVENTS",
+  "PROMOTIONS",
+  "CONTACT US"
+ ],
+ "ctas": [
+  {
+   "text": "Find your ideal haven",
+   "bg": "rgb(35, 31, 32)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "15px",
+   "h": 45,
+   "above": true
+  },
+  {
+   "text": "Find your ideal haven",
+   "bg": "rgb(35, 31, 32)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 46,
+   "above": false
+  },
+  {
+   "text": "Explore this villa",
+   "bg": "rgb(35, 31, 32)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 49,
+   "above": false
+  },
+  {
+   "text": "Explore this villa",
+   "bg": "rgb(35, 31, 32)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 49,
+   "above": false
+  },
+  {
+   "text": "Explore this villa",
+   "bg": "rgb(35, 31, 32)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 49,
+   "above": false
+  },
+  {
+   "text": "Explore this villa",
+   "bg": "rgb(35, 31, 32)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 49,
+   "above": false
+  },
+  {
+   "text": "Explore this villa",
+   "bg": "rgb(35, 31, 32)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 49,
+   "above": false
+  },
+  {
+   "text": "Explore this villa",
+   "bg": "rgb(35, 31, 32)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 49,
+   "above": false
+  },
+  {
+   "text": "Explore this villa",
+   "bg": "rgb(35, 31, 32)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 49,
+   "above": false
+  },
+  {
+   "text": "Explore this villa",
+   "bg": "rgb(35, 31, 32)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 49,
+   "above": false
+  },
+  {
+   "text": "Explore this villa",
+   "bg": "rgb(35, 31, 32)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 49,
+   "above": false
+  },
+  {
+   "text": "Explore this villa",
+   "bg": "rgb(35, 31, 32)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 49,
+   "above": false
+  },
+  {
+   "text": "Explore this villa",
+   "bg": "rgb(35, 31, 32)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 49,
+   "above": false
+  },
+  {
+   "text": "Explore this villa",
+   "bg": "rgb(35, 31, 32)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 49,
+   "above": false
+  },
+  {
+   "text": "Explore this villa",
+   "bg": "rgb(35, 31, 32)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 49,
+   "above": false
+  },
+  {
+   "text": "Explore this villa",
+   "bg": "rgb(35, 31, 32)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 49,
+   "above": false
+  },
+  {
+   "text": "Explore this villa",
+   "bg": "rgb(35, 31, 32)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 49,
+   "above": false
+  },
+  {
+   "text": "Explore this villa",
+   "bg": "rgb(35, 31, 32)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 49,
+   "above": false
+  },
+  {
+   "text": "Explore this villa",
+   "bg": "rgb(35, 31, 32)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 49,
+   "above": false
+  },
+  {
+   "text": "Explore this villa",
+   "bg": "rgb(35, 31, 32)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 49,
+   "above": false
+  },
+  {
+   "text": "Explore this villa",
+   "bg": "rgb(35, 31, 32)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 49,
+   "above": false
+  },
+  {
+   "text": "Explore this villa",
+   "bg": "rgb(35, 31, 32)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 49,
+   "above": false
+  },
+  {
+   "text": "Explore this villa",
+   "bg": "rgb(35, 31, 32)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 49,
+   "above": false
+  },
+  {
+   "text": "Explore this villa",
+   "bg": "rgb(35, 31, 32)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 49,
+   "above": false
+  },
+  {
+   "text": "Explore this villa",
+   "bg": "rgb(35, 31, 32)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 49,
+   "above": false
+  },
+  {
+   "text": "Explore this villa",
+   "bg": "rgb(35, 31, 32)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 49,
+   "above": false
+  },
+  {
+   "text": "Explore this villa",
+   "bg": "rgb(35, 31, 32)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 49,
+   "above": false
+  },
+  {
+   "text": "Explore this villa",
+   "bg": "rgb(35, 31, 32)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 49,
+   "above": false
+  },
+  {
+   "text": "Explore this villa",
+   "bg": "rgb(35, 31, 32)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 49,
+   "above": false
+  },
+  {
+   "text": "Explore this villa",
+   "bg": "rgb(35, 31, 32)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 49,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "text",
+     "name": "txtSearchHp",
+     "ph": "Type your location or property name",
+     "label": "Destination",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "hdnDestorVilla",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "dest",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "quick_txtArrivalDate2",
+     "ph": "",
+     "label": "Check-in Date",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "quick_txtDepartDate2",
+     "ph": "",
+     "label": "Check-out Date",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "noguest",
+     "ph": "",
+     "label": "No. of Bedrooms",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "/searchresults.aspx"
+  },
+  {
+   "fields": [
+    {
+     "type": "text",
+     "name": "fname",
+     "ph": "First name",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "lname",
+     "ph": "Last name",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "email",
+     "name": "email",
+     "ph": "Email address",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "select-one",
+     "name": "drpCountry",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "select-one",
+     "name": "drpCountryPassport",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "#join"
+  }
+ ],
+ "images": {
+  "count": 189,
+  "withAlt": 189,
+  "lazy": 0,
+  "svgInline": 0,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://ik.imagekit.io/elitehavens/images/portals/rebrand/eh-logo.svg",
+    "w": 160,
+    "h": 80,
+    "alt": "Elite Havens Logo - Luxury Villa Rentals and Management"
+   },
+   {
+    "src": "https://ik.imagekit.io/elitehavens/images/portals/rebrand/header/making-sand-castle-and-having-fun.jpg",
+    "w": 1280,
+    "h": 720,
+    "alt": "Elite Havens - Making sand castle and having fun"
+   },
+   {
+    "src": "https://ik.imagekit.io/elitehavens/images/portals/rebrand/header/lifestyle.jpg",
+    "w": 1280,
+    "h": 720,
+    "alt": "Elite Havens LifeStyle"
+   },
+   {
+    "src": "https://ik.imagekit.io/elitehavens/images/portals/rebrand/header/Yoga-retreat-on-the-beach.jpg",
+    "w": 1280,
+    "h": 720,
+    "alt": "Elite Havens - Yoga retreat on the beach"
+   },
+   {
+    "src": "https://ik.imagekit.io/elitehavens/images/portals/rebrand/header/Family-Ski-Vacation.jpg",
+    "w": 1280,
+    "h": 720,
+    "alt": "Elite Havens - Family Ski Vacation"
+   },
+   {
+    "src": "https://ik.imagekit.io/elitehavens/images/portals/rebrand/header/A-Woman-Sitting-on-the-Shore.jpg",
+    "w": 1280,
+    "h": 720,
+    "alt": "Elite Havens - A woman sitting on the shore"
+   },
+   {
+    "src": "https://ik.imagekit.io/elitehavens/images/portals/rebrand/header/fun-in-the-pool.jpg",
+    "w": 1280,
+    "h": 720,
+    "alt": "Elite Havens - Fun in the pool"
+   },
+   {
+    "src": "https://ik.imagekit.io/elitehavens/images/portals/rebrand/header/Family-snorkelling.jpg",
+    "w": 1280,
+    "h": 720,
+    "alt": "Elite Havens - Family Snorkelling"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "FS Siena",
+  "headingPx": 35,
+  "headingWeight": "400",
+  "headingTransform": "none",
+  "body": "Majorant-Light",
+  "bodyPx": 13,
+  "mono": [
+   "Majorant-Light"
+  ],
+  "ratio": 2.7
+ },
+ "colors": {
+  "bodyBg": "rgb(235, 237, 238)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(0, 0, 0)",
+  "primaryCta": "rgb(35, 31, 32)"
+ },
+ "surface": {
+  "radii": [
+   "50px x13",
+   "15px x1"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 33,
+  "cssAnimationRules": 3,
+  "keyframes": 7,
+  "keyframeNames": [
+   "fa-spin",
+   "fa-spin",
+   "fadeOut",
+   "ww-eea9342d-2d01-4a37-a84c-0711c00294f6-launcherOnOpen",
+   "ww-eea9342d-2d01-4a37-a84c-0711c00294f6-launcherOnOpen",
+   "ww-eea9342d-2d01-4a37-a84c-0711c00294f6-widgetOnLoad",
+   "ww-eea9342d-2d01-4a37-a84c-0711c00294f6-widgetOnLoad"
+  ],
+  "transitionProps": [
+   "all x20",
+   "opacity x4",
+   "color x4",
+   "none x2"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 11,
+  "hoverProbe": [
+   {
+    "el": "LIFE.\nMADE OF MOMENTS LIKE THIS.\n\nDestin",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Find your ideal haven",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "BUTTON.owl-prev",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "BUTTON.owl-next",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Start your journey",
+    "changes": {
+     "backgroundColor": [
+      "rgb(35, 31, 32)",
+      "rgb(255, 255, 255)"
+     ],
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(0, 0, 0)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "See what makes us different",
+    "changes": {
+     "backgroundColor": [
+      "rgb(35, 31, 32)",
+      "rgb(255, 255, 255)"
+     ],
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(35, 31, 32)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Submit",
+    "changes": {
+     "backgroundColor": [
+      "rgb(35, 31, 32)",
+      "rgb(255, 255, 255)"
+     ],
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(35, 31, 32)"
+     ]
+    },
+    "transition": "0.25s ease-in-out"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 21,
+  "stickyBottom": false
+ }
+}

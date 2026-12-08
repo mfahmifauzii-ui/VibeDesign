@@ -1,0 +1,307 @@
+{
+ "url": "https://www.urbancompany.com",
+ "slug": "www-urbancompany-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Urban Company - Get Expert Beauty, Cleaning & Repair Services at Home",
+ "description": "Urban Company is your one-stop destination to discover trusted professionals near you for all your needs - home services, appliance and electronic repairs, beauticians, and much more.",
+ "lang": "en",
+ "docHeight": 4166,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "s8DyY3g9 a6GqbWuV",
+   "top": 0,
+   "height": 60,
+   "heading": "",
+   "words": 9,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 3,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "",
+   "top": 60,
+   "height": 498,
+   "heading": "Quality home services, on demand",
+   "words": 25,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "UTd65gqw",
+   "top": 798,
+   "height": 44,
+   "heading": "Transparent pricing",
+   "words": 11,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "UTd65gqw",
+   "top": 906,
+   "height": 44,
+   "heading": "Experts only",
+   "words": 11,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "UTd65gqw",
+   "top": 1014,
+   "height": 44,
+   "heading": "Fully equipped",
+   "words": 12,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "TJdb0TPV",
+   "top": 2919,
+   "height": 380,
+   "heading": "Book professionals from your phone",
+   "words": 17,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 6,
+   "tag": "footer",
+   "cls": "BdwL79Y_",
+   "top": 3428,
+   "height": 738,
+   "heading": "",
+   "words": 146,
+   "images": 3,
+   "svgs": 6,
+   "bgImage": false,
+   "cards": 93,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Quality home services, on demand",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Why Urban Company?",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Transparent pricing",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Experts only",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Fully equipped",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "100% Quality Assured",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Services Offered",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "UAE",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "India",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Singapore",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Book professionals from your phone",
+   "px": 32
+  }
+ ],
+ "nav": [
+  "Register As A Professional",
+  "Help"
+ ],
+ "ctas": [
+  {
+   "text": "Send",
+   "bg": "rgb(33, 33, 33)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 46,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 121,
+  "withAlt": 7,
+  "lazy": 0,
+  "svgInline": 113,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://www.urbancompany.com/img/images/supply/partner-training/1628575858610-5b0ae4.png?bucket=urbanclap-prod&quality=80&format=auto",
+    "w": 144,
+    "h": 47,
+    "alt": ""
+   },
+   {
+    "src": "https://www.urbancompany.com/img/images/growth/home-screen/1631097450980-d2de38.png?bucket=urbanclap-prod&quality=80&format=auto",
+    "w": 132,
+    "h": 39,
+    "alt": "Urban Company"
+   },
+   {
+    "src": "https://www.urbancompany.com/img/categories/category_v2/category_19be5040.jpeg?bucket=urbanclap-prod&quality=80&format=auto",
+    "w": 640,
+    "h": 550,
+    "alt": ""
+   },
+   {
+    "src": "https://www.urbancompany.com/img/categories/category_v2/category_29614d40.png?bucket=urbanclap-prod&quality=80&format=auto",
+    "w": 72,
+    "h": 72,
+    "alt": ""
+   },
+   {
+    "src": "https://www.urbancompany.com/img/categories/category_v2/category_2cc7d0d0.png?bucket=urbanclap-prod&quality=80&format=auto",
+    "w": 72,
+    "h": 72,
+    "alt": ""
+   },
+   {
+    "src": "https://www.urbancompany.com/img/categories/category_v2/category_2caafa00.png?bucket=urbanclap-prod&quality=80&format=auto",
+    "w": 72,
+    "h": 72,
+    "alt": ""
+   },
+   {
+    "src": "https://www.urbancompany.com/img/categories/category_v2/category_cb4d9130.png?bucket=urbanclap-prod&quality=80&format=auto",
+    "w": 106,
+    "h": 120,
+    "alt": ""
+   },
+   {
+    "src": "https://www.urbancompany.com/img?bucket=urbanclap-prod&quality=90&format=auto/images/supply/customer-app-supply/1776843864535-72277e.jpeg",
+    "w": 25,
+    "h": 25,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "-apple-system",
+  "headingPx": 32,
+  "headingWeight": "700",
+  "headingTransform": "none",
+  "body": "-apple-system",
+  "bodyPx": 18,
+  "mono": [],
+  "ratio": 1.8
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(255, 255, 255)",
+  "primaryCta": "rgb(33, 33, 33)"
+ },
+ "surface": {
+  "radii": [
+   "4px x1"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 43,
+  "cssAnimationRules": 30,
+  "keyframes": 122,
+  "keyframeNames": [
+   "r-11cv4x",
+   "r-1iq689l",
+   "r-1pzkwqh",
+   "r-imtty0",
+   "r-q67da2",
+   "r-t2lo5v",
+   "r-11cv4x",
+   "r-1iq689l",
+   "r-1pzkwqh",
+   "r-imtty0",
+   "r-q67da2",
+   "r-t2lo5v"
+  ],
+  "transitionProps": [
+   "opacity x11",
+   "all x9",
+   "background x9",
+   "transform x8"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 2,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "Send",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": true,
+  "h1Px": 32,
+  "stickyBottom": false
+ }
+}

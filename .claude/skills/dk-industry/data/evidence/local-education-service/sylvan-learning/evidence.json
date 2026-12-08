@@ -1,0 +1,648 @@
+{
+ "url": "https://www.sylvanlearning.com",
+ "slug": "www-sylvanlearning-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "K-12 Tutoring & Test Prep Near You | Sylvan Learning",
+ "description": "Personalized K-12 tutoring in math, reading and writing, plus SAT® and ACT® prep. Find a Sylvan near you and book a free Insight™ Assessment.",
+ "lang": "en",
+ "docHeight": 5584,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "location-finder-strip alignfull",
+   "top": 227,
+   "height": 78,
+   "heading": "",
+   "words": 14,
+   "images": 0,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "block hero alignfull calm-stage",
+   "top": 305,
+   "height": 727,
+   "heading": "Together, We’ve Got This.",
+   "words": 95,
+   "images": 1,
+   "svgs": 5,
+   "bgImage": false,
+   "cards": 7,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "hiwc",
+   "top": 1032,
+   "height": 529,
+   "heading": "Assess. Plan. Teach. Apply.",
+   "words": 102,
+   "images": 0,
+   "svgs": 9,
+   "bgImage": false,
+   "cards": 4,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "mvc",
+   "top": 1561,
+   "height": 481,
+   "heading": "Two minutes on what we believe about kids & learning",
+   "words": 73,
+   "images": 2,
+   "svgs": 3,
+   "bgImage": false,
+   "cards": 3,
+   "buttons": 1
+  },
+  {
+   "i": 4,
+   "tag": "div",
+   "cls": "block approach-compare alignfull",
+   "top": 2114,
+   "height": 794,
+   "heading": "We don’t just teach the subject. We teach the child.",
+   "words": 173,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 3,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "div",
+   "cls": "block final-cta alignfull",
+   "top": 2908,
+   "height": 591,
+   "heading": "Start with a free Insight™ Assessment",
+   "words": 44,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Together, We’ve Got This.",
+   "px": 50
+  },
+  {
+   "tag": "h2",
+   "text": "Assess. Plan. Teach. Apply.",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "Assess",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "Plan",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "Teach",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "Apply",
+   "px": 19
+  },
+  {
+   "tag": "h2",
+   "text": "Two minutes on what we believe about kids & learning",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "We don’t just teach the subject. We teach the child.",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "Start with a free Insight™ Assessment",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "Find out where your child stands.",
+   "px": 33
+  }
+ ],
+ "nav": [
+  "Book Your Free Assessment",
+  "WHY SYLVAN",
+  "The Sylvan Difference",
+  "How Sylvan Works",
+  "Our Guarantee",
+  "Pricing",
+  "Refer a Friend",
+  "FAQ",
+  "FREE LEARNING RESOURCES",
+  "FREE Skills Check",
+  "Resource Library",
+  "TUTORING",
+  "Math",
+  "Reading"
+ ],
+ "ctas": [
+  {
+   "text": "Get Offer →",
+   "bg": "rgb(122, 193, 67)",
+   "color": "rgb(35, 31, 32)",
+   "radius": "999px",
+   "h": 32,
+   "above": true
+  },
+  {
+   "text": "Find a Location",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 18,
+   "above": true
+  },
+  {
+   "text": "Why Sylvan",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 153)",
+   "radius": "0px",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "Programs",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 153)",
+   "radius": "0px",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "FREE Learning Resources",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 153)",
+   "radius": "0px",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "FIND MY CENTER",
+   "bg": "rgb(0, 0, 153)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "999px",
+   "h": 48,
+   "above": true
+  },
+  {
+   "text": "FIND YOUR LOCAL CENTER →",
+   "bg": "rgb(0, 0, 153)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "999px",
+   "h": 63,
+   "above": true
+  },
+  {
+   "text": "FIND MY CENTER",
+   "bg": "rgb(122, 193, 67)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "999px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "BOOK YOUR FREE ASSESSMENT →",
+   "bg": "rgb(122, 193, 67)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "999px",
+   "h": 39,
+   "above": false
+  },
+  {
+   "text": "SIGN UP",
+   "bg": "rgb(0, 0, 153)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "999px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "SEARCH",
+   "bg": "rgb(0, 0, 153)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "BOOK YOUR FREE ASSESSMENT",
+   "bg": "rgb(122, 193, 67)",
+   "color": "rgb(35, 31, 32)",
+   "radius": "999px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "MEMBERSHIP",
+   "bg": "rgb(0, 0, 153)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "999px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Manage Cookie Preferences",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(105, 105, 105)",
+   "radius": "2px",
+   "h": 42,
+   "above": true
+  },
+  {
+   "text": "I Agree",
+   "bg": "rgb(105, 105, 105)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "2px",
+   "h": 42,
+   "above": true
+  }
+ ],
+ "prices": [],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "text",
+     "name": "postal-code",
+     "ph": "ZIP code or city",
+     "label": "ZIP or postal code",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "/locations/"
+  },
+  {
+   "fields": [
+    {
+     "type": "text",
+     "name": "postal-code",
+     "ph": "ZIP code",
+     "label": "ZIP code",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "/locations/"
+  },
+  {
+   "fields": [
+    {
+     "type": "hidden",
+     "name": "_variant",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "firstName",
+     "ph": "Parent's First Name *",
+     "label": "Parent's First Name",
+     "inputmode": "",
+     "required": true
+    },
+    {
+     "type": "text",
+     "name": "lastName",
+     "ph": "Parent's Last Name *",
+     "label": "Parent's Last Name",
+     "inputmode": "",
+     "required": true
+    },
+    {
+     "type": "email",
+     "name": "email",
+     "ph": "Email *",
+     "label": "Email",
+     "inputmode": "",
+     "required": true
+    },
+    {
+     "type": "text",
+     "name": "postalCode",
+     "ph": "Postal / ZIP Code *",
+     "label": "Postal / ZIP Code",
+     "inputmode": "",
+     "required": true
+    },
+    {
+     "type": "tel",
+     "name": "phone",
+     "ph": "Phone Number *",
+     "label": "Phone Number",
+     "inputmode": "tel",
+     "required": true
+    },
+    {
+     "type": "textarea",
+     "name": "comments",
+     "ph": "Questions or Comments (optional)",
+     "label": "Questions or Comments",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "checkbox",
+     "name": "smsConsent",
+     "ph": "",
+     "label": "By checking this box, I consent to Sylva",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "website",
+     "ph": "",
+     "label": "Leave this empty",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "/api/leads/"
+  },
+  {
+   "fields": [
+    {
+     "type": "hidden",
+     "name": "source",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "email",
+     "name": "email",
+     "ph": "Your email address",
+     "label": "Email address",
+     "inputmode": "",
+     "required": true
+    }
+   ],
+   "action": "/api/leads/"
+  },
+  {
+   "fields": [
+    {
+     "type": "text",
+     "name": "postal-code",
+     "ph": "ZIP / postal code",
+     "label": "ZIP / postal code",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "/locations/"
+  }
+ ],
+ "images": {
+  "count": 15,
+  "withAlt": 14,
+  "lazy": 13,
+  "svgInline": 28,
+  "video": 1,
+  "sample": [
+   {
+    "src": "https://www.sylvanlearning.com/img/sylvan-learning-logo.webp",
+    "w": 89,
+    "h": 52,
+    "alt": "Sylvan Learning"
+   },
+   {
+    "src": "https://www.sylvanlearning.com/_next/image/?url=https%3A%2F%2Fxkzi4izs9fybczib.public.blob.vercel-storage.com%2Fsl-hero-1600x900.png&w=1920&",
+    "w": 1664,
+    "h": 719,
+    "alt": "Man and child high-fiving over homework"
+   },
+   {
+    "src": "https://www.sylvanlearning.com/img/manifesto-poster-640.webp",
+    "w": 520,
+    "h": 293,
+    "alt": ""
+   },
+   {
+    "src": "https://www.sylvanlearning.com/img/kid-hub/kidhub-lockup.webp",
+    "w": 228,
+    "h": 132,
+    "alt": "KidHub, powered by Unleashed Brands"
+   },
+   {
+    "src": "https://www.sylvanlearning.com/img/kid-hub/app-store-badge-black.png",
+    "w": 126,
+    "h": 42,
+    "alt": "Download on the App Store"
+   },
+   {
+    "src": "https://www.sylvanlearning.com/img/kid-hub/google-play-badge-black.png",
+    "w": 126,
+    "h": 42,
+    "alt": "Get it on Google Play"
+   },
+   {
+    "src": "https://www.sylvanlearning.com/img/brands/unleashed-brands.webp",
+    "w": 168,
+    "h": 92,
+    "alt": "Unleashed Brands"
+   },
+   {
+    "src": "https://www.sylvanlearning.com/img/brands/water-wings.svg",
+    "w": 100,
+    "h": 54,
+    "alt": "Water Wings Swim School"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Montserrat",
+  "headingPx": 50,
+  "headingWeight": "800",
+  "headingTransform": "none",
+  "body": "Montserrat",
+  "bodyPx": 14,
+  "mono": [],
+  "ratio": 3.6
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(35, 31, 32)",
+  "link": "rgb(35, 31, 32)",
+  "primaryCta": "rgb(122, 193, 67)"
+ },
+ "surface": {
+  "radii": [
+   "999px x9",
+   "12px x7",
+   "16px x5",
+   "50% x4"
+  ],
+  "shadows": [
+   "rgba(0, 0, 153, 0.8) 0px 16px 30px -14px x1",
+   "rgba(0, 0, 0, 0.5) 0px 24px 48px -20px x1",
+   "rgba(122, 193, 67, 0.6) 0px 6px 14px -6px x1",
+   "rgba(0, 0, 40, 0.35) 0px 14px 30px -18px x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 87,
+  "cssAnimationRules": 24,
+  "keyframes": 14,
+  "keyframeNames": [
+   "mark-draw",
+   "rise-in",
+   "fade-in",
+   "drop-in",
+   "swipe-in",
+   "shimmer",
+   "lf-prompt",
+   "cbc-tear-off",
+   "cbc-tap-nudge",
+   "onetrust-fade-in",
+   "ot-go-spin",
+   "ot-go-spin"
+  ],
+  "transitionProps": [
+   "all x27",
+   "background-color x20",
+   "none x7",
+   "border-color x7"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 2,
+  "scrollRevealElements": 17,
+  "hoverProbe": [
+   {
+    "el": "BUTTON.offer-banner-dismiss",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgba(255, 255, 255, 0.2)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Why Sylvan",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 153)",
+      "rgb(78, 164, 217)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 153)",
+      "rgb(78, 164, 217)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Programs",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 153)",
+      "rgb(78, 164, 217)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 153)",
+      "rgb(78, 164, 217)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "FREE\n Learning Resources",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 153)",
+      "rgb(78, 164, 217)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 153)",
+      "rgb(78, 164, 217)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Book Your Free Assessment",
+    "changes": {
+     "backgroundColor": [
+      "rgb(0, 0, 153)",
+      "rgb(78, 164, 217)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 153)",
+      "rgb(78, 164, 217)"
+     ]
+    },
+    "transition": "padding 0.2s"
+   },
+   {
+    "el": "BUTTON.location-finder-locate",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 153)",
+      "rgb(0, 0, 110)"
+     ],
+     "borderColor": [
+      "rgb(168, 168, 184)",
+      "rgb(0, 0, 153)"
+     ]
+    },
+    "transition": "border-color 0.2s, color 0.2s"
+   },
+   {
+    "el": "FIND MY CENTER",
+    "changes": {
+     "backgroundColor": [
+      "rgb(0, 0, 153)",
+      "rgb(0, 0, 110)"
+     ]
+    },
+    "transition": "background-color 0.2s"
+   },
+   {
+    "el": "BUTTON.mvc-facade mvc-facade-over",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 34,
+  "stickyBottom": false
+ }
+}

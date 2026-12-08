@@ -1,0 +1,541 @@
+{
+ "url": "https://www.bebektepisawah.com",
+ "slug": "www-bebektepisawah-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Bebek Tepi Sawah Restaurant Ubud | Family & Fine Dining di Tepi Sawah Ubud",
+ "description": "Bebek Tepi Sawah Restaurant Ubud menyajikan pengalaman bersantap family & fine dining di tepi sawah Ubud dengan bebek crispy legendaris, arsitektur tradisional Bali, suasana romantis dan cozy, serta fasilitas lengkap dine-in, takeout, dan delivery.",
+ "lang": "id",
+ "docHeight": 6009,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "footer",
+   "cls": "",
+   "top": 48,
+   "height": 73,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "header",
+   "cls": "header-scrolled",
+   "top": 1604,
+   "height": 173,
+   "heading": "",
+   "words": 44,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 5
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "video-bg",
+   "top": 1604,
+   "height": 800,
+   "heading": "",
+   "words": 1,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "div",
+   "cls": "hero-overlay",
+   "top": 0,
+   "height": 800,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "div",
+   "cls": "hero-inner container",
+   "top": 121,
+   "height": 762,
+   "heading": "BEBEK LEGENDARIS DI TEPI SAWAH UBUD",
+   "words": 126,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 1,
+   "buttons": 2
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "",
+   "top": 883,
+   "height": 771,
+   "heading": "Restoran Keluarga & Fine Dining di Jantung Ubud",
+   "words": 169,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 4,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "",
+   "top": 1654,
+   "height": 840,
+   "heading": "Romantis, Nyaman, dan Santai di Tepi Sawah Ubud",
+   "words": 199,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 1,
+   "buttons": 0
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "",
+   "top": 2494,
+   "height": 1238,
+   "heading": "Bebek Khas Ubud & Hidangan Favorit Keluarga",
+   "words": 414,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 8,
+   "tag": "section",
+   "cls": "",
+   "top": 3731,
+   "height": 501,
+   "heading": "Sekilas Pesona Sawah & Sajian di Meja Anda",
+   "words": 53,
+   "images": 5,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 9,
+   "tag": "section",
+   "cls": "",
+   "top": 4232,
+   "height": 884,
+   "heading": "Temukan Kami di Banjar Teges, Ubud",
+   "words": 120,
+   "images": 0,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 6,
+   "buttons": 4
+  },
+  {
+   "i": 10,
+   "tag": "section",
+   "cls": "",
+   "top": 5116,
+   "height": 715,
+   "heading": "Pertanyaan yang Sering Diajukan",
+   "words": 219,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 11,
+   "tag": "footer",
+   "cls": "",
+   "top": 5879,
+   "height": 130,
+   "heading": "",
+   "words": 27,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "BEBEK LEGENDARIS DI TEPI SAWAH UBUD",
+   "px": 51
+  },
+  {
+   "tag": "h2",
+   "text": "Restoran Keluarga & Fine Dining di Jantung Ubud",
+   "px": 38
+  },
+  {
+   "tag": "h3",
+   "text": "Konsep Menyatu dengan Alam",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Family Friendly & Fine Dining",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Cita Rasa Khas Bali",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Romantis, Nyaman, dan Santai di Tepi Sawah Ubud",
+   "px": 38
+  },
+  {
+   "tag": "h2",
+   "text": "Bebek Khas Ubud & Hidangan Favorit Keluarga",
+   "px": 38
+  },
+  {
+   "tag": "h3",
+   "text": "BEBEK KHAS TEPI SAWAH",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "PILIHAN MENU LAIN",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Sekilas Pesona Sawah & Sajian di Meja Anda",
+   "px": 38
+  },
+  {
+   "tag": "h2",
+   "text": "Temukan Kami di Banjar Teges, Ubud",
+   "px": 38
+  },
+  {
+   "tag": "h3",
+   "text": "RESERVASI & KONTAK",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Pertanyaan yang Sering Diajukan",
+   "px": 38
+  }
+ ],
+ "nav": [
+  "BEBEK TEPI SAWAH RESTAURANT UBUD",
+  "TENTANG",
+  "SUASANA",
+  "MENU",
+  "GALERI",
+  "LOKASI",
+  "FAQ",
+  "Book a Table",
+  "01. TENTANG KAMI",
+  "02. SUASANA & AMBIANCE",
+  "03. SIGNATURE MENU",
+  "04. GALERI",
+  "05. LOKASI & AKSES",
+  "06. FAQ"
+ ],
+ "ctas": [
+  {
+   "text": "Book a Table",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(17, 17, 17)",
+   "radius": "999px",
+   "h": 45,
+   "above": true
+  },
+  {
+   "text": "Reservasi Sekarang",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(17, 17, 17)",
+   "radius": "999px",
+   "h": 45,
+   "above": true
+  },
+  {
+   "text": "WhatsApp 1: 0813 5336 9332",
+   "bg": "rgba(8, 12, 10, 0.8)",
+   "color": "rgb(246, 243, 234)",
+   "radius": "999px",
+   "h": 45,
+   "above": true
+  },
+  {
+   "text": "WhatsApp 2: 0819 9993 9564",
+   "bg": "rgba(8, 12, 10, 0.8)",
+   "color": "rgb(246, 243, 234)",
+   "radius": "999px",
+   "h": 45,
+   "above": true
+  },
+  {
+   "text": "Reservasi Meja",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(17, 17, 17)",
+   "radius": "999px",
+   "h": 45,
+   "above": true
+  },
+  {
+   "text": "Lihat Signature Menu",
+   "bg": "rgba(8, 12, 10, 0.8)",
+   "color": "rgb(246, 243, 234)",
+   "radius": "999px",
+   "h": 45,
+   "above": true
+  },
+  {
+   "text": "Facebook",
+   "bg": "rgba(0, 0, 0, 0.45)",
+   "color": "rgb(166, 165, 156)",
+   "radius": "999px",
+   "h": 37,
+   "above": false
+  },
+  {
+   "text": "Instagram",
+   "bg": "rgba(0, 0, 0, 0.45)",
+   "color": "rgb(166, 165, 156)",
+   "radius": "999px",
+   "h": 37,
+   "above": false
+  },
+  {
+   "text": "Telepon Reservasi",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(17, 17, 17)",
+   "radius": "999px",
+   "h": 45,
+   "above": false
+  },
+  {
+   "text": "Chat via WhatsApp",
+   "bg": "rgba(8, 12, 10, 0.8)",
+   "color": "rgb(246, 243, 234)",
+   "radius": "999px",
+   "h": 45,
+   "above": false
+  }
+ ],
+ "prices": [
+  "Rp 179.200",
+  "Rp 100.000",
+  "Rp 160.000",
+  "Rp 180.000",
+  "Rp 80.200",
+  "Rp 113.200",
+  "Rp 86.800",
+  "Rp 45.000",
+  "Rp 59.500",
+  "Rp 159.400",
+  "Rp 13.000",
+  "Rp 60.400"
+ ],
+ "forms": [],
+ "images": {
+  "count": 12,
+  "withAlt": 12,
+  "lazy": 0,
+  "svgInline": 2,
+  "video": 1,
+  "sample": [
+   {
+    "src": "https://warna-cloudinary.b-cdn.net//biru/opt-97bb664e8733640dd7fc656c430c7835.png",
+    "w": 38,
+    "h": 38,
+    "alt": "Logo Bebek Tepi Sawah Restaurant Ubud"
+   },
+   {
+    "src": "https://warna-cloudinary.b-cdn.net//biru/opt-6125be8909c18d32e2adfbbf258e5457.jpg",
+    "w": 256,
+    "h": 64,
+    "alt": "Gazebo tradisional Bali di Bebek Tepi Sawah Restaurant Ubud"
+   },
+   {
+    "src": "https://warna-cloudinary.b-cdn.net//biru/opt-b7a45edf1840d37f034b63fe9ba843f2.jpg",
+    "w": 182,
+    "h": 62,
+    "alt": "Bebek goreng crispy khas Bebek Tepi Sawah"
+   },
+   {
+    "src": "https://warna-cloudinary.b-cdn.net//biru/opt-b7a45edf1840d37f034b63fe9ba843f2.jpg",
+    "w": 189,
+    "h": 42,
+    "alt": "Bebek goreng crispy Bebek Tepi Sawah"
+   },
+   {
+    "src": "https://warna-cloudinary.b-cdn.net//biru/opt-b482a0feacbb9e824c139a744abdd048.jpg",
+    "w": 189,
+    "h": 42,
+    "alt": "Bebek bakar dengan sambal dan lalapan"
+   },
+   {
+    "src": "https://warna-cloudinary.b-cdn.net//biru/opt-7a62611e460d19af2c32787c2326970d.jpg",
+    "w": 189,
+    "h": 42,
+    "alt": "Nasi goreng bebek dengan telur mata sapi"
+   },
+   {
+    "src": "https://res.cloudinary.com/dkqoq3lfy/image/upload/04a2a260-e77b-4d01-9e35-06c9f144c1e9.png",
+    "w": 189,
+    "h": 42,
+    "alt": "Nasi goreng bebek dengan telur mata sapi"
+   },
+   {
+    "src": "https://warna-cloudinary.b-cdn.net//biru/opt-701f48ba44ddd24c927290d3ff7f77e5.jpg",
+    "w": 674,
+    "h": 98,
+    "alt": "Suasana makan dengan pemandangan sawah di Bebek Tepi Sawah Restaurant Ubud"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Playfair Display",
+  "headingPx": 51,
+  "headingWeight": "700",
+  "headingTransform": "uppercase",
+  "body": "Inter",
+  "bodyPx": 16,
+  "mono": [
+   "Inter"
+  ],
+  "ratio": 3.2
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(246, 243, 234)",
+  "link": "rgb(246, 243, 234)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "999px x12",
+   "24px x4",
+   "16px x3"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0.45) 0px 12px 35px 0px x5",
+   "rgba(0, 0, 0, 0.5) 0px 14px 40px 0px x4",
+   "rgba(0, 0, 0, 0.6) 0px 18px 60px 0px x2"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 12,
+  "cssAnimationRules": 0,
+  "keyframes": 0,
+  "keyframeNames": [],
+  "transitionProps": [
+   "transform x6",
+   "all x4",
+   "width x1",
+   "opacity x1"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 1,
+  "libs": [],
+  "videoAutoplay": 1,
+  "stickyElements": 0,
+  "scrollRevealElements": 1,
+  "hoverProbe": [
+   {
+    "el": "Book a Table",
+    "changes": {
+     "transform": [
+      "none",
+      "matrix(1, 0, 0, 1, 0, -1)"
+     ],
+     "boxShadow": [
+      "rgba(0, 0, 0, 0.5) 0px 14px 40px 0px",
+      "rgba(0, 0, 0, 0.7) 0px 18px 55px 0px"
+     ]
+    },
+    "transition": "0.25s"
+   },
+   {
+    "el": "Reservasi Meja",
+    "changes": {
+     "transform": [
+      "none",
+      "matrix(1, 0, 0, 1, 0, -1)"
+     ],
+     "boxShadow": [
+      "rgba(0, 0, 0, 0.5) 0px 14px 40px 0px",
+      "rgba(0, 0, 0, 0.7) 0px 18px 55px 0px"
+     ]
+    },
+    "transition": "0.25s"
+   },
+   {
+    "el": "Lihat Signature Menu",
+    "changes": {
+     "backgroundColor": [
+      "rgba(8, 12, 10, 0.8)",
+      "rgba(20, 28, 23, 0.9)"
+     ],
+     "borderColor": [
+      "rgba(255, 255, 255, 0.18)",
+      "rgb(185, 155, 85)"
+     ]
+    },
+    "transition": "0.25s"
+   },
+   {
+    "el": "Bersantap di Tepi Sawah\nGazebo tradision",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Konsep Menyatu dengan Alam\n\nArea makan s",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Family Friendly & Fine Dining\n\nIdeal unt",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Cita Rasa Khas Bali\n\nBebek goreng dan be",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "“Suasana di Bebek Tepi Sawah Restaurant ",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 42,
+  "stickyBottom": false
+ }
+}

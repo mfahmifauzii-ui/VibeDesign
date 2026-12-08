@@ -1,0 +1,687 @@
+{
+ "url": "https://www.fcbarcelona.com",
+ "slug": "www-fcbarcelona-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Official FC Barcelona Website",
+ "description": "Official FC Barcelona website. All news about the team, ticket sales, member services, supporters club services and information about Barça and the Club",
+ "lang": "en",
+ "docHeight": 6407,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "content-hero-featured ",
+   "top": 135,
+   "height": 1044,
+   "heading": "",
+   "words": 68,
+   "images": 8,
+   "svgs": 8,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "promo-carousel noScrollLeft",
+   "top": 1179,
+   "height": 418,
+   "heading": "",
+   "words": 23,
+   "images": 18,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 12,
+   "buttons": 2
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "js-slider calendar-widget ",
+   "top": 1597,
+   "height": 580,
+   "heading": "CALENDAR",
+   "words": 88,
+   "images": 16,
+   "svgs": 9,
+   "bgImage": false,
+   "cards": 4,
+   "buttons": 5
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "shop-list",
+   "top": 2177,
+   "height": 500,
+   "heading": "BARÇA OFFICIAL WORLDWIDE STORE",
+   "words": 68,
+   "images": 12,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 3,
+   "buttons": 1
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "featured-promo-new",
+   "top": 2677,
+   "height": 633,
+   "heading": "BECOME A CULER PREMIUM",
+   "words": 15,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "widget",
+   "top": 3310,
+   "height": 685,
+   "heading": "BARÇA NEWS",
+   "words": 286,
+   "images": 16,
+   "svgs": 17,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "uniform-grid",
+   "top": 3370,
+   "height": 625,
+   "heading": "",
+   "words": 284,
+   "images": 16,
+   "svgs": 17,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 7,
+   "tag": "div",
+   "cls": "col-3 col-6-desk col-12-phab uniform-grid__section",
+   "top": 3370,
+   "height": 316,
+   "heading": "",
+   "words": 36,
+   "images": 2,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 8,
+   "tag": "div",
+   "cls": "col-3 col-6-desk col-12-phab uniform-grid__section",
+   "top": 3370,
+   "height": 316,
+   "heading": "",
+   "words": 46,
+   "images": 2,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 9,
+   "tag": "div",
+   "cls": "col-3 col-6-desk col-12-phab uniform-grid__section",
+   "top": 3370,
+   "height": 316,
+   "heading": "",
+   "words": 19,
+   "images": 2,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 10,
+   "tag": "div",
+   "cls": "col-3 col-6-desk col-12-phab uniform-grid__section",
+   "top": 3370,
+   "height": 316,
+   "heading": "",
+   "words": 37,
+   "images": 2,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 11,
+   "tag": "div",
+   "cls": "col-3 col-6-desk col-12-phab uniform-grid__section",
+   "top": 3694,
+   "height": 293,
+   "heading": "",
+   "words": 34,
+   "images": 2,
+   "svgs": 3,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 12,
+   "tag": "div",
+   "cls": "col-3 col-6-desk col-12-phab uniform-grid__section",
+   "top": 3694,
+   "height": 293,
+   "heading": "",
+   "words": 37,
+   "images": 2,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 13,
+   "tag": "div",
+   "cls": "col-3 col-6-desk col-12-phab uniform-grid__section",
+   "top": 3694,
+   "height": 293,
+   "heading": "",
+   "words": 34,
+   "images": 2,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 14,
+   "tag": "div",
+   "cls": "col-3 col-6-desk col-12-phab uniform-grid__section",
+   "top": 3694,
+   "height": 293,
+   "heading": "",
+   "words": 41,
+   "images": 2,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 15,
+   "tag": "section",
+   "cls": "prize-draw prize-draw--entitlement featured-promo--active",
+   "top": 4035,
+   "height": 400,
+   "heading": "WIN THE NEW HOME KIT",
+   "words": 18,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 16,
+   "tag": "section",
+   "cls": "js-slider player-slider",
+   "top": 4475,
+   "height": 606,
+   "heading": "PLAYERS",
+   "words": 48,
+   "images": 18,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 18,
+   "buttons": 5
+  },
+  {
+   "i": 17,
+   "tag": "footer",
+   "cls": "footer  js-footer",
+   "top": 5101,
+   "height": 1306,
+   "heading": "Goalkeepers",
+   "words": 195,
+   "images": 9,
+   "svgs": 7,
+   "bgImage": false,
+   "cards": 63,
+   "buttons": 1
+  },
+  {
+   "i": 18,
+   "tag": "div",
+   "cls": "footer-sponsors__main footer-sponsors__main--one-section",
+   "top": 5399,
+   "height": 154,
+   "heading": "",
+   "words": 2,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h3",
+   "text": "CALENDAR",
+   "px": 40
+  },
+  {
+   "tag": "h3",
+   "text": "BARÇA OFFICIAL WORLDWIDE STORE",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "KITS",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "CAT CULER",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "GIFT GUIDE",
+   "px": 18
+  },
+  {
+   "tag": "h1",
+   "text": "BECOME A CULER PREMIUM",
+   "px": 72
+  },
+  {
+   "tag": "h3",
+   "text": "BARÇA NEWS",
+   "px": 40
+  },
+  {
+   "tag": "h3",
+   "text": "WIN THE NEW HOME KIT",
+   "px": 56
+  },
+  {
+   "tag": "h3",
+   "text": "PLAYERS",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "Culers",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Goalkeepers",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Defenders",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Midfielders",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Forwards",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Barça Products",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Club",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "History",
+   "px": 18
+  }
+ ],
+ "nav": [
+  "⚽Don't miss the next games! BUY TICKETS",
+  "View Plans",
+  "TICKETS & MUSEUM",
+  "SHOP",
+  "MEMBERSHIP",
+  "BARÇA PLAY",
+  "FIRST TEAM",
+  "CLUB",
+  "ESPAI BARÇA",
+  "REUNION FOR RODRI First Team clock Publi",
+  "FC Barcelona club badge 'City are a grea",
+  "FC Barcelona club badge When and where t",
+  "FC Barcelona club badge BROUGHT TO YOU B"
+ ],
+ "ctas": [
+  {
+   "text": "user Culers Login",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 32,
+   "above": true
+  },
+  {
+   "text": "View Plans",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3px",
+   "h": 42,
+   "above": true
+  },
+  {
+   "text": "label.aria.chevronleft",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(34, 34, 34)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "label.aria.chevronright",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(34, 34, 34)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "TICKETS",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(34, 34, 34)",
+   "radius": "8px",
+   "h": 47,
+   "above": false
+  },
+  {
+   "text": "Sync Calendar Calendar",
+   "bg": "rgba(224, 224, 224, 0.36)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "22px",
+   "h": 38,
+   "above": false
+  },
+  {
+   "text": "BARÇA OFFICIAL WORLDWIDE STORE EXTERNAL",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3px",
+   "h": 32,
+   "above": false
+  },
+  {
+   "text": "More Info",
+   "bg": "rgb(18, 65, 253)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "256px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Login",
+   "bg": "rgb(18, 65, 253)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "256px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Previous Chevron pointing left",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(34, 34, 34)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Next Chevron SVG pointing right",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(34, 34, 34)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Close",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(25, 22, 53)",
+   "radius": "100%",
+   "h": 60,
+   "above": true
+  },
+  {
+   "text": "REGISTER FOR FREE",
+   "bg": "rgb(240, 240, 240)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "LOGIN",
+   "bg": "rgb(240, 240, 240)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "VIEW ALL PARTNERS",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3px",
+   "h": 32,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 51,
+  "withAlt": 51,
+  "lazy": 0,
+  "svgInline": 113,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://www.fcbarcelona.com/photo-resources/2026/12/07/6192938b-d481-4fa8-b6b3-24c2c80d3f04/WhatsApp-Image-2026-12-07-at-13.57.20.jpeg?width",
+    "w": 1280,
+    "h": 570,
+    "alt": "Rodri faces former club Manchester City"
+   },
+   {
+    "src": "https://www.fcbarcelona.com/photo-resources/2026/12/07/0f85d528-b667-4c9c-9614-f4cb00ba61c3/_MGA4443.jpg?width=600&height=337",
+    "w": 385,
+    "h": 216,
+    "alt": "_MGA4443"
+   },
+   {
+    "src": "https://www.fcbarcelona.com/photo-resources/2026/12/06/a7b8f5c7-df25-4d5c-9557-4ed356ccbb2e/3200x2000_Horarios-City.png?width=600&height=337",
+    "w": 385,
+    "h": 216,
+    "alt": "3200x2000_Horarios-City"
+   },
+   {
+    "src": "https://www.fcbarcelona.com/photo-resources/2026/12/06/22231c8a-6cf8-4485-acd2-6fffcd859d54/_MGA3738-1-.jpg?width=600&height=337",
+    "w": 385,
+    "h": 216,
+    "alt": "_MGA3738 (1)"
+   },
+   {
+    "src": "https://www.fcbarcelona.com/photo-resources/2026/08/27/9e0d269e-4b4d-4ae5-9349-05b1ea26cc9e/TSE-FUTBOL-MASCUL-.jpg?width=300&height=446",
+    "w": 193,
+    "h": 287,
+    "alt": "TSE - FUTBOL MASCULÍ"
+   },
+   {
+    "src": "https://www.fcbarcelona.com/photo-resources/2025/06/25/dc43aac6-bdaa-46d5-932a-56d494a703ec/202506_Web_Landing_Widgets_600x892_01_BIT_CAT.pn",
+    "w": 193,
+    "h": 287,
+    "alt": "202506_Web_Landing_Widgets_600x892_01_BIT_CAT"
+   },
+   {
+    "src": "https://www.fcbarcelona.com/photo-resources/2026/04/07/9801e9c8-2a1d-41af-b9b2-3f37d9e0649d/4.jpg?width=300&height=446",
+    "w": 193,
+    "h": 287,
+    "alt": "4"
+   },
+   {
+    "src": "https://www.fcbarcelona.com/photo-resources/2026/08/27/83734bcc-6a70-473f-a391-ba7f5e877764/TSE-FUTBOL-FEMEN-.jpg?width=300&height=446",
+    "w": 193,
+    "h": 287,
+    "alt": "TSE - FUTBOL FEMENÍ"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "fcb-condensed-extra-bold",
+  "headingPx": 72,
+  "headingWeight": "400",
+  "headingTransform": "uppercase",
+  "body": "fcb-condensed-bold",
+  "bodyPx": 16,
+  "mono": [
+   "fcb-condensed-bold"
+  ],
+  "ratio": 4.5
+ },
+ "colors": {
+  "bodyBg": "rgb(24, 23, 51)",
+  "bodyText": "rgb(34, 34, 34)",
+  "link": "rgb(255, 255, 255)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "10px x11",
+   "3px x5",
+   "20px x4",
+   "8px x4"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0.2) 0px 2px 6px 1px x4",
+   "rgba(0, 0, 0, 0.15) 2px 2px 2px 0px x3",
+   "rgba(0, 0, 0, 0.1) 0px 0px 12px 0px x3",
+   "rgba(0, 0, 0, 0.15) 0px 1px 2px 0px x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 535,
+  "cssAnimationRules": 76,
+  "keyframes": 47,
+  "keyframeNames": [
+   "a",
+   "b",
+   "c",
+   "d",
+   "e",
+   "f",
+   "g",
+   "h",
+   "i",
+   "j",
+   "k",
+   "l"
+  ],
+  "transitionProps": [
+   "opacity x182",
+   "transform x181",
+   "color x43",
+   "background-color x42"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 1,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 13,
+  "hoverProbe": [
+   {
+    "el": "⚽Don't miss the next games!\nBUY TICKETS",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "user\nCulers\nLogin",
+    "changes": {
+     "textDecorationLine": [
+      "none",
+      "underline"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "View Plans",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "MEMBERSHIP",
+    "changes": {},
+    "transition": "0.2s"
+   },
+   {
+    "el": "BARÇA PLAY",
+    "changes": {
+     "color": [
+      "oklab(0 0 0 / 0.500117)",
+      "oklab(0 0 0 / 0.958489)"
+     ],
+     "borderColor": [
+      "oklab(0 0 0 / 0.500117)",
+      "oklab(0 0 0 / 0.958489)"
+     ]
+    },
+    "transition": "0.2s"
+   },
+   {
+    "el": "ESPAI BARÇA",
+    "changes": {},
+    "transition": "0.2s"
+   },
+   {
+    "el": "label.aria.chevronleft",
+    "changes": {},
+    "transition": "opacity 0.3s ease-out"
+   },
+   {
+    "el": "label.aria.chevronright",
+    "changes": {},
+    "transition": "opacity 0.3s ease-out"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 40,
+  "stickyBottom": true
+ }
+}

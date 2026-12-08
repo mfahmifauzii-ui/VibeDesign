@@ -1,0 +1,873 @@
+{
+ "url": "https://cakap.com",
+ "slug": "cakap-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Aplikasi Belajar Bahasa Asing & Kursus Online Bersertifikat #1 – Cakap",
+ "description": "Kursus bahasa asing online dan skill baru bersama tutor professional di Cakap. Coba serunya aplikasi belajar bahasa dan skill online interaktif dengan harga terbaik!",
+ "lang": "id-ID",
+ "docHeight": 8522,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "section",
+   "cls": "hero-page hero-home",
+   "top": 113,
+   "height": 490,
+   "heading": "Dari Tumpul Jadi Skillful",
+   "words": 76,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 12
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "home-logo",
+   "top": 603,
+   "height": 125,
+   "heading": "",
+   "words": 45,
+   "images": 9,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "padding-tb-64 bg-grey course-english align-items-center",
+   "top": 728,
+   "height": 408,
+   "heading": "Simak Pendapat Mereka",
+   "words": 27,
+   "images": 20,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 4
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "course-section",
+   "top": 1136,
+   "height": 684,
+   "heading": "Kursus-Kursus Bahasa",
+   "words": 52,
+   "images": 6,
+   "svgs": 6,
+   "bgImage": false,
+   "cards": 2,
+   "buttons": 10
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "course-section",
+   "top": 1780,
+   "height": 479,
+   "heading": "Kursus-Kursus Upskill",
+   "words": 36,
+   "images": 11,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 13
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "edu-partners",
+   "top": 2259,
+   "height": 206,
+   "heading": "",
+   "words": 4,
+   "images": 7,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "bg-grey bg-texture",
+   "top": 2465,
+   "height": 707,
+   "heading": "Penghargaan Rekor MURI di Tahun 2019",
+   "words": 49,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "",
+   "top": 2952,
+   "height": 466,
+   "heading": "Cakap untuk Bangsa",
+   "words": 25,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 8,
+   "tag": "section",
+   "cls": "padding-t-56 section-learning-ecosystem custom-learning-ecos",
+   "top": 3418,
+   "height": 401,
+   "heading": "Mari Mulai Perjalanan Belajarmu Bersama Kami!",
+   "words": 23,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 9,
+   "tag": "section",
+   "cls": "padding-b-56 section-learning-ecosystem custom-learning-ecos",
+   "top": 3869,
+   "height": 304,
+   "heading": "Kenapa Harus Belajar Di Cakap?",
+   "words": 48,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 10,
+   "tag": "section",
+   "cls": "padding-tb-64 section-learning-ecosystem custom-otherprogram",
+   "top": 4173,
+   "height": 409,
+   "heading": "PROGRAM LAINNYA",
+   "words": 99,
+   "images": 10,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 10
+  },
+  {
+   "i": 11,
+   "tag": "section",
+   "cls": "padding-tb-64 padding-b-0 bg-grey",
+   "top": 4352,
+   "height": 687,
+   "heading": "Lebih dari 500+ Klien & Partner",
+   "words": 6,
+   "images": 12,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 12,
+   "tag": "section",
+   "cls": "padding-tb-64 bg-grey",
+   "top": 5039,
+   "height": 703,
+   "heading": "Cakap dalam Media",
+   "words": 136,
+   "images": 48,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 8
+  },
+  {
+   "i": 13,
+   "tag": "section",
+   "cls": "padding-tb-64 padding-tb-64-mobile section-learning-ecosyste",
+   "top": 5742,
+   "height": 541,
+   "heading": "Pencapaian Kami",
+   "words": 55,
+   "images": 14,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 4
+  },
+  {
+   "i": 14,
+   "tag": "section",
+   "cls": "padding-tb-64 bg-grey",
+   "top": 6283,
+   "height": 320,
+   "heading": "APLIKASI KAMI",
+   "words": 32,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 3
+  },
+  {
+   "i": 15,
+   "tag": "section",
+   "cls": "section-seo",
+   "top": 6603,
+   "height": 598,
+   "heading": "Aplikasi Belajar Bahasa Asing Online Kapanpun dan Dimanapun dengan Nyaman serta Menyenangkan!",
+   "words": 396,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 10
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h3",
+   "text": "Dari Tumpul Jadi Skillful",
+   "px": 76
+  },
+  {
+   "tag": "h3",
+   "text": "Efektif Kuasai Bahasa Asing lewat Online Learning Kelas",
+   "px": 40
+  },
+  {
+   "tag": "h3",
+   "text": "Bekali Perjalanan si Kecil dengan Holistic Learning",
+   "px": 48
+  },
+  {
+   "tag": "h3",
+   "text": "Pelatihan Berkualitas untuk Karyawan, Solusi Terbaik Perusahaan",
+   "px": 48
+  },
+  {
+   "tag": "h3",
+   "text": "From Today’s Impact to Tomorrow’s Sustainability",
+   "px": 48
+  },
+  {
+   "tag": "h3",
+   "text": "Simak Pendapat Mereka",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Kursus-Kursus Bahasa",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "Kursus Bahasa Inggris",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Kursus Bahasa Korea",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Kursus Bahasa Jepang",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Kursus Bahasa Mandarin",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Kursus-Kursus Upskill",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "Teknik",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Teknologi",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Bisnis & Manajemen",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Agrikultur",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Bahasa",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Karier & Peningkatan Diri",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Media & Kreatif",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Pariwisata & Pelayanan",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Kesehatan & Gaya Hidup",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Pendidikan",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Semua Kategori",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Penghargaan Rekor MURI di Tahun 2019",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Cakap untuk Bangsa",
+   "px": 42
+  },
+  {
+   "tag": "h3",
+   "text": "Mari Mulai Perjalanan Belajarmu Bersama Kami!",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "Kenapa Harus Belajar Di Cakap?",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "PROGRAM LAINNYA",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Cakap Teacher Academy",
+   "px": 35
+  },
+  {
+   "tag": "h3",
+   "text": "<img alt=\"\" class=\"subtitle-logo\" src=\"https://cakap.com/wp-content/uploads/2022/11/partner-cakap.png\">",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Komunitas EdTech Terbesar di Indonesia",
+   "px": 35
+  },
+  {
+   "tag": "h3",
+   "text": "<img alt=\"\" class=\"subtitle-logo\" src=\"https://cakap.com/wp-content/uploads/2022/11/IELTS-Speed-Run-Logo-White-e1669106813160.png\">",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Grup IELTS Speed Run",
+   "px": 35
+  },
+  {
+   "tag": "h3",
+   "text": "PROGRAM LAINNYA",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Kursus untuk Korporasi",
+   "px": 35
+  },
+  {
+   "tag": "h2",
+   "text": "Lebih dari 500+ Klien & Partner",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Cakap dalam Media",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Pencapaian Kami",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "APLIKASI KAMI",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Solusi Komprehensif untuk Dukung Pembelajaranmu",
+   "px": 36
+  }
+ ],
+ "nav": [
+  "Download Cakap",
+  "Pusat Bantuan",
+  "Language",
+  "Academy",
+  "Korporasi",
+  "Teens & Kids",
+  "Promo",
+  "Lainnya",
+  "Placement Test",
+  "Masuk"
+ ],
+ "ctas": [
+  {
+   "text": "Placement Test",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 114, 127)",
+   "radius": "30px",
+   "h": 45,
+   "above": true
+  },
+  {
+   "text": "Masuk",
+   "bg": "rgb(0, 114, 127)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "30px",
+   "h": 46,
+   "above": true
+  },
+  {
+   "text": "Belajar di Cakap",
+   "bg": "rgb(152, 201, 60)",
+   "color": "rgb(42, 42, 46)",
+   "radius": "100px",
+   "h": 56,
+   "above": true
+  },
+  {
+   "text": "Mulai Belajar",
+   "bg": "rgb(152, 201, 60)",
+   "color": "rgb(42, 42, 46)",
+   "radius": "100px",
+   "h": 56,
+   "above": true
+  },
+  {
+   "text": "Mulai Sekarang",
+   "bg": "rgb(0, 173, 198)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "100px",
+   "h": 52,
+   "above": true
+  },
+  {
+   "text": "Pelajari Lebih Lanjut",
+   "bg": "rgb(0, 105, 177)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "100px",
+   "h": 52,
+   "above": true
+  },
+  {
+   "text": "Selengkapnya",
+   "bg": "rgb(0, 173, 198)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "100px",
+   "h": 52,
+   "above": true
+  },
+  {
+   "text": "Kursus Bahasa Inggris Mulai dari Rp67.800 per sesi",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 173, 198)",
+   "radius": "16px",
+   "h": 386,
+   "above": true
+  },
+  {
+   "text": "Kursus Bahasa Korea Mulai dari Rp49.800 per sesi",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 173, 198)",
+   "radius": "16px",
+   "h": 386,
+   "above": true
+  },
+  {
+   "text": "Kursus Bahasa Jepang Mulai dari Rp59.800 per sesi",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 173, 198)",
+   "radius": "16px",
+   "h": 386,
+   "above": true
+  },
+  {
+   "text": "Kursus Bahasa Mandarin Mulai dari Rp93.800 per sesi",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 173, 198)",
+   "radius": "16px",
+   "h": 386,
+   "above": true
+  },
+  {
+   "text": "Teknik",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 173, 198)",
+   "radius": "0px",
+   "h": 221,
+   "above": true
+  },
+  {
+   "text": "Teknologi",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 173, 198)",
+   "radius": "0px",
+   "h": 221,
+   "above": true
+  },
+  {
+   "text": "Bisnis & Manajemen",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 173, 198)",
+   "radius": "0px",
+   "h": 221,
+   "above": true
+  },
+  {
+   "text": "Agrikultur",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 173, 198)",
+   "radius": "0px",
+   "h": 221,
+   "above": true
+  },
+  {
+   "text": "Bahasa",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 173, 198)",
+   "radius": "0px",
+   "h": 221,
+   "above": true
+  },
+  {
+   "text": "Karier & Peningkatan Diri",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 173, 198)",
+   "radius": "0px",
+   "h": 221,
+   "above": true
+  },
+  {
+   "text": "Media & Kreatif",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 173, 198)",
+   "radius": "0px",
+   "h": 221,
+   "above": true
+  },
+  {
+   "text": "Pariwisata & Pelayanan",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 173, 198)",
+   "radius": "0px",
+   "h": 24,
+   "above": true
+  },
+  {
+   "text": "Kesehatan & Gaya Hidup",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 173, 198)",
+   "radius": "0px",
+   "h": 24,
+   "above": true
+  },
+  {
+   "text": "Pendidikan",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 173, 198)",
+   "radius": "0px",
+   "h": 24,
+   "above": true
+  },
+  {
+   "text": "Semua Kategori",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 173, 198)",
+   "radius": "0px",
+   "h": 24,
+   "above": true
+  }
+ ],
+ "prices": [
+  "Rp67.800",
+  "Rp49.800",
+  "Rp59.800",
+  "Rp93.800"
+ ],
+ "forms": [],
+ "images": {
+  "count": 138,
+  "withAlt": 30,
+  "lazy": 126,
+  "svgInline": 17,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://cakap.com/wp-content/uploads/2019/07/cakap-logo.svg",
+    "w": 135,
+    "h": 34,
+    "alt": "Cakap Logo"
+   },
+   {
+    "src": "https://cakap.com/wp-content/uploads/2025/06/Button.png.webp",
+    "w": 32,
+    "h": 32,
+    "alt": ""
+   },
+   {
+    "src": "https://cakap.com/wp-content/uploads/2025/07/Price-39k.webp",
+    "w": 200,
+    "h": 80,
+    "alt": ""
+   },
+   {
+    "src": "https://cakap.com/wp-content/uploads/2025/06/Button.png.webp",
+    "w": 32,
+    "h": 32,
+    "alt": ""
+   },
+   {
+    "src": "https://cakap.com/wp-content/uploads/2022/07/Forbes.jpg.webp",
+    "w": 198,
+    "h": 75,
+    "alt": ""
+   },
+   {
+    "src": "https://cakap.com/wp-content/uploads/2022/07/Business-Insider.jpg.webp",
+    "w": 198,
+    "h": 75,
+    "alt": ""
+   },
+   {
+    "src": "https://cakap.com/wp-content/uploads/2022/07/Jakarta-Post.jpg.webp",
+    "w": 198,
+    "h": 75,
+    "alt": ""
+   },
+   {
+    "src": "https://cakap.com/wp-content/uploads/2022/07/Metro-TV.jpg.webp",
+    "w": 198,
+    "h": 75,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Nunito Sans",
+  "headingPx": 32,
+  "headingWeight": "700",
+  "headingTransform": "none",
+  "body": "Nunito Sans",
+  "bodyPx": 28,
+  "mono": [
+   "Nunito Sans"
+  ],
+  "ratio": 1.1
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(50, 50, 50)",
+  "link": "rgb(33, 117, 155)",
+  "primaryCta": "rgb(255, 255, 255)"
+ },
+ "surface": {
+  "radii": [
+   "20px x11",
+   "100px x7",
+   "10px x5",
+   "16px x4"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0.4) 12px 12px 24px 0px x5",
+   "rgba(0, 0, 0, 0.2) 0px 24px 32px -16px x4",
+   "rgba(0, 0, 0, 0.2) 0px 0px 1px 1px x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 192,
+  "cssAnimationRules": 6,
+  "keyframes": 8,
+  "keyframeNames": [
+   "elementor-animation-wobble-vertical",
+   "progress-bar-stripes",
+   "progress-bar-stripes",
+   "fa-spin",
+   "fa-spin",
+   "swiper-preloader-spin",
+   "fade",
+   "swiper-preloader-spin"
+  ],
+  "transitionProps": [
+   "all x44",
+   "background x38",
+   "border-radius x38",
+   "color x32"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 3,
+  "libs": [
+   "Swiper"
+  ],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 2,
+  "hoverProbe": [
+   {
+    "el": "A.custom-logo-link",
+    "changes": {
+     "color": [
+      "rgb(0, 173, 198)",
+      "rgb(0, 151, 173)"
+     ],
+     "borderColor": [
+      "rgb(0, 173, 198)",
+      "rgb(0, 151, 173)"
+     ]
+    },
+    "transition": "0.3s"
+   },
+   {
+    "el": "Language",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(0, 151, 173)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(0, 151, 173)"
+     ]
+    },
+    "transition": "0.3s"
+   },
+   {
+    "el": "Academy",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(0, 151, 173)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(0, 151, 173)"
+     ]
+    },
+    "transition": "0.3s"
+   },
+   {
+    "el": "Korporasi",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(0, 151, 173)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(0, 151, 173)"
+     ]
+    },
+    "transition": "0.3s"
+   },
+   {
+    "el": "Teens & Kids",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(0, 151, 173)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(0, 151, 173)"
+     ]
+    },
+    "transition": "0.3s"
+   },
+   {
+    "el": "Promo",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(0, 151, 173)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(0, 151, 173)"
+     ]
+    },
+    "transition": "0.3s"
+   },
+   {
+    "el": "Lainnya",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(0, 151, 173)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(0, 151, 173)"
+     ]
+    },
+    "transition": "0.3s"
+   },
+   {
+    "el": "Placement Test",
+    "changes": {
+     "backgroundColor": [
+      "rgb(255, 255, 255)",
+      "rgb(0, 114, 127)"
+     ],
+     "color": [
+      "rgb(0, 114, 127)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "0.3s ease-in"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 32,
+  "stickyBottom": false
+ }
+}

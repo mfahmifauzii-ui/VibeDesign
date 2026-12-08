@@ -1,0 +1,486 @@
+{
+ "url": "https://somethinc.com",
+ "slug": "somethinc-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "SOMETHINC Official Website | Makeup & Skincare Products",
+ "description": "#1 Local Beauty Brand, Original, Halal, BPOM | Get Best Deals for Makeup and Skincare with Premium Quality at SOMETHINC Official Website",
+ "lang": "en",
+ "docHeight": 3268,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "top-0 z-[60] sticky bg-white shadow-[0_4px_16px_0_#2929291A]",
+   "top": 0,
+   "height": 136,
+   "heading": "",
+   "words": 44,
+   "images": 13,
+   "svgs": 35,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 6
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "",
+   "top": 136,
+   "height": 66,
+   "heading": "",
+   "words": 7,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "flex flex-col bg-white xl:p-6 relative",
+   "top": 202,
+   "height": 2312,
+   "heading": "Verification",
+   "words": 272,
+   "images": 292,
+   "svgs": 52,
+   "bgImage": false,
+   "cards": 24,
+   "buttons": 43
+  },
+  {
+   "i": 3,
+   "tag": "div",
+   "cls": "auth-hideable-on-verification",
+   "top": 2514,
+   "height": 754,
+   "heading": "STORE LOCATOR",
+   "words": 120,
+   "images": 36,
+   "svgs": 5,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 4,
+   "tag": "div",
+   "cls": "fixed min-h-full inset-0 bg-[#231F2080] backdrop-blur-[5px] ",
+   "top": 0,
+   "height": 800,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "div",
+   "cls": "z-80 fixed top-0 left-0 flex w-screen h-screen items-center ",
+   "top": 0,
+   "height": 800,
+   "heading": "",
+   "words": 20,
+   "images": 2,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "THE BEAUTY LENS",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "HOOMAN UNDER CONTROL HD Blur Loose Powder",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Ceraplump™ Hydralift Moisturizer Gel",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Copy Paste Tinted Sunscreen SPF 40 PA++++ 10ml",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Calm Down! Skinpair R-Cover Cream",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "VELVET Sugar Kohl Waterproof Gel Eyeliner",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Checkmatte Transferproof Lipstick",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Forever Stay Comfort Lip Glaze",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Low pH Gentle Jelly Cleanser",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Gentle Bright Niacinamide + Alpha Arbutin Serum",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Glass-C 12% Vitamin C+ GlutaBright™ + Ferulic Serum",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Lash Lift 4D Curler",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Acnepore Bacne Treatment Spray",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "FOREVER STAY FOREVER SLAY",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "NO SKIN DRAMA!",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "STORE LOCATOR",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "BECOME A RESELLER",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "FAQ",
+   "px": 16
+  }
+ ],
+ "nav": [
+  "⚡FREE DOMESTIC SHIPPING UP TO 30K MIN. P",
+  "⚡FREE DOMESTIC SHIPPING UP TO 30K MIN. P",
+  "⚡FREE DOMESTIC SHIPPING UP TO 30K MIN. P",
+  "NEW ARRIVALS",
+  "SHOP ALL",
+  "CALM DOWN®",
+  "0",
+  "Login / Register",
+  "Skin Check",
+  "Shade Finder",
+  "Skin Analyzer"
+ ],
+ "ctas": [
+  {
+   "text": "Login / Register",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(140, 118, 222)",
+   "radius": "8px",
+   "h": 48,
+   "above": true
+  },
+  {
+   "text": "×",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(41, 41, 41)",
+   "radius": "0px",
+   "h": 32,
+   "above": true
+  },
+  {
+   "text": "POPULAR PRODUCTS",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(124, 91, 208)",
+   "radius": "3.35544e+07px",
+   "h": 50,
+   "above": false
+  },
+  {
+   "text": "SALE",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(140, 118, 222)",
+   "radius": "3.35544e+07px",
+   "h": 50,
+   "above": false
+  },
+  {
+   "text": "Add to Cart",
+   "bg": "rgb(140, 118, 222)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Add to Cart",
+   "bg": "rgb(140, 118, 222)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Add to Cart",
+   "bg": "rgb(140, 118, 222)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Add to Cart",
+   "bg": "rgb(140, 118, 222)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Add to Cart",
+   "bg": "rgb(140, 118, 222)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Add to Cart",
+   "bg": "rgb(140, 118, 222)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Add to Cart",
+   "bg": "rgb(140, 118, 222)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Add to Cart",
+   "bg": "rgb(140, 118, 222)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Add to Cart",
+   "bg": "rgb(140, 118, 222)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Add to Cart",
+   "bg": "rgb(140, 118, 222)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Add to Cart",
+   "bg": "rgb(140, 118, 222)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Add to Cart",
+   "bg": "rgb(140, 118, 222)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Subscribe",
+   "bg": "rgb(140, 118, 222)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 50,
+   "above": false
+  },
+  {
+   "text": "Subscribe",
+   "bg": "rgb(140, 118, 222)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 48,
+   "above": true
+  }
+ ],
+ "prices": [
+  "Rp128.000",
+  "Rp174.000",
+  "Rp131.000",
+  "Rp175.000",
+  "Rp38.000",
+  "Rp67.000",
+  "Rp122.000",
+  "Rp162.000",
+  "Rp82.000",
+  "Rp112.000",
+  "Rp89.100",
+  "Rp108.900",
+  "Rp129.000",
+  "Rp42.000",
+  "Rp62.000",
+  "Rp179.000",
+  "Rp188.000",
+  "Rp249.000",
+  "Rp60.000",
+  "Rp76.000"
+ ],
+ "forms": [],
+ "images": {
+  "count": 60,
+  "withAlt": 46,
+  "lazy": 36,
+  "svgInline": 93,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://www.somethinc.com/static/images/logo-somethinc.png",
+    "w": 154,
+    "h": 30,
+    "alt": ""
+   },
+   {
+    "src": "https://www.somethinc.com/static/icons/user_login.svg",
+    "w": 24,
+    "h": 24,
+    "alt": ""
+   },
+   {
+    "src": "https://www.somethinc.com/assets/uploads/Icon9.svg",
+    "w": 24,
+    "h": 24,
+    "alt": ""
+   },
+   {
+    "src": "https://www.somethinc.com/assets/uploads/Shade_Finder.svg",
+    "w": 24,
+    "h": 24,
+    "alt": ""
+   },
+   {
+    "src": "https://www.somethinc.com/assets/uploads/Skin_Analyzer.svg",
+    "w": 24,
+    "h": 24,
+    "alt": ""
+   },
+   {
+    "src": "https://images.somethinc.com/uploads/1500x50014.jpg",
+    "w": 1216,
+    "h": 405,
+    "alt": "LIP MATTE"
+   },
+   {
+    "src": "https://images.somethinc.com/uploads/Slide_23_1500x500_copy.jpg",
+    "w": 1216,
+    "h": 405,
+    "alt": "BAU - Slide 5 Desember"
+   },
+   {
+    "src": "https://images.somethinc.com/uploads/Slide_3_1500x500_copy.jpg",
+    "w": 1216,
+    "h": 405,
+    "alt": "BAU - Slide 1 Desember"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Futura",
+  "headingPx": 16,
+  "headingWeight": "500",
+  "headingTransform": "none",
+  "body": "Avenir",
+  "bodyPx": 16,
+  "mono": [],
+  "ratio": 1
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(41, 41, 41)",
+  "link": "rgb(255, 255, 255)",
+  "primaryCta": "rgb(255, 255, 255)"
+ },
+ "surface": {
+  "radii": [
+   "8px x22",
+   "16px x15",
+   "12px x12",
+   "3.35544e+07px x5"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0 x6",
+   "rgba(123, 101, 205, 0.45) 0px 25px 50px -12px x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 0,
+  "cssAnimationRules": 7,
+  "keyframes": 9,
+  "keyframeNames": [
+   "shimmer",
+   "beautyLensSlideInRight",
+   "beautyLensSlideInLeft",
+   "beautyLensSlideInUp",
+   "beautyLensSlideInDown",
+   "swipeUpGuide",
+   "spin",
+   "pulse",
+   "haloaiFloatingBounce"
+  ],
+  "transitionProps": [],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 1,
+  "scrollRevealElements": 1,
+  "hoverProbe": []
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 16,
+  "stickyBottom": false
+ }
+}

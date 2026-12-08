@@ -1,0 +1,885 @@
+{
+ "url": "https://www.oto.com",
+ "slug": "www-oto-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Oto - Jual Beli Mobil Baru & Bekas, Motor Baru dan Truk Baru",
+ "description": "Baru atau Bekas, di Oto Anda bisa menemukan Mobil, Motor & Truk yang tepat dengan mudah. Kami juga menyuguhkan review, harga, & foto Mobil, Motor dan Truk yang Anda cari di Indonesia",
+ "lang": "id",
+ "docHeight": 9681,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "splide splide-autoplay featured-parent splide-default splide",
+   "top": 124,
+   "height": 501,
+   "heading": "",
+   "words": 1,
+   "images": 2,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 2,
+   "buttons": 2
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "m-md-b",
+   "top": 565,
+   "height": 257,
+   "heading": "Cari Yang Terbaik",
+   "words": 117,
+   "images": 21,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 21,
+   "buttons": 2
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "shadow-dark p-lg-t p-lg-b",
+   "top": 838,
+   "height": 436,
+   "heading": "Berita Otomotif Dan Review",
+   "words": 208,
+   "images": 20,
+   "svgs": 8,
+   "bgImage": false,
+   "cards": 20,
+   "buttons": 12
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "shadow-dark p-lg-t p-lg-b",
+   "top": 1290,
+   "height": 328,
+   "heading": "Video Terbaru di Oto",
+   "words": 78,
+   "images": 5,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 15,
+   "buttons": 3
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "shadow-dark p-lg-t p-lg-b",
+   "top": 1634,
+   "height": 502,
+   "heading": "Short Video Terbaru di Oto",
+   "words": 124,
+   "images": 8,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 16,
+   "buttons": 2
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "shadow-dark p-lg-t p-lg-b",
+   "top": 2152,
+   "height": 391,
+   "heading": "Mobil Populer",
+   "words": 100,
+   "images": 5,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 16,
+   "buttons": 3
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "shadow-dark p-lg-t p-lg-b",
+   "top": 2559,
+   "height": 391,
+   "heading": "Mobil Terbaru",
+   "words": 94,
+   "images": 5,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 16,
+   "buttons": 3
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "shadow-dark p-lg-t p-lg-b",
+   "top": 2966,
+   "height": 389,
+   "heading": "Mobil Yang Akan Datang",
+   "words": 82,
+   "images": 5,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 16,
+   "buttons": 3
+  },
+  {
+   "i": 8,
+   "tag": "section",
+   "cls": "shadow-dark bg-light p-lg-t p-lg-b",
+   "top": 3371,
+   "height": 176,
+   "heading": "Mobil Populer Berdasarkan Tipe Body",
+   "words": 20,
+   "images": 13,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 13,
+   "buttons": 2
+  },
+  {
+   "i": 9,
+   "tag": "section",
+   "cls": "shadow-dark p-lg-t p-lg-b",
+   "top": 3562,
+   "height": 212,
+   "heading": "Merek Mobil Populer",
+   "words": 16,
+   "images": 11,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 13,
+   "buttons": 1
+  },
+  {
+   "i": 10,
+   "tag": "section",
+   "cls": "shadow-dark p-lg-t p-lg-b",
+   "top": 3790,
+   "height": 348,
+   "heading": "Penawaran Terbaru di Mobil Baru",
+   "words": 85,
+   "images": 0,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 5,
+   "buttons": 7
+  },
+  {
+   "i": 11,
+   "tag": "section",
+   "cls": "shadow-dark p-lg-t p-lg-b",
+   "top": 4154,
+   "height": 356,
+   "heading": "Komparasi Mobil Populer",
+   "words": 86,
+   "images": 8,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 6,
+   "buttons": 7
+  },
+  {
+   "i": 12,
+   "tag": "section",
+   "cls": "shadow-dark p-lg-t p-lg-b",
+   "top": 4526,
+   "height": 394,
+   "heading": "Mobil Bekas Yang Sesuai Anggaran Anda",
+   "words": 71,
+   "images": 23,
+   "svgs": 10,
+   "bgImage": false,
+   "cards": 12,
+   "buttons": 15
+  },
+  {
+   "i": 13,
+   "tag": "section",
+   "cls": "shadow-dark bg-light p-lg-t p-lg-b",
+   "top": 4935,
+   "height": 176,
+   "heading": "Mobil Bekas Populer Berdasarkan Tipe Bodi",
+   "words": 24,
+   "images": 15,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 15,
+   "buttons": 2
+  },
+  {
+   "i": 14,
+   "tag": "section",
+   "cls": "shadow-dark p-lg-t p-lg-b",
+   "top": 5127,
+   "height": 212,
+   "heading": "Merek Mobil Bekas Populer",
+   "words": 19,
+   "images": 11,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 13,
+   "buttons": 1
+  },
+  {
+   "i": 15,
+   "tag": "section",
+   "cls": "shadow-dark bg-media p-lg citywise-price",
+   "top": 5355,
+   "height": 290,
+   "heading": "Mobil Bekas di Kota-Kota Populer",
+   "words": 59,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 16,
+   "tag": "section",
+   "cls": "shadow-dark p-lg-t p-lg-b",
+   "top": 5661,
+   "height": 391,
+   "heading": "Motor Populer",
+   "words": 94,
+   "images": 5,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 16,
+   "buttons": 3
+  },
+  {
+   "i": 17,
+   "tag": "section",
+   "cls": "shadow-dark p-lg-t p-lg-b",
+   "top": 6068,
+   "height": 391,
+   "heading": "Motor Terbaru",
+   "words": 94,
+   "images": 5,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 16,
+   "buttons": 3
+  },
+  {
+   "i": 18,
+   "tag": "section",
+   "cls": "shadow-dark p-lg-t p-lg-b",
+   "top": 6475,
+   "height": 389,
+   "heading": "Motor Yang Akan Datang",
+   "words": 82,
+   "images": 5,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 16,
+   "buttons": 3
+  },
+  {
+   "i": 19,
+   "tag": "section",
+   "cls": "shadow-dark bg-light p-lg-t p-lg-b",
+   "top": 6879,
+   "height": 176,
+   "heading": "Motor Populer Berdasarkan Tipe Body",
+   "words": 19,
+   "images": 10,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 10,
+   "buttons": 2
+  },
+  {
+   "i": 20,
+   "tag": "section",
+   "cls": "shadow-dark p-lg-t p-lg-b",
+   "top": 7071,
+   "height": 212,
+   "heading": "Merek Motor Populer",
+   "words": 17,
+   "images": 11,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 13,
+   "buttons": 1
+  },
+  {
+   "i": 21,
+   "tag": "section",
+   "cls": "shadow-dark p-lg-t p-lg-b",
+   "top": 7299,
+   "height": 356,
+   "heading": "Komparasi Motor Populer",
+   "words": 94,
+   "images": 10,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 7,
+   "buttons": 8
+  },
+  {
+   "i": 22,
+   "tag": "section",
+   "cls": "shadow-dark p-lg-t p-lg-b bg-ads p-0-b",
+   "top": 7670,
+   "height": 217,
+   "heading": "Jual mobil anda dengan harga terbaik",
+   "words": 15,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 2,
+   "buttons": 1
+  },
+  {
+   "i": 23,
+   "tag": "section",
+   "cls": "shadow-dark p-lg-t p-lg-b",
+   "top": 7903,
+   "height": 391,
+   "heading": "Truk Populer",
+   "words": 108,
+   "images": 5,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 16,
+   "buttons": 3
+  },
+  {
+   "i": 24,
+   "tag": "section",
+   "cls": "shadow-dark p-lg-t p-lg-b",
+   "top": 8310,
+   "height": 391,
+   "heading": "Motor Roda Tiga Populer",
+   "words": 103,
+   "images": 5,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 16,
+   "buttons": 3
+  },
+  {
+   "i": 25,
+   "tag": "section",
+   "cls": "shadow-dark p-lg-t p-lg-b",
+   "top": 8717,
+   "height": 338,
+   "heading": "Review Pengguna",
+   "words": 295,
+   "images": 0,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 5,
+   "buttons": 3
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Cari Yang Terbaik",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Berita Otomotif Dan Review",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Video Terbaru di Oto",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Short Video Terbaru di Oto",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Mobil Populer",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Mobil Terbaru",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Mobil Yang Akan Datang",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Mobil Populer Berdasarkan Tipe Body",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Merek Mobil Populer",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Penawaran Terbaru di Mobil Baru",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Komparasi Mobil Populer",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Mobil Bekas Yang Sesuai Anggaran Anda",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Mobil Bekas Populer Berdasarkan Tipe Bodi",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Merek Mobil Bekas Populer",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Mobil Bekas di Kota-Kota Populer",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Motor Populer",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Motor Terbaru",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Motor Yang Akan Datang",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Motor Populer Berdasarkan Tipe Body",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Merek Motor Populer",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Komparasi Motor Populer",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Jual mobil anda dengan harga terbaik",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Truk Populer",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Motor Roda Tiga Populer",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Review Pengguna",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Cari Mobil Lain",
+   "px": 20
+  }
+ ],
+ "nav": [
+  "Akun Saya",
+  "EN",
+  "ID"
+ ],
+ "ctas": [
+  {
+   "text": "BERITA TERBARU",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(18, 167, 200)",
+   "radius": "0px",
+   "h": 24,
+   "above": false
+  },
+  {
+   "text": "VIDEO",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(18, 167, 200)",
+   "radius": "0px",
+   "h": 24,
+   "above": false
+  },
+  {
+   "text": "MOBIL POPULER",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(18, 167, 200)",
+   "radius": "0px",
+   "h": 24,
+   "above": false
+  },
+  {
+   "text": "MOBIL TERBARU",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(18, 167, 200)",
+   "radius": "0px",
+   "h": 24,
+   "above": false
+  },
+  {
+   "text": "MOBIL YANG AKAN DATANG",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(18, 167, 200)",
+   "radius": "0px",
+   "h": 24,
+   "above": false
+  },
+  {
+   "text": "MEREK MOBIL",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(18, 167, 200)",
+   "radius": "0px",
+   "h": 24,
+   "above": false
+  },
+  {
+   "text": "Lihat Semua Mobil",
+   "bg": "rgb(36, 39, 44)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Lihat Semua Mobil",
+   "bg": "rgb(36, 39, 44)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Lihat Semua Mobil",
+   "bg": "rgb(36, 39, 44)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Lihat Semua Mobil",
+   "bg": "rgb(36, 39, 44)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Lihat Semua Mobil",
+   "bg": "rgb(36, 39, 44)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "VINFAST VF 6 VS MG 4 EV",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(18, 167, 200)",
+   "radius": "0px",
+   "h": 43,
+   "above": false
+  },
+  {
+   "text": "PAJERO SPORT VS FORTUNER",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(18, 167, 200)",
+   "radius": "0px",
+   "h": 43,
+   "above": false
+  },
+  {
+   "text": "TERIOS VS RUSH",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(18, 167, 200)",
+   "radius": "0px",
+   "h": 43,
+   "above": false
+  },
+  {
+   "text": "SIGRA VS CALYA",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(18, 167, 200)",
+   "radius": "0px",
+   "h": 43,
+   "above": false
+  },
+  {
+   "text": "BANDINGKAN MOBIL LAIN",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(18, 167, 200)",
+   "radius": "0px",
+   "h": 24,
+   "above": false
+  },
+  {
+   "text": "MOBIL BEKAS DIBAWAH 30 JUTA",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(18, 167, 200)",
+   "radius": "0px",
+   "h": 24,
+   "above": false
+  },
+  {
+   "text": "MEREK MOBIL BEKAS",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(18, 167, 200)",
+   "radius": "0px",
+   "h": 24,
+   "above": false
+  }
+ ],
+ "prices": [
+  "Rp370 juta",
+  "Rp2,499",
+  "Rp 500 Juta",
+  "Rp30 juta",
+  "Rp 735,5 Juta",
+  "Rp 17,29 Juta",
+  "Rp 170,4",
+  "Rp 4 Juta",
+  "Rp 144,4",
+  "Rp 3,39 Juta",
+  "Rp 170,2",
+  "Rp 143",
+  "Rp 3,36 Juta",
+  "Rp 438 Juta",
+  "Rp 10,29 Juta",
+  "Rp 639",
+  "Rp 15,02 Juta",
+  "Rp 629,9",
+  "Rp 14,8 Juta",
+  "Rp 495"
+ ],
+ "forms": [],
+ "images": {
+  "count": 179,
+  "withAlt": 179,
+  "lazy": 0,
+  "svgInline": 56,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://www.oto.com/2021/images/oto-logo-cardekhosea.svg",
+    "w": 65,
+    "h": 37,
+    "alt": "Oto"
+   },
+   {
+    "src": "https://imgcdn.oto.com/marketing/homepage-vinfast-1-1780997503.jpg",
+    "w": 1280,
+    "h": 497,
+    "alt": "Vinfast"
+   },
+   {
+    "src": "https://imgcdn.oto.com/marketing/chery-omoda-5-desktop-min-1729491988.jpg",
+    "w": 1280,
+    "h": 497,
+    "alt": "chery/omoda-5"
+   },
+   {
+    "src": "https://imgcdn.oto.com/category/new-cars-1641464926.png",
+    "w": 140,
+    "h": 70,
+    "alt": "Mobil Baru"
+   },
+   {
+    "src": "https://imgcdn.oto.com/category/1641465045.png",
+    "w": 140,
+    "h": 70,
+    "alt": "Mobil Bekas"
+   },
+   {
+    "src": "https://imgcdn.oto.com/category/1641376013.png",
+    "w": 140,
+    "h": 70,
+    "alt": "Motor Baru"
+   },
+   {
+    "src": "https://imgcdn.oto.com/category/truk-baru-1641466714.png",
+    "w": 140,
+    "h": 70,
+    "alt": "Truk Baru"
+   },
+   {
+    "src": "https://imgcdn.oto.com/category/1641376077.png",
+    "w": 140,
+    "h": 70,
+    "alt": "Berita Mobil"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "poppins-semibold",
+  "headingPx": 24,
+  "headingWeight": "600",
+  "headingTransform": "none",
+  "body": "poppins-regular",
+  "bodyPx": 15,
+  "mono": [
+   "poppins-semibold"
+  ],
+  "ratio": 1.6
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(36, 39, 44)",
+  "link": "rgb(36, 39, 44)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "12px x24",
+   "16px x21",
+   "12px 12px 0px 0px x20",
+   "100% x5"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0.25) 0px 5px 20px -8px x21",
+   "rgba(40, 51, 63, 0.16) 0px 1px 4px 0px x16",
+   "rgba(36, 39, 44, 0.15) 0px 8px 12px 0px x7"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 33,
+  "cssAnimationRules": 10,
+  "keyframes": 13,
+  "keyframeNames": [
+   "splide-loading",
+   "rotateAnim",
+   "rotateAnim",
+   "translateAnimTop",
+   "translateAnimTop",
+   "translateAnimBottom",
+   "translateAnimBottom",
+   "translateAnimLeft",
+   "translateAnimLeft",
+   "translateAnimRight",
+   "translateAnimRight",
+   "fb_transform"
+  ],
+  "transitionProps": [
+   "all x17",
+   "opacity x13",
+   "transform x12",
+   "height x2"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 3,
+  "scrollRevealElements": 36,
+  "hoverProbe": [
+   {
+    "el": "Cari\n Jakarta Selatan\n Akun Saya\n Bahasa",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "BUTTON.splide__arrow splide__arrow--p",
+    "changes": {
+     "backgroundColor": [
+      "rgba(40, 51, 63, 0.3)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "BUTTON.splide__arrow splide__arrow--n",
+    "changes": {
+     "backgroundColor": [
+      "rgba(40, 51, 63, 0.3)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Mobil Baru\nPenawaran Menarik",
+    "changes": {
+     "boxShadow": [
+      "rgba(0, 0, 0, 0.25) 0px 5px 20px -8px",
+      "rgb(204, 204, 204) 4px 4px 6px 0px"
+     ]
+    },
+    "transition": "transform 0.4s, opacity 0.4s"
+   },
+   {
+    "el": "Mobil Bekas\nMobil Bekas Berkualitas",
+    "changes": {
+     "boxShadow": [
+      "rgba(0, 0, 0, 0.25) 0px 5px 20px -8px",
+      "rgb(204, 204, 204) 4px 4px 6px 0px"
+     ]
+    },
+    "transition": "transform 0.4s, opacity 0.4s"
+   },
+   {
+    "el": "Motor Baru\nPenawaran Menarik",
+    "changes": {
+     "boxShadow": [
+      "rgba(0, 0, 0, 0.25) 0px 5px 20px -8px",
+      "rgb(204, 204, 204) 4px 4px 6px 0px"
+     ]
+    },
+    "transition": "transform 0.4s, opacity 0.4s"
+   },
+   {
+    "el": "Truk Baru\nPenawaran Menarik",
+    "changes": {
+     "boxShadow": [
+      "rgba(0, 0, 0, 0.25) 0px 5px 20px -8px",
+      "rgb(204, 204, 204) 4px 4px 6px 0px"
+     ]
+    },
+    "transition": "transform 0.4s, opacity 0.4s"
+   },
+   {
+    "el": "Berita Mobil\nBerita Mobil Terkini",
+    "changes": {
+     "boxShadow": [
+      "rgba(0, 0, 0, 0.25) 0px 5px 20px -8px",
+      "rgb(204, 204, 204) 4px 4px 6px 0px"
+     ]
+    },
+    "transition": "transform 0.4s, opacity 0.4s"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 24,
+  "stickyBottom": true
+ }
+}

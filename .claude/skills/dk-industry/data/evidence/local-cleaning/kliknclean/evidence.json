@@ -1,0 +1,525 @@
+{
+ "url": "https://kliknclean.com",
+ "slug": "kliknclean-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "KliknClean - Jasa Kebersihan Rumah Terlengkap",
+ "description": "KliknClean Adalah Penyedia Jasa Kebersihan Rumah Hingga Pembersihan Perabotan Seperti Kasur, Karpet dan Sofa Tersedia di Area Jabodetabek, Bandung hingga Bali",
+ "lang": "id",
+ "docHeight": 6983,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "landing-navbar-section offset-banner",
+   "top": 0,
+   "height": 80,
+   "heading": "",
+   "words": 8,
+   "images": 3,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 5
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "hero-section",
+   "top": 0,
+   "height": 800,
+   "heading": "Jasa Cleaning Service Terbaik Se-Indonesia",
+   "words": 22,
+   "images": 16,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "service-pros-section",
+   "top": 800,
+   "height": 1576,
+   "heading": "Layanan Kebersihan KliknClean",
+   "words": 103,
+   "images": 252,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 47
+  },
+  {
+   "i": 3,
+   "tag": "div",
+   "cls": "service-review-section",
+   "top": 2376,
+   "height": 867,
+   "heading": "Kualitas Terjamin dan Terpercaya",
+   "words": 10,
+   "images": 12,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 4,
+   "tag": "div",
+   "cls": "tutorial-section",
+   "top": 3243,
+   "height": 696,
+   "heading": "Cara Memesan Layanan di KliknClean:",
+   "words": 57,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 5,
+   "tag": "div",
+   "cls": "",
+   "top": 3939,
+   "height": 488,
+   "heading": "Promo Special Untuk kamu",
+   "words": 6,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 6,
+   "tag": "div",
+   "cls": "partner-section",
+   "top": 4426,
+   "height": 642,
+   "heading": "KliknClean Partner",
+   "words": 34,
+   "images": 5,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 7,
+   "tag": "div",
+   "cls": "faq-section",
+   "top": 5068,
+   "height": 638,
+   "heading": "Paling Sering Ditanyakan di KliknClean",
+   "words": 42,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 9,
+   "buttons": 8
+  },
+  {
+   "i": 8,
+   "tag": "div",
+   "cls": "download-section",
+   "top": 5706,
+   "height": 845,
+   "heading": "Download dan Pesan Sekarang",
+   "words": 30,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 9,
+   "tag": "div",
+   "cls": "footer-section",
+   "top": 6551,
+   "height": 433,
+   "heading": "",
+   "words": 49,
+   "images": 17,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 6,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Jasa Cleaning Service Terbaik Se-Indonesia",
+   "px": 56
+  },
+  {
+   "tag": "h2",
+   "text": "Layanan Kebersihan KliknClean",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "Kenapa Harus KliknClean",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "Kualitas Terjamin dan Terpercaya",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "Cara Memesan Layanan di KliknClean:",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "Promo Special Untuk kamu",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "KliknClean Partner",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "Paling Sering Ditanyakan di KliknClean",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "Apa itu KliknClean?",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Jenis bangunan apa saja yang dapat menggunakan layanan General Cleaning?",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Apa jadwal yang sudah dipesan dapat diubah?",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Apakah ada garansi untuk layanan AC Cleaning?",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Download dan Pesan Sekarang",
+   "px": 40
+  }
+ ],
+ "nav": [
+  "Home",
+  "Promo",
+  "Tentang Kami",
+  "Blog",
+  "Download App"
+ ],
+ "ctas": [
+  {
+   "text": "Layanan",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(35, 41, 41)",
+   "radius": "0px",
+   "h": 24,
+   "above": true
+  },
+  {
+   "text": "Download App",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(52, 58, 64)",
+   "radius": "800px",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "Pesan Sekarang",
+   "bg": "rgb(52, 58, 64)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "800px",
+   "h": 52,
+   "above": true
+  },
+  {
+   "text": "Lihat Lainnya",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(52, 58, 64)",
+   "radius": "800px",
+   "h": 52,
+   "above": false
+  },
+  {
+   "text": "Lihat Selengkapnya",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(52, 58, 64)",
+   "radius": "800px",
+   "h": 44,
+   "above": false
+  },
+  {
+   "text": "Lihat Selengkapnya",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(52, 58, 64)",
+   "radius": "800px",
+   "h": 52,
+   "above": false
+  },
+  {
+   "text": "Bergabung Jadi Partner",
+   "bg": "rgb(52, 58, 64)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "800px",
+   "h": 52,
+   "above": false
+  },
+  {
+   "text": "Apa itu KliknClean?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(35, 41, 41)",
+   "radius": "4px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Jenis bangunan apa saja yang dapat menggunakan layanan Gener",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(35, 41, 41)",
+   "radius": "4px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Apa jadwal yang sudah dipesan dapat diubah?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(35, 41, 41)",
+   "radius": "4px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Apakah ada garansi untuk layanan AC Cleaning?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(35, 41, 41)",
+   "radius": "4px",
+   "h": 40,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 49,
+  "withAlt": 41,
+  "lazy": 3,
+  "svgInline": 1,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://www.kliknclean.com/frontend/img/icons/logo-knc.svg",
+    "w": 63,
+    "h": 48,
+    "alt": "kliknclean logo"
+   },
+   {
+    "src": "https://www.kliknclean.com/img/icons/security.webp",
+    "w": 60,
+    "h": 60,
+    "alt": "kliknclean service terpercaya"
+   },
+   {
+    "src": "https://www.kliknclean.com/img/icons/quality.webp",
+    "w": 60,
+    "h": 60,
+    "alt": "kliknclean service berkualitas"
+   },
+   {
+    "src": "https://www.kliknclean.com/img/icons/fast.webp",
+    "w": 60,
+    "h": 60,
+    "alt": "kliknclean service cepat"
+   },
+   {
+    "src": "https://www.kliknclean.com/img/icons/flexible.webp",
+    "w": 60,
+    "h": 60,
+    "alt": "kliknclean service fleksibel"
+   },
+   {
+    "src": "https://www.kliknclean.com/img/icons/professional.webp",
+    "w": 60,
+    "h": 60,
+    "alt": "kliknclean service professional"
+   },
+   {
+    "src": "https://www.kliknclean.com/img/hero-talent.webp",
+    "w": 511,
+    "h": 452,
+    "alt": "kliknclean cleaner"
+   },
+   {
+    "src": "https://www.kliknclean.com/img/services/home/gc.webp",
+    "w": 330,
+    "h": 500,
+    "alt": "service item General Cleaning"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Nunito",
+  "headingPx": 56,
+  "headingWeight": "700",
+  "headingTransform": "none",
+  "body": "Nunito",
+  "bodyPx": 28,
+  "mono": [
+   "Nunito"
+  ],
+  "ratio": 2
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(33, 37, 41)",
+  "link": "rgb(255, 255, 255)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "8px x11",
+   "4px x8",
+   "800px x6",
+   "12px x4"
+  ],
+  "shadows": [
+   "rgba(35, 41, 41, 0.12) 0px 4.11px 24.65px -1.03px x4",
+   "rgba(35, 41, 41, 0.12) 0px 4px 24px -1px x2"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 37,
+  "cssAnimationRules": 4,
+  "keyframes": 6,
+  "keyframeNames": [
+   "progress-bar-stripes",
+   "progress-bar-stripes",
+   "spinner-border",
+   "spinner-border",
+   "spinner-grow",
+   "spinner-grow"
+  ],
+  "transitionProps": [
+   "none x14",
+   "opacity x7",
+   "border-color x6",
+   "box-shadow x6"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 2,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "Layanan",
+    "changes": {
+     "color": [
+      "rgb(35, 41, 41)",
+      "rgb(59, 160, 170)"
+     ],
+     "borderColor": [
+      "rgb(35, 41, 41)",
+      "rgb(59, 160, 170)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Download App",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(52, 58, 64)"
+     ],
+     "color": [
+      "rgb(52, 58, 64)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s "
+   },
+   {
+    "el": "Pesan Sekarang",
+    "changes": {
+     "backgroundColor": [
+      "rgb(52, 58, 64)",
+      "rgb(35, 39, 43)"
+     ],
+     "borderColor": [
+      "rgb(52, 58, 64)",
+      "rgb(29, 33, 36)"
+     ]
+    },
+    "transition": "color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s "
+   },
+   {
+    "el": "Lihat Lainnya",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(52, 58, 64)"
+     ],
+     "color": [
+      "rgb(52, 58, 64)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s "
+   },
+   {
+    "el": "BUTTON.service-review-slider-btn prev",
+    "changes": {},
+    "transition": "background 0.3s"
+   },
+   {
+    "el": "BUTTON.service-review-slider-btn next",
+    "changes": {
+     "backgroundColor": [
+      "rgb(255, 145, 0)",
+      "rgb(245, 182, 101)"
+     ]
+    },
+    "transition": "background 0.3s"
+   },
+   {
+    "el": "BUTTON.stepper-btn prev-btn btn-disab",
+    "changes": {},
+    "transition": "background 0.3s"
+   },
+   {
+    "el": "BUTTON.stepper-btn next-btn",
+    "changes": {
+     "backgroundColor": [
+      "rgb(255, 145, 0)",
+      "rgb(245, 182, 101)"
+     ]
+    },
+    "transition": "background 0.3s"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 28,
+  "stickyBottom": false
+ }
+}

@@ -1,0 +1,523 @@
+{
+ "url": "https://www.rebelfoods.com",
+ "slug": "www-rebelfoods-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Rebel Foods | Rebel Foods",
+ "description": "Food + Technology\n",
+ "lang": "en",
+ "docHeight": 800,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "section",
+   "cls": "main-section",
+   "top": 0,
+   "height": 800,
+   "heading": "Excellent Food Meets Great Tech",
+   "words": 487,
+   "images": 56,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 27,
+   "buttons": 7
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "home-sections home-landing-section",
+   "top": 0,
+   "height": 800,
+   "heading": "Excellent Food Meets Great Tech",
+   "words": 37,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "brand-section overflow-hidden",
+   "top": 0,
+   "height": 800,
+   "heading": "Food for every mood",
+   "words": 310,
+   "images": 47,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "home-sections vision-mission-section",
+   "top": 0,
+   "height": 800,
+   "heading": "Prioritizing Customer Experience Above All",
+   "words": 32,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "home-sections be-a-rebel-section",
+   "top": 0,
+   "height": 800,
+   "heading": "Be A Part Of Rebel",
+   "words": 37,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "home-sections rebel-launcher-section",
+   "top": 0,
+   "height": 800,
+   "heading": "Rebel Launcher",
+   "words": 21,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "home-sections rebel-spirit-section",
+   "top": 0,
+   "height": 800,
+   "heading": "Rebel Spirit",
+   "words": 27,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 2,
+   "buttons": 1
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "home-footer-section",
+   "top": 0,
+   "height": 800,
+   "heading": "Home",
+   "words": 23,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 25,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Excellent Food Meets Great Tech",
+   "px": 72
+  },
+  {
+   "tag": "h2",
+   "text": "Food For Every Mood",
+   "px": 60
+  },
+  {
+   "tag": "h2",
+   "text": "Prioritizing Customer Experience Above All",
+   "px": 60
+  },
+  {
+   "tag": "h2",
+   "text": "Be A Part Of Rebel",
+   "px": 60
+  },
+  {
+   "tag": "h2",
+   "text": "Franchise",
+   "px": 60
+  },
+  {
+   "tag": "h2",
+   "text": "Career",
+   "px": 60
+  },
+  {
+   "tag": "h2",
+   "text": "Rebel Launcher",
+   "px": 60
+  },
+  {
+   "tag": "h2",
+   "text": "How To Build 1000 Restaurants In 24 Months — The REBEL Method!",
+   "px": 50
+  },
+  {
+   "tag": "h2",
+   "text": "Home",
+   "px": 22
+  },
+  {
+   "tag": "h2",
+   "text": "What We Do",
+   "px": 22
+  },
+  {
+   "tag": "h2",
+   "text": "Who We Are",
+   "px": 22
+  },
+  {
+   "tag": "h2",
+   "text": "Be A Rebel",
+   "px": 22
+  },
+  {
+   "tag": "h2",
+   "text": "Launcher",
+   "px": 22
+  },
+  {
+   "tag": "h2",
+   "text": "Rebel Spirit",
+   "px": 22
+  },
+  {
+   "tag": "h2",
+   "text": "About Rebel",
+   "px": 22
+  }
+ ],
+ "nav": [
+  "What We Do",
+  "Who We Are",
+  "Be a Rebel",
+  "Franchise",
+  "Rebel Spirit",
+  "About Rebel"
+ ],
+ "ctas": [
+  {
+   "text": "Visit all >",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(240, 240, 240)",
+   "radius": "20px",
+   "h": 32,
+   "above": true
+  },
+  {
+   "text": "Know More >",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(240, 240, 240)",
+   "radius": "20px",
+   "h": 32,
+   "above": true
+  },
+  {
+   "text": "See More >",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(240, 240, 240)",
+   "radius": "20px",
+   "h": 32,
+   "above": true
+  },
+  {
+   "text": "Join Us >",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(240, 240, 240)",
+   "radius": "20px",
+   "h": 32,
+   "above": true
+  },
+  {
+   "text": "Know More >",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(240, 240, 240)",
+   "radius": "20px",
+   "h": 32,
+   "above": true
+  },
+  {
+   "text": "Go to blog >",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(240, 240, 240)",
+   "radius": "20px",
+   "h": 32,
+   "above": true
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 19,
+  "withAlt": 15,
+  "lazy": 0,
+  "svgInline": 0,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://www.rebelfoods.com/images/rebel_logo.svg",
+    "w": 90,
+    "h": 33,
+    "alt": "Rebel food logo"
+   },
+   {
+    "src": "https://www.rebelfoods.com/images/homepage/food-technology.jpg",
+    "w": 640,
+    "h": 495,
+    "alt": "Food + Technology"
+   },
+   {
+    "src": "https://www.rebelfoods.com/images/homepage/brand-wooden-texture.png",
+    "w": 1216,
+    "h": 556,
+    "alt": "Brands"
+   },
+   {
+    "src": "https://www.rebelfoods.com/images/homepage/desktop/faasos_brand.png",
+    "w": 103,
+    "h": 103,
+    "alt": "Brands"
+   },
+   {
+    "src": "https://www.rebelfoods.com/images/homepage/desktop/firangi_bake_brand.png",
+    "w": 98,
+    "h": 98,
+    "alt": "Brands"
+   },
+   {
+    "src": "https://www.rebelfoods.com/images/homepage/desktop/biryani_brand.png",
+    "w": 88,
+    "h": 88,
+    "alt": "Brands"
+   },
+   {
+    "src": "https://www.rebelfoods.com/images/homepage/desktop/oak_brand.png",
+    "w": 103,
+    "h": 103,
+    "alt": "Brands"
+   },
+   {
+    "src": "https://www.rebelfoods.com/images/homepage/desktop/sweet_truth_brand.png",
+    "w": 96,
+    "h": 96,
+    "alt": "Brands"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Manrope",
+  "headingPx": 72,
+  "headingWeight": "800",
+  "headingTransform": "capitalize",
+  "body": "Manrope",
+  "bodyPx": 19,
+  "mono": [],
+  "ratio": 3.8
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(33, 37, 41)",
+  "link": "rgb(0, 123, 255)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "10px x7",
+   "20px x6",
+   "4px 4px 0px 0px x1",
+   "0px 0px 4px 4px x1"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0) 0px 0px 1px 0px x6"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 36,
+  "cssAnimationRules": 19,
+  "keyframes": 37,
+  "keyframeNames": [
+   "topToBottom",
+   "pulse",
+   "pulse",
+   "fadeIn",
+   "fadeIn",
+   "slide-right",
+   "slide-right",
+   "slideInLeft",
+   "slideInLeft",
+   "fadeOutUp",
+   "fadeOutUp",
+   "fadeInDown"
+  ],
+  "transitionProps": [
+   "all x27",
+   "opacity x4",
+   "width x2",
+   "transform x2"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 6,
+  "libs": [
+   "AOS"
+  ],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "A.navbar-brand",
+    "changes": {
+     "color": [
+      "rgb(0, 123, 255)",
+      "rgb(0, 86, 179)"
+     ],
+     "borderColor": [
+      "rgb(0, 123, 255)",
+      "rgb(0, 86, 179)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "What We Do",
+    "changes": {
+     "transform": [
+      "none",
+      "matrix(1.5, 0, 0, 1.5, 0, 0)"
+     ],
+     "color": [
+      "rgb(230, 230, 230)",
+      "rgb(243, 97, 88)"
+     ],
+     "borderColor": [
+      "rgb(230, 230, 230)",
+      "rgb(243, 97, 88)"
+     ]
+    },
+    "transition": "0.3s linear"
+   },
+   {
+    "el": "Who We Are",
+    "changes": {
+     "transform": [
+      "none",
+      "matrix(1.5, 0, 0, 1.5, 0, 0)"
+     ],
+     "color": [
+      "rgb(230, 230, 230)",
+      "rgb(99, 103, 208)"
+     ],
+     "borderColor": [
+      "rgb(230, 230, 230)",
+      "rgb(99, 103, 208)"
+     ]
+    },
+    "transition": "0.3s linear"
+   },
+   {
+    "el": "Be a Rebel",
+    "changes": {
+     "transform": [
+      "none",
+      "matrix(1.5, 0, 0, 1.5, 0, 0)"
+     ],
+     "color": [
+      "rgb(230, 230, 230)",
+      "rgb(251, 190, 32)"
+     ],
+     "borderColor": [
+      "rgb(230, 230, 230)",
+      "rgb(251, 190, 32)"
+     ]
+    },
+    "transition": "0.3s linear"
+   },
+   {
+    "el": "Franchise",
+    "changes": {
+     "transform": [
+      "none",
+      "matrix(1.5, 0, 0, 1.5, 0, 0)"
+     ],
+     "color": [
+      "rgb(230, 230, 230)",
+      "rgb(243, 97, 88)"
+     ],
+     "borderColor": [
+      "rgb(230, 230, 230)",
+      "rgb(243, 97, 88)"
+     ]
+    },
+    "transition": "0.3s linear"
+   },
+   {
+    "el": "Rebel Spirit",
+    "changes": {
+     "transform": [
+      "none",
+      "matrix(1.5, 0, 0, 1.5, 0, 0)"
+     ],
+     "color": [
+      "rgb(230, 230, 230)",
+      "rgb(253, 150, 101)"
+     ],
+     "borderColor": [
+      "rgb(230, 230, 230)",
+      "rgb(253, 150, 101)"
+     ]
+    },
+    "transition": "0.3s linear"
+   },
+   {
+    "el": "About Rebel",
+    "changes": {
+     "transform": [
+      "none",
+      "matrix(1.5, 0, 0, 1.5, 0, 0)"
+     ],
+     "color": [
+      "rgb(230, 230, 230)",
+      "rgb(253, 150, 101)"
+     ],
+     "borderColor": [
+      "rgb(230, 230, 230)",
+      "rgb(253, 150, 101)"
+     ]
+    },
+    "transition": "0.3s linear"
+   },
+   {
+    "el": "Visit all >",
+    "changes": {
+     "color": [
+      "rgb(240, 240, 240)",
+      "rgb(37, 37, 37)"
+     ],
+     "borderColor": [
+      "rgb(240, 240, 240)",
+      "rgb(37, 37, 37)"
+     ]
+    },
+    "transition": "0.3s linear"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 50,
+  "stickyBottom": false
+ }
+}

@@ -1,0 +1,40 @@
+{
+  "slug": "fixture-industri-uji",
+  "name": "Fixture - Industri uji (bukan industri nyata)",
+  "category": "Local Service",
+  "decision_profile": "Experience, trust, booking",
+  "three_second_question": "Apakah barbershop ini rapi, harganya jelas, dan bisa booking?",
+  "primary_action": "Lihat harga + booking",
+  "regulation_trust": "Harga tertulis, jam buka",
+  "style_priority": "luxury-dark;editorial;swiss-grid",
+  "color_mood": "Charcoal + orange + cream",
+  "font_mood": "Bebas Neue + Barlow + Roboto Mono",
+  "anti_patterns": "No stock bearded man hero; No hidden price",
+  "signature_move_type": "papan harga + booking: layanan/harga/jam",
+  "completeness_required": "Home; Layanan dan harga; Lokasi; Booking",
+  "keywords": [
+    "fixture",
+    "uji",
+    "tes"
+  ],
+  "font_segment": "beauty",
+  "evidence": [
+    {
+      "source": "fixture://sumber-a",
+      "note": "fixture tes: bukan bukti nyata, hanya untuk validator"
+    },
+    {
+      "source": "fixture://sumber-b",
+      "note": "fixture tes: bukan bukti nyata, hanya untuk validator"
+    }
+  ],
+  "recipes": {
+    "hero": "H11",
+    "sections": [
+      "S2",
+      "S12",
+      "S18"
+    ],
+    "reason": "Marco's dan Barberia dipimpin foto dan tombol booking, harga tersembunyi; hero kolase foto + tabel harga terdesain mengisi celah itu."
+  }
+}

@@ -1,0 +1,619 @@
+{
+ "url": "https://www.ef.co.id",
+ "slug": "www-ef-co-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "EF - Language. Education. Travel. | EF Indonesia",
+ "description": "EF is an education institution with international standard since 1965 which offers the best option in Indonesia for Learning English Language, High School Abroad, Study Abroad, Language Homestay, International Boarding School, and University Preparation Program Abroad",
+ "lang": "id",
+ "docHeight": 5791,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "relative overflow-visible z-[1000]\n       [&]:before:content",
+   "top": 0,
+   "height": 56,
+   "heading": "",
+   "words": 29,
+   "images": 0,
+   "svgs": 7,
+   "bgImage": false,
+   "cards": 5,
+   "buttons": 1
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "relative bg-white min-h-[328px] pb-0 md:pt-[64px] md:pb-0",
+   "top": 56,
+   "height": 328,
+   "heading": "",
+   "words": 15,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "cm-ef-region-tiles relative -mt-[92px] md:mt-0",
+   "top": 384,
+   "height": 1217,
+   "heading": "Temukan program yang tepat untukmu",
+   "words": 93,
+   "images": 11,
+   "svgs": 10,
+   "bgImage": false,
+   "cards": 5,
+   "buttons": 10
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "relative overflow-x-hidden",
+   "top": 1601,
+   "height": 847,
+   "heading": "Jelajahi destinasi impian",
+   "words": 30,
+   "images": 9,
+   "svgs": 3,
+   "bgImage": false,
+   "cards": 28,
+   "buttons": 10
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "relative",
+   "top": 2448,
+   "height": 591,
+   "heading": "Jelajahi sumber dan riset kami",
+   "words": 51,
+   "images": 0,
+   "svgs": 5,
+   "bgImage": false,
+   "cards": 12,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "relative mb-24",
+   "top": 3039,
+   "height": 805,
+   "heading": "Mengapa travel bareng EF?",
+   "words": 52,
+   "images": 5,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "relative pb-0 lg:pb-16",
+   "top": 3940,
+   "height": 627,
+   "heading": "Lebih banyak dari EF",
+   "words": 51,
+   "images": 0,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 9,
+   "buttons": 0
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "relative pb-16 lg:pb-16",
+   "top": 4567,
+   "height": 572,
+   "heading": "Karier di EF",
+   "words": 20,
+   "images": 1,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 6,
+   "buttons": 0
+  },
+  {
+   "i": 8,
+   "tag": "footer",
+   "cls": "ef-backpack-footer border-components-dividers-default text-s",
+   "top": 5139,
+   "height": 652,
+   "heading": "EF Footer",
+   "words": 544,
+   "images": 0,
+   "svgs": 7,
+   "bgImage": false,
+   "cards": 2,
+   "buttons": 6
+  },
+  {
+   "i": 9,
+   "tag": "div",
+   "cls": "ef-footer-body-section flex-1",
+   "top": 5302,
+   "height": 288,
+   "heading": "",
+   "words": 18,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 10,
+   "tag": "div",
+   "cls": "ef-footer-body-section flex-1",
+   "top": 5302,
+   "height": 396,
+   "heading": "",
+   "words": 36,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 11,
+   "tag": "div",
+   "cls": "ef-footer-body-section flex-1",
+   "top": 5302,
+   "height": 216,
+   "heading": "",
+   "words": 22,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 12,
+   "tag": "div",
+   "cls": "ef-footer-body-section flex-1",
+   "top": 5302,
+   "height": 144,
+   "heading": "",
+   "words": 12,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 13,
+   "tag": "div",
+   "cls": "ef-footer-body-section flex-1",
+   "top": 5531,
+   "height": 180,
+   "heading": "",
+   "words": 24,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 2,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "Temukan program yang tepat untukmu",
+   "px": 40
+  },
+  {
+   "tag": "h3",
+   "text": "Anak & remaja",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Dewasa",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Bahasa Inggris anak & remaja",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Bahasa Inggris dewasa",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Perusahaan & pemerintah",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Jelajahi destinasi impian",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "Jelajahi sumber dan riset kami",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "Mengapa travel bareng EF?",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "Lebih banyak dari EF",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "Karier di EF",
+   "px": 40
+  },
+  {
+   "tag": "h3",
+   "text": "Program menurut usia",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Program Populer",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Pelajari lebih jauh",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Tentang EF",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Kantor di Indonesia",
+   "px": 14
+  }
+ ],
+ "nav": [
+  "Menu",
+  "+62 811 1370 3626",
+  "Beranda Selamat datang di EF",
+  "Daftar program Lihat semua program",
+  "Kantor dan sekolah Kantor terdekat",
+  "Tentang kami Cerita kami",
+  "Karir Bergabung dengan tim kami",
+  "3–14 tahun",
+  "14–16 tahun",
+  "16–18 tahun",
+  "18–25 tahun",
+  "25+ tahun",
+  "50+ tahun"
+ ],
+ "ctas": [
+  {
+   "text": "Menu",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(25, 25, 25, 0.8)",
+   "radius": "0px",
+   "h": 55,
+   "above": true
+  },
+  {
+   "text": "14-16 tahun",
+   "bg": "rgb(255, 255, 255)",
+   "color": "color(srgb 0.0980392 0.0980392 0.0980392)",
+   "radius": "9999px",
+   "h": 48,
+   "above": true
+  },
+  {
+   "text": "16-18 tahun",
+   "bg": "rgb(255, 255, 255)",
+   "color": "color(srgb 0.0980392 0.0980392 0.0980392)",
+   "radius": "9999px",
+   "h": 48,
+   "above": true
+  },
+  {
+   "text": "18-24 tahun",
+   "bg": "rgb(255, 255, 255)",
+   "color": "color(srgb 0.0980392 0.0980392 0.0980392)",
+   "radius": "9999px",
+   "h": 48,
+   "above": true
+  },
+  {
+   "text": "25+ tahun",
+   "bg": "rgb(255, 255, 255)",
+   "color": "color(srgb 0.0980392 0.0980392 0.0980392)",
+   "radius": "9999px",
+   "h": 48,
+   "above": true
+  },
+  {
+   "text": "50+ tahun",
+   "bg": "rgb(255, 255, 255)",
+   "color": "color(srgb 0.0980392 0.0980392 0.0980392)",
+   "radius": "9999px",
+   "h": 48,
+   "above": true
+  },
+  {
+   "text": "Bahasa Inggris",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 32,
+   "above": true
+  },
+  {
+   "text": "Bahasa Jepang",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(25, 25, 25)",
+   "radius": "0px",
+   "h": 32,
+   "above": true
+  },
+  {
+   "text": "Bahasa Korea",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(25, 25, 25)",
+   "radius": "0px",
+   "h": 32,
+   "above": true
+  },
+  {
+   "text": "Bahasa Mandarin",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(25, 25, 25)",
+   "radius": "0px",
+   "h": 32,
+   "above": true
+  },
+  {
+   "text": "Bahasa Prancis",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(25, 25, 25)",
+   "radius": "0px",
+   "h": 32,
+   "above": true
+  },
+  {
+   "text": "Bahasa Jerman",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(25, 25, 25)",
+   "radius": "0px",
+   "h": 32,
+   "above": true
+  },
+  {
+   "text": "Bahasa Spanyol",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(25, 25, 25)",
+   "radius": "0px",
+   "h": 32,
+   "above": true
+  },
+  {
+   "text": "Bahasa Itali",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(25, 25, 25)",
+   "radius": "0px",
+   "h": 32,
+   "above": true
+  },
+  {
+   "text": "Indonesia / Bahasa Indonesia",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 21,
+  "withAlt": 11,
+  "lazy": 20,
+  "svgInline": 45,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://a.storyblok.com/f/341138/458x605/0d33addb87/cn_7-18.png/m/960x0/filters:format(webp):quality(70)",
+    "w": 400,
+    "h": 422,
+    "alt": ""
+   },
+   {
+    "src": "https://a.storyblok.com/f/341138/494x564/3dcdd0dee1/cn_18-50.png/m/960x0/filters:format(webp):quality(70)",
+    "w": 400,
+    "h": 422,
+    "alt": ""
+   },
+   {
+    "src": "https://a.storyblok.com/f/341138/160x32/be0823b758/cn-english1-logo.svg",
+    "w": 120,
+    "h": 24,
+    "alt": "View programs"
+   },
+   {
+    "src": "https://a.storyblok.com/f/341138/576x296/d067ec7af8/bota.png/m/960x0/filters:format(webp):quality(70)",
+    "w": 326,
+    "h": 234,
+    "alt": ""
+   },
+   {
+    "src": "https://a.storyblok.com/f/341138/576x323/fda1d97865/botb.png/m/960x0/filters:format(webp):quality(70)",
+    "w": 326,
+    "h": 234,
+    "alt": ""
+   },
+   {
+    "src": "https://a.storyblok.com/f/341138/576x345/c7eef56f42/botc.png/m/960x0/filters:format(webp):quality(70)",
+    "w": 326,
+    "h": 234,
+    "alt": ""
+   },
+   {
+    "src": "https://a.storyblok.com/f/341138/564x900/0719f78609/us.jpg/m/384x512/filters:format(webp):quality(50)",
+    "w": 288,
+    "h": 384,
+    "alt": "United States"
+   },
+   {
+    "src": "https://a.storyblok.com/f/341138/564x900/a903258bbc/gb.jpg/m/384x512/filters:format(webp):quality(50)",
+    "w": 288,
+    "h": 384,
+    "alt": "England"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "EF Circular VF",
+  "headingPx": 40,
+  "headingWeight": "700",
+  "headingTransform": "none",
+  "body": "EF Circular VF",
+  "bodyPx": 18,
+  "mono": [
+   "EF Circular VF"
+  ],
+  "ratio": 2.2
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgba(25, 25, 25, 0.8)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "8px x38",
+   "16px x23",
+   "9999px x10"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0 x18"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 40,
+  "cssAnimationRules": 28,
+  "keyframes": 27,
+  "keyframeNames": [
+   "pulse",
+   "enter",
+   "enter-height",
+   "hover-v",
+   "no-hover-v",
+   "pulse",
+   "spin",
+   "enter",
+   "exit",
+   "enter-exit",
+   "enter-height",
+   "exit-height"
+  ],
+  "transitionProps": [
+   "all x13",
+   "transform x9",
+   "color x6",
+   "background-color x6"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 1,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "LUAR NEGERI\nAnak & remaja\n\nKamp bahasa, ",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "14-16 tahun",
+    "changes": {
+     "backgroundColor": [
+      "rgb(255, 255, 255)",
+      "rgb(249, 250, 251)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "16-18 tahun",
+    "changes": {
+     "backgroundColor": [
+      "rgb(255, 255, 255)",
+      "rgb(249, 250, 251)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "LUAR NEGERI\nDewasa\n\nKursus bahasa, gap y",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "18-24 tahun",
+    "changes": {
+     "backgroundColor": [
+      "rgb(255, 255, 255)",
+      "rgb(249, 250, 251)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "25+ tahun",
+    "changes": {
+     "backgroundColor": [
+      "rgb(255, 255, 255)",
+      "rgb(249, 250, 251)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "50+ tahun",
+    "changes": {
+     "backgroundColor": [
+      "rgb(255, 255, 255)",
+      "rgb(249, 250, 251)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "DI INDONESIA\nBahasa Inggris anak & remaj",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 16,
+  "stickyBottom": false
+ }
+}

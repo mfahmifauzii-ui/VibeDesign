@@ -1,0 +1,402 @@
+{
+ "url": "https://nyhendrawan.com",
+ "slug": "nyhendrawan-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Ny. Hendrawan",
+ "description": "Ny. Hendrawan Home",
+ "lang": "en",
+ "docHeight": 6527,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "",
+   "top": 0,
+   "height": 100,
+   "heading": "",
+   "words": 11,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 7,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "py-5",
+   "top": 100,
+   "height": 579,
+   "heading": "",
+   "words": 48,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "",
+   "top": 679,
+   "height": 700,
+   "heading": "",
+   "words": 39,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "pb-5 pt-5",
+   "top": 1379,
+   "height": 777,
+   "heading": "",
+   "words": 62,
+   "images": 13,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "",
+   "top": 2156,
+   "height": 733,
+   "heading": "",
+   "words": 64,
+   "images": 16,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "bg-prasmanan",
+   "top": 2889,
+   "height": 750,
+   "heading": "",
+   "words": 57,
+   "images": 18,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "pb-5 mb-5 bg-satuan",
+   "top": 3641,
+   "height": 650,
+   "heading": "",
+   "words": 99,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 4,
+   "buttons": 6
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "pt-md-0 pt-5",
+   "top": 4336,
+   "height": 1088,
+   "heading": "",
+   "words": 167,
+   "images": 5,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 8,
+   "tag": "section",
+   "cls": "pt-5",
+   "top": 5423,
+   "height": 905,
+   "heading": "",
+   "words": 57,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 9,
+   "tag": "footer",
+   "cls": "",
+   "top": 6329,
+   "height": 199,
+   "heading": "",
+   "words": 12,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 10,
+   "tag": "div",
+   "cls": "btn-back-to-top",
+   "top": 801,
+   "height": 39,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [],
+ "nav": [
+  "PROFIL",
+  "TUMPENG",
+  "NASI BOX",
+  "PRASMANAN",
+  "MENU SATUAN",
+  "INFO PEMESANAN",
+  "HUBUNGI KAMI"
+ ],
+ "ctas": [
+  {
+   "text": "Catatan",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 38,
+   "above": false
+  },
+  {
+   "text": "Previous",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": false
+  },
+  {
+   "text": "Next",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": false
+  },
+  {
+   "text": "1",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": false
+  },
+  {
+   "text": "2",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": false
+  },
+  {
+   "text": "3",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": false
+  },
+  {
+   "text": "4",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": false
+  }
+ ],
+ "prices": [
+  "Rp 1.400.000",
+  "Rp 40.000/box",
+  "Rp 350.000",
+  "Rp 175.000",
+  "Rp 375.000",
+  "Rp 1.500.000"
+ ],
+ "forms": [],
+ "images": {
+  "count": 28,
+  "withAlt": 12,
+  "lazy": 0,
+  "svgInline": 0,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://nyhendrawan.com/public/images/nyhendrawan/header/ny-hendrawan-logo-web_1.png",
+    "w": 420,
+    "h": 65,
+    "alt": "LOGO"
+   },
+   {
+    "src": "https://nyhendrawan.com/public/images/nyhendrawan/landing/ny.h-web-img-nasibox_1.3.png",
+    "w": 400,
+    "h": 406,
+    "alt": ""
+   },
+   {
+    "src": "https://nyhendrawan.com/public/images/nyhendrawan/landing/ny.h-web-landing-info-button_1.0.png",
+    "w": 100,
+    "h": 30,
+    "alt": "IMG"
+   },
+   {
+    "src": "https://nyhendrawan.com/public/images/nyhendrawan/tumpeng/ny.h-web-img-tumpeng_1.0.png",
+    "w": 129,
+    "h": 135,
+    "alt": "IMG"
+   },
+   {
+    "src": "https://nyhendrawan.com/public/images/nyhendrawan/landing/ny.h-web-img-prasmanan_1.0.png",
+    "w": 129,
+    "h": 128,
+    "alt": "IMG"
+   },
+   {
+    "src": "https://nyhendrawan.com/public/images/nyhendrawan/welcome/ny.h-web-welcome-logotype_1.0.png",
+    "w": 200,
+    "h": 48,
+    "alt": ""
+   },
+   {
+    "src": "https://nyhendrawan.com/public/images/nyhendrawan/tumpeng/ny.h-web-img-tumpeng_2.1.png",
+    "w": 627,
+    "h": 649,
+    "alt": "IMG"
+   },
+   {
+    "src": "https://nyhendrawan.com/public/images/nyhendrawan/tumpeng/ny.h-web-tumpeng-tampa-size_4.1.png",
+    "w": 48,
+    "h": 48,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "",
+  "headingPx": 0,
+  "headingWeight": "",
+  "headingTransform": "",
+  "body": "anglecia_pro_dspregular",
+  "bodyPx": 50,
+  "mono": [
+   "anglecia_pro_dspregular"
+  ],
+  "ratio": 0
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(102, 102, 102)",
+  "link": "rgb(0, 123, 255)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 190,
+  "cssAnimationRules": 87,
+  "keyframes": 88,
+  "keyframeNames": [
+   "progress-bar-stripes",
+   "progress-bar-stripes",
+   "fa-spin",
+   "fa-spin",
+   "bounce",
+   "flash",
+   "pulse",
+   "rubberBand",
+   "shake",
+   "headShake",
+   "swing",
+   "tada"
+  ],
+  "transitionProps": [
+   "all x72",
+   "transform x70",
+   "top x40",
+   "opacity x30"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 2,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "PROFIL",
+    "changes": {},
+    "transition": "0.2s"
+   },
+   {
+    "el": "TUMPENG",
+    "changes": {},
+    "transition": "0.2s"
+   },
+   {
+    "el": "NASI BOX",
+    "changes": {},
+    "transition": "0.2s"
+   },
+   {
+    "el": "PRASMANAN",
+    "changes": {},
+    "transition": "0.2s"
+   },
+   {
+    "el": "MENU SATUAN",
+    "changes": {},
+    "transition": "0.2s"
+   },
+   {
+    "el": "INFO PEMESANAN",
+    "changes": {},
+    "transition": "0.2s"
+   },
+   {
+    "el": "HUBUNGI KAMI",
+    "changes": {},
+    "transition": "0.2s"
+   },
+   {
+    "el": "Catatan",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 15,
+  "stickyBottom": true
+ }
+}

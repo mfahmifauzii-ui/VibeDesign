@@ -1,0 +1,626 @@
+{
+ "url": "https://persija.id",
+ "slug": "persija-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Persija Jakarta | Official Club Website",
+ "description": "Official website of Persija Jakarta. Match fixtures, live scores, TEAM, exclusive videos, news, and official merchandise.",
+ "lang": "en",
+ "docHeight": 8343,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "fixed top-0 left-0 right-0 z-50 transition-all duration-300 ",
+   "top": 3575,
+   "height": 72,
+   "heading": "",
+   "words": 10,
+   "images": 1,
+   "svgs": 9,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 5
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "relative w-full overflow-hidden bg-black text-white h-[76vh]",
+   "top": 0,
+   "height": 736,
+   "heading": "VIVI OKTAVIA CETAK GOL SEKALIGUS SOROTI CATATAN DAN TANTANGAN ADAPTASI",
+   "words": 17,
+   "images": 2,
+   "svgs": 3,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "relative pt-8 md:pt-12 pb-8 select-none bg-white",
+   "top": 736,
+   "height": 418,
+   "heading": "NEXT MATCHES",
+   "words": 73,
+   "images": 15,
+   "svgs": 7,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "relative bg-zinc-50 text-zinc-900 py-20 sm:py-24 md:py-28 ov",
+   "top": 1154,
+   "height": 1276,
+   "heading": "PERSIJA APP",
+   "words": 154,
+   "images": 1,
+   "svgs": 9,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 5
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "bg-white text-zinc-900 py-10 md:py-16 select-none overflow-h",
+   "top": 2430,
+   "height": 956,
+   "heading": "LATEST NEWS",
+   "words": 127,
+   "images": 13,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "relative bg-gradient-to-br from-[#8a0101] via-[#540101] to-[",
+   "top": 3386,
+   "height": 600,
+   "heading": "PERSIJA TV",
+   "words": 137,
+   "images": 9,
+   "svgs": 20,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "bg-[#e8e2d8] text-zinc-900 py-14 md:py-20 select-none overfl",
+   "top": 3986,
+   "height": 679,
+   "heading": "PERSIJA OFFICIAL STORE",
+   "words": 39,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "bg-white text-zinc-900 py-12 md:py-16 select-none overflow-h",
+   "top": 4665,
+   "height": 681,
+   "heading": "MEN'S FIRST TEAM",
+   "words": 52,
+   "images": 8,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 8,
+   "tag": "section",
+   "cls": "bg-black text-white py-14 md:py-20 select-none overflow-hidd",
+   "top": 5346,
+   "height": 499,
+   "heading": "PHOTOGALLERY",
+   "words": 21,
+   "images": 5,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 9,
+   "tag": "section",
+   "cls": "bg-white text-zinc-900 py-12 md:py-16 select-none overflow-h",
+   "top": 5845,
+   "height": 918,
+   "heading": "PERSIJA ECOSYSTEM",
+   "words": 94,
+   "images": 5,
+   "svgs": 10,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 10,
+   "tag": "section",
+   "cls": "py-14 md:py-20 bg-white overflow-hidden select-none border-t",
+   "top": 6763,
+   "height": 834,
+   "heading": "",
+   "words": 4,
+   "images": 20,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 11,
+   "tag": "footer",
+   "cls": "bg-black text-white overflow-hidden select-none font-sans re",
+   "top": 7597,
+   "height": 746,
+   "heading": "",
+   "words": 140,
+   "images": 1,
+   "svgs": 6,
+   "bgImage": false,
+   "cards": 46,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "VIVI OKTAVIA CETAK GOL SEKALIGUS SOROTI CATATAN DAN TANTANGAN ADAPTASI",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "NEXT MATCHES",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "PERSIJA APP",
+   "px": 60
+  },
+  {
+   "tag": "h3",
+   "text": "NIKMATI KEMUDAHAN DI UJUNG JARI",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "LATEST NEWS",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "PERSIJA U-20 DITUNTUT TERUS FOKUS DALAM MOMEN APAPUN",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "PERSIJA TV",
+   "px": 48
+  },
+  {
+   "tag": "h3",
+   "text": "STY: PERSIJA SIAP LANJUTKAN TREN POSITIF HADAPI BHAYANGKARA FC | PRE-MATCH PRESS CONFERENCE",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "PALEMBANG CALLING! KESERUAN PERJALANAN PERSIJA HADAPI BHAYANGKARA FC | AWAYDAY VLOG",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "DARI EROPA KE PERSIJA, MARSELINO FERDINAN CERITA BANYAK HAL! | TANYA GUE",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "LOCKED IN! PERSIJA FOKUS TATAP LAGA KONTRA BHAYANGKARA FC | TRAINING DRILL",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "98 TAHUN PERSIJA: SEBUAH PERAYAAN PENUH CERITA DAN CINTA | RISE FOR GLORY",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "MARSELINO IS HERE! MOMEN LATIHAN PERDANA BERSAMA PERSIJA | TRAINING DRILL",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "PENUH EMOSI! REAKSI DARI BANGKU CADANGAN DI HARI SPESIAL PERSIJA | BENCH CAM",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "LIMA GOL, SATU PERAYAAN ISTIMEWA ULANG TAHUN KE-98 PERSIJA DI PATRIOT | EXTRA TIME",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "SHIN TAE-YONG: KADO SPESIAL DI ULANG TAHUN PERSIJA KE-98 | POST-MATCH PRESS CONFERENCE",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "PERSIJA OFFICIAL STORE",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "MEN'S FIRST TEAM",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "RIDHO RAMADHANI",
+   "px": 48
+  },
+  {
+   "tag": "h3",
+   "text": "CALONEGO",
+   "px": 48
+  },
+  {
+   "tag": "h3",
+   "text": "TRI PAMUNGKAS",
+   "px": 48
+  },
+  {
+   "tag": "h3",
+   "text": "RAYHAN HANNAN",
+   "px": 48
+  },
+  {
+   "tag": "h3",
+   "text": "AMAT",
+   "px": 48
+  },
+  {
+   "tag": "h3",
+   "text": "SULAEMAN",
+   "px": 48
+  },
+  {
+   "tag": "h3",
+   "text": "RIO FAHMI",
+   "px": 48
+  },
+  {
+   "tag": "h3",
+   "text": "TIMOTHY JOSEPH RUNTUKAHU",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "PHOTOGALLERY",
+   "px": 48
+  },
+  {
+   "tag": "h3",
+   "text": "MATCH GALLERY",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "ACADEMY GALLERY",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "PROGRAM GALLERY",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "CSR & PERSIJA PEDULI",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "PERSIJA PUTRI",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "PERSIJA ECOSYSTEM",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "PERSIJA STORE",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "PERSIJA CAFE",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "MACAN KEMAYORAN",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "PSJ TV",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "PERSIJA DEVELOPMENT",
+   "px": 24
+  }
+ ],
+ "nav": [
+  "HOME",
+  "TICKETS",
+  "SEASON",
+  "TEAMS",
+  "PARTNERSHIP",
+  "STORE",
+  "TICKETS"
+ ],
+ "ctas": [
+  {
+   "text": "MEDIA",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "lab(8.30603 0.618205 -2.16572)",
+   "radius": "0px",
+   "h": 28,
+   "above": true
+  },
+  {
+   "text": "CLUB",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "lab(8.30603 0.618205 -2.16572)",
+   "radius": "0px",
+   "h": 28,
+   "above": true
+  },
+  {
+   "text": "MORE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "lab(8.30603 0.618205 -2.16572)",
+   "radius": "0px",
+   "h": 28,
+   "above": true
+  }
+ ],
+ "prices": [
+  "RP 298.000",
+  "RP 980.000",
+  "RP 179.000"
+ ],
+ "forms": [],
+ "images": {
+  "count": 79,
+  "withAlt": 77,
+  "lazy": 20,
+  "svgInline": 69,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://www.persija.id/images/pattern-stripes.jpg",
+    "w": 400,
+    "h": 400,
+    "alt": ""
+   },
+   {
+    "src": "https://persija.id/persija-assets/assets/uploads/media-uploader/51BM4PBWZq0R5AFuJYE4.webp",
+    "w": 48,
+    "h": 48,
+    "alt": "Persija Crest"
+   },
+   {
+    "src": "https://persija.id/persija-assets/assets/uploads/media-uploader/banners/qC03bKw5DphScD2GHEfA.webp",
+    "w": 1413,
+    "h": 812,
+    "alt": ""
+   },
+   {
+    "src": "https://persija.id/persija-assets/assets/uploads/media-uploader/banners/qC03bKw5DphScD2GHEfA.webp",
+    "w": 1284,
+    "h": 738,
+    "alt": "VIVI OKTAVIA CETAK GOL SEKALIGUS SOROTI CATATAN DAN TANTANGAN ADAPTASI"
+   },
+   {
+    "src": "https://dashboard.persija.co.id/storage/clubs/3exjSUKWFto7juj7USg71HPkIaTcjb79DPTipidb.webp",
+    "w": 28,
+    "h": 28,
+    "alt": "Isen Mulang Kalteng FC"
+   },
+   {
+    "src": "https://dashboard.persija.co.id/storage/clubs/5TWn0hZiD4p1AFWc76j4XVdCfpfRTV5gU2ZaB7sa.webp",
+    "w": 28,
+    "h": 28,
+    "alt": "Persija Jakarta"
+   },
+   {
+    "src": "https://dashboard.persija.co.id/storage/clubs/5TWn0hZiD4p1AFWc76j4XVdCfpfRTV5gU2ZaB7sa.webp",
+    "w": 28,
+    "h": 28,
+    "alt": "Persija Jakarta"
+   },
+   {
+    "src": "https://dashboard.persija.co.id/storage/clubs/CtGnafOb5N0krQaIOrbvhTiclV0Y7P46wUiqXb0q.webp",
+    "w": 28,
+    "h": 28,
+    "alt": "Bali United Fc"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Oswald",
+  "headingPx": 48,
+  "headingWeight": "700",
+  "headingTransform": "uppercase",
+  "body": "Plus Jakarta Sans",
+  "bodyPx": 16,
+  "mono": [
+   "ui-monospace"
+  ],
+  "ratio": 3
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(17, 17, 17)",
+  "link": "lab(2.51107 0.242703 -0.886115)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "16px x26",
+   "3.35544e+07px x11",
+   "28px x8",
+   "2px x6"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0 x43"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 5,
+  "cssAnimationRules": 5,
+  "keyframes": 5,
+  "keyframeNames": [
+   "shimmer",
+   "pageEnter",
+   "fadeInScale",
+   "spin",
+   "pulse"
+  ],
+  "transitionProps": [
+   "all x4",
+   "transform x1",
+   "box-shadow x1",
+   "border-color x1"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 35,
+  "hoverProbe": [
+   {
+    "el": "A.flex items-center gap-3 group ",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "HOME",
+    "changes": {},
+    "transition": "0.2s cubic-bezier(0.4, 0, 0.2, 1)"
+   },
+   {
+    "el": "MEDIA",
+    "changes": {
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(199, 1, 1)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(199, 1, 1)"
+     ]
+    },
+    "transition": "0.2s cubic-bezier(0.4, 0, 0.2, 1)"
+   },
+   {
+    "el": "TICKETS",
+    "changes": {
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(199, 1, 1)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(199, 1, 1)"
+     ]
+    },
+    "transition": "0.2s cubic-bezier(0.4, 0, 0.2, 1)"
+   },
+   {
+    "el": "SEASON",
+    "changes": {
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(199, 1, 1)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(199, 1, 1)"
+     ]
+    },
+    "transition": "0.2s cubic-bezier(0.4, 0, 0.2, 1)"
+   },
+   {
+    "el": "TEAMS",
+    "changes": {
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(199, 1, 1)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(199, 1, 1)"
+     ]
+    },
+    "transition": "0.2s cubic-bezier(0.4, 0, 0.2, 1)"
+   },
+   {
+    "el": "CLUB",
+    "changes": {
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(199, 1, 1)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(199, 1, 1)"
+     ]
+    },
+    "transition": "0.2s cubic-bezier(0.4, 0, 0.2, 1)"
+   },
+   {
+    "el": "PARTNERSHIP",
+    "changes": {
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(199, 1, 1)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(199, 1, 1)"
+     ]
+    },
+    "transition": "0.2s cubic-bezier(0.4, 0, 0.2, 1)"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 24,
+  "stickyBottom": false
+ }
+}

@@ -1,0 +1,739 @@
+{
+ "url": "https://salamacatering.com",
+ "slug": "salamacatering-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Catering Nasi Box Bogor Mulai [15rb-an] | Salama Catering",
+ "description": "Catering nasi box di Gunung Sindur, Bogor by Salama Catering. ✅ Paket nasi kotak mulai 15rb-an. ✅ Rekomendasi halal. ✅ Cover JABODETABEK.",
+ "lang": "en-US",
+ "docHeight": 5850,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "minimal-header clr",
+   "top": 0,
+   "height": 75,
+   "heading": "",
+   "words": 10,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 6,
+   "buttons": 1
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "elementor-section elementor-top-section elementor-element el",
+   "top": 75,
+   "height": 640,
+   "heading": "Salama Catering Catering Nasi Box Bogor Menu Halal & Istimewa",
+   "words": 18,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "elementor-section elementor-inner-section elementor-element ",
+   "top": 525,
+   "height": 84,
+   "heading": "",
+   "words": 4,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "elementor-section elementor-top-section elementor-element el",
+   "top": 715,
+   "height": 164,
+   "heading": "Layanan Catering",
+   "words": 2,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "elementor-section elementor-top-section elementor-element el",
+   "top": 879,
+   "height": 483,
+   "heading": "",
+   "words": 46,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 3
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "elementor-section elementor-inner-section elementor-element ",
+   "top": 919,
+   "height": 373,
+   "heading": "",
+   "words": 15,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "elementor-section elementor-inner-section elementor-element ",
+   "top": 919,
+   "height": 373,
+   "heading": "",
+   "words": 16,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "elementor-section elementor-inner-section elementor-element ",
+   "top": 919,
+   "height": 373,
+   "heading": "",
+   "words": 15,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 8,
+   "tag": "section",
+   "cls": "elementor-section elementor-top-section elementor-element el",
+   "top": 1362,
+   "height": 707,
+   "heading": "Promo Catering",
+   "words": 50,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 9,
+   "tag": "section",
+   "cls": "elementor-section elementor-top-section elementor-element el",
+   "top": 2069,
+   "height": 622,
+   "heading": "Salama Catering",
+   "words": 79,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 10,
+   "tag": "section",
+   "cls": "elementor-section elementor-top-section elementor-element el",
+   "top": 2691,
+   "height": 428,
+   "heading": "Happy Customer",
+   "words": 2,
+   "images": 26,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 11,
+   "tag": "section",
+   "cls": "elementor-section elementor-top-section elementor-element el",
+   "top": 3119,
+   "height": 343,
+   "heading": "Catering Nasi Box Bogor untuk Berbagai Acara, Praktis dan Siap Antar",
+   "words": 70,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 12,
+   "tag": "section",
+   "cls": "elementor-section elementor-top-section elementor-element el",
+   "top": 3462,
+   "height": 995,
+   "heading": "FAQ",
+   "words": 107,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 11
+  },
+  {
+   "i": 13,
+   "tag": "section",
+   "cls": "elementor-section elementor-top-section elementor-element el",
+   "top": 4458,
+   "height": 978,
+   "heading": "Pilihan Paket Nasi Kotak Hajatan Pernikahan yang Praktis dan Elegan",
+   "words": 160,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 14,
+   "tag": "footer",
+   "cls": "site-footer",
+   "top": 5437,
+   "height": 413,
+   "heading": "",
+   "words": 88,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 4,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Salama Catering Catering Nasi Box Bogor Menu Halal & Istimewa",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "Layanan Catering",
+   "px": 50
+  },
+  {
+   "tag": "h2",
+   "text": "Promo Catering",
+   "px": 52
+  },
+  {
+   "tag": "h2",
+   "text": "Salama Catering",
+   "px": 50
+  },
+  {
+   "tag": "h2",
+   "text": "Happy Customer",
+   "px": 50
+  },
+  {
+   "tag": "h2",
+   "text": "Catering Nasi Box Bogor untuk Berbagai Acara, Praktis dan Siap Antar",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "FAQ",
+   "px": 52
+  },
+  {
+   "tag": "h3",
+   "text": "Berapa harga catering nasi box di Salama Catering Bogor?",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Di mana lokasi dapur Salama Catering?",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Area mana saja yang dilayani untuk pengantaran?",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Bagaimana cara memesan catering nasi box?",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Apakah Salama Catering melayani pesanan harian?",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Bagaimana sistem pengiriman dan ongkirnya?",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Untuk acara apa saja nasi box Salama cocok dipesan?",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Selain nasi box, menu apa lagi yang tersedia?",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Apakah menu nasi box bisa di-custom sesuai kebutuhan acara?",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Berapa minimal pemesanan nasi box di Salama Catering?",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Apakah Salama Catering melayani pengiriman mendadak atau H-1?",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Pilihan Paket Nasi Kotak Hajatan Pernikahan yang Praktis dan Elegan",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Rekomendasi Menu Nasi Kotak Hajatan Tahlilan 40 Hari Enak & Berkah",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Nasi Box Buka Puasa Praktis & Enak untuk Acara Ramadhan",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Lauk Wajib Nasi Tumpeng Yang Bikin Santapan Makin Seru",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Nasi Kotak Ayam Goreng: Tradisi Kuliner Indonesia untuk Berbagai Acara",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Olahan Nasi Gurih untuk Tumpeng Selain Nasi Kuning",
+   "px": 20
+  }
+ ],
+ "nav": [
+  "HOME",
+  "ABOUT US",
+  "SERVICES",
+  "BLOG",
+  "CONTACT US",
+  "Toggle website search"
+ ],
+ "ctas": [
+  {
+   "text": "Lihat Layanan",
+   "bg": "rgba(163, 163, 163, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "100px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "Pesan Sekarang",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "100px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "Selengkapnya",
+   "bg": "rgba(163, 163, 163, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "100px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "Selengkapnya",
+   "bg": "rgba(163, 163, 163, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "100px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "Selengkapnya",
+   "bg": "rgba(163, 163, 163, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "100px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "Order Now",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "100px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "Kontak Cepat",
+   "bg": "rgba(163, 163, 163, 0)",
+   "color": "rgb(191, 143, 69)",
+   "radius": "100px",
+   "h": 44,
+   "above": false
+  },
+  {
+   "text": "Berapa harga catering nasi box di Salama Catering Bogor?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Di mana lokasi dapur Salama Catering?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Area mana saja yang dilayani untuk pengantaran?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Bagaimana cara memesan catering nasi box?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Apakah Salama Catering melayani pesanan harian?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Bagaimana sistem pengiriman dan ongkirnya?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Untuk acara apa saja nasi box Salama cocok dipesan?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Selain nasi box, menu apa lagi yang tersedia?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Apakah menu nasi box bisa di-custom sesuai kebutuhan acara?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Berapa minimal pemesanan nasi box di Salama Catering?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Apakah Salama Catering melayani pengiriman mendadak atau H-1",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 48,
+   "above": false
+  }
+ ],
+ "prices": [
+  "Rp 15 Ribu",
+  "Rp 450 Ribu",
+  "Rp15.000",
+  "Rp35.000"
+ ],
+ "forms": [],
+ "images": {
+  "count": 31,
+  "withAlt": 23,
+  "lazy": 8,
+  "svgInline": 0,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://salamacatering.com/wp-content/uploads/2020/05/nasi-kotak-sederhana-by-salama-catering-logo.png",
+    "w": 100,
+    "h": 54,
+    "alt": "catering nasi kotak by salama catering - logo"
+   },
+   {
+    "src": "https://salamacatering.com/wp-content/uploads/2020/05/katering-nasi-kotak-ayam-kecap-jakarta-salama-catering.jpg",
+    "w": 640,
+    "h": 640,
+    "alt": "katering nasi kotak ayam kecap jakarta salama catering"
+   },
+   {
+    "src": "https://salamacatering.com/wp-content/uploads/2021/03/aktifitas-salama-catering-nasi-box-jakarta.jpg",
+    "w": 640,
+    "h": 640,
+    "alt": "aktifitas salama catering nasi box jakarta"
+   },
+   {
+    "src": "https://salamacatering.com/wp-content/uploads/2020/05/katering-nasi-bos-kuning-jakarta-selatan-by-salama-catering.jpg",
+    "w": 640,
+    "h": 640,
+    "alt": "Nasi Kotak Jakarta"
+   },
+   {
+    "src": "https://salamacatering.com/wp-content/uploads/2020/05/katering-nasi-kotak-ayam-kecap-jakarta-salama-catering.jpg",
+    "w": 640,
+    "h": 640,
+    "alt": "katering nasi kotak ayam kecap jakarta salama catering"
+   },
+   {
+    "src": "https://salamacatering.com/wp-content/uploads/2021/03/aktifitas-salama-catering-nasi-box-jakarta.jpg",
+    "w": 640,
+    "h": 640,
+    "alt": "aktifitas salama catering nasi box jakarta"
+   },
+   {
+    "src": "https://salamacatering.com/wp-content/uploads/2020/05/nasi-kotak-sederhana-by-salama-catering-logo.png",
+    "w": 232,
+    "h": 124,
+    "alt": "catering nasi kotak by salama catering - logo"
+   },
+   {
+    "src": "https://salamacatering.com/wp-content/uploads/2020/05/divider_dark.png",
+    "w": 75,
+    "h": 25,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Special Elite",
+  "headingPx": 30,
+  "headingWeight": "400",
+  "headingTransform": "none",
+  "body": "Special Elite",
+  "bodyPx": 30,
+  "mono": [],
+  "ratio": 1
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(179, 107, 0)",
+  "primaryCta": "rgba(163, 163, 163, 0)"
+ },
+ "surface": {
+  "radii": [
+   "100px x7",
+   "4% x3",
+   "2px x1"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 182,
+  "cssAnimationRules": 40,
+  "keyframes": 36,
+  "keyframeNames": [
+   "fa-beat",
+   "fa-bounce",
+   "fa-fade",
+   "fa-beat-fade",
+   "fa-flip",
+   "fa-shake",
+   "fa-spin",
+   "fadeOut",
+   "bdpp-spin",
+   "BdppMoveUp",
+   "BdppMoveUp",
+   "spin"
+  ],
+  "transitionProps": [
+   "all x87",
+   "opacity x45",
+   "background x43",
+   "border-radius x42"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 1,
+  "libs": [
+   "Swiper"
+  ],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 1,
+  "hoverProbe": [
+   {
+    "el": "ABOUT US",
+    "changes": {
+     "color": [
+      "rgb(85, 85, 85)",
+      "rgb(212, 168, 134)"
+     ],
+     "borderColor": [
+      "rgb(85, 85, 85)",
+      "rgb(212, 168, 134)"
+     ]
+    },
+    "transition": "0.3s"
+   },
+   {
+    "el": "SERVICES",
+    "changes": {
+     "color": [
+      "rgb(85, 85, 85)",
+      "rgb(212, 168, 134)"
+     ],
+     "borderColor": [
+      "rgb(85, 85, 85)",
+      "rgb(212, 168, 134)"
+     ]
+    },
+    "transition": "0.3s"
+   },
+   {
+    "el": "BLOG",
+    "changes": {
+     "color": [
+      "rgb(85, 85, 85)",
+      "rgb(212, 168, 134)"
+     ],
+     "borderColor": [
+      "rgb(85, 85, 85)",
+      "rgb(212, 168, 134)"
+     ]
+    },
+    "transition": "0.3s"
+   },
+   {
+    "el": "CONTACT US",
+    "changes": {
+     "color": [
+      "rgb(85, 85, 85)",
+      "rgb(212, 168, 134)"
+     ],
+     "borderColor": [
+      "rgb(85, 85, 85)",
+      "rgb(212, 168, 134)"
+     ]
+    },
+    "transition": "0.3s"
+   },
+   {
+    "el": "Toggle website search",
+    "changes": {
+     "color": [
+      "rgb(85, 85, 85)",
+      "rgb(212, 168, 134)"
+     ],
+     "borderColor": [
+      "rgb(85, 85, 85)",
+      "rgb(212, 168, 134)"
+     ]
+    },
+    "transition": "0.3s"
+   },
+   {
+    "el": "Lihat Layanan",
+    "changes": {
+     "backgroundColor": [
+      "rgba(163, 163, 163, 0)",
+      "rgb(255, 255, 255)"
+     ],
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(0, 0, 0)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgba(255, 255, 255, 0)"
+     ]
+    },
+    "transition": "0.3s"
+   },
+   {
+    "el": "Pesan Sekarang",
+    "changes": {},
+    "transition": "0.3s"
+   },
+   {
+    "el": "Selengkapnya",
+    "changes": {
+     "backgroundColor": [
+      "rgba(163, 163, 163, 0)",
+      "rgb(255, 255, 255)"
+     ],
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(0, 0, 0)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgba(255, 255, 255, 0)"
+     ]
+    },
+    "transition": "0.3s"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 20,
+  "stickyBottom": false
+ }
+}

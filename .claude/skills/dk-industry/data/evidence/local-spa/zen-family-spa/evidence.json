@@ -1,0 +1,711 @@
+{
+ "url": "https://zenfamilyspa.com",
+ "slug": "zenfamilyspa-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Zen Family Spa & Reflexology | Oase Ketenangan Jiwa & Raga",
+ "description": "Rasakan ketenangan holistik khas Nusantara di Zen Family Spa & Reflexology. Layanan pijat tradisional, reflexology, hot stone therapy, dan body scrub premium di 10+ cabang seluruh Indonesia.",
+ "lang": "id",
+ "docHeight": 11372,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "section",
+   "cls": "relative min-h-[92vh] flex items-center justify-center overf",
+   "top": 101,
+   "height": 736,
+   "heading": "Reset Your Rhythm Find your ZEN",
+   "words": 60,
+   "images": 1,
+   "svgs": 5,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "relative py-12 md:py-16 bg-gradient-to-b from-[#25251F] via-",
+   "top": 837,
+   "height": 700,
+   "heading": "Penawaran Eksklusif Zen",
+   "words": 89,
+   "images": 1,
+   "svgs": 2,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "py-24 sm:py-32 bg-[#F8F5F1] relative font-sans",
+   "top": 1537,
+   "height": 1310,
+   "heading": "Tiga Pilar Keheningan Zen",
+   "words": 146,
+   "images": 1,
+   "svgs": 5,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "py-24 sm:py-32 bg-[#F4EFEB] border-y border-[#E5DACB]/50 rel",
+   "top": 2847,
+   "height": 3754,
+   "heading": "Ritual Relaksasi Holistik",
+   "words": 737,
+   "images": 13,
+   "svgs": 53,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 17
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "py-24 sm:py-32 bg-[#F8F5F1] relative font-sans",
+   "top": 6601,
+   "height": 2294,
+   "heading": "Temukan Cabang Zen Terdekat",
+   "words": 347,
+   "images": 0,
+   "svgs": 60,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 18
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "py-24 sm:py-32 bg-[#F8F5F1]",
+   "top": 8895,
+   "height": 1090,
+   "heading": "Keheningan Yang Menyambut Anda",
+   "words": 156,
+   "images": 6,
+   "svgs": 7,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "py-24 sm:py-32 bg-[#F4EFEB] border-t border-[#E5DACB]/60",
+   "top": 9985,
+   "height": 945,
+   "heading": "Kisah Relaksasi Dari Hati",
+   "words": 77,
+   "images": 4,
+   "svgs": 19,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 3
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Reset Your Rhythm Find your ZEN",
+   "px": 72
+  },
+  {
+   "tag": "h2",
+   "text": "Penawaran Eksklusif Zen",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "Coming Soon",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "Tiga Pilar Keheningan Zen",
+   "px": 48
+  },
+  {
+   "tag": "h3",
+   "text": "Tiga Pilar Keheningan Zen",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "Ritual Relaksasi Holistik",
+   "px": 48
+  },
+  {
+   "tag": "h3",
+   "text": "Secluded Relaxation Massage 90'",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Foot and Shoulder 100'",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Hot Stone Massage 120'",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "The Royal Touch 100'",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Indulgence Foot Relaxing 60'",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Relaxing Sport Massage 90'",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Hot Stone Reflexy 90'",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Back Release Massage 75'",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Foot Yoga Reflexology 100'",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Zensation Thai Massage 90'",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Boreh Bali",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Foot Reflexy Therapy 90'",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Secluded Relaxation Massage 60'",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Temukan Cabang Zen Terdekat",
+   "px": 48
+  },
+  {
+   "tag": "h3",
+   "text": "ZEN SUKAJADI",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "ZEN SURYA SUMANTRI",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "ZEN GUNAWARMAN",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "ZEN PAKUBUWONO",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "ZEN PALU",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "ZEN BALI",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "ZEN DEPOK",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "ZEN MAKASSAR",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "ZEN MEKARWANGI",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "ZEN KOTA BARU PARAHYANGAN",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Keheningan Yang Menyambut Anda",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "Kisah Relaksasi Dari Hati",
+   "px": 48
+  }
+ ],
+ "nav": [
+  "ZEN FAMILY SPA & REFLEXOLOGY",
+  "Filosofi",
+  "Layanan",
+  "Cabang",
+  "Galeri",
+  "Ulasan",
+  "CARI CABANG"
+ ],
+ "ctas": [
+  {
+   "text": "ID",
+   "bg": "rgb(136, 157, 53)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "9999px",
+   "h": 25,
+   "above": true
+  },
+  {
+   "text": "EN",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(113, 113, 99)",
+   "radius": "9999px",
+   "h": 25,
+   "above": true
+  },
+  {
+   "text": "Masuk Member",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(60, 60, 50)",
+   "radius": "9999px",
+   "h": 34,
+   "above": true
+  },
+  {
+   "text": "Semua Perawatan",
+   "bg": "rgb(136, 157, 53)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "9999px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "Pijat Tubuh (Body)",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(113, 113, 99)",
+   "radius": "9999px",
+   "h": 42,
+   "above": true
+  },
+  {
+   "text": "Refleksi Kaki (Reflexology)",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(113, 113, 99)",
+   "radius": "9999px",
+   "h": 42,
+   "above": true
+  },
+  {
+   "text": "Perawatan Tambahan",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(113, 113, 99)",
+   "radius": "9999px",
+   "h": 42,
+   "above": true
+  },
+  {
+   "text": "CABANG PENYEDIA (10)",
+   "bg": "rgb(248, 245, 241)",
+   "color": "rgb(60, 60, 50)",
+   "radius": "12px",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "CABANG PENYEDIA (10)",
+   "bg": "rgb(248, 245, 241)",
+   "color": "rgb(60, 60, 50)",
+   "radius": "12px",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "CABANG PENYEDIA (10)",
+   "bg": "rgb(248, 245, 241)",
+   "color": "rgb(60, 60, 50)",
+   "radius": "12px",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "CABANG PENYEDIA (10)",
+   "bg": "rgb(248, 245, 241)",
+   "color": "rgb(60, 60, 50)",
+   "radius": "12px",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "CABANG PENYEDIA (10)",
+   "bg": "rgb(248, 245, 241)",
+   "color": "rgb(60, 60, 50)",
+   "radius": "12px",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "CABANG PENYEDIA (10)",
+   "bg": "rgb(248, 245, 241)",
+   "color": "rgb(60, 60, 50)",
+   "radius": "12px",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "CABANG PENYEDIA (10)",
+   "bg": "rgb(248, 245, 241)",
+   "color": "rgb(60, 60, 50)",
+   "radius": "12px",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "CABANG PENYEDIA (10)",
+   "bg": "rgb(248, 245, 241)",
+   "color": "rgb(60, 60, 50)",
+   "radius": "12px",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "CABANG PENYEDIA (10)",
+   "bg": "rgb(248, 245, 241)",
+   "color": "rgb(60, 60, 50)",
+   "radius": "12px",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "CABANG PENYEDIA (10)",
+   "bg": "rgb(248, 245, 241)",
+   "color": "rgb(60, 60, 50)",
+   "radius": "12px",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "CABANG PENYEDIA (9)",
+   "bg": "rgb(248, 245, 241)",
+   "color": "rgb(60, 60, 50)",
+   "radius": "12px",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "CABANG PENYEDIA (10)",
+   "bg": "rgb(248, 245, 241)",
+   "color": "rgb(60, 60, 50)",
+   "radius": "12px",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "CABANG PENYEDIA (10)",
+   "bg": "rgb(248, 245, 241)",
+   "color": "rgb(60, 60, 50)",
+   "radius": "12px",
+   "h": 38,
+   "above": false
+  },
+  {
+   "text": "Semua Kota",
+   "bg": "rgb(136, 157, 53)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "9999px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "Bandung",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(113, 113, 99)",
+   "radius": "9999px",
+   "h": 38,
+   "above": false
+  },
+  {
+   "text": "Jakarta Selatan",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(113, 113, 99)",
+   "radius": "9999px",
+   "h": 38,
+   "above": false
+  },
+  {
+   "text": "Palu",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(113, 113, 99)",
+   "radius": "9999px",
+   "h": 38,
+   "above": false
+  },
+  {
+   "text": "Bali",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(113, 113, 99)",
+   "radius": "9999px",
+   "h": 38,
+   "above": false
+  },
+  {
+   "text": "Depok",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(113, 113, 99)",
+   "radius": "9999px",
+   "h": 38,
+   "above": false
+  },
+  {
+   "text": "Makassar",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(113, 113, 99)",
+   "radius": "9999px",
+   "h": 38,
+   "above": false
+  },
+  {
+   "text": "Bandung Barat",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(113, 113, 99)",
+   "radius": "9999px",
+   "h": 38,
+   "above": false
+  },
+  {
+   "text": "LIHAT FASILITAS CABANG",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(136, 157, 53)",
+   "radius": "12px",
+   "h": 38,
+   "above": false
+  },
+  {
+   "text": "LIHAT FASILITAS CABANG",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(136, 157, 53)",
+   "radius": "12px",
+   "h": 38,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 28,
+  "withAlt": 28,
+  "lazy": 3,
+  "svgInline": 164,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://zenfamilyspa.com/assets/logo.png",
+    "w": 40,
+    "h": 40,
+    "alt": "Zen Family Spa Logo"
+   },
+   {
+    "src": "https://zenfamilyspa.com/assets/gallery/carousel(1).jpg",
+    "w": 1344,
+    "h": 773,
+    "alt": "Suasana Tenang Zen Family Spa"
+   },
+   {
+    "src": "https://ihdlwogvjfgawgsalgng.supabase.co/storage/v1/object/public/web-news-promo/banners/promo_1793768223783_pjdfd8.jpg",
+    "w": 708,
+    "h": 443,
+    "alt": "Coming Soon"
+   },
+   {
+    "src": "https://zenfamilyspa.com/assets/gallery/carousel(2).jpg",
+    "w": 576,
+    "h": 720,
+    "alt": "Perawatan Tradisional Zen"
+   },
+   {
+    "src": "https://ihdlwogvjfgawgsalgng.supabase.co/storage/v1/object/public/web-services/services/zen-srv-massage-royal-1793700806296.jpg",
+    "w": 382,
+    "h": 224,
+    "alt": "Secluded Relaxation Massage 90'"
+   },
+   {
+    "src": "https://ihdlwogvjfgawgsalgng.supabase.co/storage/v1/object/public/web-services/services/zen-srv-footandshoulder-1793701404647.jpg",
+    "w": 382,
+    "h": 224,
+    "alt": "Foot and Shoulder 100'"
+   },
+   {
+    "src": "https://ihdlwogvjfgawgsalgng.supabase.co/storage/v1/object/public/web-services/services/zen-srv-massage-hotstone-1793611733085.jpg",
+    "w": 382,
+    "h": 224,
+    "alt": "Hot Stone Massage 120'"
+   },
+   {
+    "src": "https://ihdlwogvjfgawgsalgng.supabase.co/storage/v1/object/public/web-services/services/zen-srv-reflex-meridian-1793702023880.JPG",
+    "w": 382,
+    "h": 224,
+    "alt": "The Royal Touch 100'"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Playfair Display",
+  "headingPx": 72,
+  "headingWeight": "400",
+  "headingTransform": "none",
+  "body": "Plus Jakarta Sans",
+  "bodyPx": 18,
+  "mono": [],
+  "ratio": 4
+ },
+ "colors": {
+  "bodyBg": "rgb(248, 245, 241)",
+  "bodyText": "rgb(60, 60, 50)",
+  "link": "rgb(136, 157, 53)",
+  "primaryCta": "rgb(136, 157, 53)"
+ },
+ "surface": {
+  "radii": [
+   "12px x33",
+   "9999px x26",
+   "16px x2"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0 x6"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 3,
+  "cssAnimationRules": 5,
+  "keyframes": 5,
+  "keyframeNames": [
+   "bounce",
+   "ping",
+   "pulse",
+   "spin",
+   "fadeIn"
+  ],
+  "transitionProps": [
+   "opacity x2",
+   "transform x2",
+   "color x1",
+   "background-color x1"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 1,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 1,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "Filosofi",
+    "changes": {
+     "color": [
+      "rgb(60, 60, 50)",
+      "rgb(136, 157, 53)"
+     ]
+    },
+    "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0."
+   },
+   {
+    "el": "Layanan",
+    "changes": {},
+    "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0."
+   },
+   {
+    "el": "Cabang",
+    "changes": {
+     "color": [
+      "rgb(60, 60, 50)",
+      "rgb(136, 157, 53)"
+     ]
+    },
+    "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0."
+   },
+   {
+    "el": "Galeri",
+    "changes": {
+     "color": [
+      "rgb(60, 60, 50)",
+      "rgb(136, 157, 53)"
+     ]
+    },
+    "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0."
+   },
+   {
+    "el": "Ulasan",
+    "changes": {
+     "color": [
+      "rgb(60, 60, 50)",
+      "rgb(136, 157, 53)"
+     ]
+    },
+    "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0."
+   },
+   {
+    "el": "ID",
+    "changes": {},
+    "transition": "0.15s cubic-bezier(0.4, 0, 0.2, 1)"
+   },
+   {
+    "el": "EN",
+    "changes": {
+     "color": [
+      "rgb(113, 113, 99)",
+      "rgb(60, 60, 50)"
+     ]
+    },
+    "transition": "0.15s cubic-bezier(0.4, 0, 0.2, 1)"
+   },
+   {
+    "el": "Masuk Member",
+    "changes": {
+     "borderColor": [
+      "rgb(210, 192, 167)",
+      "rgb(136, 157, 53)"
+     ]
+    },
+    "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0."
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 30,
+  "stickyBottom": false
+ }
+}

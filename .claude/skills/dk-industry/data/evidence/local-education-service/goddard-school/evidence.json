@@ -1,0 +1,481 @@
+{
+ "url": "https://www.goddardschool.com",
+ "slug": "www-goddardschool-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Preschool & Daycare | Early Childhood Education | The Goddard School",
+ "description": "Discover exceptional early childhood education at The Goddard School. Quality daycare, preschool and education programs focused on your child's development.",
+ "lang": "en",
+ "docHeight": 6533,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "section",
+   "cls": "spz-hero",
+   "top": 96,
+   "height": 600,
+   "heading": "Where their best begins.",
+   "words": 29,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 1,
+   "tag": "footer",
+   "cls": "gsi-footer",
+   "top": 6081,
+   "height": 405,
+   "heading": "Let's Stay in Touch!",
+   "words": 80,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 17,
+   "buttons": 2
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Where their best begins.",
+   "px": 64
+  },
+  {
+   "tag": "h2",
+   "text": "Children learn best when their curiosity has somewhere to go.",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "Explore Our Classrooms",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "Your Goddard Village",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "Let's Stay in Touch!",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Connect with Us!",
+   "px": 18
+  }
+ ],
+ "nav": [
+  "Franchising"
+ ],
+ "ctas": [
+  {
+   "text": "Find a School",
+   "bg": "rgb(0, 119, 207)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "48px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "The Goddard Difference",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 40, 85)",
+   "radius": "0px",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "Classroom Experience",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 40, 85)",
+   "radius": "0px",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "The Goddard Village",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 40, 85)",
+   "radius": "0px",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "About",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 40, 85)",
+   "radius": "0px",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "Find a School Near You",
+   "bg": "rgb(165, 231, 229)",
+   "color": "rgb(0, 40, 85)",
+   "radius": "28px",
+   "h": 56,
+   "above": true
+  },
+  {
+   "text": "or Use Current Location",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 24,
+   "above": true
+  },
+  {
+   "text": "Discover the Goddard Difference",
+   "bg": "rgb(0, 40, 85)",
+   "color": "rgb(165, 231, 229)",
+   "radius": "48px",
+   "h": 56,
+   "above": true
+  },
+  {
+   "text": "Read More Reviews",
+   "bg": "rgb(0, 40, 85)",
+   "color": "rgb(165, 231, 229)",
+   "radius": "48px",
+   "h": 56,
+   "above": true
+  },
+  {
+   "text": "Learn More",
+   "bg": "rgb(243, 230, 205)",
+   "color": "rgb(0, 40, 85)",
+   "radius": "48px",
+   "h": 56,
+   "above": false
+  },
+  {
+   "text": "Use Current Location",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "48px",
+   "h": 24,
+   "above": false
+  },
+  {
+   "text": "Learn More",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 119, 207)",
+   "radius": "48px",
+   "h": 24,
+   "above": false
+  },
+  {
+   "text": "Learn More",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 119, 207)",
+   "radius": "48px",
+   "h": 24,
+   "above": false
+  },
+  {
+   "text": "Watch Recording",
+   "bg": "rgb(0, 40, 85)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "48px",
+   "h": 56,
+   "above": false
+  },
+  {
+   "text": "1",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 16,
+   "above": false
+  },
+  {
+   "text": "2",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 16,
+   "above": false
+  },
+  {
+   "text": "3",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 16,
+   "above": false
+  },
+  {
+   "text": "4",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 16,
+   "above": false
+  },
+  {
+   "text": "5",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 16,
+   "above": false
+  },
+  {
+   "text": "6",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 16,
+   "above": false
+  },
+  {
+   "text": "Join Our Village",
+   "bg": "rgb(0, 40, 85)",
+   "color": "rgb(165, 231, 229)",
+   "radius": "48px",
+   "h": 56,
+   "above": false
+  },
+  {
+   "text": "Sign Up",
+   "bg": "rgb(165, 231, 229)",
+   "color": "rgb(0, 40, 85)",
+   "radius": "0px 48px 48px 0px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "BACK TO TOP",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "48px",
+   "h": 49,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "search",
+     "name": "spz-midpage-mirror",
+     "ph": "Enter address, city, state or zip",
+     "label": "Enter address, city, state or zip",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": ""
+  },
+  {
+   "fields": [
+    {
+     "type": "email",
+     "name": "Email Address",
+     "ph": "Email Address",
+     "label": "Email Address",
+     "inputmode": "",
+     "required": true
+    }
+   ],
+   "action": ""
+  }
+ ],
+ "images": {
+  "count": 27,
+  "withAlt": 17,
+  "lazy": 9,
+  "svgInline": 24,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://www.goddardschool.com/content/dam/gsi/header/goddard-school-brand-site.svg",
+    "w": 145,
+    "h": 50,
+    "alt": "Goddard Home Page "
+   },
+   {
+    "src": "https://www.goddardschool.com/etc.clientlibs/gsi/clientlibs/clientlib-site/resources/images/icon-location-marker-white.svg",
+    "w": 17,
+    "h": 22,
+    "alt": ""
+   },
+   {
+    "src": "https://res.cloudinary.com/spiralyze/image/upload/f_svg/v1791445456/thegoddardschool/1006/frame_2147217497.svg",
+    "w": 113,
+    "h": 18,
+    "alt": "Google rating"
+   },
+   {
+    "src": "https://res.cloudinary.com/spiralyze/image/upload/f_svg/v1789736354/thegoddardschool/1006/bold__map__location__gps.svg",
+    "w": 24,
+    "h": 24,
+    "alt": ""
+   },
+   {
+    "src": "https://res.cloudinary.com/spiralyze/image/upload/f_auto,q_auto,c_limit,w_720/thegoddardschool/1006/hero-img-desktop_1.webp",
+    "w": 640,
+    "h": 600,
+    "alt": "A parent and child arriving at school, a girl in a classroom, and a baby playing"
+   },
+   {
+    "src": "https://s7d1.scene7.com/is/image/goddardsysinc/ExtraordinaryAwaits_Fall2025_HR_073?qlt=85&wid=500&ts=1794949746456&dpr=off",
+    "w": 492,
+    "h": 329,
+    "alt": "Child playing in classroom"
+   },
+   {
+    "src": "https://s7d1.scene7.com/is/image/goddardsysinc/GS24_WOL_4-5_SoloWithTeacher_Snowflakes_0223_HR-1?qlt=85&wid=300&ts=1747771716196&dpr=off",
+    "w": 248,
+    "h": 186,
+    "alt": ""
+   },
+   {
+    "src": "https://s7d1.scene7.com/is/image/goddardsysinc/GS24_ExtraordinaryAwaits_4-5_Group_P1A2100-1?qlt=85&wid=300&ts=1747771716166&dpr=off",
+    "w": 248,
+    "h": 186,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Mackinac",
+  "headingPx": 64,
+  "headingWeight": "400",
+  "headingTransform": "none",
+  "body": "Quicksand",
+  "bodyPx": 14,
+  "mono": [],
+  "ratio": 4.6
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(0, 40, 85)",
+  "link": "rgb(0, 119, 207)",
+  "primaryCta": "rgb(0, 119, 207)"
+ },
+ "surface": {
+  "radii": [
+   "28px x24",
+   "20px x15",
+   "0px 0px 20px 20px x11",
+   "48px x9"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0.25) 0px 4px 4px 0px x3"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 52,
+  "cssAnimationRules": 11,
+  "keyframes": 14,
+  "keyframeNames": [
+   "cmp-search__loading-indicator-spin",
+   "fadeIn",
+   "fadeIn",
+   "fadeInRight",
+   "fadeInRight",
+   "fadeInLeft",
+   "fadeInLeft",
+   "fadeOut",
+   "fadeOut",
+   "spin",
+   "spin",
+   "cmp-search__loading-indicator-spin"
+  ],
+  "transitionProps": [
+   "opacity x14",
+   "background-color x12",
+   "transform x12",
+   "none x11"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 1,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 2,
+  "hoverProbe": [
+   {
+    "el": "A.navbar-brand",
+    "changes": {
+     "color": [
+      "rgb(0, 119, 207)",
+      "rgb(0, 75, 131)"
+     ],
+     "borderColor": [
+      "rgb(0, 119, 207)",
+      "rgb(0, 75, 131)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Find a School",
+    "changes": {
+     "borderColor": [
+      "rgb(0, 40, 85)",
+      "rgb(0, 64, 136)"
+     ]
+    },
+    "transition": "color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s "
+   },
+   {
+    "el": "The Goddard Difference",
+    "changes": {},
+    "transition": "color 0.3s"
+   },
+   {
+    "el": "Classroom Experience",
+    "changes": {},
+    "transition": "color 0.3s"
+   },
+   {
+    "el": "The Goddard Village",
+    "changes": {},
+    "transition": "color 0.3s"
+   },
+   {
+    "el": "About",
+    "changes": {},
+    "transition": "color 0.3s"
+   },
+   {
+    "el": "Franchising",
+    "changes": {},
+    "transition": "color 0.3s"
+   },
+   {
+    "el": "Find a School Near You",
+    "changes": {
+     "backgroundColor": [
+      "rgb(165, 231, 229)",
+      "rgb(0, 119, 207)"
+     ],
+     "color": [
+      "rgb(0, 40, 85)",
+      "rgb(255, 255, 255)"
+     ],
+     "borderColor": [
+      "rgb(0, 40, 85)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "0.2s"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 40,
+  "stickyBottom": false
+ }
+}

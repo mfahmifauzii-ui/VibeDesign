@@ -1,0 +1,426 @@
+{
+ "url": "https://www.excelso-coffee.com",
+ "slug": "www-excelso-coffee-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Excelso Coffee",
+ "description": "",
+ "lang": "en",
+ "docHeight": 7054,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "nav",
+   "cls": "fixed top-0 w-full bg-black z-40 py-3",
+   "top": 2408,
+   "height": 80,
+   "heading": "",
+   "words": 11,
+   "images": 1,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 6,
+   "buttons": 2
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "bg-black",
+   "top": 0,
+   "height": 6958,
+   "heading": "Experience",
+   "words": 411,
+   "images": 70,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 19
+  },
+  {
+   "i": 2,
+   "tag": "footer",
+   "cls": "fade-up",
+   "top": 6958,
+   "height": 96,
+   "heading": "",
+   "words": 9,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Experience",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "The Finest Indonesian Coffee",
+   "px": 60
+  },
+  {
+   "tag": "h2",
+   "text": "10 Variants",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Aroma Locked",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "110++ Outlets",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Our legacy is deeply rooted in Indonesia's coffee heritage",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Beyond coffee, we are a place where friends meet, ideas spark, and memories are made.",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Here's how it's all started",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "The Beginning",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Promo of The Month - Only This September",
+   "px": 19
+  },
+  {
+   "tag": "h2",
+   "text": "Discover Our Signature Creations",
+   "px": 19
+  },
+  {
+   "tag": "h2",
+   "text": "Bring Home the Excelso Experience",
+   "px": 19
+  },
+  {
+   "tag": "h2",
+   "text": "What they say about",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "What new in",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "Brewing Soon @Menara Mandiri",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "DekayuExcelso",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Excelso is opened @setiabudione!",
+   "px": 18
+  }
+ ],
+ "nav": [
+  "Home",
+  "About Us ▼",
+  "Outlet",
+  "Explore ▼",
+  "News",
+  "Membership",
+  "Download App"
+ ],
+ "ctas": [
+  {
+   "text": "Download App",
+   "bg": "rgb(0, 116, 129)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3.35544e+07px",
+   "h": 48,
+   "above": true
+  },
+  {
+   "text": "See Excelso Beans",
+   "bg": "rgb(0, 116, 129)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "10px",
+   "h": 48,
+   "above": true
+  },
+  {
+   "text": "1991",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(207, 179, 105)",
+   "radius": "0px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "2000",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "oklch(0.707 0.022 261.325)",
+   "radius": "0px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "2010",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "oklch(0.707 0.022 261.325)",
+   "radius": "0px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "2012",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "oklch(0.707 0.022 261.325)",
+   "radius": "0px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "2016",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "oklch(0.707 0.022 261.325)",
+   "radius": "0px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "2024",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "oklch(0.707 0.022 261.325)",
+   "radius": "0px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "2025",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "oklch(0.707 0.022 261.325)",
+   "radius": "0px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "See More",
+   "bg": "rgb(0, 116, 129)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "10px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "See More",
+   "bg": "rgb(0, 116, 129)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "10px",
+   "h": 48,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 53,
+  "withAlt": 47,
+  "lazy": 41,
+  "svgInline": 3,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://www.excelso-coffee.com/images/logo.png",
+    "w": 56,
+    "h": 56,
+    "alt": "Excelso Logo"
+   },
+   {
+    "src": "https://www.excelso-coffee.com/_astro/hero.d8aiPkcM_1BCjAX.webp",
+    "w": 1280,
+    "h": 800,
+    "alt": "Coffee Background"
+   },
+   {
+    "src": "https://www.excelso-coffee.com/_astro/coffee-beans.D9oUVYIb_CFkAh.webp",
+    "w": 1280,
+    "h": 491,
+    "alt": "Coffee Beans Decor"
+   },
+   {
+    "src": "https://www.excelso-coffee.com/_astro/halal.HQ34kcKy_tH4kN.webp",
+    "w": 160,
+    "h": 98,
+    "alt": "Halal Certification"
+   },
+   {
+    "src": "https://www.excelso-coffee.com/_astro/background-beans-dark.ww0dtC0b_Z183AzC.webp",
+    "w": 1280,
+    "h": 1409,
+    "alt": "Coffee Background"
+   },
+   {
+    "src": "https://www.excelso-coffee.com/_astro/bg-blue-wall.BRKgLYm__Z4EdsM.webp",
+    "w": 1280,
+    "h": 112,
+    "alt": "Background Blue Wall"
+   },
+   {
+    "src": "https://www.excelso-coffee.com/_astro/sulotco1.B03rC9OR_Z2kDzRM.webp",
+    "w": 384,
+    "h": 256,
+    "alt": "Coffee Farm"
+   },
+   {
+    "src": "https://www.excelso-coffee.com/_astro/sulotco2.DbOPU3Lg_Z2ojboy.webp",
+    "w": 384,
+    "h": 256,
+    "alt": "Coffee Processing"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "ui-serif",
+  "headingPx": 48,
+  "headingWeight": "400",
+  "headingTransform": "none",
+  "body": "Inter",
+  "bodyPx": 10,
+  "mono": [],
+  "ratio": 4.8
+ },
+ "colors": {
+  "bodyBg": "oklch(1 0 0)",
+  "bodyText": "oklch(0.145 0 0)",
+  "link": "oklch(0.145 0 0)",
+  "primaryCta": "rgb(0, 116, 129)"
+ },
+ "surface": {
+  "radii": [
+   "10px x23",
+   "14px x13",
+   "3.35544e+07px x3",
+   "16px x3"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0 x32"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 4,
+  "cssAnimationRules": 0,
+  "keyframes": 2,
+  "keyframeNames": [
+   "enter",
+   "exit"
+  ],
+  "transitionProps": [
+   "transform x4",
+   "opacity x2"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 1,
+  "libs": [
+   "AOS"
+  ],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 7,
+  "hoverProbe": [
+   {
+    "el": "A.w-14 h-14",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Home",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "About Us\n▼",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "oklab(0.999994 0.0000455678 0.0000200868 / 0.1)"
+     ]
+    },
+    "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0."
+   },
+   {
+    "el": "Our History",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "oklab(0.999994 0.0000455678 0.0000200868 / 0.1)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Our Office",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "oklab(0.999994 0.0000455678 0.0000200868 / 0.1)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Outlet",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "oklab(0.999994 0.0000455678 0.0000200868 / 0.1)"
+     ]
+    },
+    "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0."
+   },
+   {
+    "el": "Explore\n▼",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "oklab(0.999994 0.0000455678 0.0000200868 / 0.1)"
+     ]
+    },
+    "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0."
+   },
+   {
+    "el": "Our Menu",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "oklab(0.999994 0.0000455678 0.0000200868 / 0.1)"
+     ]
+    },
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 30,
+  "stickyBottom": false
+ }
+}

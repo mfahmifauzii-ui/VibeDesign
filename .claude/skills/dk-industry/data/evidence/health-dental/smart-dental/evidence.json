@@ -1,0 +1,461 @@
+{
+ "url": "https://smartdental.co.id",
+ "slug": "smartdental-co-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Smart Dental Care - Smart Dental",
+ "description": "SMART Dental berlokasi di area Jakarta, Tangerang dan Batam. Didukung dokter gigi terstandarisasi. #1 Stop Dental Solution",
+ "lang": "en-US",
+ "docHeight": 8610,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "header-one wpex-z-sticky header-full-width fixed-scroll has-",
+   "top": 0,
+   "height": 73,
+   "heading": "",
+   "words": 7,
+   "images": 1,
+   "svgs": 5,
+   "bgImage": false,
+   "cards": 6,
+   "buttons": 1
+  },
+  {
+   "i": 1,
+   "tag": "footer",
+   "cls": "site-footer wpex-surface-dark wpex-link-decoration-vars-none",
+   "top": 8091,
+   "height": 456,
+   "heading": "",
+   "words": 43,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 13,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "About Us",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Who We Are",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Layanan Smart Dental Care",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Promo Smart Dental Care",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Pasang Behel (Dental Braces) Hanya Rp4,9 Juta + Gratis Scaling GBT Airflow!",
+   "px": 17
+  },
+  {
+   "tag": "h2",
+   "text": "Dealsember #SemuaBisaSenyum: Banyak Promo Akhir Tahun untuk Keluarga!",
+   "px": 17
+  },
+  {
+   "tag": "h2",
+   "text": "Rawat Gigi Lebih Hemat: Diskon hingga 35% & Whitening Cuma Rp699K!",
+   "px": 17
+  },
+  {
+   "tag": "h2",
+   "text": "SPESIAL MERCHANDISE DARI SMART DENTAL",
+   "px": 17
+  },
+  {
+   "tag": "h2",
+   "text": "Invisalign Takeover Hanya Rp28 Juta & Scaling Khusus Pelajar/Karyawan Rp199K!",
+   "px": 17
+  },
+  {
+   "tag": "h2",
+   "text": "Promo Spesial Akhir Tahun: Gratis Check-Up hingga Paket Veneer & Whitening!",
+   "px": 17
+  },
+  {
+   "tag": "h2",
+   "text": "Pasang Behel (Dental Braces) Hanya Rp4,9 Juta + Gratis Scaling GBT Airflow!",
+   "px": 17
+  },
+  {
+   "tag": "h2",
+   "text": "Dealsember #SemuaBisaSenyum: Banyak Promo Akhir Tahun untuk Keluarga!",
+   "px": 17
+  },
+  {
+   "tag": "h2",
+   "text": "Rawat Gigi Lebih Hemat: Diskon hingga 35% & Whitening Cuma Rp699K!",
+   "px": 17
+  },
+  {
+   "tag": "h2",
+   "text": "SPESIAL MERCHANDISE DARI SMART DENTAL",
+   "px": 17
+  },
+  {
+   "tag": "h2",
+   "text": "Invisalign Takeover Hanya Rp28 Juta & Scaling Khusus Pelajar/Karyawan Rp199K!",
+   "px": 17
+  },
+  {
+   "tag": "h2",
+   "text": "Promo Spesial Akhir Tahun: Gratis Check-Up hingga Paket Veneer & Whitening!",
+   "px": 17
+  },
+  {
+   "tag": "h2",
+   "text": "Pasang Behel (Dental Braces) Hanya Rp4,9 Juta + Gratis Scaling GBT Airflow!",
+   "px": 17
+  },
+  {
+   "tag": "h2",
+   "text": "Dealsember #SemuaBisaSenyum: Banyak Promo Akhir Tahun untuk Keluarga!",
+   "px": 17
+  },
+  {
+   "tag": "h2",
+   "text": "Patients Story",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Keselamatan Dan Kenyamanan Pasien Adalah Prioritas Kami",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "1.Sterilisasi Alat Medis yang Ketat",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "2. Penggunaan Alat Pelindung Diri (APD)",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "3. Teknologi Mutakhir",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "4. Tim Profesional yang Terlatih",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Our Gallery",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Frequently Asked Questions",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Apa saja perawatan yang tersedia di Smart Dental?",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Di mana saja lokasi dari klinik gigi Smart Dental?",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Apakah saya perlu melakukan pemesanan terlebih dahulu sebelum kedatangan ke klinik?",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Kapan jam operasional Smart Dental berlangsung?",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Berapa harga perawatan gigi di Smart Dental?",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Apakah ada promo untuk perawatan di Smart Dental?",
+   "px": 16
+  }
+ ],
+ "nav": [
+  "Tentang Kami",
+  "Layanan",
+  "Dokter",
+  "Promo",
+  "Contact",
+  "Artikel"
+ ],
+ "ctas": [
+  {
+   "text": "previous slide",
+   "bg": "rgba(0, 0, 0, 0.3)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 60,
+   "above": false
+  },
+  {
+   "text": "next slide",
+   "bg": "rgba(0, 0, 0, 0.3)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 60,
+   "above": false
+  }
+ ],
+ "prices": [
+  "Rp4,9 Juta",
+  "Rp699K",
+  "Rp28 Juta",
+  "Rp199K"
+ ],
+ "forms": [],
+ "images": {
+  "count": 78,
+  "withAlt": 30,
+  "lazy": 17,
+  "svgInline": 38,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://smartdental.co.id/wp-content/uploads/2024/11/Asset-10-1.png",
+    "w": 130,
+    "h": 41,
+    "alt": ""
+   },
+   {
+    "src": "https://smartdental.co.id/wp-content/uploads/2026/06/ChatGPT-Image-Jun-12-2026-02_19_52-PM_cr-1536x169.jpg",
+    "w": 1280,
+    "h": 130,
+    "alt": ""
+   },
+   {
+    "src": "https://smartdental.co.id/wp-content/uploads/2024/12/2.png",
+    "w": 525,
+    "h": 525,
+    "alt": ""
+   },
+   {
+    "src": "https://smartdental.co.id/wp-content/uploads/2024/12/1.png",
+    "w": 525,
+    "h": 525,
+    "alt": ""
+   },
+   {
+    "src": "https://smartdental.co.id/wp-content/uploads/2024/12/3.png",
+    "w": 525,
+    "h": 525,
+    "alt": ""
+   },
+   {
+    "src": "https://smartdental.co.id/wp-content/uploads/2024/12/5.png",
+    "w": 525,
+    "h": 525,
+    "alt": ""
+   },
+   {
+    "src": "https://smartdental.co.id/wp-content/uploads/2024/12/4.png",
+    "w": 525,
+    "h": 525,
+    "alt": ""
+   },
+   {
+    "src": "https://smartdental.co.id/wp-content/uploads/2024/10/logo-healthway-300x300.png",
+    "w": 178,
+    "h": 178,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Montserrat",
+  "headingPx": 32,
+  "headingWeight": "600",
+  "headingTransform": "none",
+  "body": "Comfortaa",
+  "bodyPx": 16,
+  "mono": [],
+  "ratio": 2
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(68, 68, 68)",
+  "link": "rgb(153, 196, 199)",
+  "primaryCta": "rgba(0, 0, 0, 0.3)"
+ },
+ "surface": {
+  "radii": [
+   "9999px x6",
+   "3px x4"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0.05) 0px 0px 0px 1px x2"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 167,
+  "cssAnimationRules": 116,
+  "keyframes": 197,
+  "keyframeNames": [
+   "progress-bar-stripes",
+   "load7",
+   "wpb_ttb",
+   "wpb_btt",
+   "wpb_ltr",
+   "wpb_rtl",
+   "wpb_appear",
+   "vc_woo-add-cart-load",
+   "tp-rotateplane",
+   "tp-fade-in",
+   "tp-rotate",
+   "wpex-spin"
+  ],
+  "transitionProps": [
+   "all x68",
+   "opacity x33",
+   "transform x22",
+   "color x12"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 2,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 32,
+  "hoverProbe": [
+   {
+    "el": "Tentang Kami",
+    "changes": {
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(244, 204, 188)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(244, 204, 188)"
+     ]
+    },
+    "transition": "color, background-color"
+   },
+   {
+    "el": "Layanan",
+    "changes": {
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(244, 204, 188)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(244, 204, 188)"
+     ]
+    },
+    "transition": "color, background-color"
+   },
+   {
+    "el": "Dokter",
+    "changes": {
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(244, 204, 188)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(244, 204, 188)"
+     ]
+    },
+    "transition": "color, background-color"
+   },
+   {
+    "el": "Promo",
+    "changes": {
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(244, 204, 188)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(244, 204, 188)"
+     ]
+    },
+    "transition": "color, background-color"
+   },
+   {
+    "el": "Contact",
+    "changes": {
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(244, 204, 188)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(244, 204, 188)"
+     ]
+    },
+    "transition": "color, background-color"
+   },
+   {
+    "el": "Artikel",
+    "changes": {
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(244, 204, 188)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(244, 204, 188)"
+     ]
+    },
+    "transition": "color, background-color"
+   },
+   {
+    "el": "previous slide",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0.3)",
+      "rgba(0, 0, 0, 0.65)"
+     ]
+    },
+    "transition": "0.15s"
+   },
+   {
+    "el": "next slide",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0.3)",
+      "rgba(0, 0, 0, 0.65)"
+     ]
+    },
+    "transition": "0.15s"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 16,
+  "stickyBottom": false
+ }
+}

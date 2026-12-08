@@ -1,0 +1,376 @@
+{
+ "url": "https://www.ismaya.com",
+ "slug": "www-ismaya-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "ISMAYA",
+ "description": "Discover ISMAYA culinary excellence",
+ "lang": "en",
+ "docHeight": 5135,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "z-50 w-full transition-all duration-300 ease-in-out fixed to",
+   "top": 1051,
+   "height": 91,
+   "heading": "",
+   "words": 10,
+   "images": 1,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 4
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "relative grid min-h-dvh place-items-center overflow-hidden",
+   "top": 0,
+   "height": 800,
+   "heading": "CREATING THE GOOD LIFE",
+   "words": 4,
+   "images": 2,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "bg-custom-black pt-custom-40-fluid pb-custom-32-fluid",
+   "top": 800,
+   "height": 709,
+   "heading": "",
+   "words": 33,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "bg-foreground py-custom-20-fluid",
+   "top": 1509,
+   "height": 720,
+   "heading": "OUR BRANDS",
+   "words": 2,
+   "images": 0,
+   "svgs": 22,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "grid lg:grid-cols-2",
+   "top": 2229,
+   "height": 640,
+   "heading": "",
+   "words": 40,
+   "images": 1,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "grid lg:grid-cols-2",
+   "top": 2869,
+   "height": 640,
+   "heading": "JOIN OUR TEAM",
+   "words": 23,
+   "images": 14,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 16,
+   "buttons": 10
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "bg-foreground py-custom-20-fluid",
+   "top": 3509,
+   "height": 1066,
+   "heading": "",
+   "words": 216,
+   "images": 8,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 7,
+   "tag": "footer",
+   "cls": "bg-custom-black",
+   "top": 4576,
+   "height": 559,
+   "heading": "About Us",
+   "words": 28,
+   "images": 1,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 3,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "CREATING THE GOOD LIFE",
+   "px": 108
+  },
+  {
+   "tag": "h2",
+   "text": "OUR BRANDS",
+   "px": 59
+  },
+  {
+   "tag": "h2",
+   "text": "JOIN OUR TEAM",
+   "px": 45
+  },
+  {
+   "tag": "h3",
+   "text": "About Us",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "What's New",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Connect",
+   "px": 20
+  }
+ ],
+ "nav": [
+  "ISMAYA LIVE",
+  "ISMAYA+",
+  "Careers",
+  "SKYE",
+  "Semaja",
+  "SKOLA",
+  "Naaga",
+  "Foogu",
+  "Café Kissa",
+  "FLOR",
+  "Markette",
+  "Osteria GIA",
+  "Social House",
+  "Social Garden"
+ ],
+ "ctas": [
+  {
+   "text": "Brands",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(239, 231, 210)",
+   "radius": "0px",
+   "h": 43,
+   "above": true
+  },
+  {
+   "text": "Catering & Banquet",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(239, 231, 210)",
+   "radius": "0px",
+   "h": 43,
+   "above": true
+  },
+  {
+   "text": "What's New",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(239, 231, 210)",
+   "radius": "0px",
+   "h": 43,
+   "above": true
+  },
+  {
+   "text": "Brands",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 62,
+   "above": true
+  },
+  {
+   "text": "Catering & Banquet",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 62,
+   "above": true
+  },
+  {
+   "text": "What's New",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 62,
+   "above": true
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 25,
+  "withAlt": 25,
+  "lazy": 21,
+  "svgInline": 31,
+  "video": 1,
+  "sample": [
+   {
+    "src": "https://www.ismaya.com/ismaya.svg",
+    "w": 120,
+    "h": 27,
+    "alt": "ISMAYA Logo"
+   },
+   {
+    "src": "https://www.ismaya.com/_next/image?url=%2Fhomepage%2Fismaya-plus-homepage.png&w=1920&q=75",
+    "w": 640,
+    "h": 640,
+    "alt": "ISMAYA+"
+   },
+   {
+    "src": "https://www.ismaya.com/_next/image?url=%2Fcareers%2F9.jpg&w=3840&q=75",
+    "w": 640,
+    "h": 640,
+    "alt": "Join Our Team"
+   },
+   {
+    "src": "https://www.ismaya.com/_next/image?url=%2Fcareers%2F10.jpg&w=3840&q=75",
+    "w": 640,
+    "h": 640,
+    "alt": "Join Our Team"
+   },
+   {
+    "src": "https://www.ismaya.com/_next/image?url=%2Fcareers%2F1.jpg&w=3840&q=75",
+    "w": 640,
+    "h": 640,
+    "alt": "Join Our Team"
+   },
+   {
+    "src": "https://www.ismaya.com/_next/image?url=%2Fcareers%2F2.jpg&w=1920&q=75",
+    "w": 640,
+    "h": 640,
+    "alt": "Join Our Team"
+   },
+   {
+    "src": "https://www.ismaya.com/_next/image?url=%2Fcareers%2F3.jpg&w=1920&q=75",
+    "w": 640,
+    "h": 640,
+    "alt": "Join Our Team"
+   },
+   {
+    "src": "https://www.ismaya.com/_next/image?url=%2Fcareers%2F4.jpg&w=3840&q=75",
+    "w": 640,
+    "h": 640,
+    "alt": "Join Our Team"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Special Gothic",
+  "headingPx": 108,
+  "headingWeight": "700",
+  "headingTransform": "none",
+  "body": "Special Gothic",
+  "bodyPx": 59,
+  "mono": [],
+  "ratio": 1.8
+ },
+ "colors": {
+  "bodyBg": "rgb(9, 9, 9)",
+  "bodyText": "rgb(252, 248, 242)",
+  "link": "rgb(252, 248, 242)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 0,
+  "cssAnimationRules": 1,
+  "keyframes": 2,
+  "keyframeNames": [
+   "pulse",
+   "splide-loading"
+  ],
+  "transitionProps": [],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 1,
+  "stickyElements": 0,
+  "scrollRevealElements": 1,
+  "hoverProbe": [
+   {
+    "el": "Catering & Banquet",
+    "changes": {
+     "opacity": [
+      "1",
+      "0.5"
+     ]
+    },
+    "transition": "opacity 0.15s cubic-bezier(0.4, 0, 0.2, 1)"
+   },
+   {
+    "el": "ISMAYA LIVE",
+    "changes": {
+     "opacity": [
+      "1",
+      "0.5"
+     ]
+    },
+    "transition": "opacity 0.15s cubic-bezier(0.4, 0, 0.2, 1)"
+   },
+   {
+    "el": "ISMAYA+",
+    "changes": {
+     "opacity": [
+      "1",
+      "0.5"
+     ]
+    },
+    "transition": "opacity 0.15s cubic-bezier(0.4, 0, 0.2, 1)"
+   },
+   {
+    "el": "What's New",
+    "changes": {
+     "opacity": [
+      "1",
+      "0.5"
+     ]
+    },
+    "transition": "opacity 0.15s cubic-bezier(0.4, 0, 0.2, 1)"
+   },
+   {
+    "el": "Careers",
+    "changes": {
+     "opacity": [
+      "1",
+      "0.5"
+     ]
+    },
+    "transition": "opacity 0.15s cubic-bezier(0.4, 0, 0.2, 1)"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 41,
+  "stickyBottom": false
+ }
+}

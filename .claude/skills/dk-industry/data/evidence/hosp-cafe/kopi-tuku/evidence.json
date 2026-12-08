@@ -1,0 +1,541 @@
+{
+ "url": "https://kopituku.com",
+ "slug": "kopituku-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Kopituku — Kopi Susu Khas Nusantara dari Biji Kopi Lokal Pilihan",
+ "description": "Kopituku adalah kedai kopi susu khas Nusantara dengan lebih dari 40 cabang di Indonesia. Racikan kopi robusta & arabika dari petani lokal Gayo, Toraja, dan Kintamani.",
+ "lang": "id",
+ "docHeight": 5101,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "topbar",
+   "top": 0,
+   "height": 37,
+   "heading": "",
+   "words": 12,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "header",
+   "cls": "site-header",
+   "top": 1181,
+   "height": 82,
+   "heading": "",
+   "words": 14,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 7,
+   "buttons": 2
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "hero",
+   "top": 119,
+   "height": 741,
+   "heading": "Secangkir kehangatan dari biji kopi lokal pilihan",
+   "words": 60,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "section",
+   "top": 860,
+   "height": 781,
+   "heading": "Bagaimana Kopituku Terbentuk",
+   "words": 106,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "section alt",
+   "top": 1641,
+   "height": 896,
+   "heading": "Menu Spesial & Menu Terbaru",
+   "words": 74,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 5,
+   "buttons": 5
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "section",
+   "top": 2538,
+   "height": 713,
+   "heading": "Cabang Kami Ada di Kotamu",
+   "words": 93,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 5,
+   "buttons": 1
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "section alt",
+   "top": 3251,
+   "height": 649,
+   "heading": "Apa Kata Pelanggan Kopituku",
+   "words": 71,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 3,
+   "buttons": 1
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "section",
+   "top": 3899,
+   "height": 435,
+   "heading": "Sudah siap seruput kehangatan Kopituku hari ini?",
+   "words": 21,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 8,
+   "tag": "footer",
+   "cls": "site-footer",
+   "top": 4395,
+   "height": 706,
+   "heading": "",
+   "words": 124,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 10,
+   "buttons": 0
+  },
+  {
+   "i": 9,
+   "tag": "a",
+   "cls": "back-top show",
+   "top": 1913,
+   "height": 46,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Secangkir kehangatan dari biji kopi lokal pilihan",
+   "px": 58
+  },
+  {
+   "tag": "h2",
+   "text": "Bagaimana Kopituku Terbentuk",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Menu Spesial & Menu Terbaru",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "Cabang Kami Ada di Kotamu",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "Apa Kata Pelanggan Kopituku",
+   "px": 40
+  },
+  {
+   "tag": "h3",
+   "text": "Sudah siap seruput kehangatan Kopituku hari ini?",
+   "px": 34
+  }
+ ],
+ "nav": [
+  "Kopituku KOPI SUSU NUSANTARA",
+  "Home",
+  "Menu",
+  "Lokasi",
+  "Testimonial",
+  "Tentang Kami",
+  "Kontak",
+  "Cabang",
+  "Pesan Sekarang"
+ ],
+ "ctas": [
+  {
+   "text": "Pesan Sekarang",
+   "bg": "rgb(58, 36, 24)",
+   "color": "rgb(255, 251, 245)",
+   "radius": "999px",
+   "h": 46,
+   "above": true
+  },
+  {
+   "text": "Lihat Menu Kami",
+   "bg": "rgb(58, 36, 24)",
+   "color": "rgb(255, 251, 245)",
+   "radius": "999px",
+   "h": 56,
+   "above": true
+  },
+  {
+   "text": "Cari Cabang Terdekat",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(58, 36, 24)",
+   "radius": "999px",
+   "h": 56,
+   "above": true
+  },
+  {
+   "text": "Baca Selengkapnya",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(58, 36, 24)",
+   "radius": "999px",
+   "h": 56,
+   "above": true
+  },
+  {
+   "text": "Detail",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(58, 36, 24)",
+   "radius": "999px",
+   "h": 41,
+   "above": false
+  },
+  {
+   "text": "Detail",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(58, 36, 24)",
+   "radius": "999px",
+   "h": 41,
+   "above": false
+  },
+  {
+   "text": "Detail",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(58, 36, 24)",
+   "radius": "999px",
+   "h": 41,
+   "above": false
+  },
+  {
+   "text": "Detail",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(58, 36, 24)",
+   "radius": "999px",
+   "h": 41,
+   "above": false
+  },
+  {
+   "text": "Lihat Semua Menu",
+   "bg": "rgb(58, 36, 24)",
+   "color": "rgb(255, 251, 245)",
+   "radius": "999px",
+   "h": 56,
+   "above": false
+  },
+  {
+   "text": "Lihat Semua Cabang",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(58, 36, 24)",
+   "radius": "999px",
+   "h": 56,
+   "above": false
+  },
+  {
+   "text": "Baca Semua Testimonial",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(58, 36, 24)",
+   "radius": "999px",
+   "h": 56,
+   "above": false
+  },
+  {
+   "text": "Hubungi Kami",
+   "bg": "rgb(247, 235, 218)",
+   "color": "rgb(58, 36, 24)",
+   "radius": "999px",
+   "h": 56,
+   "above": false
+  },
+  {
+   "text": "Cari Cabang",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(247, 235, 218)",
+   "radius": "999px",
+   "h": 56,
+   "above": false
+  }
+ ],
+ "prices": [
+  "Rp 23.000",
+  "Rp 31.000",
+  "Rp 20.000"
+ ],
+ "forms": [],
+ "images": {
+  "count": 8,
+  "withAlt": 8,
+  "lazy": 0,
+  "svgInline": 0,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://kopituku.com/assets/img/logo.png",
+    "w": 44,
+    "h": 44,
+    "alt": "Logo Kopituku"
+   },
+   {
+    "src": "https://kopituku.com/assets/img/logo.png",
+    "w": 236,
+    "h": 236,
+    "alt": "Ilustrasi cangkir kopi Kopituku"
+   },
+   {
+    "src": "https://kopituku.com/assets/img/outlet-tuku.webp",
+    "w": 484,
+    "h": 605,
+    "alt": "Perjalanan Kopituku"
+   },
+   {
+    "src": "https://kopituku.com/assets/img/menu/kopi-susu-tetangga.webp",
+    "w": 262,
+    "h": 242,
+    "alt": "Kopi Susu Tetangga"
+   },
+   {
+    "src": "https://kopituku.com/assets/img/menu/cappucino.webp",
+    "w": 262,
+    "h": 242,
+    "alt": "Cappucino"
+   },
+   {
+    "src": "https://kopituku.com/assets/img/menu/latte.webp",
+    "w": 262,
+    "h": 242,
+    "alt": "Latte"
+   },
+   {
+    "src": "https://kopituku.com/assets/img/menu/kopi-hitam-tetangga.webp",
+    "w": 262,
+    "h": 242,
+    "alt": "Kopi Hitam Tetangga"
+   },
+   {
+    "src": "https://kopituku.com/assets/img/logo.png",
+    "w": 38,
+    "h": 38,
+    "alt": "Logo Kopituku"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Fraunces",
+  "headingPx": 58,
+  "headingWeight": "600",
+  "headingTransform": "none",
+  "body": "Plus Jakarta Sans",
+  "bodyPx": 18,
+  "mono": [
+   "Plus Jakarta Sans",
+   "Fraunces"
+  ],
+  "ratio": 3.2
+ },
+ "colors": {
+  "bodyBg": "rgb(247, 235, 218)",
+  "bodyText": "rgb(58, 36, 24)",
+  "link": "rgb(247, 235, 218)",
+  "primaryCta": "rgb(58, 36, 24)"
+ },
+ "surface": {
+  "radii": [
+   "999px x20",
+   "18px x11",
+   "50% x5"
+  ],
+  "shadows": [
+   "rgba(58, 36, 24, 0.35) 0px 10px 30px -18px x4",
+   "rgba(58, 36, 24, 0.35) 0px 20px 40px -20px x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 13,
+  "cssAnimationRules": 3,
+  "keyframes": 1,
+  "keyframeNames": [
+   "steamRise"
+  ],
+  "transitionProps": [
+   "transform x5",
+   "all x5",
+   "box-shadow x3",
+   "background x3"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 1,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 1,
+  "scrollRevealElements": 17,
+  "hoverProbe": [
+   {
+    "el": "Kopituku\nKOPI SUSU NUSANTARA",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Home",
+    "changes": {},
+    "transition": "background 0.25s, color 0.25s"
+   },
+   {
+    "el": "Menu",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(255, 251, 245)"
+     ],
+     "color": [
+      "rgb(58, 36, 24)",
+      "rgb(193, 114, 61)"
+     ],
+     "borderColor": [
+      "rgb(58, 36, 24)",
+      "rgb(193, 114, 61)"
+     ]
+    },
+    "transition": "background 0.25s, color 0.25s"
+   },
+   {
+    "el": "Lokasi",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(255, 251, 245)"
+     ],
+     "color": [
+      "rgb(58, 36, 24)",
+      "rgb(193, 114, 61)"
+     ],
+     "borderColor": [
+      "rgb(58, 36, 24)",
+      "rgb(193, 114, 61)"
+     ]
+    },
+    "transition": "background 0.25s, color 0.25s"
+   },
+   {
+    "el": "Testimonial",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(255, 251, 245)"
+     ],
+     "color": [
+      "rgb(58, 36, 24)",
+      "rgb(193, 114, 61)"
+     ],
+     "borderColor": [
+      "rgb(58, 36, 24)",
+      "rgb(193, 114, 61)"
+     ]
+    },
+    "transition": "background 0.25s, color 0.25s"
+   },
+   {
+    "el": "Tentang Kami",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(255, 251, 245)"
+     ],
+     "color": [
+      "rgb(58, 36, 24)",
+      "rgb(193, 114, 61)"
+     ],
+     "borderColor": [
+      "rgb(58, 36, 24)",
+      "rgb(193, 114, 61)"
+     ]
+    },
+    "transition": "background 0.25s, color 0.25s"
+   },
+   {
+    "el": "Kontak",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(255, 251, 245)"
+     ],
+     "color": [
+      "rgb(58, 36, 24)",
+      "rgb(193, 114, 61)"
+     ],
+     "borderColor": [
+      "rgb(58, 36, 24)",
+      "rgb(193, 114, 61)"
+     ]
+    },
+    "transition": "background 0.25s, color 0.25s"
+   },
+   {
+    "el": "Cabang",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(255, 251, 245)"
+     ],
+     "color": [
+      "rgb(58, 36, 24)",
+      "rgb(193, 114, 61)"
+     ],
+     "borderColor": [
+      "rgb(58, 36, 24)",
+      "rgb(193, 114, 61)"
+     ]
+    },
+    "transition": "background 0.25s, color 0.25s"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 38,
+  "stickyBottom": false
+ }
+}

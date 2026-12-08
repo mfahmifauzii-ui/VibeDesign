@@ -1,0 +1,425 @@
+{
+ "url": "https://rabbani.co.id",
+ "slug": "rabbani-co-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Rabbani — Profesor Kerudung · Busana Muslim Keluarga Indonesia",
+ "description": "Rabbani, Profesor Kerudung: brand busana muslim keluarga Indonesia. Kerudung, mukena, gamis, busana pria dan anak. Jelajahi jaringan Rabbani, karier, dan kanal belanja resmi.",
+ "lang": "id",
+ "docHeight": 4642,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "section",
+   "cls": "hero",
+   "top": 0,
+   "height": 1028,
+   "heading": "Busana muslim untuk seluruh keluarga Indonesia.",
+   "words": 63,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "",
+   "top": 1028,
+   "height": 920,
+   "heading": "Rabbani Network",
+   "words": 164,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 8,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "karir",
+   "top": 1947,
+   "height": 514,
+   "heading": "Tumbuh bersama Rabbani",
+   "words": 43,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "",
+   "top": 2461,
+   "height": 643,
+   "heading": "Terhubung lewat WhatsApp",
+   "words": 34,
+   "images": 0,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "chan",
+   "top": 3104,
+   "height": 1126,
+   "heading": "Jaringan Penjualan Online",
+   "words": 133,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 11,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Busana muslim untuk seluruh keluarga Indonesia.",
+   "px": 95
+  },
+  {
+   "tag": "h2",
+   "text": "Rabbani Network",
+   "px": 56
+  },
+  {
+   "tag": "h3",
+   "text": "Official Online Store",
+   "px": 27
+  },
+  {
+   "tag": "h3",
+   "text": "Kitalog",
+   "px": 27
+  },
+  {
+   "tag": "h3",
+   "text": "Cari Store",
+   "px": 27
+  },
+  {
+   "tag": "h3",
+   "text": "Member Digital",
+   "px": 27
+  },
+  {
+   "tag": "h3",
+   "text": "Biro Rabbani",
+   "px": 27
+  },
+  {
+   "tag": "h3",
+   "text": "Rabbani HIVE",
+   "px": 27
+  },
+  {
+   "tag": "h3",
+   "text": "Karier",
+   "px": 27
+  },
+  {
+   "tag": "h3",
+   "text": "Rabbani GOKIL",
+   "px": 27
+  },
+  {
+   "tag": "h2",
+   "text": "Tumbuh bersama Rabbani",
+   "px": 56
+  },
+  {
+   "tag": "h2",
+   "text": "Terhubung lewat WhatsApp",
+   "px": 56
+  },
+  {
+   "tag": "h3",
+   "text": "WA Center",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Belanja via WhatsApp",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Jaringan Penjualan Online",
+   "px": 56
+  },
+  {
+   "tag": "h3",
+   "text": "rabbani.id",
+   "px": 27
+  },
+  {
+   "tag": "h3",
+   "text": "Rabbani App",
+   "px": 27
+  },
+  {
+   "tag": "h3",
+   "text": "WA Center",
+   "px": 27
+  },
+  {
+   "tag": "h3",
+   "text": "@rabbani.official",
+   "px": 27
+  },
+  {
+   "tag": "h3",
+   "text": "@rabbaniprofesorkerudung",
+   "px": 27
+  },
+  {
+   "tag": "h3",
+   "text": "Rabbani TV",
+   "px": 27
+  },
+  {
+   "tag": "h3",
+   "text": "Shopee",
+   "px": 27
+  },
+  {
+   "tag": "h3",
+   "text": "Tokopedia",
+   "px": 27
+  },
+  {
+   "tag": "h3",
+   "text": "Zalora",
+   "px": 27
+  },
+  {
+   "tag": "h3",
+   "text": "Lazada",
+   "px": 27
+  },
+  {
+   "tag": "h3",
+   "text": "Blibli",
+   "px": 27
+  }
+ ],
+ "nav": [
+  "Rabbani Network",
+  "Karier",
+  "WhatsApp",
+  "Belanja Online",
+  "Logo"
+ ],
+ "ctas": [
+  {
+   "text": "Belanja di rabbani.id →",
+   "bg": "rgb(199, 10, 121)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "999px",
+   "h": 45,
+   "above": true
+  },
+  {
+   "text": "Karier di Rabbani",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "999px",
+   "h": 45,
+   "above": true
+  },
+  {
+   "text": "Lihat lowongan di karir.rabbani.id →",
+   "bg": "rgb(199, 10, 121)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "999px",
+   "h": 43,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 4,
+  "withAlt": 4,
+  "lazy": 0,
+  "svgInline": 6,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://rabbani.co.id/assets/logo.png",
+    "w": 170,
+    "h": 28,
+    "alt": "Rabbani"
+   },
+   {
+    "src": "https://rabbani.co.id/assets/badge-android.png",
+    "w": 123,
+    "h": 40,
+    "alt": "Unduh di Google Play"
+   },
+   {
+    "src": "https://rabbani.co.id/assets/badge-ios.png",
+    "w": 115,
+    "h": 40,
+    "alt": "Unduh di App Store"
+   },
+   {
+    "src": "https://rabbani.co.id/assets/logo.png",
+    "w": 182,
+    "h": 30,
+    "alt": "Rabbani"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Cormorant Garamond",
+  "headingPx": 95,
+  "headingWeight": "500",
+  "headingTransform": "none",
+  "body": "Inter",
+  "bodyPx": 18,
+  "mono": [],
+  "ratio": 5.3
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 246, 250)",
+  "bodyText": "rgb(36, 16, 27)",
+  "link": "rgb(36, 16, 27)",
+  "primaryCta": "rgb(199, 10, 121)"
+ },
+ "surface": {
+  "radii": [
+   "50% x4",
+   "999px x3",
+   "4px x2"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 5,
+  "cssAnimationRules": 0,
+  "keyframes": 0,
+  "keyframeNames": [],
+  "transitionProps": [
+   "background x3",
+   "transform x2",
+   "color x1",
+   "opacity x1"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 1,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 4,
+  "hoverProbe": [
+   {
+    "el": "Belanja di rabbani.id\n→",
+    "changes": {
+     "transform": [
+      "none",
+      "matrix(1, 0, 0, 1, 0, -1)"
+     ],
+     "backgroundColor": [
+      "rgb(199, 10, 121)",
+      "rgb(161, 8, 98)"
+     ]
+    },
+    "transition": "background 0.25s, color 0.25s, transform 0.25s"
+   },
+   {
+    "el": "Karier di Rabbani",
+    "changes": {
+     "transform": [
+      "none",
+      "matrix(1, 0, 0, 1, 0, -1)"
+     ],
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(255, 255, 255)"
+     ],
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(61, 8, 38)"
+     ]
+    },
+    "transition": "background 0.25s, color 0.25s, transform 0.25s"
+   },
+   {
+    "el": "rabbani.id\nOfficial Online Store\n\nBelanj",
+    "changes": {
+     "backgroundColor": [
+      "rgb(255, 246, 250)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "background 0.3s"
+   },
+   {
+    "el": "kitalog.rabbani.id\nKitalog\n\nLihat dan un",
+    "changes": {
+     "backgroundColor": [
+      "rgb(255, 246, 250)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "background 0.3s"
+   },
+   {
+    "el": "store.rabbani.id\nCari Store\n\nTemukan sto",
+    "changes": {
+     "backgroundColor": [
+      "rgb(255, 246, 250)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "background 0.3s"
+   },
+   {
+    "el": "member.rabbani.id\nMember Digital\n\nDaftar",
+    "changes": {
+     "backgroundColor": [
+      "rgb(255, 246, 250)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "background 0.3s"
+   },
+   {
+    "el": "reseller.rabbani.id\nBiro Rabbani\n\nProgra",
+    "changes": {
+     "backgroundColor": [
+      "rgb(255, 246, 250)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "background 0.3s"
+   },
+   {
+    "el": "info.rabbani.id\nRabbani HIVE\n\nPortal inf",
+    "changes": {
+     "backgroundColor": [
+      "rgb(255, 246, 250)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "background 0.3s"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 44,
+  "stickyBottom": false
+ }
+}

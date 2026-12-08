@@ -1,0 +1,443 @@
+{
+ "url": "https://www.grab.com/id/clean-fix/",
+ "slug": "www-grab-com-id-clean-fix",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Clean and Fix – on-demand home maintenance and home improvement service | Grab ID",
+ "description": "Clean & Fix is an on-demand home maintenance and home improvement service powered by Sejasa.",
+ "lang": "id-ID",
+ "docHeight": 6612,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "section",
+   "cls": "elementor-section elementor-top-section elementor-element el",
+   "top": 69,
+   "height": 5702,
+   "heading": "Rumah Anda ditangani oleh ahlinya",
+   "words": 267,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 5,
+   "buttons": 9
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "sitemap___1JMa0",
+   "top": 5771,
+   "height": 757,
+   "heading": "",
+   "words": 174,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 48,
+   "buttons": 1
+  },
+  {
+   "i": 2,
+   "tag": "footer",
+   "cls": "footer___26qiI",
+   "top": 6528,
+   "height": 84,
+   "heading": "",
+   "words": 11,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Rumah Anda ditangani oleh ahlinya",
+   "px": 44
+  },
+  {
+   "tag": "h2",
+   "text": "Mengapa menggunakan layanan kami?",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Harga yang jelas",
+   "px": 40
+  },
+  {
+   "tag": "h3",
+   "text": "Penyedia layanan terverifikasi",
+   "px": 40
+  },
+  {
+   "tag": "h3",
+   "text": "Garansi layanan",
+   "px": 40
+  },
+  {
+   "tag": "h3",
+   "text": "Pembersihan harian",
+   "px": 40
+  },
+  {
+   "tag": "h3",
+   "text": "Servis AC",
+   "px": 40
+  },
+  {
+   "tag": "h3",
+   "text": "Sedot Tungau",
+   "px": 40
+  },
+  {
+   "tag": "h3",
+   "text": "Pertukangan",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "Komitmen Keamanan kami",
+   "px": 40
+  },
+  {
+   "tag": "h3",
+   "text": "Kontrol siapa yang dapat melihat informasi Anda",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Setiap transaksi dilindungi",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Aman untuk semua",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "FAQ",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Memiliki pertanyaan? Kami punya jawabannya.",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "Clean & Fix oleh Sejasa",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Pesan layanan untuk rumah Anda sekarang.",
+   "px": 40
+  }
+ ],
+ "nav": [
+  "Menu",
+  "Grab Singapore",
+  "Jadilah Mitra Kami",
+  "Pusat Bantuan",
+  "Bahasa Indonesia"
+ ],
+ "ctas": [
+  {
+   "text": "Menu",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(54, 58, 69)",
+   "radius": "0px",
+   "h": 69,
+   "above": true
+  },
+  {
+   "text": "Jadilah Mitra Kami",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(54, 58, 69)",
+   "radius": "0px",
+   "h": 69,
+   "above": true
+  },
+  {
+   "text": "Bahasa Indonesia",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(54, 58, 69)",
+   "radius": "0px",
+   "h": 69,
+   "above": true
+  },
+  {
+   "text": "Pesan Sekarang",
+   "bg": "rgb(0, 177, 79)",
+   "color": "rgb(0, 128, 74)",
+   "radius": "50px",
+   "h": 56,
+   "above": true
+  },
+  {
+   "text": "Download Aplikasi",
+   "bg": "rgb(238, 249, 249)",
+   "color": "rgb(0, 128, 74)",
+   "radius": "50px",
+   "h": 56,
+   "above": true
+  },
+  {
+   "text": "Info Lanjut",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 128, 74)",
+   "radius": "0px",
+   "h": 80,
+   "above": false
+  },
+  {
+   "text": "Apa itu Clean & Fix dari Sejasa?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 128, 74)",
+   "radius": "0px",
+   "h": 68,
+   "above": false
+  },
+  {
+   "text": "Area mana saja yang dicakup oleh Clean & Fix?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 128, 74)",
+   "radius": "0px",
+   "h": 68,
+   "above": false
+  },
+  {
+   "text": "Kategori layanan apa saja yang tersedia di Clean & Fix oleh ",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 128, 74)",
+   "radius": "0px",
+   "h": 96,
+   "above": false
+  },
+  {
+   "text": "Jam operasional Clean & Fix?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 128, 74)",
+   "radius": "0px",
+   "h": 68,
+   "above": false
+  },
+  {
+   "text": "Siapa saja penyedia layanan di Clean & Fix oleh Sejasa?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 128, 74)",
+   "radius": "0px",
+   "h": 68,
+   "above": false
+  },
+  {
+   "text": "Pesan Sekarang",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 128, 74)",
+   "radius": "0px",
+   "h": 80,
+   "above": false
+  },
+  {
+   "text": "Indonesia",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(56, 62, 67)",
+   "radius": "3px",
+   "h": 42,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 3,
+  "withAlt": 0,
+  "lazy": 0,
+  "svgInline": 6,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://assets.grab.com/wp-content/uploads/media/footer/AppStore.png",
+    "w": 128,
+    "h": 38,
+    "alt": ""
+   },
+   {
+    "src": "https://assets.grab.com/wp-content/uploads/media/footer/GooglePlay.png",
+    "w": 128,
+    "h": 38,
+    "alt": ""
+   },
+   {
+    "src": "https://assets.grab.com/wp-content/uploads/media/footer/AppGallery.png",
+    "w": 127,
+    "h": 38,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Inter",
+  "headingPx": 44,
+  "headingWeight": "800",
+  "headingTransform": "none",
+  "body": "Inter",
+  "bodyPx": 12,
+  "mono": [],
+  "ratio": 3.7
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(22, 26, 29)",
+  "link": "rgb(54, 58, 69)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "50px x2",
+   "3px x1"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 88,
+  "cssAnimationRules": 29,
+  "keyframes": 49,
+  "keyframeNames": [
+   "sbi-sk-scaleout",
+   "sbi-sk-scaleout",
+   "fa-spin",
+   "fa-spin",
+   "uk-spinner-rotate",
+   "uk-spinner-rotate",
+   "uk-spinner-dash",
+   "uk-spinner-dash",
+   "uk-fade",
+   "uk-fade",
+   "uk-scale-up",
+   "uk-scale-up"
+  ],
+  "transitionProps": [
+   "all x26",
+   "opacity x15",
+   "color x14",
+   "background-color x14"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 4,
+  "libs": [
+   "Lottie",
+   "Lenis/Locomotive",
+   "Swiper"
+  ],
+  "videoAutoplay": 0,
+  "stickyElements": 1,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "Grab Singapore",
+    "changes": {
+     "color": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(54, 58, 69)"
+     ],
+     "borderColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(54, 58, 69)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Jadilah Mitra Kami",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Pusat Bantuan",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Bahasa Indonesia",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Pesan Sekarang",
+    "changes": {
+     "backgroundColor": [
+      "rgb(0, 177, 79)",
+      "rgb(0, 128, 74)"
+     ],
+     "color": [
+      "rgb(0, 128, 74)",
+      "rgb(0, 83, 57)"
+     ],
+     "borderColor": [
+      "rgb(0, 128, 74)",
+      "rgb(0, 83, 57)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Download Aplikasi",
+    "changes": {
+     "backgroundColor": [
+      "rgb(238, 249, 249)",
+      "rgb(210, 237, 234)"
+     ],
+     "color": [
+      "rgb(0, 128, 74)",
+      "rgb(0, 83, 57)"
+     ],
+     "borderColor": [
+      "rgb(0, 128, 74)",
+      "rgb(0, 83, 57)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Info Lanjut",
+    "changes": {
+     "color": [
+      "rgb(0, 128, 74)",
+      "rgb(0, 83, 57)"
+     ],
+     "borderColor": [
+      "rgb(0, 128, 74)",
+      "rgb(0, 83, 57)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Apa itu Clean & Fix dari Sejasa?",
+    "changes": {
+     "color": [
+      "rgb(0, 128, 74)",
+      "rgb(0, 83, 57)"
+     ],
+     "borderColor": [
+      "rgb(0, 128, 74)",
+      "rgb(0, 83, 57)"
+     ]
+    },
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 40,
+  "stickyBottom": false
+ }
+}

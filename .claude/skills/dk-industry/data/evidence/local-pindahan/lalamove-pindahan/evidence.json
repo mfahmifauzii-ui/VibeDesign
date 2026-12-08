@@ -1,0 +1,726 @@
+{
+ "url": "https://www.lalamove.com/en-id/service/moving-service/jakarta",
+ "slug": "www-lalamove-com-en-id-service-moving-service-jakarta",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Jakarta Moving Service",
+ "description": "Enjoy easy, safe and affordable moving with Lalamove's Jakarta moving services!",
+ "lang": "en",
+ "docHeight": 4022,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "header",
+   "top": 0,
+   "height": 96,
+   "heading": "",
+   "words": 37,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 18,
+   "buttons": 6
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "row-fluid-wrapper row-depth-1 row-number-1 dnd_area-row-0-ba",
+   "top": 0,
+   "height": 680,
+   "heading": "Jakarta Moving Services",
+   "words": 23,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "section",
+   "top": 175,
+   "height": 446,
+   "heading": "Jakarta Moving Services",
+   "words": 23,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 3,
+   "tag": "div",
+   "cls": "banner-section",
+   "top": 175,
+   "height": 446,
+   "heading": "Jakarta Moving Services",
+   "words": 23,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 4,
+   "tag": "div",
+   "cls": "banner-section__top-icon",
+   "top": 175,
+   "height": 89,
+   "heading": "",
+   "words": 1,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "div",
+   "cls": "row-fluid-wrapper row-depth-1 row-number-2 dnd_area-row-1-pa",
+   "top": 680,
+   "height": 407,
+   "heading": "",
+   "words": 188,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "div",
+   "cls": "row-fluid-wrapper row-depth-1 row-number-4 dnd_area-row-2-ba",
+   "top": 1087,
+   "height": 433,
+   "heading": "",
+   "words": 1,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 7,
+   "tag": "div",
+   "cls": "row-fluid-wrapper row-depth-1 row-number-6 dnd-section dnd_a",
+   "top": 1520,
+   "height": 103,
+   "heading": "",
+   "words": 3,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 8,
+   "tag": "div",
+   "cls": "row-fluid-wrapper row-depth-1 row-number-8 dnd-section dnd_a",
+   "top": 1623,
+   "height": 503,
+   "heading": "Articles about moving with Lalamove",
+   "words": 206,
+   "images": 12,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 12
+  },
+  {
+   "i": 9,
+   "tag": "div",
+   "cls": "section article-slider-container py-2",
+   "top": 1623,
+   "height": 473,
+   "heading": "Articles about moving with Lalamove",
+   "words": 206,
+   "images": 12,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 12
+  },
+  {
+   "i": 10,
+   "tag": "div",
+   "cls": "section__title",
+   "top": 1635,
+   "height": 54,
+   "heading": "Articles about moving with Lalamove",
+   "words": 5,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 11,
+   "tag": "div",
+   "cls": "row-fluid-wrapper row-depth-1 row-number-10 dnd-section dnd_",
+   "top": 2126,
+   "height": 81,
+   "heading": "Lalamove's House Moving Service Also Available in:",
+   "words": 7,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 12,
+   "tag": "div",
+   "cls": "row-fluid-wrapper row-depth-1 row-number-12 dnd_area-row-6-p",
+   "top": 2207,
+   "height": 104,
+   "heading": "",
+   "words": 4,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 4
+  },
+  {
+   "i": 13,
+   "tag": "div",
+   "cls": "row-fluid-wrapper row-depth-1 row-number-17 dnd-section dnd_",
+   "top": 2310,
+   "height": 104,
+   "heading": "",
+   "words": 3,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 3
+  },
+  {
+   "i": 14,
+   "tag": "div",
+   "cls": "row-fluid-wrapper row-depth-1 row-number-21 dnd-section dnd_",
+   "top": 2414,
+   "height": 677,
+   "heading": "Frequently Asked Questions",
+   "words": 34,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 15,
+   "tag": "div",
+   "cls": "section inner-faq-container",
+   "top": 2434,
+   "height": 627,
+   "heading": "Frequently Asked Questions",
+   "words": 34,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 16,
+   "tag": "div",
+   "cls": "section__title text-left",
+   "top": 2434,
+   "height": 54,
+   "heading": "Frequently Asked Questions",
+   "words": 3,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 17,
+   "tag": "div",
+   "cls": "row-fluid-wrapper row-depth-1 row-number-23 dnd-section dnd_",
+   "top": 3091,
+   "height": 535,
+   "heading": "Ready to Move with Lalamove?",
+   "words": 18,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 18,
+   "tag": "div",
+   "cls": "section app-dl-banner__section",
+   "top": 3121,
+   "height": 435,
+   "heading": "Ready to Move with Lalamove?",
+   "words": 18,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 19,
+   "tag": "footer",
+   "cls": "footer",
+   "top": 3626,
+   "height": 397,
+   "heading": "",
+   "words": 43,
+   "images": 1,
+   "svgs": 10,
+   "bgImage": false,
+   "cards": 24,
+   "buttons": 1
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Jakarta Moving Services",
+   "px": 80
+  },
+  {
+   "tag": "h2",
+   "text": "Articles about moving with Lalamove",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "Lalamove's House Moving Service Also Available in:",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "Frequently Asked Questions",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "Ready to Move with Lalamove?",
+   "px": 48
+  }
+ ],
+ "nav": [
+  "Delivery",
+  "Personal",
+  "For Business",
+  "For Business",
+  "API Solutions",
+  "Ride Service",
+  "Book a ride",
+  "Driver",
+  "Be A Driver Partner",
+  "Fleet Management",
+  "Rewards",
+  "Company",
+  "About us"
+ ],
+ "ctas": [
+  {
+   "text": "Indonesia - English",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 17,
+   "above": true
+  },
+  {
+   "text": "Log in",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 17,
+   "above": true
+  },
+  {
+   "text": "Sign Up",
+   "bg": "rgb(255, 103, 29)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 39,
+   "above": true
+  },
+  {
+   "text": "Moving with Lalamove!",
+   "bg": "rgb(255, 103, 29)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 60,
+   "above": true
+  },
+  {
+   "text": "Moving Using Lalamove",
+   "bg": "rgb(241, 102, 34)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "6px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Baca Selengkapnya",
+   "bg": "rgb(255, 103, 29)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Baca Selengkapnya",
+   "bg": "rgb(255, 103, 29)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Baca Selengkapnya",
+   "bg": "rgb(255, 103, 29)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Baca Selengkapnya",
+   "bg": "rgb(255, 103, 29)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Baca Selengkapnya",
+   "bg": "rgb(255, 103, 29)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Baca Selengkapnya",
+   "bg": "rgb(255, 103, 29)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Bandung",
+   "bg": "rgb(241, 102, 34)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 54,
+   "above": false
+  },
+  {
+   "text": "Semarang",
+   "bg": "rgb(241, 102, 34)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 54,
+   "above": false
+  },
+  {
+   "text": "Yogyakarta",
+   "bg": "rgb(241, 102, 34)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 54,
+   "above": false
+  },
+  {
+   "text": "Surabaya",
+   "bg": "rgb(241, 102, 34)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 54,
+   "above": false
+  },
+  {
+   "text": "Malang",
+   "bg": "rgb(241, 102, 34)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 54,
+   "above": false
+  },
+  {
+   "text": "Cirebon",
+   "bg": "rgb(241, 102, 34)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 54,
+   "above": false
+  },
+  {
+   "text": "Medan",
+   "bg": "rgb(241, 102, 34)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 54,
+   "above": false
+  },
+  {
+   "text": "Indonesia - English",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(60, 60, 59)",
+   "radius": "0px",
+   "h": 17,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 14,
+  "withAlt": 14,
+  "lazy": 1,
+  "svgInline": 10,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://www.lalamove.com/hubfs/Lalamove%20Website%202020/logo.svg",
+    "w": 200,
+    "h": 56,
+    "alt": "Lalamove"
+   },
+   {
+    "src": "https://www.lalamove.com/hubfs/User_app_Generic_2024Oct-4.png",
+    "w": 80,
+    "h": 80,
+    "alt": "User App"
+   },
+   {
+    "src": "https://www.lalamove.com/hs-fs/hubfs/pick%20up%20jakarta.png?width=2000&height=666&name=pick%20up%20jakarta.png",
+    "w": 1280,
+    "h": 426,
+    "alt": "pick up jakarta"
+   },
+   {
+    "src": "https://www.lalamove.com/hubfs/Jasa%20Angkut%20Barang%20Pindahan%20Rumah%20dan%20Kantor%20Jabodetabek%20dan%20Luar%20Kota-1.jpeg",
+    "w": 486,
+    "h": 284,
+    "alt": "Jasa Angkut Barang Pindahan Rumah dan Kantor Jabodetabek dan Luar Kota"
+   },
+   {
+    "src": "https://www.lalamove.com/hubfs/pindahan%20rumah%20(2).webp",
+    "w": 486,
+    "h": 243,
+    "alt": "8 Tips dan Trik Pindahan Rumah Anti-Stres"
+   },
+   {
+    "src": "https://www.lalamove.com/hubfs/pindahan%20lancar%20anti%20ribet%20(1).webp",
+    "w": 486,
+    "h": 283,
+    "alt": "7 Alasan Pindahan Rumah dengan Lalamove"
+   },
+   {
+    "src": "https://www.lalamove.com/hubfs/biaya%20pindah%20rumah.webp",
+    "w": 486,
+    "h": 243,
+    "alt": "Cari Tahu Rincian Biaya Pindahan Rumah Lengkap Disini"
+   },
+   {
+    "src": "https://www.lalamove.com/hubfs/Jasa%20Angkut%20Barang%20Pindahan%20Rumah%20dan%20Kantor%20Jabodetabek%20dan%20Luar%20Kota-1.jpeg",
+    "w": 486,
+    "h": 284,
+    "alt": "Jasa Angkut Barang Pindahan Rumah dan Kantor Jabodetabek dan Luar Kota"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Roboto",
+  "headingPx": 80,
+  "headingWeight": "700",
+  "headingTransform": "none",
+  "body": "Helvetica Neue",
+  "bodyPx": 12,
+  "mono": [
+   "Roboto"
+  ],
+  "ratio": 6.7
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(60, 60, 59)",
+  "link": "rgb(0, 145, 174)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "6px x1"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0.15) 0px 3px 8px 0px x6"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 51,
+  "cssAnimationRules": 2,
+  "keyframes": 3,
+  "keyframeNames": [
+   "swiper-preloader-spin",
+   "fadeInLeft",
+   "fadeInLeft"
+  ],
+  "transitionProps": [
+   "transform x14",
+   "background-color x9",
+   "opacity x8",
+   "background x7"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 2,
+  "libs": [
+   "Swiper"
+  ],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "Sign Up",
+    "changes": {
+     "backgroundColor": [
+      "rgb(255, 103, 29)",
+      "rgb(60, 59, 59)"
+     ],
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(255, 101, 25)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(33, 34, 42)"
+     ]
+    },
+    "transition": "color 0.15s linear, background-color 0.15s linear"
+   },
+   {
+    "el": "Moving with Lalamove!",
+    "changes": {
+     "backgroundColor": [
+      "rgb(255, 103, 29)",
+      "rgb(60, 59, 59)"
+     ],
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(255, 103, 29)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(33, 34, 42)"
+     ]
+    },
+    "transition": "color 0.15s linear, background 0.15s linear"
+   },
+   {
+    "el": "Moving Using Lalamove",
+    "changes": {
+     "backgroundColor": [
+      "rgb(241, 102, 34)",
+      "rgb(255, 112, 37)"
+     ]
+    },
+    "transition": "0.4s"
+   },
+   {
+    "el": "DIV.swiper-button-prev",
+    "changes": {
+     "backgroundColor": [
+      "rgba(255, 103, 29, 0.8)",
+      "rgb(255, 103, 29)"
+     ]
+    },
+    "transition": "background 0.15s linear"
+   },
+   {
+    "el": "DIV.swiper-button-next",
+    "changes": {
+     "backgroundColor": [
+      "rgba(255, 103, 29, 0.8)",
+      "rgb(255, 103, 29)"
+     ]
+    },
+    "transition": "background 0.15s linear"
+   },
+   {
+    "el": "Bandung",
+    "changes": {
+     "backgroundColor": [
+      "rgb(241, 102, 34)",
+      "rgb(204, 204, 204)"
+     ],
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(0, 0, 0)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(0, 0, 0)"
+     ]
+    },
+    "transition": "color 0.15s linear, background-color 0.15s linear"
+   },
+   {
+    "el": "Semarang",
+    "changes": {
+     "backgroundColor": [
+      "rgb(241, 102, 34)",
+      "rgb(204, 204, 204)"
+     ],
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(0, 0, 0)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(0, 0, 0)"
+     ]
+    },
+    "transition": "color 0.15s linear, background-color 0.15s linear"
+   },
+   {
+    "el": "Yogyakarta",
+    "changes": {
+     "backgroundColor": [
+      "rgb(241, 102, 34)",
+      "rgb(204, 204, 204)"
+     ],
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(0, 0, 0)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(0, 0, 0)"
+     ]
+    },
+    "transition": "color 0.15s linear, background-color 0.15s linear"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 50,
+  "stickyBottom": true
+ }
+}

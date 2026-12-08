@@ -1,0 +1,614 @@
+{
+ "url": "https://www.plataran.com",
+ "slug": "www-plataran-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "True Indonesian Icon - Plataran Indonesia",
+ "description": "Discover the beauty of Indonesia with Plataran. Explore our hotels, resorts, restaurants, and stunning venues located in the heart of iconic destinations across the archipelago.",
+ "lang": "en-US",
+ "docHeight": 7041,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "",
+   "top": 0,
+   "height": 90,
+   "heading": "",
+   "words": 9,
+   "images": 2,
+   "svgs": 3,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 4
+  },
+  {
+   "i": 1,
+   "tag": "footer",
+   "cls": "",
+   "top": 5653,
+   "height": 1389,
+   "heading": "Be Part of the Circle",
+   "words": 273,
+   "images": 11,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 75,
+   "buttons": 1
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Discover Indonesia",
+   "px": 96
+  },
+  {
+   "tag": "h2",
+   "text": "Inspiring Impact",
+   "px": 42
+  },
+  {
+   "tag": "h2",
+   "text": "Explore Indonesia",
+   "px": 42
+  },
+  {
+   "tag": "h3",
+   "text": "Plataran Komodo",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Atlantis Beach Club",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Atlantis On The Rock",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Plataran Komodo",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Atlantis Beach Club",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Atlantis On The Rock",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Plataran Komodo",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Discover Plataran",
+   "px": 42
+  },
+  {
+   "tag": "h3",
+   "text": "Plataran Menjangan",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Plataran Komodo",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Plataran Puncak Suites",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Plataran Puncak Villas",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Menjangan Ecolodge",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Plataran Ubud",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Villa Canggu by Plataran",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Plataran Heritage Borobudur",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Plataran Bromo",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Plataran Borobudur",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Plataran Menjangan",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Plataran Komodo",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Plataran Puncak Suites",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Plataran Puncak Villas",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Menjangan Ecolodge",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Plataran Ubud",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Villa Canggu by Plataran",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Plataran Heritage Borobudur",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Plataran Bromo",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Plataran Borobudur",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Plataran Menjangan",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Plataran Komodo",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Plataran Journal",
+   "px": 42
+  },
+  {
+   "tag": "h3",
+   "text": "Plataran Culinary Experience",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Okura Special Offer for Members",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Where Bali’s Icons Meet: From the Coast of Seminyak to the Culture of Ubud",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Weekend Luxury Escape",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Nostalgic Parahyangan Escape",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Home of Peaceful Escape",
+   "px": 32
+  }
+ ],
+ "nav": [
+  "MENU",
+  "CONTACT",
+  "RESERVATIONS",
+  "Philosophy",
+  "Destinations",
+  "Collections",
+  "Exclusive Offers",
+  "Journal",
+  "General Inquiries",
+  "Privacy Policy",
+  "Trade Mark",
+  "Whistle Blowing System",
+  "Venue & Dining"
+ ],
+ "ctas": [
+  {
+   "text": "MENU",
+   "bg": "rgba(255, 255, 255, 0)",
+   "color": "rgb(56, 42, 28)",
+   "radius": "0px",
+   "h": 14,
+   "above": true
+  },
+  {
+   "text": "CONTACT",
+   "bg": "rgba(255, 255, 255, 0)",
+   "color": "rgb(56, 42, 28)",
+   "radius": "0px",
+   "h": 14,
+   "above": true
+  },
+  {
+   "text": "RESERVATIONS",
+   "bg": "rgba(255, 255, 255, 0)",
+   "color": "rgb(191, 145, 29)",
+   "radius": "0px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "Our Philosophy",
+   "bg": "rgba(255, 255, 255, 0)",
+   "color": "rgb(145, 127, 102)",
+   "radius": "0px",
+   "h": 22,
+   "above": true
+  },
+  {
+   "text": "Explore All",
+   "bg": "rgba(255, 255, 255, 0)",
+   "color": "rgb(145, 127, 102)",
+   "radius": "0px",
+   "h": 22,
+   "above": true
+  },
+  {
+   "text": "Komodo",
+   "bg": "rgba(255, 255, 255, 0)",
+   "color": "rgb(191, 145, 29)",
+   "radius": "0px",
+   "h": 56,
+   "above": true
+  },
+  {
+   "text": "Bali",
+   "bg": "rgba(255, 255, 255, 0)",
+   "color": "rgb(171, 166, 150)",
+   "radius": "0px",
+   "h": 56,
+   "above": true
+  },
+  {
+   "text": "Borobudur",
+   "bg": "rgba(255, 255, 255, 0)",
+   "color": "rgb(171, 166, 150)",
+   "radius": "0px",
+   "h": 56,
+   "above": true
+  },
+  {
+   "text": "Bromo",
+   "bg": "rgba(255, 255, 255, 0)",
+   "color": "rgb(171, 166, 150)",
+   "radius": "0px",
+   "h": 56,
+   "above": true
+  },
+  {
+   "text": "West Java",
+   "bg": "rgba(255, 255, 255, 0)",
+   "color": "rgb(171, 166, 150)",
+   "radius": "0px",
+   "h": 56,
+   "above": true
+  },
+  {
+   "text": "Jakarta",
+   "bg": "rgba(255, 255, 255, 0)",
+   "color": "rgb(171, 166, 150)",
+   "radius": "0px",
+   "h": 56,
+   "above": true
+  },
+  {
+   "text": "Discover More",
+   "bg": "rgba(255, 255, 255, 0)",
+   "color": "rgb(145, 127, 102)",
+   "radius": "0px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Discover More",
+   "bg": "rgba(255, 255, 255, 0)",
+   "color": "rgb(145, 127, 102)",
+   "radius": "0px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Discover More",
+   "bg": "rgba(255, 255, 255, 0)",
+   "color": "rgb(145, 127, 102)",
+   "radius": "0px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Discover More",
+   "bg": "rgba(255, 255, 255, 0)",
+   "color": "rgb(145, 127, 102)",
+   "radius": "0px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Discover More",
+   "bg": "rgba(255, 255, 255, 0)",
+   "color": "rgb(145, 127, 102)",
+   "radius": "0px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Discover More",
+   "bg": "rgba(255, 255, 255, 0)",
+   "color": "rgb(145, 127, 102)",
+   "radius": "0px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Discover More",
+   "bg": "rgba(255, 255, 255, 0)",
+   "color": "rgb(145, 127, 102)",
+   "radius": "0px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Discover More",
+   "bg": "rgba(255, 255, 255, 0)",
+   "color": "rgb(145, 127, 102)",
+   "radius": "0px",
+   "h": 22,
+   "above": false
+  },
+  {
+   "text": "Hotels & Resorts",
+   "bg": "rgba(255, 255, 255, 0)",
+   "color": "rgb(191, 145, 29)",
+   "radius": "0px",
+   "h": 56,
+   "above": false
+  },
+  {
+   "text": "Venues & Dining",
+   "bg": "rgba(255, 255, 255, 0)",
+   "color": "rgb(145, 140, 121)",
+   "radius": "0px",
+   "h": 56,
+   "above": false
+  },
+  {
+   "text": "Private Cruises",
+   "bg": "rgba(255, 255, 255, 0)",
+   "color": "rgb(145, 140, 121)",
+   "radius": "0px",
+   "h": 56,
+   "above": false
+  },
+  {
+   "text": "Eco Tourism",
+   "bg": "rgba(255, 255, 255, 0)",
+   "color": "rgb(145, 140, 121)",
+   "radius": "0px",
+   "h": 56,
+   "above": false
+  },
+  {
+   "text": "Discover More",
+   "bg": "rgba(255, 255, 255, 0)",
+   "color": "rgb(145, 127, 102)",
+   "radius": "0px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Discover More",
+   "bg": "rgba(255, 255, 255, 0)",
+   "color": "rgb(145, 127, 102)",
+   "radius": "0px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Discover More",
+   "bg": "rgba(255, 255, 255, 0)",
+   "color": "rgb(145, 127, 102)",
+   "radius": "0px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Discover More",
+   "bg": "rgba(255, 255, 255, 0)",
+   "color": "rgb(145, 127, 102)",
+   "radius": "0px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Discover More",
+   "bg": "rgba(255, 255, 255, 0)",
+   "color": "rgb(145, 127, 102)",
+   "radius": "0px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Discover More",
+   "bg": "rgba(255, 255, 255, 0)",
+   "color": "rgb(145, 127, 102)",
+   "radius": "0px",
+   "h": 48,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 53,
+  "withAlt": 0,
+  "lazy": 44,
+  "svgInline": 13,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://plataran.com/wp-content/uploads/2024/09/plataran-logo-dark.png",
+    "w": 97,
+    "h": 60,
+    "alt": ""
+   },
+   {
+    "src": "https://plataran.com/wp-content/uploads/2024/11/Plataran-Borobudur2-1024x683.jpg",
+    "w": 397,
+    "h": 500,
+    "alt": ""
+   },
+   {
+    "src": "https://plataran.com/wp-content/uploads/2024/11/Menjangan-Ecolodge-1024x682.jpeg",
+    "w": 737,
+    "h": 500,
+    "alt": ""
+   },
+   {
+    "src": "https://plataran.com/wp-content/uploads/2024/09/DJI_0644-1-1536x863.jpg.webp",
+    "w": 1182,
+    "h": 600,
+    "alt": ""
+   },
+   {
+    "src": "https://plataran.com/wp-content/uploads/2024/09/aotb-sunset_007-2MB-1-1536x1024.jpg.webp",
+    "w": 1182,
+    "h": 600,
+    "alt": ""
+   },
+   {
+    "src": "https://plataran.com/wp-content/uploads/2024/09/IMG_2547-1536x959.jpg.webp",
+    "w": 1182,
+    "h": 600,
+    "alt": ""
+   },
+   {
+    "src": "https://plataran.com/wp-content/uploads/2024/09/DJI_0644-1-1536x863.jpg.webp",
+    "w": 1182,
+    "h": 600,
+    "alt": ""
+   },
+   {
+    "src": "https://plataran.com/wp-content/uploads/2024/09/aotb-sunset_007-2MB-1-1536x1024.jpg.webp",
+    "w": 1182,
+    "h": 600,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Marlide Display",
+  "headingPx": 96,
+  "headingWeight": "300",
+  "headingTransform": "none",
+  "body": "Classico URW",
+  "bodyPx": 16,
+  "mono": [],
+  "ratio": 6
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(56, 42, 28)",
+  "link": "rgb(56, 42, 28)",
+  "primaryCta": "rgba(255, 255, 255, 0)"
+ },
+ "surface": {
+  "radii": [
+   "100% x9"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 264,
+  "cssAnimationRules": 125,
+  "keyframes": 111,
+  "keyframeNames": [
+   "bdt-spinner-rotate",
+   "bdt-spinner-dash",
+   "bdt-fade",
+   "bdt-scale-up",
+   "bdt-scale-down",
+   "bdt-slide-top",
+   "bdt-slide-bottom",
+   "bdt-slide-left",
+   "bdt-slide-right",
+   "bdt-slide-top-small",
+   "bdt-slide-bottom-small",
+   "bdt-slide-left-small"
+  ],
+  "transitionProps": [
+   "all x88",
+   "transform x67",
+   "opacity x54",
+   "visibility x15"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 0,
+  "libs": [
+   "GSAP",
+   "ScrollTrigger"
+  ],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 2,
+  "hoverProbe": []
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 56,
+  "stickyBottom": false
+ }
+}

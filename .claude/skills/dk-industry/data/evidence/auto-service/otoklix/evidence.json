@@ -1,0 +1,469 @@
+{
+ "url": "https://otoklix.com",
+ "slug": "otoklix-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Otoklix: Bengkel Mobil Umum Kualitas Bengkel Resmi",
+ "description": "Otoklix adalah bengkel mobil kualitas bengkel resmi. Tersedia ganti oli, ban, tune up, servis AC, rem, detailing, aki, dll. Yuk booking servis mobil!",
+ "lang": "id",
+ "docHeight": 4315,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "header sticky-top position-fixed w-100 active",
+   "top": 747,
+   "height": 67,
+   "heading": "",
+   "words": 4,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "mt-3 mt-lg-5 mb-5 container",
+   "top": 48,
+   "height": 552,
+   "heading": "Servis Mobil to The Next Level dengan Otoklix!",
+   "words": 29,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 6,
+   "buttons": 1
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "container",
+   "top": 680,
+   "height": 422,
+   "heading": "PILIH JENIS SERVIS YANG MEMUDAHKAN PERAWATAN MOBILMU",
+   "words": 110,
+   "images": 10,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 24,
+   "buttons": 8
+  },
+  {
+   "i": 3,
+   "tag": "div",
+   "cls": "container",
+   "top": 1182,
+   "height": 508,
+   "heading": "MENGAPA HARUS BOOKING BENGKEL DI OTOKLIX?",
+   "words": 77,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 6,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "div",
+   "cls": "my-5 container",
+   "top": 1769,
+   "height": 513,
+   "heading": "DIGITAL INSPECTION RESULT SUDAH HADIR, NIH!",
+   "words": 51,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "trustworthly my-5",
+   "top": 2330,
+   "height": 747,
+   "heading": "KATA MEREKA TENTANG OTOKLIX",
+   "words": 101,
+   "images": 13,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 2,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "div",
+   "cls": "container",
+   "top": 3124,
+   "height": 459,
+   "heading": "PERTANYAAN YANG SERING DIAJUKAN",
+   "words": 32,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 10,
+   "buttons": 1
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Servis Mobil to The Next Level dengan Otoklix!",
+   "px": 54
+  },
+  {
+   "tag": "h2",
+   "text": "KUALITAS BENGKEL RESMI",
+   "px": 22
+  },
+  {
+   "tag": "h2",
+   "text": "PENGINGAT SERVIS OTOMATIS",
+   "px": 22
+  },
+  {
+   "tag": "h2",
+   "text": "HARGA TRANSPARAN",
+   "px": 22
+  },
+  {
+   "tag": "h2",
+   "text": "KUALITAS BENGKEL RESMI",
+   "px": 22
+  },
+  {
+   "tag": "h2",
+   "text": "Mobil Kamu Bermasalah?",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "PILIH JENIS SERVIS YANG MEMUDAHKAN PERAWATAN MOBILMU",
+   "px": 29
+  },
+  {
+   "tag": "h2",
+   "text": "MENGAPA HARUS BOOKING BENGKEL DI OTOKLIX?",
+   "px": 29
+  },
+  {
+   "tag": "h2",
+   "text": "DIGITAL INSPECTION RESULT SUDAH HADIR, NIH!",
+   "px": 29
+  },
+  {
+   "tag": "h2",
+   "text": "KATA MEREKA TENTANG OTOKLIX",
+   "px": 29
+  },
+  {
+   "tag": "h3",
+   "text": "DILIPUT OLEH",
+   "px": 21
+  },
+  {
+   "tag": "h2",
+   "text": "PERTANYAAN YANG SERING DIAJUKAN",
+   "px": 29
+  },
+  {
+   "tag": "h3",
+   "text": "Bagaimana cara mendaftar di Otoklix",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Di mana lokasi bengkel mobil Otoklix?",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Apakah bisa konsultasi servis mobil dengan Otoklix?",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Apa saja kriteria bengkel mobil terbaik?",
+   "px": 14
+  }
+ ],
+ "nav": [],
+ "ctas": [
+  {
+   "text": "Hubungi Kami",
+   "bg": "rgb(255, 100, 0)",
+   "color": "rgb(252, 252, 252)",
+   "radius": "4px",
+   "h": 48,
+   "above": true
+  },
+  {
+   "text": "Pesan Sekarang",
+   "bg": "rgb(255, 100, 0)",
+   "color": "rgb(252, 252, 252)",
+   "radius": "4px",
+   "h": 32,
+   "above": true
+  },
+  {
+   "text": "Pesan Sekarang",
+   "bg": "rgb(255, 100, 0)",
+   "color": "rgb(252, 252, 252)",
+   "radius": "4px",
+   "h": 32,
+   "above": true
+  },
+  {
+   "text": "Pesan Sekarang",
+   "bg": "rgb(255, 100, 0)",
+   "color": "rgb(252, 252, 252)",
+   "radius": "4px",
+   "h": 32,
+   "above": true
+  },
+  {
+   "text": "Pesan Sekarang",
+   "bg": "rgb(255, 100, 0)",
+   "color": "rgb(252, 252, 252)",
+   "radius": "4px",
+   "h": 32,
+   "above": true
+  },
+  {
+   "text": "Pesan Sekarang",
+   "bg": "rgb(255, 100, 0)",
+   "color": "rgb(252, 252, 252)",
+   "radius": "4px",
+   "h": 32,
+   "above": true
+  },
+  {
+   "text": "Pesan Sekarang",
+   "bg": "rgb(255, 100, 0)",
+   "color": "rgb(252, 252, 252)",
+   "radius": "4px",
+   "h": 32,
+   "above": true
+  },
+  {
+   "text": "Pesan Sekarang",
+   "bg": "rgb(255, 100, 0)",
+   "color": "rgb(252, 252, 252)",
+   "radius": "4px",
+   "h": 32,
+   "above": true
+  },
+  {
+   "text": "Pesan Sekarang",
+   "bg": "rgb(255, 100, 0)",
+   "color": "rgb(252, 252, 252)",
+   "radius": "4px",
+   "h": 32,
+   "above": true
+  },
+  {
+   "text": "Dapatkan Penawaran Eksklusif Sekarang!",
+   "bg": "rgb(0, 46, 180)",
+   "color": "rgb(252, 252, 252)",
+   "radius": "8px",
+   "h": 48,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 45,
+  "withAlt": 44,
+  "lazy": 37,
+  "svgInline": 0,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://microsite.otoklix.com/assets/logo/logo.svg",
+    "w": 114,
+    "h": 32,
+    "alt": "logo"
+   },
+   {
+    "src": "https://microsite.otoklix.com/assets/icons/arrow-nav.svg",
+    "w": 14,
+    "h": 8,
+    "alt": ""
+   },
+   {
+    "src": "https://microsite.otoklix.com/assets/images/home-banner.png",
+    "w": 451,
+    "h": 423,
+    "alt": "Servis jauh lebih mudah melalui otoklix"
+   },
+   {
+    "src": "https://microsite.otoklix.com/assets/icons/arrow-left-gray.svg",
+    "w": 50,
+    "h": 50,
+    "alt": "arrow-left"
+   },
+   {
+    "src": "https://d3hzenzw88v4gz.cloudfront.net/product-category/oli.jpeg",
+    "w": 274,
+    "h": 200,
+    "alt": "ganti oli mobil"
+   },
+   {
+    "src": "https://d3hzenzw88v4gz.cloudfront.net/product-category/ban.png",
+    "w": 274,
+    "h": 200,
+    "alt": "ganti ban mobil"
+   },
+   {
+    "src": "https://d3hzenzw88v4gz.cloudfront.net/product-category/tune-up.jpeg",
+    "w": 274,
+    "h": 200,
+    "alt": "tune up mobil"
+   },
+   {
+    "src": "https://d3hzenzw88v4gz.cloudfront.net/product-category/aki.jpeg",
+    "w": 274,
+    "h": 200,
+    "alt": "ganti aki mobil"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Poppins",
+  "headingPx": 54,
+  "headingWeight": "700",
+  "headingTransform": "none",
+  "body": "Poppins",
+  "bodyPx": 16,
+  "mono": [
+   "Poppins"
+  ],
+  "ratio": 3.4
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(33, 37, 41)",
+  "link": "rgb(0, 46, 180)",
+  "primaryCta": "rgb(255, 100, 0)"
+ },
+ "surface": {
+  "radii": [
+   "12px x23",
+   "4px x9",
+   "24px x5",
+   "8px x5"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0.25) 0px 4px 4px 0px x2"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 59,
+  "cssAnimationRules": 12,
+  "keyframes": 22,
+  "keyframeNames": [
+   "progress-bar-stripes",
+   "progress-bar-stripes",
+   "spinner-border",
+   "spinner-border",
+   "spinner-grow",
+   "spinner-grow",
+   "scrollUp",
+   "scrollUp",
+   "rotateDottedCircle",
+   "rotateDottedCircle",
+   "timer",
+   "timer"
+  ],
+  "transitionProps": [
+   "none x21",
+   "all x10",
+   "opacity x9",
+   "border-color x8"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 1,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 1,
+  "hoverProbe": [
+   {
+    "el": "Mobil Kamu Bermasalah?\nDapatkan solusi t",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Hubungi Kami",
+    "changes": {
+     "backgroundColor": [
+      "rgb(255, 100, 0)",
+      "rgb(195, 70, 0)"
+     ],
+     "color": [
+      "rgb(252, 252, 252)",
+      "rgb(239, 240, 247)"
+     ],
+     "borderColor": [
+      "rgb(255, 100, 0)",
+      "rgb(195, 70, 0)"
+     ]
+    },
+    "transition": "color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s "
+   },
+   {
+    "el": "Oli\n\nmulai dari\n\n120 Ribuan/liter\n\nPesan",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Pesan Sekarang",
+    "changes": {
+     "backgroundColor": [
+      "rgb(255, 100, 0)",
+      "rgb(195, 70, 0)"
+     ],
+     "color": [
+      "rgb(252, 252, 252)",
+      "rgb(239, 240, 247)"
+     ],
+     "borderColor": [
+      "rgb(255, 100, 0)",
+      "rgb(195, 70, 0)"
+     ]
+    },
+    "transition": "color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s "
+   },
+   {
+    "el": "Ganti oli + gratis jasa pemasangan",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Ban\n\nmulai dari\n\n800 Ribuan\n\nPesan Sekar",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Tersedia spooring dan balancing",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Tune Up\n\nmulai dari\n\n300 Ribuan\n\nPesan S",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 32,
+  "stickyBottom": false
+ }
+}

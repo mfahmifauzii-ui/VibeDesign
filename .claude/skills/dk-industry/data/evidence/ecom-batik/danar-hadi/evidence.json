@@ -1,0 +1,364 @@
+{
+ "url": "https://danarhadibatik.com",
+ "slug": "danarhadibatik-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Model Baju Batik Modern Terbaru - Kain Batik Exclusive",
+ "description": "✓ Maha karya terbaik berupa kain batik modern terbaru, baju batik wanita, batik couple sarimbit, dress batik, baju kebaya, gamis, dll. Kunjungi rumah batik Danarhadi sekarang!",
+ "lang": "",
+ "docHeight": 5590,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "separator-sub",
+   "top": 800,
+   "height": 80,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "highlight container",
+   "top": 880,
+   "height": 142,
+   "heading": "Latest Collections",
+   "words": 23,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "separator-sub",
+   "top": 1022,
+   "height": 80,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "div",
+   "cls": "highlight",
+   "top": 1102,
+   "height": 603,
+   "heading": "",
+   "words": 1,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "div",
+   "cls": "separator",
+   "top": 1705,
+   "height": 120,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "div",
+   "cls": "highlight container",
+   "top": 1825,
+   "height": 886,
+   "heading": "Our Brands",
+   "words": 26,
+   "images": 21,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "div",
+   "cls": "separator",
+   "top": 2711,
+   "height": 120,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 7,
+   "tag": "div",
+   "cls": "highlight container",
+   "top": 2831,
+   "height": 966,
+   "heading": "Our Company",
+   "words": 44,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 8,
+   "tag": "div",
+   "cls": "separator",
+   "top": 3797,
+   "height": 120,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 9,
+   "tag": "div",
+   "cls": "highlight container",
+   "top": 3917,
+   "height": 1150,
+   "heading": "Latest News",
+   "words": 787,
+   "images": 12,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 10,
+   "tag": "div",
+   "cls": "separator",
+   "top": 5067,
+   "height": 120,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 11,
+   "tag": "footer",
+   "cls": "site-footer",
+   "top": 5187,
+   "height": 403,
+   "heading": "",
+   "words": 94,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 23,
+   "buttons": 1
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Latest Collections",
+   "px": 45
+  },
+  {
+   "tag": "h2",
+   "text": "Our Brands",
+   "px": 45
+  },
+  {
+   "tag": "h2",
+   "text": "Our Company",
+   "px": 45
+  },
+  {
+   "tag": "h2",
+   "text": "Latest News",
+   "px": 45
+  }
+ ],
+ "nav": [
+  "KOLEKSI",
+  "DUNIA DANAR HADI",
+  "EVENTS & PENAWARAN EKSKLUSIF",
+  "PRIVILEGES",
+  "TOKO KAMI",
+  "SHOP NOW"
+ ],
+ "ctas": [
+  {
+   "text": "SHOP NOW",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3.25px",
+   "h": 31,
+   "above": true
+  }
+ ],
+ "prices": [
+  "Rp.1.000.000,",
+  "Rp1.000.000,"
+ ],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "text",
+     "name": "email",
+     "ph": "Email Address",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "https://danarhadibatik.com/id/newsletter"
+  }
+ ],
+ "images": {
+  "count": 37,
+  "withAlt": 0,
+  "lazy": 0,
+  "svgInline": 0,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://danarhadibatik.com/assets/logo.svg",
+    "w": 58,
+    "h": 90,
+    "alt": ""
+   },
+   {
+    "src": "https://danarhadibatik.com/assets/uploads/l/wastra-kirana-2.jpg",
+    "w": 1280,
+    "h": 533,
+    "alt": ""
+   },
+   {
+    "src": "https://danarhadibatik.com/assets/uploads/l/wastra-kirana-3.jpg",
+    "w": 1280,
+    "h": 533,
+    "alt": ""
+   },
+   {
+    "src": "https://danarhadibatik.com/assets/uploads/l/wastra-kirana-2.jpg",
+    "w": 1280,
+    "h": 533,
+    "alt": ""
+   },
+   {
+    "src": "https://danarhadibatik.com/assets/uploads/l/wastra-kirana-3.jpg",
+    "w": 1280,
+    "h": 533,
+    "alt": ""
+   },
+   {
+    "src": "https://danarhadibatik.com/assets/uploads/l/wastra-kirana-2.jpg",
+    "w": 1280,
+    "h": 533,
+    "alt": ""
+   },
+   {
+    "src": "https://danarhadibatik.com/assets/uploads/l/wastra-kirana-3.jpg",
+    "w": 1280,
+    "h": 533,
+    "alt": ""
+   },
+   {
+    "src": "https://danarhadibatik.com/assets/uploads/wastra-kirana-danar.jpg",
+    "w": 462,
+    "h": 603,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Playfair Display",
+  "headingPx": 45,
+  "headingWeight": "500",
+  "headingTransform": "none",
+  "body": "Roboto",
+  "bodyPx": 14,
+  "mono": [],
+  "ratio": 3.2
+ },
+ "colors": {
+  "bodyBg": "rgb(51, 29, 43)",
+  "bodyText": "rgb(220, 220, 220)",
+  "link": "rgb(255, 255, 255)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "3.25px x1"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 22,
+  "cssAnimationRules": 2,
+  "keyframes": 4,
+  "keyframeNames": [
+   "progress-bar-stripes",
+   "progress-bar-stripes",
+   "fadeOut",
+   "fadeOut"
+  ],
+  "transitionProps": [
+   "all x8",
+   "opacity x5",
+   "transform x4",
+   "border-color x3"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 2,
+  "hoverProbe": [
+   {
+    "el": "SHOP NOW",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(255, 255, 255)"
+     ],
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(34, 19, 28)"
+     ]
+    },
+    "transition": "background-color 0.15s ease-in-out, border-color 0.15s ease-in-out, box-shadow 0"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 21,
+  "stickyBottom": false
+ }
+}

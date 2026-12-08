@@ -1,0 +1,490 @@
+{
+ "url": "https://www.xero.com",
+ "slug": "www-xero-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Accounting Software for Small Businesses | Xero ID",
+ "description": "Xero online accounting software for your business connects you to your bank, accountant, bookkeeper, and other business apps. Start a free trial today. ",
+ "lang": "en-ID",
+ "docHeight": 6204,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "xero-react",
+   "top": 343,
+   "height": 525,
+   "heading": "The all-in-one to get your business done.",
+   "words": 18,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "xero-react",
+   "top": 868,
+   "height": 427,
+   "heading": "Used by 5.1 million customers worldwide.",
+   "words": 13,
+   "images": 10,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "xero-react",
+   "top": 1295,
+   "height": 654,
+   "heading": "AI you’ll love. Accountability you’ll trust.",
+   "words": 48,
+   "images": 1,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 2,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "div",
+   "cls": "xero-react",
+   "top": 1949,
+   "height": 656,
+   "heading": "Plans to suit your business",
+   "words": 117,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 2,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "div",
+   "cls": "xero-react",
+   "top": 2606,
+   "height": 752,
+   "heading": "However you work, Xero works.",
+   "words": 85,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 3,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "div",
+   "cls": "xero-react",
+   "top": 3357,
+   "height": 533,
+   "heading": "All your apps. All together.",
+   "words": 43,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "div",
+   "cls": "xero-react",
+   "top": 3890,
+   "height": 520,
+   "heading": "Less admin by all accountants.",
+   "words": 29,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 7,
+   "tag": "div",
+   "cls": "xero-react",
+   "top": 4411,
+   "height": 559,
+   "heading": "Your first month, on us.",
+   "words": 46,
+   "images": 0,
+   "svgs": 5,
+   "bgImage": false,
+   "cards": 7,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "The all-in-one to get your business done.",
+   "px": 52
+  },
+  {
+   "tag": "h2",
+   "text": "Used by 5.1 million customers worldwide.",
+   "px": 42
+  },
+  {
+   "tag": "h2",
+   "text": "AI you’ll love. Accountability you’ll trust.",
+   "px": 42
+  },
+  {
+   "tag": "h2",
+   "text": "Plans to suit your business",
+   "px": 52
+  },
+  {
+   "tag": "h3",
+   "text": "Lite",
+   "px": 22
+  },
+  {
+   "tag": "h3",
+   "text": "Starter",
+   "px": 22
+  },
+  {
+   "tag": "h3",
+   "text": "Standard",
+   "px": 22
+  },
+  {
+   "tag": "h3",
+   "text": "Premium",
+   "px": 22
+  },
+  {
+   "tag": "h2",
+   "text": "However you work, Xero works.",
+   "px": 42
+  },
+  {
+   "tag": "h3",
+   "text": "Construction and trades",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Real estate",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Retail",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "All your apps. All together.",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Accountants, let’s go.",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Less admin by all accountants.",
+   "px": 42
+  },
+  {
+   "tag": "h2",
+   "text": "Your first month, on us.",
+   "px": 42
+  },
+  {
+   "tag": "h2",
+   "text": "30-day free trial",
+   "px": 22
+  },
+  {
+   "tag": "h2",
+   "text": "Footer",
+   "px": 42
+  },
+  {
+   "tag": "h3",
+   "text": "Accounting software",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Xero for",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Resources",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Popular features",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Compare",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Company",
+   "px": 18
+  }
+ ],
+ "nav": [
+  "Sign up now",
+  "Xero homepage",
+  "Pricing",
+  "Try Xero for free",
+  "Log in",
+  "Try Xero for free"
+ ],
+ "ctas": [
+  {
+   "text": "Dismiss",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "Features",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 8, 86)",
+   "radius": "0px",
+   "h": 60,
+   "above": true
+  },
+  {
+   "text": "Small Business",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 8, 86)",
+   "radius": "0px",
+   "h": 60,
+   "above": true
+  },
+  {
+   "text": "Accountants & Bookkeepers",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 8, 86)",
+   "radius": "0px",
+   "h": 60,
+   "above": true
+  },
+  {
+   "text": "Support",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 8, 86)",
+   "radius": "0px",
+   "h": 60,
+   "above": true
+  },
+  {
+   "text": "Manage cookies",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 8, 86)",
+   "radius": "0px",
+   "h": 19,
+   "above": false
+  },
+  {
+   "text": "Indonesia (USD)",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 8, 86)",
+   "radius": "0px",
+   "h": 23,
+   "above": false
+  }
+ ],
+ "prices": [
+  "$0.70",
+  "$7",
+  "$3.20",
+  "$32",
+  "$5.40",
+  "$54",
+  "$8.20",
+  "$82"
+ ],
+ "forms": [],
+ "images": {
+  "count": 14,
+  "withAlt": 5,
+  "lazy": 12,
+  "svgInline": 34,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://www.xero.com/content/dam/xero/pilot-images/core-page-assets/id/id-home-1-1.1786086177978.png",
+    "w": 486,
+    "h": 357,
+    "alt": "Small business with Xero invoice and payment overlay"
+   },
+   {
+    "src": "https://www.xero.com/content/dam/xero/pilot-images/awards/xero-g2-usersloveus-2026.1779086089254.png",
+    "w": 144,
+    "h": 144,
+    "alt": "G2 Users Love Us award badge"
+   },
+   {
+    "src": "https://www.xero.com/content/dam/xero/pilot-images/awards/xero-capterra-shortlist-2026.1779084333990.svg",
+    "w": 144,
+    "h": 144,
+    "alt": ""
+   },
+   {
+    "src": "https://www.xero.com/content/dam/xero/pilot-images/awards/xero-softwareadvice-frontrunners-2026.1779084336665.svg",
+    "w": 144,
+    "h": 144,
+    "alt": ""
+   },
+   {
+    "src": "https://www.xero.com/content/dam/xero/pilot-images/awards/xero-sourceforge-topperformer-2026.1779084336808.png",
+    "w": 144,
+    "h": 144,
+    "alt": "SourceForge Top Performer 2026 award badge"
+   },
+   {
+    "src": "https://www.xero.com/content/dam/xero/pilot-images/awards/xero-trustradius-buyerschoice-2026.1779084333545.svg",
+    "w": 144,
+    "h": 144,
+    "alt": ""
+   },
+   {
+    "src": "https://www.xero.com/content/dam/xero/pilot-images/core-page-assets/jax-hero-homepage.1785468700971.svg",
+    "w": 486,
+    "h": 486,
+    "alt": ""
+   },
+   {
+    "src": "https://www.xero.com/content/dam/xero/pilot-images/core-page-assets/id/id-home-7-1.1786086178855.png",
+    "w": 316,
+    "h": 253,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "National2",
+  "headingPx": 52,
+  "headingWeight": "700",
+  "headingTransform": "none",
+  "body": "National2",
+  "bodyPx": 13,
+  "mono": [],
+  "ratio": 4
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(255, 255, 255)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "6px x6",
+   "12px x6",
+   "2px x1"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 66,
+  "cssAnimationRules": 1,
+  "keyframes": 3,
+  "keyframeNames": [
+   "onetrust-fade-in",
+   "slide-down-custom",
+   "slide-down-custom"
+  ],
+  "transitionProps": [
+   "all x15",
+   "text-underline-offset x10",
+   "background x9",
+   "visibility x9"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 1,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "BUTTON.IconButton__Element-sc-e8c7af3",
+    "changes": {
+     "filter": [
+      "none",
+      "brightness(0) invert(0.99) sepia(0.01) saturate(11.08) hue-rotate(282deg) brightness(1.15) contrast(1)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "A.Xero__Element-sc-347ff7f8-1 db",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Pricing",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(245, 249, 250)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Features",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(245, 249, 250)"
+     ]
+    },
+    "transition": "background-color 0.2s"
+   },
+   {
+    "el": "Accounting Software",
+    "changes": {},
+    "transition": "text-underline-offset 0.1s"
+   },
+   {
+    "el": "Send Invoices",
+    "changes": {},
+    "transition": "text-underline-offset 0.1s"
+   },
+   {
+    "el": "Accept Payments",
+    "changes": {},
+    "transition": "text-underline-offset 0.1s"
+   },
+   {
+    "el": "Pay Bills",
+    "changes": {},
+    "transition": "text-underline-offset 0.1s"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 32,
+  "stickyBottom": true
+ }
+}

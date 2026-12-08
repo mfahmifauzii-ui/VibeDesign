@@ -1,0 +1,474 @@
+{
+ "url": "https://doit.co.id",
+ "slug": "doit-co-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "doIT - Software House, Jasa Website dan Jasa SEO 8+ Tahun Pengalaman",
+ "description": "doIT merupakan Perusahaan software house, jasa pembuatan website, dan layanan SEO yang berdedikasi sejak tahun 2017. Dipercaya lebih dari 700+ Klien aktif dengan dukungan 24/7.\n",
+ "lang": "id",
+ "docHeight": 5403,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "nav",
+   "cls": "navbar top-navbar navbar-fixed-top",
+   "top": 0,
+   "height": 119,
+   "heading": "",
+   "words": 20,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 10,
+   "buttons": 1
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "page-container",
+   "top": 119,
+   "height": 5284,
+   "heading": "Membuat Sistem 100% sesuai proses bisnis Anda.",
+   "words": 1052,
+   "images": 47,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 102,
+   "buttons": 14
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "onesignal-slidedown-container onesignal-reset slide-down",
+   "top": 0,
+   "height": 178,
+   "heading": "",
+   "words": 11,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "LAYANAN CLOUD DARI A HINGGA Z YANG DIKELOLA DENGAN PROFESIONAL",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "🚀 INFRASTRUKTUR CLOUD CANGGIH",
+   "px": 40
+  },
+  {
+   "tag": "h3",
+   "text": "Pengalaman",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "DO IT DARI A HINGGA Z",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "Assessment & Strategi",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Infrastruktur Digital",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Sistem Bisnis",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Branding Digital",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Pertumbuhan & Optimasi",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "8+ Tahun Melayani",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "SOLUSI APA YANG DOIT TAWARKAN?",
+   "px": 27
+  },
+  {
+   "tag": "h3",
+   "text": "Jasa Buat Website Garansi Perbaikan Error Selamanya",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "PASSION = KUALITAS",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "PROYEK TERBARU DARI DOIT",
+   "px": 25
+  },
+  {
+   "tag": "h3",
+   "text": "Implementasi Sistem IoT Monitoring dan Kontrol AC Mitra10",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Pengembangan ERP Central untuk Sistem Operasional Bisnis Terintegrasi",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Pembuatan Project Management System",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Pembuatan Sistem Web Based Live Timing",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Portfolio Pengembangan Website E-commerce",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Pengembangan Sistem Rekonsiliasi Akuntansi oleh doIT",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Pengembangan Website Performante oleh doIT",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Pengembangan Sistem Point Of Sales (POS) Custom oleh doIT",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Pembuatan Custom Sistem Kargo & Tracking Pengiriman Barang oleh doIT",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Software House & Jasa Pembuatan Sistem Custom 100%",
+   "px": 24
+  }
+ ],
+ "nav": [
+  "0",
+  "Beranda",
+  "Produk",
+  "Layanan",
+  "Personalisasi ✨",
+  "Wawasan 🏆 8th pengalaman",
+  "Akun"
+ ],
+ "ctas": [
+  {
+   "text": "Tanya AIGO✨",
+   "bg": "rgb(0, 156, 222)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 46,
+   "above": true
+  },
+  {
+   "text": "Selengkapnya",
+   "bg": "rgb(51, 122, 183)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 46,
+   "above": true
+  },
+  {
+   "text": "Detail",
+   "bg": "rgb(0, 156, 222)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 46,
+   "above": false
+  },
+  {
+   "text": "Detail",
+   "bg": "rgb(0, 156, 222)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 46,
+   "above": false
+  },
+  {
+   "text": "Detail",
+   "bg": "rgb(0, 156, 222)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 46,
+   "above": false
+  },
+  {
+   "text": "Detail",
+   "bg": "rgb(0, 156, 222)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 46,
+   "above": false
+  },
+  {
+   "text": "Gratis Konsultasi",
+   "bg": "rgb(0, 156, 222)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 46,
+   "above": false
+  },
+  {
+   "text": "Lihat Semua Portfolio",
+   "bg": "rgb(0, 156, 222)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 46,
+   "above": false
+  },
+  {
+   "text": "Ya, Saya Ingin",
+   "bg": "rgb(0, 120, 209)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 50,
+   "above": true
+  },
+  {
+   "text": "Tidak",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 120, 209)",
+   "radius": "4px",
+   "h": 50,
+   "above": true
+  }
+ ],
+ "prices": [],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "text",
+     "name": "q",
+     "ph": "Butuh aplikasi mobile untuk delivery makanan",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "aigo"
+  }
+ ],
+ "images": {
+  "count": 45,
+  "withAlt": 45,
+  "lazy": 10,
+  "svgInline": 0,
+  "video": 1,
+  "sample": [
+   {
+    "src": "https://www.doit.co.id/templates/paketsolusi/assets/images/doit-persada-indonesia-new.png",
+    "w": 230,
+    "h": 52,
+    "alt": "doIT - Software House & Jasa SEO Indonesia"
+   },
+   {
+    "src": "https://www.doit.co.id/assets/images/jasa-website-murah.webp",
+    "w": 301,
+    "h": 301,
+    "alt": "jasa website"
+   },
+   {
+    "src": "https://www.doit.co.id/assets/artikel/iot-telemetry-software.jpg",
+    "w": 338,
+    "h": 200,
+    "alt": "Implementasi Sistem IoT Monitoring dan Kontrol AC Mitra10"
+   },
+   {
+    "src": "https://www.doit.co.id/assets/artikel/crm-software-house.webp",
+    "w": 338,
+    "h": 200,
+    "alt": "Pengembangan ERP Central untuk Sistem Operasional Bisnis Terintegrasi"
+   },
+   {
+    "src": "https://www.doit.co.id/assets/artikel/project-management-sistem.webp",
+    "w": 338,
+    "h": 200,
+    "alt": "Pembuatan Project Management System"
+   },
+   {
+    "src": "https://www.doit.co.id/assets/artikel/live-timing-imi.jpg",
+    "w": 338,
+    "h": 200,
+    "alt": "Pembuatan Sistem Web Based Live Timing"
+   },
+   {
+    "src": "https://www.doit.co.id/assets/artikel/ecommerce-website.webp",
+    "w": 338,
+    "h": 200,
+    "alt": "Portfolio Pengembangan Website E-commerce"
+   },
+   {
+    "src": "https://www.doit.co.id/assets/artikel/sistem-rekonsiliasi-akuntansi.webp",
+    "w": 338,
+    "h": 200,
+    "alt": "Pengembangan Sistem Rekonsiliasi Akuntansi oleh doIT"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Roboto",
+  "headingPx": 20,
+  "headingWeight": "700",
+  "headingTransform": "uppercase",
+  "body": "Poppins",
+  "bodyPx": 15,
+  "mono": [
+   "Poppins"
+  ],
+  "ratio": 1.3
+ },
+ "colors": {
+  "bodyBg": "rgb(11, 22, 45)",
+  "bodyText": "rgb(57, 57, 57)",
+  "link": "rgb(255, 255, 255)",
+  "primaryCta": "rgb(0, 156, 222)"
+ },
+ "surface": {
+  "radii": [
+   "15px x10",
+   "8px x9",
+   "14px x4",
+   "10px x3"
+  ],
+  "shadows": [
+   "rgba(11, 22, 45, 0.08) 0px 4px 14px 0px x9",
+   "rgba(70, 71, 136, 0.07) 0px 2px 8px 0px x4",
+   "rgba(0, 0, 0, 0.1) 0px 4px 8px 0px x3"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 48,
+  "cssAnimationRules": 42,
+  "keyframes": 79,
+  "keyframeNames": [
+   "progress-bar-stripes",
+   "progress-bar-stripes",
+   "czmPulse",
+   "czmPulse",
+   "czmBounce",
+   "czmBounce",
+   "czmTyping",
+   "czmTyping",
+   "animate__1",
+   "animate__1",
+   "animate__2__1",
+   "animate__2__1"
+  ],
+  "transitionProps": [
+   "all x30",
+   "border-color x5",
+   "box-shadow x4",
+   "transform x4"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 2,
+  "libs": [],
+  "videoAutoplay": 1,
+  "stickyElements": 0,
+  "scrollRevealElements": 5,
+  "hoverProbe": [
+   {
+    "el": "Tanya AIGO✨",
+    "changes": {
+     "backgroundColor": [
+      "rgb(0, 156, 222)",
+      "rgb(76, 175, 80)"
+     ],
+     "borderColor": [
+      "rgb(0, 120, 171)",
+      "rgb(76, 175, 80)"
+     ]
+    },
+    "transition": "0.3s"
+   },
+   {
+    "el": "Selengkapnya",
+    "changes": {
+     "backgroundColor": [
+      "rgb(51, 122, 183)",
+      "rgb(117, 167, 67)"
+     ],
+     "borderColor": [
+      "rgb(51, 122, 183)",
+      "rgb(104, 148, 60)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Detail",
+    "changes": {
+     "backgroundColor": [
+      "rgb(0, 156, 222)",
+      "rgb(0, 138, 197)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "★★★★★\n\n\"Sudah percayakan pembuatan websi",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "\"Sudah percayakan pembuatan website ke d",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "★★★★★\n\n\"Baru pertama kali coba jasa SEO ",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "\"Baru pertama kali coba jasa SEO dan lan",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "★★★★★\n\n\"Sudah berlangganan hosting di do",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 20,
+  "stickyBottom": false
+ }
+}

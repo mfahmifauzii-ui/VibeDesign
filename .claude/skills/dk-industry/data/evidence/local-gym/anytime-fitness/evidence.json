@@ -1,0 +1,347 @@
+{
+ "url": "https://www.anytimefitness.com",
+ "slug": "www-anytimefitness-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Anytime Fitness | Your Local Gym and Fitness Destination",
+ "description": "Our gyms and coaches support you in a way no one else can with the best fitness and holistic help inside the gym – and out.",
+ "lang": "en-US",
+ "docHeight": 3803,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "hero-us-variation-2 membership-hero",
+   "top": 159,
+   "height": 515,
+   "heading": "EVERYTHING YOU NEED, ALL IN ONE MEMBERSHIP.",
+   "words": 18,
+   "images": 1,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "home-gymfinder new",
+   "top": 674,
+   "height": 660,
+   "heading": "A GYM WITH ALL THE RIGHT BENEFITS.",
+   "words": 26,
+   "images": 0,
+   "svgs": 6,
+   "bgImage": false,
+   "cards": 6,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "applefitness",
+   "top": 1334,
+   "height": 616,
+   "heading": "TRY ANYTIME FITNESS FOR FREE AND GET UP TO 2 MONTHS OF APPLE FITNESS+ ACCESS ON US",
+   "words": 44,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "home-cta auto-height",
+   "top": 1950,
+   "height": 494,
+   "heading": "SOMETHING DIFFERENT IS HAPPENING HERE. AND IT'S REAL AF.",
+   "words": 66,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "EVERYTHING YOU NEED, ALL IN ONE MEMBERSHIP.",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "A GYM WITH ALL THE RIGHT BENEFITS.",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "TRY ANYTIME FITNESS FOR FREE AND GET UP TO 2 MONTHS OF APPLE FITNESS+ ACCESS ON US",
+   "px": 38
+  },
+  {
+   "tag": "h2",
+   "text": "SOMETHING DIFFERENT IS HAPPENING HERE. AND IT'S REAL AF.",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "TERMS & CONDITIONS",
+   "px": 20
+  }
+ ],
+ "nav": [
+  "TRY US FOR FREE"
+ ],
+ "ctas": [
+  {
+   "text": "CONTINUE",
+   "bg": "rgb(110, 56, 213)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "48px",
+   "h": 37,
+   "above": true
+  },
+  {
+   "text": "TRY US FREE",
+   "bg": "rgb(110, 56, 213)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "48px",
+   "h": 48,
+   "above": true
+  },
+  {
+   "text": "TRY US FOR FREE",
+   "bg": "rgb(46, 215, 222)",
+   "color": "rgb(68, 0, 153)",
+   "radius": "48px",
+   "h": 48,
+   "above": true
+  },
+  {
+   "text": "GET YOUR FREE TRIAL PASS",
+   "bg": "rgb(110, 56, 213)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "48px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "TRY US FOR FREE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "48px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "United States (English)",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(45, 41, 38)",
+   "radius": "0px",
+   "h": 24,
+   "above": false
+  },
+  {
+   "text": "Your Privacy Choices",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(110, 56, 213)",
+   "radius": "0px",
+   "h": 25,
+   "above": false
+  }
+ ],
+ "prices": [
+  "$9.99/month"
+ ],
+ "forms": [],
+ "images": {
+  "count": 17,
+  "withAlt": 15,
+  "lazy": 15,
+  "svgInline": 10,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://cdn.prod.website-files.com/66aa8fe9dc4db68f448a978f/6759b321193738fec4167167_logo-white-desktop.svg",
+    "w": 161,
+    "h": 44,
+    "alt": "Anytime Fitness"
+   },
+   {
+    "src": "https://cdn.prod.website-files.com/66aa8fe9dc4db68f448a978f/6a33a5ee3a1a4b1311643583_home-hero-join1.webp",
+    "w": 580,
+    "h": 419,
+    "alt": "A diverse group of people smiling and doing resistance band squats during a grou"
+   },
+   {
+    "src": "https://cdn.prod.website-files.com/66aa8fe9dc4db68f448a978f/674dd30ab8ad429800b1ebdf_logo-afp-black-block.svg",
+    "w": 181,
+    "h": 33,
+    "alt": "Apple Fitness+"
+   },
+   {
+    "src": "https://cdn.prod.website-files.com/66aa8fe9dc4db68f448a978f/69776de1fd9bf17534c356dc_home-afp-banner.webp",
+    "w": 504,
+    "h": 415,
+    "alt": "Three iPhones with Apple Fitness+ workout videos playing."
+   },
+   {
+    "src": "https://cdn.prod.website-files.com/66aa8fe9dc4db68f448a978f/6914aef883fdb7bbf7781b01_home-footer-ca-img-optimized.webp",
+    "w": 640,
+    "h": 494,
+    "alt": "Fitness coach in black shirt at gym with text \"I'm your coach\""
+   },
+   {
+    "src": "https://cdn.prod.website-files.com/66aa8fe9dc4db68f448a978f/674d6f816fb0202f972b2ab7_line-blend-5-aqua.svg",
+    "w": 640,
+    "h": 48,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.prod.website-files.com/66aa8fe9dc4db68f448a978f/6759b3215d7d3cb5fabf3e89_logo-purple-black-desktop.svg",
+    "w": 161,
+    "h": 43,
+    "alt": "Anytime Fitness"
+   },
+   {
+    "src": "https://cdn.prod.website-files.com/66aa8fe9dc4db68f448a978f/699477fa540613472ce8f412_facebook.webp",
+    "w": 32,
+    "h": 32,
+    "alt": "Facebook"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "F 37 Moon",
+  "headingPx": 48,
+  "headingWeight": "500",
+  "headingTransform": "uppercase",
+  "body": "F 37 Moon",
+  "bodyPx": 18,
+  "mono": [],
+  "ratio": 2.7
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(45, 41, 38)",
+  "link": "rgb(255, 255, 255)",
+  "primaryCta": "rgb(110, 56, 213)"
+ },
+ "surface": {
+  "radii": [
+   "48px x5",
+   "20px x1"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 21,
+  "cssAnimationRules": 5,
+  "keyframes": 4,
+  "keyframeNames": [
+   "spin",
+   "onetrust-fade-in",
+   "otFloatingBtnIntro",
+   "otFloatingBtnImageIntro"
+  ],
+  "transitionProps": [
+   "all x9",
+   "transform x4",
+   "background-color x3",
+   "color x2"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 0,
+  "libs": [
+   "GSAP",
+   "Webflow IX"
+  ],
+  "videoAutoplay": 0,
+  "stickyElements": 2,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "CONTINUE",
+    "changes": {
+     "backgroundColor": [
+      "rgb(110, 56, 213)",
+      "rgb(68, 0, 153)"
+     ]
+    },
+    "transition": "background-color 0.25s cubic-bezier(0.455, 0.03, 0.515, 0.955)"
+   },
+   {
+    "el": "TRY US FREE",
+    "changes": {
+     "backgroundColor": [
+      "rgb(110, 56, 213)",
+      "rgb(68, 0, 153)"
+     ]
+    },
+    "transition": "background-color 0.25s cubic-bezier(0.455, 0.03, 0.515, 0.955)"
+   },
+   {
+    "el": "TRY US FOR FREE",
+    "changes": {
+     "backgroundColor": [
+      "rgb(46, 215, 222)",
+      "rgb(41, 193, 199)"
+     ]
+    },
+    "transition": "background-color 0.25s cubic-bezier(0.455, 0.03, 0.515, 0.955)"
+   },
+   {
+    "el": "GET YOUR FREE TRIAL PASS",
+    "changes": {
+     "backgroundColor": [
+      "rgb(110, 56, 213)",
+      "rgb(68, 0, 153)"
+     ],
+     "borderColor": [
+      "rgb(110, 56, 213)",
+      "rgb(68, 0, 153)"
+     ]
+    },
+    "transition": "0.2s"
+   },
+   {
+    "el": "TRY US FOR FREE",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(255, 255, 255)"
+     ],
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(110, 56, 213)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(68, 0, 153)"
+     ]
+    },
+    "transition": "0.2s"
+   },
+   {
+    "el": "United States (English)",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Your Privacy Choices",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 36,
+  "stickyBottom": false
+ }
+}

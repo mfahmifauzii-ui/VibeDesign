@@ -1,0 +1,21 @@
+# https://www.getbellhops.com (observed 2026-12-07)
+- Urutan section (UI Craft/konten):
+  1. [88px] (tanpa judul) | gambar 1, svg 3, kartu 0, tombol 1
+- Judul: h1 18px Calibre / body 18px Calibre (rasio 1), weight 400
+- CTA di layar pertama: 
+- Nav: Locations, Partner with Bellhop, +1 (833) 765-0637, My reservation, Book a move
+- Harga yang tampil: $0
+- Form: 0 form, field: 
+- Gambar: 31 img (26 beralt), 66 svg inline, 0 video
+- Permukaan: radius 80px x12; bayangan 
+- Motion: 24 aturan transition, 0 aturan animation, 0 keyframes (); pustaka: tidak terdeteksi; reduced-motion: False; elemen muncul saat scroll: 0; sticky: 1
+- Hover (diukur):
+  - See more reviews: tidak ada perubahan
+  - Local Movers: tidak ada perubahan
+  - Long Distance Movers: tidak ada perubahan
+  - Alabama: color rgb(35, 49, 82) -> rgb(22, 211, 169), borderColor rgb(35, 49, 82) -> rgb(22, 211, 169)
+  - Arizona: color rgb(35, 49, 82) -> rgb(22, 211, 169), borderColor rgb(35, 49, 82) -> rgb(22, 211, 169)
+  - California: color rgb(35, 49, 82) -> rgb(22, 211, 169), borderColor rgb(35, 49, 82) -> rgb(22, 211, 169)
+  - Colorado: color rgb(35, 49, 82) -> rgb(22, 211, 169), borderColor rgb(35, 49, 82) -> rgb(22, 211, 169)
+  - Delaware: color rgb(35, 49, 82) -> rgb(22, 211, 169), borderColor rgb(35, 49, 82) -> rgb(22, 211, 169)
+- Mobile: overflow-x False, h1 17px, bar bawah tetap False

@@ -1,0 +1,230 @@
+{
+ "url": "https://www.eci.id",
+ "slug": "www-eci-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Belanja Online Elektronik #BebasWorry #PastiOri",
+ "description": "Ekstra voucher potongan, cicilan 0% s.d 24 bulan, hingga gratis pengiriman!",
+ "lang": "id",
+ "docHeight": 6333,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "mt-for-section py-3 d-none d-lg-block bg-medium",
+   "top": 5508,
+   "height": 435,
+   "heading": "",
+   "words": 7,
+   "images": 44,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [],
+ "nav": [],
+ "ctas": [
+  {
+   "text": "Masuk",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(15, 105, 171)",
+   "radius": "4px",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "Super Deals",
+   "bg": "rgb(15, 105, 171)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3.2px",
+   "h": 31,
+   "above": false
+  },
+  {
+   "text": "Offline Deals",
+   "bg": "rgb(243, 243, 243)",
+   "color": "rgb(33, 37, 41)",
+   "radius": "3.2px",
+   "h": 31,
+   "above": false
+  },
+  {
+   "text": "Rekomendasi Kami",
+   "bg": "rgb(245, 245, 246)",
+   "color": "rgb(15, 105, 171)",
+   "radius": "0px",
+   "h": 41,
+   "above": false
+  },
+  {
+   "text": "TV & Audio",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(108, 117, 125)",
+   "radius": "0px",
+   "h": 41,
+   "above": false
+  }
+ ],
+ "prices": [
+  "Rp. 4.449.000",
+  "Rp. 5.409.000",
+  "Rp. 5.669.000",
+  "Rp. 5.499.000",
+  "Rp. 6.239.000",
+  "RP 2K",
+  "Rp. 2.999.000",
+  "Rp. 3.899.000",
+  "RP 4K",
+  "Rp. 4.799.000",
+  "Rp. 7.599.000",
+  "Rp. 5.599.000",
+  "Rp. 6.699.000",
+  "Rp. 5.199.000",
+  "Rp. 6.099.000",
+  "Rp. 7.699.000",
+  "Rp. 9.599.000",
+  "Rp. 5.549.000",
+  "Rp. 7.099.000",
+  "Rp. 2.850.000"
+ ],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "text",
+     "name": "",
+     "ph": "Cari Produk di Electronic City",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": ""
+  }
+ ],
+ "images": {
+  "count": 320,
+  "withAlt": 252,
+  "lazy": 49,
+  "svgInline": 2,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://eci.id/img/logo_new.webp",
+    "w": 140,
+    "h": 70,
+    "alt": "logo eci"
+   },
+   {
+    "src": "https://files.eci.id/documents/banner/[BANNER]%20NOVEMBER%20HUJAN%20DISKON%205-7%20DESEMBER%202026_POP%20UP.webp",
+    "w": 435,
+    "h": 435,
+    "alt": ""
+   },
+   {
+    "src": "https://files.eci.id/documents/banner/[BANNER]%20NOVEMBER%20HUJAN%20DISKON%205-7%20DESEMBER%202026_Web%20Banner%20Desktop.webp",
+    "w": 624,
+    "h": 284,
+    "alt": "Detail Promo"
+   },
+   {
+    "src": "https://files.eci.id/documents/banner/[BANNER]%20GEBYAR%20BRAND%20FESTIVAL%207-10%20DESEMBER%202026_Web%20Banner%20Desktop.webp",
+    "w": 780,
+    "h": 355,
+    "alt": "Detail Promo"
+   },
+   {
+    "src": "https://files.eci.id/documents/banner/2026%2012%20WOW_WEB%20BANNER%20dx.jpg.webp",
+    "w": 624,
+    "h": 284,
+    "alt": "WOW ( WONDER OFFERS WEEKEND)"
+   },
+   {
+    "src": "https://files.eci.id/documents/banner/2026%2012%20GALAXY%20HUNT%20BANNER%20DAN%20SOSMED_Web%20Banner%20Desktop%20copy%203.jpg.webp",
+    "w": 624,
+    "h": 284,
+    "alt": "GALAXY HUNT"
+   },
+   {
+    "src": "https://files.eci.id/documents/banner/[BANNER]%20IPHONE%20SERIES%20DES%20%202026_Landing%20Page%20(4).webp",
+    "w": 624,
+    "h": 284,
+    "alt": "IPHONE SERIES"
+   },
+   {
+    "src": "https://files.eci.id/documents/banner/NOTEBOOK%20FESTIVAL%204-10%20DESEMBER_Web%20Banner%20Desktop.jpg.webp",
+    "w": 624,
+    "h": 284,
+    "alt": "NOTEBOOK FESTIVAL"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "",
+  "headingPx": 0,
+  "headingWeight": "",
+  "headingTransform": "",
+  "body": "Poppins600",
+  "bodyPx": 10,
+  "mono": [],
+  "ratio": 0
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(33, 37, 41)",
+  "link": "rgb(255, 255, 255)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "15px x14",
+   "20px x10",
+   "6px x10",
+   "100% x2"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0.25) -1px 1px 11px -1px x4"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 210,
+  "cssAnimationRules": 36,
+  "keyframes": 57,
+  "keyframeNames": [
+   "fa-spin",
+   "fa-spin",
+   "spin",
+   "spin",
+   "progress-bar-stripes",
+   "progress-bar-stripes",
+   "spinner-border",
+   "spinner-border",
+   "spinner-grow",
+   "spinner-grow",
+   "mdi-spin",
+   "mdi-spin"
+  ],
+  "transitionProps": [
+   "all x116",
+   "transform x27",
+   "opacity x26",
+   "none x18"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 1,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 17,
+  "hoverProbe": []
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 16,
+  "stickyBottom": true
+ }
+}

@@ -1,0 +1,489 @@
+{
+ "url": "https://alfagift.id",
+ "slug": "alfagift-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Alfagift, Toko Alfamart Online. Belanja Groceries Hemat Gratis Ongkir.",
+ "description": "",
+ "lang": "en",
+ "docHeight": 3241,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "d-none d-sm-none d-md-none d-lg-block",
+   "top": 0,
+   "height": 93,
+   "heading": "",
+   "words": 17,
+   "images": 27,
+   "svgs": 14,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 13
+  },
+  {
+   "i": 1,
+   "tag": "footer",
+   "cls": "",
+   "top": 2881,
+   "height": 360,
+   "heading": "",
+   "words": 69,
+   "images": 14,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 20,
+   "buttons": 0
+  }
+ ],
+ "headings": [],
+ "nav": [
+  "Brand",
+  "Promo",
+  "Daftar",
+  "Masuk"
+ ],
+ "ctas": [
+  {
+   "text": "Layanan Pelanggan",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(102, 102, 102)",
+   "radius": "8px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "Jelajahi Alfagift",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(102, 102, 102)",
+   "radius": "8px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "Download Alfagift App",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(102, 102, 102)",
+   "radius": "8px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "Kategori",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(102, 102, 102)",
+   "radius": "6px",
+   "h": 28,
+   "above": true
+  },
+  {
+   "text": "Previous",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "50%",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "Next",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "50%",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "1",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "2",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "3",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "4",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "5",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "6",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "7",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "8",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "9",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "10",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "Lihat Semua",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 93, 166)",
+   "radius": "8px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "Previous",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "50%",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "Next",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "50%",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "Beli",
+   "bg": "rgb(208, 11, 11)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 38,
+   "above": false
+  },
+  {
+   "text": "Beli",
+   "bg": "rgb(208, 11, 11)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 38,
+   "above": false
+  },
+  {
+   "text": "Beli",
+   "bg": "rgb(208, 11, 11)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 38,
+   "above": false
+  },
+  {
+   "text": "Beli",
+   "bg": "rgb(208, 11, 11)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 38,
+   "above": false
+  },
+  {
+   "text": "Beli",
+   "bg": "rgb(208, 11, 11)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 38,
+   "above": false
+  },
+  {
+   "text": "Beli",
+   "bg": "rgb(208, 11, 11)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 38,
+   "above": false
+  },
+  {
+   "text": "Lihat Selengkapnya",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 93, 166)",
+   "radius": "8px",
+   "h": 28,
+   "above": false
+  },
+  {
+   "text": "Beli",
+   "bg": "rgb(208, 11, 11)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 38,
+   "above": false
+  },
+  {
+   "text": "Beli",
+   "bg": "rgb(208, 11, 11)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 38,
+   "above": false
+  }
+ ],
+ "prices": [
+  "Rp 3.300",
+  "Rp 6.500",
+  "Rp 5.800",
+  "Rp 7.600",
+  "Rp 4.300",
+  "Rp 4.200",
+  "Rp 9.300",
+  "Rp 12.500",
+  "Rp 36.500",
+  "Rp 18.900",
+  "Rp 3.600",
+  "Rp 64.900"
+ ],
+ "forms": [],
+ "images": {
+  "count": 109,
+  "withAlt": 79,
+  "lazy": 54,
+  "svgInline": 22,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://static-content.alfagift.id/static/logo-alfagift.png",
+    "w": 89,
+    "h": 35,
+    "alt": "alfagift.id"
+   },
+   {
+    "src": "https://alfagift.id/images/Ic%20Basket.svg",
+    "w": 22,
+    "h": 22,
+    "alt": "Basket"
+   },
+   {
+    "src": "https://agift-cdn.alfagift.id/media/bo/product/ama/banner/pm_banner_261202_V5no.png",
+    "w": 519,
+    "h": 260,
+    "alt": "Banner"
+   },
+   {
+    "src": "https://agift-cdn.alfagift.id/media/bo/product/ama/banner/pm_banner_261203_zH3K.png",
+    "w": 519,
+    "h": 260,
+    "alt": "Banner"
+   },
+   {
+    "src": "https://agift-cdn.alfagift.id/media/bo/product/ama/banner/pm_banner_261130_WGrO.png",
+    "w": 519,
+    "h": 260,
+    "alt": "Banner"
+   },
+   {
+    "src": "https://agift-cdn.alfagift.id/media/bo/product/ama/banner/pm_banner_261201_neN1.png",
+    "w": 519,
+    "h": 260,
+    "alt": "Banner"
+   },
+   {
+    "src": "https://agift-cdn.alfagift.id/media/bo/product/ama/banner/pm_banner_261201_39b2.png",
+    "w": 519,
+    "h": 260,
+    "alt": "Banner"
+   },
+   {
+    "src": "https://agift-cdn.alfagift.id/media/bo/product/ama/banner/pm_banner_261204_uoWk.png",
+    "w": 519,
+    "h": 260,
+    "alt": "Banner"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "",
+  "headingPx": 0,
+  "headingWeight": "",
+  "headingTransform": "",
+  "body": "Roboto",
+  "bodyPx": 12,
+  "mono": [
+   "Roboto"
+  ],
+  "ratio": 0
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(51, 51, 51)",
+  "link": "rgb(0, 123, 255)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "8px x74",
+   "12px x31",
+   "50% x4",
+   "6px x1"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0.075) 0px 2px 4px 0px x38",
+   "rgba(0, 0, 0, 0.15) 0px 8px 16px 0px x2",
+   "rgba(0, 0, 0, 0.08) 0px 2px 4px 0px x2"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 66,
+  "cssAnimationRules": 43,
+  "keyframes": 25,
+  "keyframeNames": [
+   "progress-bar-stripes",
+   "spinner-border",
+   "spinner-grow",
+   "b-skeleton-animate-wave",
+   "b-skeleton-animate-fade",
+   "b-skeleton-animate-throb",
+   "b-icon-animation-cylon",
+   "b-icon-animation-cylon-vertical",
+   "b-icon-animation-fade",
+   "b-icon-animation-spin",
+   "b-icon-animation-throb",
+   "stretchcat-data-v-068b08a6"
+  ],
+  "transitionProps": [
+   "transform x20",
+   "none x17",
+   "opacity x9",
+   "box-shadow x8"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 1,
+  "hoverProbe": [
+   {
+    "el": "Layanan Pelanggan",
+    "changes": {},
+    "transition": "color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s "
+   },
+   {
+    "el": "Jelajahi Alfagift",
+    "changes": {},
+    "transition": "color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s "
+   },
+   {
+    "el": "Download Alfagift App",
+    "changes": {},
+    "transition": "color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s "
+   },
+   {
+    "el": "Kategori",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(241, 241, 241)"
+     ],
+     "color": [
+      "rgb(102, 102, 102)",
+      "rgb(208, 11, 11)"
+     ]
+    },
+    "transition": "color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s "
+   },
+   {
+    "el": "BUTTON.btn btn-secondary",
+    "changes": {
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(51, 51, 51)"
+     ]
+    },
+    "transition": "color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s "
+   },
+   {
+    "el": "BUTTON.btn btn-link position-relative",
+    "changes": {
+     "color": [
+      "rgb(0, 123, 255)",
+      "rgb(0, 86, 179)"
+     ],
+     "textDecorationLine": [
+      "none",
+      "underline"
+     ]
+    },
+    "transition": "color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s "
+   },
+   {
+    "el": "Previous",
+    "changes": {
+     "opacity": [
+      "0",
+      "1"
+     ]
+    },
+    "transition": "0.3s"
+   },
+   {
+    "el": "Next",
+    "changes": {
+     "opacity": [
+      "0",
+      "1"
+     ]
+    },
+    "transition": "0.3s"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 14,
+  "stickyBottom": false
+ }
+}

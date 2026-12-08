@@ -1,0 +1,769 @@
+{
+ "url": "https://carisa.id",
+ "slug": "carisa-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Petshop 24 Jam di BSD, Legok, & Sentraland - Carisa Petshop",
+ "description": "Grooming, hotel, dan perlengkapan kucing 24 jam di BSD, Legok, dan Sentraland. Buka kapan aja, siap bantu kamu dan si manis. 🐾",
+ "lang": "en-US",
+ "docHeight": 13323,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "site-header header-main-layout-1 ast-primary-menu-enabled as",
+   "top": 0,
+   "height": 182,
+   "heading": "",
+   "words": 14,
+   "images": 6,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 5,
+   "buttons": 3
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "site-header-primary-section-left site-header-section ast-fle",
+   "top": 0,
+   "height": 182,
+   "heading": "",
+   "words": 52,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "site-header-primary-section-right site-header-section ast-fl",
+   "top": 0,
+   "height": 182,
+   "heading": "",
+   "words": 14,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 5,
+   "buttons": 1
+  },
+  {
+   "i": 3,
+   "tag": "footer",
+   "cls": "site-footer",
+   "top": 12468,
+   "height": 854,
+   "heading": "Cabang Kami",
+   "words": 75,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "div",
+   "cls": "site-footer-primary-section-1 site-footer-section site-foote",
+   "top": 12513,
+   "height": 383,
+   "heading": "",
+   "words": 29,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "widget widget_media_image",
+   "top": 12513,
+   "height": 383,
+   "heading": "",
+   "words": 29,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "div",
+   "cls": "site-footer-primary-section-2 site-footer-section site-foote",
+   "top": 12513,
+   "height": 643,
+   "heading": "Cabang Kami",
+   "words": 63,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "widget widget_text",
+   "top": 12513,
+   "height": 33,
+   "heading": "Cabang Kami",
+   "words": 2,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 8,
+   "tag": "section",
+   "cls": "widget widget_block",
+   "top": 12636,
+   "height": 103,
+   "heading": "Cabang BSD",
+   "words": 20,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 9,
+   "tag": "section",
+   "cls": "widget widget_block",
+   "top": 12784,
+   "height": 79,
+   "heading": "Cabang Sentraland",
+   "words": 16,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 10,
+   "tag": "section",
+   "cls": "widget widget_block",
+   "top": 12908,
+   "height": 79,
+   "heading": "Cabang Legok",
+   "words": 12,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 11,
+   "tag": "section",
+   "cls": "widget widget_block",
+   "top": 13031,
+   "height": 29,
+   "heading": "Cabang Bintaro",
+   "words": 2,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 12,
+   "tag": "section",
+   "cls": "widget widget_block widget_text",
+   "top": 13105,
+   "height": 24,
+   "heading": "",
+   "words": 11,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 13,
+   "tag": "div",
+   "cls": "site-footer-below-section-1 site-footer-section site-footer-",
+   "top": 13251,
+   "height": 24,
+   "heading": "",
+   "words": 7,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 14,
+   "tag": "div",
+   "cls": "site-footer-below-section-2 site-footer-section site-footer-",
+   "top": 13251,
+   "height": 24,
+   "heading": "",
+   "words": 5,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Anak Bulu Wangi, Dompet Tetap Nyaman di Hati",
+   "px": 72
+  },
+  {
+   "tag": "h2",
+   "text": "PROMO GACOR ALERT!",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "JUMAT BERKAH BERSAMA CARISA",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Tips Terbaru dari Carisa",
+   "px": 50
+  },
+  {
+   "tag": "h2",
+   "text": "Carisa Petshop: Petshop Terpercaya dengan 4 Cabang & Layanan 24 Jam",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Tips Petshop Grooming Aman Tanpa Stres untuk Anabul kamu",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Ingin Kucingmu Panjang Umur? Ikuti Tips Perawatan Sederhana Ini!",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Kenapa Carisa?",
+   "px": 25
+  },
+  {
+   "tag": "h2",
+   "text": "Karena Anak Bulu Juga Anak Sendiri.",
+   "px": 50
+  },
+  {
+   "tag": "h2",
+   "text": "Carisa Petshop, Dekat dengan Kamu!",
+   "px": 50
+  },
+  {
+   "tag": "h2",
+   "text": "Temukan Grooming Terdekat",
+   "px": 50
+  },
+  {
+   "tag": "h2",
+   "text": "Our Location",
+   "px": 50
+  },
+  {
+   "tag": "h3",
+   "text": "Cabang BSD",
+   "px": 25
+  },
+  {
+   "tag": "h3",
+   "text": "Cabang Legok",
+   "px": 25
+  },
+  {
+   "tag": "h3",
+   "text": "Cabang Sentraland",
+   "px": 25
+  },
+  {
+   "tag": "h3",
+   "text": "Cabang Bintaro",
+   "px": 25
+  },
+  {
+   "tag": "h2",
+   "text": "Pilih Cara Kami Merawat Anak Bulumu!",
+   "px": 50
+  },
+  {
+   "tag": "h3",
+   "text": "Harga Jujur, Layanan Premium",
+   "px": 25
+  },
+  {
+   "tag": "h3",
+   "text": "Pet Shop",
+   "px": 25
+  },
+  {
+   "tag": "h3",
+   "text": "Pet Grooming",
+   "px": 25
+  },
+  {
+   "tag": "h3",
+   "text": "Pet Hotel",
+   "px": 25
+  },
+  {
+   "tag": "h3",
+   "text": "Pet Care",
+   "px": 25
+  },
+  {
+   "tag": "h2",
+   "text": "Mau Coba Layanan Carisa?",
+   "px": 50
+  },
+  {
+   "tag": "h2",
+   "text": "FAQs",
+   "px": 50
+  },
+  {
+   "tag": "h2",
+   "text": "Sneak Peek dari Crew Carisa",
+   "px": 50
+  },
+  {
+   "tag": "h2",
+   "text": "Cabang Kami",
+   "px": 22
+  },
+  {
+   "tag": "h2",
+   "text": "Cabang BSD",
+   "px": 22
+  },
+  {
+   "tag": "h2",
+   "text": "Cabang Sentraland",
+   "px": 22
+  },
+  {
+   "tag": "h2",
+   "text": "Cabang Legok",
+   "px": 22
+  },
+  {
+   "tag": "h3",
+   "text": "Cabang Bintaro",
+   "px": 22
+  }
+ ],
+ "nav": [
+  "<img width=\"150\" height=\"150\" src=\"https",
+  "Kebijakan Privasi",
+  "Tentang Kami",
+  "Layanan & Harga",
+  "Free Adopt",
+  "Promo Hari Ini",
+  "Booking Grooming!"
+ ],
+ "ctas": [
+  {
+   "text": "Booking Grooming!",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(251, 95, 171)",
+   "radius": "0px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "Grooming Sekarang!",
+   "bg": "rgb(251, 95, 171)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 46,
+   "above": true
+  },
+  {
+   "text": "Lihat Semua Tips",
+   "bg": "rgb(251, 95, 171)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 46,
+   "above": false
+  },
+  {
+   "text": "Cek Layanan Kami",
+   "bg": "rgb(251, 95, 171)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 46,
+   "above": false
+  },
+  {
+   "text": "Click Here",
+   "bg": "rgb(251, 95, 171)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Grooming BSD",
+   "bg": "rgb(251, 95, 171)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Shopping BSD",
+   "bg": "rgb(251, 95, 171)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Grooming Legok",
+   "bg": "rgb(251, 95, 171)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Shopping Legok",
+   "bg": "rgb(251, 95, 171)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Grooming Sentraland",
+   "bg": "rgb(251, 95, 171)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Shopping Sentraland",
+   "bg": "rgb(251, 95, 171)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Grooming Bintaro",
+   "bg": "rgb(251, 95, 171)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 46,
+   "above": false
+  },
+  {
+   "text": "Shopping Bintaro",
+   "bg": "rgb(251, 95, 171)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 46,
+   "above": false
+  },
+  {
+   "text": "Lihat Daftar Harga Lengkap",
+   "bg": "rgb(251, 95, 171)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "View More",
+   "bg": "rgba(255, 255, 255, 0)",
+   "color": "rgb(15, 23, 42)",
+   "radius": "50px",
+   "h": 16,
+   "above": false
+  },
+  {
+   "text": "View More",
+   "bg": "rgba(255, 255, 255, 0)",
+   "color": "rgb(15, 23, 42)",
+   "radius": "50px",
+   "h": 16,
+   "above": false
+  },
+  {
+   "text": "View More",
+   "bg": "rgba(255, 255, 255, 0)",
+   "color": "rgb(15, 23, 42)",
+   "radius": "50px",
+   "h": 16,
+   "above": false
+  },
+  {
+   "text": "View More",
+   "bg": "rgba(255, 255, 255, 0)",
+   "color": "rgb(15, 23, 42)",
+   "radius": "50px",
+   "h": 16,
+   "above": false
+  },
+  {
+   "text": "Book Sekarang",
+   "bg": "rgb(251, 95, 171)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 46,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 46,
+  "withAlt": 36,
+  "lazy": 20,
+  "svgInline": 26,
+  "video": 1,
+  "sample": [
+   {
+    "src": "https://carisa.id/wp-content/uploads/2025/05/carisa-text-favicon.png",
+    "w": 150,
+    "h": 150,
+    "alt": "carisa-text-favicon"
+   },
+   {
+    "src": "https://s.w.org/images/core/emoji/17.0.2/svg/1f525.svg",
+    "w": 32,
+    "h": 32,
+    "alt": "🔥"
+   },
+   {
+    "src": "https://s.w.org/images/core/emoji/17.0.2/svg/1f525.svg",
+    "w": 32,
+    "h": 32,
+    "alt": "🔥"
+   },
+   {
+    "src": "https://s.w.org/images/core/emoji/17.0.2/svg/1f44c.svg",
+    "w": 18,
+    "h": 18,
+    "alt": "👌"
+   },
+   {
+    "src": "https://s.w.org/images/core/emoji/17.0.2/svg/2728.svg",
+    "w": 18,
+    "h": 18,
+    "alt": "✨"
+   },
+   {
+    "src": "https://s.w.org/images/core/emoji/17.0.2/svg/1f3c3-200d-2640-fe0f.svg",
+    "w": 18,
+    "h": 18,
+    "alt": "🏃‍♀️"
+   },
+   {
+    "src": "https://s.w.org/images/core/emoji/17.0.2/svg/1f4a8.svg",
+    "w": 18,
+    "h": 18,
+    "alt": "💨"
+   },
+   {
+    "src": "https://carisa.id/wp-content/uploads/2026/05/carisa-promo-spesial.jpeg",
+    "w": 1024,
+    "h": 1536,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Changa One",
+  "headingPx": 72,
+  "headingWeight": "400",
+  "headingTransform": "none",
+  "body": "Work Sans",
+  "bodyPx": 16,
+  "mono": [],
+  "ratio": 4.5
+ },
+ "colors": {
+  "bodyBg": "rgb(252, 238, 245)",
+  "bodyText": "rgb(69, 79, 94)",
+  "link": "rgb(251, 95, 171)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "50px x18",
+   "25px x3",
+   "100px x3",
+   "50% x3"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0.15) 0px 0px 0px 0px x9",
+   "rgba(0, 0, 0, 0.44) 0px 0px 0px 0px x6",
+   "rgba(0, 0, 0, 0.15) 0px 2px 6px 0px x2",
+   "rgba(0, 0, 0, 0.12) 0px 0px 2px 0px, rgba(0, 0, 0, 0.24) 0px x2"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 59,
+  "cssAnimationRules": 30,
+  "keyframes": 12,
+  "keyframeNames": [
+   "show-content-image",
+   "turn-on-visibility",
+   "turn-off-visibility",
+   "lightbox-zoom-in",
+   "lightbox-zoom-out",
+   "overlay-menu__fade-in-animation",
+   "show-content-image",
+   "turn-on-visibility",
+   "turn-off-visibility",
+   "lightbox-zoom-in",
+   "lightbox-zoom-out",
+   "grw-skel"
+  ],
+  "transitionProps": [
+   "all x21",
+   "opacity x13",
+   "transform x12",
+   "box-shadow x7"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "Kebijakan Privasi",
+    "changes": {
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(251, 95, 171)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(251, 95, 171)"
+     ]
+    },
+    "transition": "0.2s linear"
+   },
+   {
+    "el": "Tentang Kami",
+    "changes": {
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(251, 95, 171)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(251, 95, 171)"
+     ]
+    },
+    "transition": "0.2s linear"
+   },
+   {
+    "el": "Layanan & Harga",
+    "changes": {
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(251, 95, 171)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(251, 95, 171)"
+     ]
+    },
+    "transition": "0.2s linear"
+   },
+   {
+    "el": "Free Adopt",
+    "changes": {
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(251, 95, 171)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(251, 95, 171)"
+     ]
+    },
+    "transition": "0.2s linear"
+   },
+   {
+    "el": "Promo Hari Ini",
+    "changes": {
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(251, 95, 171)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(251, 95, 171)"
+     ]
+    },
+    "transition": "0.2s linear"
+   },
+   {
+    "el": "Booking Grooming!",
+    "changes": {
+     "color": [
+      "rgb(251, 95, 171)",
+      "rgb(234, 85, 157)"
+     ],
+     "borderColor": [
+      "rgb(251, 95, 171)",
+      "rgb(234, 85, 157)"
+     ]
+    },
+    "transition": "0.2s linear"
+   },
+   {
+    "el": "Layanan Pet Care & Grooming, 24 Jam Nons",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Grooming Sekarang!",
+    "changes": {
+     "backgroundColor": [
+      "rgb(251, 95, 171)",
+      "rgb(234, 85, 157)"
+     ],
+     "borderColor": [
+      "rgb(251, 95, 171)",
+      "rgb(234, 85, 157)"
+     ]
+    },
+    "transition": "box-shadow 0.2s"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 32,
+  "stickyBottom": false
+ }
+}

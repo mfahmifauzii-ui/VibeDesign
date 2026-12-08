@@ -1,0 +1,370 @@
+{
+ "url": "https://www.wardahbeauty.com",
+ "slug": "www-wardahbeauty-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Wardah, Beauty Cosmetics Indonesia.",
+ "description": "Wardah, Beauty Cosmetics Indonesia. Produk Wardah mengandung bahan baku yang aman dan halal, diciptakan untuk kenyamanan dan ketenangan wanita yang meggunakannya.",
+ "lang": "en",
+ "docHeight": 3971,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "fixed-top",
+   "top": 1576,
+   "height": 136,
+   "heading": "Skin ID Blueprint",
+   "words": 25,
+   "images": 11,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 4,
+   "buttons": 13
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "",
+   "top": 48,
+   "height": 3147,
+   "heading": "THE WARDAH PHILOSOPHY",
+   "words": 317,
+   "images": 40,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 56
+  },
+  {
+   "i": 2,
+   "tag": "h3",
+   "cls": "m-0 text-uppercase section-title",
+   "top": 2272,
+   "height": 26,
+   "heading": "",
+   "words": 3,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "h3",
+   "cls": "mt-3 text-uppercase section-title",
+   "top": 3041,
+   "height": 26,
+   "heading": "",
+   "words": 2,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "footer",
+   "cls": "",
+   "top": 3195,
+   "height": 776,
+   "heading": "Subscribe Newsletter",
+   "words": 91,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 7
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h3",
+   "text": "THE WARDAH PHILOSOPHY",
+   "px": 16
+  },
+  {
+   "tag": "h1",
+   "text": "HALAL GREEN BEAUTY",
+   "px": 46
+  },
+  {
+   "tag": "h3",
+   "text": "NEW PACKAGING. NEW WINNING FORMULA. NEW SHADES",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "MATTE LIP CREAM",
+   "px": 40
+  },
+  {
+   "tag": "h3",
+   "text": "START YOUR SKINTELLECTUAL JOURNEY",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "SKIN SCIENCE ACADEMY",
+   "px": 40
+  },
+  {
+   "tag": "h3",
+   "text": "SHOP OUR PRODUCTS",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "INNOVATIVE BEAUTY",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "FIND YOUR PERFECT PAIR",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "SKINLAB",
+   "px": 40
+  },
+  {
+   "tag": "h3",
+   "text": "ABOUT WARDAH",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "LAYANAN PENGADUAN KONSUMEN",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "HELP",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "QUICK LINKS",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "SUBSCRIBE NEWSLETTER",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "CONNECT WITH US",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Join Our Membership!",
+   "px": 32
+  }
+ ],
+ "nav": [
+  "ID",
+  "EN",
+  "SHOP",
+  "EXPERIENCE",
+  "INSPIRATION",
+  "PHILOSOPHY",
+  "S",
+  "C",
+  "P",
+  "NEW ARRIVAL",
+  "BEST SELLER",
+  "Orders",
+  "Delivery"
+ ],
+ "ctas": [
+  {
+   "text": "SHOP",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(140, 142, 144)",
+   "radius": "0px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "EXPERIENCE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(140, 142, 144)",
+   "radius": "0px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "S",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 32,
+   "above": true
+  },
+  {
+   "text": "C",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 32,
+   "above": true
+  }
+ ],
+ "prices": [],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "text",
+     "name": "email",
+     "ph": "Ketikan alamat email kamu disini",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "https://www.wardahbeauty.com/ajax/save_subcribe/7f52ade22bb76ef66b842dd1ef12db6a8f5304ec701e4df911d03de"
+  }
+ ],
+ "images": {
+  "count": 46,
+  "withAlt": 31,
+  "lazy": 0,
+  "svgInline": 0,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://www.wardahbeauty.com/assets/images/logo-green.png",
+    "w": 135,
+    "h": 30,
+    "alt": "Wardah Inspiring Beauty Logo"
+   },
+   {
+    "src": "https://d2jlkn4m127vak.cloudfront.net/medias/sliders/slider-desktop-1753679249.jpg",
+    "w": 1280,
+    "h": 605,
+    "alt": ""
+   },
+   {
+    "src": "https://www.wardahbeauty.com/assets/images/rev/icon_halal.webp",
+    "w": 100,
+    "h": 100,
+    "alt": ""
+   },
+   {
+    "src": "https://www.wardahbeauty.com/assets/images/rev/icon_natural.webp",
+    "w": 100,
+    "h": 100,
+    "alt": ""
+   },
+   {
+    "src": "https://www.wardahbeauty.com/assets/images/rev/icon_alcohol.webp",
+    "w": 100,
+    "h": 100,
+    "alt": ""
+   },
+   {
+    "src": "https://www.wardahbeauty.com/assets/images/rev/icon_local.webp",
+    "w": 100,
+    "h": 100,
+    "alt": ""
+   },
+   {
+    "src": "https://www.wardahbeauty.com/assets/images/rev/icon_cruelty.webp",
+    "w": 100,
+    "h": 100,
+    "alt": ""
+   },
+   {
+    "src": "https://www.wardahbeauty.com/assets/images/rev/banner_product/matte-lip-cream.jpg?r=170924",
+    "w": 640,
+    "h": 640,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Montserrat",
+  "headingPx": 46,
+  "headingWeight": "300",
+  "headingTransform": "uppercase",
+  "body": "Montserrat",
+  "bodyPx": 14,
+  "mono": [
+   "Montserrat"
+  ],
+  "ratio": 3.3
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(140, 142, 144)",
+  "link": "rgb(255, 255, 255)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "4px x29",
+   "1px x2",
+   "50% x1",
+   "3.2px x1"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 69,
+  "cssAnimationRules": 26,
+  "keyframes": 44,
+  "keyframeNames": [
+   "progress-bar-stripes",
+   "progress-bar-stripes",
+   "spinner-border",
+   "spinner-border",
+   "spinner-grow",
+   "spinner-grow",
+   "placeholder-glow",
+   "placeholder-glow",
+   "placeholder-wave",
+   "placeholder-wave",
+   "fa-spin",
+   "fa-spin"
+  ],
+  "transitionProps": [
+   "none x30",
+   "border-color x10",
+   "box-shadow x10",
+   "opacity x10"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 2,
+  "libs": [
+   "AOS"
+  ],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 1,
+  "hoverProbe": [
+   {
+    "el": "DENY",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "ALLOW",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 20,
+  "stickyBottom": false
+ }
+}

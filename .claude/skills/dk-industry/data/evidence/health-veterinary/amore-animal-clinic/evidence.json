@@ -1,0 +1,162 @@
+{
+ "url": "https://amoreanimalclinic.com",
+ "slug": "amoreanimalclinic-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Amore Animal Clinic - Klinik Hewan Terpercaya - Amore Animal Clinic",
+ "description": "Amore Animal Clinic adalah klinik hewan terpercaya dengan layanan profesional untuk kesehatan dan perawatan hewan peliharaan Anda. Tersedia di Bali, Bekasi, BSD, Kemang, Pejaten, dan Sawangan.",
+ "lang": "en",
+ "docHeight": 954,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "footer",
+   "cls": "py-6 text-center space-y-2",
+   "top": 818,
+   "height": 88,
+   "heading": "",
+   "words": 14,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Amore Animal Clinic",
+   "px": 72
+  },
+  {
+   "tag": "h3",
+   "text": "Expert Care",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Easy Booking",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "6 Cabang",
+   "px": 16
+  }
+ ],
+ "nav": [
+  "Kritik & Saran",
+  "Login"
+ ],
+ "ctas": [
+  {
+   "text": "Kritik & Saran",
+   "bg": "rgb(220, 20, 60)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 33,
+   "above": true
+  },
+  {
+   "text": "Login",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(55, 65, 81)",
+   "radius": "8px",
+   "h": 35,
+   "above": true
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 1,
+  "withAlt": 1,
+  "lazy": 0,
+  "svgInline": 0,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://amoreanimalclinic.com/assets/img/amore.png",
+    "w": 144,
+    "h": 144,
+    "alt": "Amore Animal Clinic"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Figtree",
+  "headingPx": 14,
+  "headingWeight": "700",
+  "headingTransform": "none",
+  "body": "Figtree",
+  "bodyPx": 12,
+  "mono": [],
+  "ratio": 1.2
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(0, 0, 0)",
+  "primaryCta": "rgb(220, 20, 60)"
+ },
+ "surface": {
+  "radii": [
+   "8px x2",
+   "9999px x1"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0 x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 12,
+  "cssAnimationRules": 17,
+  "keyframes": 21,
+  "keyframeNames": [
+   "pulse",
+   "fadeInDown",
+   "fa-spin",
+   "float-3fc9c353",
+   "float-delay-3fc9c353",
+   "fade-in-cb2459c7",
+   "fade-in-delay-cb2459c7",
+   "float-3fc9c353",
+   "float-delay-3fc9c353",
+   "fade-in-cb2459c7",
+   "fade-in-delay-cb2459c7",
+   "p-animate-collapsible-expand"
+  ],
+  "transitionProps": [
+   "color x4",
+   "background-color x4",
+   "border-color x4",
+   "opacity x3"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 1,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "Kritik & Saran",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Login",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 14,
+  "stickyBottom": true
+ }
+}

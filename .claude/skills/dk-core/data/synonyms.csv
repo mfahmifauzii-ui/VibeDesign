@@ -79,7 +79,7 @@ syn,petani;farmer;tani;pertanian;agriculture;agri,
 syn,ikan;fish;perikanan;fishery;aquaculture;budidaya ikan,
 syn,kecantikan;beauty;salon,
 syn,perawatan kulit;skincare;skin care,
-syn,busana muslim;modest fashion;modest wear;hijab;jilbab;gamis;baju muslim,
+syn,busana muslim;fashion muslim;toko fashion muslim;pakaian muslim;modest fashion;modest wear;hijab;jilbab;gamis;baju muslim,
 syn,pakaian;fashion;clothing;apparel;baju;sepatu;shoes;footwear;tas;bags,
 syn,bahan bangunan;building material;building materials;material bangunan,
 syn,grosir;wholesale;distributor,
@@ -95,7 +95,7 @@ syn,streaming video;ott;film online;video on demand;vod;nonton online,v16 indust
 syn,lowongan kerja;job board;rekrutmen;recruitment;karir;loker,v16 industri baru
 syn,marketplace p2p;jual beli antar pengguna;c2c;barang bekas,v16 industri baru
 syn,kontraktor;konstruksi;arsitek;arsitektur;renovasi;bangun rumah,v16 industri baru
-syn,studio foto;fotografer;photography;prewedding;photo studio,v16 industri baru
+syn,studio foto;fotografer wedding;fotografer pernikahan;wedding photographer;foto pernikahan;fotografer;photography;prewedding;photo studio,v16 industri baru
 syn,coworking;co working;ruang kerja bersama;shared office,v16 industri baru
 syn,daycare;penitipan anak;childcare;paud,v16 industri baru
 syn,lansia;panti jompo;senior care;perawatan orang tua;elderly,v16 industri baru
@@ -155,3 +155,21 @@ syn,wiki;ensiklopedia;knowledge base,v16 industri baru
 syn,open source;oss;proyek sumber terbuka,v16 industri baru
 syn,ulasan;review platform;rating produk,v16 industri baru
 syn,direktori;listing;daftar bisnis;yellow pages,v16 industri baru
+syn,barbershop;barber shop;barber;tukang cukur;pangkas rambut;potong rambut pria;cukur rambut,v17.2: 6 brand diamati (dk-industry/data/benchmarks.csv)
+syn,spa;day spa;pijat;massage;pijat refleksi;refleksi;reflexology;panti pijat;wellness spa;body spa,v17.2: 6 brand diamati (dk-industry/data/benchmarks.csv)
+syn,optik;kacamata;lensa kontak;softlens;lensa minus;frame kacamata;toko kacamata;eyewear;glasses;eyeglasses,v17.2: 5 brand diamati (dk-industry/data/benchmarks.csv)
+syn,petshop;pet shop;toko hewan;grooming kucing;grooming anjing;pakan kucing;pakan anjing;penitipan hewan;pet hotel;anabul;aksesoris hewan,v17.2: 6 brand diamati (dk-industry/data/benchmarks.csv)
+syn,jasa pindahan;pindahan;pindah rumah;pindah kantor;pindahan rumah;movers;moving service;jasa pindah;angkut pindahan,v17.2: 6 brand diamati (dk-industry/data/benchmarks.csv)
+syn,percetakan;cetak;digital printing;cetak online;kartu nama;brosur;spanduk;stiker;banner cetak;offset;fotokopi;print shop,v17.2: 5 brand diamati (dk-industry/data/benchmarks.csv)
+syn,studio interior;desain interior;interior design;interior designer;jasa interior;kitchen set;fit out;arsitek interior;dekorasi rumah,v17.2: 5 brand diamati (dk-industry/data/benchmarks.csv)
+generic,studio;sanggar,studio words: low weight (jenis usaha ditentukan kata di sebelahnya, bukan kata studio)
+syn,kursus mengemudi mobil;kursus setir mobil;kursus stir mobil;sekolah mengemudi mobil;kursus mengemudi;sekolah mengemudi;kursus setir;sekolah stir;kursus mobil;kursus nyetir;belajar mengemudi;belajar setir,v17.2: 5 brand diamati (dk-industry/data/benchmarks.csv)
+syn,kursus musik;sekolah musik;les musik;kursus vokal,v17.2: 5 brand diamati (dk-industry/data/benchmarks.csv)
+syn,kursus komputer;kursus menjahit;kursus masak;kursus keterampilan;pelatihan keterampilan;lpk;lkp;kursus tata boga,v17.2: 5 brand diamati (dk-industry/data/benchmarks.csv)
+syn,toko elektronik;toko hp;toko handphone;konter hp;toko gadget;handphone;smartphone;gadget;elektronik rumah tangga;service hp,v17.2: 5 brand diamati (dk-industry/data/benchmarks.csv)
+syn,toko buku;buku online;bookstore;toko buku online;novel;penerbit buku;buku bacaan;perpustakaan buku,v17.2: 5 brand diamati (dk-industry/data/benchmarks.csv)
+syn,jual beli mobil bekas;dealer mobil bekas;showroom mobil bekas;mobil bekas;mobil second;mobil seken;tukar tambah mobil;used car;jual mobil,v17.2: 5 brand diamati (dk-industry/data/benchmarks.csv)
+syn,rental perlengkapan pesta;rental tenda pesta;sewa perlengkapan pesta;sewa tenda;sewa kursi;sewa alat pesta;sewa alat event;kursi futura;sewa panggung;sewa sound system;rental alat pesta,v17.2: 5 brand diamati (dk-industry/data/benchmarks.csv)
+syn,service ac;servis ac;jasa service ac;cuci ac;tukang ac;pasang ac;isi freon;perbaikan ac,Batch 2: ac masuk ke home service
+syn,bank sampah;setor sampah;jemput sampah;daur ulang;minyak jelantah;pilah sampah;pengelolaan sampah;tabung sampah;recycling;sampah plastik,Batch 2: 5 brand diamati (dk-industry/data/benchmarks.csv)
+syn,cleaning service rumah;cleaning service;jasa bersih rumah;jasa kebersihan;bersih rumah;house cleaning;deep cleaning;cuci sofa;cuci kasur;jasa bersih,Batch 2: 5 brand diamati (dk-industry/data/benchmarks.csv)

@@ -1,0 +1,628 @@
+{
+ "url": "https://www.airmancur.co.id",
+ "slug": "www-airmancur-co-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Air Mancur Herbal Keluarga Indonesia",
+ "description": "Air Mancur — brand jamu dan produk herbal Indonesia sejak 1963. Produk perawatan keluarga dengan standar BPOM & Halal, bagian dari Combiphar Group.",
+ "lang": "id",
+ "docHeight": 7014,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "section",
+   "cls": "new-hero-top w-100 overflow-hidden",
+   "top": 106,
+   "height": 607,
+   "heading": "",
+   "words": 2,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 5
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "py-5 py-lg-6",
+   "top": 713,
+   "height": 691,
+   "heading": "Solusi Herbal Anda",
+   "words": 27,
+   "images": 6,
+   "svgs": 1,
+   "bgImage": true,
+   "cards": 3,
+   "buttons": 1
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "trust-section py-5 py-lg-6",
+   "top": 1404,
+   "height": 757,
+   "heading": "Warisan Terpercaya, Inovasi Masa Kini.",
+   "words": 114,
+   "images": 5,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "custom-banner-section",
+   "top": 2161,
+   "height": 736,
+   "heading": "",
+   "words": 11,
+   "images": 27,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 5
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "home-products py-5 py-lg-6",
+   "top": 2897,
+   "height": 580,
+   "heading": "Produk Unggulan",
+   "words": 51,
+   "images": 3,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "home-reviews",
+   "top": 3477,
+   "height": 626,
+   "heading": "Dipercaya Keluarga Indonesia",
+   "words": 108,
+   "images": 0,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 3,
+   "buttons": 1
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "py-5 py-lg-6",
+   "top": 4102,
+   "height": 702,
+   "heading": "Herbal 101",
+   "words": 76,
+   "images": 4,
+   "svgs": 12,
+   "bgImage": true,
+   "cards": 6,
+   "buttons": 2
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "sj-hero sj-hero--home",
+   "top": 4805,
+   "height": 574,
+   "heading": "Seberapa Jamu Kamu?",
+   "words": 33,
+   "images": 2,
+   "svgs": 1,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 8,
+   "tag": "section",
+   "cls": "py-5 py-lg-6 marketplace-section",
+   "top": 5378,
+   "height": 286,
+   "heading": "Belanja praktis dari rumah",
+   "words": 8,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 9,
+   "tag": "section",
+   "cls": "store-locator-section",
+   "top": 5664,
+   "height": 640,
+   "heading": "Dapatkan Produk Air Mancur Di Sekitar Anda",
+   "words": 4086,
+   "images": 23,
+   "svgs": 355,
+   "bgImage": false,
+   "cards": 354,
+   "buttons": 5
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Solusi Herbal Anda",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "Warisan Terpercaya, Inovasi Masa Kini.",
+   "px": 40
+  },
+  {
+   "tag": "h3",
+   "text": "Ekstrak Herbal Alami Terstandar",
+   "px": 15
+  },
+  {
+   "tag": "h3",
+   "text": "Diproses dengan Teknologi Modern (CPOTB)",
+   "px": 15
+  },
+  {
+   "tag": "h3",
+   "text": "Halal & Terdaftar di BPOM RI",
+   "px": 15
+  },
+  {
+   "tag": "h3",
+   "text": "60 Tahun Sudah Dipercaya Masyarakat Indonesia",
+   "px": 15
+  },
+  {
+   "tag": "h2",
+   "text": "Produk Unggulan",
+   "px": 38
+  },
+  {
+   "tag": "h3",
+   "text": "Herbafit",
+   "px": 23
+  },
+  {
+   "tag": "h3",
+   "text": "Pil Bersalin Lengkap Selapan",
+   "px": 23
+  },
+  {
+   "tag": "h3",
+   "text": "Parcok Minyak Urut",
+   "px": 23
+  },
+  {
+   "tag": "h2",
+   "text": "Dipercaya Keluarga Indonesia",
+   "px": 41
+  },
+  {
+   "tag": "h2",
+   "text": "Herbal 101",
+   "px": 40
+  },
+  {
+   "tag": "h3",
+   "text": "Artikel",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Jamurista",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Seberapa Jamu Kamu?",
+   "px": 58
+  },
+  {
+   "tag": "h2",
+   "text": "Belanja praktis dari rumah",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "Dapatkan Produk Air Mancur Di Sekitar Anda",
+   "px": 40
+  }
+ ],
+ "nav": [
+  "Beranda",
+  "Produk",
+  "Herbal 101",
+  "Aktivitas",
+  "Tentang Kami",
+  "FAQs",
+  "Kontak",
+  "ID",
+  "EN"
+ ],
+ "ctas": [
+  {
+   "text": "Sebelumnya",
+   "bg": "rgb(200, 31, 50)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50%",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "Berikutnya",
+   "bg": "rgb(200, 31, 50)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50%",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "Lihat Produk",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(200, 31, 50)",
+   "radius": "999px",
+   "h": 47,
+   "above": true
+  },
+  {
+   "text": "Pelajari Lebih Lanjut",
+   "bg": "rgb(200, 31, 50)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "999px",
+   "h": 46,
+   "above": true
+  },
+  {
+   "text": "Pil Bersalin Lengkap",
+   "bg": "rgb(200, 58, 12)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "999px",
+   "h": 53,
+   "above": true
+  },
+  {
+   "text": "Jamu Bersalin Lengkap",
+   "bg": "rgb(200, 58, 12)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "999px",
+   "h": 53,
+   "above": true
+  },
+  {
+   "text": "Sebelumnya",
+   "bg": "rgb(200, 31, 50)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50%",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "Berikutnya",
+   "bg": "rgb(200, 31, 50)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50%",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "Lihat Semua",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(200, 31, 50)",
+   "radius": "999px",
+   "h": 47,
+   "above": true
+  },
+  {
+   "text": "Coba Produk Kami Sekarang",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(200, 31, 50)",
+   "radius": "999px",
+   "h": 47,
+   "above": false
+  },
+  {
+   "text": "Buka Herbal 101",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(200, 31, 50)",
+   "radius": "999px",
+   "h": 47,
+   "above": false
+  },
+  {
+   "text": "Mulai Quiz",
+   "bg": "rgb(200, 31, 50)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "999px",
+   "h": 37,
+   "above": false
+  },
+  {
+   "text": "20",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(43, 43, 43)",
+   "radius": "0px",
+   "h": 44,
+   "above": false
+  },
+  {
+   "text": "322",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(43, 43, 43)",
+   "radius": "0px",
+   "h": 52,
+   "above": false
+  },
+  {
+   "text": "12",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(43, 43, 43)",
+   "radius": "0px",
+   "h": 44,
+   "above": false
+  },
+  {
+   "text": "+",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "2px 2px 0px 0px",
+   "h": 30,
+   "above": false
+  },
+  {
+   "text": "−",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px 0px 2px 2px",
+   "h": 30,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 58,
+  "withAlt": 29,
+  "lazy": 30,
+  "svgInline": 408,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://airmancur.co.id/assets/svg/logo-am.svg",
+    "w": 216,
+    "h": 34,
+    "alt": "Air Mancur"
+   },
+   {
+    "src": "https://airmancur.co.id/assets/webp/logo-combiphar.webp",
+    "w": 173,
+    "h": 47,
+    "alt": "Combiphar"
+   },
+   {
+    "src": "https://airmancur.co.id/storage/banners/desktop/banner-promosi-air-mancur-1.webp",
+    "w": 1280,
+    "h": 607,
+    "alt": "Banner promosi Air Mancur"
+   },
+   {
+    "src": "https://airmancur.co.id/storage/product-categories/perenatal.webp",
+    "w": 356,
+    "h": 420,
+    "alt": ""
+   },
+   {
+    "src": "https://airmancur.co.id/storage/product-categories/physical.webp",
+    "w": 356,
+    "h": 420,
+    "alt": ""
+   },
+   {
+    "src": "https://airmancur.co.id/storage/product-categories/joint.webp",
+    "w": 356,
+    "h": 420,
+    "alt": ""
+   },
+   {
+    "src": "https://airmancur.co.id/storage/page-headers/home-trust-800.webp",
+    "w": 437,
+    "h": 447,
+    "alt": "Indonesian Herbs"
+   },
+   {
+    "src": "https://airmancur.co.id/assets/webp/bpom.webp",
+    "w": 46,
+    "h": 42,
+    "alt": "BPOM"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Georgia",
+  "headingPx": 40,
+  "headingWeight": "800",
+  "headingTransform": "none",
+  "body": "system-ui",
+  "bodyPx": 16,
+  "mono": [],
+  "ratio": 2.5
+ },
+ "colors": {
+  "bodyBg": "rgb(248, 245, 237)",
+  "bodyText": "rgb(43, 43, 43)",
+  "link": "rgb(255, 255, 255)",
+  "primaryCta": "rgb(200, 31, 50)"
+ },
+ "surface": {
+  "radii": [
+   "999px x62",
+   "14px x49",
+   "50% x4",
+   "20px x4"
+  ],
+  "shadows": [
+   "rgba(90, 62, 28, 0.06) 0px 16px 34px 0px x3",
+   "rgba(200, 58, 12, 0.35) 0px 6px 24px 0px x2",
+   "rgba(200, 58, 12, 0.28) 0px 12px 32px 0px x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 163,
+  "cssAnimationRules": 42,
+  "keyframes": 65,
+  "keyframeNames": [
+   "slideProgress",
+   "marquee-rtl",
+   "am-bob",
+   "am-spin",
+   "am-bob-alt",
+   "am-spin-alt",
+   "am-bob-product",
+   "am-spin-product",
+   "orbit-1",
+   "orbit-2",
+   "orbit-3",
+   "mmSlideDown"
+  ],
+  "transitionProps": [
+   "transform x48",
+   "opacity x32",
+   "box-shadow x28",
+   "all x28"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 4,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 4,
+  "scrollRevealElements": 21,
+  "hoverProbe": [
+   {
+    "el": "Beranda",
+    "changes": {
+     "color": [
+      "rgb(74, 74, 74)",
+      "rgb(200, 31, 50)"
+     ],
+     "borderColor": [
+      "rgb(74, 74, 74)",
+      "rgb(200, 31, 50)"
+     ]
+    },
+    "transition": "color 0.2s"
+   },
+   {
+    "el": "Produk",
+    "changes": {
+     "color": [
+      "rgb(74, 74, 74)",
+      "rgb(200, 31, 50)"
+     ],
+     "borderColor": [
+      "rgb(74, 74, 74)",
+      "rgb(200, 31, 50)"
+     ]
+    },
+    "transition": "color 0.2s"
+   },
+   {
+    "el": "Herbal 101",
+    "changes": {
+     "color": [
+      "rgb(74, 74, 74)",
+      "rgb(200, 31, 50)"
+     ],
+     "borderColor": [
+      "rgb(74, 74, 74)",
+      "rgb(200, 31, 50)"
+     ]
+    },
+    "transition": "color 0.2s"
+   },
+   {
+    "el": "Aktivitas",
+    "changes": {
+     "color": [
+      "rgb(74, 74, 74)",
+      "rgb(200, 31, 50)"
+     ],
+     "borderColor": [
+      "rgb(74, 74, 74)",
+      "rgb(200, 31, 50)"
+     ]
+    },
+    "transition": "color 0.2s"
+   },
+   {
+    "el": "Tentang Kami",
+    "changes": {
+     "color": [
+      "rgb(74, 74, 74)",
+      "rgb(200, 31, 50)"
+     ],
+     "borderColor": [
+      "rgb(74, 74, 74)",
+      "rgb(200, 31, 50)"
+     ]
+    },
+    "transition": "color 0.2s"
+   },
+   {
+    "el": "FAQs",
+    "changes": {
+     "color": [
+      "rgb(74, 74, 74)",
+      "rgb(200, 31, 50)"
+     ],
+     "borderColor": [
+      "rgb(74, 74, 74)",
+      "rgb(200, 31, 50)"
+     ]
+    },
+    "transition": "color 0.2s"
+   },
+   {
+    "el": "Kontak",
+    "changes": {
+     "color": [
+      "rgb(74, 74, 74)",
+      "rgb(200, 31, 50)"
+     ],
+     "borderColor": [
+      "rgb(74, 74, 74)",
+      "rgb(200, 31, 50)"
+     ]
+    },
+    "transition": "color 0.2s"
+   },
+   {
+    "el": "Sebelumnya",
+    "changes": {
+     "backgroundColor": [
+      "rgb(200, 31, 50)",
+      "rgb(168, 47, 10)"
+     ],
+     "borderColor": [
+      "rgb(200, 31, 50)",
+      "rgb(168, 47, 10)"
+     ]
+    },
+    "transition": "background 0.2s, border-color 0.2s, opacity 0.2s"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 28,
+  "stickyBottom": true
+ }
+}

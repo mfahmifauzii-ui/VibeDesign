@@ -1,0 +1,464 @@
+{
+ "url": "https://www.thebridedept.com",
+ "slug": "www-thebridedept-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "The Bride Dept",
+ "description": "",
+ "lang": "",
+ "docHeight": 5624,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "section",
+   "cls": "",
+   "top": 80,
+   "height": 685,
+   "heading": "",
+   "words": 511,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 16,
+   "buttons": 2
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "carousel relative hidden xl:block sm:block",
+   "top": 80,
+   "height": 685,
+   "heading": "",
+   "words": 511,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 16,
+   "buttons": 1
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "pt-[55px] px-4 mx-auto",
+   "top": 765,
+   "height": 601,
+   "heading": "",
+   "words": 32,
+   "images": 3,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "pt-9",
+   "top": 1366,
+   "height": 604,
+   "heading": "",
+   "words": 30,
+   "images": 1,
+   "svgs": 3,
+   "bgImage": false,
+   "cards": 1,
+   "buttons": 2
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "carousel",
+   "top": 1478,
+   "height": 410,
+   "heading": "",
+   "words": 26,
+   "images": 1,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 1,
+   "buttons": 2
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "p-0 bg-primary-light",
+   "top": 1970,
+   "height": 494,
+   "heading": "",
+   "words": 60,
+   "images": 32,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 32,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "pt-9",
+   "top": 2464,
+   "height": 474,
+   "heading": "",
+   "words": 18,
+   "images": 1,
+   "svgs": 3,
+   "bgImage": false,
+   "cards": 1,
+   "buttons": 2
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "carousel overflow-hidden lg:overflow-visible lg:h-[280px] h-",
+   "top": 2576,
+   "height": 280,
+   "heading": "",
+   "words": 11,
+   "images": 1,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 1,
+   "buttons": 2
+  },
+  {
+   "i": 8,
+   "tag": "section",
+   "cls": "bg-almost-black pt-9 px-4",
+   "top": 2938,
+   "height": 1050,
+   "heading": "",
+   "words": 65,
+   "images": 6,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 9,
+   "tag": "section",
+   "cls": "container mx-auto p-5 py-9 lg:py-9",
+   "top": 3988,
+   "height": 612,
+   "heading": "",
+   "words": 31,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 10,
+   "tag": "section",
+   "cls": "container mx-auto",
+   "top": 4600,
+   "height": 340,
+   "heading": "",
+   "words": 3,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 11,
+   "tag": "section",
+   "cls": "py-20 lg:py-20",
+   "top": 4940,
+   "height": 384,
+   "heading": "",
+   "words": 13,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 12,
+   "tag": "footer",
+   "cls": "font-[Calibri] bg-almost-black",
+   "top": 5324,
+   "height": 300,
+   "heading": "",
+   "words": 27,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [],
+ "nav": [],
+ "ctas": [
+  {
+   "text": "Vendor",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(180, 153, 72)",
+   "radius": "0px",
+   "h": 42,
+   "above": true
+  },
+  {
+   "text": "Arrow pointing to the left",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 80,
+   "above": false
+  },
+  {
+   "text": "Arrow pointing to the right",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 80,
+   "above": false
+  },
+  {
+   "text": "Arrow pointing to the left",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 80,
+   "above": false
+  },
+  {
+   "text": "Arrow pointing to the right",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 80,
+   "above": false
+  },
+  {
+   "text": "Register Now",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 50,
+   "above": false
+  },
+  {
+   "text": "Subscribe",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(180, 153, 72)",
+   "radius": "0px",
+   "h": 42,
+   "above": false
+  }
+ ],
+ "prices": [
+  "Rp. 40.000.000",
+  "Rp. 20.000.000"
+ ],
+ "forms": [],
+ "images": {
+  "count": 62,
+  "withAlt": 33,
+  "lazy": 0,
+  "svgInline": 21,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://www.thebridedept.com/images/icon_hd_facebook.svg",
+    "w": 10,
+    "h": 19,
+    "alt": ""
+   },
+   {
+    "src": "https://www.thebridedept.com/images/icon_hd_instagram.svg",
+    "w": 19,
+    "h": 19,
+    "alt": ""
+   },
+   {
+    "src": "https://www.thebridedept.com/images/icon_hd_pinterest.svg",
+    "w": 15,
+    "h": 19,
+    "alt": ""
+   },
+   {
+    "src": "https://www.thebridedept.com/images/icon_hd_tiktok.svg",
+    "w": 16,
+    "h": 19,
+    "alt": ""
+   },
+   {
+    "src": "https://www.thebridedept.com/images/icon_hd_yt.svg",
+    "w": 27,
+    "h": 19,
+    "alt": ""
+   },
+   {
+    "src": "https://www.thebridedept.com/images/logo-thebridedept.png",
+    "w": 203,
+    "h": 75,
+    "alt": ""
+   },
+   {
+    "src": "https://www.thebridedept.com/images/icon_search.svg",
+    "w": 19,
+    "h": 19,
+    "alt": ""
+   },
+   {
+    "src": "https://www.thebridedept.com/fab.thebridedept/storage/post/fb738cab-78e3-4c3b-926d-c7356382d40b.webp",
+    "w": 395,
+    "h": 300,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "",
+  "headingPx": 0,
+  "headingWeight": "",
+  "headingTransform": "",
+  "body": "Playfair",
+  "bodyPx": 16,
+  "mono": [],
+  "ratio": 0
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(112, 112, 112)",
+  "link": "rgb(112, 112, 112)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 29,
+  "cssAnimationRules": 9,
+  "keyframes": 8,
+  "keyframeNames": [
+   "spin",
+   "fa-beat",
+   "fa-bounce",
+   "fa-fade",
+   "fa-beat-fade",
+   "fa-flip",
+   "fa-shake",
+   "fa-spin"
+  ],
+  "transitionProps": [
+   "all x17",
+   "opacity x3",
+   "transform x3",
+   "max-height x2"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 4,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "Vendor",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgba(180, 153, 72, 0.92)"
+     ],
+     "color": [
+      "rgb(180, 153, 72)",
+      "rgb(249, 247, 241)"
+     ]
+    },
+    "transition": "0.6s"
+   },
+   {
+    "el": "BUTTON.carousel__prev carousel__prev-",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgba(9, 15, 32, 0.498)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgba(9, 15, 32, 0.498)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "BUTTON.carousel__next carousel__next-",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgba(9, 15, 32, 0.498)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgba(9, 15, 32, 0.498)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Photography",
+    "changes": {
+     "color": [
+      "rgb(112, 112, 112)",
+      "rgb(180, 153, 72)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Wedding Organizer",
+    "changes": {
+     "color": [
+      "rgb(112, 112, 112)",
+      "rgb(180, 153, 72)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Venue",
+    "changes": {
+     "color": [
+      "rgb(112, 112, 112)",
+      "rgb(180, 153, 72)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Events Styling & Decor",
+    "changes": {
+     "color": [
+      "rgb(112, 112, 112)",
+      "rgb(180, 153, 72)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Kebaya",
+    "changes": {
+     "color": [
+      "rgb(112, 112, 112)",
+      "rgb(180, 153, 72)"
+     ]
+    },
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 16,
+  "stickyBottom": false
+ }
+}

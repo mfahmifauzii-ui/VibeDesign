@@ -1,0 +1,371 @@
+{
+ "url": "https://www.heylocal.id",
+ "slug": "www-heylocal-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Heylocal Official Store | Brand Fashion Lokal Wanita Indonesia",
+ "description": "Heylocal adalah brand fashion lokal Indonesia untuk wanita. Menyediakan koleksi baju, hijab, tas, dan aksesoris dengan desain modern, nyaman dipakai, dan cocok untuk aktivitas harian maupun momen spesial.",
+ "lang": "id",
+ "docHeight": 4841,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "p-app-bar sticky top-0 z-appbar flex flex-col transition-col",
+   "top": 0,
+   "height": 144,
+   "heading": "",
+   "words": 16,
+   "images": 2,
+   "svgs": 7,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 8
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "p-section relative",
+   "top": 144,
+   "height": 852,
+   "heading": "",
+   "words": 1,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "p-section relative",
+   "top": 1008,
+   "height": 852,
+   "heading": "",
+   "words": 1,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "p-section relative",
+   "top": 1873,
+   "height": 360,
+   "heading": "",
+   "words": 32,
+   "images": 4,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 4,
+   "buttons": 4
+  },
+  {
+   "i": 4,
+   "tag": "div",
+   "cls": "product-section",
+   "top": 1873,
+   "height": 360,
+   "heading": "",
+   "words": 32,
+   "images": 4,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 4,
+   "buttons": 4
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "p-section relative animate-fade-in animate-fade-in--active",
+   "top": 2245,
+   "height": 852,
+   "heading": "",
+   "words": 1,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "p-section relative animate-fade-in animate-fade-in--active",
+   "top": 3109,
+   "height": 381,
+   "heading": "",
+   "words": 35,
+   "images": 5,
+   "svgs": 10,
+   "bgImage": false,
+   "cards": 10,
+   "buttons": 5
+  },
+  {
+   "i": 7,
+   "tag": "div",
+   "cls": "product-section",
+   "top": 3109,
+   "height": 381,
+   "heading": "",
+   "words": 35,
+   "images": 5,
+   "svgs": 10,
+   "bgImage": false,
+   "cards": 10,
+   "buttons": 5
+  },
+  {
+   "i": 8,
+   "tag": "section",
+   "cls": "p-section relative animate-fade-in animate-fade-in--active",
+   "top": 3503,
+   "height": 852,
+   "heading": "",
+   "words": 1,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 9,
+   "tag": "section",
+   "cls": "p-section relative animate-fade-in",
+   "top": 4367,
+   "height": 381,
+   "heading": "",
+   "words": 31,
+   "images": 5,
+   "svgs": 10,
+   "bgImage": false,
+   "cards": 10,
+   "buttons": 5
+  },
+  {
+   "i": 10,
+   "tag": "div",
+   "cls": "product-section",
+   "top": 4367,
+   "height": 381,
+   "heading": "",
+   "words": 31,
+   "images": 5,
+   "svgs": 10,
+   "bgImage": false,
+   "cards": 10,
+   "buttons": 5
+  },
+  {
+   "i": 11,
+   "tag": "footer",
+   "cls": "",
+   "top": 4761,
+   "height": 80,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [],
+ "nav": [
+  "• Easy Worldwide Shipping •",
+  "HOME",
+  "AVAILABLE ITEMS",
+  "BEST SELLER",
+  "SPECIAL BUNDLING"
+ ],
+ "ctas": [
+  {
+   "text": "HOME",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "12px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "AVAILABLE ITEMS",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "12px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "BEST SELLER",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "12px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "SPECIAL BUNDLING",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(173, 141, 99)",
+   "radius": "12px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "Lanjutkan berbelanja",
+   "bg": "rgb(176, 157, 140)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "12px",
+   "h": 36,
+   "above": true
+  }
+ ],
+ "prices": [
+  "Rp 429,000",
+  "Rp 429,000\nK",
+  "Rp 359,000",
+  "Rp 439,000",
+  "Rp 15,000",
+  "Rp 10,000"
+ ],
+ "forms": [],
+ "images": {
+  "count": 22,
+  "withAlt": 15,
+  "lazy": 4,
+  "svgInline": 35,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://d2kchovjbwl1tk.cloudfront.net/vendors/13620/assets/image/1770110616522-Logo_heylocal_landscape-02_resized256-jpg.webp",
+    "w": 129,
+    "h": 86,
+    "alt": "Logo of Heylocal"
+   },
+   {
+    "src": "https://d2nvjoftj891ay.cloudfront.net/flags/id.svg",
+    "w": 21,
+    "h": 16,
+    "alt": ""
+   },
+   {
+    "src": "https://d2kchovjbwl1tk.cloudfront.net/vendors/13620/assets/image/1794800760557-WhatsApp_Image_2026-11-16_at_104129_resized1024-jpeg.webp",
+    "w": 1280,
+    "h": 852,
+    "alt": ""
+   },
+   {
+    "src": "https://d2kchovjbwl1tk.cloudfront.net/vendors/13620/assets/image/1790319792285-WhatsApp_Image_2026-09-25_at_133955_1_resized1024-jpeg.webp",
+    "w": 1280,
+    "h": 852,
+    "alt": ""
+   },
+   {
+    "src": "https://d2kchovjbwl1tk.cloudfront.net/vendors/13620/assets/image/1790319656722-WhatsApp_Image_2026-09-25_at_133955_resized1024-jpeg.webp",
+    "w": 1280,
+    "h": 852,
+    "alt": ""
+   },
+   {
+    "src": "https://d2kchovjbwl1tk.cloudfront.net/vendors/13620/assets/image/1796096893399-WhatsApp_Image_2026-12-01_at_104556_resized1024-jpeg.webp",
+    "w": 1280,
+    "h": 852,
+    "alt": ""
+   },
+   {
+    "src": "https://d2kchovjbwl1tk.cloudfront.net/vendor/13620/product/WhatsApp_Image_2026-11-30_at_163154_1796032006758_resized256-jpeg.webp",
+    "w": 180,
+    "h": 270,
+    "alt": "TWILA PEPLUM KNIT CARDIGAN GREIGE"
+   },
+   {
+    "src": "https://d2kchovjbwl1tk.cloudfront.net/vendor/13620/product/twila_peplum_knit_cardigan_greystone_eb5a46b0_1796031275647_resized256-jpeg.webp",
+    "w": 180,
+    "h": 270,
+    "alt": "TWILA PEPLUM KNIT CARDIGAN GREYSTONE"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "",
+  "headingPx": 0,
+  "headingWeight": "",
+  "headingTransform": "",
+  "body": "",
+  "bodyPx": 16,
+  "mono": [],
+  "ratio": 0
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(255, 255, 255)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "12px x25",
+   "4px x10"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0 x3"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 13,
+  "cssAnimationRules": 20,
+  "keyframes": 19,
+  "keyframeNames": [
+   "bounce",
+   "ping",
+   "pulse",
+   "spin",
+   "arrow-bounce",
+   "burger",
+   "rubberBand",
+   "flash",
+   "shakeX",
+   "shakeY",
+   "swing",
+   "tada"
+  ],
+  "transitionProps": [
+   "color x5",
+   "background-color x4",
+   "border-color x4",
+   "transform x4"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 1,
+  "scrollRevealElements": 4,
+  "hoverProbe": [
+   {
+    "el": "Lanjutkan berbelanja",
+    "changes": {
+     "filter": [
+      "none",
+      "brightness(0.9)"
+     ]
+    },
+    "transition": "0.1s cubic-bezier(0.4, 0, 0.2, 1)"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 16,
+  "stickyBottom": true
+ }
+}

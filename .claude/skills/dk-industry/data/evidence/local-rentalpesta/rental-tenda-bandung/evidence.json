@@ -1,0 +1,382 @@
+{
+ "url": "https://rentaltendabandung.com",
+ "slug": "rentaltendabandung-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Rental Tenda Bandung - Sewa Tenda & Alat Pesta di Bandung",
+ "description": "Sewa tenda dan alat pesta di Bandung: tenda roder, sarnafil, dekorasi VIP, plafon, kursi, meja, panggung, dan sound system. Hubungi 0899 7777 888.",
+ "lang": "en-US",
+ "docHeight": 5012,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "header",
+   "top": 0,
+   "height": 194,
+   "heading": "Rental Tenda Bandung",
+   "words": 38,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 6,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "slider-main",
+   "top": 194,
+   "height": 720,
+   "heading": "Sewa Lighting Panggung Bandung",
+   "words": 24,
+   "images": 22,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 7
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "",
+   "top": 914,
+   "height": 638,
+   "heading": "SEWA TENDA BANDUNG UNTUK SEMUA EVENT",
+   "words": 148,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "",
+   "top": 1552,
+   "height": 674,
+   "heading": "TENDA RODER | HANGGAR | HALL",
+   "words": 275,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "menu_page",
+   "top": 2226,
+   "height": 1267,
+   "heading": "GALERY KAMI",
+   "words": 13,
+   "images": 17,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 25,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "",
+   "top": 3493,
+   "height": 261,
+   "heading": "",
+   "words": 13,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "",
+   "top": 3754,
+   "height": 377,
+   "heading": "LAYANAN UTAMA KAMI",
+   "words": 132,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "",
+   "top": 4131,
+   "height": 452,
+   "heading": "KLIENT KAMI",
+   "words": 179,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 8,
+   "tag": "div",
+   "cls": "",
+   "top": 4583,
+   "height": 428,
+   "heading": "",
+   "words": 104,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Rental Tenda Bandung",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Sewa Lighting Panggung Bandung",
+   "px": 40
+  },
+  {
+   "tag": "h1",
+   "text": "SEWA TENDA BANDUNG UNTUK SEMUA EVENT",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "TENDA RODER | HANGGAR | HALL",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "TENDA TRANSPARAN | TENDA BENING",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "TENDA SARNAFIL | KERUCUT",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "TENDA PESTA DEKORASI VIP",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "TENDA PLAFON",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "ALAT PESTA",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "GALERY KAMI",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "LAYANAN UTAMA KAMI",
+   "px": 28
+  },
+  {
+   "tag": "h2",
+   "text": "KLIENT KAMI",
+   "px": 28
+  }
+ ],
+ "nav": [],
+ "ctas": [
+  {
+   "text": "Lihat Harga",
+   "bg": "rgb(239, 198, 44)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "2px",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "Contact Us",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "5px",
+   "h": 45,
+   "above": false
+  }
+ ],
+ "prices": [
+  "Rp1.750.000.",
+  "Rp80.000/m",
+  "Rp50.000/m",
+  "Rp40.000/m",
+  "Rp25.000/m",
+  "Rp15.000/m",
+  "Rp12.500/m",
+  "Rp300.000",
+  "Rp4.000.000,",
+  "Rp750.000,"
+ ],
+ "forms": [],
+ "images": {
+  "count": 40,
+  "withAlt": 0,
+  "lazy": 0,
+  "svgInline": 0,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://www.rentaltendabandung.com/wp-content/uploads/2026/10/lighting-panggung-pertunjukan-seni-sunda.jpg",
+    "w": 1280,
+    "h": 720,
+    "alt": ""
+   },
+   {
+    "src": "https://www.rentaltendabandung.com/wp-content/uploads/2026/10/lighting-panggung-pertunjukan-seni-sunda.jpg",
+    "w": 1280,
+    "h": 720,
+    "alt": ""
+   },
+   {
+    "src": "https://www.rentaltendabandung.com/wp-content/uploads/2026/10/lighting-panggung-pertunjukan-seni-sunda.jpg",
+    "w": 1280,
+    "h": 720,
+    "alt": ""
+   },
+   {
+    "src": "https://www.rentaltendabandung.com/wp-content/uploads/2026/10/lighting-panggung-pertunjukan-seni-sunda.jpg",
+    "w": 1280,
+    "h": 720,
+    "alt": ""
+   },
+   {
+    "src": "https://www.rentaltendabandung.com/wp-content/uploads/2026/10/lighting-panggung-pertunjukan-seni-sunda.jpg",
+    "w": 1280,
+    "h": 720,
+    "alt": ""
+   },
+   {
+    "src": "https://www.rentaltendabandung.com/wp-content/uploads/2026/10/lighting-panggung-pertunjukan-seni-sunda.jpg",
+    "w": 1280,
+    "h": 720,
+    "alt": ""
+   },
+   {
+    "src": "https://www.rentaltendabandung.com/wp-content/uploads/2026/10/lighting-panggung-pertunjukan-seni-sunda.jpg",
+    "w": 1280,
+    "h": 720,
+    "alt": ""
+   },
+   {
+    "src": "https://www.rentaltendabandung.com/wp-content/uploads/2026/10/lighting-panggung-pertunjukan-seni-sunda.jpg",
+    "w": 1280,
+    "h": 720,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Roboto",
+  "headingPx": 36,
+  "headingWeight": "400",
+  "headingTransform": "none",
+  "body": "Roboto",
+  "bodyPx": 14,
+  "mono": [],
+  "ratio": 2.6
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(85, 85, 85)",
+  "link": "rgb(239, 198, 44)",
+  "primaryCta": "rgb(239, 198, 44)"
+ },
+ "surface": {
+  "radii": [
+   "15px x6",
+   "2px x1",
+   "0px 3px 3px 0px x1",
+   "3px 0px 0px 3px x1"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 14,
+  "cssAnimationRules": 74,
+  "keyframes": 145,
+  "keyframeNames": [
+   "fa-spin",
+   "fa-spin",
+   "bounce",
+   "bounce",
+   "flash",
+   "flash",
+   "pulse",
+   "pulse",
+   "shake",
+   "shake",
+   "swing",
+   "swing"
+  ],
+  "transitionProps": [
+   "all x6",
+   "opacity x2",
+   "width x1",
+   "initial x1"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 11,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 1,
+  "hoverProbe": [
+   {
+    "el": "Lihat Harga",
+    "changes": {
+     "backgroundColor": [
+      "rgb(239, 198, 44)",
+      "rgb(103, 92, 50)"
+     ],
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(185, 185, 185)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(68, 161, 191)"
+     ]
+    },
+    "transition": "0.6s ease-in-out"
+   },
+   {
+    "el": "Contact Us",
+    "changes": {
+     "opacity": [
+      "1",
+      "0.89126"
+     ]
+    },
+    "transition": "0.6s ease-in-out"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 36,
+  "stickyBottom": false
+ }
+}

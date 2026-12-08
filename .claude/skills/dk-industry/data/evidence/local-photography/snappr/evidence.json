@@ -1,0 +1,577 @@
+{
+ "url": "https://www.snappr.com",
+ "slug": "www-snappr-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "On-demand photography, videography & AI visuals | Snappr",
+ "description": "On-demand photos, videos and AI-powered visuals for enterprises, businesses and individuals. Nationwide photographer coverage. Affordable, fast, on brand.",
+ "lang": "en",
+ "docHeight": 10100,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "v1-navbar w-nav",
+   "top": 0,
+   "height": 86,
+   "heading": "",
+   "words": 7,
+   "images": 0,
+   "svgs": 24,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 9
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "v1-hero-home",
+   "top": 86,
+   "height": 805,
+   "heading": "Content that compounds",
+   "words": 44,
+   "images": 42,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "v1-triagge",
+   "top": 891,
+   "height": 464,
+   "heading": "",
+   "words": 33,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 2,
+   "buttons": 2
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "v1-platform",
+   "top": 1355,
+   "height": 1743,
+   "heading": "One unified platform. Infinite visual possibilities.",
+   "words": 81,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 9,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "v1-enterprise__banner",
+   "top": 3098,
+   "height": 98,
+   "heading": "",
+   "words": 9,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "v1-visual-content",
+   "top": 3196,
+   "height": 1060,
+   "heading": "Visual content in a click",
+   "words": 83,
+   "images": 16,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "v1-stats",
+   "top": 4256,
+   "height": 931,
+   "heading": "339M",
+   "words": 16,
+   "images": 10,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "v1-brands__banner",
+   "top": 5187,
+   "height": 609,
+   "heading": "Trusted by the world's most innovative brands",
+   "words": 22,
+   "images": 37,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 8,
+   "tag": "section",
+   "cls": "v1-elevate",
+   "top": 5796,
+   "height": 1487,
+   "heading": "Elevate your business. Dominate your category.",
+   "words": 147,
+   "images": 28,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 24,
+   "buttons": 8
+  },
+  {
+   "i": 9,
+   "tag": "section",
+   "cls": "v1-workflow",
+   "top": 7284,
+   "height": 1019,
+   "heading": "Unlock more with our Enterprise tier",
+   "words": 84,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 15,
+   "buttons": 1
+  },
+  {
+   "i": 10,
+   "tag": "div",
+   "cls": "v1-section",
+   "top": 8302,
+   "height": 689,
+   "heading": "See how Snappr brings your business into focus",
+   "words": 162,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 11,
+   "tag": "section",
+   "cls": "v1-triagge",
+   "top": 8992,
+   "height": 464,
+   "heading": "",
+   "words": 33,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 2,
+   "buttons": 2
+  },
+  {
+   "i": 12,
+   "tag": "div",
+   "cls": "v1-footer-nav",
+   "top": 9455,
+   "height": 644,
+   "heading": "",
+   "words": 71,
+   "images": 4,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Content that compounds",
+   "px": 72
+  },
+  {
+   "tag": "h2",
+   "text": "One unified platform. Infinite visual possibilities.",
+   "px": 56
+  },
+  {
+   "tag": "h2",
+   "text": "Visual content in a click",
+   "px": 56
+  },
+  {
+   "tag": "h3",
+   "text": "Smarter.",
+   "px": 40
+  },
+  {
+   "tag": "h3",
+   "text": "Better.",
+   "px": 40
+  },
+  {
+   "tag": "h3",
+   "text": "Faster.",
+   "px": 40
+  },
+  {
+   "tag": "h3",
+   "text": "Stronger.",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "339M",
+   "px": 56
+  },
+  {
+   "tag": "h2",
+   "text": "1.3B",
+   "px": 56
+  },
+  {
+   "tag": "h2",
+   "text": "113M",
+   "px": 56
+  },
+  {
+   "tag": "h2",
+   "text": "7.4M",
+   "px": 56
+  },
+  {
+   "tag": "h2",
+   "text": "Trusted by the world's most innovative brands",
+   "px": 56
+  },
+  {
+   "tag": "h2",
+   "text": "Elevate your business. Dominate your category.",
+   "px": 56
+  },
+  {
+   "tag": "h2",
+   "text": "Unlock more with our Enterprise tier",
+   "px": 56
+  },
+  {
+   "tag": "h3",
+   "text": "See how Snappr brings your business into focus",
+   "px": 40
+  }
+ ],
+ "nav": [],
+ "ctas": [
+  {
+   "text": "Solutions",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 42,
+   "above": true
+  },
+  {
+   "text": "Use cases",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 42,
+   "above": true
+  },
+  {
+   "text": "Tiers",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 42,
+   "above": true
+  },
+  {
+   "text": "Start",
+   "bg": "rgb(0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 58,
+   "above": true
+  },
+  {
+   "text": "Get started",
+   "bg": "rgb(0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 58,
+   "above": true
+  },
+  {
+   "text": "Create Business Content Now",
+   "bg": "rgb(0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 58,
+   "above": false
+  },
+  {
+   "text": "Explore Snappr for Enterprises",
+   "bg": "rgb(0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 58,
+   "above": false
+  },
+  {
+   "text": "Learn More",
+   "bg": "rgb(0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Learn More",
+   "bg": "rgb(0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Learn More",
+   "bg": "rgb(0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Learn More",
+   "bg": "rgb(0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Explore Enterprise",
+   "bg": "rgb(0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 58,
+   "above": false
+  },
+  {
+   "text": "Create Business Content Now",
+   "bg": "rgb(0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 58,
+   "above": false
+  },
+  {
+   "text": "Explore Snappr for Enterprises",
+   "bg": "rgb(0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 58,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 96,
+  "withAlt": 65,
+  "lazy": 96,
+  "svgInline": 26,
+  "video": 2,
+  "sample": [
+   {
+    "src": "https://cdn.prod.website-files.com/5ca95f7a3be192f65a7b4e4f/6994df742de4dea4ce9256b9_f6cd093439b6f229057c248b77899ea6_real-estate-photograph",
+    "w": 80,
+    "h": 120,
+    "alt": "Modern two-story beige house with a large elevated deck overlooking a green lawn"
+   },
+   {
+    "src": "https://cdn.prod.website-files.com/5ca95f7a3be192f65a7b4e4f/6994df74166dc2f1117ba687_ac9d382ef08d604d15c1bb7dea1475c4_automotive-photography",
+    "w": 80,
+    "h": 120,
+    "alt": "Brown classic Ferrari sports car parked on a waterfront road with city skyline a"
+   },
+   {
+    "src": "https://cdn.prod.website-files.com/5ca95f7a3be192f65a7b4e4f/6994df734aed96e2a76178c2_76c0d2c18db4c8788fb0339d95ac5e5d_restaurant-food-photog",
+    "w": 80,
+    "h": 120,
+    "alt": "Plate of stir-fried noodles with grilled chicken strips, bean sprouts, green oni"
+   },
+   {
+    "src": "https://cdn.prod.website-files.com/5ca95f7a3be192f65a7b4e4f/6994df74a4721c267e6dd9b6_6d8ec8829b676c11b8c8564ac72f388b_beauty-product-photogr",
+    "w": 80,
+    "h": 120,
+    "alt": "Smiling woman with curly hair holding a lime green BYOMA Liptide Lip Mask case i"
+   },
+   {
+    "src": "https://cdn.prod.website-files.com/5ca95f7a3be192f65a7b4e4f/6994df7294793bda16aab057_9ba7e5a992fe3c55f06b28c49156056c_business-event-photogr",
+    "w": 80,
+    "h": 120,
+    "alt": "Man with tousled hair in black jacket speaking into a microphone while seated on"
+   },
+   {
+    "src": "https://cdn.prod.website-files.com/5ca95f7a3be192f65a7b4e4f/6994df73c4b66695b02715c6_fd74038f120184a2965f459f89b72662_product-photography-sp",
+    "w": 80,
+    "h": 120,
+    "alt": "Bottle and glass of dark liquor on a wooden table next to a small golden sphinx "
+   },
+   {
+    "src": "https://cdn.prod.website-files.com/5ca95f7a3be192f65a7b4e4f/6994df742de4dea4ce9256b9_f6cd093439b6f229057c248b77899ea6_real-estate-photograph",
+    "w": 80,
+    "h": 120,
+    "alt": "Modern two-story beige house with a large elevated deck overlooking a green lawn"
+   },
+   {
+    "src": "https://cdn.prod.website-files.com/5ca95f7a3be192f65a7b4e4f/6994df74166dc2f1117ba687_ac9d382ef08d604d15c1bb7dea1475c4_automotive-photography",
+    "w": 80,
+    "h": 120,
+    "alt": "Brown classic Ferrari sports car parked on a waterfront road with city skyline a"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Formular",
+  "headingPx": 72,
+  "headingWeight": "400",
+  "headingTransform": "none",
+  "body": "Manrope",
+  "bodyPx": 18,
+  "mono": [
+   "Manrope"
+  ],
+  "ratio": 4
+ },
+ "colors": {
+  "bodyBg": "rgb(0, 0, 0)",
+  "bodyText": "rgb(255, 255, 255)",
+  "link": "rgb(78, 144, 251)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 81,
+  "cssAnimationRules": 3,
+  "keyframes": 1,
+  "keyframeNames": [
+   "spin"
+  ],
+  "transitionProps": [
+   "opacity x27",
+   "all x15",
+   "background-color x12",
+   "color x11"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 1,
+  "libs": [
+   "Webflow IX"
+  ],
+  "videoAutoplay": 2,
+  "stickyElements": 4,
+  "scrollRevealElements": 2,
+  "hoverProbe": [
+   {
+    "el": "Solutions",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Use cases",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Tiers",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "DIV.v1-navbar__dropdown-item w-dro",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Start",
+    "changes": {
+     "backgroundColor": [
+      "rgb(0, 0, 0)",
+      "rgb(255, 255, 255)"
+     ],
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(0, 0, 0)"
+     ],
+     "borderColor": [
+      "rgb(85, 85, 85)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "0.2s ease-out"
+   },
+   {
+    "el": "Get started",
+    "changes": {
+     "backgroundColor": [
+      "rgb(0, 0, 0)",
+      "rgb(255, 255, 255)"
+     ],
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(0, 0, 0)"
+     ],
+     "borderColor": [
+      "rgb(85, 85, 85)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "0.2s ease-out"
+   },
+   {
+    "el": "For businesses with growing visual conte",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Create Business Content Now",
+    "changes": {
+     "backgroundColor": [
+      "rgb(0, 0, 0)",
+      "rgb(255, 255, 255)"
+     ],
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(0, 0, 0)"
+     ],
+     "borderColor": [
+      "rgb(85, 85, 85)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "0.2s ease-out"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 40,
+  "stickyBottom": false
+ }
+}

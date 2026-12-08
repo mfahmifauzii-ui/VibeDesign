@@ -1,0 +1,660 @@
+{
+ "url": "https://www.rajapindah.com",
+ "slug": "www-rajapindah-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Jasa Pindahan Rumah, Apartemen & Kantor | RajaPindah",
+ "description": "Jasa pindahan Jakarta untuk rumah, apartemen, kost & kantor sejak 2011. Packing, angkut, bongkar hingga tata ulang. Survei gratis, hubungi RajaPindah!",
+ "lang": "id",
+ "docHeight": 7461,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "section",
+   "cls": "ft-breadcrumb-section position-relative",
+   "top": 0,
+   "height": 985,
+   "heading": "Jasa Pindahan Jakarta yang Aman, Tepat Waktu & Anti Ribet.",
+   "words": 68,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "ft1-tracking-section p-top-100",
+   "top": 885,
+   "height": 185,
+   "heading": "Jasa Pindahan Rumah",
+   "words": 12,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "ft1-welcome-section",
+   "top": 1170,
+   "height": 847,
+   "heading": "Jasa Pindahan Profesional dan Komprehensif.",
+   "words": 109,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 3,
+   "buttons": 1
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "ft1-services-section",
+   "top": 2017,
+   "height": 746,
+   "heading": "Mau Konsultasi Biaya Jasa Pindahan di Jakarta? Hubungi RajaPindah Sekarang!",
+   "words": 151,
+   "images": 8,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 13
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "ft1-clients-section",
+   "top": 2574,
+   "height": 677,
+   "heading": "Jasa Pindahan dan Logistik Resmi Anggota ALFI/ILFA & KADIN",
+   "words": 13,
+   "images": 10,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 3
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "ft1-steps-section mb100",
+   "top": 3251,
+   "height": 691,
+   "heading": "Cara Pesan Jasa Pindahan Jakarta: Mudah dalam 3 Langkah",
+   "words": 65,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "ft1-feature-section",
+   "top": 3942,
+   "height": 821,
+   "heading": "Mengapa Memilih Jasa Pindahan RajaPindah?",
+   "words": 108,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "ft1-testimonial-section",
+   "top": 4762,
+   "height": 536,
+   "heading": "Apa Kata Pelanggan Tentang Jasa Pindahan RajaPindah",
+   "words": 9,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 8,
+   "tag": "section",
+   "cls": "ft1-news-section",
+   "top": 5298,
+   "height": 894,
+   "heading": "Berapa Biaya Jasa Pindahan Rumah? Ini Cara Menghitungnya per CBM",
+   "words": 139,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 24,
+   "buttons": 1
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Jasa Pindahan Jakarta yang Aman, Tepat Waktu & Anti Ribet.",
+   "px": 37
+  },
+  {
+   "tag": "h2",
+   "text": "Jasa Pindahan Rumah",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Jasa Pindahan Kantor",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Jasa Pindahan Profesional dan Komprehensif.",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "Mau Konsultasi Biaya Jasa Pindahan di Jakarta? Hubungi RajaPindah Sekarang!",
+   "px": 40
+  },
+  {
+   "tag": "h3",
+   "text": "Jasa Pindahan Kantor",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "Jasa Pindahan Rumah",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "Jasa Pindahan Kantor",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "Jasa Pindahan Rumah",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "Jasa Pindahan Kantor",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "Jasa Pindahan Rumah",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "Jasa Pindahan Kantor",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "Jasa Pindahan Rumah",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Jasa Pindahan dan Logistik Resmi Anggota ALFI/ILFA & KADIN",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "Cara Pesan Jasa Pindahan Jakarta: Mudah dalam 3 Langkah",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "Mengapa Memilih Jasa Pindahan RajaPindah?",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "Apa Kata Pelanggan Tentang Jasa Pindahan RajaPindah",
+   "px": 40
+  },
+  {
+   "tag": "h3",
+   "text": "Berapa Biaya Jasa Pindahan Rumah? Ini Cara Menghitungnya per CBM",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "Checklist Pindahan Rumah H-30 sampai Hari H agar Tidak Ada yang Terlewat",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "Tips Memilih Jasa Pindahan Jakarta yang Aman & Terpercaya",
+   "px": 19
+  }
+ ],
+ "nav": [
+  "info@rajapindah.com",
+  "0811 811 1915",
+  "Masuk Portal",
+  "Beranda",
+  "Tentang Kami",
+  "Layanan",
+  "Galeri",
+  "Berita",
+  "Hubungi Kami",
+  "Permintaan Harga"
+ ],
+ "ctas": [
+  {
+   "text": "×",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(107, 114, 128)",
+   "radius": "0px",
+   "h": 26,
+   "above": true
+  },
+  {
+   "text": "Permintaan Harga",
+   "bg": "rgb(249, 183, 23)",
+   "color": "rgb(0, 42, 52)",
+   "radius": "7px",
+   "h": 58,
+   "above": true
+  },
+  {
+   "text": "Permintaan Harga",
+   "bg": "rgb(249, 183, 23)",
+   "color": "rgb(0, 42, 52)",
+   "radius": "7px",
+   "h": 58,
+   "above": true
+  },
+  {
+   "text": "Permintaan Harga",
+   "bg": "rgb(249, 183, 23)",
+   "color": "rgb(0, 42, 52)",
+   "radius": "7px",
+   "h": 58,
+   "above": true
+  },
+  {
+   "text": "PERMINTAAN HARGA",
+   "bg": "rgb(249, 183, 23)",
+   "color": "rgb(0, 42, 52)",
+   "radius": "5px",
+   "h": 58,
+   "above": true
+  },
+  {
+   "text": "Hubungi Saya",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 42, 52)",
+   "radius": "7px",
+   "h": 60,
+   "above": false
+  },
+  {
+   "text": "Permintaan Harga",
+   "bg": "rgb(115, 184, 67)",
+   "color": "rgb(0, 42, 52)",
+   "radius": "7px",
+   "h": 60,
+   "above": false
+  },
+  {
+   "text": "Hubungi Kami",
+   "bg": "rgb(249, 183, 23)",
+   "color": "rgb(0, 42, 52)",
+   "radius": "7px",
+   "h": 58,
+   "above": false
+  },
+  {
+   "text": "Permintaan Harga",
+   "bg": "rgb(249, 183, 23)",
+   "color": "rgb(0, 42, 52)",
+   "radius": "7px",
+   "h": 58,
+   "above": false
+  },
+  {
+   "text": "Lihat Layanan",
+   "bg": "rgb(115, 184, 67)",
+   "color": "rgb(0, 42, 52)",
+   "radius": "7px",
+   "h": 60,
+   "above": false
+  },
+  {
+   "text": "Permintaan Harga",
+   "bg": "rgb(249, 183, 23)",
+   "color": "rgb(0, 42, 52)",
+   "radius": "7px",
+   "h": 58,
+   "above": false
+  },
+  {
+   "text": "Lihat Layanan",
+   "bg": "rgb(115, 184, 67)",
+   "color": "rgb(0, 42, 52)",
+   "radius": "7px",
+   "h": 60,
+   "above": false
+  },
+  {
+   "text": "Permintaan Harga",
+   "bg": "rgb(249, 183, 23)",
+   "color": "rgb(0, 42, 52)",
+   "radius": "7px",
+   "h": 58,
+   "above": false
+  },
+  {
+   "text": "Lihat Layanan",
+   "bg": "rgb(115, 184, 67)",
+   "color": "rgb(0, 42, 52)",
+   "radius": "7px",
+   "h": 60,
+   "above": false
+  },
+  {
+   "text": "Permintaan Harga",
+   "bg": "rgb(249, 183, 23)",
+   "color": "rgb(0, 42, 52)",
+   "radius": "7px",
+   "h": 58,
+   "above": false
+  },
+  {
+   "text": "Lihat Layanan",
+   "bg": "rgb(115, 184, 67)",
+   "color": "rgb(0, 42, 52)",
+   "radius": "7px",
+   "h": 60,
+   "above": false
+  },
+  {
+   "text": "Hubungi Kami",
+   "bg": "rgb(249, 183, 23)",
+   "color": "rgb(0, 42, 52)",
+   "radius": "7px",
+   "h": 58,
+   "above": false
+  }
+ ],
+ "prices": [
+  "Rp250.000/CBM"
+ ],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "select-one",
+     "name": "#",
+     "ph": "",
+     "label": "Tipe pelanggan",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "select-one",
+     "name": "#",
+     "ph": "",
+     "label": "Tipe pindahan",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "yourNameID",
+     "ph": "Nama lengkap",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "mobileNoID",
+     "ph": "Masukan nomer Anda",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "email",
+     "name": "emailID",
+     "ph": "Contoh@mail.com",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "#"
+  },
+  {
+   "fields": [
+    {
+     "type": "hidden",
+     "name": "csrf_test_name",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "search",
+     "name": "search-field",
+     "ph": "Dapatkan Penawaran Harga Gratis",
+     "label": "",
+     "inputmode": "",
+     "required": true
+    }
+   ],
+   "action": "https://rajapindah.com/contact"
+  },
+  {
+   "fields": [
+    {
+     "type": "hidden",
+     "name": "csrf_test_name",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "email",
+     "name": "search-field",
+     "ph": "Alamat Email Anda",
+     "label": "",
+     "inputmode": "",
+     "required": true
+    }
+   ],
+   "action": "https://rajapindah.com/contact"
+  }
+ ],
+ "images": {
+  "count": 33,
+  "withAlt": 33,
+  "lazy": 29,
+  "svgInline": 0,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://rajapindah.com/uploads/site/logo_kadin_white-min.webp",
+    "w": 70,
+    "h": 75,
+    "alt": "Logo KADIN Indonesia"
+   },
+   {
+    "src": "https://rajapindah.com/uploads/site/alfi_earth_logo-min.webp",
+    "w": 80,
+    "h": 67,
+    "alt": "Logo ALFI/ILFA"
+   },
+   {
+    "src": "https://rajapindah.com/uploads/logo/raja_new_logo-min.webp",
+    "w": 160,
+    "h": 67,
+    "alt": "RajaPindah"
+   },
+   {
+    "src": "https://rajapindah.com/uploads/logo/raja_new_logo-min.webp",
+    "w": 125,
+    "h": 52,
+    "alt": "RajaPindah - Jasa Pindahan Profesional"
+   },
+   {
+    "src": "https://rajapindah.com/uploads/site/img7-min.webp",
+    "w": 483,
+    "h": 483,
+    "alt": "Truk box RajaPindah untuk jasa pindahan Jakarta"
+   },
+   {
+    "src": "https://rajapindah.com/assets2/assets/images/resource/service-1.png",
+    "w": 240,
+    "h": 210,
+    "alt": "Jasa pindahan kantor Jakarta RajaPindah"
+   },
+   {
+    "src": "https://rajapindah.com/uploads/site/img4.png",
+    "w": 240,
+    "h": 210,
+    "alt": "Jasa pindahan rumah Jakarta RajaPindah"
+   },
+   {
+    "src": "https://rajapindah.com/assets2/assets/images/resource/service-1.png",
+    "w": 240,
+    "h": 210,
+    "alt": "Jasa pindahan kantor Jakarta RajaPindah"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Poppins",
+  "headingPx": 37,
+  "headingWeight": "600",
+  "headingTransform": "none",
+  "body": "Roboto",
+  "bodyPx": 20,
+  "mono": [],
+  "ratio": 1.9
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(136, 136, 136)",
+  "link": "rgb(136, 136, 136)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "7px x15",
+   "5px x4",
+   "100% x4",
+   "8px x3"
+  ],
+  "shadows": [
+   "rgba(0, 42, 52, 0.08) 0px 4px 20px 0px x3"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 107,
+  "cssAnimationRules": 27,
+  "keyframes": 187,
+  "keyframeNames": [
+   "progress-bar-stripes",
+   "progress-bar-stripes",
+   "spinner-border",
+   "spinner-border",
+   "spinner-grow",
+   "spinner-grow",
+   "fadeOut",
+   "btn_shine",
+   "btn_shine",
+   "pulse-border",
+   "pulse-border",
+   "scale-up"
+  ],
+  "transitionProps": [
+   "all x81",
+   "none x8",
+   "background-color x5",
+   "opacity x5"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 1,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 6,
+  "hoverProbe": [
+   {
+    "el": "Beranda",
+    "changes": {},
+    "transition": "0.5s"
+   },
+   {
+    "el": "Tentang Kami",
+    "changes": {},
+    "transition": "0.5s"
+   },
+   {
+    "el": "Layanan",
+    "changes": {},
+    "transition": "0.5s"
+   },
+   {
+    "el": "RajaSimpan",
+    "changes": {
+     "color": [
+      "rgb(17, 17, 17)",
+      "rgb(27, 35, 22)"
+     ],
+     "borderColor": [
+      "rgb(17, 17, 17)",
+      "rgb(27, 35, 22)"
+     ]
+    },
+    "transition": "0.5s"
+   },
+   {
+    "el": "Galeri",
+    "changes": {},
+    "transition": "0.5s"
+   },
+   {
+    "el": "Berita",
+    "changes": {},
+    "transition": "0.5s"
+   },
+   {
+    "el": "Hubungi Kami",
+    "changes": {},
+    "transition": "0.5s"
+   },
+   {
+    "el": "Permintaan Harga",
+    "changes": {
+     "backgroundColor": [
+      "rgb(249, 183, 23)",
+      "rgb(115, 184, 67)"
+     ]
+    },
+    "transition": "0.3s"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 33,
+  "stickyBottom": false
+ }
+}

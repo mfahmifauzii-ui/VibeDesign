@@ -1,0 +1,371 @@
+{
+ "url": "https://www.pizzahut.co.id",
+ "slug": "www-pizzahut-co-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Pizza Hut Order Now!",
+ "description": "Pizza Hut Indonesia Online Delivery & Takeaway. Makin Hemat & Praktis dengan Aplikasi Pizza Hut Download Sekarang",
+ "lang": "en",
+ "docHeight": 5643,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "z-10",
+   "top": 0,
+   "height": 45,
+   "heading": "",
+   "words": 4,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 1,
+   "tag": "header",
+   "cls": "z-10",
+   "top": 45,
+   "height": 61,
+   "heading": "",
+   "words": 13,
+   "images": 2,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 1,
+   "buttons": 1
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "carousel is-ltr",
+   "top": 106,
+   "height": 540,
+   "heading": "",
+   "words": 4,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 6,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h3",
+   "text": "Get more with our deals",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Frequent faves",
+   "px": 32
+  }
+ ],
+ "nav": [
+  "Deals",
+  "Rewards",
+  "Login/Sign Up",
+  "Pizzahut Indonesia",
+  "HOME",
+  "MENU",
+  "BRAND STORY",
+  "PARTY",
+  "Order Now"
+ ],
+ "ctas": [
+  {
+   "text": "Login/Sign Up",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(26, 26, 26, 0.8)",
+   "radius": "0px",
+   "h": 21,
+   "above": true
+  },
+  {
+   "text": "Deliver To Choose Address",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 48,
+   "above": true
+  },
+  {
+   "text": "Delivery",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "6px",
+   "h": 98,
+   "above": true
+  },
+  {
+   "text": "Takeaway",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "6px",
+   "h": 98,
+   "above": true
+  },
+  {
+   "text": "Party",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "6px",
+   "h": 98,
+   "above": true
+  },
+  {
+   "text": "Sign Up Now",
+   "bg": "rgb(200, 16, 46)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 41,
+   "above": false
+  },
+  {
+   "text": "Classic Bolognese Pasta Spaghetti, Daging Sapi Cincang, Wort",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "12px",
+   "h": 295,
+   "above": false
+  },
+  {
+   "text": "Add",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(200, 16, 46)",
+   "radius": "8px",
+   "h": 30,
+   "above": false
+  },
+  {
+   "text": "VIew all Outlets",
+   "bg": "rgb(200, 16, 46)",
+   "color": "rgb(253, 253, 253)",
+   "radius": "8px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "BCA 24 Mar - 31 Dec 2026",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 276,
+   "above": false
+  },
+  {
+   "text": "SINARMAS 24 Mar - 28 Feb 2027",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 276,
+   "above": false
+  },
+  {
+   "text": "Year End Fest BTN Bale 7 Dec - 10 Jan 2027",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 276,
+   "above": false
+  },
+  {
+   "text": "Bank Jago Debit 24 Mar - 31 Dec 2026",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 276,
+   "above": false
+  },
+  {
+   "text": "PaninBank 1 Mar - 31 Mar 2027",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 276,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 31,
+  "withAlt": 6,
+  "lazy": 0,
+  "svgInline": 4,
+  "video": 0,
+  "sample": [
+   {
+    "src": "data:image/svg+xml,%3csvg%20width='20'%20height='20'%20viewBox='0%200%2020%2020'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpat",
+    "w": 20,
+    "h": 20,
+    "alt": ""
+   },
+   {
+    "src": "data:image/svg+xml,%3csvg%20width='20'%20height='20'%20viewBox='0%200%2020%2020'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpat",
+    "w": 20,
+    "h": 20,
+    "alt": ""
+   },
+   {
+    "src": "data:image/svg+xml,%3csvg%20width='20'%20height='20'%20viewBox='0%200%2020%2020'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpat",
+    "w": 20,
+    "h": 20,
+    "alt": ""
+   },
+   {
+    "src": "data:image/svg+xml,%3csvg%20width='20'%20height='18'%20viewBox='0%200%2020%2018'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpat",
+    "w": 20,
+    "h": 18,
+    "alt": ""
+   },
+   {
+    "src": "data:image/svg+xml,%3csvg%20width='24'%20height='24'%20viewBox='0%200%2024%2024'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpat",
+    "w": 24,
+    "h": 24,
+    "alt": ""
+   },
+   {
+    "src": "https://storage.googleapis.com/phi-public-asset/temp/63d9e59a-c483-45a1-8b3d-c72bdf6bb207.jpg",
+    "w": 1280,
+    "h": 540,
+    "alt": "https://storage.googleapis.com/phi-public-asset/temp/63d9e59a-c483-45a1-8b3d-c72"
+   },
+   {
+    "src": "https://static-cdn-ph.pizzahut.co.id/uploads/temp/fa-my-box-desktop-1920x720pxl-1-1768375457765.jpg",
+    "w": 1280,
+    "h": 540,
+    "alt": "https://static-cdn-ph.pizzahut.co.id/uploads/temp/fa-my-box-desktop-1920x720pxl-"
+   },
+   {
+    "src": "https://storage.googleapis.com/phi-public-asset/temp/63d9e59a-c483-45a1-8b3d-c72bdf6bb207.jpg",
+    "w": 1280,
+    "h": 540,
+    "alt": "https://storage.googleapis.com/phi-public-asset/temp/63d9e59a-c483-45a1-8b3d-c72"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "",
+  "headingPx": 0,
+  "headingWeight": "",
+  "headingTransform": "",
+  "body": "Sharp Sans",
+  "bodyPx": 16,
+  "mono": [],
+  "ratio": 0
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgba(26, 26, 26, 0.8)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "12px x6",
+   "8px x5",
+   "6px x3"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0.25) 0px 8px 8px 0px x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 40,
+  "cssAnimationRules": 32,
+  "keyframes": 33,
+  "keyframeNames": [
+   "bounce",
+   "pulse",
+   "spin",
+   "enter",
+   "exit",
+   "Toastify__trackProgress",
+   "Toastify__bounceInRight",
+   "Toastify__bounceOutRight",
+   "Toastify__bounceInLeft",
+   "Toastify__bounceOutLeft",
+   "Toastify__bounceInUp",
+   "Toastify__bounceOutUp"
+  ],
+  "transitionProps": [
+   "all x9",
+   "transform x8",
+   "opacity x6",
+   "background-color x5"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 1,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 17,
+  "hoverProbe": [
+   {
+    "el": "Deals",
+    "changes": {},
+    "transition": "scale 0.22s cubic-bezier(0.34, 1.56, 0.64, 1), translate 0.22s cubic-bezier(0.34"
+   },
+   {
+    "el": "Rewards",
+    "changes": {},
+    "transition": "scale 0.22s cubic-bezier(0.34, 1.56, 0.64, 1), translate 0.22s cubic-bezier(0.34"
+   },
+   {
+    "el": "Login/Sign Up",
+    "changes": {},
+    "transition": "scale 0.22s cubic-bezier(0.34, 1.56, 0.64, 1), translate 0.22s cubic-bezier(0.34"
+   },
+   {
+    "el": "Pizzahut Indonesia",
+    "changes": {},
+    "transition": "scale 0.22s cubic-bezier(0.34, 1.56, 0.64, 1), translate 0.22s cubic-bezier(0.34"
+   },
+   {
+    "el": "HOME",
+    "changes": {
+     "color": [
+      "rgb(35, 31, 32)",
+      "rgb(200, 16, 46)"
+     ]
+    },
+    "transition": "scale 0.22s cubic-bezier(0.34, 1.56, 0.64, 1), translate 0.22s cubic-bezier(0.34"
+   },
+   {
+    "el": "MENU",
+    "changes": {},
+    "transition": "scale 0.22s cubic-bezier(0.34, 1.56, 0.64, 1), translate 0.22s cubic-bezier(0.34"
+   },
+   {
+    "el": "BRAND STORY",
+    "changes": {
+     "color": [
+      "rgb(35, 31, 32)",
+      "rgb(200, 16, 46)"
+     ]
+    },
+    "transition": "scale 0.22s cubic-bezier(0.34, 1.56, 0.64, 1), translate 0.22s cubic-bezier(0.34"
+   },
+   {
+    "el": "PARTY",
+    "changes": {
+     "color": [
+      "rgb(35, 31, 32)",
+      "rgb(200, 16, 46)"
+     ]
+    },
+    "transition": "scale 0.22s cubic-bezier(0.34, 1.56, 0.64, 1), translate 0.22s cubic-bezier(0.34"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 17,
+  "stickyBottom": false
+ }
+}

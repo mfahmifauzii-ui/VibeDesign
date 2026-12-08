@@ -1,0 +1,209 @@
+{
+ "url": "https://anomalicoffee.com",
+ "slug": "anomalicoffee-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Home - Anomali",
+ "description": "",
+ "lang": "en",
+ "docHeight": 3899,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "footer",
+   "cls": "bg-white border-t-2 border-orange-900 w-full pb-4",
+   "top": 3600,
+   "height": 299,
+   "heading": "Footer",
+   "words": 40,
+   "images": 0,
+   "svgs": 3,
+   "bgImage": true,
+   "cards": 9,
+   "buttons": 1
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h3",
+   "text": "ANOMALI COFFEE",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "HELPS",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "GET SOCIAL",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "NEWSLETTER",
+   "px": 16
+  }
+ ],
+ "nav": [],
+ "ctas": [
+  {
+   "text": "Shopping Cart",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(254, 254, 254)",
+   "radius": "0px",
+   "h": 24,
+   "above": true
+  },
+  {
+   "text": "Submit",
+   "bg": "rgb(117, 18, 18)",
+   "color": "rgb(254, 254, 254)",
+   "radius": "4px",
+   "h": 36,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 7,
+  "withAlt": 7,
+  "lazy": 0,
+  "svgInline": 14,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://anomalicoffee.com/storage/images/assets/6789b395a1788753b982f186a79e80bc.jpg",
+    "w": 64,
+    "h": 86,
+    "alt": "anomali"
+   },
+   {
+    "src": "https://anomalicoffee.com/storage/images/assets/ab301f0d413d3a6401d2cea0de18a2eb.jpg",
+    "w": 1280,
+    "h": 640,
+    "alt": "Image"
+   },
+   {
+    "src": "https://anomalicoffee.com/storage/images/assets/ab301f0d413d3a6401d2cea0de18a2eb.jpg",
+    "w": 1280,
+    "h": 640,
+    "alt": "Image"
+   },
+   {
+    "src": "https://anomalicoffee.com/storage/images/products/Landing%20Page%20-%20ICA.jpg",
+    "w": 1088,
+    "h": 612,
+    "alt": "content-2"
+   },
+   {
+    "src": "https://anomalicoffee.com/storage/images/products/Landing%20Page%20-%20Compro.jpg",
+    "w": 1088,
+    "h": 612,
+    "alt": "content-2"
+   },
+   {
+    "src": "https://anomalicoffee.com/storage/images/products/Landing%20Page%20-%20SKU%20Products.jpg",
+    "w": 1088,
+    "h": 612,
+    "alt": "content-2"
+   },
+   {
+    "src": "https://anomalicoffee.com/storage/images/products/Landing%20Page%20-%20Catering.jpg",
+    "w": 1088,
+    "h": 612,
+    "alt": "content-1"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Open Sans",
+  "headingPx": 16,
+  "headingWeight": "400",
+  "headingTransform": "none",
+  "body": "Open Sans",
+  "bodyPx": 12,
+  "mono": [],
+  "ratio": 1.3
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(254, 254, 254)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "4px x1"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0 x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 5,
+  "cssAnimationRules": 4,
+  "keyframes": 12,
+  "keyframeNames": [
+   "spin",
+   "spin",
+   "sk-bouncedelay",
+   "go2264125279",
+   "go3020080000",
+   "go463499852",
+   "go1268368563",
+   "go1310225428",
+   "go651618207",
+   "go901347462",
+   "nprogress-spinner",
+   "nprogress-spinner"
+  ],
+  "transitionProps": [
+   "color x3",
+   "background-color x3",
+   "border-color x3",
+   "text-decoration-color x3"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 1,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "Shopping Cart",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "ARTICLE.relative w-full flex flex-shri",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "BUTTON.",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Submit",
+    "changes": {
+     "backgroundColor": [
+      "rgb(117, 18, 18)",
+      "rgb(105, 16, 16)"
+     ]
+    },
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 16,
+  "stickyBottom": false
+ }
+}

@@ -1,0 +1,659 @@
+{
+ "url": "https://eventara.co.id",
+ "slug": "eventara-co-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Eventara Indonesia - Solusi Infrastruktur Event Premium di Indonesia",
+ "description": "Eventara Indonesia adalah mitra sukses Anda dalam mewujudkan acara impian. Kami menyediakan sewa tenda, panggung, sound system, AC, genset, dan solusi event premium lainnya di Jakarta. Dapatkan penawaran hari ini.",
+ "lang": "id",
+ "docHeight": 7380,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "section",
+   "cls": "py-20",
+   "top": 913,
+   "height": 1196,
+   "heading": "Layanan Komprehensif",
+   "words": 222,
+   "images": 15,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 15,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "py-20 bg-charcoal text-off-white",
+   "top": 2109,
+   "height": 560,
+   "heading": "Tentang Eventara Indonesia",
+   "words": 56,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 3,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "py-20 bg-charcoal text-off-white",
+   "top": 2669,
+   "height": 574,
+   "heading": "Portofolio & Testimoni Klien",
+   "words": 219,
+   "images": 10,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "py-20",
+   "top": 3243,
+   "height": 632,
+   "heading": "Tingkat Kesuksesan Eventara Indonesia",
+   "words": 34,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "py-20 eventara-booking-section",
+   "top": 3875,
+   "height": 1036,
+   "heading": "Minta Penawaran Premium",
+   "words": 107,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 1,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "py-12 bg-charcoal border-t text-off-white border-white/10",
+   "top": 4911,
+   "height": 507,
+   "heading": "Pertanyaan yang Sering Diajukan",
+   "words": 31,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "py-10 bg-charcoal border-t text-off-white border-white/10",
+   "top": 5418,
+   "height": 181,
+   "heading": "Butuh penawaran hari ini? untuk event hari ini?",
+   "words": 26,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "py-20 bg-charcoal text-off-white",
+   "top": 5599,
+   "height": 528,
+   "heading": "Hubungi Kami",
+   "words": 33,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Mewujudkan Visi Acara Anda",
+   "px": 72
+  },
+  {
+   "tag": "h2",
+   "text": "Layanan Komprehensif",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Sewa Tenda",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Panggung & Rigging",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Sound & Lighting",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "AC & Pendingin",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Genset Silent",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Booth & Partisi",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Toilet Portable",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Screen LED & LED Floor",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Backdrop",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Meja & Kursi",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Jasa Dekorasi",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Dekorasi Ramadhan",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Jasa Live Streaming",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "ONLine Streaming",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Katalog Eventara Indonesia",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Tentang Eventara Indonesia",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Portofolio & Testimoni Klien",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Tingkat Kesuksesan Eventara Indonesia",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Minta Penawaran Premium",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Bikin Event Lebih Rapi, Mewah, dan Anti Pusing.",
+   "px": 42
+  },
+  {
+   "tag": "h2",
+   "text": "Pertanyaan yang Sering Diajukan",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Butuh penawaran hari ini? untuk event hari ini?",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Hubungi Kami",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Eventara Indonesia",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Kalkulator Kebutuhan & RAB — Eventara Indonesia - Solusi Infrastruktur Event Premium di Indonesia",
+   "px": 35
+  }
+ ],
+ "nav": [
+  "Eventara Indonesia",
+  "Beranda",
+  "Portofolio",
+  "Tentang Kami",
+  "FAQ",
+  "Kontak",
+  "MINTA PENAWARAN",
+  "Beranda",
+  "Layanan Event"
+ ],
+ "ctas": [
+  {
+   "text": "Layanan ▾",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(43, 43, 43)",
+   "radius": "0px",
+   "h": 24,
+   "above": true
+  },
+  {
+   "text": "Mulai Rencanakan Acara Anda",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(248, 248, 248)",
+   "radius": "0px",
+   "h": 19,
+   "above": true
+  },
+  {
+   "text": "◀",
+   "bg": "rgb(192, 161, 96)",
+   "color": "rgb(43, 43, 43)",
+   "radius": "9999px",
+   "h": 48,
+   "above": true
+  },
+  {
+   "text": "▶",
+   "bg": "rgb(192, 161, 96)",
+   "color": "rgb(43, 43, 43)",
+   "radius": "9999px",
+   "h": 48,
+   "above": true
+  },
+  {
+   "text": "Kirim Pesanan",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(43, 43, 43)",
+   "radius": "16px",
+   "h": 56,
+   "above": false
+  },
+  {
+   "text": "💬 Kirim Spesifikasi RAB ke WhatsApp (+62 851-2121-2102)",
+   "bg": "rgb(37, 211, 102)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "12px",
+   "h": 70,
+   "above": false
+  },
+  {
+   "text": "✉️ Ajukan Penawaran Resmi (WhatsApp + Email info@eventara.co",
+   "bg": "rgb(192, 161, 96)",
+   "color": "rgb(17, 24, 39)",
+   "radius": "12px",
+   "h": 70,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "hidden",
+     "name": "_wpcf7",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "_wpcf7_version",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "_wpcf7_locale",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "_wpcf7_unit_tag",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "_wpcf7_container_post",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "_wpcf7_posted_data_hash",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "_wpcf7_recaptcha_response",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "your-name",
+     "ph": "Nama Lengkap",
+     "label": "Nama Anda",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "tel",
+     "name": "your-phone",
+     "ph": "+62...",
+     "label": "No Telepon / WhatsApp",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "your-location",
+     "ph": "Alamat atau nama tempat acara",
+     "label": "Lokasi Acara",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "date",
+     "name": "your-date",
+     "ph": "",
+     "label": "Tanggal Acara",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "textarea",
+     "name": "your-order",
+     "ph": "Contoh: 2 toilet VIP, tenda 10x20m, panggung, AC portable, dll.",
+     "label": "Detail Pesanan",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "email",
+     "name": "your-email",
+     "ph": "email@anda.com",
+     "label": "Email Anda",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "submit",
+     "name": "",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "textarea",
+     "name": "_wpcf7_ak_hp_textarea",
+     "ph": "",
+     "label": "Δ",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "_wpcf7_ak_js",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "/#wpcf7-f5-o1"
+  }
+ ],
+ "images": {
+  "count": 30,
+  "withAlt": 30,
+  "lazy": 14,
+  "svgInline": 2,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://eventara.co.id/wp-content/uploads/2025/06/panggung-konser.webp",
+    "w": 1280,
+    "h": 800,
+    "alt": "Hero Image"
+   },
+   {
+    "src": "https://eventara.co.id/wp-content/uploads/2025/11/TEnda-roder-lengkap-dengan-dekorasi-dari-eventara-indonesia-Copy.webp",
+    "w": 192,
+    "h": 144,
+    "alt": "Sewa Tenda"
+   },
+   {
+    "src": "https://eventara.co.id/wp-content/uploads/2025/06/panggung-konser-indonesia.webp",
+    "w": 192,
+    "h": 105,
+    "alt": "Panggung & Rigging"
+   },
+   {
+    "src": "https://eventara.co.id/wp-content/uploads/2025/06/setup-soundsystem.webp",
+    "w": 192,
+    "h": 105,
+    "alt": "Sound & Lighting"
+   },
+   {
+    "src": "https://eventara.co.id/wp-content/uploads/2025/07/rental-ac.webp",
+    "w": 192,
+    "h": 105,
+    "alt": "AC & Pendingin"
+   },
+   {
+    "src": "https://eventara.co.id/wp-content/uploads/2025/06/sewa-genset-jakarta-selatan.webp",
+    "w": 192,
+    "h": 85,
+    "alt": "Genset"
+   },
+   {
+    "src": "https://eventara.co.id/wp-content/uploads/2025/06/booth-pameran.webp",
+    "w": 192,
+    "h": 115,
+    "alt": "Booth & Partisi"
+   },
+   {
+    "src": "https://eventara.co.id/wp-content/uploads/2025/06/toilet-portable.webp",
+    "w": 192,
+    "h": 105,
+    "alt": "Toilet Portable"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Cinzel",
+  "headingPx": 72,
+  "headingWeight": "700",
+  "headingTransform": "none",
+  "body": "Tenor Sans",
+  "bodyPx": 20,
+  "mono": [],
+  "ratio": 3.6
+ },
+ "colors": {
+  "bodyBg": "rgb(248, 248, 248)",
+  "bodyText": "rgb(43, 43, 43)",
+  "link": "rgb(248, 248, 248)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "8px x30",
+   "6px x3",
+   "9999px x2",
+   "12px x2"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0 x27",
+   "rgba(0, 0, 0, 0.45) 0px 24px 60px 0px x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 6,
+  "cssAnimationRules": 5,
+  "keyframes": 5,
+  "keyframeNames": [
+   "fadeZoom",
+   "slideUp",
+   "slideLeft",
+   "slideRight",
+   "spotlight"
+  ],
+  "transitionProps": [
+   "transform x3",
+   "border-color x2",
+   "box-shadow x2",
+   "opacity x2"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 2,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "Layanan\n▾",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Sewa Tenda",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgba(255, 255, 255, 0.1)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Tenda Roder",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgba(255, 255, 255, 0.1)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Panggung & Rigging",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgba(255, 255, 255, 0.1)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Sound System",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgba(255, 255, 255, 0.1)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Lighting Event",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgba(255, 255, 255, 0.1)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "LED Screen & Videotron",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgba(255, 255, 255, 0.1)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Genset Silent",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgba(255, 255, 255, 0.1)"
+     ]
+    },
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 36,
+  "stickyBottom": false
+ }
+}

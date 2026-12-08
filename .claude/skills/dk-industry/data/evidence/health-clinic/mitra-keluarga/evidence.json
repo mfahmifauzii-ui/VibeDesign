@@ -1,0 +1,515 @@
+{
+ "url": "https://www.mitrakeluarga.com",
+ "slug": "www-mitrakeluarga-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Mitra Keluarga",
+ "description": "Rumah Sakit Mitra Keluarga menjadi Mitra Keluarga, menghidupkan keluarga dalam Mitra Keluarga, menjadi lebih dari sekedar rumah sakit. Menjadi lebih dinamis dan hidup. Mitra Keluarga adalah &quot;life.love.laughter.&quot;. Mitra Keluarga Berangkat dari komitmen untuk &quot;menyentuh&quot; lebih banyak keluarga Indonesia, kita siap melangkah maju.",
+ "lang": "en",
+ "docHeight": 4506,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "sticky top-0 z-50 bg-other-white laptop:shadow-navbar",
+   "top": 0,
+   "height": 126,
+   "heading": "",
+   "words": 13,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 4
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "bg-cover bg-left-bottom bg-no-repeat py-4 laptop:bg-section-",
+   "top": 596,
+   "height": 821,
+   "heading": "Center of Excellence (CoE)",
+   "words": 175,
+   "images": 17,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 8
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "Center of Excellence (CoE)",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Promo",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Promo Memikat Spesial Hari Diabetes Sedunia, Rp299 Ribu USG Doppler untuk Cek Aliran Darah",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Mitra Keluarga Kelapa Gading, Mitra Keluarga Kemayoran, Mitra Keluarga Kenjeran, Mitra Keluarga Pamulang, Mitra Keluarga Pondok Tjandra, Mit",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "Promo MCU Executive dan Memikat Mitra Keluarga, Mulai dari Rp390 Ribu saja Lebih Sehat di Akhir Tahun!",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Semua Cabang",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "Deteksi 10 Jenis Kanker, Rp1,6 Juta dengan Skrining SPOTMAS",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Semua Cabang",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "Paket MCU 2026 Mitra Keluarga Bina Husada, Cek Kesehatan Mulai Rp350 Ribu",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Mitra Keluarga Bina Husada",
+   "px": 12
+  },
+  {
+   "tag": "h2",
+   "text": "Yang Terbaru dari Mitra Keluarga",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Penyakit Jantung Koroner: Gejala, Penyebab, dan Pengobatannya",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "30 November 2026",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Mengenal Endoskopi Anak: Manfaat, Prosedur, dan Persiapannya",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "30 November 2026",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Penyakit Parkinson: Gejala, Penyebab, Pengobatan, Deep Brain Stimulation",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "30 November 2026",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Operasi Kanker Prostat: Jenis, Prosedur, dan Efek Samping",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "29 November 2026",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "Tentang Mitra Keluarga",
+   "px": 16
+  }
+ ],
+ "nav": [
+  "Beranda",
+  "Tentang Kami",
+  "Cabang",
+  "Spesialisasi",
+  "Fasilitas Layanan"
+ ],
+ "ctas": [
+  {
+   "text": "Cari",
+   "bg": "rgb(13, 154, 208)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "9999px",
+   "h": 32,
+   "above": true
+  },
+  {
+   "text": "Gawat Darurat",
+   "bg": "rgb(255, 236, 244)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "9999px",
+   "h": 32,
+   "above": true
+  },
+  {
+   "text": "Login / Daftar",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "9999px",
+   "h": 32,
+   "above": true
+  },
+  {
+   "text": "Medical Check Up",
+   "bg": "rgb(13, 154, 208)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "8px",
+   "h": 96,
+   "above": true
+  },
+  {
+   "text": "Konsultasi Rawat Jalan",
+   "bg": "rgb(13, 154, 208)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "8px",
+   "h": 96,
+   "above": true
+  },
+  {
+   "text": "Download Aplikasi MIKA",
+   "bg": "rgb(13, 154, 208)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "8px",
+   "h": 96,
+   "above": true
+  },
+  {
+   "text": "1",
+   "bg": "rgb(231, 248, 255)",
+   "color": "rgb(13, 154, 208)",
+   "radius": "8px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "2",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(72, 72, 72)",
+   "radius": "8px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "3",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(72, 72, 72)",
+   "radius": "8px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "4",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(72, 72, 72)",
+   "radius": "8px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "5",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(72, 72, 72)",
+   "radius": "8px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "12",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(72, 72, 72)",
+   "radius": "8px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "1",
+   "bg": "rgb(231, 248, 255)",
+   "color": "rgb(13, 154, 208)",
+   "radius": "8px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "2",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(72, 72, 72)",
+   "radius": "8px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "3",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(72, 72, 72)",
+   "radius": "8px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "4",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(72, 72, 72)",
+   "radius": "8px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "5",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(72, 72, 72)",
+   "radius": "8px",
+   "h": 36,
+   "above": false
+  }
+ ],
+ "prices": [
+  "Rp299 Ribu",
+  "Rp 299rb",
+  "Rp299.000",
+  "Rp560.000",
+  "Rp390 Ribu",
+  "Rp 390rb",
+  "Rp2,8 juta",
+  "Rp550 ribu",
+  "Rp1,6 Juta",
+  "Rp 1jt",
+  "Rp1,6 juta",
+  "Rp350 Ribu",
+  "Rp 350rb",
+  "Rp350 ribu"
+ ],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "text",
+     "name": "keyword",
+     "ph": "Cari Yang Anda Butuhkan",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": ""
+  },
+  {
+   "fields": [
+    {
+     "type": "text",
+     "name": "email",
+     "ph": "Alamat Email",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": ""
+  }
+ ],
+ "images": {
+  "count": 72,
+  "withAlt": 53,
+  "lazy": 71,
+  "svgInline": 2,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://www.mitrakeluarga.com/assets/mika-logo.svg",
+    "w": 101,
+    "h": 38,
+    "alt": "search"
+   },
+   {
+    "src": "https://www.mitrakeluarga.com/assets/icons/loop-blue-ic.svg",
+    "w": 18,
+    "h": 18,
+    "alt": "search"
+   },
+   {
+    "src": "https://www.mitrakeluarga.com/assets/icons/ambulance-magenta-ic.svg",
+    "w": 24,
+    "h": 25,
+    "alt": "Gawat Darurat"
+   },
+   {
+    "src": "https://www.mitrakeluarga.com/assets/icons/person-blue-ic.svg",
+    "w": 20,
+    "h": 21,
+    "alt": "Login"
+   },
+   {
+    "src": "https://www.mitrakeluarga.com/_next/image?url=https%3A%2F%2Fd3uhejzrzvtlac.cloudfront.net%2Fcompro%2FhomeBannerDesktop%2Fb79e6aa3-c077-4165-",
+    "w": 1280,
+    "h": 470,
+    "alt": "https://d3uhejzrzvtlac.cloudfront.net/compro/homeBannerDesktop/b79e6aa3-c077-416"
+   },
+   {
+    "src": "https://www.mitrakeluarga.com/_next/image?url=https%3A%2F%2Fd3uhejzrzvtlac.cloudfront.net%2Fcompro%2FhomeBannerDesktop%2Ff10ba823-96d7-4322-",
+    "w": 1280,
+    "h": 470,
+    "alt": "https://d3uhejzrzvtlac.cloudfront.net/compro/homeBannerDesktop/f10ba823-96d7-432"
+   },
+   {
+    "src": "https://www.mitrakeluarga.com/_next/image?url=https%3A%2F%2Fd3uhejzrzvtlac.cloudfront.net%2Fcompro%2FhomeBannerDesktop%2F92e28e97-069d-4b01-",
+    "w": 1280,
+    "h": 470,
+    "alt": "https://d3uhejzrzvtlac.cloudfront.net/compro/homeBannerDesktop/92e28e97-069d-4b0"
+   },
+   {
+    "src": "https://www.mitrakeluarga.com/_next/image?url=https%3A%2F%2Fd3uhejzrzvtlac.cloudfront.net%2Fcompro%2FhomeBannerDesktop%2F627290fb-055a-4b17-",
+    "w": 1280,
+    "h": 470,
+    "alt": "https://d3uhejzrzvtlac.cloudfront.net/compro/homeBannerDesktop/627290fb-055a-4b1"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Poppins",
+  "headingPx": 24,
+  "headingWeight": "700",
+  "headingTransform": "none",
+  "body": "Poppins",
+  "bodyPx": 14,
+  "mono": [],
+  "ratio": 1.7
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(0, 0, 0)",
+  "primaryCta": "rgb(13, 154, 208)"
+ },
+ "surface": {
+  "radii": [
+   "8px x34",
+   "9999px x13",
+   "6px x4",
+   "0px 8px 8px 0px x1"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0 x4"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 21,
+  "cssAnimationRules": 9,
+  "keyframes": 9,
+  "keyframeNames": [
+   "nprogress-spinner",
+   "nprogress-spinner",
+   "letterGlow",
+   "fadeIn",
+   "fadeOut",
+   "scaleUp",
+   "scaleDown",
+   "pulse",
+   "spin"
+  ],
+  "transitionProps": [
+   "opacity x8",
+   "transform x5",
+   "visibility x3",
+   "all x3"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 1,
+  "scrollRevealElements": 10,
+  "hoverProbe": [
+   {
+    "el": "Cari",
+    "changes": {
+     "filter": [
+      "none",
+      "brightness(1.25)"
+     ]
+    },
+    "transition": "0.2s cubic-bezier(0.4, 0, 0.2, 1)"
+   },
+   {
+    "el": "Gawat Darurat",
+    "changes": {
+     "borderColor": [
+      "rgb(255, 236, 244)",
+      "rgb(250, 62, 147)"
+     ],
+     "filter": [
+      "none",
+      "brightness(1.25)"
+     ]
+    },
+    "transition": "0.2s cubic-bezier(0.4, 0, 0.2, 1)"
+   },
+   {
+    "el": "Login / Daftar",
+    "changes": {
+     "borderColor": [
+      "rgb(255, 236, 244)",
+      "rgb(250, 62, 147)"
+     ],
+     "filter": [
+      "none",
+      "brightness(1.25)"
+     ]
+    },
+    "transition": "0.2s cubic-bezier(0.4, 0, 0.2, 1)"
+   },
+   {
+    "el": "Medical Check Up",
+    "changes": {},
+    "transition": "transform 0.15s cubic-bezier(0.4, 0, 0.2, 1)"
+   },
+   {
+    "el": "Konsultasi Rawat Jalan",
+    "changes": {},
+    "transition": "transform 0.15s cubic-bezier(0.4, 0, 0.2, 1)"
+   },
+   {
+    "el": "Download Aplikasi MIKA",
+    "changes": {},
+    "transition": "transform 0.15s cubic-bezier(0.4, 0, 0.2, 1)"
+   },
+   {
+    "el": "BUTTON.group flex h-9 min-w-[36px] it",
+    "changes": {},
+    "transition": "0.2s cubic-bezier(0.4, 0, 0.2, 1)"
+   },
+   {
+    "el": "1",
+    "changes": {},
+    "transition": "0.2s cubic-bezier(0.4, 0, 0.2, 1)"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 16,
+  "stickyBottom": true
+ }
+}

@@ -1,0 +1,760 @@
+{
+ "url": "https://www.periplus.com",
+ "slug": "www-periplus-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Periplus Online Bookstore - Toko Buku Online murah, terbaik, terpercaya, lengkap dan besar buku lokal & Impor di Indonesia (Biggest - Trusted - Cheapest - Complete - Best Local & Imported Book Retail store - Bookshop)",
+ "description": "Online bookstore with 45+ book and comic shops around Indonesia, 21M+ products, Indonesia's largest provider of english & bahasa books with cheapest price and fastest delivery, free shipping available (Toko Buku Inggris Online Indonesia Terbaik dan terpercaya, Belanja Buku impor Online, Toko buku import murah online, Toko Buku online dan Komik Import, Toko Buku Lokal, Delivery cepat) - Periplus Online Bookstore Indonesia.\n\n",
+ "lang": "zxx",
+ "docHeight": 8504,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "header shop",
+   "top": 0,
+   "height": 103,
+   "heading": "",
+   "words": 25,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 9,
+   "buttons": 3
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "",
+   "top": 103,
+   "height": 7772,
+   "heading": "Editor's Pick",
+   "words": 24595,
+   "images": 3368,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 20
+  },
+  {
+   "i": 2,
+   "tag": "footer",
+   "cls": "footer1",
+   "top": 7875,
+   "height": 142,
+   "heading": "",
+   "words": 6,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "footer",
+   "cls": "footer",
+   "top": 8017,
+   "height": 446,
+   "heading": "",
+   "words": 90,
+   "images": 7,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 36,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "footer",
+   "cls": "footer1",
+   "top": 8464,
+   "height": 40,
+   "heading": "",
+   "words": 5,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "Editor's Pick",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "Piranesi",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "The Death of Ivan Ilyich...",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "To the Lighthouse",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "The Power of Regret : ...",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "The Topeka School :",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "Siddhartha",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "The Little Prince",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "The Book of Longings...",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "The Comfort Book :",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "The Great Gatsby :",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "The Waste Land and Other...",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "Flesh",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "The Loneliness of Sonia...",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "The Things We Never ...",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "The Safekeep :",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "Intermezzo",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "The Art of Spending ...",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "The Covenant of Water...",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "The Good Life : Lessons...",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "The Second Mountain: ...",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "Wintering: Power of ...",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "Bittersweet (Oprah's...",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "The Book of Delights...",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "The Anthropocene Reviewed...",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "Four Thousand Weeks",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "How to Do Nothing: Resisting...",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "The Backyard Bird Chronicles...",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "The Dutch House",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "Hamnet",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "Demon Copperhead",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "The Overstory :",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "Bewilderment",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "The Lincoln Highway :",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "The Bee Sting :",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "The Vanishing Half : ...",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "The Great Believers",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "The Sentence : Shortlisted...",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "North Woods",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "The Friend : Winner ...",
+   "px": 28
+  }
+ ],
+ "nav": [
+  "Indonesia's largest bookstore",
+  "0",
+  "Sign In",
+  "Categories",
+  "New Releases",
+  "Pre-Orders",
+  "Bargain Books",
+  "Store Location",
+  "My Points",
+  "PEC Barcode",
+  "E-Coupon",
+  "E-Voucher"
+ ],
+ "ctas": [
+  {
+   "text": "Previous",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 333,
+   "above": true
+  },
+  {
+   "text": "Next",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 333,
+   "above": true
+  },
+  {
+   "text": "VIEW MORE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "20px",
+   "h": 32,
+   "above": false
+  },
+  {
+   "text": "VIEW MORE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "20px",
+   "h": 32,
+   "above": false
+  },
+  {
+   "text": "VIEW MORE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "20px",
+   "h": 32,
+   "above": false
+  },
+  {
+   "text": "VIEW MORE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "20px",
+   "h": 32,
+   "above": false
+  },
+  {
+   "text": "VIEW MORE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "20px",
+   "h": 32,
+   "above": false
+  },
+  {
+   "text": "VIEW MORE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "20px",
+   "h": 32,
+   "above": false
+  },
+  {
+   "text": "VIEW MORE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "20px",
+   "h": 32,
+   "above": false
+  },
+  {
+   "text": "VIEW MORE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "20px",
+   "h": 32,
+   "above": false
+  },
+  {
+   "text": "VIEW MORE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "20px",
+   "h": 32,
+   "above": false
+  },
+  {
+   "text": "VIEW MORE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "20px",
+   "h": 32,
+   "above": false
+  },
+  {
+   "text": "VIEW MORE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "20px",
+   "h": 32,
+   "above": false
+  },
+  {
+   "text": "VIEW MORE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "20px",
+   "h": 32,
+   "above": false
+  },
+  {
+   "text": "VIEW MORE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "20px",
+   "h": 32,
+   "above": false
+  },
+  {
+   "text": "CONTINUE READING",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 30,
+   "above": false
+  },
+  {
+   "text": "CONTINUE READING",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 30,
+   "above": false
+  },
+  {
+   "text": "CONTINUE READING",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 30,
+   "above": false
+  },
+  {
+   "text": "CONTINUE READING",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 30,
+   "above": false
+  },
+  {
+   "text": "VIEW MORE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "20px",
+   "h": 32,
+   "above": false
+  }
+ ],
+ "prices": [
+  "Rp 265,000",
+  "Rp 109,000",
+  "Rp 148,000",
+  "Rp 107,000",
+  "Rp 230,000",
+  "Rp 262,000",
+  "Rp 131,000",
+  "Rp 248,000",
+  "Rp 319,000",
+  "Rp 288,000",
+  "Rp 228,000",
+  "Rp 236,000",
+  "Rp 250,000",
+  "Rp 258,000",
+  "Rp 567,000",
+  "Rp 438,000",
+  "Rp 275,000",
+  "Rp 278,000",
+  "Rp 352,000",
+  "Rp 375,000"
+ ],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "select-one",
+     "name": "filter_category_id",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "filter_name",
+     "ph": "Search by title / author / ISBN here...",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "is_suggestion_click",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "suggestion_doc_id",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "suggestion_type",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "/product/Search"
+  }
+ ],
+ "images": {
+  "count": 3114,
+  "withAlt": 3084,
+  "lazy": 0,
+  "svgInline": 0,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://www.periplus.com/image/logo-periplus1-.png",
+    "w": 194,
+    "h": 21,
+    "alt": "logo"
+   },
+   {
+    "src": "https://www.periplus.com/image/other/Nugi/Diskon/Main%20Banner%20Dashing%20December.jpg",
+    "w": 1280,
+    "h": 333,
+    "alt": "1 Dashing December"
+   },
+   {
+    "src": "https://static.periplus.com/uwbGyWiUD.5kv3or1AyPFrU8oM.lrcS.ubLCmbJjvMbcidUiBnnASK.Tvu3J2_d.g--",
+    "w": 160,
+    "h": 160,
+    "alt": "#"
+   },
+   {
+    "src": "https://static.periplus.com/uwbGyWiUD.5kv3or1AyPFrU8oM.lrcS.ubLCmbJjvMbcidUiBnnASK.Tvu3J2_d.g--",
+    "w": 160,
+    "h": 160,
+    "alt": "#"
+   },
+   {
+    "src": "https://static.periplus.com/iZ5CdYWuk3.Rl7.8bK9TItinJOv5GtQqLNAc2x0tXE6xFNHJ7Qt_qSSfWULQYgZmQ--",
+    "w": 160,
+    "h": 160,
+    "alt": "#"
+   },
+   {
+    "src": "https://static.periplus.com/iZ5CdYWuk3.Rl7.8bK9TItinJOv5GtQqLNAc2x0tXE6xFNHJ7Qt_qSSfWULQYgZmQ--",
+    "w": 160,
+    "h": 160,
+    "alt": "#"
+   },
+   {
+    "src": "https://static.periplus.com/vFLaNBPkE_Zv6W8B7tUR5keY0zy7j7ySzCvulolIqgOb.ASXTCSpLZB2veVb3AiRw--",
+    "w": 160,
+    "h": 160,
+    "alt": "#"
+   },
+   {
+    "src": "https://static.periplus.com/vFLaNBPkE_Zv6W8B7tUR5keY0zy7j7ySzCvulolIqgOb.ASXTCSpLZB2veVb3AiRw--",
+    "w": 160,
+    "h": 160,
+    "alt": "#"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Poppins",
+  "headingPx": 30,
+  "headingWeight": "700",
+  "headingTransform": "capitalize",
+  "body": "Poppins",
+  "bodyPx": 13,
+  "mono": [
+   "Poppins"
+  ],
+  "ratio": 2.3
+ },
+ "colors": {
+  "bodyBg": "rgb(242, 244, 247)",
+  "bodyText": "rgb(66, 70, 70)",
+  "link": "rgb(51, 51, 51)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "0px 5px 5px 0px x1"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 110,
+  "cssAnimationRules": 88,
+  "keyframes": 168,
+  "keyframeNames": [
+   "progress-bar-stripes",
+   "progress-bar-stripes",
+   "spinner-border",
+   "spinner-border",
+   "spinner-grow",
+   "spinner-grow",
+   "fa-spin",
+   "fa-spin",
+   "a",
+   "a",
+   "bounce",
+   "bounce"
+  ],
+  "transitionProps": [
+   "all x65",
+   "opacity x18",
+   "none x14",
+   "border-color x6"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 2,
+  "libs": [
+   "GSAP"
+  ],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 2,
+  "hoverProbe": [
+   {
+    "el": "BUTTON.btnn",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(247, 148, 29)"
+     ]
+    },
+    "transition": "0.4s"
+   },
+   {
+    "el": "Categories",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(255, 255, 255)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "0.4s"
+   },
+   {
+    "el": "New Releases",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(255, 255, 255)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "0.4s"
+   },
+   {
+    "el": "Pre-Orders",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(255, 255, 255)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "0.4s"
+   },
+   {
+    "el": "Bargain Books",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(255, 255, 255)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "0.4s"
+   },
+   {
+    "el": "Store Location",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(255, 255, 255)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "0.4s"
+   },
+   {
+    "el": "My Points",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(255, 255, 255)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "0.4s"
+   },
+   {
+    "el": "PEC Barcode",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(255, 255, 255)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "0.4s"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 14,
+  "stickyBottom": false
+ }
+}

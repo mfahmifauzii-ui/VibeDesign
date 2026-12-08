@@ -1,0 +1,321 @@
+{
+ "url": "https://www.purwacarakamusicstudio.id",
+ "slug": "www-purwacarakamusicstudio-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "COURSE - PurwaCaraka Music Studio",
+ "description": "",
+ "lang": "en-US",
+ "docHeight": 1036,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "et-l et-l--header",
+   "top": 0,
+   "height": 262,
+   "heading": "",
+   "words": 16,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "et_pb_section et_pb_section_0_tb_header et_section_regular",
+   "top": 0,
+   "height": 92,
+   "heading": "",
+   "words": 1,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "et_pb_section et_pb_section_1_tb_header et_section_regular",
+   "top": 85,
+   "height": 177,
+   "heading": "",
+   "words": 16,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "div",
+   "cls": "et_pb_section et_pb_section_0 et_section_regular",
+   "top": 262,
+   "height": 80,
+   "heading": "",
+   "words": 5,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 5,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "div",
+   "cls": "et_pb_section et_pb_section_1 et_section_specialty et_pb_sec",
+   "top": 342,
+   "height": 593,
+   "heading": "",
+   "words": 1,
+   "images": 11,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "footer",
+   "cls": "et-l et-l--footer",
+   "top": 934,
+   "height": 102,
+   "heading": "",
+   "words": 6,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "div",
+   "cls": "et_pb_section et_pb_section_0_tb_footer et_section_regular",
+   "top": 934,
+   "height": 102,
+   "heading": "",
+   "words": 6,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [],
+ "nav": [
+  "COURSE",
+  "BRANCH",
+  "ABOUT",
+  "NEWS",
+  "GALLERY"
+ ],
+ "ctas": [
+  {
+   "text": "Customer Service Makasar Citraland Celebes Available",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 64,
+   "above": true
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 14,
+  "withAlt": 1,
+  "lazy": 11,
+  "svgInline": 2,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://www.purwacarakamusicstudio.id/wp-content/uploads/2021/10/asset-51-1280x640.png",
+    "w": 154,
+    "h": 77,
+    "alt": ""
+   },
+   {
+    "src": "https://www.purwacarakamusicstudio.id/wp-content/uploads/2024/01/Purwacaraka-banner-1280x204.jpg",
+    "w": 1080,
+    "h": 172,
+    "alt": ""
+   },
+   {
+    "src": "https://www.purwacarakamusicstudio.id/wp-content/uploads/2021/10/asset-52-480x92.png",
+    "w": 435,
+    "h": 84,
+    "alt": ""
+   },
+   {
+    "src": "https://www.purwacarakamusicstudio.id/wp-content/uploads/2021/10/course_vocal01.png",
+    "w": 139,
+    "h": 153,
+    "alt": ""
+   },
+   {
+    "src": "https://www.purwacarakamusicstudio.id/wp-content/uploads/2021/10/clasicpiano02.png",
+    "w": 139,
+    "h": 153,
+    "alt": ""
+   },
+   {
+    "src": "https://www.purwacarakamusicstudio.id/wp-content/uploads/2021/10/pianopop02.png",
+    "w": 139,
+    "h": 153,
+    "alt": ""
+   },
+   {
+    "src": "https://www.purwacarakamusicstudio.id/wp-content/uploads/2021/10/keyboard01.png",
+    "w": 139,
+    "h": 153,
+    "alt": ""
+   },
+   {
+    "src": "https://www.purwacarakamusicstudio.id/wp-content/uploads/2021/10/guitar-clasic-02.png",
+    "w": 139,
+    "h": 153,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "",
+  "headingPx": 0,
+  "headingWeight": "",
+  "headingTransform": "",
+  "body": "arvo",
+  "bodyPx": 14,
+  "mono": [],
+  "ratio": 0
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(102, 102, 102)",
+  "link": "rgb(46, 163, 242)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 12,
+  "cssAnimationRules": 11,
+  "keyframes": 19,
+  "keyframeNames": [
+   "wws-shake",
+   "wws-sk-bouncedelay",
+   "fadeBottom",
+   "fadeBottom",
+   "fadeLeft",
+   "fadeLeft",
+   "fadeRight",
+   "fadeRight",
+   "fadeTop",
+   "fadeTop",
+   "fadeIn",
+   "fadeIn"
+  ],
+  "transitionProps": [
+   "all x7",
+   "none x2",
+   "background-color x1",
+   "background x1"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "COURSE\nBRANCH\nABOUT\nNEWS\nGALLERY",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "COURSE",
+    "changes": {
+     "opacity": [
+      "1",
+      "0.700437"
+     ]
+    },
+    "transition": "0.4s ease-in-out"
+   },
+   {
+    "el": "BRANCH",
+    "changes": {
+     "opacity": [
+      "1",
+      "0.70044"
+     ]
+    },
+    "transition": "0.4s ease-in-out"
+   },
+   {
+    "el": "Makassar Citraland Celebes",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgba(0, 0, 0, 0.03)"
+     ],
+     "opacity": [
+      "1",
+      "0.701176"
+     ]
+    },
+    "transition": "0.4s ease-in-out"
+   },
+   {
+    "el": "ABOUT",
+    "changes": {
+     "opacity": [
+      "1",
+      "0.701174"
+     ]
+    },
+    "transition": "0.4s ease-in-out"
+   },
+   {
+    "el": "NEWS",
+    "changes": {
+     "opacity": [
+      "1",
+      "0.700062"
+     ]
+    },
+    "transition": "0.4s ease-in-out"
+   },
+   {
+    "el": "GALLERY",
+    "changes": {
+     "opacity": [
+      "1",
+      "0.70006"
+     ]
+    },
+    "transition": "0.4s ease-in-out"
+   },
+   {
+    "el": "Customer Service Makasar Citraland Celeb",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 13,
+  "stickyBottom": false
+ }
+}

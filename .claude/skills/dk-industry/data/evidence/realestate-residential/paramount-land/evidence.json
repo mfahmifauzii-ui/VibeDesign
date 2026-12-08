@@ -1,0 +1,627 @@
+{
+ "url": "https://www.paramount-land.com",
+ "slug": "www-paramount-land-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Paramount Land - Building Homes and People with Heart",
+ "description": "Paramount Land is one of the leading private property & lifestyle company in Indonesia, engaging in township development, integrated mixed-use developments, real estates, and warehousing.",
+ "lang": "en",
+ "docHeight": 4076,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "section",
+   "cls": "hero-section hero-section--default",
+   "top": 0,
+   "height": 674,
+   "heading": "",
+   "words": 1,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "core-values aos-init aos-animate",
+   "top": 674,
+   "height": 62,
+   "heading": "",
+   "words": 3,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 3,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "about-section about-section--default",
+   "top": 736,
+   "height": 886,
+   "heading": "Building Homes and People with Heart",
+   "words": 66,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "awards-section",
+   "top": 1622,
+   "height": 243,
+   "heading": "Top Ten Developers",
+   "words": 8,
+   "images": 16,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 7
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "township-section township-section--default",
+   "top": 1865,
+   "height": 715,
+   "heading": "Meet Our Townships & Integrated Residential Area",
+   "words": 44,
+   "images": 4,
+   "svgs": 5,
+   "bgImage": false,
+   "cards": 25,
+   "buttons": 5
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "mini-banner-section",
+   "top": 2579,
+   "height": 422,
+   "heading": "",
+   "words": 104,
+   "images": 5,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 7
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "news-section news-section--default",
+   "top": 3001,
+   "height": 677,
+   "heading": "Latest News",
+   "words": 691,
+   "images": 12,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 108,
+   "buttons": 15
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "Building Homes and People with Heart",
+   "px": 41
+  },
+  {
+   "tag": "h2",
+   "text": "Top Ten Developers",
+   "px": 35
+  },
+  {
+   "tag": "h2",
+   "text": "Meet Our Townships & Integrated Residential Area",
+   "px": 40
+  },
+  {
+   "tag": "h3",
+   "text": "PARAMOUNT GADING SERPONG",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "PARAMOUNT PETALS",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "PARAMOUNT VILLAGE SEMARANG",
+   "px": 19
+  },
+  {
+   "tag": "h2",
+   "text": "Latest News",
+   "px": 40
+  },
+  {
+   "tag": "h3",
+   "text": "Rumah Modern untuk Gen Z: Kenali Hunian yang Sesuai dengan Gaya Hidup Generasi Muda",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "The Tremendous 20th Anniversary Paramount Enterprise: Terus Bertumbuh, Bersinergi, Memperkaya Kehidupan, dan Merayakan Kebersamaan",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Momentum 20 Tahun Berkarya, Paramount Land Torehkan Prestasi Melalui Dua Penghargaan PropertyGuru Indonesia Property Awards 2026",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Paramount Land Kembali Dinobatkan Sebagai ‘Top 10 Developers Awards’ Ukir Prestasi di Hubexo Asia Awards 2026 untuk Kelima Kalinya",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Pasadena Central District @Paramount Gading Serpong: Commercial Hub Terbesar 40 Hektare di Jantung Kota Gading Serpong",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Sambut Tahun Baru Imlek, Paramount Gading Serpong Hadirkan Rangkaian Acara Meriah dan Dekorasi Tematik",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Paramount Enterprise Awards 2026: Penghargaan Mitra dan Partner Terbaik untuk Sinergi dan Pertumbuhan Berkelanjutan",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Paramount Land Jalin Kerja Sama dengan PT MRT Jakarta (Perseroda) Kembangkan Jalur MRT Lintas Timur Barat Fase 2 (Ruas Kembangan Balaraja)",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Maggiore Kian Fenomenal Paramount Gading Serpong Hadirkan Maggiore Signature West Komersial Terakhir di Kawasan Maggiore @ Paramount Gading ",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Momentum Tepat Miliki Properti Unggulan, Paramount Land Luncurkan Program ‘Promo Free PPN’",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Paramount Enterprise Rayakan HUT ke-19 dengan “Khitanan Sehat Bagi Anak Negeri“ dan Kegiatan Sosial",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Perayaan 19 Tahun Paramount Enterprise, Ari Lasso dan Ribuan Peserta ‘Paramount Color Walk’ 2025 Mewarnai Kota Gading Serpong dengan Penuh E",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Paramount Land",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Project Locations",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Business Hours",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Head Office",
+   "px": 20
+  }
+ ],
+ "nav": [
+  "HOME",
+  "ABOUT US",
+  "PROJECTS",
+  "NEWS",
+  "CAREER"
+ ],
+ "ctas": [
+  {
+   "text": "PROJECTS",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "5px",
+   "h": 41,
+   "above": true
+  },
+  {
+   "text": "Read more - Building Homes and People with Heart",
+   "bg": "rgb(0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "7.5px",
+   "h": 52,
+   "above": true
+  },
+  {
+   "text": "More Details",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "5px",
+   "h": 45,
+   "above": false
+  },
+  {
+   "text": "More Details",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "5px",
+   "h": 45,
+   "above": false
+  },
+  {
+   "text": "More Details",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "5px",
+   "h": 45,
+   "above": false
+  },
+  {
+   "text": "More Details",
+   "bg": "rgb(22, 50, 92)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "7.5px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "More Details",
+   "bg": "rgb(22, 50, 92)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "7.5px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "More Details",
+   "bg": "rgb(22, 50, 92)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "7.5px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "More Details",
+   "bg": "rgb(22, 50, 92)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "7.5px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "More Details",
+   "bg": "rgb(22, 50, 92)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "7.5px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "Read More - Rumah Modern untuk Gen Z: Kenali Hunian yang Ses",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(202, 138, 4)",
+   "radius": "7.5px",
+   "h": 41,
+   "above": false
+  },
+  {
+   "text": "Read More - The Tremendous 20th Anniversary Paramount Enterp",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(202, 138, 4)",
+   "radius": "7.5px",
+   "h": 41,
+   "above": false
+  },
+  {
+   "text": "Read More - Momentum 20 Tahun Berkarya, Paramount Land Toreh",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(202, 138, 4)",
+   "radius": "7.5px",
+   "h": 41,
+   "above": false
+  },
+  {
+   "text": "Read More - Paramount Land Kembali Dinobatkan Sebagai ‘Top 1",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(202, 138, 4)",
+   "radius": "7.5px",
+   "h": 41,
+   "above": false
+  },
+  {
+   "text": "Read More - Pasadena Central District @Paramount Gading Serp",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(202, 138, 4)",
+   "radius": "7.5px",
+   "h": 41,
+   "above": false
+  },
+  {
+   "text": "Read More - Sambut Tahun Baru Imlek, Paramount Gading Serpon",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(202, 138, 4)",
+   "radius": "7.5px",
+   "h": 41,
+   "above": false
+  },
+  {
+   "text": "Read More - Paramount Enterprise Awards 2026: Penghargaan Mi",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(202, 138, 4)",
+   "radius": "7.5px",
+   "h": 41,
+   "above": false
+  },
+  {
+   "text": "Read More - Paramount Land Jalin Kerja Sama dengan PT MRT Ja",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(202, 138, 4)",
+   "radius": "7.5px",
+   "h": 41,
+   "above": false
+  }
+ ],
+ "prices": [
+  "Rp200"
+ ],
+ "forms": [],
+ "images": {
+  "count": 38,
+  "withAlt": 35,
+  "lazy": 35,
+  "svgInline": 22,
+  "video": 7,
+  "sample": [
+   {
+    "src": "https://www.paramount-land.com/lib/images/logo/logo-paramount-land.png",
+    "w": 285,
+    "h": 42,
+    "alt": "Paramount Land Logo"
+   },
+   {
+    "src": "https://www.paramount-land.com/lib/images/flag/EN.png",
+    "w": 24,
+    "h": 24,
+    "alt": "English"
+   },
+   {
+    "src": "https://www.paramount-land.com/lib/images/flag/ID_jpg1.webp",
+    "w": 24,
+    "h": 24,
+    "alt": "Indonesia"
+   },
+   {
+    "src": "https://www.paramount-land.com/lib/images/page/about/pl-abt-log-big3.webp?v=1773384843",
+    "w": 524,
+    "h": 300,
+    "alt": "Building Homes\nand People with Heart Logo"
+   },
+   {
+    "src": "https://www.paramount-land.com/lib/images/examples/award_pattern_3.png?v=1773027813",
+    "w": 1280,
+    "h": 243,
+    "alt": ""
+   },
+   {
+    "src": "https://www.paramount-land.com/lib/images/award/hubexo-asia-awards-2026-logo-artboard-1.webp?v=1789635215",
+    "w": 205,
+    "h": 154,
+    "alt": "Award Logo"
+   },
+   {
+    "src": "https://www.paramount-land.com/lib/images/award/hubexo.webp?v=1778514062",
+    "w": 486,
+    "h": 243,
+    "alt": "Top Ten Developers"
+   },
+   {
+    "src": "https://www.paramount-land.com/lib/images/award/whatsapp-image-2026-11-15-at-20-19-58--1-1.webp?v=1794990528",
+    "w": 486,
+    "h": 243,
+    "alt": "Best Commercial Developer"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Montserrat",
+  "headingPx": 41,
+  "headingWeight": "800",
+  "headingTransform": "none",
+  "body": "Montserrat",
+  "bodyPx": 16,
+  "mono": [],
+  "ratio": 2.6
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(23, 23, 23)",
+  "link": "rgb(23, 23, 23)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "5px x17",
+   "7.5px x14",
+   "50% x4",
+   "10px x3"
+  ],
+  "shadows": [
+   "rgba(216, 142, 40, 0.2) 0px 0px 0px 3px x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 123,
+  "cssAnimationRules": 16,
+  "keyframes": 16,
+  "keyframeNames": [
+   "spin",
+   "glowRotate",
+   "shimmer",
+   "borderShine",
+   "innerGlow",
+   "chromeShine",
+   "slideDown",
+   "awards-flare-pulse",
+   "sparkling-pulse",
+   "borderShimmer",
+   "float",
+   "pulse"
+  ],
+  "transitionProps": [
+   "transform x42",
+   "background x23",
+   "opacity x21",
+   "box-shadow x11"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 0,
+  "libs": [
+   "GSAP",
+   "ScrollTrigger",
+   "AOS",
+   "Swiper"
+  ],
+  "videoAutoplay": 2,
+  "stickyElements": 0,
+  "scrollRevealElements": 43,
+  "hoverProbe": [
+   {
+    "el": "HOME",
+    "changes": {
+     "transform": [
+      "none",
+      "matrix(1, 0, 0, 1, 0, -2)"
+     ],
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(255, 255, 255)"
+     ],
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(226, 150, 23)"
+     ]
+    },
+    "transition": "0.25s cubic-bezier(0.4, 0, 0.2, 1)"
+   },
+   {
+    "el": "ABOUT US",
+    "changes": {
+     "transform": [
+      "none",
+      "matrix(1, 0, 0, 1, 0, -2)"
+     ],
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(255, 255, 255)"
+     ],
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(226, 150, 23)"
+     ]
+    },
+    "transition": "0.25s cubic-bezier(0.4, 0, 0.2, 1)"
+   },
+   {
+    "el": "PROJECTS",
+    "changes": {
+     "transform": [
+      "none",
+      "matrix(1, 0, 0, 1, 0, -2)"
+     ],
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(255, 255, 255)"
+     ],
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(226, 150, 23)"
+     ]
+    },
+    "transition": "0.25s cubic-bezier(0.4, 0, 0.2, 1)"
+   },
+   {
+    "el": "NEWS",
+    "changes": {
+     "transform": [
+      "none",
+      "matrix(1, 0, 0, 1, 0, -2)"
+     ],
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(255, 255, 255)"
+     ],
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(226, 150, 23)"
+     ]
+    },
+    "transition": "0.25s cubic-bezier(0.4, 0, 0.2, 1)"
+   },
+   {
+    "el": "CAREER",
+    "changes": {
+     "transform": [
+      "none",
+      "matrix(1, 0, 0, 1, 0, -2)"
+     ],
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(255, 255, 255)"
+     ],
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(226, 150, 23)"
+     ]
+    },
+    "transition": "0.25s cubic-bezier(0.4, 0, 0.2, 1)"
+   },
+   {
+    "el": "Read more\n- Building Homes and People wi",
+    "changes": {
+     "backgroundColor": [
+      "rgb(0, 0, 0)",
+      "rgb(51, 51, 51)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(51, 51, 51)"
+     ]
+    },
+    "transition": "background 0.25s cubic-bezier(0.4, 0, 0.2, 1), color 0.25s cubic-bezier(0.4, 0, "
+   },
+   {
+    "el": "PARAMOUNT GADING SERPONG\nTangerang\nMore ",
+    "changes": {},
+    "transition": "transform"
+   },
+   {
+    "el": "DIV.card-image",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 16,
+  "stickyBottom": false
+ }
+}

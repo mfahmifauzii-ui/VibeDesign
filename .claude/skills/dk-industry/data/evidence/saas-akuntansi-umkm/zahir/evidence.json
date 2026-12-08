@@ -1,0 +1,381 @@
+{
+ "url": "https://zahironline.com",
+ "slug": "zahironline-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Zahir Online - Software Akuntansi Online Terbaik",
+ "description": "Zahir Online - Software Akuntansi Online | Kebutuhan Invoice, Inventory, Pembukuan, Hingga Laporan Keuangan Bisnis Praktis Tersedia Dalam 1 Aplikasi",
+ "lang": "en-US",
+ "docHeight": 5136,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "elementor elementor-11660 elementor-location-header",
+   "top": 0,
+   "height": 110,
+   "heading": "Laporan Keuangan",
+   "words": 8,
+   "images": 18,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 5,
+   "buttons": 7
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "elementor elementor-16979",
+   "top": 110,
+   "height": 4692,
+   "heading": "Membuat Invoice & Laporan Keuangan dengan Cepat!",
+   "words": 229,
+   "images": 64,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 3,
+   "buttons": 9
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "elementor elementor-11961 elementor-location-footer",
+   "top": 4802,
+   "height": 334,
+   "heading": "Copyright © 2026 PT Zahir Internasiaonal. All rights reserved.",
+   "words": 37,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "Membuat Invoice & Laporan Keuangan dengan Cepat!",
+   "px": 41
+  },
+  {
+   "tag": "h2",
+   "text": "Software akuntansi Online & Bisnis terbaik. Inventori, Project, dan Payroll Terintegrasi.",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Solusi Untuk Bisnis Anda",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Kebutuhan Bisnis dalam 1 Aplikasi",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "Berinovasi dan berpengalaman lebih dari 30 tahun",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Jaringan Yang Luas",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Jaminan Purnajual Yang Sangat Memuaskan",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Dipercayai oleh Ratusan Ribu Perusahaan",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Coba Zahir Online, Gratis!",
+   "px": 26
+  },
+  {
+   "tag": "h3",
+   "text": "Hubungi Zahir Expert",
+   "px": 26
+  },
+  {
+   "tag": "h2",
+   "text": "Copyright © 2026 PT Zahir Internasiaonal. All rights reserved.",
+   "px": 12
+  },
+  {
+   "tag": "h2",
+   "text": "Jelajah",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Kerjasama",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Kontak & Informasi",
+   "px": 16
+  }
+ ],
+ "nav": [],
+ "ctas": [
+  {
+   "text": "Login",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(15, 122, 174)",
+   "radius": "6px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "Coba Gratis",
+   "bg": "rgb(15, 122, 174)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "6px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "Jadwalkan Demo",
+   "bg": "rgb(15, 122, 174)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 59,
+   "above": true
+  },
+  {
+   "text": "Coba Gratis",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(15, 122, 174)",
+   "radius": "8px",
+   "h": 59,
+   "above": true
+  },
+  {
+   "text": "Coba Zahir Online, Gratis",
+   "bg": "rgb(15, 122, 174)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "6px",
+   "h": 39,
+   "above": false
+  },
+  {
+   "text": "Kelebihan software akuntansi Zahir Online",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "0px",
+   "h": 46,
+   "above": false
+  },
+  {
+   "text": "Software akuntansi terbaik bertaraf internasional",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "0px",
+   "h": 46,
+   "above": false
+  },
+  {
+   "text": "Berlangganan software akuntansi online",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "0px",
+   "h": 46,
+   "above": false
+  },
+  {
+   "text": "Zahir Online Berlangganan",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "0px",
+   "h": 46,
+   "above": false
+  },
+  {
+   "text": "Mulai Sekarang",
+   "bg": "rgb(15, 122, 174)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "28px",
+   "h": 39,
+   "above": false
+  },
+  {
+   "text": "Ajukan Demo",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(15, 122, 174)",
+   "radius": "28px",
+   "h": 41,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 21,
+  "withAlt": 9,
+  "lazy": 21,
+  "svgInline": 9,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://www.zahironline.com/wp-content/plugins/phastpress/phast.php?service=images&src=https%3A%2F%2Fwww.zahironline.com%2Fwp-content%2Fuplo",
+    "w": 150,
+    "h": 33,
+    "alt": ""
+   },
+   {
+    "src": "https://www.zahironline.com/wp-content/plugins/phastpress/phast.php?service=images&src=https%3A%2F%2Fwww.zahironline.com%2Fwp-content%2Fuplo",
+    "w": 640,
+    "h": 505,
+    "alt": ""
+   },
+   {
+    "src": "https://www.zahironline.com/wp-content/plugins/phastpress/phast.php?service=images&src=https%3A%2F%2Fwww.zahironline.com%2Fwp-content%2Fuplo",
+    "w": 576,
+    "h": 341,
+    "alt": ""
+   },
+   {
+    "src": "https://www.zahironline.com/wp-content/plugins/phastpress/phast.php?service=images&src=https%3A%2F%2Fwww.zahironline.com%2Fwp-content%2Fuplo",
+    "w": 547,
+    "h": 400,
+    "alt": ""
+   },
+   {
+    "src": "https://www.zahironline.com/wp-content/plugins/phastpress/phast.php?service=images&src=https%3A%2F%2Fwww.zahironline.com%2Fwp-content%2Fuplo",
+    "w": 576,
+    "h": 362,
+    "alt": ""
+   },
+   {
+    "src": "https://www.zahironline.com/wp-content/plugins/phastpress/phast.php?service=images&src=https%3A%2F%2Fwww.zahironline.com%2Fwp-content%2Fuplo",
+    "w": 32,
+    "h": 32,
+    "alt": ""
+   },
+   {
+    "src": "https://www.zahironline.com/wp-content/plugins/phastpress/phast.php?service=images&src=https%3A%2F%2Fwww.zahironline.com%2Fwp-content%2Fuplo",
+    "w": 32,
+    "h": 32,
+    "alt": ""
+   },
+   {
+    "src": "https://www.zahironline.com/wp-content/plugins/phastpress/phast.php?service=images&src=https%3A%2F%2Fwww.zahironline.com%2Fwp-content%2Fuplo",
+    "w": 32,
+    "h": 32,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Mulish",
+  "headingPx": 41,
+  "headingWeight": "800",
+  "headingTransform": "none",
+  "body": "Mulish",
+  "bodyPx": 15,
+  "mono": [],
+  "ratio": 2.7
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(51, 51, 51)",
+  "link": "rgb(204, 51, 102)",
+  "primaryCta": "rgb(255, 255, 255)"
+ },
+ "surface": {
+  "radii": [
+   "26px x4",
+   "6px x3",
+   "8px x2",
+   "28px x2"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 512,
+  "cssAnimationRules": 271,
+  "keyframes": 703,
+  "keyframeNames": [
+   "toast",
+   "toast",
+   "overlay-menu__fade-in-animation",
+   "fa-spin",
+   "fa-spin",
+   "spin",
+   "blink",
+   "eicon-spin",
+   "a",
+   "swiper-preloader-spin",
+   "elementor-headline-dash",
+   "elementor-headline-dash"
+  ],
+  "transitionProps": [
+   "all x316",
+   "opacity x70",
+   "transform x68",
+   "-webkit-transform x52"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "Login",
+    "changes": {},
+    "transition": "0.3s"
+   },
+   {
+    "el": "Coba Gratis",
+    "changes": {},
+    "transition": "0.3s"
+   },
+   {
+    "el": "Jadwalkan Demo",
+    "changes": {},
+    "transition": "0.3s"
+   },
+   {
+    "el": "Coba Zahir Online, Gratis",
+    "changes": {},
+    "transition": "0.3s"
+   },
+   {
+    "el": "Kelebihan software akuntansi Zahir Onlin",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Software akuntansi terbaik bertaraf inte",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Berlangganan software akuntansi online",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Zahir Online Berlangganan",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 16,
+  "stickyBottom": false
+ }
+}

@@ -1,0 +1,330 @@
+{
+ "url": "https://evstory.id",
+ "slug": "evstory-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "EV Story - Bengkel Motor Listrik & Sistem Booking Modern",
+ "description": "",
+ "lang": "id",
+ "docHeight": 3360,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "fixed top-0 left-0 w-full h-full -z-10 overflow-hidden",
+   "top": 0,
+   "height": 800,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "header",
+   "cls": "sticky top-0 z-50 w-full bg-black/60 backdrop-blur-lg border",
+   "top": 0,
+   "height": 89,
+   "heading": "",
+   "words": 7,
+   "images": 1,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "container mx-auto px-6 pt-12 pb-24 flex flex-col items-cente",
+   "top": 89,
+   "height": 536,
+   "heading": "SOLUSI TERBAIK UNTUK MOTOR LISTRIK ANDA",
+   "words": 40,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "container mx-auto px-6 py-20 relative z-10",
+   "top": 625,
+   "height": 731,
+   "heading": "Siap Melakukan Booking?",
+   "words": 39,
+   "images": 0,
+   "svgs": 5,
+   "bgImage": false,
+   "cards": 1,
+   "buttons": 1
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "container mx-auto px-6 py-24 relative z-10 text-center",
+   "top": 1356,
+   "height": 502,
+   "heading": "LAYANAN KAMI",
+   "words": 38,
+   "images": 0,
+   "svgs": 3,
+   "bgImage": false,
+   "cards": 3,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "container mx-auto px-6 py-24 relative z-10",
+   "top": 1858,
+   "height": 1151,
+   "heading": "KUNJUNGI WORKSHOP KAMI",
+   "words": 30,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 1,
+   "buttons": 1
+  },
+  {
+   "i": 6,
+   "tag": "footer",
+   "cls": "container mx-auto px-6 py-16 border-t border-white/5 text-ce",
+   "top": 3008,
+   "height": 352,
+   "heading": "",
+   "words": 18,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "SOLUSI TERBAIK UNTUK MOTOR LISTRIK ANDA",
+   "px": 72
+  },
+  {
+   "tag": "h2",
+   "text": "Siap Melakukan Booking?",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "LAYANAN KAMI",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "Diagnostic & Reset",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Battery Repair",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Parts & Mods",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "KUNJUNGI WORKSHOP KAMI",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "EV STORY",
+   "px": 18
+  }
+ ],
+ "nav": [
+  "BERANDA",
+  "LAYANAN",
+  "BOOKING",
+  "LIST BOOKING",
+  "ADMIN PORTAL"
+ ],
+ "ctas": [
+  {
+   "text": "ADMIN PORTAL",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "12px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "Booking Service Sekarang",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "12px",
+   "h": 62,
+   "above": true
+  },
+  {
+   "text": "MULAI FORM BOOKING ONLINE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "16px",
+   "h": 68,
+   "above": false
+  },
+  {
+   "text": "BUKA DI GOOGLE MAPS",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "12px",
+   "h": 52,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 2,
+  "withAlt": 2,
+  "lazy": 0,
+  "svgInline": 10,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://evstory.id/images/LOGO_FINAL.png",
+    "w": 107,
+    "h": 56,
+    "alt": "EV STORY Logo"
+   },
+   {
+    "src": "https://evstory.id/images/LOGO_FINAL.png",
+    "w": 122,
+    "h": 64,
+    "alt": "EV STORY Logo"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Inter",
+  "headingPx": 72,
+  "headingWeight": "800",
+  "headingTransform": "none",
+  "body": "Inter",
+  "bodyPx": 20,
+  "mono": [],
+  "ratio": 3.6
+ },
+ "colors": {
+  "bodyBg": "rgb(10, 10, 10)",
+  "bodyText": "rgb(255, 255, 255)",
+  "link": "rgb(34, 211, 238)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "12px x5",
+   "24px x3",
+   "9999px x1",
+   "48px x1"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0 x2"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 2,
+  "cssAnimationRules": 1,
+  "keyframes": 1,
+  "keyframeNames": [
+   "pulse"
+  ],
+  "transitionProps": [
+   "all x1",
+   "color x1",
+   "background-color x1",
+   "border-color x1"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 1,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 1,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "BERANDA",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "ADMIN PORTAL",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Booking Service Sekarang",
+    "changes": {
+     "transform": [
+      "none",
+      "matrix(1, 0, 0, 1, 0, -2)"
+     ],
+     "boxShadow": [
+      "none",
+      "rgba(0, 255, 255, 0.4) 0px 0px 25px 0px"
+     ]
+    },
+    "transition": "0.3s"
+   },
+   {
+    "el": "Siap Melakukan Booking?\n\nKami menggunaka",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "MULAI FORM BOOKING ONLINE",
+    "changes": {
+     "transform": [
+      "none",
+      "matrix(1, 0, 0, 1, 0, -2)"
+     ],
+     "boxShadow": [
+      "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 255, 255, 0.2) 0px 0px 30px 0px",
+      "rgba(0, 255, 255, 0.4) 0px 0px 25px 0px"
+     ]
+    },
+    "transition": "0.3s"
+   },
+   {
+    "el": "Diagnostic & Reset\n\nMenghapus kode error",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Battery Repair\n\nCek kapasitas sel batera",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Parts & Mods\n\nUpgrade controller, penamb",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 36,
+  "stickyBottom": false
+ }
+}

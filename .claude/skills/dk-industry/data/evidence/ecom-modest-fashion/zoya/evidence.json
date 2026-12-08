@@ -1,0 +1,310 @@
+{
+ "url": "https://zoya.co.id",
+ "slug": "zoya-co-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "ZOYA",
+ "description": "ZOYA",
+ "lang": "id",
+ "docHeight": 2655,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "p-app-bar sticky top-0 z-appbar flex flex-col transition-col",
+   "top": 0,
+   "height": 112,
+   "heading": "",
+   "words": 4,
+   "images": 1,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "p-section relative",
+   "top": 112,
+   "height": 427,
+   "heading": "",
+   "words": 1,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "p-section relative",
+   "top": 551,
+   "height": 68,
+   "heading": "",
+   "words": 5,
+   "images": 0,
+   "svgs": 3,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 3
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "p-section relative",
+   "top": 631,
+   "height": 340,
+   "heading": "",
+   "words": 10,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "p-section relative",
+   "top": 983,
+   "height": 12,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "div",
+   "cls": "product-section",
+   "top": 983,
+   "height": 12,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "p-section relative",
+   "top": 1007,
+   "height": 1456,
+   "heading": "",
+   "words": 84,
+   "images": 4,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 4,
+   "buttons": 4
+  },
+  {
+   "i": 7,
+   "tag": "div",
+   "cls": "product-section",
+   "top": 1007,
+   "height": 1456,
+   "heading": "",
+   "words": 84,
+   "images": 4,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 4,
+   "buttons": 4
+  },
+  {
+   "i": 8,
+   "tag": "footer",
+   "cls": "",
+   "top": 2475,
+   "height": 180,
+   "heading": "",
+   "words": 5,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [],
+ "nav": [],
+ "ctas": [],
+ "prices": [
+  "Rp 159,000",
+  "Rp 119,000",
+  "Rp 499,000",
+  "Rp 459,000"
+ ],
+ "forms": [],
+ "images": {
+  "count": 11,
+  "withAlt": 5,
+  "lazy": 1,
+  "svgInline": 9,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://d2kchovjbwl1tk.cloudfront.net/vendors/13303/assets/image/1784182712905-ZOYA_LOGO_NEW_1_resized256-png.webp",
+    "w": 24,
+    "h": 24,
+    "alt": "Logo of ZOYA"
+   },
+   {
+    "src": "https://d2kchovjbwl1tk.cloudfront.net/vendors/13303/assets/image/1789467171699-WEB_2_resized1024-png.webp",
+    "w": 1280,
+    "h": 427,
+    "alt": ""
+   },
+   {
+    "src": "https://d2kchovjbwl1tk.cloudfront.net/vendor/13303/product/Harumi_Plain_Scarf_Taupe_Sq1_1795072778441_resized512-jpg.webp",
+    "w": 304,
+    "h": 304,
+    "alt": ""
+   },
+   {
+    "src": "https://d2kchovjbwl1tk.cloudfront.net/vendors/13303/assets/image/1766586992432-FEED_5_resized512-jpg.webp",
+    "w": 304,
+    "h": 304,
+    "alt": ""
+   },
+   {
+    "src": "https://d2kchovjbwl1tk.cloudfront.net/vendor/13303/product/Harumi_Plain_Scarf_Taupe_Sq1_1795072778441_resized512-jpg.webp",
+    "w": 304,
+    "h": 304,
+    "alt": ""
+   },
+   {
+    "src": "https://d2kchovjbwl1tk.cloudfront.net/vendors/13303/assets/image/1766586992432-FEED_5_resized512-jpg.webp",
+    "w": 304,
+    "h": 304,
+    "alt": ""
+   },
+   {
+    "src": "https://d2kchovjbwl1tk.cloudfront.net/vendor/13303/product/Yura_Tapestry_Print_Scarf_Cream_Sq1_1796637136628_resized1024-jpg.webp",
+    "w": 624,
+    "h": 624,
+    "alt": "Zoya - Yura Tapestry Print Scarf - Kerudung Hijab Segi Empat Motif Premium - Bah"
+   },
+   {
+    "src": "https://d2kchovjbwl1tk.cloudfront.net/vendor/13303/product/Woven_Petals_Print_Scarf_Light_Brown_Sq1_1796634973160_resized1024-jpg.webp",
+    "w": 624,
+    "h": 624,
+    "alt": "Zoya - Woven Petals Print Scarf - Kerudung Hijab Segiempat Motif - Bahan Signatu"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "",
+  "headingPx": 0,
+  "headingWeight": "",
+  "headingTransform": "",
+  "body": "Ubuntu",
+  "bodyPx": 16,
+  "mono": [],
+  "ratio": 0
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(60, 60, 60)",
+  "link": "rgb(60, 60, 60)",
+  "primaryCta": ""
+ },
+ "surface": {
+  "radii": [
+   "12px x9",
+   "8px x4"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0 x4"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 13,
+  "cssAnimationRules": 20,
+  "keyframes": 19,
+  "keyframeNames": [
+   "bounce",
+   "ping",
+   "pulse",
+   "spin",
+   "arrow-bounce",
+   "burger",
+   "rubberBand",
+   "flash",
+   "shakeX",
+   "shakeY",
+   "swing",
+   "tada"
+  ],
+  "transitionProps": [
+   "color x5",
+   "background-color x4",
+   "border-color x4",
+   "transform x4"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 1,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 1,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "BUTTON.p-btn transition-[colors, brig",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgba(60, 60, 60, 0.2)"
+     ]
+    },
+    "transition": "0.1s cubic-bezier(0.4, 0, 0.2, 1)"
+   },
+   {
+    "el": "A.p-btn transition-[colors, brig",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgba(60, 60, 60, 0.2)"
+     ]
+    },
+    "transition": "0.1s cubic-bezier(0.4, 0, 0.2, 1)"
+   },
+   {
+    "el": "TERBARU\nZoya - Yura Tapestry Print Scarf",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "TERBARU\nZoya - Woven Petals Print Scarf ",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "TERBARU\nZoya - Kimono Wrap Maxi Z01 Dres",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "TERBARU\nZoya - Stripe Slub With Slit SSW",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 16,
+  "stickyBottom": true
+ }
+}

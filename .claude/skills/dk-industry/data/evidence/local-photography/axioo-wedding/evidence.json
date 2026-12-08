@@ -1,0 +1,235 @@
+{
+ "url": "https://axioo.com",
+ "slug": "axioo-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Home - Axioo",
+ "description": "",
+ "lang": "",
+ "docHeight": 8528,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "section",
+   "cls": "banner",
+   "top": 0,
+   "height": 633,
+   "heading": "",
+   "words": 84,
+   "images": 0,
+   "svgs": 10,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "stories",
+   "top": 633,
+   "height": 7063,
+   "heading": "",
+   "words": 168,
+   "images": 1,
+   "svgs": 8,
+   "bgImage": false,
+   "cards": 123,
+   "buttons": 1
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "igallery",
+   "top": 7697,
+   "height": 168,
+   "heading": "",
+   "words": 4,
+   "images": 0,
+   "svgs": 15,
+   "bgImage": false,
+   "cards": 4,
+   "buttons": 0
+  }
+ ],
+ "headings": [],
+ "nav": [
+  "PHOTOGRAPHY",
+  "VIDEOGRAPHY",
+  "ABOUT",
+  "GET IN TOUCH",
+  "AXIOO BALI"
+ ],
+ "ctas": [
+  {
+   "text": "AXIOO BALI",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(85, 85, 85)",
+   "radius": "15px",
+   "h": 30,
+   "above": true
+  },
+  {
+   "text": "VIEW MORE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(85, 85, 85)",
+   "radius": "0px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "READ MORE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(85, 85, 85)",
+   "radius": "0px",
+   "h": 50,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 0,
+  "withAlt": 0,
+  "lazy": 0,
+  "svgInline": 40,
+  "video": 0,
+  "sample": []
+ },
+ "fonts": {
+  "heading": "",
+  "headingPx": 0,
+  "headingWeight": "",
+  "headingTransform": "",
+  "body": "Raleway",
+  "bodyPx": 11,
+  "mono": [],
+  "ratio": 0
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(85, 85, 85)",
+  "link": "rgb(85, 85, 85)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "15px x1"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 84,
+  "cssAnimationRules": 5,
+  "keyframes": 5,
+  "keyframeNames": [
+   "swiper-preloader-spin",
+   "clockwise",
+   "donut-rotate",
+   "fb_transform",
+   "rotateSpinner"
+  ],
+  "transitionProps": [
+   "all x58",
+   "opacity x19",
+   "transform x10",
+   "border x4"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 4,
+  "libs": [
+   "Swiper"
+  ],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "A.main_nav--logo",
+    "changes": {
+     "textDecorationLine": [
+      "none",
+      "underline"
+     ]
+    },
+    "transition": "1s cubic-bezier(0.19, 1, 0.22, 1)"
+   },
+   {
+    "el": "PHOTOGRAPHY",
+    "changes": {
+     "borderColor": [
+      "rgb(85, 85, 85) rgb(85, 85, 85) rgba(0, 0, 0, 0)",
+      "rgb(85, 85, 85) rgb(85, 85, 85) rgba(86, 86, 86, 0.765)"
+     ]
+    },
+    "transition": "2s cubic-bezier(0.19, 1, 0.22, 1)"
+   },
+   {
+    "el": "SHE SAID YES",
+    "changes": {
+     "borderColor": [
+      "rgb(85, 85, 85) rgb(85, 85, 85) rgba(0, 0, 0, 0)",
+      "rgb(85, 85, 85) rgb(85, 85, 85) rgba(86, 86, 86, 0.757)"
+     ]
+    },
+    "transition": "2s cubic-bezier(0.19, 1, 0.22, 1)"
+   },
+   {
+    "el": "TYING THE KNOT",
+    "changes": {
+     "borderColor": [
+      "rgb(85, 85, 85) rgb(85, 85, 85) rgba(0, 0, 0, 0)",
+      "rgb(85, 85, 85) rgb(85, 85, 85) rgba(86, 86, 86, 0.757)"
+     ]
+    },
+    "transition": "2s cubic-bezier(0.19, 1, 0.22, 1)"
+   },
+   {
+    "el": "FAMILY",
+    "changes": {
+     "borderColor": [
+      "rgb(85, 85, 85) rgb(85, 85, 85) rgba(0, 0, 0, 0)",
+      "rgb(85, 85, 85) rgb(85, 85, 85) rgba(86, 86, 86, 0.757)"
+     ]
+    },
+    "transition": "2s cubic-bezier(0.19, 1, 0.22, 1)"
+   },
+   {
+    "el": "BABY & MATERNITY",
+    "changes": {
+     "borderColor": [
+      "rgb(85, 85, 85) rgb(85, 85, 85) rgba(0, 0, 0, 0)",
+      "rgb(85, 85, 85) rgb(85, 85, 85) rgba(86, 86, 86, 0.757)"
+     ]
+    },
+    "transition": "2s cubic-bezier(0.19, 1, 0.22, 1)"
+   },
+   {
+    "el": "PORTRAITURE",
+    "changes": {
+     "borderColor": [
+      "rgb(85, 85, 85) rgb(85, 85, 85) rgba(0, 0, 0, 0)",
+      "rgb(85, 85, 85) rgb(85, 85, 85) rgba(86, 86, 86, 0.757)"
+     ]
+    },
+    "transition": "2s cubic-bezier(0.19, 1, 0.22, 1)"
+   },
+   {
+    "el": "VIDEOGRAPHY",
+    "changes": {
+     "borderColor": [
+      "rgb(85, 85, 85) rgb(85, 85, 85) rgba(0, 0, 0, 0)",
+      "rgb(85, 85, 85) rgb(85, 85, 85) rgba(86, 86, 86, 0.75)"
+     ]
+    },
+    "transition": "2s cubic-bezier(0.19, 1, 0.22, 1)"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 16,
+  "stickyBottom": false
+ }
+}

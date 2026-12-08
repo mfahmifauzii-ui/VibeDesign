@@ -1,0 +1,479 @@
+{
+ "url": "https://baliutd.com",
+ "slug": "baliutd-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Bali United FC | Official Website",
+ "description": "Beyond Football - Official website of Bali United FC. Get the latest news, fixtures, results, videos, official merchandise, training center bookings, and more.",
+ "lang": "en",
+ "docHeight": 5572,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "fixed top-0 left-0 right-0 z-[999]",
+   "top": 0,
+   "height": 110,
+   "heading": "",
+   "words": 25,
+   "images": 2,
+   "svgs": 6,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "relative w-full py-16 md:py-16 bg-transparent overflow-hidde",
+   "top": 112,
+   "height": 677,
+   "heading": "PAST MATCH RESULT",
+   "words": 47,
+   "images": 6,
+   "svgs": 10,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 17
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "w-full py-0 overflow-hidden",
+   "top": 789,
+   "height": 650,
+   "heading": "",
+   "words": 1,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "container mx-auto px-4 py-16",
+   "top": 1439,
+   "height": 1160,
+   "heading": "LATEST NEWS",
+   "words": 2228,
+   "images": 6,
+   "svgs": 7,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "container mx-auto px-4 py-16",
+   "top": 2599,
+   "height": 582,
+   "heading": "BALIUTD TV",
+   "words": 68,
+   "images": 3,
+   "svgs": 10,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "container mx-auto px-4 py-16",
+   "top": 3181,
+   "height": 791,
+   "heading": "EXPERIENCE BALI UNITED IN YOUR HANDS",
+   "words": 77,
+   "images": 1,
+   "svgs": 10,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "footer",
+   "cls": "w-full mt-auto relative overflow-hidden bg-gradient-to-b fro",
+   "top": 3972,
+   "height": 1600,
+   "heading": "",
+   "words": 85,
+   "images": 29,
+   "svgs": 4,
+   "bgImage": true,
+   "cards": 5,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h3",
+   "text": "PAST MATCH RESULT",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "BALI UNITED STORE",
+   "px": 48
+  },
+  {
+   "tag": "h3",
+   "text": "BALI UNITED STORE",
+   "px": 48
+  },
+  {
+   "tag": "h3",
+   "text": "BALI UNITED STORE",
+   "px": 48
+  },
+  {
+   "tag": "h3",
+   "text": "BALI UNITED STORE",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "LATEST NEWS",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "TARGET DAN MOTIVASI KADEK AGUNG JELANG BERTAMU KE MARKAS MADURA UNITED FC!",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "KENDALA DALAM PERSIAPAN, BALI UNITED BAWA MISI PENTING DI MARKAS MADURA UNITED FC!",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "BREAKING NEWS, QAIZ ISFAHAN JALANI SELEKSI TIMNAS INDONESIA U17, BAKAL TAMPIL DI ASEAN CHAMPIONSHIP 2027!",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "EPA ONE 2026/27: BOUNCE BACK TIM U16, INILAH HASIL BALI UNITED FC MENJAMU PSM MAKASSAR!",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "ZOZO Resmi Menjadi Official Soft Drink Partner Bali United untuk Musim 2026/27",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "BERBAGI POIN DENGAN PSM MAKASSAR, BALI UNITED MULAI PERSIAPKAN TIM JELANG DUA LAGA TANDANG!",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "BALIUTD TV",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "KEMBALI BERLATIH! Bali United Kembali Panaskan Mesin Usai Libur | Goal Skill Save",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Matchday Diary | Arema FC VS Bali United FC | BRI Super League",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Bali United menggelar latihan bersama Timnas Indonesia di Stadion I Wayan Dipta | Goal Skill Save",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "EXPERIENCE BALI UNITED IN YOUR HANDS",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "FOLLOW OUR OFFICIAL ACCOUNTS",
+   "px": 48
+  }
+ ],
+ "nav": [
+  "ACADEMY",
+  "TRAINING CENTER",
+  "BUTC VIRTUAL TOUR",
+  "CAFE",
+  "LOGIN",
+  "REGISTER",
+  "BALI UNITED FC OFFICIAL WEBSITE",
+  "HOME",
+  "NEWS",
+  "MATCH",
+  "TEAM",
+  "STORE"
+ ],
+ "ctas": [
+  {
+   "text": "CORPORATE ▼",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "STANDINGS",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(161, 161, 170)",
+   "radius": "0px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "STORE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "VIEW ALL NEWS",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3.35544e+07px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "VIEW ALL VIDEOS",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3.35544e+07px",
+   "h": 36,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 48,
+  "withAlt": 48,
+  "lazy": 39,
+  "svgInline": 48,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://cdn2.unitedcreative.co.id/BALIUTD/assets/images/bali_united.png",
+    "w": 48,
+    "h": 48,
+    "alt": "Bali United FC"
+   },
+   {
+    "src": "https://baliutd.com/assets/img/ic_bali_radio_logo.png",
+    "w": 75,
+    "h": 32,
+    "alt": "Bali Radio Logo"
+   },
+   {
+    "src": "https://baliutd.com/_next/image?url=https%3A%2F%2Fcdn2.unitedcreative.co.id%2Ffiles%2Fuploads%2FBU%2Fclub%2Flogo_url%2F2026%2FMay%2F29%2F6a1",
+    "w": 94,
+    "h": 94,
+    "alt": "Madura United"
+   },
+   {
+    "src": "https://baliutd.com/_next/image?url=https%3A%2F%2Fcdn2.unitedcreative.co.id%2Ffiles%2Fuploads%2FBU%2Fclub%2Flogo_url%2F2026%2FMay%2F12%2F6a0",
+    "w": 94,
+    "h": 94,
+    "alt": "BALI UNITED FC"
+   },
+   {
+    "src": "https://cdn2.unitedcreative.co.id/store/files/banner/Sport-Wear.png",
+    "w": 393,
+    "h": 478,
+    "alt": "Banner"
+   },
+   {
+    "src": "https://cdn2.unitedcreative.co.id/store/files/banner/make_her_hand_that_in_202606050040-1.jpeg",
+    "w": 393,
+    "h": 478,
+    "alt": "Banner"
+   },
+   {
+    "src": "https://cdn2.unitedcreative.co.id/store/files/banner/Change_background_and_pose_202606050058-1.jpeg",
+    "w": 393,
+    "h": 478,
+    "alt": "Banner"
+   },
+   {
+    "src": "https://cdn2.unitedcreative.co.id/store/files/banner/Change_his_background_in_image_202606050051-1.jpeg",
+    "w": 393,
+    "h": 478,
+    "alt": "Banner"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "bebasNeue",
+  "headingPx": 36,
+  "headingWeight": "400",
+  "headingTransform": "none",
+  "body": "poppins",
+  "bodyPx": 14,
+  "mono": [],
+  "ratio": 2.6
+ },
+ "colors": {
+  "bodyBg": "rgb(8, 8, 8)",
+  "bodyText": "rgb(255, 255, 255)",
+  "link": "rgb(255, 255, 255)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "12px x28",
+   "3.35544e+07px x19",
+   "16px x9"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0 x5"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 1,
+  "cssAnimationRules": 3,
+  "keyframes": 8,
+  "keyframeNames": [
+   "bgPulse",
+   "bounceWave",
+   "rotateGradient",
+   "spin",
+   "ping",
+   "pulse",
+   "bounce",
+   "tv-zap"
+  ],
+  "transitionProps": [
+   "color x1"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 1,
+  "hoverProbe": [
+   {
+    "el": "HOME",
+    "changes": {},
+    "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0."
+   },
+   {
+    "el": "NEWS",
+    "changes": {
+     "color": [
+      "rgb(255, 255, 255)",
+      "lab(83.2664 8.65132 106.895)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "lab(83.2664 8.65132 106.895)"
+     ]
+    },
+    "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0."
+   },
+   {
+    "el": "MATCH",
+    "changes": {
+     "color": [
+      "rgb(255, 255, 255)",
+      "lab(83.2664 8.65132 106.895)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "lab(83.2664 8.65132 106.895)"
+     ]
+    },
+    "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0."
+   },
+   {
+    "el": "TEAM",
+    "changes": {
+     "color": [
+      "rgb(255, 255, 255)",
+      "lab(83.2664 8.65132 106.895)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "lab(83.2664 8.65132 106.895)"
+     ]
+    },
+    "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0."
+   },
+   {
+    "el": "STORE",
+    "changes": {
+     "color": [
+      "rgb(255, 255, 255)",
+      "lab(83.2664 8.65132 106.895)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "lab(83.2664 8.65132 106.895)"
+     ]
+    },
+    "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0."
+   },
+   {
+    "el": "A.px-4 py-1 flex items-center tr",
+    "changes": {
+     "opacity": [
+      "1",
+      "0.85"
+     ]
+    },
+    "transition": "opacity 0.15s cubic-bezier(0.4, 0, 0.2, 1)"
+   },
+   {
+    "el": "CORPORATE\n▼",
+    "changes": {
+     "color": [
+      "rgb(255, 255, 255)",
+      "lab(83.2664 8.65132 106.895)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "lab(83.2664 8.65132 106.895)"
+     ]
+    },
+    "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0."
+   },
+   {
+    "el": "BOARD OF DIRECTORS",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(163, 29, 29)"
+     ],
+     "color": [
+      "oklab(0.999994 0.0000455677 0.0000200868 / 0.8)",
+      "rgb(255, 255, 255)"
+     ],
+     "borderColor": [
+      "oklab(0.999994 0.0000455677 0.0000200868 / 0.8)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0."
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 16,
+  "stickyBottom": false
+ }
+}

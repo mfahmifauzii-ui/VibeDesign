@@ -20,6 +20,7 @@ What it decides from source alone (no browser):
   HF8  (v15) heading serif in a segment whose rule forbids serif (MASTER.md Font-segment / Serif-policy)
   HF9-HF12 (v16, only when MASTER.md sits in design-system/<slug>/): no motion / no reduced-motion block, MASTER.md placeholders left,
        no data-signature element, RESEARCH.md missing or unfilled
+  W14  (v17.3, warning) process notes (benchmark, kompetitor, source level, signature visual) shown as visitor copy
   W12  (v15) serif in a conditional segment without Serif-reason; W13 heading font differs from MASTER.md
   W1-W11 (v14, warnings only) AI-slop patterns: buzzword copy, gradient text, blur blobs, glass
        everywhere, eyebrow on every heading, 100+ stat strip, icon tiles, fake window dots,
@@ -28,7 +29,7 @@ HF7 (thousand separator, confirmation on risky flows) is always UNVERIFIED here:
 
 Exit code: 0 = no HF/slop finding (TK advice does not count), 1 = at least one HF or slop finding, 2 = nothing to scan.
 """
-import argparse, colorsys, json, re, sys
+import argparse, colorsys, json, re, subprocess, sys
 from html.parser import HTMLParser
 from pathlib import Path
 
@@ -741,10 +742,69 @@ class Scan:
                 self.add("HF12", rs, 1, f"RESEARCH.md hanya punya {len(lv)} kompetitor bertingkat sumber valid (min {need})")
             if not self.menengah:
                 self.research_evidence(rs, rt)
+        self.industry_gate(m, mt, rs)
         self.research_decisions(m)
         self.visual_gate(m, texts, first)
 
     # ---------- v17: evidence gates. Research must come from observation, layout must follow research, pages need real imagery.
+    @staticmethod
+    def ev_folder(rs, text):
+        """Evidence path as written in RESEARCH.md. observe.py writes to <project>/research/, so try the project root too."""
+        rel = text.strip().strip("`").split()[0]
+        cands = [rs.parent / rel, rs.parent.parent.parent / rel, Path.cwd() / rel]
+        return next((c.resolve() for c in cands if (c / "evidence.json").is_file()), cands[0].resolve())
+
+    # ---------- v17.1: the industry must come from research, and competitors must be of that industry.
+    def industry_gate(self, m, mt, rs):
+        src = re.search(r"^- Industry-source:\s*(\S+)", mt, re.M)
+        if not src:
+            return  # MASTER.md from before v17.1: not judged
+        kind = src.group(1)
+        if kind == "catalog-bm25":
+            self.add("HF15", m, 1, "industri dipilih BM25 dari teks brief, tanpa klasifikasi dari riset. Setelah riset tulis industry.json (skema: search.py --validate-industry) lalu jalankan search.py --industry; atau --product <slug> bila baris katalog yang cocok sudah ada")
+        kw = []
+        if kind == "industry.json":
+            ij = m.parent / "industry.json"
+            if not ij.is_file():
+                self.add("HF15", m, 1, "MASTER.md menyebut industry.json tetapi filenya tidak ada di folder design-system")
+            else:
+                r = subprocess.run([sys.executable, str(Path(__file__).resolve().parents[2] / "dk-core" / "scripts" / "search.py"), "--validate-industry", str(ij)], capture_output=True, text=True)
+                if r.returncode != 0:
+                    self.add("HF15", ij, 1, "industry.json tidak valid: " + " ".join(r.stdout.split())[:300])
+                try:
+                    kw = [k.lower() for k in json.loads(ij.read_text(encoding="utf-8")).get("keywords", [])]
+                except Exception:
+                    kw = []
+        if not rs.is_file() or not kw:
+            return
+        rt = rs.read_text(encoding="utf-8", errors="ignore")
+        need = 1 if self.menengah else 2
+        direct = 0
+        for b in re.split(r"(?m)^###\s+Kompetitor\s*\d*[:\s]", rt)[1:]:
+            name = b.splitlines()[0].strip()[:50] if b.strip() else "?"
+            lvl = re.search(r"Source level:\s*(observed|user-provided|memory-unverified)", b)
+            if not lvl or lvl.group(1) != "observed":
+                continue
+            jn = re.search(r"^- Jenis:\s*(langsung|direktori|artikel)", b, re.M)
+            if not jn:
+                self.add("HF15", rs, 1, f"{name}: baris 'Jenis: langsung|direktori|artikel' belum diisi (langsung = situs bisnis yang menjual layanan yang sama; direktori/artikel tidak dihitung sebagai kompetitor)")
+                continue
+            if jn.group(1) != "langsung":
+                continue
+            ev = re.search(r"^- Evidence:\s*(.+)$", b, re.M)
+            ej = self.ev_folder(rs, ev.group(1)) / "evidence.json" if ev else None
+            try:
+                e = json.loads(ej.read_text(encoding="utf-8"))
+            except Exception:
+                continue  # HF12 already reports missing evidence
+            blob = " ".join(str(e.get(k, "")) for k in ("title", "description", "headings", "nav", "ctas", "sections")).lower()
+            if not any(k in blob for k in kw):
+                self.add("HF15", rs, 1, f"{name}: halaman yang diamati tidak menyebut satu pun kata kunci industri ({', '.join(kw)}); kemungkinan bukan situs sejenis. Tulis 'Jenis: direktori|artikel' atau ganti kompetitor")
+                continue
+            direct += 1
+        if direct < need:
+            self.add("HF15", rs, 1, f"hanya {direct} kompetitor 'langsung' yang diamati dan relevan (min {need}). Direktori/agregator/artikel boleh jadi konteks, tidak dihitung")
+
     def research_evidence(self, rs, rt):
         blocks = re.split(r"(?m)^###\s+Kompetitor\s*\d*[:\s]", rt)[1:]
         ok = 0
@@ -758,7 +818,7 @@ class Scan:
                 if not ev:
                     self.add("HF12", rs, 1, f"{name}: 'observed' tanpa baris 'Evidence:' (jalankan dk-competitor/scripts/observe.py dan tulis foldernya)")
                     continue
-                folder = (rs.parent / ev.group(1).strip().strip("`").split()[0]).resolve()
+                folder = self.ev_folder(rs, ev.group(1))
                 ej = folder / "evidence.json"
                 if not ej.is_file() or not list(folder.glob("*.png")):
                     self.add("HF12", rs, 1, f"{name}: folder Evidence '{ev.group(1).strip()[:60]}' tidak berisi evidence.json + screenshot")
@@ -816,6 +876,7 @@ class Scan:
 
     # ---------- v14: AI-slop warnings W1-W11 (advice, like TK: do not fail the gate)
     # Each is a pattern seen in AI-generated pages. One hit is not a crime; several together = template look.
+    PROCESS_RE = re.compile(r"\b(?:benchmark(?:ing)?|kompetitor|competitor|research\.md|master\.md|source level|signature (?:visual|move)|hard-fail)\b", re.I)
     BUZZ = re.compile(r"\b(?:unlock|elevate|seamless(?:ly)?|empower(?:ing)?|supercharge|revolutioni[sz]e|next[- ]level|game[- ]chang\w*|cutting[- ]edge|state[- ]of[- ]the[- ]art|leverage|synergy|transform your|take your \w+ to the next|in today'?s (?:fast[- ]paced|digital)|solusi (?:terbaik|terdepan|inovatif|terpercaya)|era digital|di era|tingkatkan bisnis anda|wujudkan|bersama kami|mitra terpercaya|inovasi tanpa batas|satu langkah lebih maju)\b", re.I)
     SERIF_DEFAULT = {"fraunces", "playfair display", "cormorant garamond", "cormorant", "dm serif display", "lora", "young serif", "instrument serif", "libre baskerville", "eb garamond"}
     AI_FONTS = {"inter", "poppins", "roboto", "open sans", "montserrat", "lato"}
@@ -882,6 +943,11 @@ class Scan:
             if len({h[1].lower() for h in hits}) >= 2:
                 for line, w in hits[:6]:
                     self.add("W1", f, line, f"kata klise AI: \"{w}\"")
+            # W14 (v17.3) process notes leaked into visitor copy
+            for tx, line in root.texts():
+                m = self.PROCESS_RE.search(tx)
+                if m:
+                    self.add("W14", f, line, f"catatan proses tampil sebagai copy: \"{m.group(0)}\" di \"{tx.strip()[:50]}\". Salin hanya isi untuk pengunjung; riset, benchmark, dan istilah skill tinggal di RESEARCH.md/MASTER.md")
             # W6 stat strip of round numbers with +/%
             stats = [(line, t.strip()) for t, line in root.texts() if re.fullmatch(r"\s*(?:\d{1,3}(?:[.,]\d{3})*|\d+(?:[.,]\d+)?)\s*(?:\+|k\+|K\+|rb\+|jt\+)\s*|\s*(?:99(?:[.,]9+)?|100)\s*%\s*", t)]
             if len(stats) >= 2:
@@ -928,11 +994,13 @@ HF_NAMES = {
     "HF12": "Riset kompetitor tidak ada / tanpa bukti observasi (v16/v17)",
     "HF13": "Layout/konten tidak diturunkan dari riset (v17)",
     "HF14": "Halaman tanpa gambar nyata / gambar rusak (v17)",
+    "HF15": "Industri tidak berasal dari riset / kompetitor bukan sejenis (v17.1)",
 }
 AI_NAMES = {"W1": "Kata klise AI di copy", "W2": "Teks bergradasi", "W3": "Blob/orb buram sebagai dekorasi", "W4": "Glassmorphism di mana-mana",
             "W5": "Eyebrow/pill di atas hampir semua judul", "W6": "Pita angka bulat ber-plus (100+, 99%)", "W7": "Kotak ikon berulang",
             "W8": "Jendela palsu (3 titik)", "W9": "Default krem + serif + terakota", "W10": "Hanya font default AI (Inter/Poppins/Roboto...)",
-            "W11": "Glow berwarna", "W12": "Serif bersyarat tanpa alasan tertulis (v15)", "W13": "Font judul menyimpang dari MASTER.md (v15)"}
+            "W11": "Glow berwarna", "W12": "Serif bersyarat tanpa alasan tertulis (v15)", "W13": "Font judul menyimpang dari MASTER.md (v15)",
+            "W14": "Catatan proses (benchmark, kompetitor, source level) tampil sebagai copy (v17.3)"}
 SLOP_NAMES = {"S1": "Gradasi ungu-biru default", "S2": "Emoji sebagai ikon", "S3": "Satu font untuk semua", "S4": "Lorem ipsum / placeholder"}
 RUBRIC = {"S1": 4, "S2": 8, "S3": 5, "S4": 7}
 

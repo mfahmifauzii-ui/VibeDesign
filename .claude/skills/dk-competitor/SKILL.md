@@ -51,6 +51,7 @@ Per situs, script menulis `research/<slug>/`: screenshot desktop + mobile (fold 
 - Keputusan: MASTER.md bagian 2 `Keputusan konten / layout / motion: ... <- bukti: <kompetitor + file atau URL>`. Layout dan konten datang dari sini; resep dk-core hanya cadangan.
 
 ## Cara riset (pilih yang pertama berlaku)
+0. Pilih kompetitor yang SEJENIS (v17.1): situs bisnis yang menjual layanan yang sama. Direktori (Fresha), agregator, portal (properti, apartemen), dan artikel daftar bukan kompetitor; boleh dicatat sebagai konteks dengan `Jenis: direktori|artikel`. Tiap blok kompetitor wajib punya baris `Jenis: langsung|direktori|artikel`; scan.py HF15 hanya menghitung `langsung` yang halamannya memuat kata kunci industri.
 1. Browser tersedia: jalankan observe.py pada 3-5 produk nyata. Tingkat = observed (hanya dengan folder Evidence).
 2. Tanpa browsing, pengguna bisa membantu: minta sekali 3 nama/tautan/screenshot kompetitor. Tingkat = user-provided.
 3. Keduanya tidak ada: tulis maksimal 3 kompetitor dari ingatan, tingkat = memory-unverified, dan sampaikan ke pengguna dalam satu kalimat. Perlakukan 3 klise + 2 celah sebagai hipotesis yang harus divalidasi, bukan fakta.

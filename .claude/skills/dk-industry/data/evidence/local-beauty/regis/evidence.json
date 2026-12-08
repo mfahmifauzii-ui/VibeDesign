@@ -1,0 +1,436 @@
+{
+ "url": "https://www.regissalons.com",
+ "slug": "www-regissalons-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Regis Salon — Signature Style Hair Salons",
+ "description": "",
+ "lang": "en-US",
+ "docHeight": 2854,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "\n      \n        \n      \n      header theme-col--primary\n    ",
+   "top": 0,
+   "height": 97,
+   "heading": "",
+   "words": 32,
+   "images": 2,
+   "svgs": 5,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 7
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "region",
+   "top": 0,
+   "height": 2590,
+   "heading": "Hair Services",
+   "words": 360,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 9,
+   "buttons": 5
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "page-section \n    \n      layout-engine-section\n    \n    back",
+   "top": 0,
+   "height": 2590,
+   "heading": "Hair Services",
+   "words": 360,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 9,
+   "buttons": 5
+  },
+  {
+   "i": 3,
+   "tag": "div",
+   "cls": "section-border",
+   "top": 0,
+   "height": 2590,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "div",
+   "cls": "section-background",
+   "top": 0,
+   "height": 2590,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "footer",
+   "cls": "sections",
+   "top": 2590,
+   "height": 264,
+   "heading": "",
+   "words": 45,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "page-section \n    \n      layout-engine-section\n    \n    back",
+   "top": 2590,
+   "height": 264,
+   "heading": "",
+   "words": 45,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 7,
+   "tag": "div",
+   "cls": "section-border",
+   "top": 2590,
+   "height": 264,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 8,
+   "tag": "div",
+   "cls": "section-background",
+   "top": 2590,
+   "height": 264,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 9,
+   "tag": "section",
+   "cls": "manage-cookies-bar PILL",
+   "top": 2824,
+   "height": 30,
+   "heading": "",
+   "words": 2,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "Hair Services",
+   "px": 28
+  },
+  {
+   "tag": "h2",
+   "text": "Find a Hair Salon Near You",
+   "px": 28
+  },
+  {
+   "tag": "h2",
+   "text": "Products",
+   "px": 28
+  },
+  {
+   "tag": "h2",
+   "text": "New Hairstyles and Advice",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "Choosing the Best Shampoo and Conditioner for Your Hair Type",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Careers at Regis Salons",
+   "px": 28
+  }
+ ],
+ "nav": [
+  "Skip to Content",
+  "Services",
+  "Products",
+  "BoRics",
+  "City Looks",
+  "Cool Cuts 4 Kids",
+  "Famous Hair",
+  "Hairmasters",
+  "Holiday Hair",
+  "Island Haircutting Co.",
+  "MasterCuts",
+  "Outlooks for Hair",
+  "Regis Salons"
+ ],
+ "ctas": [
+  {
+   "text": "Skip to Content",
+   "bg": "rgb(0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 57,
+   "above": true
+  },
+  {
+   "text": "Brands",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(97, 97, 97)",
+   "radius": "0px",
+   "h": 21,
+   "above": true
+  },
+  {
+   "text": "Hairstyles",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(97, 97, 97)",
+   "radius": "0px",
+   "h": 21,
+   "above": true
+  },
+  {
+   "text": "Apply Now",
+   "bg": "rgb(0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 68,
+   "above": false
+  },
+  {
+   "text": "Cookie Preferences",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 15,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 7,
+  "withAlt": 3,
+  "lazy": 0,
+  "svgInline": 6,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://images.squarespace-cdn.com/content/v1/62cd5c01f9646a5e9526e20f/5b10641e-d9ca-4b16-9d1e-2cf61c7efb8c/logo-regist-family-of-brands.jpg",
+    "w": 332,
+    "h": 71,
+    "alt": "Signature Style Hair Salons"
+   },
+   {
+    "src": "https://images.squarespace-cdn.com/content/v1/62cd5c01f9646a5e9526e20f/85daf876-cecd-4747-8993-152a8820766b/RegisSalonsLogo.png?format=750w",
+    "w": 200,
+    "h": 56,
+    "alt": ""
+   },
+   {
+    "src": "https://images.squarespace-cdn.com/content/v1/62cd5c01f9646a5e9526e20f/53abf6ef-afce-498a-b3dd-c181918034f4/signature-style-carousel-jan-mar",
+    "w": 1021,
+    "h": 384,
+    "alt": ""
+   },
+   {
+    "src": "https://images.squarespace-cdn.com/content/v1/62cd5c01f9646a5e9526e20f/1657980474958-NXF8VFP9Y7FFHLG0NZUY/cq5dam.web.410.545.large-5.jpg?for",
+    "w": 318,
+    "h": 425,
+    "alt": "Long Interior Layers with Spiral Curls"
+   },
+   {
+    "src": "https://images.squarespace-cdn.com/content/v1/62cd5c01f9646a5e9526e20f/6ce37f57-b261-4e59-9afb-cc725ddecd1e/background.jpg?format=1500w",
+    "w": 318,
+    "h": 422,
+    "alt": ""
+   },
+   {
+    "src": "https://images.squarespace-cdn.com/content/v1/62cd5c01f9646a5e9526e20f/1657639879817-3LI0OHZU63Q9QPCT1A68/cq5dam.web.410.545.large-7.jpg?for",
+    "w": 318,
+    "h": 425,
+    "alt": "Tapered Pompadour"
+   },
+   {
+    "src": "https://images.squarespace-cdn.com/content/v1/62cd5c01f9646a5e9526e20f/c2f2c282-c326-49d9-a7d6-012e6c2ff350/image-asset.jpeg?format=500w",
+    "w": 230,
+    "h": 172,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Merriweather",
+  "headingPx": 28,
+  "headingWeight": "400",
+  "headingTransform": "none",
+  "body": "Inter",
+  "bodyPx": 15,
+  "mono": [
+   "Inter"
+  ],
+  "ratio": 1.9
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(255, 255, 255)",
+  "primaryCta": "rgb(0, 0, 0)"
+ },
+ "surface": {
+  "radii": [],
+  "shadows": [
+   "rgba(255, 255, 255, 0) 4.736px 0px 0px 0px, rgba(255, 255, 2 x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 0,
+  "cssAnimationRules": 1,
+  "keyframes": 1,
+  "keyframeNames": [
+   "fonts-loading"
+  ],
+  "transitionProps": [],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 14,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "Skip to Content\nServices\nProducts\nBrands",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Services",
+    "changes": {
+     "color": [
+      "rgb(97, 97, 97)",
+      "rgb(0, 0, 0)"
+     ],
+     "borderColor": [
+      "rgb(97, 97, 97)",
+      "rgb(0, 0, 0)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Products",
+    "changes": {
+     "color": [
+      "rgb(97, 97, 97)",
+      "rgb(0, 0, 0)"
+     ],
+     "borderColor": [
+      "rgb(97, 97, 97)",
+      "rgb(0, 0, 0)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Brands",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "BoRics",
+    "changes": {
+     "color": [
+      "rgb(97, 97, 97)",
+      "rgb(0, 0, 0)"
+     ],
+     "borderColor": [
+      "rgb(97, 97, 97)",
+      "rgb(0, 0, 0)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "City Looks",
+    "changes": {
+     "color": [
+      "rgb(97, 97, 97)",
+      "rgb(0, 0, 0)"
+     ],
+     "borderColor": [
+      "rgb(97, 97, 97)",
+      "rgb(0, 0, 0)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Cool Cuts 4 Kids",
+    "changes": {
+     "color": [
+      "rgb(97, 97, 97)",
+      "rgb(0, 0, 0)"
+     ],
+     "borderColor": [
+      "rgb(97, 97, 97)",
+      "rgb(0, 0, 0)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Famous Hair",
+    "changes": {
+     "color": [
+      "rgb(97, 97, 97)",
+      "rgb(0, 0, 0)"
+     ],
+     "borderColor": [
+      "rgb(97, 97, 97)",
+      "rgb(0, 0, 0)"
+     ]
+    },
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 16,
+  "stickyBottom": false
+ }
+}

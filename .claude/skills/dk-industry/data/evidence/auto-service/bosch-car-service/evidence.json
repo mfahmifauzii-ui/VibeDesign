@@ -1,0 +1,482 @@
+{
+ "url": "https://www.boschcarservice.com",
+ "slug": "www-boschcarservice-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Your Global Car Repair Network | Bosch Car Service",
+ "description": "Bosch Car Service: ✓Your Global Car Repair Network ✓All makes & Models | Car Repairs in Bosch-Quality | Find your local Auto Repair Shop!",
+ "lang": "en",
+ "docHeight": 6086,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "module-header-bcs scroll-up",
+   "top": 1545,
+   "height": 155,
+   "heading": "",
+   "words": 17,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 6,
+   "buttons": 4
+  },
+  {
+   "i": 1,
+   "tag": "footer",
+   "cls": "module-footer",
+   "top": 5847,
+   "height": 238,
+   "heading": "",
+   "words": 17,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Your Global Partner in Car Repair",
+   "px": 64
+  },
+  {
+   "tag": "h2",
+   "text": "Global Expertise. Local Care. For Every Car.",
+   "px": 48
+  },
+  {
+   "tag": "h3",
+   "text": "Great car repair is just a tap away",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Advanced Technology Meets Automotive Expertise",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Quality Spare Parts, Guaranteed Performance",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Reliable Car Repair and Maintenance",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "All Cars. All Technologies. All Countries.",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Book Your Bosch Car Service Today",
+   "px": 48
+  },
+  {
+   "tag": "h3",
+   "text": "We Repair All Makes. All Models. Everywhere.",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Genuine Bosch Parts. Premium Quality for Your Car.",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Complete Car Care. From Bumper to Bumper.",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Explore Everything Bosch Car Service Offers Worldwide",
+   "px": 48
+  },
+  {
+   "tag": "h3",
+   "text": "Technology: Parts & Equipment",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Find a Bosch Car Service Anywhere",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "All Services. One Network.",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Need a Repair Now? Find the Right Service in One Click.",
+   "px": 48
+  },
+  {
+   "tag": "h3",
+   "text": "AC Service",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Brake Service",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Car Servicing",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Oil Service",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Africa",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "America",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Asia",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Europe",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Oceania",
+   "px": 32
+  }
+ ],
+ "nav": [
+  "Services",
+  "Technology",
+  "Locations",
+  "Become a Bosch Car Service",
+  "About Us",
+  "Fleet customers"
+ ],
+ "ctas": [
+  {
+   "text": "Find your local workshop",
+   "bg": "rgb(0, 110, 173)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "Find you auto repair shop closeby",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 110, 173)",
+   "radius": "0px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "Find your local Bosch Service",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 110, 173)",
+   "radius": "0px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "Find your local Bosch Service",
+   "bg": "rgb(0, 110, 173)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Learn more about our technology",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 110, 173)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Find your nearest workshop",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 110, 173)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "View all services",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 110, 173)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Load more",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 110, 173)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "search",
+     "name": "q",
+     "ph": "search",
+     "label": "search field",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "/xc/en/search.html"
+  }
+ ],
+ "images": {
+  "count": 13,
+  "withAlt": 13,
+  "lazy": 0,
+  "svgInline": 0,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://www.boschcarservice.com/xc/media/tech/bcs/images_1/bosch-service-logo.svg",
+    "w": 106,
+    "h": 106,
+    "alt": "Bosch Car Service"
+   },
+   {
+    "src": "https://www.boschcarservice.com/xrm/media/services/become_a_partner/copy_1_bcs_workshop_johndoe_outdoor_withcar_89824_image_640w_360h.jpg",
+    "w": 610,
+    "h": 343,
+    "alt": "Bosch Car Service"
+   },
+   {
+    "src": "https://www.boschcarservice.com/xc/media/images/16_9/bcs_justright_partnerrecruiting_02_sideshot_2025_rgb-screen_image_640w_360h.webp",
+    "w": 570,
+    "h": 321,
+    "alt": "Workshop Finder"
+   },
+   {
+    "src": "https://www.boschcarservice.com/xrm/media/just_right/error_diagnosis_image_640w_360h.jpg",
+    "w": 570,
+    "h": 321,
+    "alt": "diagnostic check"
+   },
+   {
+    "src": "https://www.boschcarservice.com/xrm/media/just_right/inspection_image_640w_360h.jpg",
+    "w": 570,
+    "h": 321,
+    "alt": "Service promise"
+   },
+   {
+    "src": "https://www.boschcarservice.com/xrm/media/just_right/brake_check_image_640w_360h.jpg",
+    "w": 570,
+    "h": 321,
+    "alt": "Underbody diagnosis"
+   },
+   {
+    "src": "https://www.boschcarservice.com/xrm/media/just_right/ev_service_image_640w_360h.jpg",
+    "w": 570,
+    "h": 321,
+    "alt": "All cars"
+   },
+   {
+    "src": "https://www.boschcarservice.com/xc/media/images/16_9/ueberblick_anmeldung_azubi-event_image_640w_360h.webp",
+    "w": 370,
+    "h": 208,
+    "alt": "Wartung & Reparatur Icon"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Bosch Sans Cond",
+  "headingPx": 64,
+  "headingWeight": "700",
+  "headingTransform": "none",
+  "body": "Bosch Sans",
+  "bodyPx": 11,
+  "mono": [],
+  "ratio": 5.8
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(0, 110, 173)",
+  "primaryCta": "rgb(0, 110, 173)"
+ },
+ "surface": {
+  "radii": [],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 106,
+  "cssAnimationRules": 13,
+  "keyframes": 14,
+  "keyframeNames": [
+   "plyr-progress",
+   "plyr-popup",
+   "plyr-fade-in",
+   "progress-bar-stripes",
+   "animation-form-opacity",
+   "animation-accordion-fade-in",
+   "animation-accordion-fade-out",
+   "flyoutIn",
+   "flyoutOut",
+   "animate-video-fade-in",
+   "fade-in",
+   "animate-teaser-fade-in"
+  ],
+  "transitionProps": [
+   "all x43",
+   "opacity x20",
+   "transform x15",
+   "color x11"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 7,
+  "hoverProbe": [
+   {
+    "el": "Services",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(0, 110, 173)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(0, 110, 173)"
+     ]
+    },
+    "transition": "color 0.35s"
+   },
+   {
+    "el": "Technology",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(0, 110, 173)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(0, 110, 173)"
+     ]
+    },
+    "transition": "color 0.35s"
+   },
+   {
+    "el": "Locations",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(0, 110, 173)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(0, 110, 173)"
+     ]
+    },
+    "transition": "color 0.35s"
+   },
+   {
+    "el": "Become a Bosch Car Service",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(0, 110, 173)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(0, 110, 173)"
+     ]
+    },
+    "transition": "color 0.35s"
+   },
+   {
+    "el": "About Us",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(0, 110, 173)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(0, 110, 173)"
+     ]
+    },
+    "transition": "color 0.35s"
+   },
+   {
+    "el": "Fleet customers",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(0, 110, 173)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(0, 110, 173)"
+     ]
+    },
+    "transition": "color 0.35s"
+   },
+   {
+    "el": "BUTTON.btn btn-tertiary search-trigge",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "0.35s"
+   },
+   {
+    "el": "Find your local workshop",
+    "changes": {
+     "backgroundColor": [
+      "rgb(0, 110, 173)",
+      "rgb(76, 144, 205)"
+     ],
+     "borderColor": [
+      "rgb(0, 110, 173)",
+      "rgb(76, 144, 205)"
+     ]
+    },
+    "transition": "0.35s"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 40,
+  "stickyBottom": false
+ }
+}

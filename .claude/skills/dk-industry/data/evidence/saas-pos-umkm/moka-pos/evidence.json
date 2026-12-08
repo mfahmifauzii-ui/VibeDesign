@@ -1,0 +1,570 @@
+{
+ "url": "https://www.mokapos.com",
+ "slug": "www-mokapos-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Sistem Aplikasi Kasir Online Berbasis Cloud Terbaik di Indonesia - Moka POS",
+ "description": "Butuh sistem aplikasi dan mesin kasir online untuk usaha Anda? Cek laporan penjualan, transaksi pembayaran digital dan kelola inventorimu dengan Moka POS (Point of Sale).",
+ "lang": "id",
+ "docHeight": 10682,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "section",
+   "cls": "first",
+   "top": 0,
+   "height": 800,
+   "heading": "Satu Aplikasi POS untuk Semua Kebutuhan Bisnis",
+   "words": 129,
+   "images": 5,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 5,
+   "buttons": 2
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "",
+   "top": 800,
+   "height": 110,
+   "heading": "",
+   "words": 1,
+   "images": 14,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "",
+   "top": 1010,
+   "height": 861,
+   "heading": "Moka Point of Sale",
+   "words": 29,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "",
+   "top": 1991,
+   "height": 584,
+   "heading": "Kenalkan Bisnis Anda, Cukup dengan Satu Link",
+   "words": 22,
+   "images": 5,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "",
+   "top": 2675,
+   "height": 442,
+   "heading": "Moka Order",
+   "words": 31,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "",
+   "top": 3247,
+   "height": 347,
+   "heading": "Pesanan Online to Offline",
+   "words": 26,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "",
+   "top": 3594,
+   "height": 530,
+   "heading": "Terbuka untuk Enterprise Partnership",
+   "words": 20,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "",
+   "top": 4224,
+   "height": 800,
+   "heading": "Melayani semua jenis usaha",
+   "words": 14,
+   "images": 5,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 8,
+   "tag": "section",
+   "cls": "",
+   "top": 5174,
+   "height": 549,
+   "heading": "Investasi terbaik bisnis dimulai dari POS yang andal.",
+   "words": 17,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 9,
+   "tag": "section",
+   "cls": "",
+   "top": 5852,
+   "height": 126,
+   "heading": "Dipercaya lebih dari 45.000 pebisnis di seluruh Indonesia",
+   "words": 8,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 10,
+   "tag": "section",
+   "cls": "",
+   "top": 5978,
+   "height": 816,
+   "heading": "",
+   "words": 109,
+   "images": 6,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 11,
+   "tag": "section",
+   "cls": "",
+   "top": 6794,
+   "height": 800,
+   "heading": "Cari tahu bagaimana Moka bisa membantu usaha Anda",
+   "words": 10,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 12,
+   "tag": "section",
+   "cls": "",
+   "top": 7714,
+   "height": 514,
+   "heading": "Pertanyaan? Kami Selalu Online",
+   "words": 20,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 13,
+   "tag": "section",
+   "cls": "",
+   "top": 8228,
+   "height": 561,
+   "heading": "FAQ",
+   "words": 159,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 14,
+   "tag": "section",
+   "cls": "section faq-component component-wrapper",
+   "top": 8228,
+   "height": 561,
+   "heading": "FAQ",
+   "words": 159,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 15,
+   "tag": "section",
+   "cls": "",
+   "top": 8789,
+   "height": 800,
+   "heading": "Langganan 1 tahun penuh",
+   "words": 15,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 16,
+   "tag": "section",
+   "cls": "",
+   "top": 9589,
+   "height": 348,
+   "heading": "Tentang Aplikasi Kasir",
+   "words": 525,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 17,
+   "tag": "section",
+   "cls": "logo",
+   "top": 10057,
+   "height": 370,
+   "heading": "",
+   "words": 1,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 18,
+   "tag": "section",
+   "cls": "navigation",
+   "top": 10057,
+   "height": 370,
+   "heading": "",
+   "words": 34,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "Satu Aplikasi POS untuk Semua Kebutuhan Bisnis",
+   "px": 46
+  },
+  {
+   "tag": "h3",
+   "text": "GoPay Bio: Kenalkan bisnis Anda, cukup dengan satu link",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Pantau Semua Informasi Bisnis dalam Satu Sistem",
+   "px": 46
+  },
+  {
+   "tag": "h3",
+   "text": "Bisnis lebih efektif dengan visibilitas stok antar outlet, fitur promosi untuk pelanggan dan laporan transaksi yang akurat.",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Aplikasi Kasir Praktis untuk Berbagai Bisnis. Tampil Beda dengan Inovasi Baru Perangkat yang Anda bisa dapatkan dan gunakan sesuai dengan ke",
+   "px": 46
+  },
+  {
+   "tag": "h2",
+   "text": "Kelola Bisnis Lebih Cepat dan Fleksibel",
+   "px": 46
+  },
+  {
+   "tag": "h2",
+   "text": "",
+   "px": 46
+  },
+  {
+   "tag": "h2",
+   "text": "Moka Point of Sale",
+   "px": 38
+  },
+  {
+   "tag": "h3",
+   "text": "Kelola usaha offline Anda dengan Aplikasi Kasir Moka",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Kenalkan Bisnis Anda, Cukup dengan Satu Link",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Moka Order",
+   "px": 38
+  },
+  {
+   "tag": "h3",
+   "text": "Kelola pesanan lebih cepat & akurat dengan Contactless Order",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Pesanan Online to Offline",
+   "px": 38
+  },
+  {
+   "tag": "h3",
+   "text": "Terbuka untuk Enterprise Partnership",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Melayani semua jenis usaha",
+   "px": 38
+  },
+  {
+   "tag": "h2",
+   "text": "Investasi terbaik bisnis dimulai dari POS yang andal.",
+   "px": 38
+  },
+  {
+   "tag": "h2",
+   "text": "Dipercaya lebih dari 45.000 pebisnis di seluruh Indonesia",
+   "px": 38
+  },
+  {
+   "tag": "h3",
+   "text": "Cari tahu bagaimana Moka bisa membantu usaha Anda",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Pertanyaan? Kami Selalu Online",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "FAQ",
+   "px": 38
+  },
+  {
+   "tag": "h3",
+   "text": "Apa itu Moka POS?",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Bagaimana cara menggunakan aplikasi kasir/POS dari Moka?",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Berapa biaya berlangganan Moka POS?",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Bagaimana cara mendaftar Moka POS?",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Langganan 1 tahun penuh",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Tentang Aplikasi Kasir",
+   "px": 32
+  }
+ ],
+ "nav": [],
+ "ctas": [
+  {
+   "text": "Hubungi kami",
+   "bg": "rgb(0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "6px",
+   "h": 52,
+   "above": true
+  }
+ ],
+ "prices": [
+  "Rp299ribu"
+ ],
+ "forms": [],
+ "images": {
+  "count": 57,
+  "withAlt": 51,
+  "lazy": 0,
+  "svgInline": 10,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://www.mokapos.com/imgs/logo.png",
+    "w": 120,
+    "h": 27,
+    "alt": ""
+   },
+   {
+    "src": "https://www.mokapos.com/imgs/logo.png",
+    "w": 95,
+    "h": 21,
+    "alt": ""
+   },
+   {
+    "src": "https://www.mokapos.com/_nuxt/img/moka-blue.d4ab60b.png",
+    "w": 95,
+    "h": 21,
+    "alt": ""
+   },
+   {
+    "src": "https://al-ms-id-p-mokapos-landing-page-assets.oss-ap-southeast-5.aliyuncs.com/new-image-2025-homepage/17562814550002/raw/Header_-_Slide_1_3",
+    "w": 1280,
+    "h": 800,
+    "alt": "Software dan Sistem Aplikasi Kasir Terbaik di Indonesia"
+   },
+   {
+    "src": "https://al-ms-id-p-mokapos-landing-page-assets.oss-ap-southeast-5.aliyuncs.com/gopaybio/17930037669131/raw/Homepage_gopay_bio.jpg",
+    "w": 1280,
+    "h": 800,
+    "alt": "Moka POS"
+   },
+   {
+    "src": "https://al-ms-id-p-mokapos-landing-page-assets.oss-ap-southeast-5.aliyuncs.com/new-image-2025-homepage/17562814561704/raw/Header_-_Slide_3_3",
+    "w": 1280,
+    "h": 800,
+    "alt": "Moka POS"
+   },
+   {
+    "src": "https://al-ms-id-p-mokapos-landing-page-assets.oss-ap-southeast-5.aliyuncs.com/coba2/17560979150571/raw/Header_-_Slide_4_3556_x_1884_.jpg",
+    "w": 1280,
+    "h": 800,
+    "alt": "Moka POS"
+   },
+   {
+    "src": "https://al-ms-id-p-mokapos-landing-page-assets.oss-ap-southeast-5.aliyuncs.com/new-image-2025-homepage/17562814555883/raw/Header_-_Slide_2_3",
+    "w": 1280,
+    "h": 800,
+    "alt": "Moka POS"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Silka-Bold",
+  "headingPx": 46,
+  "headingWeight": "700",
+  "headingTransform": "none",
+  "body": "Silka-Regular",
+  "bodyPx": 12,
+  "mono": [
+   "Silka-SemiBold"
+  ],
+  "ratio": 3.8
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(0, 0, 0)",
+  "primaryCta": "rgb(0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "50% x7",
+   "20px x5",
+   "20px 0px 0px 20px x3",
+   "6px x1"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0.15) 0px 8px 24px 0px x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 111,
+  "cssAnimationRules": 10,
+  "keyframes": 12,
+  "keyframeNames": [
+   "medium-editor-image-loading",
+   "medium-editor-pop-upwards",
+   "scale",
+   "slide-1100e846",
+   "slide2-1100e846",
+   "onetrust-fade-in",
+   "ot-slide-in-left",
+   "ot-slide-in-right",
+   "ot-slide-out-left",
+   "ot-slide-out-right",
+   "slide-down-custom",
+   "slide-down-custom"
+  ],
+  "transitionProps": [
+   "all x75",
+   "opacity x14",
+   "transform x7",
+   "background-color x6"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 1,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 1,
+  "scrollRevealElements": 4,
+  "hoverProbe": [
+   {
+    "el": "BUTTON.flickity-button flickity-prev-",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Hubungi kami",
+    "changes": {
+     "transform": [
+      "none",
+      "matrix(1.05, 0, 0, 1.05, 0, 0)"
+     ],
+     "backgroundColor": [
+      "rgb(0, 0, 0)",
+      "rgb(31, 41, 55)"
+     ]
+    },
+    "transition": "transform 0.15s, background-color 0.15s, box-shadow 0.15s"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 18,
+  "stickyBottom": false
+ }
+}

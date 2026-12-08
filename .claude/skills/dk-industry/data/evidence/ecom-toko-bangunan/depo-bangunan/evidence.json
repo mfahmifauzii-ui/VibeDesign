@@ -1,0 +1,785 @@
+{
+ "url": "https://www.depobangunan.co.id",
+ "slug": "www-depobangunan-co-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Depo Bangunan - Supermarket Bahan Bangunan",
+ "description": "Depo Bangunan Adalah Supermarket Bahan Bangunan Lengkap,Nyaman,dan Murah yang menyediakan kebutuhan Untuk membangun dan merenovasi rumah ",
+ "lang": "id",
+ "docHeight": 3863,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "page-header",
+   "top": 20,
+   "height": 158,
+   "heading": "Informasi di bawah ini diperlukan untuk login sosial media",
+   "words": 44,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 7,
+   "buttons": 10
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "sections nav-sections",
+   "top": 138,
+   "height": 40,
+   "heading": "",
+   "words": 13,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 5,
+   "buttons": 1
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "section-items nav-sections-items mage-tabs-disabled",
+   "top": 138,
+   "height": 40,
+   "heading": "",
+   "words": 13,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 5,
+   "buttons": 1
+  },
+  {
+   "i": 3,
+   "tag": "div",
+   "cls": "section-item-content nav-sections-item-content",
+   "top": 138,
+   "height": 40,
+   "heading": "",
+   "words": 13,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 5,
+   "buttons": 1
+  },
+  {
+   "i": 4,
+   "tag": "div",
+   "cls": "spm-section",
+   "top": 584,
+   "height": 239,
+   "heading": "#KategoriProduk",
+   "words": 12,
+   "images": 8,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 1,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "rw-blog-widget",
+   "top": 2760,
+   "height": 402,
+   "heading": "#RuangWawasan",
+   "words": 79,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 12,
+   "buttons": 3
+  },
+  {
+   "i": 6,
+   "tag": "footer",
+   "cls": "page-footer",
+   "top": 3203,
+   "height": 660,
+   "heading": "Daftarkan email Anda untuk mendapatkan kabar produk terbaru, acara dan promo!",
+   "words": 79,
+   "images": 15,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 24,
+   "buttons": 1
+  },
+  {
+   "i": 7,
+   "tag": "div",
+   "cls": "footer-section",
+   "top": 3237,
+   "height": 90,
+   "heading": "Daftarkan email Anda untuk mendapatkan kabar produk terbaru, acara dan promo!",
+   "words": 17,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 8,
+   "tag": "div",
+   "cls": "footer-section",
+   "top": 3391,
+   "height": 344,
+   "heading": "",
+   "words": 55,
+   "images": 15,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 24,
+   "buttons": 0
+  },
+  {
+   "i": 9,
+   "tag": "div",
+   "cls": "col-md-4 col-sm-12 address-section",
+   "top": 3391,
+   "height": 344,
+   "heading": "",
+   "words": 21,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 10,
+   "tag": "div",
+   "cls": "col-md-4 col-sm-12 menu-section mage-accordion-disabled",
+   "top": 3391,
+   "height": 344,
+   "heading": "",
+   "words": 25,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 13,
+   "buttons": 0
+  },
+  {
+   "i": 11,
+   "tag": "div",
+   "cls": "col-md-4 col-sm-12 section-icons",
+   "top": 3391,
+   "height": 344,
+   "heading": "",
+   "words": 9,
+   "images": 12,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 11,
+   "buttons": 0
+  },
+  {
+   "i": 12,
+   "tag": "div",
+   "cls": "footer-section",
+   "top": 3829,
+   "height": 19,
+   "heading": "",
+   "words": 7,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h3",
+   "text": "#KategoriProduk",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Cek yang populer!",
+   "px": 22
+  },
+  {
+   "tag": "h2",
+   "text": "Depo Bangunan: Solusi Lengkap untuk Renovasi Rumah Anda!",
+   "px": 15
+  },
+  {
+   "tag": "h2",
+   "text": "#RuangWawasan",
+   "px": 26
+  },
+  {
+   "tag": "h3",
+   "text": "Cara Memilih Mata Bor yang Tepat untuk Setiap Material: Kayu, Logam, Kaca & Beton",
+   "px": 15
+  },
+  {
+   "tag": "h3",
+   "text": "Konsep Rumah Japandi: Gaya Desain yang Sedang Populer & Minimalis",
+   "px": 15
+  },
+  {
+   "tag": "h3",
+   "text": "Dapur Sehat dan Bebas Bau? Cooker Hood Adalah Jawabannya!",
+   "px": 15
+  },
+  {
+   "tag": "h3",
+   "text": "Pentingnya Terminal Listrik Berkualitas di Era Digital untuk Keamanan",
+   "px": 15
+  },
+  {
+   "tag": "h2",
+   "text": "Daftarkan email Anda untuk mendapatkan kabar produk terbaru, acara dan promo!",
+   "px": 22
+  }
+ ],
+ "nav": [
+  "Membership",
+  "Tentang Kami",
+  "Bantuan",
+  "Lokasi Toko",
+  "MASUK | DAFTAR",
+  "Lupa kata sandi?",
+  "Daftar sekarang",
+  "Masuk dengan Facebook",
+  "Masuk dengan Google",
+  "WISHLIST",
+  "KERANJANG",
+  "ALL CATEGORIES",
+  "Shop by Brands"
+ ],
+ "ctas": [
+  {
+   "text": "Cari",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(20, 20, 20)",
+   "radius": "5px",
+   "h": 21,
+   "above": true
+  },
+  {
+   "text": "MASUK",
+   "bg": "rgb(227, 31, 42)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "5px",
+   "h": 33,
+   "above": true
+  },
+  {
+   "text": "Masuk dengan Facebook",
+   "bg": "rgb(250, 250, 250)",
+   "color": "rgb(69, 69, 69)",
+   "radius": "5px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "Masuk dengan Google",
+   "bg": "rgb(250, 250, 250)",
+   "color": "rgb(69, 69, 69)",
+   "radius": "5px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "‹",
+   "bg": "rgba(103, 103, 103, 0.32)",
+   "color": "rgb(20, 20, 20)",
+   "radius": "50%",
+   "h": 50,
+   "above": true
+  },
+  {
+   "text": "›",
+   "bg": "rgba(103, 103, 103, 0.32)",
+   "color": "rgb(20, 20, 20)",
+   "radius": "50%",
+   "h": 50,
+   "above": true
+  },
+  {
+   "text": "Favoritkan",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(20, 20, 20)",
+   "radius": "50%",
+   "h": 29,
+   "above": false
+  },
+  {
+   "text": "Favoritkan",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(20, 20, 20)",
+   "radius": "50%",
+   "h": 29,
+   "above": false
+  },
+  {
+   "text": "Favoritkan",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(20, 20, 20)",
+   "radius": "50%",
+   "h": 29,
+   "above": false
+  },
+  {
+   "text": "Favoritkan",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(20, 20, 20)",
+   "radius": "50%",
+   "h": 29,
+   "above": false
+  },
+  {
+   "text": "Favoritkan",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(20, 20, 20)",
+   "radius": "50%",
+   "h": 29,
+   "above": false
+  },
+  {
+   "text": "Favoritkan",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(20, 20, 20)",
+   "radius": "50%",
+   "h": 29,
+   "above": false
+  },
+  {
+   "text": "Pilihan UPTO 70%",
+   "bg": "rgb(234, 243, 255)",
+   "color": "rgb(0, 100, 210)",
+   "radius": "999px",
+   "h": 34,
+   "above": false
+  },
+  {
+   "text": "Paint TERLARIS",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(75, 85, 99)",
+   "radius": "999px",
+   "h": 34,
+   "above": false
+  },
+  {
+   "text": "Flooring UP 25%",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(75, 85, 99)",
+   "radius": "999px",
+   "h": 34,
+   "above": false
+  },
+  {
+   "text": "Plumbing Sanitary",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(75, 85, 99)",
+   "radius": "999px",
+   "h": 34,
+   "above": false
+  },
+  {
+   "text": "Builder Hardware NEW",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(75, 85, 99)",
+   "radius": "999px",
+   "h": 34,
+   "above": false
+  },
+  {
+   "text": "Electrical UP 30%",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(75, 85, 99)",
+   "radius": "999px",
+   "h": 34,
+   "above": false
+  },
+  {
+   "text": "Houseware UP 15%",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(75, 85, 99)",
+   "radius": "999px",
+   "h": 34,
+   "above": false
+  },
+  {
+   "text": "Tools",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(75, 85, 99)",
+   "radius": "999px",
+   "h": 34,
+   "above": false
+  },
+  {
+   "text": "❮",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(55, 65, 81)",
+   "radius": "50%",
+   "h": 38,
+   "above": false
+  },
+  {
+   "text": "Favoritkan",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(20, 20, 20)",
+   "radius": "50%",
+   "h": 29,
+   "above": false
+  },
+  {
+   "text": "Favoritkan",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(20, 20, 20)",
+   "radius": "50%",
+   "h": 29,
+   "above": false
+  },
+  {
+   "text": "Favoritkan",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(20, 20, 20)",
+   "radius": "50%",
+   "h": 29,
+   "above": false
+  },
+  {
+   "text": "Favoritkan",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(20, 20, 20)",
+   "radius": "50%",
+   "h": 29,
+   "above": false
+  },
+  {
+   "text": "Favoritkan",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(20, 20, 20)",
+   "radius": "50%",
+   "h": 29,
+   "above": false
+  },
+  {
+   "text": "❯",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(55, 65, 81)",
+   "radius": "50%",
+   "h": 38,
+   "above": false
+  },
+  {
+   "text": "❮",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(20, 20, 20)",
+   "radius": "50%",
+   "h": 40,
+   "above": false
+  }
+ ],
+ "prices": [
+  "Rp 29.501",
+  "Rp 40.297",
+  "Rp 439.000",
+  "Rp 462.105",
+  "Rp 70.200",
+  "Rp 78.000",
+  "Rp 24.600",
+  "Rp 35.000",
+  "Rp 382.900",
+  "Rp 547.000",
+  "Rp 78.000",
+  "Rp 40.297",
+  "Rp 462.105"
+ ],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "text",
+     "name": "q",
+     "ph": "Cari produk dengan kata kunci, model atau SKU",
+     "label": "Cari",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "https://www.depobangunan.co.id/catalogsearch/result/"
+  },
+  {
+   "fields": [
+    {
+     "type": "hidden",
+     "name": "form_key",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "email",
+     "name": "username",
+     "ph": "Enter your email",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "password",
+     "name": "password",
+     "ph": "Enter your password",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "checkbox",
+     "name": "persistent_remember_me",
+     "ph": "",
+     "label": "Ingatkan saya",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": ""
+  },
+  {
+   "fields": [
+    {
+     "type": "email",
+     "name": "email",
+     "ph": "Masukkan email",
+     "label": "Sign Up for Our Newsletter:",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "https://www.depobangunan.co.id/newsletter/subscriber/new/"
+  }
+ ],
+ "images": {
+  "count": 58,
+  "withAlt": 51,
+  "lazy": 53,
+  "svgInline": 844,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://www.depobangunan.co.id/static/version1782360891/frontend/Kemana/Depobangunan-id/id_ID/images/logo.svg",
+    "w": 213,
+    "h": 59,
+    "alt": "depo bangunan"
+   },
+   {
+    "src": "https://www.depobangunan.co.id/media/wysiwyg/17Milyar/17Milyar-D.webp",
+    "w": 1084,
+    "h": 352,
+    "alt": "16M"
+   },
+   {
+    "src": "https://www.depobangunan.co.id/media/wysiwyg/DepoEXpo/SaleEXpoDes26-D.webp",
+    "w": 1084,
+    "h": 350,
+    "alt": "SaleExpo"
+   },
+   {
+    "src": "https://www.depobangunan.co.id/media/wysiwyg/17Milyar/17Milyar-D.webp",
+    "w": 1084,
+    "h": 352,
+    "alt": "16M"
+   },
+   {
+    "src": "https://www.depobangunan.co.id/media/wysiwyg/DepoEXpo/SaleEXpoDes26-D.webp",
+    "w": 1084,
+    "h": 350,
+    "alt": "SaleExpo"
+   },
+   {
+    "src": "https://www.depobangunan.co.id/media/wysiwyg/17Milyar/17Milyar-D.webp",
+    "w": 1084,
+    "h": 352,
+    "alt": "16M"
+   },
+   {
+    "src": "https://www.depobangunan.co.id/media/wysiwyg/DepoEXpo/SaleEXpoDes26-D.webp",
+    "w": 1084,
+    "h": 350,
+    "alt": "SaleExpo"
+   },
+   {
+    "src": "https://ik.imagekit.io/xtsalelx5/Pilihan/LOGO%20WARANTY.png",
+    "w": 84,
+    "h": 84,
+    "alt": "BURUAN BELANJA"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "opensans",
+  "headingPx": 40,
+  "headingWeight": "700",
+  "headingTransform": "none",
+  "body": "opensans",
+  "bodyPx": 13,
+  "mono": [
+   "opensans"
+  ],
+  "ratio": 3.1
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(20, 20, 20)",
+  "link": "rgb(20, 20, 20)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "0px 0px 60px x18",
+   "5px x17",
+   "50% x17",
+   "999px x8"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0.06) 0px 4px 12px 0px x5",
+   "rgba(0, 0, 0, 0.12) 0px 4px 10px 0px x4",
+   "rgba(0, 0, 0, 0.05) 0px 4px 15px 0px x3",
+   "rgba(0, 0, 0, 0.04) 0px 4px 20px 0px x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 119,
+  "cssAnimationRules": 105,
+  "keyframes": 189,
+  "keyframeNames": [
+   "empty",
+   "empty",
+   "fadeOut",
+   "fadeOut",
+   "backSlideOut",
+   "backSlideOut",
+   "backSlideIn",
+   "backSlideIn",
+   "scaleToFade",
+   "scaleToFade",
+   "goDown",
+   "goDown"
+  ],
+  "transitionProps": [
+   "all x51",
+   "transform x32",
+   "opacity x26",
+   "background-color x11"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 1,
+  "scrollRevealElements": 1,
+  "hoverProbe": [
+   {
+    "el": "ALL CATEGORIES",
+    "changes": {},
+    "transition": "0.5s"
+   },
+   {
+    "el": "Shop by Brands",
+    "changes": {
+     "color": [
+      "rgb(20, 20, 20)",
+      "rgb(221, 31, 41)"
+     ],
+     "borderColor": [
+      "rgb(20, 20, 20)",
+      "rgb(221, 31, 41)"
+     ]
+    },
+    "transition": "0.5s"
+   },
+   {
+    "el": "Shop by Rooms",
+    "changes": {
+     "color": [
+      "rgb(20, 20, 20)",
+      "rgb(222, 31, 41)"
+     ],
+     "borderColor": [
+      "rgb(20, 20, 20)",
+      "rgb(222, 31, 41)"
+     ]
+    },
+    "transition": "0.5s"
+   },
+   {
+    "el": "House Brand Depo Bangunan",
+    "changes": {
+     "color": [
+      "rgb(20, 20, 20)",
+      "rgb(221, 31, 41)"
+     ],
+     "borderColor": [
+      "rgb(20, 20, 20)",
+      "rgb(221, 31, 41)"
+     ]
+    },
+    "transition": "0.5s"
+   },
+   {
+    "el": "Beranda",
+    "changes": {
+     "color": [
+      "rgb(20, 20, 20)",
+      "rgb(222, 31, 41)"
+     ],
+     "borderColor": [
+      "rgb(20, 20, 20)",
+      "rgb(222, 31, 41)"
+     ]
+    },
+    "transition": "0.5s"
+   },
+   {
+    "el": "BUTTON.owl-prev",
+    "changes": {
+     "backgroundColor": [
+      "rgba(103, 103, 103, 0.32)",
+      "rgba(20, 20, 20, 0.32)"
+     ],
+     "borderColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgba(20, 20, 20, 0.32)"
+     ]
+    },
+    "transition": "opacity 0.5s"
+   },
+   {
+    "el": "BUTTON.owl-next",
+    "changes": {
+     "backgroundColor": [
+      "rgba(103, 103, 103, 0.32)",
+      "rgba(20, 20, 20, 0.32)"
+     ],
+     "borderColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgba(20, 20, 20, 0.32)"
+     ]
+    },
+    "transition": "opacity 0.5s"
+   },
+   {
+    "el": "Jaminan Kualitas\nBuilder Hardware\nElectr",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 30,
+  "stickyBottom": false
+ }
+}

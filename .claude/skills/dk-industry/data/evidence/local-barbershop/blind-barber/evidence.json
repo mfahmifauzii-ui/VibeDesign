@@ -1,0 +1,981 @@
+{
+ "url": "https://blindbarber.com",
+ "slug": "blindbarber-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Blind Barber - Stay Handsome",
+ "description": "Blind Barber is a neighborhood barbershop and lounge born in NYC. From handcrafted cocktails to the best pomade on the block, our shop has you covered.",
+ "lang": "en",
+ "docHeight": 6556,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "header",
+   "top": 2069,
+   "height": 88,
+   "heading": "Blind Barber",
+   "words": 4,
+   "images": 2,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 3
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "shopify-section",
+   "top": 118,
+   "height": 720,
+   "heading": "",
+   "words": 68,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 1,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "header",
+   "cls": "hero__text position-absolute d-flex",
+   "top": 118,
+   "height": 720,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "div",
+   "cls": "shopify-section",
+   "top": 838,
+   "height": 673,
+   "heading": "Explore Blind Barber Fragrance",
+   "words": 80,
+   "images": 10,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 5,
+   "buttons": 7
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "page-section--smaller collapse-breaktags--md product-carouse",
+   "top": 838,
+   "height": 673,
+   "heading": "Explore Blind Barber Fragrance",
+   "words": 80,
+   "images": 10,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 5,
+   "buttons": 7
+  },
+  {
+   "i": 5,
+   "tag": "div",
+   "cls": "shopify-section",
+   "top": 1511,
+   "height": 1084,
+   "heading": "Upgrade Your Grooming Routine",
+   "words": 33,
+   "images": 6,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 3
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "container-fluid home-product-blocks",
+   "top": 1511,
+   "height": 1084,
+   "heading": "Upgrade Your Grooming Routine",
+   "words": 33,
+   "images": 6,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 3
+  },
+  {
+   "i": 7,
+   "tag": "div",
+   "cls": "shopify-section",
+   "top": 2659,
+   "height": 630,
+   "heading": "Cuts, Shaves & Trims From The Best In The Biz. All shop services are accompanied by a complimentary cocktail.",
+   "words": 27,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 8,
+   "tag": "section",
+   "cls": "page-section--smaller home-barbershops-bars",
+   "top": 2659,
+   "height": 630,
+   "heading": "Cuts, Shaves & Trims From The Best In The Biz. All shop services are accompanied by a complimentary cocktail.",
+   "words": 27,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 9,
+   "tag": "div",
+   "cls": "section-margin-right collapse-breaktags--md text-center adds",
+   "top": 2893,
+   "height": 163,
+   "heading": "Cuts, Shaves & Trims From The Best In The Biz. All shop services are accompanied by a complimentary cocktail.",
+   "words": 27,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 10,
+   "tag": "div",
+   "cls": "shopify-section",
+   "top": 3289,
+   "height": 618,
+   "heading": "Wonder where that cocktail with your haircut came from? Explore past the barbershop for some dancing, bites and quality ",
+   "words": 28,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 11,
+   "tag": "section",
+   "cls": "page-section--smaller home-barbershops-bars pt-0",
+   "top": 3289,
+   "height": 618,
+   "heading": "Wonder where that cocktail with your haircut came from? Explore past the barbershop for some dancing, bites and quality ",
+   "words": 28,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 12,
+   "tag": "div",
+   "cls": "section-margin-right collapse-breaktags--md text-center adds",
+   "top": 3479,
+   "height": 187,
+   "heading": "Wonder where that cocktail with your haircut came from? Explore past the barbershop for some dancing, bites and quality ",
+   "words": 28,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 13,
+   "tag": "div",
+   "cls": "shopify-section",
+   "top": 3906,
+   "height": 1017,
+   "heading": "To celebrate our 10th year of business, we made a website to tell the Blind Barber story. VISIT THE SITE",
+   "words": 22,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 14,
+   "tag": "section",
+   "cls": "page-section--medium bkg-col-black text-col-white",
+   "top": 3906,
+   "height": 1017,
+   "heading": "To celebrate our 10th year of business, we made a website to tell the Blind Barber story. VISIT THE SITE",
+   "words": 22,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 15,
+   "tag": "div",
+   "cls": "shopify-section",
+   "top": 4923,
+   "height": 683,
+   "heading": "",
+   "words": 86,
+   "images": 0,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 16,
+   "tag": "section",
+   "cls": "page-section page-section--small adds-in-view-class do-not-r",
+   "top": 4923,
+   "height": 683,
+   "heading": "",
+   "words": 86,
+   "images": 0,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 17,
+   "tag": "div",
+   "cls": "shopify-section",
+   "top": 5606,
+   "height": 471,
+   "heading": "What They Are Saying",
+   "words": 532,
+   "images": 15,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 5
+  },
+  {
+   "i": 18,
+   "tag": "div",
+   "cls": "homepage-press bkg-col-light-gray page-section page-section-",
+   "top": 5606,
+   "height": 471,
+   "heading": "What They Are Saying",
+   "words": 532,
+   "images": 15,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 5
+  },
+  {
+   "i": 19,
+   "tag": "div",
+   "cls": "shopify-section shopify-section-group-footer-group footer-se",
+   "top": 6078,
+   "height": 478,
+   "heading": "WHO WE ARE",
+   "words": 45,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 15,
+   "buttons": 3
+  },
+  {
+   "i": 20,
+   "tag": "footer",
+   "cls": "footer",
+   "top": 6078,
+   "height": 478,
+   "heading": "WHO WE ARE",
+   "words": 45,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 15,
+   "buttons": 2
+  },
+  {
+   "i": 21,
+   "tag": "section",
+   "cls": "container-fluid footer-container",
+   "top": 6078,
+   "height": 378,
+   "heading": "WHO WE ARE",
+   "words": 45,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 15,
+   "buttons": 2
+  },
+  {
+   "i": 22,
+   "tag": "section",
+   "cls": "book-widget-wrap",
+   "top": 2069,
+   "height": 800,
+   "heading": "",
+   "words": 20,
+   "images": 0,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 3
+  },
+  {
+   "i": 23,
+   "tag": "div",
+   "cls": "rebuy-quick-view__collection-section",
+   "top": 2171,
+   "height": 141,
+   "heading": "",
+   "words": 11,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 24,
+   "tag": "div",
+   "cls": "rebuy-quick-view__search-term-section",
+   "top": 2332,
+   "height": 228,
+   "heading": "",
+   "words": 18,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 7,
+   "buttons": 0
+  },
+  {
+   "i": 25,
+   "tag": "div",
+   "cls": "rebuy-quick-view__product-section",
+   "top": 2580,
+   "height": 1117,
+   "heading": "",
+   "words": 105,
+   "images": 6,
+   "svgs": 12,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 6
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Blind Barber",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Explore Blind Barber Fragrance",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "A collection made for connection—each scent a different kind of chemistry",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Eau De Parfum - Glasshouse A Fragrance By Blind Barber X Standard Hotel",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Eau De Parfum",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "Eau De Parfum - Speakeasy",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Eau De Parfum",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "Eau De Parfum - Shinjuku Mood",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Eau De Parfum",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "Eau De Parfum - Only You, Babe",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Eau De Parfum",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "Discovery Set: Collection 1",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Eau De Parfum",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "Upgrade Your Grooming Routine",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Designed By Barbers",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Bryce Harper X Blind Barber",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Cuts, Shaves & Trims From The Best In The Biz. All shop services are accompanied by a complimentary cocktail.",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Wonder where that cocktail with your haircut came from? Explore past the barbershop for some dancing, bites and quality cocktails.",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "To celebrate our 10th year of business, we made a website to tell the Blind Barber story. VISIT THE SITE",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "What They Are Saying",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "WHO WE ARE",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "HELP",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "FOLLOW",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "JOIN OUR MAILING LIST",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "HERE'S WHAT'S IN YOUR CART",
+   "px": 14
+  }
+ ],
+ "nav": [
+  "WHO WE ARE",
+  "SHOP",
+  "VISIT",
+  "WATCH/LEARN",
+  "Blind Barber",
+  "My Account",
+  "Blind Barber Rewards",
+  "Get In Touch",
+  "Blind Barber App",
+  "FAQ",
+  "GIVING BACK",
+  "SUSTAINABILITY",
+  "REWARDS"
+ ],
+ "ctas": [
+  {
+   "text": "Skip to main content",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "8px",
+   "h": 63,
+   "above": true
+  },
+  {
+   "text": "Enable accessibility for low vision",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "8px",
+   "h": 63,
+   "above": true
+  },
+  {
+   "text": "Open the accessibility menu",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "8px",
+   "h": 63,
+   "above": true
+  },
+  {
+   "text": "Search the site",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(20, 20, 20)",
+   "radius": "0px",
+   "h": 60,
+   "above": true
+  },
+  {
+   "text": "BOOK APPOINTMENT",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(20, 20, 20)",
+   "radius": "0px",
+   "h": 14,
+   "above": true
+  },
+  {
+   "text": "CART (0)",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(20, 20, 20)",
+   "radius": "0px",
+   "h": 14,
+   "above": true
+  },
+  {
+   "text": "ADD - $98.00",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(20, 20, 20)",
+   "radius": "1px",
+   "h": 42,
+   "above": true
+  },
+  {
+   "text": "CURRENTLY SOLD OUT",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(20, 20, 20, 0.45)",
+   "radius": "1px",
+   "h": 42,
+   "above": true
+  },
+  {
+   "text": "ADD - $98.00",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(20, 20, 20)",
+   "radius": "1px",
+   "h": 42,
+   "above": true
+  },
+  {
+   "text": "ADD - $98.00",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(20, 20, 20)",
+   "radius": "1px",
+   "h": 42,
+   "above": true
+  },
+  {
+   "text": "ADD - $28.00",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(20, 20, 20)",
+   "radius": "1px",
+   "h": 42,
+   "above": true
+  },
+  {
+   "text": "SHOP NOW",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(20, 20, 20)",
+   "radius": "1px",
+   "h": 42,
+   "above": true
+  },
+  {
+   "text": "CHECK IT OUT",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(20, 20, 20)",
+   "radius": "1px",
+   "h": 42,
+   "above": true
+  },
+  {
+   "text": "SHOP BRYCE'S COLLECTION",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(20, 20, 20)",
+   "radius": "1px",
+   "h": 42,
+   "above": true
+  },
+  {
+   "text": "FIND A SHOP NEAR YOU",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(20, 20, 20)",
+   "radius": "1px",
+   "h": 42,
+   "above": false
+  },
+  {
+   "text": "FIND A BAR NEAR YOU",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(20, 20, 20)",
+   "radius": "1px",
+   "h": 42,
+   "above": false
+  },
+  {
+   "text": "SUBSCRIBE",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(20, 20, 20)",
+   "radius": "1px",
+   "h": 42,
+   "above": false
+  },
+  {
+   "text": "BECOME A RETAILER",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "1px",
+   "h": 42,
+   "above": false
+  },
+  {
+   "text": "BOOK BARBER APPOINTMENT",
+   "bg": "rgb(37, 41, 43)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "1px",
+   "h": 42,
+   "above": true
+  },
+  {
+   "text": "BOOK BARBER APPOINTMENT",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 17,
+   "above": true
+  },
+  {
+   "text": "Close Cart",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(20, 20, 20)",
+   "radius": "5px",
+   "h": 24,
+   "above": true
+  },
+  {
+   "text": "ADD",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(34, 34, 34)",
+   "radius": "0px",
+   "h": 41,
+   "above": true
+  },
+  {
+   "text": "ADD",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(34, 34, 34)",
+   "radius": "0px",
+   "h": 41,
+   "above": true
+  }
+ ],
+ "prices": [
+  "$45",
+  "$98.00",
+  "$28.00",
+  "$45.00",
+  "$24.00",
+  "$26.00"
+ ],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "hidden",
+     "name": "g",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "$fields",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "$list_fields",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "website_location",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "email",
+     "name": "email",
+     "ph": "Your email",
+     "label": "Subscribe",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "checkbox",
+     "name": "$consent",
+     "ph": "",
+     "label": "Email",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "checkbox",
+     "name": "$consent",
+     "ph": "",
+     "label": "Online advertisements",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "//manage.kmail-lists.com/subscriptions/subscribe"
+  },
+  {
+   "fields": [
+    {
+     "type": "text",
+     "name": "searchInput",
+     "ph": "Search for products",
+     "label": "Enter a Search Term",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": ""
+  }
+ ],
+ "images": {
+  "count": 41,
+  "withAlt": 25,
+  "lazy": 15,
+  "svgInline": 32,
+  "video": 1,
+  "sample": [
+   {
+    "src": "https://cdn.userway.org/widgetapp/images/body_wh.svg",
+    "w": 44,
+    "h": 44,
+    "alt": ""
+   },
+   {
+    "src": "https://blindbarber.com/cdn/shop/files/BB_Logo.svg?v=1775730684&width=300",
+    "w": 80,
+    "h": 69,
+    "alt": "Blind Barber"
+   },
+   {
+    "src": "https://blindbarber.com/cdn/shop/files/BB_Atmo_HairStyling_0570-web.jpg?format=webp&v=1796087690&width=1536",
+    "w": 1280,
+    "h": 720,
+    "alt": "Blind Barber "
+   },
+   {
+    "src": "https://blindbarber.com/cdn/shop/files/EauDeParfumGlasshouse-bottle.png?format=webp&v=1762451928&width=400",
+    "w": 246,
+    "h": 306,
+    "alt": "Eau De Parfum - Glasshouse a fragrance by Blind Barber x Standard Hotel by Blind"
+   },
+   {
+    "src": "https://blindbarber.com/cdn/shop/files/StandardxBB-1.png?format=webp&v=1774015736&width=400",
+    "w": 246,
+    "h": 306,
+    "alt": "Eau De Parfum - Glasshouse a fragrance by Blind Barber x Standard Hotel by Blind"
+   },
+   {
+    "src": "https://blindbarber.com/cdn/shop/files/EauDeParfumSpeakeasy-Packaging.png?format=webp&v=1757505385&width=400",
+    "w": 246,
+    "h": 306,
+    "alt": "Eau De Parfum - Speakeasy by Blind Barber"
+   },
+   {
+    "src": "https://blindbarber.com/cdn/shop/files/SpeakeasyNotes.png?format=webp&v=1770050601&width=400",
+    "w": 246,
+    "h": 306,
+    "alt": "Eau De Parfum - Speakeasy by Blind Barber"
+   },
+   {
+    "src": "https://blindbarber.com/cdn/shop/files/EauDeParfumShinjukuMood2745.png?format=webp&v=1757505403&width=400",
+    "w": 246,
+    "h": 306,
+    "alt": "Eau De Parfum - Shinjuku Mood by Blind Barber"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "MonumentGroteskRegular",
+  "headingPx": 16,
+  "headingWeight": "400",
+  "headingTransform": "none",
+  "body": "MonumentGroteskRegular",
+  "bodyPx": 12,
+  "mono": [
+   "MonumentGroteskSemiMono",
+   "MonumentGroteskMedium",
+   "MonumentGroteskRegular"
+  ],
+  "ratio": 1.3
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(20, 20, 20)",
+  "link": "rgb(20, 20, 20)",
+  "primaryCta": "rgb(255, 255, 255)"
+ },
+ "surface": {
+  "radii": [
+   "1px x13",
+   "8px x4",
+   "5px x1"
+  ],
+  "shadows": [
+   "rgba(0, 56, 255, 0.22) 0px 0px 0px 4px x3",
+   "rgba(55, 63, 71, 0.04) 0px 0px 0px 1px, rgba(55, 63, 71, 0.0 x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 128,
+  "cssAnimationRules": 95,
+  "keyframes": 109,
+  "keyframeNames": [
+   "shopify-rotator",
+   "shopify-dash",
+   "acceleratedCheckoutLoadingSkeleton",
+   "spin",
+   "spin",
+   "swiper-preloader-spin",
+   "nprogress-spinner",
+   "fadeMeInKlaviyo",
+   "Loading-spinner-xaWbs",
+   "routing-slideInFromRight-tVyLe",
+   "routing-slideOutToLeft-SvKrC",
+   "routing-slideInFromLeft-XeDnc"
+  ],
+  "transitionProps": [
+   "transform x27",
+   "none x25",
+   "all x23",
+   "opacity x20"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 15,
+  "libs": [
+   "Swiper"
+  ],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 8,
+  "hoverProbe": [
+   {
+    "el": "DIV.uai userway_dark",
+    "changes": {
+     "transform": [
+      "none",
+      "matrix(1.1, 0, 0, 1.1, 0, 0)"
+     ]
+    },
+    "transition": "0.1s"
+   },
+   {
+    "el": "ARTICLE.\n    homepage-hero\n    hero\n  ",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Eau De Parfum - Glasshouse A Fragrance B",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "ADD - $98.00",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(20, 20, 20)"
+     ],
+     "color": [
+      "rgb(20, 20, 20)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "0.25s"
+   },
+   {
+    "el": "Eau De Parfum - Speakeasy\nEau De Parfum\n",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "CURRENTLY SOLD OUT",
+    "changes": {
+     "color": [
+      "rgba(20, 20, 20, 0.45)",
+      "rgb(20, 20, 20)"
+     ],
+     "borderColor": [
+      "rgba(20, 20, 20, 0.25)",
+      "rgb(20, 20, 20)"
+     ]
+    },
+    "transition": "0.25s"
+   },
+   {
+    "el": "Eau De Parfum - Shinjuku Mood\nEau De Par",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Eau De Parfum - Only You, Babe\nEau De Pa",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 16,
+  "stickyBottom": true
+ }
+}

@@ -1,0 +1,2149 @@
+{
+ "url": "https://www.celebrityfitness.com/id/en",
+ "slug": "www-celebrityfitness-com-id-en",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Celebrity Fitness Indonesia | Premium Gym & Fitness Center",
+ "description": "Have fun and celebrate like a #star at Celebrity Fitness - the largest fitness network in Indonesia. All centre comes with exclusive exercise classes & new gym facilities. Join us now!  ",
+ "lang": "en",
+ "docHeight": 7867,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "",
+   "top": 2859,
+   "height": 96,
+   "heading": "",
+   "words": 28,
+   "images": 1,
+   "svgs": 6,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 11
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "component component-icon-text-section col-12 py-60p py-lg-75",
+   "top": 1062,
+   "height": 423,
+   "heading": "ALL-STAR ESSENTIALS",
+   "words": 75,
+   "images": 3,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 6,
+   "buttons": 1
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "component component-form-section col-12 initialized",
+   "top": 3580,
+   "height": 916,
+   "heading": "",
+   "words": 193,
+   "images": 6,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 1,
+   "buttons": 1
+  },
+  {
+   "i": 3,
+   "tag": "div",
+   "cls": "component component-benefit-section col-12",
+   "top": 3696,
+   "height": 683,
+   "heading": "",
+   "words": 81,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 1,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "div",
+   "cls": "benefit-section__card cf-card-bg p-20p text-white text-start",
+   "top": 3938,
+   "height": 366,
+   "heading": "",
+   "words": 51,
+   "images": 5,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "div",
+   "cls": "component component-mobile-app-download-section col-12 initi",
+   "top": 6020,
+   "height": 52,
+   "heading": "",
+   "words": 3,
+   "images": 2,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 6,
+   "tag": "footer",
+   "cls": "",
+   "top": 6913,
+   "height": 803,
+   "heading": "Membership",
+   "words": 252,
+   "images": 7,
+   "svgs": 23,
+   "bgImage": false,
+   "cards": 1,
+   "buttons": 9
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "ALL-STAR ESSENTIALS",
+   "px": 59
+  },
+  {
+   "tag": "h2",
+   "text": "FEATURED PROGRAMS",
+   "px": 59
+  },
+  {
+   "tag": "h3",
+   "text": "01",
+   "px": 34
+  },
+  {
+   "tag": "h3",
+   "text": "HYROX",
+   "px": 34
+  },
+  {
+   "tag": "h3",
+   "text": "02",
+   "px": 34
+  },
+  {
+   "tag": "h3",
+   "text": "BODYCOMBAT",
+   "px": 34
+  },
+  {
+   "tag": "h3",
+   "text": "03",
+   "px": 34
+  },
+  {
+   "tag": "h3",
+   "text": "BODYJAM",
+   "px": 34
+  },
+  {
+   "tag": "h3",
+   "text": "04",
+   "px": 34
+  },
+  {
+   "tag": "h3",
+   "text": "BODYPUMP",
+   "px": 34
+  },
+  {
+   "tag": "h3",
+   "text": "05",
+   "px": 34
+  },
+  {
+   "tag": "h3",
+   "text": "DNA CORE MOTION",
+   "px": 34
+  },
+  {
+   "tag": "h2",
+   "text": "WHAT MEMBERS THINK ABOUT US",
+   "px": 59
+  },
+  {
+   "tag": "h2",
+   "text": "FIND YOUR FITNESS CLUB NEARBY",
+   "px": 59
+  },
+  {
+   "tag": "h2",
+   "text": "CONVENIENCE AT YOUR FINGERTIPS",
+   "px": 59
+  },
+  {
+   "tag": "h2",
+   "text": "BOOK AHEAD TO GET GOING",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "SEAMLESS MEMBERSHIP MANAGEMENT",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "ALWAYS UP TO DATE",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "CHECK OUT OUR OTHER CLUBS",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "FOLLOW US ON INSTAGRAM",
+   "px": 59
+  }
+ ],
+ "nav": [
+  "here",
+  "MEMBERSHIP",
+  "PERSONAL TRAINING",
+  "PROGRAMS",
+  "HIGHLIGHTS",
+  "CAREERS",
+  "FREE TRIAL",
+  "TIMETABLE",
+  "CLUBS",
+  "PROFILE"
+ ],
+ "ctas": [
+  {
+   "text": "MEMBERSHIP",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 66,
+   "above": true
+  },
+  {
+   "text": "PERSONAL TRAINING",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 66,
+   "above": true
+  },
+  {
+   "text": "PROGRAMS",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 66,
+   "above": true
+  },
+  {
+   "text": "HIGHLIGHTS",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 66,
+   "above": true
+  },
+  {
+   "text": "CAREERS",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 66,
+   "above": true
+  },
+  {
+   "text": "FREE TRIAL",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 42,
+   "above": true
+  },
+  {
+   "text": "TIMETABLE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 66,
+   "above": true
+  },
+  {
+   "text": "CLUBS",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 66,
+   "above": true
+  },
+  {
+   "text": "PROFILE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 66,
+   "above": true
+  },
+  {
+   "text": "ID | EN",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 66,
+   "above": true
+  },
+  {
+   "text": "SEE OUR NEW CLUB",
+   "bg": "rgb(39, 253, 204)",
+   "color": "rgb(85, 0, 140)",
+   "radius": "50px",
+   "h": 64,
+   "above": true
+  },
+  {
+   "text": "Other Membership Options",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 24,
+   "above": true
+  },
+  {
+   "text": "JOIN US NOW",
+   "bg": "rgb(39, 253, 204)",
+   "color": "rgb(85, 0, 140)",
+   "radius": "50px",
+   "h": 64,
+   "above": true
+  },
+  {
+   "text": "CHECK OUR PROGRAMS",
+   "bg": "rgb(39, 253, 204)",
+   "color": "rgb(85, 0, 140)",
+   "radius": "50px",
+   "h": 64,
+   "above": true
+  },
+  {
+   "text": "CHECK IT OUT",
+   "bg": "rgb(39, 253, 204)",
+   "color": "rgb(85, 0, 140)",
+   "radius": "50px",
+   "h": 64,
+   "above": true
+  },
+  {
+   "text": "SUBMIT",
+   "bg": "rgb(39, 253, 204)",
+   "color": "rgb(85, 0, 140)",
+   "radius": "50px",
+   "h": 64,
+   "above": false
+  },
+  {
+   "text": "VIEW ALL CLUBS",
+   "bg": "rgb(39, 253, 204)",
+   "color": "rgb(85, 0, 140)",
+   "radius": "50px",
+   "h": 64,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.FormSessionId",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.IsSessionExpired",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "c91360c7-25bf-466e-8c1e-0dbb987836bd-GeneralFormConfiguration",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "__RequestVerificationToken",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "uid",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.FormItemId",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.PageItemId",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields.Index",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[ffdc2abd-0f72-416a-8478-de2d10019cad].ItemId",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[ffdc2abd-0f72-416a-8478-de2d10019cad].Value",
+     "ph": "Enter First Name",
+     "label": "FIRST NAME",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields.Index",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[139ad835-063a-48fa-bc2a-6f847e12a997].ItemId",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[139ad835-063a-48fa-bc2a-6f847e12a997].Value",
+     "ph": "Enter Last Name",
+     "label": "LAST NAME",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields.Index",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[44994343-e737-46c9-a6a3-0e5a42754b9d].ItemId",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "email",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[44994343-e737-46c9-a6a3-0e5a42754b9d].Value",
+     "ph": "example@gmail.com",
+     "label": "EMAIL ADDRESS",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields.Index",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[e98e0b89-f173-433c-9b66-ecc1cfeb36e1].ItemId",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "tel",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[e98e0b89-f173-433c-9b66-ecc1cfeb36e1].Value",
+     "ph": "1234567890",
+     "label": "Phone Number",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "tel",
+     "name": "",
+     "ph": "1234567890",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields.Index",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[f6b0c53e-9478-471a-a9e8-1e1b59ed9015].ItemId",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "select-one",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[f6b0c53e-9478-471a-a9e8-1e1b59ed9015].Value",
+     "ph": "",
+     "label": "Preferred Club",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "search",
+     "name": "fxb_00000000-0000-0000-0000-000000000000_Fields_f6b0c53e-9478-471a-a9e8-1e1b59ed9015__Value",
+     "ph": "Please select",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields.Index",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[fa8236ca-6fa6-4d67-b6e0-ce3ce7a83a7d].ItemId",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "select-one",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[fa8236ca-6fa6-4d67-b6e0-ce3ce7a83a7d].Value",
+     "ph": "",
+     "label": "Contact Hours",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "search",
+     "name": "fxb_00000000-0000-0000-0000-000000000000_Fields_fa8236ca-6fa6-4d67-b6e0-ce3ce7a83a7d__Value",
+     "ph": "Please select",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields.Index",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[52b24564-86f7-4b61-9049-5c00ae903867].ItemId",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "checkbox",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[52b24564-86f7-4b61-9049-5c00ae903867].Value",
+     "ph": "",
+     "label": "I've read and agree to the Terms and Dat",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[52b24564-86f7-4b61-9049-5c00ae903867].Value",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "submit",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.6de98adc-7514-4b3f-8bec-eab9f4427fba",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.NavigationButtons",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.6de98adc-7514-4b3f-8bec-eab9f4427fba",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields.Index",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[d4f586eb-9a00-41e2-810a-cf4a33856fe7].ItemId",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[d4f586eb-9a00-41e2-810a-cf4a33856fe7].Value",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields.Index",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[cfcd9a7f-f2d6-464b-a269-cde3e0d3b354].ItemId",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[cfcd9a7f-f2d6-464b-a269-cde3e0d3b354].Value",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields.Index",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[df3b29c7-aef3-4b46-9f6e-cec9d0d14a9a].ItemId",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[df3b29c7-aef3-4b46-9f6e-cec9d0d14a9a].Value",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields.Index",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[40847572-f875-4d2b-9c28-d0ba2ae262ba].ItemId",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[40847572-f875-4d2b-9c28-d0ba2ae262ba].Value",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields.Index",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[ba1dfb0a-0012-4252-8b70-fd2771b33ae0].ItemId",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[ba1dfb0a-0012-4252-8b70-fd2771b33ae0].Value",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields.Index",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[5a43007f-3df3-4eac-b1fb-aa3e646d07fa].ItemId",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[5a43007f-3df3-4eac-b1fb-aa3e646d07fa].Value",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields.Index",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[c972ad97-8ad3-45b4-9c83-3d768c827635].ItemId",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[c972ad97-8ad3-45b4-9c83-3d768c827635].Value",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields.Index",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[f0f005c7-d2b6-4a51-8d61-0681d58c0ff3].ItemId",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[f0f005c7-d2b6-4a51-8d61-0681d58c0ff3].Value",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields.Index",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[bc09b3e1-f269-42af-8071-3fed55893076].ItemId",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[bc09b3e1-f269-42af-8071-3fed55893076].Value",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields.Index",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[ca52c513-92e9-4ff9-bd2a-bb3b8fb88b37].ItemId",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[ca52c513-92e9-4ff9-bd2a-bb3b8fb88b37].Value",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields.Index",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[41807042-714f-4707-b45e-192a9b88dc5e].ItemId",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[41807042-714f-4707-b45e-192a9b88dc5e].Value",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields.Index",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[7c37491d-2284-4433-807b-8db9c3bb552a].ItemId",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[7c37491d-2284-4433-807b-8db9c3bb552a].Value",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields.Index",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[d6baa878-1d6a-435f-a939-8dc9bb92b970].ItemId",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[d6baa878-1d6a-435f-a939-8dc9bb92b970].Value",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields.Index",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[0e11fa06-2195-4342-a45b-e7ba93fe76fe].ItemId",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[0e11fa06-2195-4342-a45b-e7ba93fe76fe].Value",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields.Index",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[078a1de8-0b6a-4fe1-9c15-fb87ae9258b7].ItemId",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[078a1de8-0b6a-4fe1-9c15-fb87ae9258b7].Value",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields.Index",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[4e741192-aba8-46e5-823e-3c51164eadfc].ItemId",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[4e741192-aba8-46e5-823e-3c51164eadfc].Value",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields.Index",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[332c99a9-5ddb-4cf8-a5f4-6cfb629e9d4a].ItemId",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[332c99a9-5ddb-4cf8-a5f4-6cfb629e9d4a].Value",
+     "ph": " ",
+     "label": "APPIEREVENT",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "/id/en?sc_site=CF%20CD%20Indonesia%20English"
+  },
+  {
+   "fields": [
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.FormSessionId",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.IsSessionExpired",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "b08893b7-a285-4c95-822c-3db9996349d7-GeneralFormConfiguration",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "__RequestVerificationToken",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "uid",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.FormItemId",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.PageItemId",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields.Index",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[06e3adb3-abf8-4ec0-91b4-d677a6f67244].ItemId",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "email",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[06e3adb3-abf8-4ec0-91b4-d677a6f67244].Value",
+     "ph": "example@gmail.com",
+     "label": "EMAIL ADDRESS",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields.Index",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[5427fc73-02fe-466a-9762-e1b9d607825a].ItemId",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "checkbox",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[5427fc73-02fe-466a-9762-e1b9d607825a].Value",
+     "ph": "",
+     "label": "Are you an existing customer?",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[5427fc73-02fe-466a-9762-e1b9d607825a].Value",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "submit",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.541384a9-e594-40cf-ad0c-5a41085aa612",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.NavigationButtons",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.541384a9-e594-40cf-ad0c-5a41085aa612",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields.Index",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[d5951fac-d939-4dde-ac21-e312ceb1fe18].ItemId",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[d5951fac-d939-4dde-ac21-e312ceb1fe18].Value",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields.Index",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[9c4a7567-c0ad-4691-b5c6-4bffccb1cbba].ItemId",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[9c4a7567-c0ad-4691-b5c6-4bffccb1cbba].Value",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields.Index",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[711862a8-463a-410e-91ce-c69dfeb9cf17].ItemId",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[711862a8-463a-410e-91ce-c69dfeb9cf17].Value",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields.Index",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[22499dd8-4073-463d-a95d-dd7b897ccc21].ItemId",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[22499dd8-4073-463d-a95d-dd7b897ccc21].Value",
+     "ph": " ",
+     "label": "APPIEREVENT",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "/id/en?sc_site=CF%20CD%20Indonesia%20English"
+  },
+  {
+   "fields": [
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.FormSessionId",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.IsSessionExpired",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "91316da4-e38b-4d9f-85c9-99fcad2bc72f-GeneralFormConfiguration",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "__RequestVerificationToken",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "uid",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.FormItemId",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.PageItemId",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields.Index",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[d3c8a3a9-82e2-4c47-ade5-9a39d1322cc2].ItemId",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[d3c8a3a9-82e2-4c47-ade5-9a39d1322cc2].Value",
+     "ph": "Enter First Name",
+     "label": "FIRST NAME",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields.Index",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[43191a6b-5837-4de6-bbb9-3c977c9c6c0c].ItemId",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[43191a6b-5837-4de6-bbb9-3c977c9c6c0c].Value",
+     "ph": "Enter Last Name",
+     "label": "LAST NAME",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields.Index",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[e7f5e489-b679-401e-a6e5-ab38c48bc980].ItemId",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "email",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[e7f5e489-b679-401e-a6e5-ab38c48bc980].Value",
+     "ph": "example@gmail.com",
+     "label": "EMAIL ADDRESS",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields.Index",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[d21dbdb8-d452-4bf1-826a-1a83a9901969].ItemId",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "tel",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[d21dbdb8-d452-4bf1-826a-1a83a9901969].Value",
+     "ph": "1234567890",
+     "label": "Phone Number",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "tel",
+     "name": "",
+     "ph": "1234567890",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields.Index",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[bfa872db-9156-4ec9-8719-0a982901d3c9].ItemId",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "select-one",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[bfa872db-9156-4ec9-8719-0a982901d3c9].Value",
+     "ph": "",
+     "label": "Preferred Club",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "search",
+     "name": "fxb_00000000-0000-0000-0000-000000000000_Fields_bfa872db-9156-4ec9-8719-0a982901d3c9__Value",
+     "ph": "Please select",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields.Index",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[bb8a79c6-7453-4577-ad0c-62966bfa7aa4].ItemId",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "select-one",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[bb8a79c6-7453-4577-ad0c-62966bfa7aa4].Value",
+     "ph": "",
+     "label": "Contact Hours",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "search",
+     "name": "fxb_00000000-0000-0000-0000-000000000000_Fields_bb8a79c6-7453-4577-ad0c-62966bfa7aa4__Value",
+     "ph": "Please select",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields.Index",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[696531ca-872e-4b78-83c3-17fd6b66d872].ItemId",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "checkbox",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[696531ca-872e-4b78-83c3-17fd6b66d872].Value",
+     "ph": "",
+     "label": "I've read and agree to the Terms and Dat",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[696531ca-872e-4b78-83c3-17fd6b66d872].Value",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "submit",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.2556743a-79ce-480d-a28d-5c926e3e6af5",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.NavigationButtons",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.2556743a-79ce-480d-a28d-5c926e3e6af5",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields.Index",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[ad007223-78d8-4de0-90c4-04aef9f54bb4].ItemId",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[ad007223-78d8-4de0-90c4-04aef9f54bb4].Value",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields.Index",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[c774c2f0-6bde-41fa-8d5a-e6184e617d96].ItemId",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[c774c2f0-6bde-41fa-8d5a-e6184e617d96].Value",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields.Index",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[78173787-28aa-4b9b-a0b8-2b52091feb7c].ItemId",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[78173787-28aa-4b9b-a0b8-2b52091feb7c].Value",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields.Index",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[4f4bb45b-b1e2-412d-aa7e-e1d1ad213041].ItemId",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[4f4bb45b-b1e2-412d-aa7e-e1d1ad213041].Value",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields.Index",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[9c567bef-7a7e-4b34-b99f-6d26bce5fa78].ItemId",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[9c567bef-7a7e-4b34-b99f-6d26bce5fa78].Value",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields.Index",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[b8695f3e-6114-4881-b58c-0697844fbbbe].ItemId",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[b8695f3e-6114-4881-b58c-0697844fbbbe].Value",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields.Index",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[ce2c925c-30ee-4871-af24-564866aa0734].ItemId",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[ce2c925c-30ee-4871-af24-564866aa0734].Value",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields.Index",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[ab121018-8c21-48ac-91d5-a2384a9908d7].ItemId",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[ab121018-8c21-48ac-91d5-a2384a9908d7].Value",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields.Index",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[d367ea50-7fad-4250-bacf-f89f8e909e83].ItemId",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[d367ea50-7fad-4250-bacf-f89f8e909e83].Value",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields.Index",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[00e355d2-50bc-4d1d-8c7d-b5909921ba53].ItemId",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[00e355d2-50bc-4d1d-8c7d-b5909921ba53].Value",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields.Index",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[4dcbf159-33f0-4c0b-b43b-503c46fa0f63].ItemId",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[4dcbf159-33f0-4c0b-b43b-503c46fa0f63].Value",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields.Index",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[4a9c83bb-bce9-46e4-9f08-d7de94349425].ItemId",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[4a9c83bb-bce9-46e4-9f08-d7de94349425].Value",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields.Index",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[b4ed6d66-5485-4513-9529-cda966a0afa2].ItemId",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[b4ed6d66-5485-4513-9529-cda966a0afa2].Value",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields.Index",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[c1e0bd24-9b49-4b70-a9c7-5892a84a3f3e].ItemId",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[c1e0bd24-9b49-4b70-a9c7-5892a84a3f3e].Value",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields.Index",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[1c7d6955-09b9-431b-8c3d-2f25ab3d862d].ItemId",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[1c7d6955-09b9-431b-8c3d-2f25ab3d862d].Value",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields.Index",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[6d02e80b-f7c7-4a23-a7fc-116c48b95a8d].ItemId",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[6d02e80b-f7c7-4a23-a7fc-116c48b95a8d].Value",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields.Index",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[dc1d7f18-e4f9-4298-acd6-7bcc95c7bdaa].ItemId",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "fxb.00000000-0000-0000-0000-000000000000.Fields[dc1d7f18-e4f9-4298-acd6-7bcc95c7bdaa].Value",
+     "ph": " ",
+     "label": "APPIEREVENT",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "/id/en?sc_site=CF%20CD%20Indonesia%20English"
+  }
+ ],
+ "images": {
+  "count": 52,
+  "withAlt": 11,
+  "lazy": 0,
+  "svgInline": 80,
+  "video": 2,
+  "sample": [
+   {
+    "src": "https://www.celebrityfitness.com/id/en/-/media/project/evolution-wellness/celebrity-fitness/shared/base/logos/cf-logo/cf-svg-logo-white.svg?",
+    "w": 90,
+    "h": 32,
+    "alt": "Celebrity Fitness Logo"
+   },
+   {
+    "src": "https://www.celebrityfitness.com/id/en/-/media/project/evolution-wellness/celebrity-fitness/indonesia/clubs-id/mall-of-indonesia/ewh04911jpg",
+    "w": 1280,
+    "h": 600,
+    "alt": ""
+   },
+   {
+    "src": "https://www.celebrityfitness.com/id/en/-/media/project/evolution-wellness/celebrity-fitness/shared/fitpass/fitpass_0001_cycling_13/reformer/",
+    "w": 355,
+    "h": 250,
+    "alt": ""
+   },
+   {
+    "src": "https://www.celebrityfitness.com/id/en/-/media/project/evolution-wellness/celebrity-fitness/indonesia/home-page/id-fitpass/fitpass_hero-bann",
+    "w": 355,
+    "h": 250,
+    "alt": ""
+   },
+   {
+    "src": "https://www.celebrityfitness.com/id/en/-/media/project/evolution-wellness/celebrity-fitness/indonesia/home-page/pt-goal/pt-goal_desktop/pers",
+    "w": 355,
+    "h": 250,
+    "alt": ""
+   },
+   {
+    "src": "https://www.celebrityfitness.com/id/en/-/media/project/evolution-wellness/celebrity-fitness/indonesia/home-page/icon-community.png?extension",
+    "w": 48,
+    "h": 48,
+    "alt": "community"
+   },
+   {
+    "src": "https://www.celebrityfitness.com/id/en/-/media/project/evolution-wellness/celebrity-fitness/indonesia/home-page/icon-treatment.png?extension",
+    "w": 48,
+    "h": 48,
+    "alt": "layer"
+   },
+   {
+    "src": "https://www.celebrityfitness.com/id/en/-/media/project/evolution-wellness/celebrity-fitness/indonesia/home-page/icon-badge.png?extension=web",
+    "w": 48,
+    "h": 48,
+    "alt": "badge"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Proxima Nova Condensed",
+  "headingPx": 40,
+  "headingWeight": "500",
+  "headingTransform": "none",
+  "body": "Proxima Nova Condensed",
+  "bodyPx": 16,
+  "mono": [
+   "Cera Stencil Pro",
+   "Proxima Nova Condensed"
+  ],
+  "ratio": 2.5
+ },
+ "colors": {
+  "bodyBg": "rgb(30, 0, 50)",
+  "bodyText": "rgb(19, 19, 19)",
+  "link": "rgb(255, 255, 255)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "50px x20",
+   "10px x20",
+   "100% x6",
+   "6px x3"
+  ],
+  "shadows": [
+   "rgba(255, 255, 255, 0.03) 0px 0px 20px 2px inset x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 161,
+  "cssAnimationRules": 28,
+  "keyframes": 27,
+  "keyframeNames": [
+   "placeholder-glow",
+   "placeholder-wave",
+   "rotator",
+   "colors",
+   "dash",
+   "gradient-text-animation",
+   "blob-move-horizontal-default",
+   "swiper-preloader-spin",
+   "spin",
+   "blob-move-horizontal",
+   "blob-move-vertical",
+   "blob-move-rotate"
+  ],
+  "transitionProps": [
+   "transform x48",
+   "opacity x38",
+   "none x24",
+   "color x16"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 1,
+  "stickyElements": 1,
+  "scrollRevealElements": 28,
+  "hoverProbe": [
+   {
+    "el": "Get Offer",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Not Interested",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 28,
+  "stickyBottom": true
+ }
+}

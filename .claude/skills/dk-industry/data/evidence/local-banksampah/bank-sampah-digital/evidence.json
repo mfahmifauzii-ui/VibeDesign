@@ -1,0 +1,568 @@
+{
+ "url": "https://banksampahdigital.com",
+ "slug": "banksampahdigital-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Bank Sampah Digital – Mulai Dari Kita",
+ "description": "",
+ "lang": "id",
+ "docHeight": 8547,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "elementor elementor-47 elementor-location-header",
+   "top": 0,
+   "height": 170,
+   "heading": "",
+   "words": 7,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 6,
+   "buttons": 3
+  },
+  {
+   "i": 1,
+   "tag": "header",
+   "cls": "eael-entry-header",
+   "top": 6924,
+   "height": 91,
+   "heading": "Kelola Sampah untuk Pendidikan: Bank Sampah Digital Bersama PT Multielok Cosmetic Salurkan Sedekah Sampah dan Santunan C",
+   "words": 18,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "header",
+   "cls": "eael-entry-header",
+   "top": 6924,
+   "height": 73,
+   "heading": "Kolaborasi Multipihak : Bank Sampah Digital Berperan Aktif dalam Percepatan Target SDG’s Banten Tahun 2026.",
+   "words": 15,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "header",
+   "cls": "eael-entry-header",
+   "top": 6924,
+   "height": 73,
+   "heading": "Wujudkan Lingkungan Asri, Bank Sampah Digital Dukung PT PELINDO Regional 2 Banten Gelar Sosialisasi Pengelolaan Sampah O",
+   "words": 17,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "header",
+   "cls": "eael-entry-header",
+   "top": 6924,
+   "height": 73,
+   "heading": "Dari Kantor untuk Bumi: Astra Infra Tol Tangerang Merak Kumpulkan 322 Kg Sampah Bersama Bank Sampah Digital.",
+   "words": 17,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "footer",
+   "cls": "elementor elementor-45 elementor-location-footer",
+   "top": 7768,
+   "height": 779,
+   "heading": "",
+   "words": 58,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 9,
+   "buttons": 1
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "Cara Kreatif Mengelola Sampah Mulai Dari Rumah Kita Sendiri",
+   "px": 72
+  },
+  {
+   "tag": "h2",
+   "text": "Visi kami terciptanya lingkungan yang lestari dan masyarakat sejahtera tahun 2045",
+   "px": 39
+  },
+  {
+   "tag": "h2",
+   "text": "265.729",
+   "px": 45
+  },
+  {
+   "tag": "h2",
+   "text": "55.765",
+   "px": 45
+  },
+  {
+   "tag": "h2",
+   "text": "69.332",
+   "px": 45
+  },
+  {
+   "tag": "h2",
+   "text": "42.754",
+   "px": 45
+  },
+  {
+   "tag": "h2",
+   "text": "352.771",
+   "px": 45
+  },
+  {
+   "tag": "h3",
+   "text": "BANK SAMPAH",
+   "px": 23
+  },
+  {
+   "tag": "h3",
+   "text": "RUMAH EDUKASI",
+   "px": 23
+  },
+  {
+   "tag": "h3",
+   "text": "BSD MART",
+   "px": 23
+  },
+  {
+   "tag": "h3",
+   "text": "OZON",
+   "px": 23
+  },
+  {
+   "tag": "h3",
+   "text": "PBB SAMPAH",
+   "px": 23
+  },
+  {
+   "tag": "h3",
+   "text": "LUMBUNG PANGAN",
+   "px": 23
+  },
+  {
+   "tag": "h3",
+   "text": "SEDEKAH SAMPAH",
+   "px": 23
+  },
+  {
+   "tag": "h3",
+   "text": "WIRAWASTE",
+   "px": 23
+  },
+  {
+   "tag": "h3",
+   "text": "MUB",
+   "px": 23
+  },
+  {
+   "tag": "h3",
+   "text": "BPJS SAMPAH",
+   "px": 23
+  },
+  {
+   "tag": "h2",
+   "text": "Sebuah Upaya untuk Akhiri Sampah",
+   "px": 37
+  },
+  {
+   "tag": "h3",
+   "text": "Untuk Nasabah",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Untuk Kedai/Bisnis/UMKM",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Untuk Perusahaan/Instansi",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Kami Anggota Dari",
+   "px": 37
+  },
+  {
+   "tag": "h2",
+   "text": "Mitra Swasta",
+   "px": 37
+  },
+  {
+   "tag": "h2",
+   "text": "Mitra Pemerintah",
+   "px": 37
+  },
+  {
+   "tag": "h2",
+   "text": "Mitra Kampus",
+   "px": 37
+  },
+  {
+   "tag": "h2",
+   "text": "Artikel/Berita",
+   "px": 37
+  },
+  {
+   "tag": "h2",
+   "text": "Kelola Sampah untuk Pendidikan: Bank Sampah Digital Bersama PT Multielok Cosmetic Salurkan Sedekah Sampah dan Santunan CSR Pendidikan",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "Kolaborasi Multipihak : Bank Sampah Digital Berperan Aktif dalam Percepatan Target SDG’s Banten Tahun 2026.",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "Wujudkan Lingkungan Asri, Bank Sampah Digital Dukung PT PELINDO Regional 2 Banten Gelar Sosialisasi Pengelolaan Sampah Organik.",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "Dari Kantor untuk Bumi: Astra Infra Tol Tangerang Merak Kumpulkan 322 Kg Sampah Bersama Bank Sampah Digital.",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "Kegiatan Bank Sampah Digital",
+   "px": 37
+  }
+ ],
+ "nav": [
+  "Tentang Kami",
+  "Aktivitas",
+  "Seputar Sampah",
+  "Kunjungan",
+  "Hotline",
+  "Kelola Sampah untuk Pendidikan: Bank Sam",
+  "Kolaborasi Multipihak : Bank Sampah Digi",
+  "Wujudkan Lingkungan Asri, Bank Sampah Di",
+  "Dari Kantor untuk Bumi: Astra Infra Tol "
+ ],
+ "ctas": [
+  {
+   "text": "Hotline",
+   "bg": "rgb(255, 218, 43)",
+   "color": "rgb(29, 36, 51)",
+   "radius": "30px",
+   "h": 50,
+   "above": true
+  },
+  {
+   "text": "Gali Lebih Dalam",
+   "bg": "rgb(103, 222, 164)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "20px",
+   "h": 46,
+   "above": true
+  },
+  {
+   "text": "Cari Tau Yuk",
+   "bg": "rgb(92, 181, 126)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "20px",
+   "h": 45,
+   "above": true
+  },
+  {
+   "text": "Cari Tau Yuk",
+   "bg": "rgb(92, 181, 126)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "20px",
+   "h": 45,
+   "above": true
+  },
+  {
+   "text": "Cari Tau Yuk",
+   "bg": "rgb(92, 181, 126)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "20px",
+   "h": 45,
+   "above": true
+  },
+  {
+   "text": "Load More",
+   "bg": "rgb(203, 203, 203)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "20px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Mulai Menabung",
+   "bg": "rgb(255, 196, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "20px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": ".chaty-sts1{fill:#FFFFFF;}",
+   "bg": "rgb(255, 96, 96)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50%",
+   "h": 54,
+   "above": true
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 101,
+  "withAlt": 38,
+  "lazy": 61,
+  "svgInline": 8,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://banksampahdigital.com/wp-content/uploads/2023/10/cropped-Logo-aa.png",
+    "w": 183,
+    "h": 51,
+    "alt": ""
+   },
+   {
+    "src": "https://banksampahdigital.com/wp-content/uploads/2023/05/bsd_bersama.jpg",
+    "w": 333,
+    "h": 333,
+    "alt": ""
+   },
+   {
+    "src": "https://banksampahdigital.com/wp-content/uploads/2023/05/foto-barengan.jpg",
+    "w": 367,
+    "h": 233,
+    "alt": ""
+   },
+   {
+    "src": "https://banksampahdigital.com/wp-content/uploads/2023/05/kopi.jpg",
+    "w": 367,
+    "h": 233,
+    "alt": ""
+   },
+   {
+    "src": "https://banksampahdigital.com/wp-content/uploads/2023/05/foto-perusahaan.jpg",
+    "w": 367,
+    "h": 233,
+    "alt": ""
+   },
+   {
+    "src": "https://banksampahdigital.com/wp-content/uploads/2023/05/adupi_logo_bsd.jpg",
+    "w": 227,
+    "h": 227,
+    "alt": ""
+   },
+   {
+    "src": "https://banksampahdigital.com/wp-content/uploads/2023/05/asobsi.jpg",
+    "w": 227,
+    "h": 227,
+    "alt": ""
+   },
+   {
+    "src": "https://banksampahdigital.com/wp-content/uploads/2023/05/simba-klhk.jpg",
+    "w": 227,
+    "h": 227,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Poppins",
+  "headingPx": 72,
+  "headingWeight": "500",
+  "headingTransform": "capitalize",
+  "body": "-apple-system",
+  "bodyPx": 24,
+  "mono": [],
+  "ratio": 3
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(51, 65, 85)",
+  "link": "rgb(4, 107, 210)",
+  "primaryCta": "rgb(255, 218, 43)"
+ },
+ "surface": {
+  "radii": [
+   "20px x13",
+   "15px x4",
+   "50% x4",
+   "30px x2"
+  ],
+  "shadows": [
+   "rgba(255, 218, 43, 0.3) -10px 20px 40px 0px x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 148,
+  "cssAnimationRules": 30,
+  "keyframes": 588,
+  "keyframeNames": [
+   "tooltips-vert",
+   "tooltips-horz",
+   "chaty-animation-shockwave",
+   "chaty-animation-shockwave",
+   "chaty-animation-blink",
+   "chaty-animation-blink",
+   "chaty-animation-pulse",
+   "chaty-animation-pulse",
+   "chaty-animation-sheen",
+   "chaty-animation-fade",
+   "chaty-animation-spin",
+   "chaty-animation-bounce"
+  ],
+  "transitionProps": [
+   "all x94",
+   "transform x14",
+   "opacity x12",
+   "none x7"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 3,
+  "libs": [
+   "Swiper"
+  ],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 2,
+  "hoverProbe": [
+   {
+    "el": "Aktivitas",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgba(62, 205, 155, 1)"
+     ],
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(255, 255, 255)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "0.4s"
+   },
+   {
+    "el": "Seputar Sampah",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgba(62, 205, 155, 1)"
+     ],
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(255, 255, 255)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "0.4s"
+   },
+   {
+    "el": "Kunjungan",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgba(62, 205, 155, 1)"
+     ],
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(255, 255, 255)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "0.4s"
+   },
+   {
+    "el": "Hotline",
+    "changes": {
+     "boxShadow": [
+      "rgba(255, 218, 43, 0.3) -10px 20px 40px 0px",
+      "rgba(14, 71, 192, 0.3) -15px 20px 40px 0px"
+     ],
+     "backgroundColor": [
+      "rgb(255, 218, 43)",
+      "rgb(62, 183, 139)"
+     ],
+     "color": [
+      "rgb(29, 36, 51)",
+      "rgb(255, 255, 255)"
+     ],
+     "borderColor": [
+      "rgb(4, 107, 210)",
+      "rgb(4, 92, 180)"
+     ]
+    },
+    "transition": "0.3s"
+   },
+   {
+    "el": "Gali Lebih Dalam",
+    "changes": {
+     "borderColor": [
+      "rgb(4, 107, 210)",
+      "rgb(4, 92, 180)"
+     ]
+    },
+    "transition": "0.3s"
+   },
+   {
+    "el": "Cari Tau Yuk",
+    "changes": {
+     "backgroundColor": [
+      "rgb(92, 181, 126)",
+      "rgb(240, 187, 36)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(37, 117, 252)"
+     ]
+    },
+    "transition": "0.4s"
+   },
+   {
+    "el": "Kelola Sampah untuk Pendidikan: Bank Sam",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Kolaborasi Multipihak : Bank Sampah Digi",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 15,
+  "stickyBottom": false
+ }
+}

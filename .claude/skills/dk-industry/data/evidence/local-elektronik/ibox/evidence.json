@@ -1,0 +1,422 @@
+{
+ "url": "https://ibox.co.id",
+ "slug": "ibox-co-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "iBox Official Store - Apple Authorized Reseller Indonesia | iBox Online Store",
+ "description": "Temukan Produk Apple Authorized Reseller Indonesia Original & Garansi Resmi di iBox! Belanja iPhone, iPad, Apple Watch, Mac Gratis Ongkir!",
+ "lang": "id",
+ "docHeight": 7014,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "flex flex-row items-center justify-start w-full max-w-dvw bg",
+   "top": 0,
+   "height": 36,
+   "heading": "",
+   "words": 36,
+   "images": 0,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "flex flex-col items-start justify-center xxxs:box-content xl",
+   "top": 36,
+   "height": 160,
+   "heading": "Keranjangmu kosong",
+   "words": 16,
+   "images": 0,
+   "svgs": 7,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 17
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "min-h-screen xxxs:hidden [@media(min-width:1023px)]:block",
+   "top": 196,
+   "height": 5610,
+   "heading": "",
+   "words": 671,
+   "images": 57,
+   "svgs": 8,
+   "bgImage": false,
+   "cards": 36,
+   "buttons": 54
+  },
+  {
+   "i": 3,
+   "tag": "div",
+   "cls": "",
+   "top": 5830,
+   "height": 1184,
+   "heading": "",
+   "words": 115,
+   "images": 14,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [],
+ "nav": [],
+ "ctas": [
+  {
+   "text": "Pilih toko",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(18, 18, 18, 0.75)",
+   "radius": "0px",
+   "h": 24,
+   "above": true
+  },
+  {
+   "text": "Mac",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(18, 18, 18, 0.75)",
+   "radius": "0px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "iPad",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(18, 18, 18, 0.75)",
+   "radius": "0px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "iPhone",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(18, 18, 18, 0.75)",
+   "radius": "0px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "Watch",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(18, 18, 18, 0.75)",
+   "radius": "0px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "Music",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(18, 18, 18, 0.75)",
+   "radius": "0px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "Aksesori",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(18, 18, 18, 0.75)",
+   "radius": "0px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "Layanan",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(18, 18, 18, 0.75)",
+   "radius": "0px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "Event & Promo",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(18, 18, 18, 0.75)",
+   "radius": "0px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "Bisnis",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(18, 18, 18, 0.75)",
+   "radius": "0px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "Edukasi",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(18, 18, 18, 0.75)",
+   "radius": "0px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "Members",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(18, 18, 18, 0.75)",
+   "radius": "0px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "Beli sekarang",
+   "bg": "rgb(0, 113, 227)",
+   "color": "rgb(18, 18, 18)",
+   "radius": "32px",
+   "h": 52,
+   "above": false
+  },
+  {
+   "text": "Beli sekarang",
+   "bg": "rgb(0, 113, 227)",
+   "color": "rgb(18, 18, 18)",
+   "radius": "32px",
+   "h": 52,
+   "above": false
+  },
+  {
+   "text": "Beli sekarang",
+   "bg": "rgb(0, 113, 227)",
+   "color": "rgb(18, 18, 18)",
+   "radius": "32px",
+   "h": 52,
+   "above": false
+  },
+  {
+   "text": "Beli sekarang",
+   "bg": "rgb(0, 113, 227)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "32px",
+   "h": 52,
+   "above": false
+  },
+  {
+   "text": "Beli sekarang",
+   "bg": "rgb(0, 113, 227)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "32px",
+   "h": 52,
+   "above": false
+  }
+ ],
+ "prices": [
+  "Rp11 juta",
+  "Rp8 juta",
+  "Rp4 juta",
+  "Rp3 juta",
+  "Rp2 juta",
+  "Rp200 ribu",
+  "Rp400 ribu",
+  "Rp27.499.000.",
+  "Rp46.499.000",
+  "Rp8.099.000",
+  "Rp16.599.000",
+  "Rp2.679.000",
+  "Rp17.999.000",
+  "Rp49.499.000",
+  "Rp27.499.000",
+  "Rp 26.499.000",
+  "Rp 24.999.000",
+  "Rp 32.999.000",
+  "Rp 31.499.000",
+  "Rp 38.999.000"
+ ],
+ "forms": [],
+ "images": {
+  "count": 71,
+  "withAlt": 30,
+  "lazy": 28,
+  "svgInline": 17,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://ibox.co.id/_next/image?url=https%3A%2F%2Fstorage.googleapis.com%2Feraspacelink%2Fpmp%2Fproduction%2Fbanners%2Fimages%2F493e52da-6c94",
+    "w": 1280,
+    "h": 407,
+    "alt": "iBox - 5eason of gifting Desktop"
+   },
+   {
+    "src": "https://ibox.co.id/_next/image?url=https%3A%2F%2Fstorage.googleapis.com%2Feraspacelink%2Fpmp%2Fproduction%2Fbanners%2Fimages%2F4HUnBlG1kZYAi",
+    "w": 1280,
+    "h": 407,
+    "alt": "iBox First Selling iPhone Duo - Desktop"
+   },
+   {
+    "src": "https://ibox.co.id/_next/image?url=https%3A%2F%2Fstorage.googleapis.com%2Feraspacelink%2Fpmp%2Fproduction%2Fbanners%2Fimages%2FfmRRA72Ce7SMq",
+    "w": 1280,
+    "h": 407,
+    "alt": "iBox First Selling iPhone 18 Pro Series - Desktop"
+   },
+   {
+    "src": "https://ibox.co.id/_next/image?url=https%3A%2F%2Fstorage.googleapis.com%2Feraspacelink%2Fpmp%2Fproduction%2Fbanners%2Fimages%2FbVjEouhtKWd4b",
+    "w": 1280,
+    "h": 407,
+    "alt": "iBox Promo Gratis Proteksi 12 Bulan - Desktop"
+   },
+   {
+    "src": "https://bim4s4kti.eraspace.com/media/wysiwyg/berbagai_produk_apple.png",
+    "w": 92,
+    "h": 60,
+    "alt": ""
+   },
+   {
+    "src": "https://bim4s4kti.eraspace.com/media/wysiwyg/berbagai_produk_apple_iphone_duo.png",
+    "w": 92,
+    "h": 60,
+    "alt": ""
+   },
+   {
+    "src": "https://bim4s4kti.eraspace.com/media/wysiwyg/berbagai-produk-apple-ipad.png",
+    "w": 92,
+    "h": 60,
+    "alt": ""
+   },
+   {
+    "src": "https://bim4s4kti.eraspace.com/media/wysiwyg/watch.jpg",
+    "w": 92,
+    "h": 60,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "SFPro",
+  "headingPx": 18,
+  "headingWeight": "600",
+  "headingTransform": "none",
+  "body": "SFPro",
+  "bodyPx": 12,
+  "mono": [],
+  "ratio": 1.5
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(217, 217, 217)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "32px x27",
+   "9999px x4"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 17,
+  "cssAnimationRules": 11,
+  "keyframes": 8,
+  "keyframeNames": [
+   "pulse",
+   "spin",
+   "enter",
+   "exit",
+   "channel-3d-product-viewer_spinner",
+   "fadeIn",
+   "fadeOut",
+   "fadeInUp"
+  ],
+  "transitionProps": [
+   "background-color x7",
+   "color x6",
+   "border-color x6",
+   "opacity x6"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 2,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 1,
+  "hoverProbe": [
+   {
+    "el": "Pilih toko",
+    "changes": {
+     "textDecorationLine": [
+      "none",
+      "underline"
+     ]
+    },
+    "transition": "0.15s cubic-bezier(0.4, 0, 0.2, 1)"
+   },
+   {
+    "el": "BUTTON.whitespace-nowrap focus-visibl",
+    "changes": {},
+    "transition": "0.15s cubic-bezier(0.4, 0, 0.2, 1)"
+   },
+   {
+    "el": "iPhone",
+    "changes": {
+     "textDecorationLine": [
+      "none",
+      "underline"
+     ]
+    },
+    "transition": "0.15s cubic-bezier(0.4, 0, 0.2, 1)"
+   },
+   {
+    "el": "Watch",
+    "changes": {
+     "textDecorationLine": [
+      "none",
+      "underline"
+     ]
+    },
+    "transition": "0.15s cubic-bezier(0.4, 0, 0.2, 1)"
+   },
+   {
+    "el": "Music",
+    "changes": {
+     "textDecorationLine": [
+      "none",
+      "underline"
+     ]
+    },
+    "transition": "0.15s cubic-bezier(0.4, 0, 0.2, 1)"
+   },
+   {
+    "el": "Aksesori",
+    "changes": {
+     "textDecorationLine": [
+      "none",
+      "underline"
+     ]
+    },
+    "transition": "0.15s cubic-bezier(0.4, 0, 0.2, 1)"
+   },
+   {
+    "el": "Layanan",
+    "changes": {
+     "textDecorationLine": [
+      "none",
+      "underline"
+     ]
+    },
+    "transition": "0.15s cubic-bezier(0.4, 0, 0.2, 1)"
+   },
+   {
+    "el": "Event & Promo",
+    "changes": {
+     "textDecorationLine": [
+      "none",
+      "underline"
+     ]
+    },
+    "transition": "0.15s cubic-bezier(0.4, 0, 0.2, 1)"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 16,
+  "stickyBottom": false
+ }
+}

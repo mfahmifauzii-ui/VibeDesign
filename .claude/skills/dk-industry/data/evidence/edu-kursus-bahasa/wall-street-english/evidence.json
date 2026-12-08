@@ -1,0 +1,798 @@
+{
+ "url": "https://www.wallstreetenglish.co.id",
+ "slug": "www-wallstreetenglish-co-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Wall Street English — NaikLevel Your Confidence in English",
+ "description": "Speak English with confidence. NaikLevel your skills with an inspiring community, proven Blended Learning method, and centers across Indonesia.",
+ "lang": "id",
+ "docHeight": 11042,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "section",
+   "cls": "relative isolate overflow-x-clip bg-[#ecf5fe]",
+   "top": 0,
+   "height": 777,
+   "heading": "Speak English with confidence. Unlock new opportunities",
+   "words": 45,
+   "images": 2,
+   "svgs": 6,
+   "bgImage": false,
+   "cards": 3,
+   "buttons": 1
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "relative isolate bg-[#fef1f0] py-8 sm:py-10 lg:pt-10 lg:pb-0",
+   "top": 777,
+   "height": 627,
+   "heading": "Nggak pede saat berbicara Bahasa Inggris?",
+   "words": 87,
+   "images": 2,
+   "svgs": 5,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "relative isolate overflow-hidden py-24 sm:py-28 lg:py-32 bg-",
+   "top": 1404,
+   "height": 1717,
+   "heading": "Belajar saja tidak cukup, harus praktik",
+   "words": 66,
+   "images": 2,
+   "svgs": 5,
+   "bgImage": false,
+   "cards": 2,
+   "buttons": 1
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "relative isolate overflow-hidden py-24 sm:py-28 lg:py-32 bg-",
+   "top": 3121,
+   "height": 1191,
+   "heading": "Kenapa Wall Street English?",
+   "words": 107,
+   "images": 1,
+   "svgs": 7,
+   "bgImage": false,
+   "cards": 6,
+   "buttons": 1
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "relative isolate overflow-hidden py-24 sm:py-28 lg:py-32 bg-",
+   "top": 4312,
+   "height": 1246,
+   "heading": "Pilih membership sesuai tujuanmu.",
+   "words": 124,
+   "images": 0,
+   "svgs": 21,
+   "bgImage": false,
+   "cards": 16,
+   "buttons": 6
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "relative isolate overflow-hidden py-24 sm:py-28 lg:py-32 bg-",
+   "top": 5558,
+   "height": 813,
+   "heading": "Kata mereka yang sudah #NaikLevel",
+   "words": 73,
+   "images": 3,
+   "svgs": 3,
+   "bgImage": false,
+   "cards": 3,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "relative isolate overflow-hidden py-24 sm:py-28 lg:py-32 bg-",
+   "top": 6372,
+   "height": 1317,
+   "heading": "Temukan center kami di dekatmu.",
+   "words": 137,
+   "images": 6,
+   "svgs": 7,
+   "bgImage": false,
+   "cards": 7,
+   "buttons": 11
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "relative isolate overflow-hidden py-24 sm:py-28 lg:py-32 bg-",
+   "top": 7689,
+   "height": 1096,
+   "heading": "Pertanyaan yang sering ditanyakan",
+   "words": 97,
+   "images": 0,
+   "svgs": 5,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 6
+  },
+  {
+   "i": 8,
+   "tag": "section",
+   "cls": "relative isolate overflow-hidden py-24 sm:py-28 lg:py-32 bg-",
+   "top": 8785,
+   "height": 987,
+   "heading": "Belajar bahasa Inggris setiap hari",
+   "words": 152,
+   "images": 3,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 4,
+   "buttons": 0
+  },
+  {
+   "i": 9,
+   "tag": "section",
+   "cls": "relative isolate overflow-hidden py-24 sm:py-28 lg:py-32 bg-",
+   "top": 9772,
+   "height": 693,
+   "heading": "Ready to take the first step?",
+   "words": 44,
+   "images": 0,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 3,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Speak English with confidence. Unlock new opportunities",
+   "px": 56
+  },
+  {
+   "tag": "h2",
+   "text": "Nggak pede saat berbicara Bahasa Inggris?",
+   "px": 40
+  },
+  {
+   "tag": "h3",
+   "text": "Takut salah grammar",
+   "px": 15
+  },
+  {
+   "tag": "h3",
+   "text": "Belum ada safe space",
+   "px": 15
+  },
+  {
+   "tag": "h3",
+   "text": "Latihan tidak konsisten",
+   "px": 15
+  },
+  {
+   "tag": "h2",
+   "text": "Belajar saja tidak cukup, harus praktik",
+   "px": 52
+  },
+  {
+   "tag": "h3",
+   "text": "Academic Learning",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Lifestyle Learning",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Kenapa Wall Street English?",
+   "px": 52
+  },
+  {
+   "tag": "h3",
+   "text": "International standard",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Flexible schedule",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Expert trainers",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Supportive community",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Personalized plan",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "11 centers across Indonesia",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Pilih membership sesuai tujuanmu.",
+   "px": 52
+  },
+  {
+   "tag": "h3",
+   "text": "Club",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "GO",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Deluxe",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "VIP",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Kata mereka yang sudah #NaikLevel",
+   "px": 52
+  },
+  {
+   "tag": "h2",
+   "text": "Temukan center kami di dekatmu.",
+   "px": 52
+  },
+  {
+   "tag": "h3",
+   "text": "Jakarta",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Pertanyaan yang sering ditanyakan",
+   "px": 52
+  },
+  {
+   "tag": "h3",
+   "text": "Apa Itu Wall Street English Indonesia?",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Apa Metode Belajar yang Digunakan di Wall Street English?",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Apa yang membedakan Wall Street English dengan kursus Bahasa Inggris lainnya?",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Apakah Wall Street English memiliki fitur latihan speaking secara mandiri?",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Apa saja program di Wall Street English?",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Belajar bahasa Inggris setiap hari",
+   "px": 52
+  },
+  {
+   "tag": "h2",
+   "text": "Kursus Bahasa Inggris untuk Fresh Graduate Sebelum Memasuki Dunia Kerja",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Membangun Speaking Skill Bertahap: Dari Latihan Terarah ke Percakapan Spontan",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Private 1-on-1 vs Small Group Class untuk Speaking: Mana yang Lebih Cocok untuk Kamu?",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Ready to take the first step?",
+   "px": 52
+  },
+  {
+   "tag": "h3",
+   "text": "PRODUK",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "PROGRAMS",
+   "px": 12
+  }
+ ],
+ "nav": [
+  "Articles",
+  "Tes English Kamu Sekarang"
+ ],
+ "ctas": [
+  {
+   "text": "Method",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(38, 48, 63)",
+   "radius": "8px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "Membership",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(38, 48, 63)",
+   "radius": "8px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "Centers",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(38, 48, 63)",
+   "radius": "8px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "FAQ",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(38, 48, 63)",
+   "radius": "8px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "About Us",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(38, 48, 63)",
+   "radius": "8px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "Konsultasi Gratis",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(10, 26, 44)",
+   "radius": "9999px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "Lihat Metode",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(10, 26, 44)",
+   "radius": "9999px",
+   "h": 56,
+   "above": true
+  },
+  {
+   "text": "Lihat solusinya",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(227, 10, 19)",
+   "radius": "9999px",
+   "h": 42,
+   "above": true
+  },
+  {
+   "text": "Pilih program kamu",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "9999px",
+   "h": 56,
+   "above": true
+  },
+  {
+   "text": "Pilih program kamu",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "9999px",
+   "h": 56,
+   "above": true
+  },
+  {
+   "text": "Get started",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(10, 26, 44)",
+   "radius": "9999px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "Get started",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(10, 26, 44)",
+   "radius": "9999px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "Get started",
+   "bg": "rgb(227, 10, 19)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "9999px",
+   "h": 37,
+   "above": true
+  },
+  {
+   "text": "Get started",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(10, 26, 44)",
+   "radius": "9999px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "Konsultasi gratis",
+   "bg": "rgb(227, 10, 19)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "9999px",
+   "h": 56,
+   "above": true
+  },
+  {
+   "text": "Lihat semua centers",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(10, 26, 44)",
+   "radius": "9999px",
+   "h": 56,
+   "above": true
+  },
+  {
+   "text": "Jakarta 6",
+   "bg": "rgb(0, 23, 46)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "9999px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "Tangerang Selatan 1",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(38, 48, 63)",
+   "radius": "9999px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "Cibubur 1",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(38, 48, 63)",
+   "radius": "9999px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "Bekasi 2",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(38, 48, 63)",
+   "radius": "9999px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "Bandung 1",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(38, 48, 63)",
+   "radius": "9999px",
+   "h": 36,
+   "above": false
+  },
+  {
+   "text": "Pacific Place Mall Pacific Place Mall Lt.2, Jl. Jend. Sudirm",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(10, 26, 44)",
+   "radius": "24px",
+   "h": 332,
+   "above": false
+  },
+  {
+   "text": "Central Park 2 Mall Central Park 2 Mall Lt.3, Letjen S. Parm",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(10, 26, 44)",
+   "radius": "24px",
+   "h": 332,
+   "above": false
+  },
+  {
+   "text": "Sedayu City Jl. Sedayu City Boulevard Raya Blok A 36 - 37, R",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(10, 26, 44)",
+   "radius": "24px",
+   "h": 332,
+   "above": false
+  },
+  {
+   "text": "Kota Kasablanka Mall Kota Kasablanka Mall Lt. 3, Jl. Casabla",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(10, 26, 44)",
+   "radius": "24px",
+   "h": 332,
+   "above": false
+  },
+  {
+   "text": "Gandaria City Gandaria City Mall Lt.1, Jl. Sultan Iskandar M",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(10, 26, 44)",
+   "radius": "24px",
+   "h": 332,
+   "above": false
+  },
+  {
+   "text": "TB Simatupang Jl. Banjarsari I, RT.1/RW.8, Cilandak Bar., Ja",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(10, 26, 44)",
+   "radius": "24px",
+   "h": 332,
+   "above": false
+  },
+  {
+   "text": "Apa Itu Wall Street English Indonesia?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(10, 26, 44)",
+   "radius": "0px",
+   "h": 78,
+   "above": false
+  },
+  {
+   "text": "Apa Metode Belajar yang Digunakan di Wall Street English?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(10, 26, 44)",
+   "radius": "0px",
+   "h": 78,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 20,
+  "withAlt": 17,
+  "lazy": 18,
+  "svgInline": 71,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://wallstreetenglish.co.id/img/wse_logo.webp",
+    "w": 52,
+    "h": 36,
+    "alt": "Wall Street English"
+   },
+   {
+    "src": "https://wallstreetenglish.co.id/img/opportunities.webp",
+    "w": 386,
+    "h": 78,
+    "alt": ""
+   },
+   {
+    "src": "https://wallstreetenglish.co.id/img/hero_wse.webp",
+    "w": 712,
+    "h": 539,
+    "alt": "Wall Street English learning experience"
+   },
+   {
+    "src": "https://wallstreetenglish.co.id/img/problem-asset.webp",
+    "w": 538,
+    "h": 513,
+    "alt": "Professional thinking about English speaking challenges"
+   },
+   {
+    "src": "https://wallstreetenglish.co.id/img/praktik.webp",
+    "w": 189,
+    "h": 64,
+    "alt": ""
+   },
+   {
+    "src": "https://wallstreetenglish.co.id/img/new-asset-section-3.webp",
+    "w": 1024,
+    "h": 683,
+    "alt": "Metode Blended Learning Wall Street English"
+   },
+   {
+    "src": "https://wallstreetenglish.co.id/img/bg_section_4.webp",
+    "w": 1280,
+    "h": 720,
+    "alt": ""
+   },
+   {
+    "src": "https://wallstreetenglish.co.id/img/dian_testimony.webp",
+    "w": 44,
+    "h": 44,
+    "alt": "Dian"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Plus Jakarta Sans",
+  "headingPx": 56,
+  "headingWeight": "800",
+  "headingTransform": "none",
+  "body": "Inter",
+  "bodyPx": 17,
+  "mono": [],
+  "ratio": 3.3
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(10, 26, 44)",
+  "link": "rgb(38, 48, 63)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "9999px x25",
+   "24px x21",
+   "8px x6",
+   "2px x1"
+  ],
+  "shadows": [
+   "rgb(255, 255, 255) 0px 0px 0px 0px inset, rgba(214, 222, 233 x15",
+   "rgb(255, 255, 255) 0px 0px 0px 0px, rgb(214, 222, 233) 0px 0 x10",
+   "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0 x9",
+   "rgb(255, 255, 255) 0px 0px 0px 0px inset, rgb(214, 222, 233) x7"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 8,
+  "cssAnimationRules": 2,
+  "keyframes": 2,
+  "keyframeNames": [
+   "pulse",
+   "spin"
+  ],
+  "transitionProps": [
+   "color x5",
+   "background-color x5",
+   "transform x4",
+   "border-color x3"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 50,
+  "hoverProbe": [
+   {
+    "el": "BUTTON.relative z-10 flex shrink-0 it",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Method",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(246, 248, 251)"
+     ],
+     "color": [
+      "rgb(38, 48, 63)",
+      "rgb(10, 26, 44)"
+     ]
+    },
+    "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0."
+   },
+   {
+    "el": "Membership",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(246, 248, 251)"
+     ],
+     "color": [
+      "rgb(38, 48, 63)",
+      "rgb(10, 26, 44)"
+     ]
+    },
+    "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0."
+   },
+   {
+    "el": "Centers",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(246, 248, 251)"
+     ],
+     "color": [
+      "rgb(38, 48, 63)",
+      "rgb(10, 26, 44)"
+     ]
+    },
+    "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0."
+   },
+   {
+    "el": "FAQ",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(246, 248, 251)"
+     ],
+     "color": [
+      "rgb(38, 48, 63)",
+      "rgb(10, 26, 44)"
+     ]
+    },
+    "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0."
+   },
+   {
+    "el": "About Us",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(246, 248, 251)"
+     ],
+     "color": [
+      "rgb(38, 48, 63)",
+      "rgb(10, 26, 44)"
+     ]
+    },
+    "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0."
+   },
+   {
+    "el": "Articles",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(246, 248, 251)"
+     ],
+     "color": [
+      "rgb(38, 48, 63)",
+      "rgb(10, 26, 44)"
+     ]
+    },
+    "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0."
+   },
+   {
+    "el": "Konsultasi Gratis",
+    "changes": {
+     "transform": [
+      "none",
+      "matrix(1.01811, 0, 0, 1.01811, 0, 0)"
+     ],
+     "boxShadow": [
+      "rgb(255, 255, 255) 0px 0px 0px 0px inset, rgb(214, 222, 233) 0px 0px 0px 1px inset, rgba(10, 26, 44, 0.06) 0px 4px 30px 0px",
+      "rgb(255, 255, 255) 0px 0px 0px 0px inset, rgb(31, 123, 191) 0px 0px 0px 1px inset, rgba(10, 26, 44, 0.06) 0px 4px 30px 0px"
+     ],
+     "backgroundColor": [
+      "rgb(255, 255, 255)",
+      "rgb(246, 248, 251)"
+     ]
+    },
+    "transition": "0.3s cubic-bezier(0.4, 0, 0.2, 1)"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 28,
+  "stickyBottom": true
+ }
+}

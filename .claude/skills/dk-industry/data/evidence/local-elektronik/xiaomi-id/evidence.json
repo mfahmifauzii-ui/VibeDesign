@@ -1,0 +1,539 @@
+{
+ "url": "https://www.mi.co.id",
+ "slug": "www-mi-co-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Xiaomi® Indonesia | Situs Web & Toko Resmi Xiaomi",
+ "description": "Toko Resmi Xiaomi Indonesia. Dengan penawaran & diskon terbaik untuk produk Xiaomi, Redmi, POCO, tablet, TV, dan peralatan rumah tangga terbaru.",
+ "lang": "id-ID",
+ "docHeight": 3927,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "section",
+   "cls": "site-grid site-grid-role-grid site-grid--next-no-margin-top ",
+   "top": 48,
+   "height": 32,
+   "heading": "",
+   "words": 12,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "site-grid site-grid-role-grid site-grid--small-top site-grid",
+   "top": 80,
+   "height": 476,
+   "heading": "",
+   "words": 237,
+   "images": 42,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 19
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "site-grid site-grid-role-grid site-grid--vertical-100 site-g",
+   "top": 636,
+   "height": 896,
+   "heading": "Produk Unggulan",
+   "words": 93,
+   "images": 11,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 5
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "site-grid site-grid-role-grid site-grid--vertical-100 site-g",
+   "top": 1612,
+   "height": 476,
+   "heading": "Penawaran Eksklusif",
+   "words": 53,
+   "images": 10,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "site-grid site-grid-role-grid site-grid--none site-grid--ful",
+   "top": 2168,
+   "height": 566,
+   "heading": "Jelajahi Xiaomi",
+   "words": 404,
+   "images": 126,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 47
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "site-grid site-grid-role-grid site-grid--vertical-100 site-g",
+   "top": 2813,
+   "height": 278,
+   "heading": "Dukungan Xiaomi",
+   "words": 35,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "Produk Unggulan",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "Produk Baru",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Tren Terkini",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Smart Wearables",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Rumah Cerdas",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Rumah Terhubung",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "POCO F9 Ultra 5G",
+   "px": 22
+  },
+  {
+   "tag": "h3",
+   "text": "REDMI Note 17 Pro 5G",
+   "px": 22
+  },
+  {
+   "tag": "h3",
+   "text": "Mijia Smart Air Purifier 6 Plus",
+   "px": 22
+  },
+  {
+   "tag": "h3",
+   "text": "Xiaomi UltraThin Magnetic Power Bank 10000 25W Qi2.2",
+   "px": 22
+  },
+  {
+   "tag": "h2",
+   "text": "Penawaran Eksklusif",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "Mi Points Center",
+   "px": 22
+  },
+  {
+   "tag": "h3",
+   "text": "Tukar Tambah",
+   "px": 22
+  },
+  {
+   "tag": "h3",
+   "text": "Aktivitas pembayaran cicilan",
+   "px": 22
+  },
+  {
+   "tag": "h3",
+   "text": "Zona Pengguna Baru",
+   "px": 22
+  },
+  {
+   "tag": "h3",
+   "text": "Manfaat Eksklusif",
+   "px": 22
+  },
+  {
+   "tag": "h2",
+   "text": "Jelajahi Xiaomi",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "Dukungan Xiaomi",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "Service Center Resmi",
+   "px": 22
+  },
+  {
+   "tag": "h3",
+   "text": "Garansi",
+   "px": 22
+  },
+  {
+   "tag": "h3",
+   "text": "Lacak Status Perbaikan",
+   "px": 22
+  },
+  {
+   "tag": "h3",
+   "text": "Panduan Pengguna",
+   "px": 22
+  }
+ ],
+ "nav": [
+  "Store",
+  "Mobile",
+  "Xiaomi Series",
+  "REDMI Series",
+  "POCO Phones",
+  "Wearables",
+  "Smart Home",
+  "Lifestyle",
+  "POCO",
+  "Discover"
+ ],
+ "ctas": [
+  {
+   "text": "Skip to content",
+   "bg": "rgb(240, 240, 240)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 6,
+   "above": true
+  },
+  {
+   "text": "Pelajari lebih lanjut >",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(25, 25, 25)",
+   "radius": "12px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "Pelajari lebih lanjut >",
+   "bg": "rgb(25, 25, 25)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "12px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "Pelajari lebih lanjut >",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(25, 25, 25)",
+   "radius": "12px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "Pelajari lebih lanjut >",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(25, 25, 25)",
+   "radius": "12px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "Pelajari lebih lanjut >",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(25, 25, 25)",
+   "radius": "12px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "Pelajari lebih lanjut >",
+   "bg": "rgb(25, 25, 25)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "12px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "Pelajari lebih lanjut >",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(25, 25, 25)",
+   "radius": "12px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "Pelajari lebih lanjut >",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(25, 25, 25)",
+   "radius": "12px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "Pelajari lebih lanjut >",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(25, 25, 25)",
+   "radius": "12px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "Pelajari lebih lanjut >",
+   "bg": "rgb(25, 25, 25)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "12px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "Pelajari lebih lanjut >",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(25, 25, 25)",
+   "radius": "12px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "Pelajari lebih lanjut >",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(25, 25, 25)",
+   "radius": "12px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "Pelajari lebih lanjut >",
+   "bg": "rgb(25, 25, 25)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "10px",
+   "h": 32,
+   "above": false
+  }
+ ],
+ "prices": [
+  "Rp400.000",
+  "Rp 12099000",
+  "Rp 12.499.000",
+  "Rp 13999000",
+  "Rp 5999000",
+  "Rp 4956000",
+  "Rp 5.899.000",
+  "Rp 1199000",
+  "Rp 200RB"
+ ],
+ "forms": [],
+ "images": {
+  "count": 62,
+  "withAlt": 56,
+  "lazy": 43,
+  "svgInline": 56,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://i02.appmifile.com/930_operatorx_operatorx_xm/04/07/2024/3e49f982a9641e9f0e3e351927c61a77.png",
+    "w": 52,
+    "h": 30,
+    "alt": "POCO"
+   },
+   {
+    "src": "https://i02.appmifile.com/502_operator_id/18/11/2026/63912dc9170053d4dcb1d1a31116e073.jpg?thumb=1&w=1440&f=webp&q=85",
+    "w": 1280,
+    "h": 476,
+    "alt": "POCO X8"
+   },
+   {
+    "src": "https://i02.appmifile.com/730_operator_id/18/11/2026/186ef49b132472ef69b300d2188a3938.svg",
+    "w": 400,
+    "h": 63,
+    "alt": "Xiaomi 18 Pro Series, yang dikembangkan bersama Leica."
+   },
+   {
+    "src": "https://i02.appmifile.com/76_operator_id/01/12/2026/c927a40d6045cabff774ddc13fae02a2.jpg?thumb=1&w=1440&f=webp&q=85",
+    "w": 1280,
+    "h": 476,
+    "alt": "xiaomi member week november"
+   },
+   {
+    "src": "https://i02.appmifile.com/994_operator_id/03/11/2026/986b8eec30ac9e299d45468adf8a31e7.jpg?thumb=1&w=1440&f=webp&q=85",
+    "w": 1280,
+    "h": 476,
+    "alt": "Xiaomi Robot Vacuum H50 Pro"
+   },
+   {
+    "src": "https://i02.appmifile.com/791_operator_id/03/11/2026/3240ff3794d9452c8da3630d5d996bfd.svg",
+    "w": 400,
+    "h": 57,
+    "alt": "Kulkas Mijia, desain pintu ganda, kapasitas 510L."
+   },
+   {
+    "src": "https://i02.appmifile.com/212_operator_id/20/11/2026/e5625e19d50e39963f24ad76dfdb153a.jpg?thumb=1&w=1440&f=webp&q=85",
+    "w": 1280,
+    "h": 476,
+    "alt": "Mijia Refrigerator Cross Door 510L"
+   },
+   {
+    "src": "https://i02.appmifile.com/747_operator_id/20/11/2026/a10e62c1aa8667dd08866acb61b1f6ae.svg",
+    "w": 400,
+    "h": 106,
+    "alt": "Kulkas Mijia Pintu Silang, kapasitas 510L."
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "MiSans Latin",
+  "headingPx": 32,
+  "headingWeight": "700",
+  "headingTransform": "none",
+  "body": "MiSans Latin",
+  "bodyPx": 18,
+  "mono": [
+   "MiSans Latin"
+  ],
+  "ratio": 1.8
+ },
+ "colors": {
+  "bodyBg": "rgb(247, 247, 247)",
+  "bodyText": "rgb(25, 25, 25)",
+  "link": "rgb(25, 25, 25)",
+  "primaryCta": "rgb(240, 240, 240)"
+ },
+ "surface": {
+  "radii": [
+   "12px x12",
+   "10px x6",
+   "6px 0px 0px 6px x1",
+   "8px x1"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 142,
+  "cssAnimationRules": 5,
+  "keyframes": 5,
+  "keyframeNames": [
+   "progress",
+   "loader",
+   "loader",
+   "loader",
+   "slide-up"
+  ],
+  "transitionProps": [
+   "all x68",
+   "opacity x33",
+   "transform x30",
+   "background-color x13"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 2,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 1,
+  "scrollRevealElements": 1,
+  "hoverProbe": [
+   {
+    "el": "Store",
+    "changes": {
+     "color": [
+      "rgb(25, 25, 25)",
+      "rgb(255, 105, 0)"
+     ],
+     "borderColor": [
+      "rgb(25, 25, 25)",
+      "rgb(255, 105, 0)"
+     ]
+    },
+    "transition": "color 0.25s ease-in-out"
+   },
+   {
+    "el": "Xiaomi UltraThin Magnetic Power Bank 100",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Mobile",
+    "changes": {
+     "color": [
+      "rgb(25, 25, 25)",
+      "rgb(255, 105, 0)"
+     ],
+     "borderColor": [
+      "rgb(25, 25, 25)",
+      "rgb(255, 105, 0)"
+     ]
+    },
+    "transition": "color 0.25s ease-in-out"
+   },
+   {
+    "el": "Xiaomi 17T Pro",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Wearables",
+    "changes": {
+     "color": [
+      "rgb(25, 25, 25)",
+      "rgb(255, 105, 0)"
+     ],
+     "borderColor": [
+      "rgb(25, 25, 25)",
+      "rgb(255, 105, 0)"
+     ]
+    },
+    "transition": "color 0.25s ease-in-out"
+   },
+   {
+    "el": "REDMI Watch 6 Active",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Smart Home",
+    "changes": {
+     "color": [
+      "rgb(25, 25, 25)",
+      "rgb(255, 105, 0)"
+     ],
+     "borderColor": [
+      "rgb(25, 25, 25)",
+      "rgb(255, 105, 0)"
+     ]
+    },
+    "transition": "color 0.25s ease-in-out"
+   },
+   {
+    "el": "TVs & HA\nTV Boxes/TV Sticks\nTVsBARU\nProj",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 32,
+  "stickyBottom": false
+ }
+}

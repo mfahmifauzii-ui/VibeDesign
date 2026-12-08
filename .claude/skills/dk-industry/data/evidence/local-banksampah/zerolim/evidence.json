@@ -1,0 +1,166 @@
+{
+ "url": "https://zerolim.id",
+ "slug": "zerolim-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Zerolim · Setor Minyak Jelantah & Sampah, Dapat Poin",
+ "description": "Setor minyak jelantah dan sampah daur ulang lewat penjemputan atau drop point Zerolim. Kumpulkan poin, lalu tukarkan ke rekening bank, e-wallet, atau pulsa.",
+ "lang": "id",
+ "docHeight": 1070,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "section",
+   "cls": "hero",
+   "top": 66,
+   "height": 496,
+   "heading": "Minyak jelantah & sampahmu jadi poin.",
+   "words": 31,
+   "images": 1,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 1,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "steps",
+   "top": 562,
+   "height": 317,
+   "heading": "Cara kerjanya",
+   "words": 45,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "cta",
+   "top": 879,
+   "height": 100,
+   "heading": "",
+   "words": 7,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Minyak jelantah & sampahmu jadi poin.",
+   "px": 46
+  },
+  {
+   "tag": "h2",
+   "text": "Cara kerjanya",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Pilih yang mau disetor",
+   "px": 17
+  },
+  {
+   "tag": "h3",
+   "text": "Dijemput atau antar sendiri",
+   "px": 17
+  },
+  {
+   "tag": "h3",
+   "text": "Tukarkan poinnya",
+   "px": 17
+  }
+ ],
+ "nav": [
+  "Kontak & Sosial"
+ ],
+ "ctas": [],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 2,
+  "withAlt": 1,
+  "lazy": 0,
+  "svgInline": 2,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://zerolim.id/assets/logo.png",
+    "w": 114,
+    "h": 30,
+    "alt": "Zerolim"
+   },
+   {
+    "src": "https://zerolim.id/assets/mark.png",
+    "w": 200,
+    "h": 167,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Manrope",
+  "headingPx": 46,
+  "headingWeight": "800",
+  "headingTransform": "none",
+  "body": "Manrope",
+  "bodyPx": 17,
+  "mono": [],
+  "ratio": 2.7
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 248, 245)",
+  "bodyText": "rgb(29, 36, 51)",
+  "link": "rgb(29, 36, 51)",
+  "primaryCta": ""
+ },
+ "surface": {
+  "radii": [
+   "12px x1",
+   "28px x1",
+   "999px x1"
+  ],
+  "shadows": [
+   "rgba(255, 110, 48, 0.3) 0px 20px 50px 0px x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 3,
+  "cssAnimationRules": 0,
+  "keyframes": 0,
+  "keyframeNames": [],
+  "transitionProps": [
+   "transform x2",
+   "background x1",
+   "box-shadow x1",
+   "border-color x1"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 1,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "DIV.hero-card",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 30,
+  "stickyBottom": false
+ }
+}

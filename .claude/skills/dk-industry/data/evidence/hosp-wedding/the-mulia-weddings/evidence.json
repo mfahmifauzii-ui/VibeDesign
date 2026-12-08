@@ -1,0 +1,441 @@
+{
+ "url": "https://www.themulia.com",
+ "slug": "www-themulia-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Mulia Hotels | Luxury Hotels & Resorts in Bali & Jakarta",
+ "description": "Book direct at Mulia Hotels for exclusive rates on luxury resorts in Bali and 5-star hotels in Jakarta. Collect Mulia Privilege points on every stay.",
+ "lang": "en-GB",
+ "docHeight": 6819,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "full-hero_spacer",
+   "top": 0,
+   "height": 800,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "section_full-hero",
+   "top": 0,
+   "height": 800,
+   "heading": "Celebrate the Finest Moments in Life with Mulia",
+   "words": 21,
+   "images": 1,
+   "svgs": 1,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "",
+   "top": 800,
+   "height": 6019,
+   "heading": "",
+   "words": 561,
+   "images": 12,
+   "svgs": 38,
+   "bgImage": false,
+   "cards": 34,
+   "buttons": 7
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Celebrate the Finest Moments in Life with Mulia",
+   "px": 48
+  },
+  {
+   "tag": "h3",
+   "text": "Hotel Mulia Senayan & The Suites",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "The Mulia, Mulia Resort & Villas",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Discover our elegant event spaces in Jakarta or Bali, perfect for your most distinguished gatherings.",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "Plan Your Meeting or Wedding in Bali",
+   "px": 48
+  },
+  {
+   "tag": "h3",
+   "text": "Say 'Yes' at Mulia Bali",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Built For World Leaders",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Plan Your Meeting or Wedding in Jakarta",
+   "px": 48
+  },
+  {
+   "tag": "h3",
+   "text": "Your Elite Meeting Address",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Happily Ever After",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Mulia Dining",
+   "px": 80
+  },
+  {
+   "tag": "h2",
+   "text": "Sign Up for Exclusive Mulia Updates",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "Bali",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Jakarta",
+   "px": 24
+  }
+ ],
+ "nav": [],
+ "ctas": [
+  {
+   "text": "check availability",
+   "bg": "rgb(21, 28, 14)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "112px",
+   "h": 32,
+   "above": false
+  },
+  {
+   "text": "SUBMIT",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(21, 28, 14)",
+   "radius": "112px",
+   "h": 34,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "select-one",
+     "name": "hotel",
+     "ph": "",
+     "label": "Property",
+     "inputmode": "",
+     "required": true
+    },
+    {
+     "type": "text",
+     "name": "field",
+     "ph": "Choose dates",
+     "label": "Dates",
+     "inputmode": "",
+     "required": true
+    },
+    {
+     "type": "hidden",
+     "name": "arrive",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "depart",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "adult",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "child",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "submit",
+     "name": "",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "submit",
+     "name": "",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "cf-turnstile-response",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "https://be.synxis.com"
+  },
+  {
+   "fields": [
+    {
+     "type": "text",
+     "name": "firstName",
+     "ph": "First name",
+     "label": "",
+     "inputmode": "",
+     "required": true
+    },
+    {
+     "type": "text",
+     "name": "lastName",
+     "ph": "Last name",
+     "label": "",
+     "inputmode": "",
+     "required": true
+    },
+    {
+     "type": "email",
+     "name": "email",
+     "ph": "Email address",
+     "label": "",
+     "inputmode": "",
+     "required": true
+    },
+    {
+     "type": "hidden",
+     "name": "cf-turnstile-response",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": ""
+  }
+ ],
+ "images": {
+  "count": 14,
+  "withAlt": 1,
+  "lazy": 0,
+  "svgInline": 113,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://cdn-cookieyes.com/assets/images/revisit.svg",
+    "w": 30,
+    "h": 30,
+    "alt": "Revisit consent button"
+   },
+   {
+    "src": "https://cdn.prod.website-files.com/6624ff6a5db57a668993dd4c/6628d4f850f73170fb72a55b_Logo.svg",
+    "w": 104,
+    "h": 55,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.prod.website-files.com/6624ff6a5db57a668993dd4c/66fd1a486b970fc6ebca28c8_home-hero-image-mulia-p-1600.webp",
+    "w": 1280,
+    "h": 800,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.prod.website-files.com/6624ff6a5db57a668993dd4c/6628d4f8c1482560a4868fb4_Logo%20Gradient.svg",
+    "w": 53,
+    "h": 34,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.prod.website-files.com/6624ff6a5db57a668993dd4c/6699e61ff563b0f7e8192780_HMS-1920.webp",
+    "w": 588,
+    "h": 588,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.prod.website-files.com/6624ff6a5db57a668993dd4c/686cc1ce622705ab1dc8db37_MB.webp",
+    "w": 588,
+    "h": 588,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.prod.website-files.com/6624ff6a5db57a668993dd4c/66fe66f764ee01297e5f5ddf_eternity-chapel-drone.webp",
+    "w": 784,
+    "h": 389,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.prod.website-files.com/6624ff6a5db57a668993dd4c/6699e7e80f1194fb2ab994f1_MICE-square-03.webp",
+    "w": 392,
+    "h": 389,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Ortica Linear",
+  "headingPx": 48,
+  "headingWeight": "300",
+  "headingTransform": "none",
+  "body": "Manrope",
+  "bodyPx": 18,
+  "mono": [],
+  "ratio": 2.7
+ },
+ "colors": {
+  "bodyBg": "rgba(255, 255, 255, 0)",
+  "bodyText": "rgba(0, 0, 0, 0.6)",
+  "link": "rgb(24, 99, 220)",
+  "primaryCta": "rgb(21, 28, 14)"
+ },
+ "surface": {
+  "radii": [
+   "112px x12"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 17,
+  "cssAnimationRules": 5,
+  "keyframes": 3,
+  "keyframeNames": [
+   "spin",
+   "cky-classic-expand",
+   "cky-classic-top-expand"
+  ],
+  "transitionProps": [
+   "all x8",
+   "inherit x1",
+   "unset x1",
+   "background-color x1"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 2,
+  "libs": [
+   "GSAP",
+   "ScrollTrigger",
+   "Lenis/Locomotive",
+   "Swiper",
+   "Webflow IX"
+  ],
+  "videoAutoplay": 0,
+  "stickyElements": 2,
+  "scrollRevealElements": 27,
+  "hoverProbe": [
+   {
+    "el": "BUTTON.cky-btn-revisit",
+    "changes": {
+     "backgroundColor": [
+      "rgba(255, 255, 255, 0)",
+      "rgba(0, 0, 0, 0)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "BUTTON.arrow-pill",
+    "changes": {
+     "backgroundColor": [
+      "rgba(255, 255, 255, 0.05)",
+      "rgba(255, 255, 255, 0.3)"
+     ]
+    },
+    "transition": "background-color 0.3s"
+   },
+   {
+    "el": "BUTTON.subnav_menu-btn",
+    "changes": {
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgba(255, 255, 255, 0.4)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgba(255, 255, 255, 0.4)"
+     ],
+     "opacity": [
+      "1",
+      "0.5"
+     ]
+    },
+    "transition": "background-color 0.3s"
+   },
+   {
+    "el": "At Mulia Hotels, we celebrate life’s fin",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "SENAYAN, JAKARTA\nHotel Mulia Senayan & T",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "DIV.card_img-wrap square",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "SENAYAN, JAKARTA",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "NUSA DUA, BALI\nThe Mulia, Mulia Resort &",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 32,
+  "stickyBottom": true
+ }
+}

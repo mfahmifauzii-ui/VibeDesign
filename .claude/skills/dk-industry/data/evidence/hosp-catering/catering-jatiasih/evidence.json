@@ -1,0 +1,217 @@
+{
+ "url": "https://cateringjatiasih.com",
+ "slug": "cateringjatiasih-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Catering Jatiasih - Rajanya Catering Enak di Bekasi Depok dan Jakarta",
+ "description": "Catering Jatiasih - Melayani catering rantangan harian rumahan, kantoran, paket menu nasi kotak, aqiqah, prasmanan, tumpeng di jatiasih, jatiwaringin bekasi dan jakarta.",
+ "lang": "en-US",
+ "docHeight": 2315,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "header1 fixed_header",
+   "top": -800,
+   "height": 101,
+   "heading": "",
+   "words": 9,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 6,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "header",
+   "cls": "header2 clearfix",
+   "top": 49,
+   "height": 164,
+   "heading": "",
+   "words": 9,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 6,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "CATERING JATIASIH",
+   "px": 46
+  },
+  {
+   "tag": "h3",
+   "text": "LAYANAN KAMI",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "MENGAPA KAMI?",
+   "px": 24
+  }
+ ],
+ "nav": [
+  "HOME",
+  "CATERING HARIAN",
+  "NASI BOX",
+  "PRASMANAN",
+  "INFO",
+  "HUBUNGI KAMI",
+  "HOME",
+  "CATERING HARIAN",
+  "NASI BOX",
+  "PRASMANAN",
+  "INFO",
+  "HUBUNGI KAMI"
+ ],
+ "ctas": [
+  {
+   "text": "INFO LENGKAP",
+   "bg": "rgb(244, 82, 77)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 56,
+   "above": false
+  },
+  {
+   "text": "INFO LENGKAP",
+   "bg": "rgb(244, 82, 77)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 56,
+   "above": false
+  },
+  {
+   "text": "INFO LENGKAP",
+   "bg": "rgb(244, 82, 77)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 56,
+   "above": false
+  }
+ ],
+ "prices": [
+  "Rp5.000,"
+ ],
+ "forms": [],
+ "images": {
+  "count": 5,
+  "withAlt": 4,
+  "lazy": 0,
+  "svgInline": 0,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://cateringjatiasih.com/wp-content/uploads/2023/03/Logo_Catering_Jatiasih-removebg.png",
+    "w": 50,
+    "h": 50,
+    "alt": "Catering Jatiasih"
+   },
+   {
+    "src": "https://cateringjatiasih.com/wp-content/uploads/2023/03/Logo_Catering_Jatiasih-removebg.png",
+    "w": 100,
+    "h": 100,
+    "alt": "Catering Jatiasih"
+   },
+   {
+    "src": "https://cateringjatiasih.com/wp-content/uploads/2022/08/11.jpg",
+    "w": 369,
+    "h": 207,
+    "alt": "catering rumahan kantoran jakarta bekasi depok jatiasih"
+   },
+   {
+    "src": "https://cateringjatiasih.com/wp-content/uploads/2025/06/catering-nasi-box-jatiasih.jpg",
+    "w": 369,
+    "h": 207,
+    "alt": "catering nasi box jatiasih"
+   },
+   {
+    "src": "https://cateringjatiasih.com/wp-content/uploads/2022/08/4.jpg",
+    "w": 369,
+    "h": 207,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Ubuntu",
+  "headingPx": 46,
+  "headingWeight": "300",
+  "headingTransform": "uppercase",
+  "body": "Oleo Script",
+  "bodyPx": 60,
+  "mono": [],
+  "ratio": 0.8
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(113, 115, 117)",
+  "link": "rgb(59, 63, 66)",
+  "primaryCta": "rgb(244, 82, 77)"
+ },
+ "surface": {
+  "radii": [
+   "4px x12",
+   "2px x2"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 79,
+  "cssAnimationRules": 15,
+  "keyframes": 22,
+  "keyframeNames": [
+   "fa-spin",
+   "fa-spin",
+   "mask",
+   "mask",
+   "progress-bar-stripes",
+   "progress-bar-stripes",
+   "load7",
+   "load7",
+   "wpb_ttb",
+   "wpb_ttb",
+   "wpb_btt",
+   "wpb_btt"
+  ],
+  "transitionProps": [
+   "all x48",
+   "opacity x11",
+   "transform x10",
+   "background-color x4"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 3,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "INFO LENGKAP",
+    "changes": {
+     "backgroundColor": [
+      "rgb(244, 82, 77)",
+      "rgb(242, 54, 48)"
+     ],
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(247, 247, 247)"
+     ]
+    },
+    "transition": "0.2s ease-in-out"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 46,
+  "stickyBottom": false
+ }
+}

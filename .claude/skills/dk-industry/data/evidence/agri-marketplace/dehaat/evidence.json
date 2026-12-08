@@ -1,0 +1,236 @@
+{
+ "url": "https://agrevolution.in",
+ "slug": "agrevolution-in",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "DeHaat, From Seeds to Market | Online marketplace for farmers",
+ "description": "DeHaat connects farmers to suppliers and buyers on a single platform. Online marketplace providing all the agricultural products and services to farmers.",
+ "lang": "en",
+ "docHeight": 800,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "section",
+   "cls": "fixed top-0 left-0 h-screen w-screen z-10",
+   "top": 0,
+   "height": 800,
+   "heading": "",
+   "words": 76,
+   "images": 10,
+   "svgs": 6,
+   "bgImage": false,
+   "cards": 12,
+   "buttons": 4
+  },
+  {
+   "i": 1,
+   "tag": "ul",
+   "cls": "hidden md:block bg-white/10 rounded-l-2xl list-none px-[10px",
+   "top": 309,
+   "height": 182,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 4,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "absolute top-0 left-0 w-screen z-20",
+   "top": 0,
+   "height": 132,
+   "heading": "",
+   "words": 10,
+   "images": 0,
+   "svgs": 11,
+   "bgImage": false,
+   "cards": 7,
+   "buttons": 6
+  }
+ ],
+ "headings": [],
+ "nav": [
+  "Company",
+  "DeHaat Network",
+  "Careers",
+  "Contact Us"
+ ],
+ "ctas": [
+  {
+   "text": "What we are upto?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 64,
+   "above": true
+  },
+  {
+   "text": "Global Leaders who support us",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 64,
+   "above": true
+  },
+  {
+   "text": "We are Hiring",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 64,
+   "above": true
+  },
+  {
+   "text": "What's in news?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 64,
+   "above": true
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 6,
+  "withAlt": 6,
+  "lazy": 4,
+  "svgInline": 21,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://agrevolution.in/assets/images/landing/slider_one_web.webp",
+    "w": 1280,
+    "h": 800,
+    "alt": "Farmer looking at his farm with mobile notification poping up on screen"
+   },
+   {
+    "src": "https://agrevolution.in/assets/images/landing/slider_three_web.webp",
+    "w": 1280,
+    "h": 800,
+    "alt": "Plant growing over coin filled glass jar"
+   },
+   {
+    "src": "https://agrevolution.in/assets/images/landing/investors/FMO.webp",
+    "w": 64,
+    "h": 64,
+    "alt": "FMO Enterpreneurial Development Bank logo"
+   },
+   {
+    "src": "https://agrevolution.in/assets/images/landing/investors/rtp-global.webp",
+    "w": 64,
+    "h": 67,
+    "alt": "FMO Enterpreneurial Development Bank logo"
+   },
+   {
+    "src": "https://agrevolution.in/assets/images/landing/slider_four_web.webp",
+    "w": 1280,
+    "h": 800,
+    "alt": "We are hiring"
+   },
+   {
+    "src": "https://agrevolution.in/assets/images/landing/slider_five_web.webp",
+    "w": 1280,
+    "h": 800,
+    "alt": "Hand holding a plat with glowing roots"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "",
+  "headingPx": 0,
+  "headingWeight": "",
+  "headingTransform": "",
+  "body": "NotoSans",
+  "bodyPx": 18,
+  "mono": [],
+  "ratio": 0
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(255, 255, 255)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "4px x10",
+   "8px x8",
+   "9999px x4",
+   "16px 0px 0px x1"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 4,
+  "cssAnimationRules": 1,
+  "keyframes": 1,
+  "keyframeNames": [
+   "pulse"
+  ],
+  "transitionProps": [
+   "transform x1",
+   "color x1",
+   "background-color x1",
+   "border-color x1"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 2,
+  "hoverProbe": [
+   {
+    "el": "What we are upto?",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Global Leaders who support us",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "We are Hiring",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "What's in news?",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "A.",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Company",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "DeHaat Network",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Careers",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 16,
+  "stickyBottom": false
+ }
+}

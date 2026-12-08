@@ -1,0 +1,578 @@
+{
+ "url": "https://baitullah.co.id",
+ "slug": "baitullah-co-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Baitullah | Hanya dengan Niat Bisa Berangkat - Platform Travel Umroh & Haji Resmi",
+ "description": "Baitullah.co.id - Platform terpercaya untuk perjalanan ibadah Umroh, Haji Khusus, dan Wisata Halal di Indonesia. Bandingkan ratusan paket terbaik dari travel resmi berizin Kemenag.",
+ "lang": "id",
+ "docHeight": 5530,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "hidden lg:block fixed top-0 left-0 right-0 z-50 transition-a",
+   "top": 0,
+   "height": 69,
+   "heading": "",
+   "words": 11,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 7,
+   "buttons": 1
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "bg-[#D6F2DF] pt-20 sm:pt-22 lg:pt-24 pb-8 sm:pb-10",
+   "top": 0,
+   "height": 438,
+   "heading": "",
+   "words": 1,
+   "images": 9,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 11
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "deals-section ",
+   "top": 3733,
+   "height": 217,
+   "heading": "Promo Spesial di Baitullah",
+   "words": 14,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 4,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "footer",
+   "cls": "hidden md:block bg-green-900 text-white font-sans",
+   "top": 5069,
+   "height": 461,
+   "heading": "Dukungan",
+   "words": 60,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 12,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "Paket Umroh",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "UMRAH REGULER 9 HARI AKHIR DESEMBER 2026 TYB 1",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "UMRAH REGULER 9 HARI AKHIR DESEMBER 2026",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "UMRAH REGULER 9 HARI SYABAN",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Paket Umrah Tumaninah Reguler Direct Syawal 9 Hari (Safwah) Almiqat",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Paket Umroh Plus",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Umroh Kisah Mesir Transit Kairo 10 Hari Egypt Air (22 Desember 2026) - Premium Package",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Umroh Plus Thaif 10 Hari Etihad (18 Januari 2027) - Platinum Package",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Umroh Plus Thaif 9 Hari Saudia (22 Desember 2026) - Basic Package",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Umroh Plus Thaif 12 Hari Oman Air (23 Januari 2027) - Basic Package",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Paket Haji Khusus",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Program Haji Khusus Non Arbain Perdana Maktour Group",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Program Haji Khusus Masa Antrian 5-9 Tahun",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Paket Haji VIP Bintang 5 Maktab Zona A Program Ar-Rahman 25 Hari",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Paket Haji Khusus Bintang 5 Program As-Salaam 25 Hari Khalifah Asia",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Paket Wisata Halal",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "JELAJAH 3 NEGARA TAN 8D UZBEKISTAN - KYRGYZSTAN - KAZAKHSTAN 16 APRIL",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "JELAJAH 3 NEGARA TAN 8D UZBEKISTAN - KYRGYZSTAN - KAZAKHSTAN 6 MARET 2027",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "JELAJAH 3 NEGARA TAN 8D UZBEKISTAN - KYRGYZSTAN - KAZAKHSTAN 2 JANUARI",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Tour From Desert To Bosphorus 9 Hari (Dubai, Abu Dhabi & Turkiye)",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Dipercaya Ribuan Jamaah, Siap Layani Perjalanan Anda",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "Maktour",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Perdana Tour",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "M.A.S",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "PT Mutiara Sunnah Mandiri",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "AL Azhar Tour & Travel",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Percaya Umroh",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Wisata Mulia Insani",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Samara Amanah",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Cahaya Tour",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Alrazafa Group",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "Promo Spesial di Baitullah",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Cerita Baitullah",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Berharap, Bahkan Meminta Meninggal di Tanah Suci, Apakah Boleh?",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Orang Tercinta Meninggal Saat Umroh, Apa yang Harus Dilakukan Keluarga di Indonesia?",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Jangan Sampai Jadi Korban! Di Tengah 1.500 Travel Umroh Bermasalah, Pastikan Travelmu Aman",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Travel Umroh Akreditasi A, Apakah Pasti Aman untuk Dipilih?",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Maskapai Batalkan Penerbangan ke Arab Saudi, Biaya Umroh Bisa Naik. Coba Tips Ini!",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Pembiayaan Umroh Syariah: Simulasi Cicilan per Bulan, Tenor, dan Hukumnya",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Asisten AI Hadir di Masjidil Haram dan Masjid Nabawi, Siap Bantu Jemaah",
+   "px": 16
+  }
+ ],
+ "nav": [
+  "Umrah",
+  "Umrah Plus",
+  "Haji Khusus",
+  "Wisata Halal",
+  "Pembiayaan",
+  "Alquran",
+  "Merchant"
+ ],
+ "ctas": [
+  {
+   "text": "Masuk",
+   "bg": "rgb(20, 77, 38)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "9999px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "Umroh",
+   "bg": "rgb(232, 245, 233)",
+   "color": "rgb(20, 77, 38)",
+   "radius": "9999px",
+   "h": 68,
+   "above": true
+  },
+  {
+   "text": "Umroh Plus",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(51, 65, 85)",
+   "radius": "9999px",
+   "h": 68,
+   "above": true
+  },
+  {
+   "text": "Wisata Halal",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(51, 65, 85)",
+   "radius": "9999px",
+   "h": 68,
+   "above": true
+  },
+  {
+   "text": "Haji Khusus",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(51, 65, 85)",
+   "radius": "9999px",
+   "h": 68,
+   "above": true
+  },
+  {
+   "text": "Cari Paket",
+   "bg": "rgb(20, 77, 38)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "9999px",
+   "h": 48,
+   "above": true
+  }
+ ],
+ "prices": [
+  "Rp 25 Juta",
+  "Rp 25",
+  "Rp 35",
+  "Rp 50 Juta",
+  "Rp 500.000",
+  "Rp 54.900.000",
+  "Rp 45.000.000",
+  "Rp 38.000.000",
+  "Rp 38.400.000",
+  "Rp 68.900.000",
+  "Rp 55.900.000",
+  "Rp 37.900.000",
+  "Rp 346.583.750",
+  "Rp 273.645.000",
+  "Rp 315.773.962",
+  "Rp 263.250.000",
+  "Rp 32.500.000",
+  "Rp 28.500.000"
+ ],
+ "forms": [],
+ "images": {
+  "count": 73,
+  "withAlt": 69,
+  "lazy": 28,
+  "svgInline": 0,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://baitullah.co.id/_nuxt/logo-baitullah-wordmark-green.DBf9EUW4.png",
+    "w": 105,
+    "h": 36,
+    "alt": "Baitullah"
+   },
+   {
+    "src": "https://baitullah.co.id/images/banner/510196Banner-Opsi-1.jpg",
+    "w": 1216,
+    "h": 302,
+    "alt": "Banner 101"
+   },
+   {
+    "src": "https://baitullah.co.id/images/banner/6332Banner-Wisata-Halal.jpg",
+    "w": 1216,
+    "h": 302,
+    "alt": "Banner 100"
+   },
+   {
+    "src": "https://baitullah.co.id/images/banner/376Banner-Haji.jpg",
+    "w": 1216,
+    "h": 302,
+    "alt": "Banner 103"
+   },
+   {
+    "src": "https://baitullah.co.id/images/banner/749545Banner-Opsi-3.jpg",
+    "w": 1216,
+    "h": 302,
+    "alt": "Banner 102"
+   },
+   {
+    "src": "https://baitullah.co.id/images/banner/379Banner-4-jpg.jpg",
+    "w": 1216,
+    "h": 302,
+    "alt": "Banner 98"
+   },
+   {
+    "src": "https://baitullah.co.id/images/banner/230Banner-1-Baitullah-jpg.jpg",
+    "w": 1216,
+    "h": 302,
+    "alt": "Banner 95"
+   },
+   {
+    "src": "https://baitullah.co.id/images/banner/7Banner-2-jpg.jpg",
+    "w": 1216,
+    "h": 302,
+    "alt": "Banner 96"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Montserrat",
+  "headingPx": 16,
+  "headingWeight": "400",
+  "headingTransform": "none",
+  "body": "Montserrat",
+  "bodyPx": 12,
+  "mono": [],
+  "ratio": 1.3
+ },
+ "colors": {
+  "bodyBg": "rgb(248, 250, 252)",
+  "bodyText": "rgb(30, 41, 59)",
+  "link": "rgb(30, 41, 59)",
+  "primaryCta": "rgb(20, 77, 38)"
+ },
+ "surface": {
+  "radii": [
+   "9999px x26",
+   "12px x16",
+   "16px x9",
+   "18px x2"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0 x4",
+   "rgba(0, 0, 0, 0.07) 0px 4px 14px 0px x2"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 19,
+  "cssAnimationRules": 8,
+  "keyframes": 17,
+  "keyframeNames": [
+   "pulse",
+   "spin",
+   "fadeIn",
+   "swal2-show",
+   "swal2-hide",
+   "swal2-animate-success-line-tip",
+   "swal2-animate-success-line-long",
+   "swal2-rotate-success-circular-line",
+   "swal2-animate-error-x-mark",
+   "swal2-animate-error-icon",
+   "swal2-rotate-loading",
+   "swal2-animate-question-mark"
+  ],
+  "transitionProps": [
+   "color x6",
+   "transform x5",
+   "background-color x3",
+   "border-color x3"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 1,
+  "hoverProbe": [
+   {
+    "el": "A.flex items-center shrink-0 act",
+    "changes": {},
+    "transition": "transform 0.15s cubic-bezier(0.4, 0, 0.2, 1)"
+   },
+   {
+    "el": "Umrah",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(236, 253, 245)"
+     ],
+     "color": [
+      "rgb(20, 77, 38)",
+      "rgb(31, 115, 58)"
+     ]
+    },
+    "transition": "0.2s cubic-bezier(0.4, 0, 0.2, 1)"
+   },
+   {
+    "el": "Umrah Plus",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(236, 253, 245)"
+     ],
+     "color": [
+      "rgb(20, 77, 38)",
+      "rgb(31, 115, 58)"
+     ]
+    },
+    "transition": "0.2s cubic-bezier(0.4, 0, 0.2, 1)"
+   },
+   {
+    "el": "Haji Khusus",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(236, 253, 245)"
+     ],
+     "color": [
+      "rgb(20, 77, 38)",
+      "rgb(31, 115, 58)"
+     ]
+    },
+    "transition": "0.2s cubic-bezier(0.4, 0, 0.2, 1)"
+   },
+   {
+    "el": "Wisata Halal",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(236, 253, 245)"
+     ],
+     "color": [
+      "rgb(20, 77, 38)",
+      "rgb(31, 115, 58)"
+     ]
+    },
+    "transition": "0.2s cubic-bezier(0.4, 0, 0.2, 1)"
+   },
+   {
+    "el": "Pembiayaan",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(236, 253, 245)"
+     ],
+     "color": [
+      "rgb(20, 77, 38)",
+      "rgb(31, 115, 58)"
+     ]
+    },
+    "transition": "0.2s cubic-bezier(0.4, 0, 0.2, 1)"
+   },
+   {
+    "el": "Alquran",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(236, 253, 245)"
+     ],
+     "color": [
+      "rgb(20, 77, 38)",
+      "rgb(31, 115, 58)"
+     ]
+    },
+    "transition": "0.2s cubic-bezier(0.4, 0, 0.2, 1)"
+   },
+   {
+    "el": "Merchant",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(236, 253, 245)"
+     ],
+     "color": [
+      "rgb(20, 77, 38)",
+      "rgb(31, 115, 58)"
+     ]
+    },
+    "transition": "0.2s cubic-bezier(0.4, 0, 0.2, 1)"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 16,
+  "stickyBottom": true
+ }
+}

@@ -1,0 +1,1087 @@
+{
+ "url": "https://www.europcar.com",
+ "slug": "www-europcar-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Europcar: Rental Cars - Car Rental & Van Rental",
+ "description": "Car rental and van rental worldwide. Discover very exciting offers and book online to save money with our convenient and hassle free booking. Find out more!",
+ "lang": "en",
+ "docHeight": 5013,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "header-component header_component header_component__containe",
+   "top": 16,
+   "height": 64,
+   "heading": "",
+   "words": 5,
+   "images": 2,
+   "svgs": 3,
+   "bgImage": false,
+   "cards": 4,
+   "buttons": 4
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "usp-section",
+   "top": 511,
+   "height": 88,
+   "heading": "Trusted by 5M drivers",
+   "words": 24,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "usp-section__item",
+   "top": 511,
+   "height": 88,
+   "heading": "Trusted by 5M drivers",
+   "words": 8,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "div",
+   "cls": "usp-section__item",
+   "top": 511,
+   "height": 88,
+   "heading": "0€ Excess Offers",
+   "words": 9,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "div",
+   "cls": "usp-section__item",
+   "top": 511,
+   "height": 88,
+   "heading": "Flexible Cancellation",
+   "words": 7,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "deals-section",
+   "top": 655,
+   "height": 309,
+   "heading": "Today's car rental and van rental offers.",
+   "words": 35,
+   "images": 0,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "div",
+   "cls": "title-sections",
+   "top": 655,
+   "height": 43,
+   "heading": "Today's car rental and van rental offers.",
+   "words": 7,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 7,
+   "tag": "h1",
+   "cls": "os-title title-sections__title px-3 py-1 px-md-0 os-title--s",
+   "top": 655,
+   "height": 43,
+   "heading": "",
+   "words": 7,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 8,
+   "tag": "section",
+   "cls": "highlight-section",
+   "top": 996,
+   "height": 423,
+   "heading": "Car and van hire made easy",
+   "words": 37,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 9,
+   "tag": "div",
+   "cls": "highlight-section__wrapper",
+   "top": 996,
+   "height": 423,
+   "heading": "Car and van hire made easy",
+   "words": 37,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 10,
+   "tag": "section",
+   "cls": "vehicle-types-section mt-7",
+   "top": 1467,
+   "height": 458,
+   "heading": "A fleet that meets your needs",
+   "words": 73,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 28,
+   "buttons": 4
+  },
+  {
+   "i": 11,
+   "tag": "div",
+   "cls": "vehicle-types-section__mainblock mx-auto",
+   "top": 1467,
+   "height": 458,
+   "heading": "A fleet that meets your needs",
+   "words": 73,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 28,
+   "buttons": 4
+  },
+  {
+   "i": 12,
+   "tag": "div",
+   "cls": "title-sections",
+   "top": 1515,
+   "height": 71,
+   "heading": "A fleet that meets your needs",
+   "words": 14,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 13,
+   "tag": "h2",
+   "cls": "os-title title-sections__title px-3 py-1 px-md-0 os-title--s",
+   "top": 1515,
+   "height": 43,
+   "heading": "",
+   "words": 6,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 14,
+   "tag": "p",
+   "cls": "os-text title-sections__tagline px-3 py-1 px-md-0 os-text--s",
+   "top": 1558,
+   "height": 28,
+   "heading": "",
+   "words": 8,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 15,
+   "tag": "section",
+   "cls": "reassurance-section d-flex flex-column flex-md-row justify-c",
+   "top": 1981,
+   "height": 220,
+   "heading": "Discounts and benefits",
+   "words": 41,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 16,
+   "tag": "a",
+   "cls": "reassurance-section__item mt-7 mt-md-0 mr-md-3 d-flex flex-c",
+   "top": 1981,
+   "height": 220,
+   "heading": "Discounts and benefits",
+   "words": 14,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 17,
+   "tag": "a",
+   "cls": "reassurance-section__item mt-7 mt-md-0 mr-md-3 d-flex flex-c",
+   "top": 1981,
+   "height": 220,
+   "heading": "Daily, weekly or monthly",
+   "words": 14,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 18,
+   "tag": "a",
+   "cls": "reassurance-section__item mt-7 mt-md-0 mr-md-3 d-flex flex-c",
+   "top": 1981,
+   "height": 220,
+   "heading": "Online check-in",
+   "words": 13,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 19,
+   "tag": "section",
+   "cls": "articles-section",
+   "top": 2257,
+   "height": 523,
+   "heading": "What’s new?",
+   "words": 87,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 20,
+   "tag": "h2",
+   "cls": "os-title articles-section__title py-1 os-title--size-xl os-t",
+   "top": 2257,
+   "height": 43,
+   "heading": "",
+   "words": 2,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 21,
+   "tag": "p",
+   "cls": "os-text articles-section__tagline py-1 os-text--size-s os-te",
+   "top": 2300,
+   "height": 28,
+   "heading": "",
+   "words": 10,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 22,
+   "tag": "div",
+   "cls": "os-articles articles-section__bloc mt-3",
+   "top": 2344,
+   "height": 436,
+   "heading": "Unlock your Privilege For You benefits",
+   "words": 75,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 23,
+   "tag": "section",
+   "cls": "top-destinations-section",
+   "top": 2812,
+   "height": 537,
+   "heading": "Car Rental in the US with Europcar",
+   "words": 150,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 30,
+   "buttons": 39
+  },
+  {
+   "i": 24,
+   "tag": "div",
+   "cls": "top-destinations-section__container",
+   "top": 2812,
+   "height": 537,
+   "heading": "Car Rental in the US with Europcar",
+   "words": 150,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 30,
+   "buttons": 39
+  },
+  {
+   "i": 25,
+   "tag": "div",
+   "cls": "top-destinations-section__presentation",
+   "top": 2844,
+   "height": 473,
+   "heading": "Car Rental in the US with Europcar",
+   "words": 14,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 26,
+   "tag": "h2",
+   "cls": "os-title top-destinations-section__title os-title--size-xl o",
+   "top": 2920,
+   "height": 78,
+   "heading": "",
+   "words": 7,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 27,
+   "tag": "div",
+   "cls": "top-destinations-section__tagline os-text os-text--size-l os",
+   "top": 2998,
+   "height": 66,
+   "heading": "",
+   "words": 7,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 28,
+   "tag": "div",
+   "cls": "top-destinations-section__links",
+   "top": 2844,
+   "height": 505,
+   "heading": "Top Countries",
+   "words": 136,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 30,
+   "buttons": 39
+  },
+  {
+   "i": 29,
+   "tag": "div",
+   "cls": "os-accordion-item top-destinations-section__group",
+   "top": 2844,
+   "height": 396,
+   "heading": "Top Countries",
+   "words": 22,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 5,
+   "buttons": 7
+  },
+  {
+   "i": 30,
+   "tag": "div",
+   "cls": "os-accordion-item top-destinations-section__group",
+   "top": 2844,
+   "height": 396,
+   "heading": "Top Cities in USA",
+   "words": 56,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 12,
+   "buttons": 14
+  },
+  {
+   "i": 31,
+   "tag": "div",
+   "cls": "os-accordion-item top-destinations-section__group",
+   "top": 2844,
+   "height": 396,
+   "heading": "Top Cities",
+   "words": 23,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 7,
+   "buttons": 9
+  },
+  {
+   "i": 32,
+   "tag": "div",
+   "cls": "os-accordion-item top-destinations-section__group",
+   "top": 2844,
+   "height": 396,
+   "heading": "Top Stations in USA",
+   "words": 33,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 6,
+   "buttons": 8
+  },
+  {
+   "i": 33,
+   "tag": "div",
+   "cls": "top-destinations-section__all-destinations",
+   "top": 3272,
+   "height": 76,
+   "heading": "",
+   "words": 2,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 34,
+   "tag": "section",
+   "cls": "seo-block-section",
+   "top": 3405,
+   "height": 85,
+   "heading": "Book a car or truck rental with Europcar",
+   "words": 9,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 35,
+   "tag": "section",
+   "cls": "internal-linking d-flex",
+   "top": 3529,
+   "height": 281,
+   "heading": "",
+   "words": 130,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 20,
+   "buttons": 51
+  },
+  {
+   "i": 36,
+   "tag": "footer",
+   "cls": "footer-component",
+   "top": 3866,
+   "height": 1147,
+   "heading": "Our alliances & partners",
+   "words": 95,
+   "images": 9,
+   "svgs": 3,
+   "bgImage": false,
+   "cards": 22,
+   "buttons": 38
+  },
+  {
+   "i": 37,
+   "tag": "section",
+   "cls": "footer__partners",
+   "top": 3868,
+   "height": 348,
+   "heading": "Our alliances & partners",
+   "words": 6,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 4,
+   "buttons": 6
+  },
+  {
+   "i": 38,
+   "tag": "section",
+   "cls": "footer__tiles",
+   "top": 4216,
+   "height": 306,
+   "heading": "",
+   "words": 32,
+   "images": 2,
+   "svgs": 3,
+   "bgImage": false,
+   "cards": 2,
+   "buttons": 6
+  },
+  {
+   "i": 39,
+   "tag": "section",
+   "cls": "footer__links",
+   "top": 4522,
+   "height": 260,
+   "heading": "",
+   "words": 47,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 16,
+   "buttons": 20
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h3",
+   "text": "Trusted by 5M drivers",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "0€ Excess Offers",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Flexible Cancellation",
+   "px": 16
+  },
+  {
+   "tag": "h1",
+   "text": "Today's car rental and van rental offers.",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Car and van hire made easy",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "A fleet that meets your needs",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "City car",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Premium",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Electric",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Vans & Trucks",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Discounts and benefits",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Daily, weekly or monthly",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Online check-in",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "What’s new?",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Unlock your Privilege For You benefits",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Where are you going to spend your holidays in the US?",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Car Rental in the US with Europcar",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Top Countries",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Top Cities in USA",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Top Cities",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Top Stations in USA",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "Book a car or truck rental with Europcar",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Our alliances & partners",
+   "px": 24
+  }
+ ],
+ "nav": [
+  "Help"
+ ],
+ "ctas": [
+  {
+   "text": "Log in",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 26,
+   "above": true
+  },
+  {
+   "text": "US",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 28,
+   "above": true
+  },
+  {
+   "text": "Help",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 28,
+   "above": true
+  },
+  {
+   "text": "Menu",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 28,
+   "above": true
+  },
+  {
+   "text": "Cars",
+   "bg": "rgb(0, 153, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 48,
+   "above": true
+  },
+  {
+   "text": "Vans & Trucks",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 48,
+   "above": true
+  },
+  {
+   "text": "Search",
+   "bg": "rgb(255, 220, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "5px",
+   "h": 52,
+   "above": true
+  },
+  {
+   "text": "Top Countries",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": false
+  },
+  {
+   "text": "Car Rental in USA",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 14,
+   "above": false
+  },
+  {
+   "text": "Car Rental in Germany",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 14,
+   "above": false
+  },
+  {
+   "text": "Car Rental in France",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 14,
+   "above": false
+  },
+  {
+   "text": "Car Rental in Spain",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 14,
+   "above": false
+  },
+  {
+   "text": "Car Rental in Italy",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 14,
+   "above": false
+  },
+  {
+   "text": "Top Cities in USA",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": false
+  },
+  {
+   "text": "Car Rental in San Fransisco",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 14,
+   "above": false
+  },
+  {
+   "text": "Car Rental in Los Angeles",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 14,
+   "above": false
+  },
+  {
+   "text": "Car Rental in Miami",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 14,
+   "above": false
+  },
+  {
+   "text": "Car Rental in Orlando",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 14,
+   "above": false
+  },
+  {
+   "text": "Car Rental in Las Vegas",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 14,
+   "above": false
+  },
+  {
+   "text": "Car Rental in Newark",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 14,
+   "above": false
+  },
+  {
+   "text": "Car Rental in Chicago",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 14,
+   "above": false
+  },
+  {
+   "text": "Car Rental in Dallas",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 14,
+   "above": false
+  },
+  {
+   "text": "Car Rental in Denver",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 14,
+   "above": false
+  },
+  {
+   "text": "Car Rental in San Diego",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 14,
+   "above": false
+  },
+  {
+   "text": "Car Rental in Seattle",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 14,
+   "above": false
+  },
+  {
+   "text": "Car Rental in Burbank",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 14,
+   "above": false
+  },
+  {
+   "text": "Top Cities",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": false
+  },
+  {
+   "text": "Car Rental Phoenix",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 14,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 21,
+  "withAlt": 20,
+  "lazy": 14,
+  "svgInline": 21,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://static.europcar.com/_nuxt/img/main-logo.569c225.svg",
+    "w": 184,
+    "h": 64,
+    "alt": "Go to home page"
+   },
+   {
+    "src": "https://static.europcar.com/_nuxt/img/us.78691d5.svg",
+    "w": 24,
+    "h": 24,
+    "alt": "United States of America"
+   },
+   {
+    "src": "https://static.europcar.com/_nuxt/img/cars-filter.7148be4.png",
+    "w": 46,
+    "h": 20,
+    "alt": "Cars"
+   },
+   {
+    "src": "https://static.europcar.com/_nuxt/img/vans-trucks-filter.86f2d28.png",
+    "w": 46,
+    "h": 20,
+    "alt": "Vans & Trucks"
+   },
+   {
+    "src": "https://images.ctfassets.net/wmdwnw6l5vg5/71jz89dFBIdA9KHrLh8T0h/759219092fe50b23b22f67ed9ddea0c4/Golf_1.png?w=480&fm=webp&q=70",
+    "w": 272,
+    "h": 181,
+    "alt": "vehicle-type-car"
+   },
+   {
+    "src": "https://images.ctfassets.net/wmdwnw6l5vg5/FKkhunbxg0hIIHkl7tOkM/991d517de0b8bea009b96c739e6875f4/vehicle-image_audi.png?w=480&fm=webp&q=70",
+    "w": 272,
+    "h": 181,
+    "alt": "vehicle-type-premiums"
+   },
+   {
+    "src": "https://images.ctfassets.net/wmdwnw6l5vg5/7eSknBlxG6vxlTW1aPj3Ao/8b5df0bc5500399c70aca09b1595e3ee/vehicle-image_cupra-born_1000x667.png?w=48",
+    "w": 272,
+    "h": 181,
+    "alt": "Electric "
+   },
+   {
+    "src": "https://images.ctfassets.net/wmdwnw6l5vg5/7MXwlGGHdrV8aNmF2XQLED/e0729b28fef99cc2e4b15ed7a16ee658/Crafter2.png?w=480&fm=webp&q=70",
+    "w": 272,
+    "h": 181,
+    "alt": "vehicle-type-van"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "-apple-system",
+  "headingPx": 24,
+  "headingWeight": "700",
+  "headingTransform": "none",
+  "body": "-apple-system",
+  "bodyPx": 14,
+  "mono": [
+   "-apple-system"
+  ],
+  "ratio": 1.7
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(0, 0, 0)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "5px x4",
+   "4px x2",
+   "0px 0px 5px 5px x1"
+  ],
+  "shadows": [
+   "rgb(0, 153, 0) 0px 0px 0px 1px x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 0,
+  "cssAnimationRules": 0,
+  "keyframes": 0,
+  "keyframeNames": [],
+  "transitionProps": [],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 6,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 1,
+  "scrollRevealElements": 11,
+  "hoverProbe": [
+   {
+    "el": "US",
+    "changes": {
+     "boxShadow": [
+      "none",
+      "rgb(255, 255, 255) 0px 2px 0px 0px"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Help",
+    "changes": {
+     "boxShadow": [
+      "none",
+      "rgb(255, 255, 255) 0px 2px 0px 0px"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Menu",
+    "changes": {
+     "boxShadow": [
+      "none",
+      "rgb(255, 255, 255) 0px 2px 0px 0px"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Cars",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Vans & Trucks",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "BUTTON.Ui-Button text-center size-med",
+    "changes": {},
+    "transition": "0.15s ease-in-out"
+   },
+   {
+    "el": "Search",
+    "changes": {
+     "backgroundColor": [
+      "rgb(255, 220, 0)",
+      "rgb(240, 207, 0)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "City car\n\nThese range from compact and f",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 24,
+  "stickyBottom": false
+ }
+}

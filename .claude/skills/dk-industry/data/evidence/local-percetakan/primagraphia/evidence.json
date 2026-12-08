@@ -1,0 +1,686 @@
+{
+ "url": "https://www.primagraphia.co.id",
+ "slug": "www-primagraphia-co-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "PrimaGraphia - Cetak Online Terlengkap",
+ "description": "PrimaGraphia - Cetak Online Terlengkap",
+ "lang": "id",
+ "docHeight": 6652,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "section",
+   "cls": "pg-promo relative isolate pb-2 pt-[1rem] lg:!pt-8",
+   "top": 128,
+   "height": 461,
+   "heading": "Promo PrimaGraphia",
+   "words": 162,
+   "images": 19,
+   "svgs": 27,
+   "bgImage": false,
+   "cards": 23,
+   "buttons": 2
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "pg-section bg-white",
+   "top": 589,
+   "height": 1612,
+   "heading": "Mau cetak apa hari ini?",
+   "words": 34,
+   "images": 11,
+   "svgs": 23,
+   "bgImage": false,
+   "cards": 12,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "pg-section pg-halftone-field bg-pg-surface",
+   "top": 2200,
+   "height": 721,
+   "heading": "Produk pilihan",
+   "words": 151,
+   "images": 18,
+   "svgs": 7,
+   "bgImage": false,
+   "cards": 16,
+   "buttons": 6
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "pg-section bg-white",
+   "top": 2921,
+   "height": 1378,
+   "heading": "Jelajahi per kategori",
+   "words": 597,
+   "images": 77,
+   "svgs": 88,
+   "bgImage": false,
+   "cards": 13,
+   "buttons": 77
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "pg-section pg-proof pg-halftone-field overflow-hidden bg-pg-",
+   "top": 4299,
+   "height": 636,
+   "heading": "Mesin & klien kami",
+   "words": 11,
+   "images": 74,
+   "svgs": 3,
+   "bgImage": false,
+   "cards": 74,
+   "buttons": 1
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "pg-section bg-white",
+   "top": 4935,
+   "height": 721,
+   "heading": "Artikel & tips cetak",
+   "words": 323,
+   "images": 8,
+   "svgs": 20,
+   "bgImage": false,
+   "cards": 16,
+   "buttons": 2
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "Mau cetak apa hari ini?",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "Digital Printing",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Sticker",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "NameCard & Invitation",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Display Promotion",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Large Format",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Garment & Textile",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Stationary",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Merchandise",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Packaging",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Home Decor & Photo",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Parade Display",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Produk pilihan",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "Id Card Grosir",
+   "px": 15
+  },
+  {
+   "tag": "h3",
+   "text": "Gift Box Kecil",
+   "px": 15
+  },
+  {
+   "tag": "h3",
+   "text": "X Banner Wisuda / Graduation",
+   "px": 15
+  },
+  {
+   "tag": "h3",
+   "text": "Sticker Label Industrial Kertas",
+   "px": 15
+  },
+  {
+   "tag": "h3",
+   "text": "Table Matte FNB",
+   "px": 15
+  },
+  {
+   "tag": "h3",
+   "text": "Sarung Bantal Katun",
+   "px": 15
+  },
+  {
+   "tag": "h3",
+   "text": "Lampu LED Akrilik",
+   "px": 15
+  },
+  {
+   "tag": "h3",
+   "text": "Board Standee",
+   "px": 15
+  },
+  {
+   "tag": "h2",
+   "text": "Jelajahi per kategori",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "Print A0",
+   "px": 15
+  },
+  {
+   "tag": "h3",
+   "text": "Print A1",
+   "px": 15
+  },
+  {
+   "tag": "h3",
+   "text": "Print A3",
+   "px": 15
+  },
+  {
+   "tag": "h3",
+   "text": "Print B2",
+   "px": 15
+  },
+  {
+   "tag": "h3",
+   "text": "Menu Board FNB",
+   "px": 15
+  },
+  {
+   "tag": "h3",
+   "text": "Buku Menu B2 FNB",
+   "px": 15
+  },
+  {
+   "tag": "h2",
+   "text": "Mesin & klien kami",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "Didukung mesin cetak",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Dipercaya oleh",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "Artikel & tips cetak",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "Stiker Natal Custom untuk Label Toples Kue, Segel Hampers, dan Kemasan",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Di Balik Festival Film Indonesia 2026: Peran PrimaGraphia dalam Mendukung Kebutuhan Cetak Acara",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "5 Ide Hadiah Hari Ibu Custom yang Personal dan Berkesan",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Spanduk Natal untuk Toko dan Ibadah Natal: Ide Desain dan Pilihan Bahan Cetak",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Tumbler Custom untuk Corporate Gift: Hadiah Kantor yang Fungsional dan Berkesan",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Mau Bikin Photobooth Natal dan Year-End Party? Kenali Ukuran Backdrop yang Tepat",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Medali Akrilik Custom untuk Gathering dan Penghargaan Karyawan Akhir Tahun",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Kado dan Souvenir Natal Custom: Ide Hadiah untuk Keluarga, Teman, dan Pelanggan",
+   "px": 16
+  }
+ ],
+ "nav": [
+  "Masuk",
+  "0 Keranjang Rp 0",
+  "Beranda",
+  "Semua Produk",
+  "Outlet Kami",
+  "FAQ",
+  "Hubungi Kami",
+  "Blog",
+  "Digital Printing",
+  "Sticker",
+  "NameCard & Invitation",
+  "Display Promotion",
+  "Large Format"
+ ],
+ "ctas": [
+  {
+   "text": "Kategori",
+   "bg": "rgb(13, 81, 149)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "999px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "New Arrivals",
+   "bg": "rgb(13, 81, 149)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "999px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Best Sellers",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(75, 86, 107)",
+   "radius": "999px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Digital Printing",
+   "bg": "rgb(13, 81, 149)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "999px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Sticker",
+   "bg": "rgb(243, 245, 249)",
+   "color": "rgb(55, 63, 80)",
+   "radius": "999px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "NameCard & Invitation",
+   "bg": "rgb(243, 245, 249)",
+   "color": "rgb(55, 63, 80)",
+   "radius": "999px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Display Promotion",
+   "bg": "rgb(243, 245, 249)",
+   "color": "rgb(55, 63, 80)",
+   "radius": "999px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Large Format",
+   "bg": "rgb(243, 245, 249)",
+   "color": "rgb(55, 63, 80)",
+   "radius": "999px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Garment & Textile",
+   "bg": "rgb(243, 245, 249)",
+   "color": "rgb(55, 63, 80)",
+   "radius": "999px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Stationary",
+   "bg": "rgb(243, 245, 249)",
+   "color": "rgb(55, 63, 80)",
+   "radius": "999px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Merchandise",
+   "bg": "rgb(243, 245, 249)",
+   "color": "rgb(55, 63, 80)",
+   "radius": "999px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Packaging",
+   "bg": "rgb(243, 245, 249)",
+   "color": "rgb(55, 63, 80)",
+   "radius": "999px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Home Decor & Photo",
+   "bg": "rgb(243, 245, 249)",
+   "color": "rgb(55, 63, 80)",
+   "radius": "999px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Parade Display",
+   "bg": "rgb(243, 245, 249)",
+   "color": "rgb(55, 63, 80)",
+   "radius": "999px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Chat WhatsApp",
+   "bg": "rgb(13, 81, 149)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "999px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Lihat outlet",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(13, 81, 149)",
+   "radius": "999px",
+   "h": 48,
+   "above": false
+  }
+ ],
+ "prices": [
+  "Rp 0\nK"
+ ],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "search",
+     "name": "search",
+     "ph": "Cari kartu nama, stiker, banner...",
+     "label": "Cari produk",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "https://www.primagraphia.co.id/products"
+  },
+  {
+   "fields": [
+    {
+     "type": "email",
+     "name": "EMAIL",
+     "ph": "Email Anda",
+     "label": "Berlangganan newsletter kami",
+     "inputmode": "",
+     "required": true
+    },
+    {
+     "type": "text",
+     "name": "b_c7103e2c981361a6639545bd5_29ca296126",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": ""
+  }
+ ],
+ "images": {
+  "count": 128,
+  "withAlt": 52,
+  "lazy": 122,
+  "svgInline": 212,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://www.primagraphia.co.id/cdn-cgi/image/width=336,quality=75,format=auto,fit=scale-down/https://api-minio.primagraphia.co.id/web-asset/",
+    "w": 160,
+    "h": 40,
+    "alt": "PrimaGraphia"
+   },
+   {
+    "src": "https://www.primagraphia.co.id/cdn-cgi/image/width=720,quality=75,format=auto,fit=scale-down/https://api-minio.primagraphia.co.id/web-asset/",
+    "w": 709,
+    "h": 337,
+    "alt": "Banner_Paket_Ultah"
+   },
+   {
+    "src": "https://www.primagraphia.co.id/cdn-cgi/image/width=720,quality=75,format=auto,fit=scale-down/https://api-minio.primagraphia.co.id/web-asset/",
+    "w": 709,
+    "h": 337,
+    "alt": "Banner_Gratis Ongkir"
+   },
+   {
+    "src": "https://www.primagraphia.co.id/cdn-cgi/image/width=720,quality=75,format=auto,fit=scale-down/https://api-minio.primagraphia.co.id/web-asset/",
+    "w": 709,
+    "h": 337,
+    "alt": "Banner_Parade_Display"
+   },
+   {
+    "src": "https://www.primagraphia.co.id/cdn-cgi/image/width=720,quality=75,format=auto,fit=scale-down/https://api-minio.primagraphia.co.id/web-asset/",
+    "w": 709,
+    "h": 337,
+    "alt": "Banner_Paket_Ultah"
+   },
+   {
+    "src": "https://www.primagraphia.co.id/cdn-cgi/image/width=720,quality=75,format=auto,fit=scale-down/https://api-minio.primagraphia.co.id/web-asset/",
+    "w": 709,
+    "h": 337,
+    "alt": "Banner_Gratis Ongkir"
+   },
+   {
+    "src": "https://www.primagraphia.co.id/cdn-cgi/image/width=360,quality=75,format=auto,fit=scale-down/https://api-minio.primagraphia.co.id/web-asset/",
+    "w": 300,
+    "h": 271,
+    "alt": ""
+   },
+   {
+    "src": "https://www.primagraphia.co.id/cdn-cgi/image/width=360,quality=75,format=auto,fit=scale-down/https://api-minio.primagraphia.co.id/web-asset/",
+    "w": 300,
+    "h": 271,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Rubik",
+  "headingPx": 40,
+  "headingWeight": "500",
+  "headingTransform": "none",
+  "body": "Rubik",
+  "bodyPx": 14,
+  "mono": [],
+  "ratio": 2.9
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(75, 86, 107)",
+  "link": "rgb(254, 105, 106)",
+  "primaryCta": "rgb(13, 81, 149)"
+ },
+ "surface": {
+  "radii": [
+   "999px x34",
+   "20px x15",
+   "28px x11"
+  ],
+  "shadows": [
+   "rgba(13, 81, 149, 0.06) 0px 0px 0px 1px, rgba(13, 81, 149, 0 x18",
+   "rgba(13, 81, 149, 0.05) 0px 0px 0px 1px x11",
+   "rgb(255, 255, 255) 0px 0px 0px 99px inset, rgba(13, 27, 52,  x5",
+   "rgba(13, 27, 52, 0.6) 0px 8px 20px -10px x2"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 238,
+  "cssAnimationRules": 69,
+  "keyframes": 108,
+  "keyframeNames": [
+   "drift-fadeZoomIn",
+   "drift-fadeZoomOut",
+   "drift-loader-rotate",
+   "drift-loader-before",
+   "drift-loader-after",
+   "drift-fadeZoomIn",
+   "drift-fadeZoomOut",
+   "drift-loader-rotate",
+   "drift-loader-before",
+   "drift-loader-after",
+   "lg-right-end",
+   "lg-right-end"
+  ],
+  "transitionProps": [
+   "background-color x62",
+   "color x49",
+   "opacity x45",
+   "box-shadow x40"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 2,
+  "scrollRevealElements": 14,
+  "hoverProbe": [
+   {
+    "el": "BUTTON.pg-nav-search__btn",
+    "changes": {
+     "transform": [
+      "none",
+      "matrix(1, 0, 0, 1, 2, 0)"
+     ],
+     "backgroundColor": [
+      "rgb(13, 81, 149)",
+      "rgb(17, 102, 178)"
+     ]
+    },
+    "transition": "background-color 0.25s, transform 0.25s cubic-bezier(0.16, 1, 0.3, 1)"
+   },
+   {
+    "el": "Kategori",
+    "changes": {
+     "backgroundColor": [
+      "rgb(13, 81, 149)",
+      "rgb(17, 102, 178)"
+     ]
+    },
+    "transition": "background-color 0.2s"
+   },
+   {
+    "el": "A.pg-nav-mega__cover group block",
+    "changes": {
+     "color": [
+      "rgb(254, 105, 106)",
+      "rgb(254, 54, 56)"
+     ]
+    },
+    "transition": "color 0.25s ease-in-out"
+   },
+   {
+    "el": "Digital Printing",
+    "changes": {
+     "color": [
+      "rgb(55, 63, 80)",
+      "rgb(17, 102, 178)"
+     ]
+    },
+    "transition": "color 0.25s ease-in-out"
+   },
+   {
+    "el": "Lihat semua",
+    "changes": {},
+    "transition": "color 0.25s ease-in-out"
+   },
+   {
+    "el": "Sticker",
+    "changes": {
+     "color": [
+      "rgb(55, 63, 80)",
+      "rgb(17, 102, 178)"
+     ]
+    },
+    "transition": "color 0.25s ease-in-out"
+   },
+   {
+    "el": "Beranda",
+    "changes": {},
+    "transition": "background-color 0.2s, color 0.2s"
+   },
+   {
+    "el": "Semua Produk",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(243, 245, 249)"
+     ],
+     "color": [
+      "rgb(75, 86, 107)",
+      "rgb(13, 81, 149)"
+     ]
+    },
+    "transition": "background-color 0.2s, color 0.2s"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 40,
+  "stickyBottom": true
+ }
+}

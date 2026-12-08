@@ -1,0 +1,232 @@
+{
+ "url": "https://www.iwantirtabatik.com",
+ "slug": "www-iwantirtabatik-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Home",
+ "description": "Iwan Tirta Batik, online store, e-commerce site",
+ "lang": "en",
+ "docHeight": 2778,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "header-container  transparent-header  ",
+   "top": 0,
+   "height": 70,
+   "heading": "",
+   "words": 56,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "swiper_container_out_1 swiper_wraper_out full_container  blo",
+   "top": 0,
+   "height": 640,
+   "heading": "",
+   "words": 182,
+   "images": 12,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "columns-container",
+   "top": 640,
+   "height": 978,
+   "heading": "",
+   "words": 7,
+   "images": 5,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "div",
+   "cls": "banner_container_23 banner_container full_container  block ",
+   "top": 1618,
+   "height": 640,
+   "heading": "",
+   "words": 1,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "footer",
+   "cls": "footer-container",
+   "top": 2296,
+   "height": 483,
+   "heading": "IWAN TIRTA Services",
+   "words": 61,
+   "images": 0,
+   "svgs": 7,
+   "bgImage": false,
+   "cards": 21,
+   "buttons": 1
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h3",
+   "text": "IWAN TIRTA Services",
+   "px": 13
+  },
+  {
+   "tag": "h3",
+   "text": "Need Help?",
+   "px": 13
+  },
+  {
+   "tag": "h3",
+   "text": "World of IWAN TIRTA",
+   "px": 13
+  },
+  {
+   "tag": "h3",
+   "text": "Follow Us",
+   "px": 13
+  }
+ ],
+ "nav": [
+  "Menu",
+  "Search",
+  "0 Cart"
+ ],
+ "ctas": [],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 12,
+  "withAlt": 7,
+  "lazy": 0,
+  "svgInline": 7,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://www.iwantirtabatik.com/img/iwan-tirta-private-collection-logo-1772769492.jpg",
+    "w": 200,
+    "h": 53,
+    "alt": "IWAN TIRTA"
+   },
+   {
+    "src": "https://www.iwantirtabatik.com/upload/stswiper/main-website-banner-slide-3.jpg",
+    "w": 1280,
+    "h": 640,
+    "alt": "Revamp-3"
+   },
+   {
+    "src": "https://www.iwantirtabatik.com/upload/stswiper/2.jpg",
+    "w": 1280,
+    "h": 640,
+    "alt": "SMERTI - IWAN TIRTA Runway"
+   },
+   {
+    "src": "https://www.iwantirtabatik.com/upload/stswiper/3.jpg",
+    "w": 1280,
+    "h": 640,
+    "alt": "SMERTI - IWAN TIRTA Runway"
+   },
+   {
+    "src": "https://www.iwantirtabatik.com/upload/stswiper/1.jpg",
+    "w": 1280,
+    "h": 640,
+    "alt": "Color Blocking Series"
+   },
+   {
+    "src": "https://www.iwantirtabatik.com/upload/stswiper/main-website-banner-slide-3.jpg",
+    "w": 1280,
+    "h": 640,
+    "alt": "Revamp-3"
+   },
+   {
+    "src": "https://www.iwantirtabatik.com/upload/stswiper/2.jpg",
+    "w": 1280,
+    "h": 640,
+    "alt": "SMERTI - IWAN TIRTA Runway"
+   },
+   {
+    "src": "https://www.iwantirtabatik.com/upload/steasycontent/her-catagory-banner-1.jpg",
+    "w": 417,
+    "h": 564,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "",
+  "headingPx": 0,
+  "headingWeight": "",
+  "headingTransform": "",
+  "body": "EB Garamond",
+  "bodyPx": 14,
+  "mono": [
+   "EB Garamond"
+  ],
+  "ratio": 0
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(47, 52, 57)",
+  "link": "rgb(47, 52, 57)",
+  "primaryCta": ""
+ },
+ "surface": {
+  "radii": [],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 97,
+  "cssAnimationRules": 178,
+  "keyframes": 279,
+  "keyframeNames": [
+   "fa-spin",
+   "fa-spin",
+   "progress-bar-stripes",
+   "progress-bar-stripes",
+   "spin",
+   "spin",
+   "swiper-preloader-spin",
+   "swiper-preloader-spin",
+   "empty",
+   "empty",
+   "fadeIn",
+   "fadeIn"
+  ],
+  "transitionProps": [
+   "all x64",
+   "transform x9",
+   "opacity x7",
+   "-webkit-transform x6"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 1,
+  "libs": [
+   "Swiper"
+  ],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 1,
+  "hoverProbe": []
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 12,
+  "stickyBottom": true
+ }
+}

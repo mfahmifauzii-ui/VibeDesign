@@ -1,0 +1,768 @@
+{
+ "url": "https://www.optikmelawai.com",
+ "slug": "www-optikmelawai-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Optik Melawai | Kacamata, Lensa Kontak & Sunglasses",
+ "description": "Optik Melawai menyediakan kacamata, lensa kontak, sunglasses, alat bantu dengar, dan AirDoc dengan layanan profesional untuk mata dan pendengaran.",
+ "lang": "id",
+ "docHeight": 14362,
+ "sections": [],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "Promo Discount Charger 50%",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Buy 1 Get 1 for All Eyewear*",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Dapatkan Potongan Harga Hingga 300K: Skrining Mata Lengkap dengan Deteksi AI",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Special Promotion for Contact Lenses from illustro, Avaira Vitality and Biomedics",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Pilihan Cerdas untuk Mata: Proteksi Maksimal, Hemat Hingga 20%",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Discount Up To 30% for Tissue Melawai",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Spend & Win: Beli Kacamata, Menangkan Berbagai Hadiah Menarik!",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Promo Buy 1 Get 1 Free",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Promo Discount Charger 50%",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Buy 1 Get 1 for All Eyewear*",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Dapatkan Potongan Harga Hingga 300K: Skrining Mata Lengkap dengan Deteksi AI",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Special Promotion for Contact Lenses from illustro, Avaira Vitality and Biomedics",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Pilihan Cerdas untuk Mata: Proteksi Maksimal, Hemat Hingga 20%",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Discount Up To 30% for Tissue Melawai",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Spend & Win: Beli Kacamata, Menangkan Berbagai Hadiah Menarik!",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Promo Buy 1 Get 1 Free",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Promo Discount Charger 50%",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Promo UP TO 20% Hearing Aid Melawai!",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Gratis Ongkir!",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "20% Discount illustro Office & Sun Lens!",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Discount up to 40%",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Cara Cerdas Upgrade Kacamata: Trade-In Lensa di Optik Melawai!",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Diskon 30% illustro VisionRay",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Ikuti Vision to Win Sekarang, Bawa Pulang Hadiah Impianmu!",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Promo Trade In Up To 30%",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Promo UP TO 20% Hearing Aid Melawai!",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Gratis Ongkir!",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "20% Discount illustro Office & Sun Lens!",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Discount up to 40%",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Cara Cerdas Upgrade Kacamata: Trade-In Lensa di Optik Melawai!",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Diskon 30% illustro VisionRay",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Ikuti Vision to Win Sekarang, Bawa Pulang Hadiah Impianmu!",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Promo Trade In Up To 30%",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Promo UP TO 20% Hearing Aid Melawai!",
+   "px": 36
+  }
+ ],
+ "nav": [
+  "LOKASI",
+  "TRANSACTION",
+  "VOUCHER",
+  "SHIPMENT"
+ ],
+ "ctas": [
+  {
+   "text": "ENG",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 18,
+   "above": true
+  },
+  {
+   "text": "IND",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "KACAMATA",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 34,
+   "above": true
+  },
+  {
+   "text": "LENSA",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 34,
+   "above": true
+  },
+  {
+   "text": "LENSA KONTAK",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 34,
+   "above": true
+  },
+  {
+   "text": "HEARING AID",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 34,
+   "above": true
+  },
+  {
+   "text": "LAINNYA",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 34,
+   "above": true
+  },
+  {
+   "text": "PROMOSI",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 34,
+   "above": true
+  },
+  {
+   "text": "ARTIKEL",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 34,
+   "above": true
+  },
+  {
+   "text": "LOKASI",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 34,
+   "above": true
+  },
+  {
+   "text": "BACK",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(64, 64, 64)",
+   "radius": "0px",
+   "h": 28,
+   "above": true
+  },
+  {
+   "text": "BATAL",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(181, 31, 31)",
+   "radius": "0px",
+   "h": 50,
+   "above": true
+  },
+  {
+   "text": "TAMBAHKAN KE WISHLIST",
+   "bg": "rgb(181, 31, 31)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 50,
+   "above": true
+  },
+  {
+   "text": "OK",
+   "bg": "rgb(181, 31, 31)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 48,
+   "above": true
+  },
+  {
+   "text": "BATAL",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(181, 31, 31)",
+   "radius": "0px",
+   "h": 50,
+   "above": true
+  },
+  {
+   "text": "HAPUS",
+   "bg": "rgb(181, 31, 31)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 50,
+   "above": true
+  },
+  {
+   "text": "OK",
+   "bg": "rgb(181, 31, 31)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 48,
+   "above": true
+  },
+  {
+   "text": "BATAL",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(181, 31, 31)",
+   "radius": "0px",
+   "h": 50,
+   "above": true
+  },
+  {
+   "text": "HAPUS DARI LIST WISHLIST",
+   "bg": "rgb(181, 31, 31)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 50,
+   "above": true
+  }
+ ],
+ "prices": [
+  "RP. 940.000",
+  "RP. 440.000",
+  "RP. 1.605.000",
+  "RP. 350.000",
+  "RP. 585.000",
+  "RP. 545.000",
+  "RP. 1.835.000",
+  "RP. 400.000",
+  "RP. 920.000",
+  "RP. 695.000",
+  "RP. 1.540.000",
+  "RP. 220.000",
+  "RP. 2.420.000",
+  "RP. 5.585.000",
+  "RP. 3.295.000",
+  "RP. 1.320.000",
+  "RP. 235.000",
+  "RP. 700.000",
+  "RP. 6.450.000",
+  "RP. 1.310.000"
+ ],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "number",
+     "name": "mobile_number",
+     "ph": "6281234567890",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": ""
+  },
+  {
+   "fields": [
+    {
+     "type": "number",
+     "name": "",
+     "ph": "",
+     "label": "Please enter OTP character 1",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "number",
+     "name": "",
+     "ph": "",
+     "label": "Please enter OTP character 2",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "number",
+     "name": "",
+     "ph": "",
+     "label": "Please enter OTP character 3",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "number",
+     "name": "",
+     "ph": "",
+     "label": "Please enter OTP character 4",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": ""
+  },
+  {
+   "fields": [
+    {
+     "type": "email",
+     "name": "mobile_number",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "email",
+     "name": "email",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "password",
+     "name": "password",
+     "ph": "***********",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "react-select-1321076-input",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "province_id",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "react-select-1321077-input",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "city_id",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "textarea",
+     "name": "address",
+     "ph": "Masukkan alamat Anda",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "select-one",
+     "name": "title",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "name",
+     "ph": "Masukkan nama lengkap Anda",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "select-one",
+     "name": "sex",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "date",
+     "name": "birth_date",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": ""
+  },
+  {
+   "fields": [
+    {
+     "type": "text",
+     "name": "email",
+     "ph": "Enter you email address",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "textarea",
+     "name": "g-recaptcha-response",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": ""
+  }
+ ],
+ "images": {
+  "count": 375,
+  "withAlt": 364,
+  "lazy": 344,
+  "svgInline": 6,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://www.optikmelawai.com/_next/image?url=https%3A%2F%2Fstra-pi.s3.ap-southeast-1.amazonaws.com%2Flogo_5c9da09031.webp&w=256&q=75",
+    "w": 190,
+    "h": 23,
+    "alt": "logo optik melawai"
+   },
+   {
+    "src": "https://melawaistorage.blob.core.windows.net/mlwcontainer/prd/public/assets/icons/ic-alert.svg",
+    "w": 28,
+    "h": 28,
+    "alt": "Alert Icon"
+   },
+   {
+    "src": "https://stra-pi.s3.ap-southeast-1.amazonaws.com/empty_state_7ed7066483.svg",
+    "w": 200,
+    "h": 200,
+    "alt": "Empty State"
+   },
+   {
+    "src": "https://melawaistorage.blob.core.windows.net/mlwcontainer/prd/public/assets/icons/ic-voucher.svg",
+    "w": 200,
+    "h": 200,
+    "alt": "Icon Voucher"
+   },
+   {
+    "src": "https://melawaistorage.blob.core.windows.net/mlwcontainer/prd/public/assets/icons/ic-shipment.svg",
+    "w": 200,
+    "h": 200,
+    "alt": "Icon Shipment"
+   },
+   {
+    "src": "https://stra-pi.s3.ap-southeast-1.amazonaws.com/empty_state_7ed7066483.svg",
+    "w": 220,
+    "h": 220,
+    "alt": "Empty State"
+   },
+   {
+    "src": "https://melawaistorage.blob.core.windows.net/mlwcontainer/prd/public/assets/icons/move-wishlist.svg",
+    "w": 200,
+    "h": 200,
+    "alt": "Wishlist Empty State"
+   },
+   {
+    "src": "https://melawaistorage.blob.core.windows.net/mlwcontainer/prd/public/assets/icons/success-delete.svg",
+    "w": 243,
+    "h": 254,
+    "alt": "Icon Success Delete"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Epilogue",
+  "headingPx": 14,
+  "headingWeight": "400",
+  "headingTransform": "none",
+  "body": "Epilogue",
+  "bodyPx": 14,
+  "mono": [],
+  "ratio": 1
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(79, 79, 79)",
+  "link": "rgb(255, 255, 255)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "9999px x4"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0 x5"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 58,
+  "cssAnimationRules": 114,
+  "keyframes": 99,
+  "keyframeNames": [
+   "marquee",
+   "out",
+   "in",
+   "shimmer",
+   "placeholderShimmer",
+   "fade-in",
+   "fade-in",
+   "fade-in",
+   "fade-out",
+   "fade-out",
+   "fade-out",
+   "progress"
+  ],
+  "transitionProps": [
+   "background-color x19",
+   "opacity x19",
+   "transform x14",
+   "all x11"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 1,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 1,
+  "scrollRevealElements": 12,
+  "hoverProbe": [
+   {
+    "el": "A.",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "KACAMATA",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(181, 31, 31)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0) rgb(0, 0, 0) rgba(255, 255, 255, 0)",
+      "rgb(181, 31, 31)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "LENSA",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(181, 31, 31)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0) rgb(0, 0, 0) rgba(255, 255, 255, 0)",
+      "rgb(181, 31, 31)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "LENSA KONTAK",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(181, 31, 31)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0) rgb(0, 0, 0) rgba(255, 255, 255, 0)",
+      "rgb(181, 31, 31)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "HEARING AID",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(181, 31, 31)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0) rgb(0, 0, 0) rgba(255, 255, 255, 0)",
+      "rgb(181, 31, 31)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "LAINNYA",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(181, 31, 31)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0) rgb(0, 0, 0) rgba(255, 255, 255, 0)",
+      "rgb(181, 31, 31)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "PROMOSI",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(181, 31, 31)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0) rgb(0, 0, 0) rgba(255, 255, 255, 0)",
+      "rgb(181, 31, 31)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "ARTIKEL",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(181, 31, 31)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0) rgb(0, 0, 0) rgba(255, 255, 255, 0)",
+      "rgb(181, 31, 31)"
+     ]
+    },
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 14,
+  "stickyBottom": false
+ }
+}

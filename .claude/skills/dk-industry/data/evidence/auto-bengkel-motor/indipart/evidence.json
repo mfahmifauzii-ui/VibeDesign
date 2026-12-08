@@ -1,0 +1,780 @@
+{
+ "url": "https://indipart.com",
+ "slug": "indipart-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "IndiPart | Toko Sparepart & Bengkel Servis Spesialis",
+ "description": "Toko suku cadang motor dan bengkel servis spesialis Bajaj Pulsar, KTM, Kawasaki W175, dan Modern Vespa. Belanja sparepart orisinil online dan booking servis bengkel tanpa antre.",
+ "lang": "id",
+ "docHeight": 7683,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "nav",
+   "cls": "main-navbar",
+   "top": 2995,
+   "height": 77,
+   "heading": "",
+   "words": 17,
+   "images": 1,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 6,
+   "buttons": 1
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "mobile-drawer",
+   "top": 2995,
+   "height": 800,
+   "heading": "",
+   "words": 84,
+   "images": 1,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 8,
+   "buttons": 5
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "container hero-wrapper",
+   "top": 77,
+   "height": 1934,
+   "heading": "Solusi Lengkap Sparepart Orisinil & Servis Spesialis",
+   "words": 143,
+   "images": 16,
+   "svgs": 7,
+   "bgImage": false,
+   "cards": 4,
+   "buttons": 8
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "value-sec",
+   "top": 2011,
+   "height": 419,
+   "heading": "Mencari Sparepart Langka & Mekanik yang Paham Motormu Tidak Selalu Mudah",
+   "words": 70,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "div",
+   "cls": "container ribbon-wrapper",
+   "top": 2460,
+   "height": 71,
+   "heading": "",
+   "words": 16,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "booking-sec",
+   "top": 2585,
+   "height": 1068,
+   "heading": "Booking Jadwal Servis Bengkel Spesialis",
+   "words": 248,
+   "images": 0,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 4,
+   "buttons": 1
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "promo-ribbon-sec",
+   "top": 3653,
+   "height": 289,
+   "heading": "Punya kendala motor yang belum terpecahkan? Diskusikan dengan kami!",
+   "words": 18,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 1,
+   "buttons": 1
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "social-hub-sec",
+   "top": 3942,
+   "height": 766,
+   "heading": "Ikuti Update, Tips & Komunitas IndiPart",
+   "words": 187,
+   "images": 0,
+   "svgs": 3,
+   "bgImage": false,
+   "cards": 18,
+   "buttons": 3
+  },
+  {
+   "i": 8,
+   "tag": "section",
+   "cls": "usp-sec",
+   "top": 4708,
+   "height": 623,
+   "heading": "Mengapa Memilih IndiPart untuk Kebutuhan Motormu?",
+   "words": 118,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 9,
+   "tag": "section",
+   "cls": "closing-sec",
+   "top": 5331,
+   "height": 893,
+   "heading": "Kunjungi Bengkel IndiPart Langsung",
+   "words": 99,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 3
+  },
+  {
+   "i": 10,
+   "tag": "section",
+   "cls": "faq-sec",
+   "top": 6223,
+   "height": 454,
+   "heading": "Pertanyaan yang Sering Diajukan (FAQ)",
+   "words": 49,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 4,
+   "buttons": 4
+  },
+  {
+   "i": 11,
+   "tag": "section",
+   "cls": "app-download-sec",
+   "top": 6677,
+   "height": 541,
+   "heading": "Belanja Sparepart Orisinil Makin Cepat & Praktis di Gadget Anda",
+   "words": 79,
+   "images": 0,
+   "svgs": 3,
+   "bgImage": true,
+   "cards": 3,
+   "buttons": 0
+  },
+  {
+   "i": 12,
+   "tag": "footer",
+   "cls": "site-footer",
+   "top": 7218,
+   "height": 464,
+   "heading": "",
+   "words": 138,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 16,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Solusi Lengkap Sparepart Orisinil & Servis Spesialis",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "Mencari Sparepart Langka & Mekanik yang Paham Motormu Tidak Selalu Mudah",
+   "px": 34
+  },
+  {
+   "tag": "h2",
+   "text": "Booking Jadwal Servis Bengkel Spesialis",
+   "px": 34
+  },
+  {
+   "tag": "h3",
+   "text": "Formulir Booking Kedatangan",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Punya kendala motor yang belum terpecahkan? Diskusikan dengan kami!",
+   "px": 26
+  },
+  {
+   "tag": "h2",
+   "text": "Ikuti Update, Tips & Komunitas IndiPart",
+   "px": 34
+  },
+  {
+   "tag": "h3",
+   "text": "@indipart.motor",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "@indipart.official",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "IndiPart Motor Community",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Mengapa Memilih IndiPart untuk Kebutuhan Motormu?",
+   "px": 34
+  },
+  {
+   "tag": "h3",
+   "text": "PART 100% ORIGINAL",
+   "px": 17
+  },
+  {
+   "tag": "h3",
+   "text": "MEKANIK SPESIALIS",
+   "px": 17
+  },
+  {
+   "tag": "h3",
+   "text": "SERVIS JUJUR & TRANSPARAN",
+   "px": 17
+  },
+  {
+   "tag": "h3",
+   "text": "GARANSI & CEK GRATIS",
+   "px": 17
+  },
+  {
+   "tag": "h2",
+   "text": "Kunjungi Bengkel IndiPart Langsung",
+   "px": 37
+  },
+  {
+   "tag": "h3",
+   "text": "Pertanyaan yang Sering Diajukan (FAQ)",
+   "px": 29
+  },
+  {
+   "tag": "h2",
+   "text": "Belanja Sparepart Orisinil Makin Cepat & Praktis di Gadget Anda",
+   "px": 32
+  }
+ ],
+ "nav": [
+  "INDIPART SPAREPART & BENGKEL SPESIALIS",
+  "Belanja Online",
+  "Booking Servis",
+  "Media Sosial",
+  "Keunggulan",
+  "Lokasi Bengkel",
+  "FAQ",
+  "Belanja Online"
+ ],
+ "ctas": [
+  {
+   "text": "🛒 Buka Toko Online (/app/)",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "9999px",
+   "h": 45,
+   "above": true
+  },
+  {
+   "text": "📲 Download di Google Play",
+   "bg": "rgba(8, 20, 44, 0.8)",
+   "color": "rgb(37, 99, 235)",
+   "radius": "9999px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "💻 Buka Web App (iOS & PC)",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(37, 99, 235)",
+   "radius": "9999px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "💬 Chat WhatsApp (0817-813-688)",
+   "bg": "rgb(22, 163, 74)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "9999px",
+   "h": 42,
+   "above": true
+  },
+  {
+   "text": "‹",
+   "bg": "rgba(15, 23, 42, 0.65)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50%",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "›",
+   "bg": "rgba(15, 23, 42, 0.65)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50%",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "Buka Toko & Belanja Sparepart",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(9, 20, 40)",
+   "radius": "9999px",
+   "h": 56,
+   "above": true
+  },
+  {
+   "text": "Booking Servis Bengkel",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "9999px",
+   "h": 46,
+   "above": true
+  },
+  {
+   "text": "🏍️ Bajaj Pulsar ›",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(9, 20, 40)",
+   "radius": "9999px",
+   "h": 46,
+   "above": true
+  },
+  {
+   "text": "⚡ KTM Duke/RC ›",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(9, 20, 40)",
+   "radius": "9999px",
+   "h": 46,
+   "above": true
+  },
+  {
+   "text": "🏁 W175 Series ›",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(9, 20, 40)",
+   "radius": "9999px",
+   "h": 46,
+   "above": true
+  },
+  {
+   "text": "🛵 Modern Vespa ›",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(9, 20, 40)",
+   "radius": "9999px",
+   "h": 47,
+   "above": true
+  },
+  {
+   "text": "🚀 Kirim Jadwal Booking ke WhatsApp",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "9999px",
+   "h": 49,
+   "above": true
+  },
+  {
+   "text": "💬 Chat WhatsApp (0817-813-688)",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(15, 30, 54)",
+   "radius": "9999px",
+   "h": 46,
+   "above": false
+  },
+  {
+   "text": "📸 Ikuti Kami di Instagram",
+   "bg": "rgb(253, 242, 248)",
+   "color": "rgb(190, 24, 93)",
+   "radius": "9999px",
+   "h": 47,
+   "above": false
+  },
+  {
+   "text": "🎵 Tonton Video di TikTok",
+   "bg": "rgb(241, 245, 249)",
+   "color": "rgb(15, 23, 42)",
+   "radius": "9999px",
+   "h": 47,
+   "above": false
+  },
+  {
+   "text": "👥 Gabung Komunitas Facebook",
+   "bg": "rgb(239, 246, 255)",
+   "color": "rgb(29, 78, 216)",
+   "radius": "9999px",
+   "h": 47,
+   "above": false
+  },
+  {
+   "text": "📍 Buka Google Maps",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(37, 99, 235)",
+   "radius": "9999px",
+   "h": 46,
+   "above": false
+  },
+  {
+   "text": "💬 Chat WhatsApp",
+   "bg": "rgb(22, 163, 74)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "9999px",
+   "h": 46,
+   "above": false
+  },
+  {
+   "text": "🛠️ Booking Servis Online",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "9999px",
+   "h": 46,
+   "above": false
+  },
+  {
+   "text": "Bagaimana cara memesan sparepart jika saya berada di luar ko",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(15, 23, 42)",
+   "radius": "0px",
+   "h": 57,
+   "above": false
+  },
+  {
+   "text": "Apakah saya perlu booking terlebih dahulu sebelum servis mot",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(15, 23, 42)",
+   "radius": "0px",
+   "h": 57,
+   "above": false
+  },
+  {
+   "text": "Apakah sparepart yang dijual di IndiPart bergaransi dan orig",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(15, 23, 42)",
+   "radius": "0px",
+   "h": 57,
+   "above": false
+  },
+  {
+   "text": "Apakah bisa konsultasi keluhan motor terlebih dahulu sebelum",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(15, 23, 42)",
+   "radius": "0px",
+   "h": 57,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "text",
+     "name": "bookingName",
+     "ph": "Contoh: Budi Santoso",
+     "label": "Nama Lengkap Pemilik *",
+     "inputmode": "",
+     "required": true
+    },
+    {
+     "type": "tel",
+     "name": "bookingPhone",
+     "ph": "Contoh: 081234567890",
+     "label": "Nomor WhatsApp Aktif *",
+     "inputmode": "",
+     "required": true
+    },
+    {
+     "type": "select-one",
+     "name": "bookingMotor",
+     "ph": "",
+     "label": "Tipe Motor Spesialis *",
+     "inputmode": "",
+     "required": true
+    },
+    {
+     "type": "select-one",
+     "name": "bookingServiceType",
+     "ph": "",
+     "label": "Jenis Layanan yang Dibutuhkan *",
+     "inputmode": "",
+     "required": true
+    },
+    {
+     "type": "date",
+     "name": "bookingDate",
+     "ph": "",
+     "label": "Rencana Tanggal Servis *",
+     "inputmode": "",
+     "required": true
+    },
+    {
+     "type": "select-one",
+     "name": "bookingTimeSlot",
+     "ph": "",
+     "label": "Pilihan Jam Kedatangan (08.00 – 15.00 WI",
+     "inputmode": "",
+     "required": true
+    },
+    {
+     "type": "textarea",
+     "name": "bookingComplaint",
+     "ph": "Jelaskan kendala motor Anda, misal: mesin brebet saat panas, tarikan berat, rem bunyi, atau ingin ganti part tertentu...",
+     "label": "Keluhan / Catatan Kendala Motor *",
+     "inputmode": "",
+     "required": true
+    }
+   ],
+   "action": ""
+  }
+ ],
+ "images": {
+  "count": 19,
+  "withAlt": 19,
+  "lazy": 9,
+  "svgInline": 23,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://indipart.com/assets/logo_indipart.png",
+    "w": 68,
+    "h": 44,
+    "alt": "IndiPart Logo"
+   },
+   {
+    "src": "https://indipart.com/assets/logo_indipart.png",
+    "w": 68,
+    "h": 44,
+    "alt": "IndiPart"
+   },
+   {
+    "src": "https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?w=1200&q=80",
+    "w": 754,
+    "h": 423,
+    "alt": "SPAREPART ORIGINAL BAJAJ & KTM"
+   },
+   {
+    "src": "https://images.unsplash.com/photo-1558981806-ec527fa84c39?w=1200&q=80",
+    "w": 754,
+    "h": 423,
+    "alt": "DISKON AKHIR TAHUN"
+   },
+   {
+    "src": "https://indipart.com/uploads/banner_1790427778209.jpg",
+    "w": 754,
+    "h": 423,
+    "alt": "NEW SPUL KTM"
+   },
+   {
+    "src": "https://indipart.com/uploads/banner_1790427528793.jpg",
+    "w": 754,
+    "h": 423,
+    "alt": "NEW SHOCK DB"
+   },
+   {
+    "src": "https://indipart.com/uploads/banner_1790427307593.jpg",
+    "w": 754,
+    "h": 423,
+    "alt": "NEW BLOK 180"
+   },
+   {
+    "src": "https://indipart.com/uploads/banner_1790426946648.jpg",
+    "w": 754,
+    "h": 423,
+    "alt": "NEW ENGINE COVER NS"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Plus Jakarta Sans",
+  "headingPx": 48,
+  "headingWeight": "800",
+  "headingTransform": "none",
+  "body": "Plus Jakarta Sans",
+  "bodyPx": 17,
+  "mono": [
+   "Plus Jakarta Sans"
+  ],
+  "ratio": 2.8
+ },
+ "colors": {
+  "bodyBg": "rgb(248, 250, 252)",
+  "bodyText": "rgb(51, 65, 85)",
+  "link": "rgb(51, 65, 85)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "9999px x19",
+   "14px x8",
+   "20px x5",
+   "50% x3"
+  ],
+  "shadows": [
+   "rgba(15, 23, 42, 0.04) 0px 2px 4px 0px x11",
+   "rgba(37, 99, 235, 0.35) 0px 4px 15px 0px x2",
+   "rgba(22, 163, 74, 0.3) 0px 4px 14px 0px x2",
+   "rgba(37, 99, 235, 0.4) 0px 4px 14px 0px x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 30,
+  "cssAnimationRules": 3,
+  "keyframes": 3,
+  "keyframeNames": [
+   "heroShimmer",
+   "kedipPulse",
+   "dockPulseGlow"
+  ],
+  "transitionProps": [
+   "all x8",
+   "transform x7",
+   "right x1",
+   "background x1"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 1,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 1,
+  "scrollRevealElements": 6,
+  "hoverProbe": [
+   {
+    "el": "INDIPART\nSPAREPART & BENGKEL SPESIALIS",
+    "changes": {},
+    "transition": "0.25s cubic-bezier(0.16, 1, 0.3, 1)"
+   },
+   {
+    "el": "Belanja Online",
+    "changes": {
+     "color": [
+      "rgb(15, 23, 42)",
+      "rgb(37, 99, 235)"
+     ],
+     "borderColor": [
+      "rgb(15, 23, 42)",
+      "rgb(37, 99, 235)"
+     ]
+    },
+    "transition": "0.25s cubic-bezier(0.16, 1, 0.3, 1)"
+   },
+   {
+    "el": "Booking Servis",
+    "changes": {
+     "color": [
+      "rgb(15, 23, 42)",
+      "rgb(37, 99, 235)"
+     ],
+     "borderColor": [
+      "rgb(15, 23, 42)",
+      "rgb(37, 99, 235)"
+     ]
+    },
+    "transition": "0.25s cubic-bezier(0.16, 1, 0.3, 1)"
+   },
+   {
+    "el": "Media Sosial",
+    "changes": {
+     "color": [
+      "rgb(15, 23, 42)",
+      "rgb(37, 99, 235)"
+     ],
+     "borderColor": [
+      "rgb(15, 23, 42)",
+      "rgb(37, 99, 235)"
+     ]
+    },
+    "transition": "0.25s cubic-bezier(0.16, 1, 0.3, 1)"
+   },
+   {
+    "el": "Keunggulan",
+    "changes": {
+     "color": [
+      "rgb(15, 23, 42)",
+      "rgb(37, 99, 235)"
+     ],
+     "borderColor": [
+      "rgb(15, 23, 42)",
+      "rgb(37, 99, 235)"
+     ]
+    },
+    "transition": "0.25s cubic-bezier(0.16, 1, 0.3, 1)"
+   },
+   {
+    "el": "Lokasi Bengkel",
+    "changes": {
+     "color": [
+      "rgb(15, 23, 42)",
+      "rgb(37, 99, 235)"
+     ],
+     "borderColor": [
+      "rgb(15, 23, 42)",
+      "rgb(37, 99, 235)"
+     ]
+    },
+    "transition": "0.25s cubic-bezier(0.16, 1, 0.3, 1)"
+   },
+   {
+    "el": "FAQ",
+    "changes": {
+     "color": [
+      "rgb(15, 23, 42)",
+      "rgb(37, 99, 235)"
+     ],
+     "borderColor": [
+      "rgb(15, 23, 42)",
+      "rgb(37, 99, 235)"
+     ]
+    },
+    "transition": "0.25s cubic-bezier(0.16, 1, 0.3, 1)"
+   },
+   {
+    "el": "‹",
+    "changes": {
+     "transform": [
+      "matrix(1, 0, 0, 1, 0, -19)",
+      "matrix(1.08, 0, 0, 1.08, 0, -19)"
+     ],
+     "boxShadow": [
+      "none",
+      "rgba(37, 99, 235, 0.5) 0px 4px 14px 0px"
+     ],
+     "backgroundColor": [
+      "rgba(15, 23, 42, 0.65)",
+      "rgba(37, 99, 235, 0.9)"
+     ],
+     "opacity": [
+      "0.85",
+      "1"
+     ]
+    },
+    "transition": "0.25s"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 23,
+  "stickyBottom": true
+ }
+}

@@ -1,0 +1,583 @@
+{
+ "url": "https://www.ruangguru.com",
+ "slug": "www-ruangguru-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Aplikasi Bimbel Online Interaktif Terbaik #1 Indonesia | Ruangguru",
+ "description": "Platform bimbingan belajar (bimbel) online terbesar di Indonesia untuk jenjang SD, SMP, SMA/SMK. Download & langganan Ruangguru mulai dari sekarang!",
+ "lang": "id",
+ "docHeight": 5912,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "body-container-wrapper",
+   "top": 0,
+   "height": 5351,
+   "heading": "Bimbel Online & Offline Terbesar, Terlengkap, dan Terbukti di Indonesia",
+   "words": 851,
+   "images": 233,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 172,
+   "buttons": 76
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "footer ",
+   "top": 5351,
+   "height": 561,
+   "heading": "",
+   "words": 82,
+   "images": 12,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 33,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "",
+   "top": 1968,
+   "height": 280,
+   "heading": "",
+   "words": 1,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Bimbel Online & Offline Terbesar, Terlengkap, dan Terbukti di Indonesia",
+   "px": 28
+  },
+  {
+   "tag": "h2",
+   "text": "Paket populer untuk",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "ruangbelajar + UTBK-SNBT",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "Ruangguru Privat",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "English Academy Online",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "Brain Academy Online",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "Kedinasan Online",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "SNBT + Kedinasan Online",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "Lihat semua paket belajar",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Terbaru dari Ruangguru ✨",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Berbagai solusi belajar lainnya untukmu",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Pengalaman juara pengguna Ruangguru",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Kenalan dengan para Master Teacher berpengalaman",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Paling sering ditanyakan",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Apa yang dimaksud dengan aplikasi belajar online?",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Bagaimana efektivitas penggunaan aplikasi pembelajaran online di Indonesia?",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Apakah bimbel online Ruangguru tersedia juga dalam versi desktop/PC?",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Apa saja kendala yang dihadapi saat menggunakan aplikasi pembelajaran secara online?",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Apa yang dimaksud dengan belajar online?",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Bagaimana langkah-langkah penerapan belajar online?",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Apakah yang dimaksud dengan aplikasi bimbingan belajar online?",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Apa saja aplikasi belajar online yang gratis?",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Apa yang dimaksud dengan bimbel?",
+   "px": 18
+  }
+ ],
+ "nav": [
+  "Produk",
+  "Offline Centers",
+  "Program",
+  "Promo",
+  "Event",
+  "Testimoni",
+  "Ruangbaca",
+  "Beli Paket Belajar"
+ ],
+ "ctas": [
+  {
+   "text": "Beli Paket Belajar",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(44, 49, 58)",
+   "radius": "96px",
+   "h": 56,
+   "above": true
+  },
+  {
+   "text": "Dapatkan Diskon",
+   "bg": "rgb(242, 109, 15)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "9999px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "SMA - Kelas 12",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(44, 49, 58)",
+   "radius": "12px",
+   "h": 50,
+   "above": true
+  },
+  {
+   "text": "PAUD",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(44, 49, 58)",
+   "radius": "35px",
+   "h": 42,
+   "above": true
+  },
+  {
+   "text": "SD",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(44, 49, 58)",
+   "radius": "35px",
+   "h": 42,
+   "above": true
+  },
+  {
+   "text": "SMP",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(44, 49, 58)",
+   "radius": "35px",
+   "h": 42,
+   "above": true
+  },
+  {
+   "text": "SMA",
+   "bg": "rgb(224, 238, 250)",
+   "color": "rgb(20, 128, 216)",
+   "radius": "35px",
+   "h": 42,
+   "above": true
+  },
+  {
+   "text": "UTBK-SNBT",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(44, 49, 58)",
+   "radius": "35px",
+   "h": 66,
+   "above": true
+  },
+  {
+   "text": "Kelas 10",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(44, 49, 58)",
+   "radius": "35px",
+   "h": 42,
+   "above": true
+  },
+  {
+   "text": "Kelas 11",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(44, 49, 58)",
+   "radius": "35px",
+   "h": 42,
+   "above": true
+  },
+  {
+   "text": "Kelas 12",
+   "bg": "rgb(224, 238, 250)",
+   "color": "rgb(20, 128, 216)",
+   "radius": "35px",
+   "h": 42,
+   "above": true
+  },
+  {
+   "text": "Beli Paket",
+   "bg": "rgb(242, 109, 15)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "96px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "Lihat Detail",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(19, 147, 158)",
+   "radius": "96px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "Beli Paket",
+   "bg": "rgb(242, 109, 15)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "96px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "Lihat Detail",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(19, 147, 158)",
+   "radius": "96px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "Beli Paket",
+   "bg": "rgb(242, 109, 15)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "96px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "Lihat Detail",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(19, 147, 158)",
+   "radius": "96px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "Beli Paket",
+   "bg": "rgb(242, 109, 15)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "96px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "Lihat Detail",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(19, 147, 158)",
+   "radius": "96px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "Beli Paket",
+   "bg": "rgb(242, 109, 15)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "96px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "Lihat Detail",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(19, 147, 158)",
+   "radius": "96px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "Beli Paket",
+   "bg": "rgb(242, 109, 15)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "96px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "Lihat Detail",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(19, 147, 158)",
+   "radius": "96px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "1",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 8,
+   "above": true
+  },
+  {
+   "text": "2",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 8,
+   "above": true
+  },
+  {
+   "text": "3",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 8,
+   "above": true
+  }
+ ],
+ "prices": [
+  "Rp 39.542\n/bulan",
+  "Rp 250.000",
+  "Rp 175.000",
+  "Rp 2.800.000",
+  "Rp 2.240.000",
+  "Rp 1.783.000",
+  "Rp 476.000\n/bulan",
+  "Rp 2.600.000",
+  "Rp 4.900.000"
+ ],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "tel",
+     "name": "phone",
+     "ph": "Contoh: +628x xxxx xxxx",
+     "label": "",
+     "inputmode": "",
+     "required": true
+    }
+   ],
+   "action": ""
+  }
+ ],
+ "images": {
+  "count": 149,
+  "withAlt": 120,
+  "lazy": 94,
+  "svgInline": 0,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://cdn-web-2.ruangguru.com//landing-pages/assets/b8211a15-8621-4b37-886e-1109b89a0323.png?convert=webp&h=150",
+    "w": 1280,
+    "h": 76,
+    "alt": "Desktop Image"
+   },
+   {
+    "src": "https://cdn-web-2.ruangguru.com/landing-pages/assets/3a49e762-3e03-410f-96bf-25d133e49eb1.svg",
+    "w": 84,
+    "h": 37,
+    "alt": "Logo ruangguru dark"
+   },
+   {
+    "src": "https://cdn-web-2.ruangguru.com/landing-pages/assets/hs/Pensi%20Ruangguru/Homepage/ic-arrow-right-white.svg",
+    "w": 18,
+    "h": 18,
+    "alt": ""
+   },
+   {
+    "src": "https://roboguru-forum-cdn.ruangguru.com/image/c8d6923b-c6f1-4a02-a7ad-b7e9d268b138.png?convert=webp&height=320",
+    "w": 474,
+    "h": 291,
+    "alt": "asset image hero"
+   },
+   {
+    "src": "https://cdn-web-2.ruangguru.com/landing-pages/assets/hs/Ruangguru%20Revamp%202022/Product%20Selection/icon-utbk-persiapan.svg",
+    "w": 43,
+    "h": 44,
+    "alt": "Icon Persiapan UTBK-SNBT"
+   },
+   {
+    "src": "https://cdn-web-2.ruangguru.com/landing-pages/assets/hs/Ruangguru%20Revamp%202022/Product%20Selection/Icon%20Brain%20Academy%20Center.svg",
+    "w": 44,
+    "h": 44,
+    "alt": "Icon Bimbel Tatap Muka"
+   },
+   {
+    "src": "https://cdn-web-2.ruangguru.com/landing-pages/assets/hs/Ruangguru%20Revamp%202022/Product%20Selection/Icon%20Brain%20Academy.svg",
+    "w": 45,
+    "h": 44,
+    "alt": "Icon Bimbel Online Interaktif"
+   },
+   {
+    "src": "https://cdn-web-2.ruangguru.com/landing-pages/assets/hs/Ruangguru%20Revamp%202022/Product%20Selection/Icon%20Video%20Belajar.svg",
+    "w": 44,
+    "h": 44,
+    "alt": "Icon Video Belajar dan Soal"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Inter",
+  "headingPx": 28,
+  "headingWeight": "700",
+  "headingTransform": "none",
+  "body": "Inter",
+  "bodyPx": 14,
+  "mono": [
+   "Inter"
+  ],
+  "ratio": 2
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(0, 123, 255)",
+  "primaryCta": "rgb(255, 255, 255)"
+ },
+ "surface": {
+  "radii": [
+   "16px x24",
+   "12px x15",
+   "96px x13",
+   "35px x8"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 5,
+  "cssAnimationRules": 8,
+  "keyframes": 27,
+  "keyframeNames": [
+   "animate",
+   "rotate-left-right",
+   "rotate-left-off",
+   "opacity-one",
+   "opacity-two",
+   "move-right",
+   "spin",
+   "slideIn",
+   "fadeIn",
+   "slideIn",
+   "fadeIn",
+   "pop-in"
+  ],
+  "transitionProps": [
+   "all x3",
+   "max-height x1",
+   "color x1",
+   "background-color x1"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 5,
+  "libs": [
+   "Lottie"
+  ],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 2,
+  "hoverProbe": [
+   {
+    "el": "PAUD",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "SD",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "SMP",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "SMA",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "UTBK-SNBT",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Kelas 10",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Kelas 11",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Kelas 12",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 16,
+  "stickyBottom": false
+ }
+}

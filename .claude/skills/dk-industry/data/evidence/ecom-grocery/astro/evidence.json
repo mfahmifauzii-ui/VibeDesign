@@ -1,0 +1,388 @@
+{
+ "url": "https://astronauts.id",
+ "slug": "astronauts-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Belanja Kebutuhan Harian Sampai dalam Hitungan Menit | ASTRO",
+ "description": "Situs Belanja Kebutuhan Harian Online dengan Harga Terjangkau dan Kualitas Terbaik. Pesan Kebutuhan Harian di ASTRO Pasti Sampai dalam Hitungan Menit",
+ "lang": "id",
+ "docHeight": 2527,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "MuiBox-root css-1lx2rr",
+   "top": 0,
+   "height": 320,
+   "heading": "",
+   "words": 15,
+   "images": 4,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "MuiBox-root css-1yuhvjn",
+   "top": 336,
+   "height": 222,
+   "heading": "Spesial di Astro",
+   "words": 5,
+   "images": 9,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "MuiBox-root css-13gj27w",
+   "top": 574,
+   "height": 535,
+   "heading": "Semua Kategori",
+   "words": 39,
+   "images": 65,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "div",
+   "cls": "MuiBox-root css-1yuhvjn",
+   "top": 1125,
+   "height": 322,
+   "heading": "Spesial di Astro",
+   "words": 3,
+   "images": 10,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "div",
+   "cls": "MuiBox-root css-1b3t908",
+   "top": 748,
+   "height": 52,
+   "heading": "",
+   "words": 4,
+   "images": 0,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "div",
+   "cls": "MuiBox-root css-1i1u6lb",
+   "top": 664,
+   "height": 84,
+   "heading": "",
+   "words": 14,
+   "images": 1,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "Spesial di Astro",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Semua Kategori",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Spesial di Astro",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Lebih Untung Pakai Aplikasi!",
+   "px": 24
+  }
+ ],
+ "nav": [],
+ "ctas": [
+  {
+   "text": "Install",
+   "bg": "rgb(36, 110, 229)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 28,
+   "above": true
+  },
+  {
+   "text": "Apa itu ASTRO?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(33, 33, 33)",
+   "radius": "0px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Bagaimana cara belanja di ASTRO?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(33, 33, 33)",
+   "radius": "0px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Apa saja yang bisa dibeli di ASTRO?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(33, 33, 33)",
+   "radius": "0px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Di mana saja area layanan ASTRO?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(33, 33, 33)",
+   "radius": "0px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Berapa lama pengiriman belanja di ASTRO?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(33, 33, 33)",
+   "radius": "0px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Apakah ASTRO menyediakan pengiriman terjadwal?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(33, 33, 33)",
+   "radius": "0px",
+   "h": 64,
+   "above": false
+  },
+  {
+   "text": "Berapa biaya pengiriman ASTRO?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(33, 33, 33)",
+   "radius": "0px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Apakah ASTRO buka 24 jam termasuk tengah malam dan hari libu",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(33, 33, 33)",
+   "radius": "0px",
+   "h": 64,
+   "above": false
+  },
+  {
+   "text": "Metode pembayaran apa saja yang bisa dipakai di ASTRO?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(33, 33, 33)",
+   "radius": "0px",
+   "h": 64,
+   "above": false
+  },
+  {
+   "text": "Apakah ASTRO memiliki jaminan kualitas produk dan pengiriman",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(33, 33, 33)",
+   "radius": "0px",
+   "h": 64,
+   "above": false
+  },
+  {
+   "text": "Apakah ASTRO bisa digunakan untuk belanja bulanan?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(33, 33, 33)",
+   "radius": "0px",
+   "h": 64,
+   "above": false
+  },
+  {
+   "text": "Bagaimana cara menghubungi ASTRO jika ada masalah pesanan?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(33, 33, 33)",
+   "radius": "0px",
+   "h": 64,
+   "above": false
+  },
+  {
+   "text": "Lanjut Disini",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(100, 100, 100)",
+   "radius": "8px",
+   "h": 48,
+   "above": true
+  },
+  {
+   "text": "Buka Aplikasi",
+   "bg": "rgb(36, 110, 229)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 48,
+   "above": true
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 46,
+  "withAlt": 45,
+  "lazy": 41,
+  "svgInline": 33,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://image.astronauts.cloud/homepage-banner/2026/11/HPBstatic506_a9ef042d-fff1-4c07-8565-edd7d0ca65d2_864x1080.jpg",
+    "w": 430,
+    "h": 320,
+    "alt": "Main-IA-HPB-GROWTH-PLATFORM-BAU-NONMONET-2116-Guest-Growth-BAU-2026-1 Dec-31 Dec"
+   },
+   {
+    "src": "https://image.astronauts.cloud/homepage-banner/2026/11/HPBstatic507_c57e4dc2-5236-4dfe-9962-d6b73e9b8863_864x1080.jpg",
+    "w": 430,
+    "h": 320,
+    "alt": "Main-IA-HPB-GROWTH-PLATFORM-BAU-NONMONET-2117-Guest-Growth-BAU-2026-1 Dec-31 Dec"
+   },
+   {
+    "src": "https://image.astronauts.cloud/homepage-banner/2026/11/HPBstatic508_ae4d00d0-ad55-4361-b4b5-558b5a7cb04d_864x1080.jpg",
+    "w": 430,
+    "h": 320,
+    "alt": "Main-IA-HPB-GROWTH-PLATFORM-BAU-NONMONET-2118-Guest-Growth-BAU-2026-1 Dec-31 Dec"
+   },
+   {
+    "src": "https://image.astronauts.cloud/homepage-banner/2026/11/HPBstatic509_e552ae3b-0ef3-4860-a0b6-0462b0d58599_864x1080.jpg",
+    "w": 430,
+    "h": 320,
+    "alt": "Main-IA-HPB-GROWTH-PLATFORM-BAU-NONMONET-2119-Guest-Growth-BAU-2026-1 Dec-31 Dec"
+   },
+   {
+    "src": "https://image.astronauts.cloud/homepage-catalog/2026/12/CatTile18_4c4d9d58-6a98-42bc-8406-5cf4899a5572_240x240.png",
+    "w": 90,
+    "h": 90,
+    "alt": "Greenfields"
+   },
+   {
+    "src": "https://image.astronauts.cloud/homepage-catalog/2026/12/CatTile2141_5eb719df-af40-4122-be8f-8b127eed2813_240x240.jpg",
+    "w": 90,
+    "h": 90,
+    "alt": "Fresh Campaign"
+   },
+   {
+    "src": "https://image.astronauts.cloud/homepage-catalog/2026/12/CatTile44_c0b15fe0-8a46-4be6-9f59-f2de8015d48c_240x240.jpg",
+    "w": 90,
+    "h": 90,
+    "alt": "Frozen Campaign"
+   },
+   {
+    "src": "https://image.astronauts.cloud/homepage-catalog/2026/12/CatTile1811_ddfffbdd-506b-4b88-b39b-aaabd74a8cbe_240x240.png",
+    "w": 90,
+    "h": 90,
+    "alt": "Kombo Hemat"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "__Nunito_Sans_7781c8",
+  "headingPx": 18,
+  "headingWeight": "800",
+  "headingTransform": "none",
+  "body": "__Nunito_Sans_7781c8",
+  "bodyPx": 10,
+  "mono": [],
+  "ratio": 1.8
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(0, 0, 0)",
+  "primaryCta": "rgb(36, 110, 229)"
+ },
+ "surface": {
+  "radii": [
+   "8px x37",
+   "4px 4px 0px 0px x1",
+   "0px 0px 4px 4px x1"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 41,
+  "cssAnimationRules": 27,
+  "keyframes": 47,
+  "keyframeNames": [
+   "go2264125279",
+   "go3020080000",
+   "go463499852",
+   "go1268368563",
+   "go1310225428",
+   "go651618207",
+   "go901347462",
+   "Toastify__trackProgress",
+   "Toastify__bounceInRight",
+   "Toastify__bounceOutRight",
+   "Toastify__bounceInLeft",
+   "Toastify__bounceOutLeft"
+  ],
+  "transitionProps": [
+   "background-color x22",
+   "opacity x13",
+   "box-shadow x10",
+   "border-color x6"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "Lanjut Disini",
+    "changes": {
+     "backgroundColor": [
+      "rgb(255, 255, 255)",
+      "rgb(233, 233, 233)"
+     ]
+    },
+    "transition": "background-color 0.25s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.25s cubic-bezi"
+   },
+   {
+    "el": "Buka Aplikasi",
+    "changes": {
+     "boxShadow": [
+      "none",
+      "rgba(7, 7, 7, 0.04) 0px 0px 8px 0px, rgba(20, 20, 20, 0.04) 0px 0px 16px 0px"
+     ],
+     "backgroundColor": [
+      "rgb(36, 110, 229)",
+      "rgb(25, 77, 160)"
+     ]
+    },
+    "transition": "background-color 0.25s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.25s cubic-bezi"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 16,
+  "stickyBottom": true
+ }
+}

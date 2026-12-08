@@ -1,0 +1,375 @@
+{
+ "url": "https://www.pasarmikro.com",
+ "slug": "www-pasarmikro-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Home - Pasar Mikro",
+ "description": "Pasar Usaha Menengah Kecil dan Mikro",
+ "lang": "en",
+ "docHeight": 1672,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "",
+   "top": 0,
+   "height": 161,
+   "heading": "",
+   "words": 14,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 10,
+   "buttons": 7
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "section-slider",
+   "top": 161,
+   "height": 460,
+   "heading": "Rumah UMi Ternate",
+   "words": 23,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 6
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "index-wrapper",
+   "top": 621,
+   "height": 600,
+   "heading": "Pasar Mikro",
+   "words": 11,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 3,
+   "tag": "footer",
+   "cls": "",
+   "top": 1321,
+   "height": 351,
+   "heading": "",
+   "words": 28,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 5,
+   "buttons": 1
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "Rumah UMi Ternate",
+   "px": 48
+  },
+  {
+   "tag": "h3",
+   "text": "New Arrivals",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Produk 1",
+   "px": 14
+  }
+ ],
+ "nav": [
+  "Contact",
+  "Location",
+  "Login",
+  "Register",
+  "Wishlist",
+  "Sell Now",
+  "Elektronik",
+  "Fashion",
+  "Makanan",
+  "Minuman",
+  "Perabot"
+ ],
+ "ctas": [
+  {
+   "text": "Location",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(102, 102, 102)",
+   "radius": "0px",
+   "h": 21,
+   "above": true
+  },
+  {
+   "text": "Product",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(153, 153, 153)",
+   "radius": "4px",
+   "h": 31,
+   "above": true
+  },
+  {
+   "text": "Sell Now",
+   "bg": "rgb(0, 113, 170)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "Rumah UMi Ternate",
+   "bg": "rgb(255, 174, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "Subscribe",
+   "bg": "rgb(34, 34, 34)",
+   "color": "rgb(232, 232, 232)",
+   "radius": "0px 3px 3px 0px",
+   "h": 35,
+   "above": false
+  }
+ ],
+ "prices": [
+  "Rp 10.000"
+ ],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "hidden",
+     "name": "search_type",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "search",
+     "ph": "Search for products or members",
+     "label": "",
+     "inputmode": "",
+     "required": true
+    }
+   ],
+   "action": "https://www.pasarmikro.com/search"
+  },
+  {
+   "fields": [
+    {
+     "type": "hidden",
+     "name": "csrf_mds_token",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "email",
+     "name": "email",
+     "ph": "Enter your email",
+     "label": "",
+     "inputmode": "",
+     "required": true
+    },
+    {
+     "type": "hidden",
+     "name": "sys_lang_id",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "https://www.pasarmikro.com/add-to-subscribers-post"
+  }
+ ],
+ "images": {
+  "count": 8,
+  "withAlt": 8,
+  "lazy": 0,
+  "svgInline": 3,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://www.pasarmikro.com/uploads/logo/logo_60af08f80645b.png",
+    "w": 180,
+    "h": 50,
+    "alt": "logo"
+   },
+   {
+    "src": "https://www.pasarmikro.com/uploads/images/202105/img_x300_60b489a1c0e229-88261802-41614436.jpeg",
+    "w": 195,
+    "h": 260,
+    "alt": "Produk 1"
+   },
+   {
+    "src": "https://www.pasarmikro.com/uploads/logo/logo_60af08f80645b.png",
+    "w": 270,
+    "h": 75,
+    "alt": "logo"
+   },
+   {
+    "src": "https://www.pasarmikro.com/assets/img/payment/visa.svg",
+    "w": 35,
+    "h": 22,
+    "alt": "visa"
+   },
+   {
+    "src": "https://www.pasarmikro.com/assets/img/payment/mastercard.svg",
+    "w": 35,
+    "h": 22,
+    "alt": "mastercard"
+   },
+   {
+    "src": "https://www.pasarmikro.com/assets/img/payment/maestro.svg",
+    "w": 37,
+    "h": 22,
+    "alt": "maestro"
+   },
+   {
+    "src": "https://www.pasarmikro.com/assets/img/payment/amex.svg",
+    "w": 35,
+    "h": 22,
+    "alt": "amex"
+   },
+   {
+    "src": "https://www.pasarmikro.com/assets/img/payment/discover.svg",
+    "w": 35,
+    "h": 22,
+    "alt": "discover"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Open Sans",
+  "headingPx": 40,
+  "headingWeight": "500",
+  "headingTransform": "none",
+  "body": "Open Sans",
+  "bodyPx": 14,
+  "mono": [
+   "Open Sans"
+  ],
+  "ratio": 2.9
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(34, 34, 34)",
+  "link": "rgb(102, 102, 102)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "4px x2",
+   "3px x2",
+   "100% x1",
+   "0px 3px 3px 0px x1"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0.1) 0px 0px 6px 0px x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 79,
+  "cssAnimationRules": 100,
+  "keyframes": 188,
+  "keyframeNames": [
+   "animateErrorIcon",
+   "animateErrorIcon",
+   "animateXMark",
+   "animateXMark",
+   "pulseWarning",
+   "pulseWarning",
+   "rotatePlaceholder",
+   "rotatePlaceholder",
+   "animateSuccessTip",
+   "animateSuccessTip",
+   "animateSuccessLong",
+   "animateSuccessLong"
+  ],
+  "transitionProps": [
+   "all x21",
+   "opacity x19",
+   "none x16",
+   "transform x11"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 1,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "Location",
+    "changes": {},
+    "transition": "0.2s ease-in-out"
+   },
+   {
+    "el": "Product",
+    "changes": {
+     "color": [
+      "rgb(153, 153, 153)",
+      "rgb(33, 37, 41)"
+     ],
+     "borderColor": [
+      "rgb(153, 153, 153)",
+      "rgb(33, 37, 41)"
+     ]
+    },
+    "transition": "color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s "
+   },
+   {
+    "el": "BUTTON.btn btn-default btn-search",
+    "changes": {},
+    "transition": "color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s "
+   },
+   {
+    "el": "Sell Now",
+    "changes": {
+     "opacity": [
+      "1",
+      "0.9"
+     ]
+    },
+    "transition": "color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s "
+   },
+   {
+    "el": "Rumah UMi Ternate",
+    "changes": {},
+    "transition": "color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s "
+   },
+   {
+    "el": "A.item-option btn-add-remove-wis",
+    "changes": {
+     "opacity": [
+      "0",
+      "1"
+     ]
+    },
+    "transition": "0.2s ease-out"
+   },
+   {
+    "el": "Subscribe",
+    "changes": {},
+    "transition": "color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s "
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 40,
+  "stickyBottom": false
+ }
+}

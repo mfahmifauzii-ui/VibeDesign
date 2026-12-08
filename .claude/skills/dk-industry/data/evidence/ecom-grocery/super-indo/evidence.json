@@ -1,0 +1,500 @@
+{
+ "url": "https://www.superindo.co.id",
+ "slug": "www-superindo-co-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Super Indo - Lebih Segar, Lebih Hemat, Lebih Dekat",
+ "description": "Super Indo menyediakan beragam produk kebutuhan sehari-hari dengan kualitas yang dapat diandalkan, lengkap, harga hemat, dan lokasi toko yang mudah dijangkau.",
+ "lang": "id",
+ "docHeight": 2317,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "nav",
+   "cls": "navbar navbar-default wrap-header-menu",
+   "top": 0,
+   "height": 105,
+   "heading": "",
+   "words": 10,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 10,
+   "buttons": 12
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "body-christmas",
+   "top": 105,
+   "height": 1860,
+   "heading": "LEBIH SEGAR LEBIH HEMAT LEBIH DEKAT DI SEMUA TOKO SUPER INDO",
+   "words": 64,
+   "images": 18,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 5,
+   "buttons": 7
+  },
+  {
+   "i": 2,
+   "tag": "footer",
+   "cls": "",
+   "top": 1965,
+   "height": 351,
+   "heading": "Tentang Kami",
+   "words": 50,
+   "images": 7,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 12,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h3",
+   "text": "LEBIH SEGAR LEBIH HEMAT LEBIH DEKAT DI SEMUA TOKO SUPER INDO",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "PROMOSI",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "PROMO BANK",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "SUPER HEMAT",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "DISKON 35%",
+   "px": 22
+  },
+  {
+   "tag": "h3",
+   "text": "DISKON 20%",
+   "px": 22
+  },
+  {
+   "tag": "h3",
+   "text": "KATALOG",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "INFO LENGKAP",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "KATALOG SUPER HEMAT",
+   "px": 22
+  },
+  {
+   "tag": "h3",
+   "text": "GALERI & VIDEO",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Tentang Kami",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Promosi",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Artikel",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Hubungi Kami",
+   "px": 20
+  }
+ ],
+ "nav": [
+  "MEMBERSHIP",
+  "PROMOSI",
+  "PRIVATE BRAND",
+  "SUPER EVENT",
+  "ARTIKEL",
+  "KERJASAMA",
+  "KORPORASI",
+  "KARIR"
+ ],
+ "ctas": [
+  {
+   "text": "PROMOSI",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 32,
+   "above": true
+  },
+  {
+   "text": "PRIVATE BRAND",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 32,
+   "above": true
+  },
+  {
+   "text": "SUPER EVENT",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 32,
+   "above": true
+  },
+  {
+   "text": "ARTIKEL",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 32,
+   "above": true
+  },
+  {
+   "text": "KERJASAMA",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 32,
+   "above": true
+  },
+  {
+   "text": "KORPORASI",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 29,
+   "above": true
+  },
+  {
+   "text": "KARIR",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 29,
+   "above": true
+  },
+  {
+   "text": "LIHAT KATALOG",
+   "bg": "rgb(215, 19, 10)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 35,
+   "above": false
+  },
+  {
+   "text": "SELENGKAPNYA",
+   "bg": "rgb(215, 19, 10)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 35,
+   "above": false
+  }
+ ],
+ "prices": [
+  "Rp. 54,490",
+  "Rp 34.900 /pck",
+  "Rp 33.950",
+  "Rp. 28,590",
+  "Rp 21.900 /cup"
+ ],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "text",
+     "name": "search",
+     "ph": "SEARCH",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "csrf_token",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "https://www.superindo.co.id/search"
+  }
+ ],
+ "images": {
+  "count": 12,
+  "withAlt": 8,
+  "lazy": 0,
+  "svgInline": 0,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://www.superindo.co.id/images/new/logo-superindo.png",
+    "w": 100,
+    "h": 100,
+    "alt": "Logo Superindo"
+   },
+   {
+    "src": "https://www.superindo.co.id/images/rollingbanners/banner-SSRK-7-10-Des.jpg",
+    "w": 1280,
+    "h": 412,
+    "alt": ""
+   },
+   {
+    "src": "https://www.superindo.co.id/images/rollingbanners/WEB_CSS_jpg.jpeg",
+    "w": 1280,
+    "h": 412,
+    "alt": ""
+   },
+   {
+    "src": "https://www.superindo.co.id/images/penawaran-spesial/SO_GOOD_CHICKEN_NUGGET_CRISPY_PCK_400GR1.jpg",
+    "w": 192,
+    "h": 153,
+    "alt": ""
+   },
+   {
+    "src": "https://www.superindo.co.id/images/penawaran-spesial/HEAVENLY_BLUSH_GREEK_YOGURT_CUP_100GR_(RASA_TERTENTU).jpg",
+    "w": 192,
+    "h": 153,
+    "alt": ""
+   },
+   {
+    "src": "https://www.superindo.co.id/images/new/ahold.png",
+    "w": 100,
+    "h": 32,
+    "alt": "Ahold Delhaize"
+   },
+   {
+    "src": "https://www.superindo.co.id/images/new/corporate-image-award-2017.png",
+    "w": 75,
+    "h": 35,
+    "alt": "Corporate Image Award 2017"
+   },
+   {
+    "src": "https://www.superindo.co.id/images/new/indonesia-service-quality-award-2017.png",
+    "w": 52,
+    "h": 52,
+    "alt": "Indonesia Service Quality Award 2017"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "",
+  "headingPx": 0,
+  "headingWeight": "",
+  "headingTransform": "",
+  "body": "VAGBold",
+  "bodyPx": 16,
+  "mono": [
+   "VAGBold"
+  ],
+  "ratio": 0
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(51, 51, 51)",
+  "link": "rgb(215, 19, 10)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "10px x3",
+   "8px x2",
+   "4px 4px 0px 0px x2",
+   "100px x1"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 82,
+  "cssAnimationRules": 9,
+  "keyframes": 15,
+  "keyframeNames": [
+   "progress-bar-stripes",
+   "progress-bar-stripes",
+   "fa-spin",
+   "fa-spin",
+   "move",
+   "zoominoutsinglefeatured",
+   "wiggle",
+   "bounce",
+   "bounce",
+   "flash",
+   "flash",
+   "a"
+  ],
+  "transitionProps": [
+   "all x49",
+   "opacity x14",
+   "transform x12",
+   "width x6"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 1,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 2,
+  "hoverProbe": [
+   {
+    "el": "MEMBERSHIP",
+    "changes": {
+     "color": [
+      "rgb(215, 19, 10)",
+      "rgb(249, 115, 109)"
+     ],
+     "borderColor": [
+      "rgb(215, 19, 10)",
+      "rgb(249, 115, 109)"
+     ]
+    },
+    "transition": "0.5s"
+   },
+   {
+    "el": "A.dropbtn",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgba(215, 19, 10, 0.98)"
+     ],
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(250, 120, 114)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(250, 120, 114)"
+     ]
+    },
+    "transition": "0.5s"
+   },
+   {
+    "el": "PROMOSI",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgba(215, 19, 10, 0.99)"
+     ],
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(250, 119, 113)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(250, 119, 113)"
+     ]
+    },
+    "transition": "0.5s"
+   },
+   {
+    "el": "PRIVATE BRAND",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgba(215, 19, 10, 0.973)"
+     ],
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(250, 121, 115)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(250, 121, 115)"
+     ]
+    },
+    "transition": "0.5s"
+   },
+   {
+    "el": "SUPER EVENT",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgba(215, 19, 10, 0.973)"
+     ],
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(250, 121, 115)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(250, 121, 115)"
+     ]
+    },
+    "transition": "0.5s"
+   },
+   {
+    "el": "ARTIKEL",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgba(215, 19, 10, 0.992)"
+     ],
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(250, 118, 112)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(250, 118, 112)"
+     ]
+    },
+    "transition": "0.5s"
+   },
+   {
+    "el": "KERJASAMA",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgba(215, 19, 10, 0.996)"
+     ],
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(250, 118, 112)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(250, 118, 112)"
+     ]
+    },
+    "transition": "0.5s"
+   },
+   {
+    "el": "KORPORASI",
+    "changes": {
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(250, 118, 112)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(250, 118, 112)"
+     ]
+    },
+    "transition": "0.5s"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 13,
+  "stickyBottom": false
+ }
+}

@@ -112,3 +112,22 @@ jadwal bioskop pilih kursi,culture-cinema,id,v16 industri baru
 cybersecurity platform alert incident,saas-cybersecurity,en,v16 industri baru
 tpa daycare penitipan anak,edu-daycare,id,v16 industri baru
 job board lowongan kerja,saas-job-board,id,v16 industri baru
+barbershop pangkas rambut pria booking,local-barbershop,id,v17.2: was hosp-restaurant (catalogue had no barbershop)
+barbershop haircut shave booking,local-barbershop,en,
+spa pijat refleksi,local-spa,id,v17.2: katalog tidak punya spa
+optik kacamata minus,local-optik,id,v17.2: katalog tidak punya optik
+petshop grooming kucing,local-petshop,id,v17.2: katalog tidak punya petshop
+jasa pindahan rumah,local-pindahan,id,v17.2: katalog tidak punya jasa pindahan
+percetakan kartu nama brosur,local-percetakan,id,v17.2: katalog tidak punya percetakan
+studio desain interior rumah,local-interior,id,v17.2: katalog tidak punya studio interior
+kursus mengemudi mobil,local-kursus,id,v17.2: katalog tidak punya kursus keterampilan
+kursus komputer dan musik,local-kursus,id,
+toko elektronik handphone,local-elektronik,id,v17.2: katalog tidak punya toko elektronik
+toko gadget hp,local-elektronik,id,
+toko buku online,local-tokobuku,id,v17.2: katalog tidak punya toko buku
+jual beli mobil bekas,local-mobilbekas,id,v17.2: katalog hanya punya dealer mobil baru
+showroom mobil,auto-dealer,id,v17.2: dealer mobil baru tetap auto-dealer
+rental perlengkapan pesta,local-rentalpesta,id,v17.2: katalog tidak punya rental pesta
+sewa tenda kursi panggung,local-rentalpesta,id,
+bank sampah digital setor sampah,local-banksampah,id,Batch 2: katalog tidak punya bank sampah
+cleaning service rumah,local-cleaning,id,Batch 2: katalog tidak punya cleaning service

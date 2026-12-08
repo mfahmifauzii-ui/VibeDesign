@@ -1,0 +1,803 @@
+{
+ "url": "https://alhijaztour.com",
+ "slug": "alhijaztour-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Travel Umroh dan Haji Khusus Akreditasi A | Alhijaz Tour Travel",
+ "description": "Alhijaz travel umroh & haji khusus pilihanmu. Paket Umroh 2026, Mulai Rp 30 Juta ALL IN! DP Haji Khusus 4.500 USD! Segera Berangkat ✈️",
+ "lang": "en-US",
+ "docHeight": 8266,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "elementor-section-wrap",
+   "top": 75,
+   "height": 8191,
+   "heading": "TRAVEL UMROH & HAJI KHUSUS AKREDITASI \"A\"",
+   "words": 429,
+   "images": 83,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 5,
+   "buttons": 8
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "elementor-element elementor-element-50d3606 elementor-sectio",
+   "top": 75,
+   "height": 840,
+   "heading": "TRAVEL UMROH & HAJI KHUSUS AKREDITASI \"A\"",
+   "words": 25,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "elementor-element elementor-element-cb15a4f elementor-sectio",
+   "top": 915,
+   "height": 150,
+   "heading": "",
+   "words": 19,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 1,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "elementor-element elementor-element-5a4a028 elementor-sectio",
+   "top": 1065,
+   "height": 428,
+   "heading": "",
+   "words": 46,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "elementor-element elementor-element-59cfc55 elementor-sectio",
+   "top": 1592,
+   "height": 110,
+   "heading": "",
+   "words": 20,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "elementor-element elementor-element-6e94cf1 elementor-sectio",
+   "top": 1713,
+   "height": 606,
+   "heading": "Harga Mulai 31 Jutaan",
+   "words": 13,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 3
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "elementor-element elementor-element-fc8faf9 elementor-sectio",
+   "top": 2318,
+   "height": 751,
+   "heading": "",
+   "words": 3,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "elementor-element elementor-element-69d3d09 elementor-sectio",
+   "top": 2444,
+   "height": 625,
+   "heading": "",
+   "words": 1,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 8,
+   "tag": "section",
+   "cls": "elementor-element elementor-element-086d988 elementor-sectio",
+   "top": 3069,
+   "height": 227,
+   "heading": "",
+   "words": 11,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 9,
+   "tag": "section",
+   "cls": "elementor-element elementor-element-e8eb9c8 elementor-sectio",
+   "top": 3312,
+   "height": 149,
+   "heading": "TRAVEL BERIZIN",
+   "words": 42,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 10,
+   "tag": "section",
+   "cls": "elementor-element elementor-element-38920a3 elementor-sectio",
+   "top": 3475,
+   "height": 168,
+   "heading": "JADWAL SESUAI",
+   "words": 47,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 11,
+   "tag": "section",
+   "cls": "elementor-element elementor-element-a0279a1 elementor-sectio",
+   "top": 3658,
+   "height": 168,
+   "heading": "GEDUNG SENDIRI",
+   "words": 40,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 12,
+   "tag": "section",
+   "cls": "elementor-element elementor-element-019cd33 elementor-sectio",
+   "top": 3897,
+   "height": 582,
+   "heading": "Prestasi & Penghargaan Alhijaz",
+   "words": 11,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 13,
+   "tag": "section",
+   "cls": "elementor-element elementor-element-b143fe5 elementor-sectio",
+   "top": 4479,
+   "height": 438,
+   "heading": "",
+   "words": 8,
+   "images": 8,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 14,
+   "tag": "section",
+   "cls": "elementor-element elementor-element-2f8d380 elementor-sectio",
+   "top": 4559,
+   "height": 119,
+   "heading": "",
+   "words": 8,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 15,
+   "tag": "section",
+   "cls": "elementor-element elementor-element-44cfba2 elementor-sectio",
+   "top": 4917,
+   "height": 205,
+   "heading": "",
+   "words": 13,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 16,
+   "tag": "section",
+   "cls": "elementor-element elementor-element-c188a69 elementor-sectio",
+   "top": 5121,
+   "height": 444,
+   "heading": "",
+   "words": 1,
+   "images": 8,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 17,
+   "tag": "section",
+   "cls": "elementor-element elementor-element-42dc82f elementor-sectio",
+   "top": 5565,
+   "height": 578,
+   "heading": "",
+   "words": 100,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 18,
+   "tag": "section",
+   "cls": "img-carousel",
+   "top": 5575,
+   "height": 568,
+   "heading": "",
+   "words": 1,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 19,
+   "tag": "section",
+   "cls": "elementor-element elementor-element-b512b5e elementor-sectio",
+   "top": 6208,
+   "height": 417,
+   "heading": "Sudah Siap Menjadi Tamu Allah?",
+   "words": 25,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 20,
+   "tag": "section",
+   "cls": "elementor-element elementor-element-c4e318c elementor-sectio",
+   "top": 6208,
+   "height": 417,
+   "heading": "Sudah Siap Menjadi Tamu Allah?",
+   "words": 25,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 21,
+   "tag": "section",
+   "cls": "elementor-element elementor-element-0fb8489 elementor-sectio",
+   "top": 6625,
+   "height": 175,
+   "heading": "",
+   "words": 10,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 22,
+   "tag": "section",
+   "cls": "elementor-element elementor-element-26850cc elementor-sectio",
+   "top": 6810,
+   "height": 163,
+   "heading": "",
+   "words": 1,
+   "images": 8,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 23,
+   "tag": "section",
+   "cls": "elementor-element elementor-element-69b5cd5 elementor-sectio",
+   "top": 6972,
+   "height": 210,
+   "heading": "",
+   "words": 11,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 24,
+   "tag": "section",
+   "cls": "elementor-element elementor-element-1f2688f elementor-sectio",
+   "top": 7183,
+   "height": 209,
+   "heading": "",
+   "words": 1,
+   "images": 15,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 25,
+   "tag": "section",
+   "cls": "elementor-element elementor-element-0db756b elementor-sectio",
+   "top": 7391,
+   "height": 80,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 26,
+   "tag": "section",
+   "cls": "elementor-element elementor-element-0411753 elementor-sectio",
+   "top": 7471,
+   "height": 719,
+   "heading": "Info & Pendaftaran :",
+   "words": 80,
+   "images": 2,
+   "svgs": 1,
+   "bgImage": true,
+   "cards": 4,
+   "buttons": 1
+  },
+  {
+   "i": 27,
+   "tag": "section",
+   "cls": "elementor-element elementor-element-8db76a2 elementor-sectio",
+   "top": 8190,
+   "height": 76,
+   "heading": "",
+   "words": 5,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "TRAVEL UMROH & HAJI KHUSUS AKREDITASI \"A\"",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "ALHIJAZ TOUR & TRAVEL",
+   "px": 65
+  },
+  {
+   "tag": "h2",
+   "text": "Terdaftar PPIU No U.490/2020 | PIHK No 304/2022",
+   "px": 25
+  },
+  {
+   "tag": "h2",
+   "text": "Melayani setulus hati",
+   "px": 25
+  },
+  {
+   "tag": "h2",
+   "text": "Harga Mulai 31 Jutaan",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "TRAVEL BERIZIN",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "AKREDITASI ''A''",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "SNI ISO 9001:2015 QMS",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "JADWAL SESUAI",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "DIRECT FLIGHT",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "JARAK HOTEL DEKAT",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "GEDUNG SENDIRI",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "RUANG MANASIK",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "PEMBIMBING & TL",
+   "px": 19
+  },
+  {
+   "tag": "h2",
+   "text": "Prestasi & Penghargaan Alhijaz",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "Sudah Siap Menjadi Tamu Allah?",
+   "px": 43
+  },
+  {
+   "tag": "h2",
+   "text": "Hubungi CS Kami sekarang juga dan biarkan kami membantu Anda mewujudkan impian anda ke tanah suci bersama keluarga....",
+   "px": 22
+  },
+  {
+   "tag": "h2",
+   "text": "Info & Pendaftaran :",
+   "px": 19
+  },
+  {
+   "tag": "h2",
+   "text": "Alhijaz Tour Travel",
+   "px": 19
+  },
+  {
+   "tag": "h2",
+   "text": "Alamat Alhijaz",
+   "px": 19
+  }
+ ],
+ "nav": [
+  "BERANDA",
+  "PROFIL",
+  "HAJI KHUSUS",
+  "PAKET UMROH",
+  "BADAL UMROH",
+  "JADWAL UMROH"
+ ],
+ "ctas": [
+  {
+   "text": "Konsultasi Via Whatsapp",
+   "bg": "rgb(0, 186, 59)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "SELENGKAPNYA",
+   "bg": "rgb(188, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 46,
+   "above": false
+  },
+  {
+   "text": "Lihat Detail Paket",
+   "bg": "rgba(0, 206, 27, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Lihat Detail Paket",
+   "bg": "rgba(0, 206, 27, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Lihat Detail Paket",
+   "bg": "rgba(0, 206, 27, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "KONSULTASI CS",
+   "bg": "rgb(0, 186, 59)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 42,
+   "above": false
+  },
+  {
+   "text": "KONSULTASI CS",
+   "bg": "rgb(0, 186, 59)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 46,
+   "above": false
+  },
+  {
+   "text": "KONSULTASI CS",
+   "bg": "rgb(0, 186, 59)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 46,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 45,
+  "withAlt": 13,
+  "lazy": 35,
+  "svgInline": 2,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://alhijaztour.com/wp-content/webp-express/webp-images/uploads/2026/05/Logo-Alhijaz_new2.png.webp",
+    "w": 205,
+    "h": 40,
+    "alt": ""
+   },
+   {
+    "src": "https://alhijaztourhotline.com/wp-content/uploads/2025/10/Kementerian_Agama_new_logo.png",
+    "w": 66,
+    "h": 62,
+    "alt": "Logo Kemenag"
+   },
+   {
+    "src": "https://alhijaztour.com/wp-content/webp-express/webp-images/uploads/2026/02/ALHIJAZ-SAUDIA2026-1.jpg.webp",
+    "w": 570,
+    "h": 428,
+    "alt": ""
+   },
+   {
+    "src": "https://alhijaztour.com/wp-content/webp-express/webp-images/uploads/2026/02/Haji-Khusus-Fitria-2.jpg.webp",
+    "w": 363,
+    "h": 454,
+    "alt": ""
+   },
+   {
+    "src": "https://alhijaztour.com/wp-content/webp-express/webp-images/uploads/2026/11/Reguler-20262027.jpg.webp",
+    "w": 378,
+    "h": 472,
+    "alt": ""
+   },
+   {
+    "src": "https://alhijaztour.com/wp-content/webp-express/webp-images/uploads/2026/03/Umroh-Badal-Nina.jpg.webp",
+    "w": 363,
+    "h": 454,
+    "alt": ""
+   },
+   {
+    "src": "https://alhijaztour.com/wp-content/webp-express/webp-images/uploads/2026/11/Umroh-Promo-Syaban31.jpg.webp",
+    "w": 500,
+    "h": 625,
+    "alt": ""
+   },
+   {
+    "src": "https://alhijaztour.com/wp-content/webp-express/webp-images/uploads/2026/11/Umroh-Hemat-Ramadhan-web.jpg.webp",
+    "w": 500,
+    "h": 625,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Roboto",
+  "headingPx": 20,
+  "headingWeight": "600",
+  "headingTransform": "none",
+  "body": "Poppins",
+  "bodyPx": 35,
+  "mono": [],
+  "ratio": 0.6
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(51, 51, 51)",
+  "link": "rgb(54, 88, 153)",
+  "primaryCta": "rgb(0, 186, 59)"
+ },
+ "surface": {
+  "radii": [
+   "10px x10",
+   "50px x5",
+   "10px 10px 0px 0px x3",
+   "15px x2"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0.5) 0px 0px 10px 0px x5",
+   "rgba(0, 0, 0, 0.12) 0px 8px 16px 0px x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 77,
+  "cssAnimationRules": 63,
+  "keyframes": 63,
+  "keyframeNames": [
+   "ctcBounce",
+   "ctc_fadeIn",
+   "ht_ctc_cta_stick",
+   "ht_ctc_anim_corner",
+   "fa-spin",
+   "fa-spin",
+   "a",
+   "bounce",
+   "flash",
+   "pulse",
+   "rubberBand",
+   "shake"
+  ],
+  "transitionProps": [
+   "background x52",
+   "border-radius x52",
+   "opacity x29",
+   "border x26"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 1,
+  "libs": [
+   "Swiper"
+  ],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "A.menu-logo",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "BERANDA",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(196, 0, 0)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(196, 0, 0)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "PROFIL",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(196, 0, 0)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(196, 0, 0)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "HAJI KHUSUS",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(196, 0, 0)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(196, 0, 0)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "PAKET UMROH",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(196, 0, 0)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(196, 0, 0)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "BADAL UMROH",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(196, 0, 0)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(196, 0, 0)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "JADWAL UMROH",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(196, 0, 0)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(196, 0, 0)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Konsultasi Via Whatsapp",
+    "changes": {},
+    "transition": "0.5s"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 16,
+  "stickyBottom": false
+ }
+}

@@ -1,0 +1,521 @@
+{
+ "url": "https://www.umasapna.com",
+ "slug": "www-umasapna-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Uma Sapna Villas – Stylish Villas in Seminyak, Bali",
+ "description": "26 private pool villas, curated experiences, and bespoke services, crafted for modern travelers seeking more.",
+ "lang": "en",
+ "docHeight": 7429,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "fullSection noBorder radius0 none c-section c-wrapper sectio",
+   "top": 0,
+   "height": 825,
+   "heading": "",
+   "words": 297,
+   "images": 10,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "hero-section",
+   "top": 0,
+   "height": 800,
+   "heading": "",
+   "words": 1,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "fullSection noBorder radius0 none c-section c-wrapper sectio",
+   "top": 825,
+   "height": 55,
+   "heading": "",
+   "words": 11,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 3,
+   "tag": "div",
+   "cls": "fullSection noBorder radius0 none c-section c-wrapper sectio",
+   "top": 870,
+   "height": 224,
+   "heading": "A Curated Escape in",
+   "words": 78,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 4,
+   "tag": "div",
+   "cls": "fullSection c-section c-wrapper section-BSZBVz-iin",
+   "top": 1094,
+   "height": 80,
+   "heading": "",
+   "words": 58,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "div",
+   "cls": "fullSection noBorder radius0 none c-section c-wrapper sectio",
+   "top": 1174,
+   "height": 1172,
+   "heading": "First Light & Fruit Bowls",
+   "words": 88,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 6,
+   "tag": "div",
+   "cls": "fullSection noBorder radius0 none c-section c-wrapper sectio",
+   "top": 2345,
+   "height": 790,
+   "heading": "Hours that Float",
+   "words": 78,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 7,
+   "tag": "div",
+   "cls": "fullSection noBorder radius0 none c-section c-wrapper sectio",
+   "top": 3135,
+   "height": 1228,
+   "heading": "Shades of Seminyak",
+   "words": 79,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 8,
+   "tag": "div",
+   "cls": "fullSection noBorder radius0 none c-section c-wrapper sectio",
+   "top": 4363,
+   "height": 755,
+   "heading": "Packages",
+   "words": 24,
+   "images": 10,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 10,
+   "buttons": 1
+  },
+  {
+   "i": 9,
+   "tag": "section",
+   "cls": "glide-wrapper loaded",
+   "top": 4485,
+   "height": 588,
+   "heading": "Stay 4 Nights, Pay For Just 3!",
+   "words": 23,
+   "images": 10,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 10,
+   "buttons": 1
+  },
+  {
+   "i": 10,
+   "tag": "div",
+   "cls": "gradient-bg fullSection noBorder radius0 none c-section c-wr",
+   "top": 5118,
+   "height": 767,
+   "heading": "International Awards & Reviews",
+   "words": 4,
+   "images": 35,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 11,
+   "tag": "div",
+   "cls": "fullSection noBorder radius0 none c-section c-wrapper sectio",
+   "top": 5885,
+   "height": 947,
+   "heading": "Villas",
+   "words": 52,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 12,
+   "tag": "div",
+   "cls": "gradient-bg fullSection noBorder radius0 none c-section c-wr",
+   "top": 6831,
+   "height": 598,
+   "heading": "",
+   "words": 86,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "A Curated Escape in",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "the Heart of Seminyak",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "First Light & Fruit Bowls",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Hours that Float",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Shades of Seminyak",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Packages",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "Stay 4 Nights, Pay For Just 3!",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "International Awards & Reviews",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Villas",
+   "px": 36
+  }
+ ],
+ "nav": [],
+ "ctas": [
+  {
+   "text": "GET BEST RATE",
+   "bg": "rgb(109, 105, 99)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "10px",
+   "h": 42,
+   "above": true
+  },
+  {
+   "text": "BOOK NOW",
+   "bg": "rgb(109, 105, 99)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px 0px 3px 3px",
+   "h": 49,
+   "above": true
+  },
+  {
+   "text": "Explore Our Villas >",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(25, 114, 120)",
+   "radius": "0px",
+   "h": 22,
+   "above": false
+  },
+  {
+   "text": "Explore Experiences >",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(25, 114, 120)",
+   "radius": "0px",
+   "h": 22,
+   "above": false
+  },
+  {
+   "text": "Explore Event Spaces >",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(25, 114, 120)",
+   "radius": "0px",
+   "h": 22,
+   "above": false
+  },
+  {
+   "text": "Explore Packages >",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(25, 114, 120)",
+   "radius": "0px",
+   "h": 21,
+   "above": false
+  },
+  {
+   "text": "Explore Our Villas >",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(25, 114, 120)",
+   "radius": "0px",
+   "h": 22,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "text",
+     "name": "checkin",
+     "ph": "Check-in",
+     "label": "Check in:",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "checkin_alt",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "checkout",
+     "ph": "Check-out",
+     "label": "Check out:",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "checkout_alt",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "https://www.swiftbook.io/inst/"
+  }
+ ],
+ "images": {
+  "count": 54,
+  "withAlt": 37,
+  "lazy": 17,
+  "svgInline": 10,
+  "video": 2,
+  "sample": [
+   {
+    "src": "https://storage.googleapis.com/msgsndr/ft9fJmflKZ1PdGa4APr5/media/687f419a98b688007f8ecca8.png",
+    "w": 32,
+    "h": 32,
+    "alt": "Mute"
+   },
+   {
+    "src": "https://cdn-icons-png.flaticon.com/512/733/733585.png",
+    "w": 50,
+    "h": 50,
+    "alt": "WhatsApp"
+   },
+   {
+    "src": "https://assets.cdn.filesafe.space/ft9fJmflKZ1PdGa4APr5/media/a3e94a33-f2e5-407b-9e5e-c2115335d568.svg+xml",
+    "w": 200,
+    "h": 70,
+    "alt": "Logo"
+   },
+   {
+    "src": "https://images.leadconnectorhq.com/image/f_webp/q_80/r_1200/u_https://assets.cdn.filesafe.space/ft9fJmflKZ1PdGa4APr5/media/68dbdd15562c3638f",
+    "w": 620,
+    "h": 947,
+    "alt": ""
+   },
+   {
+    "src": "https://assets.cdn.filesafe.space/ft9fJmflKZ1PdGa4APr5/media/68d7e7d1f107af27ee59afdb.jpeg",
+    "w": 479,
+    "h": 640,
+    "alt": ""
+   },
+   {
+    "src": "https://assets.cdn.filesafe.space/ft9fJmflKZ1PdGa4APr5/media/68d7e98b897fc05cb55aef10.jpeg",
+    "w": 479,
+    "h": 640,
+    "alt": ""
+   },
+   {
+    "src": "https://assets.cdn.filesafe.space/ft9fJmflKZ1PdGa4APr5/media/68d7e98bc94bac20a67056a9.jpeg",
+    "w": 495,
+    "h": 618,
+    "alt": ""
+   },
+   {
+    "src": "https://storage.googleapis.com/msgsndr/ft9fJmflKZ1PdGa4APr5/media/68e7efa0a54d883a564069a7.jpeg",
+    "w": 553,
+    "h": 343,
+    "alt": "Anniversary Package"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "BeausiteSlickLight",
+  "headingPx": 36,
+  "headingWeight": "400",
+  "headingTransform": "none",
+  "body": "Manrope",
+  "bodyPx": 16,
+  "mono": [],
+  "ratio": 2.3
+ },
+ "colors": {
+  "bodyBg": "rgb(243, 239, 235)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(0, 0, 238)",
+  "primaryCta": "rgb(109, 105, 99)"
+ },
+ "surface": {
+  "radii": [
+   "10px x1",
+   "0px 0px 3px 3px x1"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0.18) 0px 6px 14px 0px x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 74,
+  "cssAnimationRules": 107,
+  "keyframes": 40,
+  "keyframeNames": [
+   "v-moonStretchDelay",
+   "rocking",
+   "pulseGlow",
+   "bounce",
+   "elevate",
+   "wobble",
+   "progress-bar-animation",
+   "gradient",
+   "hvr-pulse",
+   "hvr-wobble-horizontal",
+   "hvr-buzz",
+   "hvr-fade-preview"
+  ],
+  "transitionProps": [
+   "transform x26",
+   "opacity x18",
+   "all x11",
+   "color x8"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 6,
+  "libs": [],
+  "videoAutoplay": 2,
+  "stickyElements": 0,
+  "scrollRevealElements": 7,
+  "hoverProbe": [
+   {
+    "el": "BUTTON.",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "GET BEST RATE",
+    "changes": {
+     "filter": [
+      "none",
+      "brightness(1.06)"
+     ]
+    },
+    "transition": "filter 0.2s, transform 0.05s"
+   },
+   {
+    "el": "BOOK NOW",
+    "changes": {
+     "backgroundColor": [
+      "rgb(109, 105, 99)",
+      "rgb(168, 165, 149)"
+     ]
+    },
+    "transition": "background 0.3s"
+   },
+   {
+    "el": "Explore Our Villas >",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Explore Experiences >",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Explore Event Spaces >",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "DIV.glide-card active",
+    "changes": {},
+    "transition": "transform 0.4s cubic-bezier(0.4, 0, 0.6, 1), opacity 0.4s"
+   },
+   {
+    "el": "Explore Packages >",
+    "changes": {
+     "color": [
+      "rgb(25, 114, 120)",
+      "rgb(14, 77, 80)"
+     ],
+     "borderColor": [
+      "rgb(25, 114, 120)",
+      "rgb(14, 77, 80)"
+     ]
+    },
+    "transition": "none"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 16,
+  "stickyBottom": false
+ }
+}

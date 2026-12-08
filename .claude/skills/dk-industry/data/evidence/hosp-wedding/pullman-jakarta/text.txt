@@ -1,0 +1,61 @@
+Continue without accepting
+This website uses cookies
+
+We may use cookies to customize the website content, to provide social media functionalities and analyze website traffic. Below you'll find more detailed informations about which cookie we're using and their purpose.
+
+Settings
+Accept all cookies
+Cookie Declaration by d-edge Macaron CMP. Last update: 2021-09-01.
+What are cookies?
+
+Cookies are little bits of textual information which are used by the website to enhance user experience. Accept all cookies or choose which categories you want to allow.
+
+Cookie Policy
+
+   Necessary
+
+Necessary cookies allow the website to behave properly enabling basic functionalities such as private area logins or the website navigation
+
+Name	Provider	Purpose	Duration
+CONSENT	YouTube	Cookie Consent for YouTube platform	16 years
+_icl_current_language	Site Internationalization		24 hours
+   Preferences
+
+Preference cookies allow to save user's preferences for the next visit. For example they could hold the user language.
+
+Name	Provider	Purpose	Duration
+_deCookiesConsent	D-edge Cookie Consent	Remember user's consent on Cookies and consent Identifier.	Session
+_deCookiesConsentDeleteKey	D-edge Cookie Consent	Remember user's consent on Cookies and consent Identifier.	Session
+_deCookiesConsentID	D-edge Cookie Consent	Remember user's consent on Cookies and consent Identifier.	Session
+_AccorTrackingDecoratorData	D-EDGE Accor Platform	This cookie is used to store the sourceID and MerchantID, needed for the correct functionality of the Accor Website plaftorm	30 days
+fb_cookie_law_consent	D-edge Cookie Consent	Remember user's consent on Cookies and consent Identifier.	12 months
+   Statistics
+
+Cookies of this kind are used to collect user's information about the navigation path with the end goal to analyze the statistics in an aggregated manner to enhance the website
+
+Name	Provider	Purpose	Duration
+VISITOR_INFO1_LIVE	YouTube	Users bandwidth estimation for video-playback on pages with YouTube videos.	6 months
+TASession	TripAdvisor	Generally used to track visitors across websites to build a search and browser history profile	Session
+ga_fastbooking_gid	Google Analytics	Google Analytics allows user tracking to enhance the website performance and experience	24 hours
+TADCID	TripAdvisor	Used for viewing embedding content such as widgets. It is also used for user tracking across websites	10 years
+TACds	TripAdvisor	Generally used to track visitors across websites to build a search and browser history profile	60 days
+ga_fastbooking	Google Analytics	Google Analytics allows user tracking to enhance the website performance and experience	2 years
+YSC	YouTube	Contains an unique ID to keep statistics of what videos from YouTube the end-user has seen.	Session
+TAUnique	TripAdvisor	Generally used to track visitors across websites to build a search and browser history profile	2 years
+   Marketing and Ads
+
+Marketing cookies will be used mainly by third party to create a user profile to track his behaviour and habits across the web for marketing purposes.
+
+Name	Provider	Purpose	Duration
+ServerPool	TripAdvisor	This cookie is generally used by TripAdvisor for Advertising purposes	Session
+   Ads user data
+
+Provide consent for sending user data related to advertising to Google.
+
+Name	Provider	Purpose	Duration
+ServerPool	TripAdvisor	This cookie is generally used by TripAdvisor for Advertising purposes	Session
+   Personalized ads
+
+Provide consent to third parties for personalized advertising
+
+Name	P

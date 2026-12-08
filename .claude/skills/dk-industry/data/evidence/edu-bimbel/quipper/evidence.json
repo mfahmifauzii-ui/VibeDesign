@@ -1,0 +1,400 @@
+{
+ "url": "https://www.quipper.com",
+ "slug": "www-quipper-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Quipper Indonesia | Distributors of Wisdom",
+ "description": "Quipper Indonesia memiliki misi untuk membawa pendidikan terbaik ke seluruh pelosok dunia & berkomitmen untuk menjadi bagian ekosistem pendidikan di Indonesia.",
+ "lang": "",
+ "docHeight": 3478,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "lpv1-carousel-main",
+   "top": 68,
+   "height": 427,
+   "heading": "",
+   "words": 2,
+   "images": 24,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "new-container",
+   "top": 495,
+   "height": 995,
+   "heading": "Temukan layanan terbaik Quipper di sini!",
+   "words": 45,
+   "images": 8,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 4,
+   "buttons": 2
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "new-container",
+   "top": 1490,
+   "height": 462,
+   "heading": "Quipper untuk Indonesia",
+   "words": 14,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 3,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "lpv1-container--gray",
+   "top": 1951,
+   "height": 406,
+   "heading": "Quipper Blog",
+   "words": 14,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 2,
+   "buttons": 1
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "new-container",
+   "top": 2357,
+   "height": 486,
+   "heading": "Telah Diliput di",
+   "words": 3,
+   "images": 16,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 16,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "div",
+   "cls": "pricing-floating",
+   "top": 484,
+   "height": 308,
+   "heading": "",
+   "words": 5,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "Temukan layanan terbaik Quipper di sini!",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Quipper untuk Indonesia",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Quipper Blog",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Telah Diliput di",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Untuk Murid",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Untuk Guru",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Tentang Quipper",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "PT Quipper Edukasi Indonesia",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Customer Service",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "Download aplikasi Quipper!",
+   "px": 16
+  }
+ ],
+ "nav": [
+  "Produk",
+  "Super Teacher",
+  "Blog",
+  "Masuk",
+  "Quipper School",
+  "Quipper Campus",
+  "Quipper School",
+  "Quipper Indonesia"
+ ],
+ "ctas": [
+  {
+   "text": "Masuk",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "Previous",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "4px",
+   "h": 64,
+   "above": true
+  },
+  {
+   "text": "Next",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "4px",
+   "h": 64,
+   "above": true
+  },
+  {
+   "text": "Selengkapnya",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 159, 235)",
+   "radius": "0px",
+   "h": 24,
+   "above": false
+  },
+  {
+   "text": "Selengkapnya",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 159, 235)",
+   "radius": "0px",
+   "h": 24,
+   "above": false
+  },
+  {
+   "text": "Artikel Lainnya",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 48,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 43,
+  "withAlt": 43,
+  "lazy": 0,
+  "svgInline": 3,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://www.quipper.com/id/shared/images/quipper-logo/quipper.svg",
+    "w": 129,
+    "h": 32,
+    "alt": "Quipper logo"
+   },
+   {
+    "src": "https://www.quipper.com/id/shared/images/top/main-visual-03.webp",
+    "w": 1280,
+    "h": 427,
+    "alt": "Quipper School Premium"
+   },
+   {
+    "src": "https://www.quipper.com/id/shared/images/top/main-visual-04.webp",
+    "w": 1280,
+    "h": 427,
+    "alt": "Quipper Campus"
+   },
+   {
+    "src": "https://www.quipper.com/id/shared/images/top/main-visual-03.webp",
+    "w": 1280,
+    "h": 427,
+    "alt": "Quipper School Premium"
+   },
+   {
+    "src": "https://www.quipper.com/id/shared/images/top/main-visual-04.webp",
+    "w": 1280,
+    "h": 427,
+    "alt": "Quipper Campus"
+   },
+   {
+    "src": "https://www.quipper.com/id/shared/images/top/main-visual-03.webp",
+    "w": 1280,
+    "h": 427,
+    "alt": "Quipper School Premium"
+   },
+   {
+    "src": "https://www.quipper.com/id/shared/images/top/main-visual-04.webp",
+    "w": 1280,
+    "h": 427,
+    "alt": "Quipper Campus"
+   },
+   {
+    "src": "https://www.quipper.com/id/shared/images/quipper-logo/quipper-school-premium-horizontal.webp",
+    "w": 282,
+    "h": 28,
+    "alt": "Quipper School Premium horizontal"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Work sans",
+  "headingPx": 32,
+  "headingWeight": "700",
+  "headingTransform": "none",
+  "body": "Open Sans",
+  "bodyPx": 14,
+  "mono": [
+   "Open Sans",
+   "Barlow"
+  ],
+  "ratio": 2.3
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(30, 63, 107)",
+  "link": "rgb(0, 0, 238)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "4px x4",
+   "50px x4",
+   "100% x1"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0.15) 0px 1px 4px 0px x2",
+   "rgba(12, 40, 70, 0.3) 0px 1px 6px 0px x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 6,
+  "cssAnimationRules": 5,
+  "keyframes": 3,
+  "keyframeNames": [
+   "fa-spin",
+   "zoomIn",
+   "fadeIn"
+  ],
+  "transitionProps": [
+   "all x3",
+   "opacity x2",
+   "box-shadow x1",
+   "transform x1"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "Produk",
+    "changes": {
+     "color": [
+      "rgb(107, 143, 188)",
+      "rgb(0, 159, 235)"
+     ],
+     "borderColor": [
+      "rgb(107, 143, 188)",
+      "rgb(0, 159, 235)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Super Teacher",
+    "changes": {
+     "color": [
+      "rgb(107, 143, 188)",
+      "rgb(0, 159, 235)"
+     ],
+     "borderColor": [
+      "rgb(107, 143, 188)",
+      "rgb(0, 159, 235)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Masuk",
+    "changes": {
+     "boxShadow": [
+      "rgba(0, 0, 0, 0.15) 0px 1px 4px 0px",
+      "rgba(0, 0, 0, 0.2) 0px 2px 12px 0px"
+     ]
+    },
+    "transition": "0.3s"
+   },
+   {
+    "el": "Previous",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Next",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Dukung sekolah, guru dan siswa dalam keg",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Selengkapnya",
+    "changes": {
+     "color": [
+      "rgb(0, 159, 235)",
+      "rgb(0, 190, 255)"
+     ],
+     "borderColor": [
+      "rgb(0, 159, 235)",
+      "rgb(0, 190, 255)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "ARTICLE.lpv1-product-list__image",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 16,
+  "stickyBottom": false
+ }
+}

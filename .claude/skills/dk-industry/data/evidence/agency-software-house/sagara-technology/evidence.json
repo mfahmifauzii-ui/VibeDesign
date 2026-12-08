@@ -1,0 +1,402 @@
+{
+ "url": "https://sagaratechnology.com",
+ "slug": "sagaratechnology-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Software Development Company Indonesia",
+ "description": "Sagara Technology builds mission-driven technology that helps people to solve critical real-world problems. We as software developer indonesia create impact through digital, design, hardware.",
+ "lang": "en",
+ "docHeight": 6548,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "show",
+   "top": 0,
+   "height": 87,
+   "heading": "",
+   "words": 3,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 3,
+   "buttons": 1
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "",
+   "top": 0,
+   "height": 6548,
+   "heading": "Software Developer Indonesia",
+   "words": 829,
+   "images": 18,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 66,
+   "buttons": 3
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "chat-container closed",
+   "top": 780,
+   "height": 20,
+   "heading": "",
+   "words": 14,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "div",
+   "cls": "show visible",
+   "top": 722,
+   "height": 54,
+   "heading": "",
+   "words": 7,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Software Developer Indonesia",
+   "px": 98
+  },
+  {
+   "tag": "h3",
+   "text": "Plan, build, grow digital products. Continuously delivering impact.",
+   "px": 26
+  },
+  {
+   "tag": "h3",
+   "text": "DIGITAL PROJECTS",
+   "px": 50
+  },
+  {
+   "tag": "h3",
+   "text": "CREATIVE PROJECTS",
+   "px": 50
+  },
+  {
+   "tag": "h3",
+   "text": "WEB3 SERVICE",
+   "px": 50
+  },
+  {
+   "tag": "h3",
+   "text": "MISSION-DRIVEN PRODUCTS",
+   "px": 50
+  },
+  {
+   "tag": "h2",
+   "text": "SERVICES",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "WORKS",
+   "px": 16
+  }
+ ],
+ "nav": [
+  "SOLUTION",
+  "SERVICES",
+  "WORKS",
+  "CAREERS",
+  "SERVICES",
+  "Digital Projects",
+  "Creative Projects",
+  "Web3 Services",
+  "WORKS",
+  "CAREERS",
+  "BLOG"
+ ],
+ "ctas": [
+  {
+   "text": "CONSULT NOW",
+   "bg": "rgb(227, 25, 55)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 71,
+   "above": true
+  },
+  {
+   "text": "READ OUR BLOG",
+   "bg": "rgb(227, 25, 55)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 37,
+   "above": false
+  },
+  {
+   "text": "sagaratech.com",
+   "bg": "rgb(37, 211, 102)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "999px",
+   "h": 38,
+   "above": true
+  }
+ ],
+ "prices": [],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "email",
+     "name": "sendEmail1",
+     "ph": "Please input your email / Whatsapp number",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "pop-ms",
+     "ph": "Type your message...",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "#"
+  }
+ ],
+ "images": {
+  "count": 19,
+  "withAlt": 19,
+  "lazy": 19,
+  "svgInline": 1,
+  "video": 1,
+  "sample": [
+   {
+    "src": "https://sagaratechnology.com/images/sagara-logo.png",
+    "w": 120,
+    "h": 38,
+    "alt": "img-sagara"
+   },
+   {
+    "src": "https://sagaratechnology.com/images/inspirator/Muhammad%20Iman%20Usman.jpg",
+    "w": 60,
+    "h": 60,
+    "alt": "img-sagara"
+   },
+   {
+    "src": "https://sagaratechnology.com/images/logo/logo-ruangguru.png",
+    "w": 63,
+    "h": 30,
+    "alt": "img-sagara"
+   },
+   {
+    "src": "https://sagaratechnology.com/images/inspirator/Merriska.jpeg",
+    "w": 60,
+    "h": 60,
+    "alt": "img-sagara"
+   },
+   {
+    "src": "https://sagaratechnology.com/images/logo/logo-bcg.png",
+    "w": 60,
+    "h": 30,
+    "alt": "img-sagara"
+   },
+   {
+    "src": "https://sagaratechnology.com/images/inspirator/Halley.jpeg",
+    "w": 60,
+    "h": 60,
+    "alt": "img-sagara"
+   },
+   {
+    "src": "https://sagaratechnology.com/images/logo/logo-infiamediapratama.png",
+    "w": 70,
+    "h": 30,
+    "alt": "img-sagara"
+   },
+   {
+    "src": "https://sagaratechnology.com/images/inspirator/Anggriawan.jpeg",
+    "w": 60,
+    "h": 60,
+    "alt": "img-sagara"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Roboto Condensed",
+  "headingPx": 98,
+  "headingWeight": "700",
+  "headingTransform": "none",
+  "body": "roboto",
+  "bodyPx": 12,
+  "mono": [
+   "Roboto Condensed",
+   "Roboto"
+  ],
+  "ratio": 8.2
+ },
+ "colors": {
+  "bodyBg": "rgb(237, 240, 242)",
+  "bodyText": "rgb(102, 102, 102)",
+  "link": "rgb(51, 122, 183)",
+  "primaryCta": "rgb(227, 25, 55)"
+ },
+ "surface": {
+  "radii": [
+   "50% x5",
+   "2px 2px 0px 0px x3",
+   "999px x1"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 91,
+  "cssAnimationRules": 167,
+  "keyframes": 171,
+  "keyframeNames": [
+   "triFirst",
+   "triFirst2",
+   "triFirst3",
+   "triFirst4",
+   "progress-bar-stripes",
+   "progress-bar-stripes",
+   "scroll-down-anim",
+   "scroll-down-anim",
+   "noise-anim",
+   "noise-anim",
+   "noise-anim-2",
+   "noise-anim-2"
+  ],
+  "transitionProps": [
+   "all x62",
+   "opacity x13",
+   "transform x5",
+   "color x3"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 6,
+  "libs": [],
+  "videoAutoplay": 1,
+  "stickyElements": 0,
+  "scrollRevealElements": 1,
+  "hoverProbe": [
+   {
+    "el": "A.",
+    "changes": {
+     "color": [
+      "rgb(51, 122, 183)",
+      "rgb(123, 123, 123)"
+     ],
+     "borderColor": [
+      "rgb(51, 122, 183)",
+      "rgb(123, 123, 123)"
+     ]
+    },
+    "transition": "color 0.2s ease-out"
+   },
+   {
+    "el": "SERVICES",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(255, 255, 255)"
+     ],
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(16, 17, 19)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(16, 17, 19)"
+     ]
+    },
+    "transition": "color 0.2s ease-out"
+   },
+   {
+    "el": "WORKS",
+    "changes": {
+     "color": [
+      "rgb(168, 168, 168)",
+      "rgb(255, 255, 255)"
+     ],
+     "borderColor": [
+      "rgb(168, 168, 168)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "color 0.2s ease-out"
+   },
+   {
+    "el": "CAREERS",
+    "changes": {
+     "color": [
+      "rgb(168, 168, 168)",
+      "rgb(255, 255, 255)"
+     ],
+     "borderColor": [
+      "rgb(168, 168, 168)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "color 0.2s ease-out"
+   },
+   {
+    "el": "CONSULT NOW",
+    "changes": {
+     "borderColor": [
+      "rgb(227, 25, 55)",
+      "rgb(255, 255, 255)"
+     ],
+     "opacity": [
+      "0.9",
+      "1"
+     ]
+    },
+    "transition": "color 0.2s ease-out"
+   },
+   {
+    "el": "ARTICLE.col-md-12",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "DIGITAL DIVISION\n\nWe are operating in th",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "CREATIVE DIVISION\n\nDesign is what links ",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 36,
+  "stickyBottom": true
+ }
+}

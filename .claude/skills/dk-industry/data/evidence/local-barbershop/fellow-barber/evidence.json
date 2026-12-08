@@ -1,0 +1,422 @@
+{
+ "url": "https://fellowbarber.com",
+ "slug": "fellowbarber-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Fellow Barber: Elevated barbershops and quality grooming products",
+ "description": "Fellow Barber ignited the barbershop renaissance over a decade ago. In addition to operating elevated barbershops in New York and San Francisco, our line of barber-tested hair and shave products has won awards from GQ & Men's Health and is carried by select partners worldwide.",
+ "lang": "en",
+ "docHeight": 3773,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "shopify-section",
+   "top": 112,
+   "height": 600,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "shopify-section shopify-section--bordered home-callout__wrap",
+   "top": 712,
+   "height": 434,
+   "heading": "We're hiring. Our barbers enjoy relevant continuing education, flexible schedule and high earning potential.",
+   "words": 19,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "shopify-section shopify-section--bordered",
+   "top": 1146,
+   "height": 655,
+   "heading": "The Fellow Collection",
+   "words": 32,
+   "images": 10,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 3,
+   "tag": "div",
+   "cls": "shopify-section",
+   "top": 1817,
+   "height": 530,
+   "heading": "Fellow",
+   "words": 8,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "div",
+   "cls": "shopify-section shopify-section--bordered",
+   "top": 2362,
+   "height": 381,
+   "heading": "",
+   "words": 34,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "div",
+   "cls": "shopify-section",
+   "top": 2743,
+   "height": 600,
+   "heading": "",
+   "words": 7,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "We're hiring. Our barbers enjoy relevant continuing education, flexible schedule and high earning potential.",
+   "px": 40
+  },
+  {
+   "tag": "h3",
+   "text": "The Fellow Collection",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Winter Wash",
+   "px": 15
+  },
+  {
+   "tag": "h2",
+   "text": "Summer Wash",
+   "px": 15
+  },
+  {
+   "tag": "h2",
+   "text": "Seasonal Wash Duo",
+   "px": 15
+  },
+  {
+   "tag": "h2",
+   "text": "Styling Cream",
+   "px": 15
+  },
+  {
+   "tag": "h2",
+   "text": "Gift card for in-store services",
+   "px": 15
+  },
+  {
+   "tag": "h2",
+   "text": "Fellow",
+   "px": 42
+  },
+  {
+   "tag": "h2",
+   "text": "Gift Cards",
+   "px": 42
+  },
+  {
+   "tag": "h3",
+   "text": "Newsletter",
+   "px": 21
+  },
+  {
+   "tag": "h3",
+   "text": "Connect",
+   "px": 21
+  },
+  {
+   "tag": "h3",
+   "text": "Company Info",
+   "px": 21
+  }
+ ],
+ "nav": [
+  "Book",
+  "Shop",
+  "Discover",
+  "Special Events",
+  "Careers - We're Hiring!",
+  "Account",
+  "Search",
+  "0 items",
+  "BOOK NOW",
+  "LEARN MORE",
+  "SHOP FELLOW",
+  "SHOP GIFT CARDS"
+ ],
+ "ctas": [
+  {
+   "text": "SUBSCRIBE",
+   "bg": "rgb(54, 54, 54)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 44,
+   "above": false
+  }
+ ],
+ "prices": [
+  "$33",
+  "$29",
+  "$55",
+  "$64",
+  "$28",
+  "$50"
+ ],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "hidden",
+     "name": "form_type",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "utf8",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "contact[tags]",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "email",
+     "name": "contact[email]",
+     "ph": "Enter your email address",
+     "label": "Enter your email address",
+     "inputmode": "",
+     "required": true
+    }
+   ],
+   "action": "/contact#footer-newsletter"
+  }
+ ],
+ "images": {
+  "count": 15,
+  "withAlt": 14,
+  "lazy": 0,
+  "svgInline": 13,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://www.fellowbarber.com/cdn/shop/files/Fellow_Barber_Logo_240x.png?v=1648205784",
+    "w": 240,
+    "h": 32,
+    "alt": "Fellow Barber logo"
+   },
+   {
+    "src": "https://www.fellowbarber.com/cdn/shop/files/career-benefits_click_d1d89c34-cdeb-4a44-a5b4-d49a6a0674f6_545x.png?v=1666963460",
+    "w": 485,
+    "h": 274,
+    "alt": ""
+   },
+   {
+    "src": "https://www.fellowbarber.com/cdn/shop/products/WinterWash_2_200x.jpg?v=1664213140",
+    "w": 127,
+    "h": 195,
+    "alt": "Winter Wash"
+   },
+   {
+    "src": "https://www.fellowbarber.com/cdn/shop/products/WinterWash_1_200x.jpg?v=1664213140",
+    "w": 127,
+    "h": 195,
+    "alt": "Winter Wash"
+   },
+   {
+    "src": "https://www.fellowbarber.com/cdn/shop/products/4_SummerWash_2_200x.jpg?v=1662670415",
+    "w": 127,
+    "h": 195,
+    "alt": "Summer Wash"
+   },
+   {
+    "src": "https://www.fellowbarber.com/cdn/shop/products/4_SummerWash_1_200x.jpg?v=1662670415",
+    "w": 127,
+    "h": 195,
+    "alt": "Summer Wash"
+   },
+   {
+    "src": "https://www.fellowbarber.com/cdn/shop/products/FellowWashDuo_LS_200x.jpg?v=1664558210",
+    "w": 146,
+    "h": 195,
+    "alt": "Seasonal Wash Duo - Lifestyle image"
+   },
+   {
+    "src": "https://www.fellowbarber.com/cdn/shop/products/New_200x.jpg?v=1664558210",
+    "w": 146,
+    "h": 195,
+    "alt": "Seasonal Wash Duo"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "NeueHaasGroteskText Std",
+  "headingPx": 16,
+  "headingWeight": "400",
+  "headingTransform": "none",
+  "body": "NeueHaasGroteskText Std",
+  "bodyPx": 15,
+  "mono": [],
+  "ratio": 1.1
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(54, 54, 54)",
+  "link": "rgb(54, 54, 54)",
+  "primaryCta": "rgb(54, 54, 54)"
+ },
+ "surface": {
+  "radii": [
+   "50% x2"
+  ],
+  "shadows": [
+   "rgba(54, 54, 54, 0.15) 0px 2px 10px 0px x2"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 110,
+  "cssAnimationRules": 20,
+  "keyframes": 31,
+  "keyframeNames": [
+   "shopify-rotator",
+   "shopify-dash",
+   "acceleratedCheckoutLoadingSkeleton",
+   "career-row-scale",
+   "career-row-scale",
+   "buttonFromLeftToRight",
+   "buttonFromLeftToRight",
+   "buttonFromRightToLeft",
+   "buttonFromRightToLeft",
+   "buttonFromTopToBottom",
+   "buttonFromTopToBottom",
+   "lazyLoader"
+  ],
+  "transitionProps": [
+   "opacity x42",
+   "transform x39",
+   "-webkit-transform x37",
+   "all x19"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 2,
+  "scrollRevealElements": 5,
+  "hoverProbe": [
+   {
+    "el": "Book",
+    "changes": {
+     "color": [
+      "rgb(54, 54, 54)",
+      "rgb(0, 0, 0)"
+     ],
+     "borderColor": [
+      "rgb(54, 54, 54)",
+      "rgb(0, 0, 0)"
+     ]
+    },
+    "transition": "color 0.25s"
+   },
+   {
+    "el": "Locations",
+    "changes": {},
+    "transition": "color 0.25s"
+   },
+   {
+    "el": "Barbers",
+    "changes": {},
+    "transition": "color 0.25s"
+   },
+   {
+    "el": "Book New York",
+    "changes": {},
+    "transition": "color 0.25s"
+   },
+   {
+    "el": "Book Los Angeles",
+    "changes": {},
+    "transition": "color 0.25s"
+   },
+   {
+    "el": "Book San Francisco",
+    "changes": {},
+    "transition": "color 0.25s"
+   },
+   {
+    "el": "Shop",
+    "changes": {
+     "color": [
+      "rgb(54, 54, 54)",
+      "rgb(0, 0, 0)"
+     ],
+     "borderColor": [
+      "rgb(54, 54, 54)",
+      "rgb(0, 0, 0)"
+     ]
+    },
+    "transition": "color 0.25s"
+   },
+   {
+    "el": "Book an Appointment\n\nLocations",
+    "changes": {
+     "color": [
+      "rgb(54, 54, 54)",
+      "rgb(0, 0, 0)"
+     ],
+     "borderColor": [
+      "rgb(54, 54, 54)",
+      "rgb(0, 0, 0)"
+     ]
+    },
+    "transition": "color 0.25s"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 16,
+  "stickyBottom": true
+ }
+}

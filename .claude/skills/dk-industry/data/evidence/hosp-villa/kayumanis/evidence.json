@@ -1,0 +1,310 @@
+{
+ "url": "https://www.kayumanis.com",
+ "slug": "www-kayumanis-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Official Site of Kayumanis | Luxury Private Estates, Villas, & Spa - Home",
+ "description": "Kayumanis Private Estates, Villas, and Spa - Official Site. Award-winning collection of luxury villa retreats in the culturally-charged island of Bali and China.",
+ "lang": "",
+ "docHeight": 4352,
+ "sections": [],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "About Kayumanis",
+   "px": 33
+  },
+  {
+   "tag": "h1",
+   "text": "Spacious",
+   "px": 20
+  },
+  {
+   "tag": "h1",
+   "text": "Personalized Service",
+   "px": 20
+  },
+  {
+   "tag": "h1",
+   "text": "Privacy",
+   "px": 20
+  },
+  {
+   "tag": "h1",
+   "text": "Destinations",
+   "px": 33
+  },
+  {
+   "tag": "h1",
+   "text": "KAYUMANIS SANUR PRIVATE VILLA & SPA",
+   "px": 18
+  },
+  {
+   "tag": "h1",
+   "text": "KAYUMANIS UBUD PRIVATE VILLA & SPA",
+   "px": 18
+  },
+  {
+   "tag": "h1",
+   "text": "KAYUMANIS NUSA DUA PRIVATE VILLA & SPA",
+   "px": 18
+  },
+  {
+   "tag": "h1",
+   "text": "KAYUMANIS JIMBARAN PRIVATE ESTATE & SPA",
+   "px": 18
+  },
+  {
+   "tag": "h1",
+   "text": "KAYUMANIS NANJING PRIVATE VILLA & SPA",
+   "px": 18
+  },
+  {
+   "tag": "h1",
+   "text": "KAYUMANIS YANGSHUO PRIVATE VILLA & SPA",
+   "px": 18
+  },
+  {
+   "tag": "h1",
+   "text": "Kayumanis Private Villa & Spa Concept",
+   "px": 33
+  },
+  {
+   "tag": "h1",
+   "text": "Kayumanis Private Villa & Spa Experience",
+   "px": 33
+  },
+  {
+   "tag": "h1",
+   "text": "Private BBQ Dinner",
+   "px": 18
+  },
+  {
+   "tag": "h1",
+   "text": "Beach Picnic Lunch",
+   "px": 18
+  },
+  {
+   "tag": "h1",
+   "text": "Rice Field Track",
+   "px": 18
+  },
+  {
+   "tag": "h1",
+   "text": "Kayumanis Private Villa & Spa Experiences Sunrise or Sunset Fishing Excursion",
+   "px": 18
+  },
+  {
+   "tag": "h1",
+   "text": "Private BBQ Dinner",
+   "px": 18
+  },
+  {
+   "tag": "h1",
+   "text": "Beach Picnic Lunch",
+   "px": 18
+  },
+  {
+   "tag": "h1",
+   "text": "Rice Field Track",
+   "px": 18
+  },
+  {
+   "tag": "h1",
+   "text": "Kayumanis Private Villa & Spa Experiences Sunrise or Sunset Fishing Excursion",
+   "px": 18
+  },
+  {
+   "tag": "h1",
+   "text": "Private BBQ Dinner",
+   "px": 18
+  },
+  {
+   "tag": "h1",
+   "text": "Beach Picnic Lunch",
+   "px": 18
+  },
+  {
+   "tag": "h1",
+   "text": "Rice Field Track",
+   "px": 18
+  },
+  {
+   "tag": "h1",
+   "text": "Kayumanis Private Villa & Spa Experiences Sunrise or Sunset Fishing Excursion",
+   "px": 18
+  }
+ ],
+ "nav": [],
+ "ctas": [
+  {
+   "text": "BOOK NOW",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "2px",
+   "h": 56,
+   "above": true
+  },
+  {
+   "text": "Submit",
+   "bg": "rgb(0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "text",
+     "name": "",
+     "ph": "E-mail Address",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "submit",
+     "name": "",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": ""
+  }
+ ],
+ "images": {
+  "count": 33,
+  "withAlt": 33,
+  "lazy": 33,
+  "svgInline": 5,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://www.kayumanis.com/_next/image?url=https%3A%2F%2Fcms.kayumanis.com%2F%2Fuploads%2Fthumbnail_logo_kayumanis_corporate_d7949c02fe.png&w",
+    "w": 180,
+    "h": 84,
+    "alt": "logo-kayumanis"
+   },
+   {
+    "src": "https://www.kayumanis.com/_next/image?url=https%3A%2F%2Fcms.kayumanis.com%2F%2Fuploads%2Fkayuymanis_home_slider_2_112578237c.jpg&w=3840&q=75",
+    "w": 1280,
+    "h": 800,
+    "alt": "kayuymanis-home-slider-2.jpg"
+   },
+   {
+    "src": "https://www.kayumanis.com/_next/image?url=https%3A%2F%2Fcms.kayumanis.com%2F%2Fuploads%2F1_bedroom_villa_44f0e9b589.jpg&w=1920&q=75",
+    "w": 1280,
+    "h": 800,
+    "alt": "1 bedroom villa.jpg"
+   },
+   {
+    "src": "https://www.kayumanis.com/_next/image?url=https%3A%2F%2Fcms.kayumanis.com%2F%2Fuploads%2Fkayumanis_destination_38247856c3.jpg&w=1920&q=75",
+    "w": 1280,
+    "h": 800,
+    "alt": "kayumanis destination.jpg"
+   },
+   {
+    "src": "https://www.kayumanis.com/_next/image?url=https%3A%2F%2Fcms.kayumanis.com%2F%2Fuploads%2Fkayuymanis_home_slider_1_9c1b53df70.jpg&w=1920&q=75",
+    "w": 1280,
+    "h": 800,
+    "alt": "kayuymanis-home-slider-1.jpg"
+   },
+   {
+    "src": "https://www.kayumanis.com/_next/image?url=https%3A%2F%2Fcms.kayumanis.com%2F%2Fuploads%2Fkayuymanis_home_slider_2_112578237c.jpg&w=3840&q=75",
+    "w": 1280,
+    "h": 800,
+    "alt": "kayuymanis-home-slider-2.jpg"
+   },
+   {
+    "src": "https://www.kayumanis.com/_next/image?url=https%3A%2F%2Fcms.kayumanis.com%2F%2Fuploads%2F1_bedroom_villa_44f0e9b589.jpg&w=1920&q=75",
+    "w": 1280,
+    "h": 800,
+    "alt": "1 bedroom villa.jpg"
+   },
+   {
+    "src": "https://www.kayumanis.com/_next/image?url=https%3A%2F%2Fcms.kayumanis.com%2F%2Fuploads%2Fkayumanis_destination_38247856c3.jpg&w=1920&q=75",
+    "w": 1280,
+    "h": 800,
+    "alt": "kayumanis destination.jpg"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "MrsEaves",
+  "headingPx": 33,
+  "headingWeight": "400",
+  "headingTransform": "none",
+  "body": "OpenSans",
+  "bodyPx": 14,
+  "mono": [],
+  "ratio": 2.4
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(102, 102, 102)",
+  "link": "rgb(255, 255, 255)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "35px x4",
+   "2px x1"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 3,
+  "cssAnimationRules": 2,
+  "keyframes": 1,
+  "keyframeNames": [
+   "bounce"
+  ],
+  "transitionProps": [
+   "visibility x1",
+   "opacity x1",
+   "all x1",
+   "background x1"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "BOOK NOW",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "BUTTON.react-multiple-carousel__arrow",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0.5)",
+      "rgba(0, 0, 0, 0.79)"
+     ]
+    },
+    "transition": "0.5s"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 33,
+  "stickyBottom": false
+ }
+}

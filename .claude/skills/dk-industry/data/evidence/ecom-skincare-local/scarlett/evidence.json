@@ -1,0 +1,542 @@
+{
+ "url": "https://scarlettwhitening.com",
+ "slug": "scarlettwhitening-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Scarlett Official | Skincare & Body Care Lokal Terbaik",
+ "description": "Scarlett Official – rangkaian produk skincare dan body care lokal terbaik untuk mencerahkan kulit dan memperbaiki skin barrier. Aman untuk semua jenis kulit.",
+ "lang": "",
+ "docHeight": 4011,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "section",
+   "cls": "tw-flex tw-w-full tw-flex-col",
+   "top": 466,
+   "height": 591,
+   "heading": "Scarlett Acne Cloud Facial Foam",
+   "words": 67,
+   "images": 5,
+   "svgs": 6,
+   "bgImage": false,
+   "cards": 4,
+   "buttons": 3
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h3",
+   "text": "Scarlett Acne Cloud Facial Foam",
+   "px": 13
+  },
+  {
+   "tag": "h3",
+   "text": "Scarlett Brightly Ever After Essence Foam Toner - 105ml",
+   "px": 13
+  },
+  {
+   "tag": "h3",
+   "text": "Scarlett Peeling So Good",
+   "px": 13
+  },
+  {
+   "tag": "h3",
+   "text": "Scarlett Herbalism Mugwort Mask",
+   "px": 13
+  },
+  {
+   "tag": "h2",
+   "text": "BEST SELLER",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "SAHABAT SCARLETT'S REVIEW",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "BEAUTY INSIDER",
+   "px": 48
+  },
+  {
+   "tag": "h3",
+   "text": "Scarlett Superfood Body Serum SPF 30 Resmi Rilis: Nutrisi 12 Superfood + Proteksi Ganda untuk Kulit Tubuh",
+   "px": 22
+  },
+  {
+   "tag": "h3",
+   "text": "Scarlett Brightly Ever After Daily Micellar Water Resmi Hadir: Bersihkan Makeup & Sunscreen Sekaligus Rawat Kulit dalam Satu Langkah",
+   "px": 22
+  },
+  {
+   "tag": "h3",
+   "text": "Sunscreen untuk Kulit Berjerawat: Panduan Memilih yang Non-Comedogenic dan Aman",
+   "px": 22
+  },
+  {
+   "tag": "h3",
+   "text": "Safa Ather: Review Lengkap, Fragrance Notes, dan Panduan Pemakaian",
+   "px": 22
+  },
+  {
+   "tag": "h3",
+   "text": "Scarlett: Semua yang Perlu Kamu Tahu",
+   "px": 22
+  },
+  {
+   "tag": "h2",
+   "text": "Scarlett Beauty Impact",
+   "px": 33
+  },
+  {
+   "tag": "h2",
+   "text": "FOLLOW US ON INSTAGRAM",
+   "px": 48
+  }
+ ],
+ "nav": [
+  "BEAUTY INSIDER",
+  "ABOUT US",
+  "CAREER"
+ ],
+ "ctas": [
+  {
+   "text": "SHOP ALL",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(26, 32, 44)",
+   "radius": "0px",
+   "h": 21,
+   "above": true
+  },
+  {
+   "text": "BEAUTYVERSE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(26, 32, 44)",
+   "radius": "0px",
+   "h": 21,
+   "above": true
+  },
+  {
+   "text": "Beli Langsung",
+   "bg": "rgb(245, 126, 182)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "6px",
+   "h": 33,
+   "above": false
+  },
+  {
+   "text": "ALL",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 139, 181)",
+   "radius": "2px",
+   "h": 32,
+   "above": false
+  },
+  {
+   "text": "FACE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(206, 215, 222)",
+   "radius": "2px",
+   "h": 32,
+   "above": false
+  },
+  {
+   "text": "BODY",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(206, 215, 222)",
+   "radius": "2px",
+   "h": 32,
+   "above": false
+  },
+  {
+   "text": "PERFUME",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(206, 215, 222)",
+   "radius": "2px",
+   "h": 32,
+   "above": false
+  },
+  {
+   "text": "HAIR",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(206, 215, 222)",
+   "radius": "2px",
+   "h": 32,
+   "above": false
+  },
+  {
+   "text": "Beli Langsung",
+   "bg": "rgb(245, 126, 182)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "6px",
+   "h": 33,
+   "above": false
+  },
+  {
+   "text": "Beli Langsung",
+   "bg": "rgb(245, 126, 182)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "6px",
+   "h": 33,
+   "above": false
+  },
+  {
+   "text": "Beli Langsung",
+   "bg": "rgb(245, 126, 182)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "6px",
+   "h": 33,
+   "above": false
+  },
+  {
+   "text": "Beli Langsung",
+   "bg": "rgb(245, 126, 182)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "6px",
+   "h": 33,
+   "above": false
+  },
+  {
+   "text": "Beli Langsung",
+   "bg": "rgb(245, 126, 182)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "6px",
+   "h": 33,
+   "above": false
+  },
+  {
+   "text": "Beli Langsung",
+   "bg": "rgb(245, 126, 182)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "6px",
+   "h": 33,
+   "above": false
+  },
+  {
+   "text": "Beli Langsung",
+   "bg": "rgb(245, 126, 182)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "6px",
+   "h": 33,
+   "above": false
+  },
+  {
+   "text": "Beli Langsung",
+   "bg": "rgb(245, 126, 182)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "6px",
+   "h": 33,
+   "above": false
+  },
+  {
+   "text": "Beli Langsung",
+   "bg": "rgb(245, 126, 182)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "6px",
+   "h": 33,
+   "above": false
+  },
+  {
+   "text": "Beli Langsung",
+   "bg": "rgb(245, 126, 182)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "6px",
+   "h": 33,
+   "above": false
+  },
+  {
+   "text": "Beli Langsung",
+   "bg": "rgb(245, 126, 182)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "6px",
+   "h": 33,
+   "above": false
+  },
+  {
+   "text": "Beli Langsung",
+   "bg": "rgb(245, 126, 182)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "6px",
+   "h": 33,
+   "above": false
+  },
+  {
+   "text": "Beli Langsung",
+   "bg": "rgb(245, 126, 182)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "6px",
+   "h": 33,
+   "above": false
+  },
+  {
+   "text": "Beli Langsung",
+   "bg": "rgb(245, 126, 182)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "6px",
+   "h": 33,
+   "above": false
+  },
+  {
+   "text": "Beli Langsung",
+   "bg": "rgb(245, 126, 182)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "6px",
+   "h": 33,
+   "above": false
+  },
+  {
+   "text": "Beli Langsung",
+   "bg": "rgb(245, 126, 182)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "6px",
+   "h": 33,
+   "above": false
+  },
+  {
+   "text": "Previous slide",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(26, 32, 44)",
+   "radius": "9999px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Next slide",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(26, 32, 44)",
+   "radius": "9999px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "SHOP ALL",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(133, 50, 154)",
+   "radius": "6px",
+   "h": 38,
+   "above": false
+  },
+  {
+   "text": "Next slide",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(26, 32, 44)",
+   "radius": "9999px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Next slide",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(26, 32, 44)",
+   "radius": "9999px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "LEARN MORE",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(26, 32, 44)",
+   "radius": "6px",
+   "h": 58,
+   "above": false
+  }
+ ],
+ "prices": [
+  "Rp34.500",
+  "Rp85.000",
+  "Rp37.500",
+  "Rp120.000",
+  "Rp75.000",
+  "Rp60.900",
+  "Rp59.900",
+  "Rp29.500",
+  "Rp39.000",
+  "Rp65.000",
+  "Rp57.000",
+  "Rp50.000",
+  "Rp98.000",
+  "Rp59.000",
+  "Rp79.500"
+ ],
+ "forms": [],
+ "images": {
+  "count": 92,
+  "withAlt": 92,
+  "lazy": 90,
+  "svgInline": 30,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://scarlettwhitening.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fscarlett-brand.ecb7a2c4.png&w=128&q=100",
+    "w": 114,
+    "h": 14,
+    "alt": "Scarlett Logo"
+   },
+   {
+    "src": "https://scarlettwhitening.com/_next/static/media/icon-profile.e6b598cb.svg",
+    "w": 25,
+    "h": 26,
+    "alt": "Profile"
+   },
+   {
+    "src": "https://scarlettwhitening.com/_next/image?url=https%3A%2F%2Fcdn.scarlett.id%2Fbanner%2F8604f632-adec-4061-a1ad-ea3fe4ecf374_Banner_november_",
+    "w": 1280,
+    "h": 362,
+    "alt": "banner-Parfum | Stays All Day"
+   },
+   {
+    "src": "https://scarlettwhitening.com/_next/image?url=https%3A%2F%2Fcdn.scarlett.id%2Fbanner%2F7ccef12d-d1f6-4b94-a1cc-f1b54753c6d0_Banner_body_reti",
+    "w": 1280,
+    "h": 362,
+    "alt": "banner-Body | Phylira 2"
+   },
+   {
+    "src": "https://scarlettwhitening.com/_next/image?url=https%3A%2F%2Fcdn.scarlett.id%2Fbanner%2F75915456-4fc3-4d25-a936-0009d412d01e_Banner_face_dail",
+    "w": 1280,
+    "h": 362,
+    "alt": "banner-Face | Tone Up"
+   },
+   {
+    "src": "https://scarlettwhitening.com/_next/image?url=%2Fimages%2Fpages%2Fflash-sale%2Fbadge.webp&w=828&q=75",
+    "w": 200,
+    "h": 68,
+    "alt": "Online Special Flash Sale"
+   },
+   {
+    "src": "https://scarlettwhitening.com/_next/image?url=https%3A%2F%2Fcdn.scarlett.id%2Fproduct%2Fc6ce97a1-619f-4ce7-b581-3399752bd52d_ACNE_FF.png&w=2",
+    "w": 230,
+    "h": 230,
+    "alt": "Scarlett Acne Cloud Facial Foam"
+   },
+   {
+    "src": "https://scarlettwhitening.com/_next/image?url=https%3A%2F%2Fcdn.scarlett.id%2Fproduct%2F396765b0-1221-4da1-8ebe-603da13794a7_FT_BRIGHTLY.png",
+    "w": 230,
+    "h": 230,
+    "alt": "Scarlett Brightly Ever After Essence Foam Toner - 105ml"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "__Poppins_cf84ab",
+  "headingPx": 16,
+  "headingWeight": "400",
+  "headingTransform": "none",
+  "body": "__Poppins_cf84ab",
+  "bodyPx": 9,
+  "mono": [],
+  "ratio": 1.8
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(26, 32, 44)",
+  "link": "rgb(26, 32, 44)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "6px x53",
+   "7.79px x21",
+   "9999px x6",
+   "2px x5"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0 x10"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 19,
+  "cssAnimationRules": 27,
+  "keyframes": 12,
+  "keyframeNames": [
+   "tw-marquee",
+   "tw-marquee-vertical",
+   "tw-pulse",
+   "enter",
+   "exit",
+   "swiper-preloader-spin",
+   "activity-slider-in",
+   "activity-slider-out",
+   "shake-animation",
+   "shake",
+   "nprogress-spinner",
+   "nprogress-spinner"
+  ],
+  "transitionProps": [
+   "transform x8",
+   "background-color x5",
+   "opacity x3",
+   "color x3"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 1,
+  "scrollRevealElements": 5,
+  "hoverProbe": [
+   {
+    "el": "SHOP ALL",
+    "changes": {
+     "color": [
+      "rgb(26, 32, 44)",
+      "rgb(210, 135, 252)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "BEAUTYVERSE",
+    "changes": {
+     "color": [
+      "rgb(26, 32, 44)",
+      "rgb(210, 135, 252)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "59%\nSTOK HABIS\nStok Habis\nScarlett Acne ",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "68%\nSTOK HABIS\nStok Habis\nScarlett Brigh",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "50%\nSTOK HABIS\nStok Habis\nScarlett Peeli",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "50%\nMasih Tersedia\nScarlett Herbalism Mu",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Beli Langsung",
+    "changes": {
+     "backgroundColor": [
+      "rgb(245, 126, 182)",
+      "rgba(245, 126, 182, 0.9)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "ALL",
+    "changes": {},
+    "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0."
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 16,
+  "stickyBottom": true
+ }
+}

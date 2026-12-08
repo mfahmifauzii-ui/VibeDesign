@@ -1,0 +1,648 @@
+{
+ "url": "https://al-azhar.or.id",
+ "slug": "al-azhar-or-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Home - Al Azhar",
+ "description": "",
+ "lang": "en-US",
+ "docHeight": 4881,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "site-header main-navigation-holder",
+   "top": 0,
+   "height": 180,
+   "heading": "",
+   "words": 255,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 88,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "widget business_point_widget_latest_news",
+   "top": 652,
+   "height": 806,
+   "heading": "Berita Terkini",
+   "words": 75,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "section-title",
+   "top": 732,
+   "height": 75,
+   "heading": "Berita Terkini",
+   "words": 2,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "widget_text widget widget_custom_html",
+   "top": 652,
+   "height": 1053,
+   "heading": "INSTAGRAM",
+   "words": 45,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 2,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "widget widget_pdn_yotuwp_channel",
+   "top": 1704,
+   "height": 1178,
+   "heading": "Youtube",
+   "words": 120,
+   "images": 12,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 12,
+   "buttons": 4
+  },
+  {
+   "i": 5,
+   "tag": "div",
+   "cls": "section-wrapper scholarship-widget-wrapper",
+   "top": 1784,
+   "height": 972,
+   "heading": "Youtube",
+   "words": 120,
+   "images": 12,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 12,
+   "buttons": 4
+  },
+  {
+   "i": 6,
+   "tag": "div",
+   "cls": "section-title-wrapper clearfix",
+   "top": 1784,
+   "height": 30,
+   "heading": "Youtube",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "widget widget_pdn_running_text_widget",
+   "top": 2883,
+   "height": 188,
+   "heading": "",
+   "words": 31,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 8,
+   "tag": "section",
+   "cls": "widget widget_pdn_tampil_counter_widget",
+   "top": 3071,
+   "height": 461,
+   "heading": "MURID AL AZHAR",
+   "words": 14,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 9,
+   "tag": "section",
+   "cls": "widget pt_theme_addon_widget_testimonials",
+   "top": 3531,
+   "height": 641,
+   "heading": "Testimoni",
+   "words": 216,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 4,
+   "buttons": 6
+  },
+  {
+   "i": 10,
+   "tag": "div",
+   "cls": "section-title",
+   "top": 3611,
+   "height": 75,
+   "heading": "Testimoni",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 11,
+   "tag": "section",
+   "cls": "widget widget_text",
+   "top": 4225,
+   "height": 224,
+   "heading": "",
+   "words": 50,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 12,
+   "tag": "section",
+   "cls": "widget_text widget widget_custom_html",
+   "top": 4225,
+   "height": 460,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 13,
+   "tag": "section",
+   "cls": "widget widget_media_gallery",
+   "top": 4225,
+   "height": 533,
+   "heading": "",
+   "words": 1,
+   "images": 10,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 14,
+   "tag": "footer",
+   "cls": "site-footer",
+   "top": 4812,
+   "height": 69,
+   "heading": "",
+   "words": 9,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h3",
+   "text": "Berita Terkini",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "KBIHU Al Azhar Gelar Manasik Haji Perdana, Bekali Calon Jemaah Menuju Haji Mabrur",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Milad ke-22, LAZ Al Azhar Perkuat Pemberdayaan dan Tata Kelola Zakat",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Alcup Kids 2026: Bertanding dengan Semangat, Menang dengan Akhlak",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Raker Gabungan YPI Al Azhar 2027 Resmi Ditutup, Teguhkan Komitmen Transformasi Digital dan Kolaborasi untuk Kinerja Lebih Produktif",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Rapat Kerja (Raker) Gabungan Tahun Anggaran 2027",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Membanggakan! Siswa SMA Islam Al Azhar 8 Kota Bekasi Raih Pengakuan Cambridge English Berstandar Internasional",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "INSTAGRAM",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "Youtube",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "Sudah Bayar Zakat, Mengapa Masih Harus Bayar Pajak?",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Sejak Lahir, Allah Menciptakan Manusia Sudah Dibekali dengan Imun dan Kekebalan Tubuh..",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Penutupan Jamrana 2026",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Jamrana 2026",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Salam Redaksi Majalah Al Azhar Edisi 368: Prestasi yang Tumbuh dari Cinta",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "\"Bukan Sekedar Prestasi! Kisah menjadi Generasi Qurani Berprestasi\"",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Kajian Shubuh Berjama'ah YPI Al Azhar 03 Okt 2026 | Dr. KH. Zaenal Abidin, Lc., M.M",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Salam Redaksi Majalah 367 : Al Azhar Mendidik untuk Memberi Manfaat",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Kajian Shubuh Berjama'ah YPI Al Azhar 03 Okt 2026 | Dr. KH. Zaenal Abidin, Lc., M.M",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "UPACARA HUT RI 81TH",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Salam Redaksi Majalah 366: 81 Tahun Merdeka, Apa Persembahan Kita untuk Negeri ini?",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Video Demo Mobile Al Azhar Apps",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "MURID AL AZHAR",
+   "px": 21
+  },
+  {
+   "tag": "h3",
+   "text": "GURU & PEGAWAI AL AZHAR",
+   "px": 21
+  },
+  {
+   "tag": "h3",
+   "text": "SEKOLAH AL AZHAR",
+   "px": 21
+  },
+  {
+   "tag": "h3",
+   "text": "Testimoni",
+   "px": 30
+  }
+ ],
+ "nav": [
+  "HOME",
+  "TENTANG KAMI",
+  "SEJARAH BERDIRINYA YAYASAN",
+  "VISI MISI YPI AL AZHAR",
+  "COMPANY PROFILE",
+  "PENDIRI DAN TOKOH",
+  "KEPENGURUSAN YAYASAN",
+  "STRUKTUR ORGANISASI",
+  "MANAGEMENT",
+  "SEKRETARIAT",
+  "DIREKTORAT DIKDASMEN",
+  "INSPEKTORAT",
+  "DIREKTORAT DAKWAH DAN SOSIAL"
+ ],
+ "ctas": [
+  {
+   "text": "Next",
+   "bg": "rgb(248, 248, 248)",
+   "color": "rgb(39, 39, 39)",
+   "radius": "4px",
+   "h": 30,
+   "above": false
+  },
+  {
+   "text": "Next",
+   "bg": "rgb(248, 248, 248)",
+   "color": "rgb(39, 39, 39)",
+   "radius": "4px",
+   "h": 30,
+   "above": false
+  },
+  {
+   "text": "1",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 14,
+   "above": false
+  },
+  {
+   "text": "2",
+   "bg": "rgb(27, 188, 155)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 10,
+   "above": false
+  },
+  {
+   "text": "3",
+   "bg": "rgb(27, 188, 155)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 10,
+   "above": false
+  },
+  {
+   "text": "4",
+   "bg": "rgb(27, 188, 155)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 10,
+   "above": false
+  },
+  {
+   "text": "Hubungi Kami",
+   "bg": "rgb(59, 193, 5)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 40,
+   "above": true
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 35,
+  "withAlt": 18,
+  "lazy": 6,
+  "svgInline": 0,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://www.al-azhar.or.id/wp-content/uploads/2020/07/cropped-logo-alazhar-2.png",
+    "w": 220,
+    "h": 70,
+    "alt": "Al Azhar"
+   },
+   {
+    "src": "https://www.al-azhar.or.id/wp-content/uploads/2026/12/Manasik-370x235.jpg",
+    "w": 383,
+    "h": 243,
+    "alt": "Manasik Haji 2026"
+   },
+   {
+    "src": "https://www.al-azhar.or.id/wp-content/uploads/2026/12/milad-LAZ-370x235.jpg",
+    "w": 383,
+    "h": 243,
+    "alt": "Milad LAZ Al Azhar"
+   },
+   {
+    "src": "https://www.al-azhar.or.id/wp-content/uploads/2026/12/Alcup-370x235.jpg",
+    "w": 383,
+    "h": 243,
+    "alt": "Alcup Kids 2026"
+   },
+   {
+    "src": "https://www.al-azhar.or.id/wp-content/uploads/2026/11/Clossing-Raker-370x235.jpg",
+    "w": 383,
+    "h": 243,
+    "alt": "Clossing Raker YPIA 2027"
+   },
+   {
+    "src": "https://www.al-azhar.or.id/wp-content/uploads/2026/11/Raker-370x235.jpg",
+    "w": 383,
+    "h": 243,
+    "alt": "Raker Gabungan YPIA"
+   },
+   {
+    "src": "https://www.al-azhar.or.id/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-20-at-15.02.38-1-370x235.jpeg",
+    "w": 383,
+    "h": 243,
+    "alt": ""
+   },
+   {
+    "src": "https://i.ytimg.com/vi/mVBM4FcEKs4/sddefault.jpg",
+    "w": 192,
+    "h": 144,
+    "alt": "Sudah Bayar Zakat, Mengapa Masih Harus Bayar Pajak?"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Open Sans",
+  "headingPx": 24,
+  "headingWeight": "600",
+  "headingTransform": "none",
+  "body": "-apple-system",
+  "bodyPx": 16,
+  "mono": [
+   "Open Sans"
+  ],
+  "ratio": 1.5
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(110, 110, 110)",
+  "link": "rgb(27, 188, 155)",
+  "primaryCta": "rgb(248, 248, 248)"
+ },
+ "surface": {
+  "radii": [],
+  "shadows": [
+   "rgba(255, 255, 255, 0.18) 0px 1px 1px 0px inset x77"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 57,
+  "cssAnimationRules": 15,
+  "keyframes": 46,
+  "keyframeNames": [
+   "fa-spin",
+   "fa-spin",
+   "buttonizer-bounce",
+   "buttonizer-bounce",
+   "buttonizer-hello",
+   "buttonizer-hello",
+   "buttonizer-jump",
+   "buttonizer-jump",
+   "buttonizer-flip",
+   "buttonizer-flip",
+   "buttonizer-jelly",
+   "buttonizer-jelly"
+  ],
+  "transitionProps": [
+   "all x27",
+   "opacity x16",
+   "transform x11",
+   "background-image x9"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 1,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 1,
+  "hoverProbe": [
+   {
+    "el": "HOME",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "TENTANG KAMI",
+    "changes": {
+     "color": [
+      "rgb(110, 110, 110)",
+      "rgb(81, 100, 206)"
+     ],
+     "borderColor": [
+      "rgb(110, 110, 110)",
+      "rgb(81, 100, 206)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "PENDIDIKAN",
+    "changes": {
+     "color": [
+      "rgb(110, 110, 110)",
+      "rgb(81, 100, 206)"
+     ],
+     "borderColor": [
+      "rgb(110, 110, 110)",
+      "rgb(81, 100, 206)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "DAKWAH",
+    "changes": {
+     "color": [
+      "rgb(110, 110, 110)",
+      "rgb(81, 100, 206)"
+     ],
+     "borderColor": [
+      "rgb(110, 110, 110)",
+      "rgb(81, 100, 206)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "USAHA",
+    "changes": {
+     "color": [
+      "rgb(110, 110, 110)",
+      "rgb(81, 100, 206)"
+     ],
+     "borderColor": [
+      "rgb(110, 110, 110)",
+      "rgb(81, 100, 206)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "SOSIAL",
+    "changes": {
+     "color": [
+      "rgb(110, 110, 110)",
+      "rgb(81, 100, 206)"
+     ],
+     "borderColor": [
+      "rgb(110, 110, 110)",
+      "rgb(81, 100, 206)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "KOMUNITAS",
+    "changes": {
+     "color": [
+      "rgb(110, 110, 110)",
+      "rgb(81, 100, 206)"
+     ],
+     "borderColor": [
+      "rgb(110, 110, 110)",
+      "rgb(81, 100, 206)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "BERITA",
+    "changes": {
+     "color": [
+      "rgb(110, 110, 110)",
+      "rgb(81, 100, 206)"
+     ],
+     "borderColor": [
+      "rgb(110, 110, 110)",
+      "rgb(81, 100, 206)"
+     ]
+    },
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 15,
+  "stickyBottom": true
+ }
+}

@@ -1,0 +1,516 @@
+{
+ "url": "https://www.headspace.com",
+ "slug": "www-headspace-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Mental Health App for Meditation & Sleep - Headspace",
+ "description": "Live a healthier, happier, more well-rested life in just a few minutes a day. Get the science-backed mental health app for every moment. Try for free.",
+ "lang": "en",
+ "docHeight": 8020,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "css-75xqdg",
+   "top": 58,
+   "height": 80,
+   "heading": "",
+   "words": 16,
+   "images": 11,
+   "svgs": 84,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "css-l5xv05",
+   "top": 6239,
+   "height": 776,
+   "heading": "",
+   "words": 3,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "footer",
+   "cls": "css-1sy39w9",
+   "top": 7379,
+   "height": 541,
+   "heading": "",
+   "words": 15,
+   "images": 6,
+   "svgs": 13,
+   "bgImage": false,
+   "cards": 53,
+   "buttons": 7
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "css-1pcd6vf",
+   "top": 7764,
+   "height": 124,
+   "heading": "",
+   "words": 3,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 2,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "css-4bhmzh",
+   "top": 7920,
+   "height": 100,
+   "heading": "",
+   "words": 19,
+   "images": 2,
+   "svgs": 7,
+   "bgImage": false,
+   "cards": 11,
+   "buttons": 6
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "What kind of headspace are you looking for?",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "The mental health app for every moment",
+   "px": 48
+  },
+  {
+   "tag": "h3",
+   "text": "Always-there support",
+   "px": 40
+  },
+  {
+   "tag": "h3",
+   "text": "Feel-good library",
+   "px": 40
+  },
+  {
+   "tag": "h3",
+   "text": "Bedtime essentials",
+   "px": 40
+  },
+  {
+   "tag": "h3",
+   "text": "Do-anywhere exercises",
+   "px": 40
+  },
+  {
+   "tag": "h3",
+   "text": "Convenient online therapy",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "Members are enjoying happier and healthier lives",
+   "px": 56
+  },
+  {
+   "tag": "h2",
+   "text": "Trusted by thousands of employers, health plans, and partners globally",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "Explore our library",
+   "px": 56
+  },
+  {
+   "tag": "h2",
+   "text": "Join the millions who use Headspace every day",
+   "px": 56
+  },
+  {
+   "tag": "h2",
+   "text": "Frequently asked questions",
+   "px": 40
+  }
+ ],
+ "nav": [
+  "For You",
+  "For Business",
+  "For Providers",
+  "Our Plans",
+  "Resources",
+  "About",
+  "Log in",
+  "Help",
+  "Get 50% off"
+ ],
+ "ctas": [
+  {
+   "text": "Stress less",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(75, 76, 77)",
+   "radius": "8px",
+   "h": 76,
+   "above": false
+  },
+  {
+   "text": "Sleep soundly",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(75, 76, 77)",
+   "radius": "8px",
+   "h": 76,
+   "above": false
+  },
+  {
+   "text": "Manage anxiety",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(75, 76, 77)",
+   "radius": "8px",
+   "h": 76,
+   "above": false
+  },
+  {
+   "text": "Process thoughts",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(75, 76, 77)",
+   "radius": "8px",
+   "h": 76,
+   "above": false
+  },
+  {
+   "text": "Practice meditation",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(75, 76, 77)",
+   "radius": "8px",
+   "h": 76,
+   "above": false
+  },
+  {
+   "text": "Start therapy",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(75, 76, 77)",
+   "radius": "8px",
+   "h": 76,
+   "above": false
+  },
+  {
+   "text": "AI guidance",
+   "bg": "rgb(45, 44, 43)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "24px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Guided meditations",
+   "bg": "rgb(249, 244, 242)",
+   "color": "rgb(45, 44, 43)",
+   "radius": "24px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Sleep resources",
+   "bg": "rgb(249, 244, 242)",
+   "color": "rgb(45, 44, 43)",
+   "radius": "24px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Expert-led programs",
+   "bg": "rgb(249, 244, 242)",
+   "color": "rgb(45, 44, 43)",
+   "radius": "24px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Online therapy",
+   "bg": "rgb(249, 244, 242)",
+   "color": "rgb(45, 44, 43)",
+   "radius": "24px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Featured",
+   "bg": "rgb(45, 44, 43)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "24px",
+   "h": 44,
+   "above": false
+  },
+  {
+   "text": "Popular",
+   "bg": "rgb(249, 244, 242)",
+   "color": "rgb(45, 44, 43)",
+   "radius": "24px",
+   "h": 44,
+   "above": false
+  },
+  {
+   "text": "Sleep",
+   "bg": "rgb(249, 244, 242)",
+   "color": "rgb(45, 44, 43)",
+   "radius": "24px",
+   "h": 44,
+   "above": false
+  },
+  {
+   "text": "Stress",
+   "bg": "rgb(249, 244, 242)",
+   "color": "rgb(45, 44, 43)",
+   "radius": "24px",
+   "h": 44,
+   "above": false
+  },
+  {
+   "text": "Meditation and Mindfulness",
+   "bg": "rgb(249, 244, 242)",
+   "color": "rgb(45, 44, 43)",
+   "radius": "24px",
+   "h": 44,
+   "above": false
+  },
+  {
+   "text": "Subscribe",
+   "bg": "rgb(45, 44, 43)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "32px",
+   "h": 58,
+   "above": false
+  },
+  {
+   "text": "English",
+   "bg": "rgb(68, 66, 63)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "32px",
+   "h": 52,
+   "above": false
+  },
+  {
+   "text": "Your privacy settings",
+   "bg": "rgb(249, 244, 242)",
+   "color": "rgb(0, 97, 239)",
+   "radius": "2px",
+   "h": 40,
+   "above": true
+  }
+ ],
+ "prices": [],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "email",
+     "name": "email",
+     "ph": "",
+     "label": "Email address",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "#"
+  }
+ ],
+ "images": {
+  "count": 108,
+  "withAlt": 56,
+  "lazy": 100,
+  "svgInline": 145,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://static-2.headspace.com/3ihQtcVoros0fSjMi2U110/e198102d7bb5e2bb324e8fa3dbe2be39/Rectangle_1.svg?ixlib=js-3.8.0&w=1920",
+    "w": 1280,
+    "h": 46,
+    "alt": ""
+   },
+   {
+    "src": "https://static-2.headspace.com/3ihQtcVoros0fSjMi2U110/e198102d7bb5e2bb324e8fa3dbe2be39/Rectangle_1.svg?ixlib=js-3.8.0&w=1920",
+    "w": 1280,
+    "h": 58,
+    "alt": "Evergreen yellow banner"
+   },
+   {
+    "src": "https://images.ctfassets.net/v3n26e09qg2r/64mSWkeWKMrDAwmTViOdmS/ec6d493260ff34b5a6205be6aec2a485/Logo.svg",
+    "w": 32,
+    "h": 40,
+    "alt": "Headspace Logo"
+   },
+   {
+    "src": "https://static-2.headspace.com/7GiAmRxx57rUAFQj2A7RUI/489ac1e72a2adac89ca33663873219ee/Homepage-Hero_2x.webp?ixlib=js-3.8.0&w=640&auto=forma",
+    "w": 988,
+    "h": 480,
+    "alt": "Headspace orange smiling face with 50% off tag"
+   },
+   {
+    "src": "https://static-2.headspace.com/1PZPNpQTJTlXQGGTCoSwpJ/8d7354aa03d2bada6b93b5c326edfb2c/Jan-Explore-Screen_3x.webp?ixlib=js-3.8.0&w=800&fit=m",
+    "w": 416,
+    "h": 530,
+    "alt": "Jan '25 Campaign Explore Screen Mock"
+   },
+   {
+    "src": "https://static-2.headspace.com/7mX035RsbYG48uXqLpbPE2/8a9b19a53d4fb1346ead0bc94fc86ec7/deep-dive-2_3x__1_.webp?ixlib=js-3.8.0&w=800&fit=max&",
+    "w": 464,
+    "h": 590,
+    "alt": "d-deepdive"
+   },
+   {
+    "src": "https://static-2.headspace.com/7LgQ7zE5yihhzCv7O8Y7tS/acedfbf85e4c9274fb039d9743827955/Frame_370079.svg?ixlib=js-3.8.0&w=256",
+    "w": 80,
+    "h": 80,
+    "alt": ""
+   },
+   {
+    "src": "https://static-2.headspace.com/7LgQ7zE5yihhzCv7O8Y7tS/acedfbf85e4c9274fb039d9743827955/Frame_370079.svg?ixlib=js-3.8.0&w=256",
+    "w": 80,
+    "h": 80,
+    "alt": "Frame 370079"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Headspace Apercu",
+  "headingPx": 24,
+  "headingWeight": "700",
+  "headingTransform": "none",
+  "body": "Headspace Apercu",
+  "bodyPx": 18,
+  "mono": [],
+  "ratio": 1.3
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(75, 76, 77)",
+  "link": "rgb(45, 44, 43)",
+  "primaryCta": "rgb(255, 255, 255)"
+ },
+ "surface": {
+  "radii": [
+   "32px x16",
+   "24px x10",
+   "50% x8",
+   "16px x7"
+  ],
+  "shadows": [
+   "rgba(65, 61, 69, 0.2) 0px 2px 0px 0px x3",
+   "rgba(20, 19, 19, 0.2) 0px 3.23px 6.45px 0px x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 54,
+  "cssAnimationRules": 1,
+  "keyframes": 3,
+  "keyframeNames": [
+   "onetrust-fade-in",
+   "slide-down-custom",
+   "slide-down-custom"
+  ],
+  "transitionProps": [
+   "transform x32",
+   "background-color x30",
+   "color x28",
+   "border-color x28"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 1,
+  "scrollRevealElements": 6,
+  "hoverProbe": [
+   {
+    "el": "Stress less",
+    "changes": {
+     "borderColor": [
+      "rgb(226, 222, 217)",
+      "rgb(198, 193, 185)"
+     ]
+    },
+    "transition": "border 0.3s"
+   },
+   {
+    "el": "Sleep soundly",
+    "changes": {
+     "borderColor": [
+      "rgb(226, 222, 217)",
+      "rgb(198, 193, 185)"
+     ]
+    },
+    "transition": "border 0.3s"
+   },
+   {
+    "el": "Manage anxiety",
+    "changes": {
+     "borderColor": [
+      "rgb(226, 222, 217)",
+      "rgb(198, 193, 185)"
+     ]
+    },
+    "transition": "border 0.3s"
+   },
+   {
+    "el": "Process thoughts",
+    "changes": {
+     "borderColor": [
+      "rgb(226, 222, 217)",
+      "rgb(198, 193, 185)"
+     ]
+    },
+    "transition": "border 0.3s"
+   },
+   {
+    "el": "Practice meditation",
+    "changes": {
+     "borderColor": [
+      "rgb(226, 222, 217)",
+      "rgb(198, 193, 185)"
+     ]
+    },
+    "transition": "border 0.3s"
+   },
+   {
+    "el": "Start therapy",
+    "changes": {
+     "borderColor": [
+      "rgb(226, 222, 217)",
+      "rgb(198, 193, 185)"
+     ]
+    },
+    "transition": "border 0.3s"
+   },
+   {
+    "el": "AI guidance",
+    "changes": {},
+    "transition": "0.3s"
+   },
+   {
+    "el": "Guided meditations",
+    "changes": {
+     "backgroundColor": [
+      "rgb(249, 244, 242)",
+      "rgb(226, 222, 217)"
+     ]
+    },
+    "transition": "0.3s"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 16,
+  "stickyBottom": false
+ }
+}

@@ -14,6 +14,7 @@ import search as S  # noqa: E402
 AUDIT = SKILLS / "dk-audit"
 
 fails = []
+DATA = "--data" in sys.argv  # hanya cek data CSV/dokumen: lewati browser (shotcheck, flows) dan pemindaian 181 preview.html
 
 
 def check(ok, msg):
@@ -49,7 +50,7 @@ check(not [s.strip() for r in rows["product"] for s in r["style_priority"].split
 check(set(slugs) == {r["product_slug"] for r in rows["color"]}, "colors.csv has exactly one palette per product")
 check(set(slugs) == {r["product_slug"] for r in rows["reasoning"]}, "ui-reasoning.csv covers every product")
 hexre = re.compile(r"^#[0-9A-Fa-f]{6}$")
-check(all(hexre.match(v) for r in rows["color"] for k, v in r.items() if k not in ("product_slug", "notes")), "all palette values are #RRGGBB")
+check(all(hexre.match(v) for r in rows["color"] for k, v in r.items() if k not in ("product_slug", "notes", "contrast_text", "contrast_muted")), "all palette values are #RRGGBB")
 fams = {r["family"] for r in rows["fonts"]}
 check(all(r[f] in fams for r in rows["typography"] for f in ("heading_font", "body_font", "mono_font")), "every pairing font is in google-fonts.csv")
 # fonts: real families only (v9 shipped 90 placeholder rows "Font-31".."Font-120")
@@ -92,12 +93,74 @@ with open(SKILLS / "dk-core" / "tests" / "product-cases.csv", newline="", encodi
     cases = list(csv.DictReader(f))
 check(len(cases) >= 30 and {c["lang"] for c in cases} >= {"id", "en"}, f"product-cases.csv has >= 30 briefs in id + en ({len(cases)})")
 check(not [c["expected"] for c in cases if c["expected"] not in set(slugs)], "every expected slug in product-cases.csv exists")
+def product_conf_weak(q):
+    res = S.rank_products(q, 3)
+    return S.product_confidence(q, res)[0]
+
+
 miss = []
 for c in cases:
     got = (S.rank_products(c["query"], 1) or [(0, {"slug": "-"})])[0][1]["slug"]
     if got != c["expected"]:
         miss.append(f"'{c['query']}' -> {got} (want {c['expected']})")
 check(not miss, f"product retrieval regression ({len(cases) - len(miss)}/{len(cases)} right)" + "".join(f"\n  - {m}" for m in miss))
+# v17: weak-match gate. Briefs the catalogue does not cover must be flagged; every known-good case must pass the gate.
+weak_ok = [c["query"] for c in cases if product_conf_weak(c["query"])]
+check(not weak_ok, f"no known-good brief trips the weak-product gate ({len(weak_ok)} do)" + "".join(f"\n  - {q}" for q in weak_ok))
+# Brief-suite (plan tahap 6): expect = right slug, or "-" when the catalogue has no row and the brief must be rejected.
+# status=gap = known wrong today; when a gap starts passing, set it to ok (a silent fix must be noticed, not ignored).
+with open(SKILLS / "dk-core" / "tests" / "briefs.csv", newline="", encoding="utf-8") as f:
+    suite = list(csv.DictReader(f))
+def _pick(q):
+    res = S.rank_products(q, 5)
+    return "-" if not res or S.product_confidence(q, res)[0] else res[0][1]["slug"]
+regress = [f"'{b['brief']}' -> {_pick(b['brief'])} (want {b['expect']})" for b in suite if b["status"] == "ok" and _pick(b["brief"]) != b["expect"]]
+promote = [b["brief"] for b in suite if b["status"] == "gap" and _pick(b["brief"]) == b["expect"]]
+gaps = [b for b in suite if b["status"] == "gap"]
+check(not regress, f"brief-suite: no regression ({len(suite) - len(gaps)} ok, {len(gaps)} known gaps of {len(suite)})" + "".join(f"\n  - {m}" for m in regress))
+check(not promote, "brief-suite: every gap row still fails (else mark it ok)" + "".join(f"\n  - {q}" for q in promote))
+check(not [b["expect"] for b in suite if b["expect"] not in set(slugs) | {"-"}], "brief-suite: every expected slug exists")
+# enrich.py (plan: unggul dari ui-ux-pro-max): token warna lengkap, reasoning tanpa boilerplate, katalog font penuh
+_col = list(csv.DictReader(open(SKILLS / "dk-industry/data/colors.csv", encoding="utf-8")))
+check(all(c.get("on_primary") and c.get("on_cta") and c.get("ring") and c.get("muted") for c in _col), "colors.csv: token on_primary/on_cta/ring/muted terisi untuk semua produk")
+check(all(float(c["contrast_muted"]) >= 4.5 for c in _col), "colors.csv: text_muted >= 4.5:1 pada background")
+_rs = list(csv.DictReader(open(SKILLS / "dk-industry/data/ui-reasoning.csv", encoding="utf-8")))
+check(not [r["product_slug"] for r in _rs if "clear hierarchy, real data" in r["pattern"] or r["checklist"].startswith("Checklist: 3-second")], "ui-reasoning.csv: tanpa pattern/checklist boilerplate")
+check(all(r.get("confidence") and r.get("decision_rules") and json.loads(r["decision_rules"]) for r in _rs), "ui-reasoning.csv: confidence + decision_rules (JSON) terisi")
+check(len(S.load("fontsall")[0]) >= 1900, "google-fonts-all.csv memuat katalog penuh (>= 1900 keluarga)")
+for q in ["peternakan ayam", "studio yoga"]:
+    check(product_conf_weak(q), f"weak-product gate flags uncovered brief: '{q}'")
+# v17.1: industry.json (industry born from research) - validator, rejection cases, end-to-end build
+SAMPLE = json.loads((SKILLS / "dk-core" / "tests" / "industry-sample.json").read_text(encoding="utf-8"))
+check(S.validate_industry(SAMPLE) == [], "tests/industry-sample.json is a valid industry.json")
+
+
+def _bad(mod):
+    x = json.loads(json.dumps(SAMPLE))
+    mod(x)
+    return S.validate_industry(x)
+
+
+for label, mod in [("unknown category", lambda x: x.update(category="Barbershop")),
+                   ("one evidence only", lambda x: x.update(evidence=x["evidence"][:1])),
+                   ("duplicate section shapes", lambda x: x["recipes"].update(sections=["S1", "S1", "S2"])),
+                   ("recipe reason too short", lambda x: x["recipes"].update(reason="ok")),
+                   ("slug already in catalogue", lambda x: x.update(slug="local-beauty")),
+                   ("unknown style id", lambda x: x.update(style_priority="neon-xyz")),
+                   ("missing keywords", lambda x: x.pop("keywords")),
+                   ("close recipe S8 chosen as section", lambda x: x["recipes"].update(sections=["S1", "S2", "S8"]))]:
+    check(bool(_bad(mod)), f"industry.json rejected: {label}")
+with tempfile.TemporaryDirectory() as tmp:
+    r = subprocess.run([sys.executable, "-I", str(SEARCH), "website uji fixture", "--design-system", "-p", "Kang Cukur", "--industry", str(SKILLS / "dk-core" / "tests" / "industry-sample.json"),
+                        "--persist", "--tokens", "both", "--out", tmp], capture_output=True, text=True)
+    mp = Path(tmp) / "design-system" / "kang-cukur" / "MASTER.md"
+    mt = mp.read_text(encoding="utf-8") if mp.exists() else ""
+    check(r.returncode == 0 and "Industry-source: industry.json" in mt and "dipilih Claude dari riset" in mt and (mp.parent / "industry.json").exists(),
+          "--industry build: MASTER.md records the source + research recipes, industry.json copied" + ("" if r.returncode == 0 else f" -> {r.stdout[-200:]}{r.stderr[-200:]}"))
+    check("hero H11" in mt, "--industry build uses the recipes written in industry.json (hero H11)")
+# v17.2: every industry that has benchmarks needs >= 5 OBSERVED brands, each with evidence on disk (products.csv must come from observation)
+r = subprocess.run([sys.executable, "-I", str(SKILLS / "dk-industry" / "scripts" / "benchmark.py"), "check", "--min", "5"], capture_output=True, text=True)
+check(r.returncode == 0, "dk-industry benchmarks: >= 5 observed brands per benchmarked industry, evidence present" + ("" if r.returncode == 0 else " -> " + r.stdout.strip().replace(chr(10), " | ")))
 # synonyms.csv: one phrase must not sit in two groups (the later one would silently win)
 seen, dup = {}, []
 with open(S.SYN_FILE, newline="", encoding="utf-8") as f:
@@ -146,6 +209,7 @@ try:
     have_pw = True
 except ImportError:
     have_pw = False
+have_pw = have_pw and not DATA
 if not have_pw:
     print("SKIP shotcheck.py: Playwright not installed here (UNVERIFIED, not PASS). pip install playwright && python3 -m playwright install chromium")
 else:
@@ -173,14 +237,14 @@ bad_tok = [p["slug"] for p in rows["product"] if not all(n in S.tokens_css(built
 check(not bad_tok, f"tokens.css has dimension tokens for every product ({len(bad_tok)} missing)")
 with tempfile.TemporaryDirectory() as tmp:
     bad_prev = []
-    for p in rows["product"]:
+    for p in ([] if DATA else rows["product"]):
         f = Path(tmp) / p["slug"] / "preview.html"
         f.parent.mkdir()
         f.write_text(S.preview_html(built[p["slug"]], p["name"]), encoding="utf-8")
         r = subprocess.run([sys.executable, "-I", str(AUD / "scripts" / "scan.py"), str(f.parent), "--json"], capture_output=True, text=True)
         if r.returncode != 0:
             bad_prev.append(p["slug"] + ":" + ",".join(json.loads(r.stdout or '{"codes":["crash"]}')["codes"]))
-    check(not bad_prev, f"generated preview.html passes scan.py for all {len(rows['product'])} products ({len(bad_prev)} fail: {', '.join(bad_prev[:4])})")
+    if not DATA: check(not bad_prev, f"generated preview.html passes scan.py for all {len(rows['product'])} products ({len(bad_prev)} fail: {', '.join(bad_prev[:4])})")
     if have_pw:
         for slug in ("fintech-bpr", "local-sport-venue", "saas-akuntansi-umkm"):
             r = subprocess.run([sys.executable, "-I", str(AUD / "scripts" / "shotcheck.py"), str(Path(tmp) / slug), "--click", "--json", "--out", tmp], capture_output=True, text=True, timeout=300)
@@ -281,7 +345,7 @@ _pal = {x["palette"] for x in _d.get("designs", [])}
 check(r.returncode == 0 and len(_pal) >= 4 and all((x["coherence"] or 0) >= 0 for x in _d.get("designs", [])), f"diversity.py --demo: 0 pasangan mirip, {len(_pal)}/5 palet berbeda, koherensi >= 0")
 r = subprocess.run([sys.executable, "-I", str(AUD / "scripts" / "scan.py"), str(AUD / "tests" / "ai-slop"), "--json"], capture_output=True, text=True)
 w = set(json.loads(r.stdout).get("ai_slop_warnings", [])) if r.stdout.strip().startswith("{") else {"crash"}
-want = {"W1", "W2", "W3", "W4", "W5", "W6", "W8", "W9"}
+want = {"W1", "W2", "W3", "W4", "W5", "W6", "W8", "W9", "W14"}
 check(w >= want, f"scan.py ai-slop fixture warns {', '.join(sorted(w))} (want {', '.join(sorted(want - w)) or 'all'})")
 quiet = []
 for d in [AUD / "tests" / "fixtures" / c["fixture"] for c in acases if c["kind"] == "clean"] + exs:
@@ -404,6 +468,7 @@ try:
     have_pw = True
 except ImportError:
     have_pw = False
+have_pw = have_pw and not DATA
 if have_pw:
     with tempfile.TemporaryDirectory() as tmp:
         for name, want in (("stress-bad", {"LONG", "RTL", "RTL-ADVICE"}), ("stress-good", set())):

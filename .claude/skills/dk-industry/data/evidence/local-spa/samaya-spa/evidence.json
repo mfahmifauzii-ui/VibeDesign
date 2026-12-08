@@ -1,0 +1,371 @@
+{
+ "url": "https://thesamaya.com/seminyak/spa",
+ "slug": "thesamaya-com-seminyak-spa",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Luxury Spa Resort in Bali Seminyak – The Samaya Seminyak Bali Hotel & Spa",
+ "description": "Treat yourself to pampering head to toe at our luxury spa resort in Bali Seminyak while gazing at the Bali sunset or relax at the bale while enjoying the symphony of the Bali sea.",
+ "lang": "",
+ "docHeight": 3119,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "container wrap-hero hero clearfix",
+   "top": 0,
+   "height": 800,
+   "heading": "SPA AT SAMAYA SEMINYAK",
+   "words": 27,
+   "images": 7,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 11,
+   "buttons": 3
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "wrap-content-page clearfix",
+   "top": 800,
+   "height": 869,
+   "heading": "",
+   "words": 113,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "container wrap-list-promotion clearfix",
+   "top": 1669,
+   "height": 630,
+   "heading": "PEVONIA BOTANICA",
+   "words": 748,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 16,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "footer",
+   "cls": "container wrap-footer bg_cover_footer",
+   "top": 2299,
+   "height": 820,
+   "heading": "",
+   "words": 58,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 12,
+   "buttons": 1
+  },
+  {
+   "i": 4,
+   "tag": "span",
+   "cls": "",
+   "top": -99999,
+   "height": 18,
+   "heading": "",
+   "words": 2,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "div",
+   "cls": "",
+   "top": -1000,
+   "height": 200,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h3",
+   "text": "SPA AT SAMAYA SEMINYAK",
+   "px": 12
+  },
+  {
+   "tag": "h1",
+   "text": "DISCOVER INNER PEACE",
+   "px": 34
+  },
+  {
+   "tag": "h2",
+   "text": "PEVONIA BOTANICA",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "RITUALS OF TOUCH",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "PERFECT DAY IN PARADISE",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Couples Romantic Escape",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Samaya Delight",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "2 Hours So In Love",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Escape to Serenity",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Special Prenatal Massage",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "PEVONIA BOTANICA",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "RITUALS OF TOUCH",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "PERFECT DAY IN PARADISE",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Couples Romantic Escape",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Samaya Delight",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "2 Hours So In Love",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Escape to Serenity",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Special Prenatal Massage",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "PEVONIA BOTANICA",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "RITUALS OF TOUCH",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "PERFECT DAY IN PARADISE",
+   "px": 18
+  }
+ ],
+ "nav": [
+  "SEMINYAK",
+  "EN",
+  "JP",
+  "HOME",
+  "ACCOMMODATIONS",
+  "DINING",
+  "SPA",
+  "EVENTS",
+  "WHAT TO DO",
+  "OFFERS",
+  "GALLERY"
+ ],
+ "ctas": [
+  {
+   "text": "RESERVE SPA",
+   "bg": "rgb(184, 135, 96)",
+   "color": "rgb(116, 116, 116)",
+   "radius": "0px",
+   "h": 90,
+   "above": true
+  },
+  {
+   "text": "Booking & Inquiries",
+   "bg": "rgb(213, 164, 127)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 54,
+   "above": false
+  },
+  {
+   "text": "SEND",
+   "bg": "rgb(184, 135, 96)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 47,
+   "above": false
+  }
+ ],
+ "prices": [
+  "IDR 1,200,000",
+  "IDR 1.300.000",
+  "IDR 2.300.000"
+ ],
+ "forms": [],
+ "images": {
+  "count": 14,
+  "withAlt": 1,
+  "lazy": 0,
+  "svgInline": 0,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://thesamaya.com/lumonata-content/themes/samaya/assets/images/logo-seminyak.svg",
+    "w": 253,
+    "h": 43,
+    "alt": ""
+   },
+   {
+    "src": "https://thesamaya.com/lumonata-content/themes/samaya/assets/images/ig-header.svg",
+    "w": 12,
+    "h": 12,
+    "alt": ""
+   },
+   {
+    "src": "https://thesamaya.com/lumonata-content/themes/samaya/assets/images/fb-header.svg",
+    "w": 7,
+    "h": 13,
+    "alt": ""
+   },
+   {
+    "src": "https://thesamaya.com/lumonata-content/themes/samaya/assets/images/youtube-header.svg",
+    "w": 16,
+    "h": 11,
+    "alt": ""
+   },
+   {
+    "src": "https://thesamaya.com/lumonata-content/themes/samaya/assets/images/chse.png",
+    "w": 160,
+    "h": 80,
+    "alt": ""
+   },
+   {
+    "src": "https://thesamaya.com/lumonata-content/themes/samaya/assets/images/scrolldown-arrow.svg",
+    "w": 20,
+    "h": 30,
+    "alt": ""
+   },
+   {
+    "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPnflmwF_jWF4lKqHjyjlwib2BK34Griq9TacrMh1eNFhFIr2u8g",
+    "w": 10,
+    "h": 10,
+    "alt": "Image result for ICON TIME"
+   },
+   {
+    "src": "https://thesamaya.com/lumonata-content/themes/samaya/assets/images/arrow2.svg",
+    "w": 14,
+    "h": 33,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Crimson Text",
+  "headingPx": 34,
+  "headingWeight": "400",
+  "headingTransform": "none",
+  "body": "Nunito Sans",
+  "bodyPx": 20,
+  "mono": [],
+  "ratio": 1.7
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(116, 116, 116)",
+  "link": "rgb(0, 0, 238)",
+  "primaryCta": "rgb(184, 135, 96)"
+ },
+ "surface": {
+  "radii": [],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 36,
+  "cssAnimationRules": 3,
+  "keyframes": 6,
+  "keyframeNames": [
+   "rotation",
+   "rotation",
+   "bounce",
+   "bounce",
+   "shakeAnim",
+   "shake"
+  ],
+  "transitionProps": [
+   "all x12",
+   "opacity x8",
+   "transform x7",
+   "visibility x5"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 3,
+  "libs": [
+   "AOS"
+  ],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 97,
+  "hoverProbe": [
+   {
+    "el": "RESERVE SPA",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "SEND",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 25,
+  "stickyBottom": false
+ }
+}

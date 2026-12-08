@@ -1,0 +1,382 @@
+{
+ "url": "https://www.carsome.id",
+ "slug": "www-carsome-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Jual Beli Mobil Bekas Terpercaya di Indonesia | Carsome",
+ "description": "Jual beli mobil bekas berkualitas, transaksi terpercaya, mudah, dan cepat hanya di Carsome. Temukan ragam model mobil bekas dengan penawaran terbaik di Carsome",
+ "lang": "id-ID",
+ "docHeight": 4538,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "section",
+   "cls": "home-page__header",
+   "top": 70,
+   "height": 427,
+   "heading": "",
+   "words": 1,
+   "images": 10,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 12
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "swiper banner-swiper swiper-container swiper-container-initi",
+   "top": 70,
+   "height": 427,
+   "heading": "",
+   "words": 1,
+   "images": 10,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 10
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "home-page__entrance",
+   "top": 413,
+   "height": 533,
+   "heading": "",
+   "words": 110,
+   "images": 3,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "mod-nav-entrance",
+   "top": 413,
+   "height": 533,
+   "heading": "",
+   "words": 110,
+   "images": 3,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "",
+   "top": 1006,
+   "height": 626,
+   "heading": "Beli Mobil CARSOME Certified",
+   "words": 492,
+   "images": 0,
+   "svgs": 47,
+   "bgImage": false,
+   "cards": 227,
+   "buttons": 32
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "car-works",
+   "top": 1632,
+   "height": 629,
+   "heading": "Cara Jual & Beli Mobil",
+   "words": 75,
+   "images": 8,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 17,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "",
+   "top": 2261,
+   "height": 702,
+   "heading": "",
+   "words": 495,
+   "images": 0,
+   "svgs": 77,
+   "bgImage": false,
+   "cards": 150,
+   "buttons": 77
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "",
+   "top": 2963,
+   "height": 509,
+   "heading": "FAQ",
+   "words": 53,
+   "images": 0,
+   "svgs": 4,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 4
+  },
+  {
+   "i": 8,
+   "tag": "section",
+   "cls": "internal-links-section",
+   "top": 3472,
+   "height": 521,
+   "heading": "",
+   "words": 59,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h3",
+   "text": "Beli Mobil CARSOME Certified",
+   "px": 26
+  },
+  {
+   "tag": "h3",
+   "text": "Cara Jual & Beli Mobil",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "FAQ",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Unduh Aplikasi",
+   "px": 14
+  }
+ ],
+ "nav": [],
+ "ctas": [
+  {
+   "text": "Mulai Disini",
+   "bg": "rgb(255, 197, 1)",
+   "color": "rgb(23, 53, 89)",
+   "radius": "4px",
+   "h": 48,
+   "above": true
+  }
+ ],
+ "prices": [
+  "Rp 150,00 jt",
+  "Rp 250,00 jt",
+  "Rp 350,00 jt",
+  "Rp5.000.000",
+  "Rp3,32 Jt",
+  "Rp 223.000.000",
+  "Rp 229.000.000",
+  "Rp3,38 Jt",
+  "Rp 227.000.000",
+  "Rp 233.000.000",
+  "Rp3,54 Jt",
+  "Rp 238.000.000",
+  "Rp 245.000.000",
+  "Rp3,30 Jt",
+  "Rp 222.000.000",
+  "Rp 228.000.000",
+  "Rp3,36 Jt",
+  "Rp 226.000.000",
+  "Rp 232.000.000",
+  "Rp4,30 Jt"
+ ],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "text",
+     "name": "",
+     "ph": "Pilih Merek Mobil",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "",
+     "ph": "Pilih Model Mobil",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": ""
+  }
+ ],
+ "images": {
+  "count": 20,
+  "withAlt": 3,
+  "lazy": 12,
+  "svgInline": 148,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://b2c-cdn.carsome.id/cdn-cgi/image/format=auto,quality=60,width=1366/Consumer/WEB_BANNER_MUAT_BANYAK_MENANG_BANYAK_0469b11ca3.png",
+    "w": 1280,
+    "h": 426,
+    "alt": ""
+   },
+   {
+    "src": "https://b2c-cdn.carsome.id/cdn-cgi/image/format=auto,quality=60,width=1366/Consumer/WEB_BANNER_DP_RINGAN_NOVEMBER_c96a3408cc.png",
+    "w": 1280,
+    "h": 426,
+    "alt": ""
+   },
+   {
+    "src": "https://b2c-cdn.carsome.id/cdn-cgi/image/format=auto,quality=60,width=1366/Consumer/Homepage_Go_To_a3b663f01c.jpg",
+    "w": 1280,
+    "h": 426,
+    "alt": ""
+   },
+   {
+    "src": "https://b2c-cdn.carsome.id/cdn-cgi/image/format=auto,quality=60,width=1366/Consumer/Homepage_Trade_in_2025_f0d811486d.jpg",
+    "w": 1280,
+    "h": 426,
+    "alt": ""
+   },
+   {
+    "src": "https://b2c-cdn.carsome.id/cdn-cgi/image/format=auto,quality=60,width=1366/Consumer/Homepage_New_Stock_30661da3b5.jpg",
+    "w": 1280,
+    "h": 426,
+    "alt": ""
+   },
+   {
+    "src": "https://b2c-cdn.carsome.id/cdn-cgi/image/format=auto,quality=60,width=1366/Consumer/Web_Banner_Otoklix_6b19ba6f23.jpg",
+    "w": 1280,
+    "h": 426,
+    "alt": ""
+   },
+   {
+    "src": "https://b2c-cdn.carsome.id/cdn-cgi/image/format=auto,quality=60,width=1366/Consumer/WEB_BANNER_CARSOME_AT_ROTARY_1f18a31220.jpg",
+    "w": 1280,
+    "h": 426,
+    "alt": ""
+   },
+   {
+    "src": "https://b2c-cdn.carsome.id/cdn-cgi/image/format=auto,quality=60,width=1366/Consumer/Web_Banner_1_Juta_Nov_444ab8568d.jpg",
+    "w": 1280,
+    "h": 426,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Roboto",
+  "headingPx": 50,
+  "headingWeight": "700",
+  "headingTransform": "none",
+  "body": "Roboto",
+  "bodyPx": 16,
+  "mono": [
+   "Roboto"
+  ],
+  "ratio": 3.1
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(236, 243, 249)",
+  "primaryCta": "rgb(255, 197, 1)"
+ },
+ "surface": {
+  "radii": [
+   "4px x19",
+   "2px x8",
+   "0px 0px 4px 4px x8",
+   "0px 0px 0px 16px x1"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0.1) 0px 0px 8px 0px x9"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 168,
+  "cssAnimationRules": 34,
+  "keyframes": 64,
+  "keyframeNames": [
+   "v-shake",
+   "v-shake",
+   "progress-circular-dash",
+   "progress-circular-dash",
+   "progress-circular-rotate",
+   "progress-circular-rotate",
+   "swiper-preloader-spin",
+   "swiper-preloader-spin",
+   "fadeIn",
+   "fadeIn",
+   "heart-burst",
+   "heart-burst"
+  ],
+  "transitionProps": [
+   "all x65",
+   "transform x30",
+   "opacity x24",
+   "inherit x18"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "DIV.swiper-button-next banner-next",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "DIV.swiper-button-prev banner-prev",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Mulai Disini",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "<< BELI SEKARANG\nLihat Selengkapnya\n1/ 6",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Lihat Selengkapnya\n1/ 6",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "DIV.swiper-lazy swiper-loading-bac",
+    "changes": {},
+    "transition": "opacity"
+   },
+   {
+    "el": "Lihat Selengkapnya",
+    "changes": {},
+    "transition": "opacity"
+   },
+   {
+    "el": "2022 Honda\n\nWR-V RS SENSING 1.5\n\n55.104 ",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 17,
+  "stickyBottom": false
+ }
+}

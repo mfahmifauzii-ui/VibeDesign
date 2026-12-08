@@ -1,0 +1,417 @@
+{
+ "url": "https://fore.coffee",
+ "slug": "fore-coffee",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Home - Fore Coffee",
+ "description": "",
+ "lang": "en-US",
+ "docHeight": 6148,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "cshero-header cs-header-custom",
+   "top": 0,
+   "height": 90,
+   "heading": "",
+   "words": 16,
+   "images": 9,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 12,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "content-section2-fore",
+   "top": 942,
+   "height": 252,
+   "heading": "",
+   "words": 49,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "content-section2-fore",
+   "top": 1214,
+   "height": 295,
+   "heading": "",
+   "words": 45,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "div",
+   "cls": "content-section-app-top",
+   "top": 2666,
+   "height": 32,
+   "heading": "",
+   "words": 3,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "div",
+   "cls": "font-section-app",
+   "top": 2718,
+   "height": 253,
+   "heading": "",
+   "words": 12,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "div",
+   "cls": "content-section-app",
+   "top": 3010,
+   "height": 64,
+   "heading": "",
+   "words": 9,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "div",
+   "cls": "content-section-app",
+   "top": 3094,
+   "height": 32,
+   "heading": "",
+   "words": 2,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 7,
+   "tag": "footer",
+   "cls": "",
+   "top": 5900,
+   "height": 248,
+   "heading": "",
+   "words": 57,
+   "images": 10,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h3",
+   "text": "Rolin I Pemunda",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Audry Andika",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Albert Kurniawan",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Sumanda Tondang",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Devi Alfilovita",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Nina Sudianto",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Rolin I Pemunda",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Audry Andika",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Albert Kurniawan",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Sumanda Tondang",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Devi Alfilovita",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Nina Sudianto",
+   "px": 18
+  }
+ ],
+ "nav": [
+  "Download App",
+  "EN",
+  "ID",
+  "About",
+  "Menu",
+  "Store",
+  "Investors",
+  "GCG",
+  "Collaboration",
+  "News",
+  "Career",
+  "Contact Us",
+  "EN"
+ ],
+ "ctas": [
+  {
+   "text": "Visit",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "0px",
+   "h": 26,
+   "above": true
+  },
+  {
+   "text": "Visit",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(118, 91, 81)",
+   "radius": "100px",
+   "h": 24,
+   "above": true
+  },
+  {
+   "text": "Selengkapnya",
+   "bg": "rgb(0, 96, 65)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "100px",
+   "h": 57,
+   "above": false
+  },
+  {
+   "text": "Selengkapnya",
+   "bg": "rgb(0, 96, 65)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "100px",
+   "h": 57,
+   "above": false
+  }
+ ],
+ "prices": [
+  "IDR 1.6"
+ ],
+ "forms": [],
+ "images": {
+  "count": 58,
+  "withAlt": 25,
+  "lazy": 16,
+  "svgInline": 20,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://fore.coffee/wp-content/uploads/2014/12/Logo-2.png",
+    "w": 100,
+    "h": 50,
+    "alt": "Fore Coffee"
+   },
+   {
+    "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAALCAMAAABBPP0LAAAATlBMVEXnAADrBATiAADYAAD5zMz6+Pj5uLj1iIj2paXyamrwYmLuWFjsTk7KAADzc3PrQU",
+    "w": 16,
+    "h": 11,
+    "alt": "SG"
+   },
+   {
+    "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAALCAMAAABBPP0LAAAARVBMVEXfAgDPAADskYrvh4Dsd27qa2PoYVi9AADmV03kTULiQzfeMyf2vrryq6ftoJvMGA",
+    "w": 16,
+    "h": 11,
+    "alt": "ID"
+   },
+   {
+    "src": "https://fore.coffee/wp-content/uploads/2023/08/Group-1321314173-3.png.webp",
+    "w": 570,
+    "h": 597,
+    "alt": ""
+   },
+   {
+    "src": "https://fore.coffee/wp-content/uploads/2023/09/web2-768x735.png.webp",
+    "w": 570,
+    "h": 546,
+    "alt": ""
+   },
+   {
+    "src": "https://fore.coffee/wp-content/uploads/2023/07/Blur.png.webp",
+    "w": 609,
+    "h": 392,
+    "alt": ""
+   },
+   {
+    "src": "https://fore.coffee/wp-content/uploads/2026/11/Website-Banner-EN-1-scaled.jpg.webp",
+    "w": 278,
+    "h": 255,
+    "alt": ""
+   },
+   {
+    "src": "https://fore.coffee/wp-content/uploads/2026/10/Artikel-website-banner-1.jpg.webp",
+    "w": 278,
+    "h": 255,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "",
+  "headingPx": 0,
+  "headingWeight": "",
+  "headingTransform": "",
+  "body": "Plus Jakarta Sans",
+  "bodyPx": 90,
+  "mono": [],
+  "ratio": 0
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(136, 136, 136)",
+  "link": "rgb(51, 51, 51)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "60px x14",
+   "50% x7",
+   "20px 20px 0px 0px x4",
+   "100px x3"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0) 0px 0px 0px 0px inset x3",
+   "rgba(0, 0, 0, 0.16) 0px 7px 20px 0px x2"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 124,
+  "cssAnimationRules": 25,
+  "keyframes": 61,
+  "keyframeNames": [
+   "sbi-sk-scaleout",
+   "sbi-sk-scaleout",
+   "fa-spin",
+   "fa-spin",
+   "overlay-menu__fade-in-animation",
+   "rev-ani-mouse",
+   "tp-rotateplane",
+   "tp-scaleout",
+   "tp-bouncedelay",
+   "tp-rotate",
+   "tp-bounce",
+   "progress-bar-stripes"
+  ],
+  "transitionProps": [
+   "all x56",
+   "opacity x30",
+   "transform x14",
+   "background-color x7"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 2,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 1,
+  "hoverProbe": [
+   {
+    "el": "Something new from us! Enjoy a new exper",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Visit",
+    "changes": {},
+    "transition": "0.5s ease-out"
+   },
+   {
+    "el": "BUTTON.",
+    "changes": {},
+    "transition": "0.5s ease-out"
+   },
+   {
+    "el": "Selengkapnya",
+    "changes": {
+     "backgroundColor": [
+      "rgb(0, 96, 65)",
+      "rgb(255, 255, 255)"
+     ],
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(0, 96, 65)"
+     ],
+     "borderColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(0, 96, 65)"
+     ]
+    },
+    "transition": "0.3s linear"
+   },
+   {
+    "el": "Important Notice: Unofficial Websites No",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Fore Takes Remedial Action and Strengthe",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "FORE Records IDR 1.6 Trillion Revenue, w",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Strengthening ESG Through High-Impact Pr",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 13,
+  "stickyBottom": true
+ }
+}

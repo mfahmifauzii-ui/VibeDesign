@@ -1,0 +1,418 @@
+{
+ "url": "https://waerebo.id",
+ "slug": "waerebo-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "WaeRebo.id",
+ "description": "Desa Wisata Adat Manggarai",
+ "lang": "en-US",
+ "docHeight": 10043,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "article",
+   "cls": "post-44 post type-post status-publish format-standard has-po",
+   "top": 90,
+   "height": 960,
+   "heading": "Panduan Lengkap Wisata ke Wae Rebo Flores untuk Pemula",
+   "words": 88,
+   "images": 1,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 1,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "article",
+   "cls": "post-42 post type-post status-publish format-standard has-po",
+   "top": 1070,
+   "height": 960,
+   "heading": "Bagaimana Masyarakat Wae Rebo Menjaga Warisan Leluhur?",
+   "words": 83,
+   "images": 1,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 1,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "article",
+   "cls": "post-40 post type-post status-publish format-standard has-po",
+   "top": 2051,
+   "height": 960,
+   "heading": "Mengenal Jalur Denge-Wae Rebo: Trekking Menuju Kampung di Atas Awan",
+   "words": 89,
+   "images": 1,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 1,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "article",
+   "cls": "post-37 post type-post status-publish format-standard has-po",
+   "top": 3031,
+   "height": 960,
+   "heading": "Panduan Trekking Menuju Wae Rebo: Rute, Durasi, dan Persiapan",
+   "words": 87,
+   "images": 1,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 1,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "article",
+   "cls": "post-34 post type-post status-publish format-standard has-po",
+   "top": 4012,
+   "height": 960,
+   "heading": "Oleh-Oleh dari Wae Rebo yang Bisa Dibawa Pulang",
+   "words": 86,
+   "images": 1,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 1,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "article",
+   "cls": "post-32 post type-post status-publish format-standard has-po",
+   "top": 4992,
+   "height": 960,
+   "heading": "Mengenal Kopi Wae Rebo dari Pegunungan Flores dan Cerita di Baliknya",
+   "words": 89,
+   "images": 1,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 1,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "article",
+   "cls": "post-29 post type-post status-publish format-standard has-po",
+   "top": 5973,
+   "height": 960,
+   "heading": "Mengapa Penti Dilaksanakan Setiap Tahun di Wae Rebo?",
+   "words": 87,
+   "images": 1,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 1,
+   "buttons": 0
+  },
+  {
+   "i": 7,
+   "tag": "article",
+   "cls": "post-26 post type-post status-publish format-standard has-po",
+   "top": 6953,
+   "height": 960,
+   "heading": "Mengenal Upacara Penti Wae Rebo, Ritual Syukur Masyarakat Manggarai",
+   "words": 87,
+   "images": 1,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 1,
+   "buttons": 0
+  },
+  {
+   "i": 8,
+   "tag": "article",
+   "cls": "post-23 post type-post status-publish format-standard has-po",
+   "top": 7934,
+   "height": 960,
+   "heading": "Mengapa Wae Rebo Memiliki Tujuh Mbaru Niang? Ini Maknanya",
+   "words": 87,
+   "images": 1,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 1,
+   "buttons": 0
+  },
+  {
+   "i": 9,
+   "tag": "article",
+   "cls": "post-21 post type-post status-publish format-standard has-po",
+   "top": 8914,
+   "height": 960,
+   "heading": "Mbaru Niang, Rumah Adat Ikonik Wae Rebo dan Filosofinya",
+   "words": 87,
+   "images": 1,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 1,
+   "buttons": 0
+  },
+  {
+   "i": 10,
+   "tag": "nav",
+   "cls": "paging-navigation",
+   "top": 9895,
+   "height": 66,
+   "heading": "",
+   "words": 6,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "WaeRebo.id",
+   "px": 25
+  },
+  {
+   "tag": "h2",
+   "text": "Panduan Lengkap Wisata ke Wae Rebo Flores untuk Pemula",
+   "px": 35
+  },
+  {
+   "tag": "h2",
+   "text": "Bagaimana Masyarakat Wae Rebo Menjaga Warisan Leluhur?",
+   "px": 35
+  },
+  {
+   "tag": "h2",
+   "text": "Mengenal Jalur Denge-Wae Rebo: Trekking Menuju Kampung di Atas Awan",
+   "px": 35
+  },
+  {
+   "tag": "h2",
+   "text": "Panduan Trekking Menuju Wae Rebo: Rute, Durasi, dan Persiapan",
+   "px": 35
+  },
+  {
+   "tag": "h2",
+   "text": "Oleh-Oleh dari Wae Rebo yang Bisa Dibawa Pulang",
+   "px": 35
+  },
+  {
+   "tag": "h2",
+   "text": "Mengenal Kopi Wae Rebo dari Pegunungan Flores dan Cerita di Baliknya",
+   "px": 35
+  },
+  {
+   "tag": "h2",
+   "text": "Mengapa Penti Dilaksanakan Setiap Tahun di Wae Rebo?",
+   "px": 35
+  },
+  {
+   "tag": "h2",
+   "text": "Mengenal Upacara Penti Wae Rebo, Ritual Syukur Masyarakat Manggarai",
+   "px": 35
+  },
+  {
+   "tag": "h2",
+   "text": "Mengapa Wae Rebo Memiliki Tujuh Mbaru Niang? Ini Maknanya",
+   "px": 35
+  },
+  {
+   "tag": "h2",
+   "text": "Mbaru Niang, Rumah Adat Ikonik Wae Rebo dan Filosofinya",
+   "px": 35
+  },
+  {
+   "tag": "h2",
+   "text": "Recent Posts",
+   "px": 35
+  }
+ ],
+ "nav": [
+  "WaeRebo.id",
+  "Panduan Lengkap Wisata ke Wae Rebo Flore",
+  "Admin",
+  "Bagaimana Masyarakat Wae Rebo Menjaga Wa",
+  "Admin",
+  "Mengenal Jalur Denge-Wae Rebo: Trekking ",
+  "Admin",
+  "Panduan Trekking Menuju Wae Rebo: Rute, ",
+  "Admin",
+  "Oleh-Oleh dari Wae Rebo yang Bisa Dibawa",
+  "Admin",
+  "Mengenal Kopi Wae Rebo dari Pegunungan F",
+  "Admin",
+  "Mengapa Penti Dilaksanakan Setiap Tahun "
+ ],
+ "ctas": [
+  {
+   "text": "Search",
+   "bg": "rgb(50, 55, 60)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 52,
+   "above": true
+  }
+ ],
+ "prices": [],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "search",
+     "name": "s",
+     "ph": "",
+     "label": "Search",
+     "inputmode": "",
+     "required": true
+    }
+   ],
+   "action": "https://www.waerebo.id/"
+  }
+ ],
+ "images": {
+  "count": 10,
+  "withAlt": 10,
+  "lazy": 7,
+  "svgInline": 25,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://www.waerebo.id/wp-content/uploads/2026/06/Panduan-Wisata-ke-Wae-Rebo-Flores.webp",
+    "w": 740,
+    "h": 493,
+    "alt": "Panduan Lengkap Wisata ke Wae Rebo Flores untuk Pemula"
+   },
+   {
+    "src": "https://www.waerebo.id/wp-content/uploads/2026/06/Masyarakat-Wae-Rebo-Menjaga-Warisan-Leluhur.webp",
+    "w": 740,
+    "h": 493,
+    "alt": "Bagaimana Masyarakat Wae Rebo Menjaga Warisan Leluhur?"
+   },
+   {
+    "src": "https://www.waerebo.id/wp-content/uploads/2026/06/Mengenal-Jalur-Denge-Wae-Rebo.webp",
+    "w": 740,
+    "h": 493,
+    "alt": "Mengenal Jalur Denge-Wae Rebo: Trekking Menuju Kampung di Atas Awan"
+   },
+   {
+    "src": "https://www.waerebo.id/wp-content/uploads/2026/06/Panduan-Trekking-Menuju-Wae-Rebo.webp",
+    "w": 740,
+    "h": 493,
+    "alt": "Panduan Trekking Menuju Wae Rebo: Rute, Durasi, dan Persiapan"
+   },
+   {
+    "src": "https://www.waerebo.id/wp-content/uploads/2026/06/Oleh-Oleh-Wae-Rebo.webp",
+    "w": 740,
+    "h": 493,
+    "alt": "Oleh-Oleh dari Wae Rebo yang Bisa Dibawa Pulang"
+   },
+   {
+    "src": "https://www.waerebo.id/wp-content/uploads/2026/06/Kopi-Wae-Rebo.webp",
+    "w": 740,
+    "h": 493,
+    "alt": "Mengenal Kopi Wae Rebo dari Pegunungan Flores dan Cerita di Baliknya"
+   },
+   {
+    "src": "https://www.waerebo.id/wp-content/uploads/2026/06/Penti-Dilaksanakan-Setiap-Tahun.webp",
+    "w": 740,
+    "h": 493,
+    "alt": "Mengapa Penti Dilaksanakan Setiap Tahun di Wae Rebo?"
+   },
+   {
+    "src": "https://www.waerebo.id/wp-content/uploads/2026/06/Upacara-Penti-Wae-Rebo.webp",
+    "w": 740,
+    "h": 493,
+    "alt": "Mengenal Upacara Penti Wae Rebo, Ritual Syukur Masyarakat Manggarai"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "-apple-system",
+  "headingPx": 25,
+  "headingWeight": "700",
+  "headingTransform": "none",
+  "body": "-apple-system",
+  "bodyPx": 17,
+  "mono": [
+   "-apple-system"
+  ],
+  "ratio": 1.5
+ },
+ "colors": {
+  "bodyBg": "rgb(247, 248, 249)",
+  "bodyText": "rgb(34, 34, 34)",
+  "link": "rgb(30, 115, 190)",
+  "primaryCta": "rgb(50, 55, 60)"
+ },
+ "surface": {
+  "radii": [],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 5,
+  "cssAnimationRules": 1,
+  "keyframes": 1,
+  "keyframeNames": [
+   "cmplz-fadein"
+  ],
+  "transitionProps": [
+   "all x2",
+   "width x1",
+   "color x1",
+   "background-color x1"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "Panduan Lengkap Wisata ke Wae Rebo Flore",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Admin",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Bagaimana Masyarakat Wae Rebo Menjaga Wa",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Mengenal Jalur Denge-Wae Rebo: Trekking ",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Panduan Trekking Menuju Wae Rebo: Rute, ",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Oleh-Oleh dari Wae Rebo yang Bisa Dibawa",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Mengenal Kopi Wae Rebo dari Pegunungan F",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Mengapa Penti Dilaksanakan Setiap Tahun ",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 25,
+  "stickyBottom": false
+ }
+}

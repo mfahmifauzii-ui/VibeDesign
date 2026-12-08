@@ -1,0 +1,1034 @@
+{
+ "url": "https://www.indiamart.com",
+ "slug": "www-indiamart-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "IndiaMART - Indian Manufacturers Suppliers Exporters Directory, India Exporter Manufacturer",
+ "description": "IndiaMART.com is India's largest online marketplace that assists manufacturers, suppliers & exporters to trade with each other at a common, reliable & transparent platform. Largest free online business directory & yellow page with listing of 1,945,000 Indian & International companies. Find here quality products, trade leads, manufacturers, suppliers, exporters & international buyers.",
+ "lang": "en",
+ "docHeight": 10748,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "im-header-toolbar w-full h-full flex items-center gap-0 sm:g",
+   "top": 0,
+   "height": 56,
+   "heading": "",
+   "words": 11,
+   "images": 1,
+   "svgs": 3,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 6
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "im-header-search-strip min-w-0 flex items-center px-2 sm:px-",
+   "top": 7,
+   "height": 42,
+   "heading": "",
+   "words": 2,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "im-header-city-slot relative sm:flex items-stretch",
+   "top": 7,
+   "height": 42,
+   "heading": "",
+   "words": 2,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "im-header-search-shell flex items-center relative overflow-v",
+   "top": 7,
+   "height": 42,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "im-header-top-nav-item shrink-0",
+   "top": 6,
+   "height": 44,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "im-header-top-nav-item im-header-nav-sell shrink-0",
+   "top": 6,
+   "height": 44,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "im-header-top-nav-item im-header-nav-help relative !hidden s",
+   "top": 6,
+   "height": 44,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "im-header-top-nav-item im-header-nav-message shrink-0 relati",
+   "top": 6,
+   "height": 44,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 8,
+   "tag": "section",
+   "cls": "im-header-top-nav-item relative",
+   "top": 6,
+   "height": 44,
+   "heading": "",
+   "words": 2,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 9,
+   "tag": "section",
+   "cls": "trending-panel",
+   "top": 296,
+   "height": 529,
+   "heading": "Trending on IndiaMART",
+   "words": 49,
+   "images": 18,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 54,
+   "buttons": 0
+  },
+  {
+   "i": 10,
+   "tag": "header",
+   "cls": "trending-panel-header",
+   "top": 320,
+   "height": 24,
+   "heading": "Trending on IndiaMART",
+   "words": 3,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 11,
+   "tag": "section",
+   "cls": "explore-section",
+   "top": 825,
+   "height": 8465,
+   "heading": "Explore by Industry",
+   "words": 530,
+   "images": 122,
+   "svgs": 18,
+   "bgImage": false,
+   "cards": 382,
+   "buttons": 1
+  },
+  {
+   "i": 12,
+   "tag": "header",
+   "cls": "explore-section-header",
+   "top": 841,
+   "height": 31,
+   "heading": "Explore by Industry",
+   "words": 3,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 13,
+   "tag": "header",
+   "cls": "explore-header",
+   "top": 880,
+   "height": 48,
+   "heading": "Automobile, Parts & Spares",
+   "words": 4,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 14,
+   "tag": "header",
+   "cls": "explore-header",
+   "top": 1217,
+   "height": 48,
+   "heading": "Housewares & Supplies",
+   "words": 3,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 15,
+   "tag": "header",
+   "cls": "explore-header",
+   "top": 1544,
+   "height": 48,
+   "heading": "Handicrafts & Decoratives",
+   "words": 3,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 16,
+   "tag": "header",
+   "cls": "explore-header",
+   "top": 2175,
+   "height": 48,
+   "heading": "Apparel & Garments",
+   "words": 3,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 17,
+   "tag": "header",
+   "cls": "explore-header",
+   "top": 2512,
+   "height": 48,
+   "heading": "Financial & Legal Services",
+   "words": 4,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 18,
+   "tag": "header",
+   "cls": "explore-header",
+   "top": 2849,
+   "height": 48,
+   "heading": "Industrial Supplies",
+   "words": 2,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 19,
+   "tag": "header",
+   "cls": "explore-header",
+   "top": 3714,
+   "height": 48,
+   "heading": "Packaging Machines & Goods",
+   "words": 4,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 20,
+   "tag": "header",
+   "cls": "explore-header",
+   "top": 4051,
+   "height": 48,
+   "heading": "Chemicals, Dyes & Solvents",
+   "words": 4,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 21,
+   "tag": "header",
+   "cls": "explore-header",
+   "top": 4388,
+   "height": 48,
+   "heading": "Building & Construction",
+   "words": 3,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 22,
+   "tag": "header",
+   "cls": "explore-header",
+   "top": 4893,
+   "height": 48,
+   "heading": "Cosmetics & Personal Care",
+   "words": 4,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 23,
+   "tag": "header",
+   "cls": "explore-header",
+   "top": 5230,
+   "height": 48,
+   "heading": "Kitchen Utensils & Appliances",
+   "words": 4,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 24,
+   "tag": "header",
+   "cls": "explore-header",
+   "top": 5567,
+   "height": 48,
+   "heading": "Architecture & Interiors",
+   "words": 3,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 25,
+   "tag": "header",
+   "cls": "explore-header",
+   "top": 6246,
+   "height": 48,
+   "heading": "Industrial Plants & Machinery",
+   "words": 4,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 26,
+   "tag": "header",
+   "cls": "explore-header",
+   "top": 6583,
+   "height": 48,
+   "heading": "Consumer Electronics",
+   "words": 2,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 27,
+   "tag": "header",
+   "cls": "explore-header",
+   "top": 6920,
+   "height": 48,
+   "heading": "Electrical Equipment",
+   "words": 2,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 28,
+   "tag": "header",
+   "cls": "explore-header",
+   "top": 7542,
+   "height": 48,
+   "heading": "Handicrafts & Decoratives",
+   "words": 3,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 29,
+   "tag": "header",
+   "cls": "explore-header",
+   "top": 7879,
+   "height": 48,
+   "heading": "Furniture & Supplies",
+   "words": 3,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 30,
+   "tag": "header",
+   "cls": "explore-header",
+   "top": 8216,
+   "height": 48,
+   "heading": "Agriculture & Farming",
+   "words": 3,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 31,
+   "tag": "header",
+   "cls": "explore-header",
+   "top": 8553,
+   "height": 48,
+   "heading": "Food & Beverages",
+   "words": 3,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 32,
+   "tag": "header",
+   "cls": "explore-header",
+   "top": 8880,
+   "height": 48,
+   "heading": "Gems, Jewelry & Astrology",
+   "words": 4,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 33,
+   "tag": "section",
+   "cls": "trending-section reveal reveal-visible",
+   "top": 9467,
+   "height": 249,
+   "heading": "IndiaMART in Hindi",
+   "words": 29,
+   "images": 8,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 24,
+   "buttons": 0
+  },
+  {
+   "i": 34,
+   "tag": "header",
+   "cls": "trending-header",
+   "top": 9483,
+   "height": 25,
+   "heading": "IndiaMART in Hindi",
+   "words": 6,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 35,
+   "tag": "section",
+   "cls": "top-cities-section reveal reveal-visible",
+   "top": 9960,
+   "height": 296,
+   "heading": "Find Suppliers from Top Cities",
+   "words": 15,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 10,
+   "buttons": 0
+  },
+  {
+   "i": 36,
+   "tag": "header",
+   "cls": "top-cities-header",
+   "top": 9984,
+   "height": 22,
+   "heading": "Find Suppliers from Top Cities",
+   "words": 5,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 37,
+   "tag": "svg",
+   "cls": "[object SVGAnimatedString]",
+   "top": 9984,
+   "height": 22,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 38,
+   "tag": "footer",
+   "cls": "bg-[#0f172a] text-white py-12 px-6 md:px-12 font-sans",
+   "top": 10291,
+   "height": 441,
+   "heading": "",
+   "words": 112,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 27,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "India's Largest Online B2B Marketplace",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Trending on IndiaMART",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Explore by Industry",
+   "px": 26
+  },
+  {
+   "tag": "h3",
+   "text": "Automobile, Parts & Spares",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Housewares & Supplies",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Handicrafts & Decoratives",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Find Products Instantly",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Apparel & Garments",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Financial & Legal Services",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Industrial Supplies",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Join IndiaMART Videos",
+   "px": 26
+  },
+  {
+   "tag": "h3",
+   "text": "Packaging Machines & Goods",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Chemicals, Dyes & Solvents",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Building & Construction",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Find the Verified Suppliers",
+   "px": 26
+  },
+  {
+   "tag": "h3",
+   "text": "Cosmetics & Personal Care",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Kitchen Utensils & Appliances",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Architecture & Interiors",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Get a free listing in 3 simple steps",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Industrial Plants & Machinery",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Consumer Electronics",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Electrical Equipment",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Accounting Software for Small & Medium Businesses in India",
+   "px": 22
+  },
+  {
+   "tag": "h3",
+   "text": "Handicrafts & Decoratives",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Furniture & Supplies",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Agriculture & Farming",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Food & Beverages",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Gems, Jewelry & Astrology",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Tell us what you need",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "IndiaMART in Hindi",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "भारत का अपना B2B मार्केटप्लेस",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Find Suppliers from Top Cities",
+   "px": 18
+  }
+ ],
+ "nav": [
+  "Get Best Price",
+  "Exporters",
+  "Sell",
+  "Help",
+  "Automobile, Parts & Spares",
+  "Housewares & Supplies",
+  "Handicrafts & Decoratives",
+  "Apparel & Garments",
+  "Financial & Legal Services",
+  "Industrial Supplies",
+  "Packaging Machines & Goods",
+  "Chemicals, Dyes & Solvents"
+ ],
+ "ctas": [
+  {
+   "text": "All India",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(22, 26, 34)",
+   "radius": "8px",
+   "h": 42,
+   "above": true
+  },
+  {
+   "text": "Get Best Price",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(29, 132, 128)",
+   "radius": "8px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "Messages",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(75, 85, 99)",
+   "radius": "8px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "Sign In",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(75, 85, 99)",
+   "radius": "4px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "Start Selling",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(26, 158, 86)",
+   "radius": "999px",
+   "h": 43,
+   "above": true
+  },
+  {
+   "text": "SEARCH",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(46, 49, 146)",
+   "radius": "8px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "Get Quotes",
+   "bg": "rgb(29, 132, 128)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 44,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "text",
+     "name": "ss",
+     "ph": "Enter product / service to search",
+     "label": "Search product or service",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "https://dir.indiamart.com/search.mp?"
+  },
+  {
+   "fields": [
+    {
+     "type": "text",
+     "name": "rfq-caas-card-input",
+     "ph": "What are you looking for?",
+     "label": "What are you looking for?",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": ""
+  }
+ ],
+ "images": {
+  "count": 149,
+  "withAlt": 149,
+  "lazy": 146,
+  "svgInline": 35,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://seller.imimg.com/blalert_images/bl_mail_logo-min.png",
+    "w": 151,
+    "h": 32,
+    "alt": "IndiaMART"
+   },
+   {
+    "src": "https://5.imimg.com/data5/GLADMIN/Default/2022/5/WG/MY/YH/81953/electric-scooter-500x500.jpg",
+    "w": 56,
+    "h": 56,
+    "alt": "Electric Scooter"
+   },
+   {
+    "src": "https://4.imimg.com/data4/CY/FQ/GLADMIN-2/aromatic-incense-sticks-500x500.jpg",
+    "w": 56,
+    "h": 56,
+    "alt": "Aromatic Incense Sticks"
+   },
+   {
+    "src": "https://5.imimg.com/data5/UH/BP/CH/GLADMIN-68087/kamdhenu-cow-and-calf-statue-500x500.jpg",
+    "w": 56,
+    "h": 56,
+    "alt": "Kamadhenu Cow and Calf Statue"
+   },
+   {
+    "src": "https://3.imimg.com/data3/OV/WN/GLADMIN-6744/dupion-silk-500x500.jpg",
+    "w": 56,
+    "h": 56,
+    "alt": "Dupion Silk"
+   },
+   {
+    "src": "https://3.imimg.com/data3/OL/YK/GLADMIN-142202/income-tax-consultant-500x500.jpg",
+    "w": 56,
+    "h": 56,
+    "alt": "Income Tax Consultant"
+   },
+   {
+    "src": "https://3.imimg.com/data3/GM/RH/MY-2/air-hose-500x500.jpg",
+    "w": 56,
+    "h": 56,
+    "alt": "Air Hose Pipe"
+   },
+   {
+    "src": "https://3.imimg.com/data3/GJ/RE/GLADMIN-1205/printed-labels-500x500.jpg",
+    "w": 56,
+    "h": 56,
+    "alt": "Printed Labels"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Inter",
+  "headingPx": 32,
+  "headingWeight": "700",
+  "headingTransform": "none",
+  "body": "Roboto",
+  "bodyPx": 14,
+  "mono": [
+   "Inter"
+  ],
+  "ratio": 2.3
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(51, 51, 51)",
+  "link": "rgb(255, 255, 255)",
+  "primaryCta": "rgb(255, 255, 255)"
+ },
+ "surface": {
+  "radii": [
+   "12px x60",
+   "50% x18",
+   "8px x4",
+   "4px x4"
+  ],
+  "shadows": [
+   "rgba(22, 24, 29, 0.06) 0px 1px 3px 0px x36",
+   "rgba(0, 0, 0, 0.12) 0px 1px 10px 0px x2",
+   "rgba(22, 24, 29, 0.08) 0px 4px 12px -2px x1",
+   "rgba(22, 24, 29, 0.12) 0px 12px 32px -4px x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 0,
+  "cssAnimationRules": 1,
+  "keyframes": 2,
+  "keyframeNames": [
+   "spin",
+   "spin"
+  ],
+  "transitionProps": [],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 4,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 22,
+  "hoverProbe": [
+   {
+    "el": "All India",
+    "changes": {},
+    "transition": "0.15s cubic-bezier(0.4, 0, 0.2, 1)"
+   },
+   {
+    "el": "BUTTON.im-header-search-submit cp fle",
+    "changes": {
+     "backgroundColor": [
+      "rgb(29, 132, 128)",
+      "rgb(26, 120, 115)"
+     ]
+    },
+    "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0."
+   },
+   {
+    "el": "Get Best Price",
+    "changes": {
+     "boxShadow": [
+      "rgba(0, 0, 0, 0.12) 0px 1px 10px 0px",
+      "rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.06) 0px 2px 4px -1px"
+     ],
+     "borderColor": [
+      "rgb(213, 213, 213)",
+      "rgb(0, 128, 117)"
+     ]
+    },
+    "transition": "0.2s"
+   },
+   {
+    "el": "Exporters",
+    "changes": {
+     "color": [
+      "rgb(75, 85, 99)",
+      "rgb(17, 24, 39)"
+     ],
+     "borderColor": [
+      "rgb(75, 85, 99)",
+      "rgb(17, 24, 39)"
+     ]
+    },
+    "transition": "color 0.2s, background-color 0.2s"
+   },
+   {
+    "el": "Sell",
+    "changes": {
+     "color": [
+      "rgb(75, 85, 99)",
+      "rgb(17, 24, 39)"
+     ],
+     "borderColor": [
+      "rgb(75, 85, 99)",
+      "rgb(17, 24, 39)"
+     ]
+    },
+    "transition": "color 0.2s, background-color 0.2s"
+   },
+   {
+    "el": "Help",
+    "changes": {
+     "color": [
+      "rgb(75, 85, 99)",
+      "rgb(17, 24, 39)"
+     ],
+     "borderColor": [
+      "rgb(75, 85, 99)",
+      "rgb(17, 24, 39)"
+     ]
+    },
+    "transition": "color 0.2s, background-color 0.2s"
+   },
+   {
+    "el": "Messages",
+    "changes": {
+     "color": [
+      "rgb(75, 85, 99)",
+      "rgb(17, 24, 39)"
+     ],
+     "borderColor": [
+      "rgb(75, 85, 99)",
+      "rgb(17, 24, 39)"
+     ]
+    },
+    "transition": "color 0.2s, background-color 0.2s"
+   },
+   {
+    "el": "Sign In",
+    "changes": {
+     "color": [
+      "rgb(75, 85, 99)",
+      "rgb(17, 24, 39)"
+     ],
+     "borderColor": [
+      "rgb(75, 85, 99)",
+      "rgb(17, 24, 39)"
+     ]
+    },
+    "transition": "color 0.2s, background-color 0.2s"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 24,
+  "stickyBottom": false
+ }
+}

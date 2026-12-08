@@ -1,0 +1,304 @@
+{
+ "url": "https://www.duolingo.com",
+ "slug": "www-duolingo-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Duolingo - Cara belajar terpopuler di dunia",
+ "description": "Kursus yang gratis, seru, dan dan efektif untuk berbagai bahasa dan pengetahuan lainnya. Nikmati pelajaran singkat berbasis sains yang disesuaikan untukmu.\n",
+ "lang": "id",
+ "docHeight": 7694,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "_2huhH",
+   "top": 800,
+   "height": 3681,
+   "heading": "gratis. seru. efektif.",
+   "words": 120,
+   "images": 5,
+   "svgs": 8,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "LlPOq",
+   "top": 4481,
+   "height": 900,
+   "heading": "",
+   "words": 4,
+   "images": 3,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "_3dG3I",
+   "top": 5381,
+   "height": 722,
+   "heading": "duolingo english test",
+   "words": 40,
+   "images": 1,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "F71XF",
+   "top": 6103,
+   "height": 791,
+   "heading": "belajar bahasa dengan duolingo",
+   "words": 5,
+   "images": 1,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Cara paling seru untuk belajar bahasa, catur, dan lainnya!",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "gratis. seru. efektif.",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "didukung ilmu pengetahuan",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "tetap termotivasi",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "pembelajaran yang dipersonalisasi",
+   "px": 48
+  },
+  {
+   "tag": "h1",
+   "text": "belajar kapan pun, di mana pun",
+   "px": 64
+  },
+  {
+   "tag": "h2",
+   "text": "duolingo english test",
+   "px": 48
+  },
+  {
+   "tag": "h1",
+   "text": "belajar bahasa dengan duolingo",
+   "px": 64
+  }
+ ],
+ "nav": [
+  "MULAI",
+  "BAHASA INGGRIS",
+  "CATUR",
+  "BAHASA SPANYOL",
+  "BAHASA PRANCIS",
+  "BAHASA JERMAN",
+  "BAHASA ITALIA",
+  "BAHASA PORTUGIS",
+  "BAHASA JEPANG",
+  "BAHASA KOREA",
+  "BAHASA CHINA (SEDERHANA)"
+ ],
+ "ctas": [
+  {
+   "text": "BAHASA SITUS: BAHASA INDONESIA",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(175, 175, 175)",
+   "radius": "0px",
+   "h": 17,
+   "above": true
+  },
+  {
+   "text": "AKU SUDAH PUNYA AKUN",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(28, 176, 246)",
+   "radius": "12px",
+   "h": 50,
+   "above": true
+  },
+  {
+   "text": "COBA 1 MINGGU GRATIS",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 4, 55)",
+   "radius": "12px",
+   "h": 50,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 13,
+  "withAlt": 2,
+  "lazy": 0,
+  "svgInline": 16,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://d35aaqx5ub95lt.cloudfront.net/images/splash/f92d5f2f7d56636846861c458c0d0b6c.svg",
+    "w": 179,
+    "h": 42,
+    "alt": "Duolingo"
+   },
+   {
+    "src": "https://d35aaqx5ub95lt.cloudfront.net/images/splash/c6eae48dd48246c89e415b89f9e55282.svg",
+    "w": 14,
+    "h": 14,
+    "alt": ""
+   },
+   {
+    "src": "https://d35aaqx5ub95lt.cloudfront.net/vendor/bbe17e16aa4a106032d8e3521eaed13e.svg",
+    "w": 36,
+    "h": 28,
+    "alt": ""
+   },
+   {
+    "src": "https://d35aaqx5ub95lt.cloudfront.net/vendor/c8bad7c09aaf7bc29ddddc50808adb54.svg",
+    "w": 36,
+    "h": 28,
+    "alt": ""
+   },
+   {
+    "src": "https://d35aaqx5ub95lt.cloudfront.net/vendor/59a90a2cedd48b751a8fd22014768fd7.svg",
+    "w": 36,
+    "h": 28,
+    "alt": ""
+   },
+   {
+    "src": "https://d35aaqx5ub95lt.cloudfront.net/vendor/482fda142ee4abd728ebf4ccce5d3307.svg",
+    "w": 36,
+    "h": 28,
+    "alt": ""
+   },
+   {
+    "src": "https://d35aaqx5ub95lt.cloudfront.net/vendor/c71db846ffab7e0a74bc6971e34ad82e.svg",
+    "w": 36,
+    "h": 28,
+    "alt": ""
+   },
+   {
+    "src": "https://d35aaqx5ub95lt.cloudfront.net/vendor/635a09df9323279d39934a991edd4510.svg",
+    "w": 36,
+    "h": 28,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "duolingo-sans",
+  "headingPx": 32,
+  "headingWeight": "700",
+  "headingTransform": "none",
+  "body": "duolingo-sans",
+  "bodyPx": 17,
+  "mono": [],
+  "ratio": 1.9
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(60, 60, 60)",
+  "link": "rgb(0, 0, 238)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "12px x7"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 5,
+  "cssAnimationRules": 1,
+  "keyframes": 1,
+  "keyframeNames": [
+   "onetrust-fade-in"
+  ],
+  "transitionProps": [
+   "background-color x2",
+   "height x1",
+   "width x1",
+   "border-color x1"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 9,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 46,
+  "hoverProbe": [
+   {
+    "el": "A.",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "AKU SUDAH PUNYA AKUN",
+    "changes": {
+     "filter": [
+      "none",
+      "brightness(0.9)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "BAHASA INGGRIS",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "CATUR",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "BAHASA SPANYOL",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "BAHASA PRANCIS",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "BAHASA JERMAN",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "BAHASA ITALIA",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 32,
+  "stickyBottom": false
+ }
+}

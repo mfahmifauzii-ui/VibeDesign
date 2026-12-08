@@ -1,0 +1,706 @@
+{
+ "url": "https://ireappos.com",
+ "slug": "ireappos-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "IREAP POS: APLIKASI KASIR ANDROID, SIMPLE DAN POWERFUL",
+ "description": "Aplikasi kasir android IREAP POS membantu meningkatkan profit, penjualan & efisiensi stok toko Anda dengan analisis akurat, real time online-offline.",
+ "lang": "id-ID",
+ "docHeight": 10381,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "section",
+   "cls": "news-ticker homepage-top2",
+   "top": 171,
+   "height": 54,
+   "heading": "",
+   "words": 89,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "slide-hi-res",
+   "top": 225,
+   "height": 454,
+   "heading": "IREAP POS: APLIKASI KASIR ANDROID & SALESMAN EASY & POWERFUL",
+   "words": 33,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "business-ireap",
+   "top": 719,
+   "height": 496,
+   "heading": "Aplikasi Kasir Android Terbaik Solusi Untuk Multi Cabang, Franchise & Distributor",
+   "words": 42,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 8,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "div",
+   "cls": "stock-system",
+   "top": 1234,
+   "height": 134,
+   "heading": "",
+   "words": 1,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "div",
+   "cls": "gray-bg",
+   "top": 1388,
+   "height": 774,
+   "heading": "iREAP PRO Bantu Pantau Semua Cabang Toko & Salesman Anda dengan Mudah",
+   "words": 12,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "features",
+   "top": 2202,
+   "height": 2006,
+   "heading": "Tingkatkan Laba Anda Dengan Analisa Aktivitas Toko yang Lebih Akurat",
+   "words": 208,
+   "images": 5,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "b",
+   "cls": "",
+   "top": 4208,
+   "height": 6173,
+   "heading": "Mulai Gunakan Aplikasi Kasir Android iREAP Pro Hanya Dalam Beberapa Menit",
+   "words": 976,
+   "images": 43,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 12,
+   "buttons": 27
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "IREAP POS: APLIKASI KASIR ANDROID & SALESMAN EASY & POWERFUL",
+   "px": 28
+  },
+  {
+   "tag": "h2",
+   "text": "Solusi Kasir Terbaik Untuk Bisnis Multi Cabang, Franchise & Distributor",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Aplikasi Kasir Android Terbaik Solusi Untuk Multi Cabang, Franchise & Distributor",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "iREAP PRO Bantu Pantau Semua Cabang Toko & Salesman Anda dengan Mudah",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "Tingkatkan Laba Anda Dengan Analisa Aktivitas Toko yang Lebih Akurat",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "WEB DASHBOARD",
+   "px": 21
+  },
+  {
+   "tag": "h3",
+   "text": "LAPORAN",
+   "px": 21
+  },
+  {
+   "tag": "h2",
+   "text": "Meningkatkan Kontrol Toko Anda",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "TRANSAKSI OFFLINE & ONLINE UNTUK MENDUKUNG KESINAMBUNGAN USAHA",
+   "px": 21
+  },
+  {
+   "tag": "h3",
+   "text": "SINKRONISASI MASTER DATA",
+   "px": 21
+  },
+  {
+   "tag": "h2",
+   "text": "Metode Pembayaran Lengkap Dengan QRIS",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "Manajemen Penyimpanan Data di Cloud",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "Perusahaan / Badan Usaha & Manajemen Toko",
+   "px": 21
+  },
+  {
+   "tag": "h3",
+   "text": "Master Data",
+   "px": 21
+  },
+  {
+   "tag": "h3",
+   "text": "Otorisasi User",
+   "px": 21
+  },
+  {
+   "tag": "h2",
+   "text": "Mulai Gunakan Aplikasi Kasir Android iREAP Pro Hanya Dalam Beberapa Menit",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "Ikuti 5 Langkah Sederhana Ini!",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Download iREAP POS Pro",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Register Dari Perangkat Android Anda",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Masukan Data Master",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Mulai Berjualan",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Check Report",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Perbandingan Fitur iREAP POS LITE vs iREAP POS PRO",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "Hitung Biaya Sesuai Kebutuhan Toko Anda",
+   "px": 26
+  },
+  {
+   "tag": "h2",
+   "text": "Testimonial",
+   "px": 30
+  },
+  {
+   "tag": "h3",
+   "text": "Precious One",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Rakuni",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Kedai Sutan Mangkuto",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "Partner",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "Kontak Kami",
+   "px": 30
+  }
+ ],
+ "nav": [
+  "Sales: +62813-8758-0123",
+  "support@ireappos.com",
+  "Login IREAP Pro",
+  "HOW TO",
+  "FAQ",
+  "BERANDA",
+  "FITUR",
+  "HARGA",
+  "BERITA & TIPS",
+  "ADD-ON APP",
+  "PARTNER"
+ ],
+ "ctas": [
+  {
+   "text": "Go",
+   "bg": "rgb(214, 43, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px 999px 999px 0px",
+   "h": 34,
+   "above": true
+  },
+  {
+   "text": "JADWALKAN DEMO",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(190, 0, 0)",
+   "radius": "25px",
+   "h": 43,
+   "above": true
+  },
+  {
+   "text": "GET STARTED",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(21, 101, 170)",
+   "radius": "0px",
+   "h": 34,
+   "above": false
+  },
+  {
+   "text": "🏪 1 Toko, 1 Mesin Kasir 1 mesin kasir tanpa salesman",
+   "bg": "rgb(253, 240, 242)",
+   "color": "rgb(37, 37, 37)",
+   "radius": "12px",
+   "h": 112,
+   "above": false
+  },
+  {
+   "text": "🖨️🖨️ 1 Toko, 2 Mesin Kasir 1 PRO + 1 Helper bersamaan",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(37, 37, 37)",
+   "radius": "12px",
+   "h": 112,
+   "above": false
+  },
+  {
+   "text": "🏪🏪🏪 3 Toko, 1 Mesin Kasir masing-masing 1 mesin kasir",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(37, 37, 37)",
+   "radius": "12px",
+   "h": 112,
+   "above": false
+  },
+  {
+   "text": "🏬🚶 2 Toko + 2 Salesman 2 Toko masing-masing 1 Mesin Kasir ",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(37, 37, 37)",
+   "radius": "12px",
+   "h": 112,
+   "above": false
+  },
+  {
+   "text": "⚙️ Atur Sendiri input sesuai kebutuhan Anda",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(37, 37, 37)",
+   "radius": "12px",
+   "h": 112,
+   "above": false
+  },
+  {
+   "text": "−",
+   "bg": "rgb(248, 250, 252)",
+   "color": "rgb(74, 85, 104)",
+   "radius": "0px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "+",
+   "bg": "rgb(248, 250, 252)",
+   "color": "rgb(74, 85, 104)",
+   "radius": "0px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "−",
+   "bg": "rgb(248, 250, 252)",
+   "color": "rgb(74, 85, 104)",
+   "radius": "0px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "+",
+   "bg": "rgb(248, 250, 252)",
+   "color": "rgb(74, 85, 104)",
+   "radius": "0px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "🛒 Beli 1 Voucher iREAP - Rp 500.000",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "10px",
+   "h": 49,
+   "above": false
+  },
+  {
+   "text": "🎁 Coba Gratis 14 Hari Dulu",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(30, 64, 175)",
+   "radius": "10px",
+   "h": 49,
+   "above": false
+  },
+  {
+   "text": "Upgrade ke PRO →",
+   "bg": "rgb(200, 16, 46)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "8px",
+   "h": 37,
+   "above": false
+  },
+  {
+   "text": "Send us mail",
+   "bg": "rgb(30, 97, 233)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 42,
+   "above": false
+  }
+ ],
+ "prices": [
+  "Rp 500.000",
+  "Rp 1.370/hari",
+  "Rp 299.000",
+  "Rp 1.643/hari",
+  "Rp 199.000",
+  "Rp 2.187/hari",
+  "Rp 99.000",
+  "Rp 3.300/hari",
+  "Rp 25 juta",
+  "Rp 42.000/bulan"
+ ],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "hidden",
+     "name": "cx",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "ie",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "hl",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "q",
+     "ph": "Search",
+     "label": "Search",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "submit",
+     "name": "sa",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "https://cse.google.com/cse?cx=013074449252598190581:hmh2pvmz-ii"
+  }
+ ],
+ "images": {
+  "count": 28,
+  "withAlt": 28,
+  "lazy": 24,
+  "svgInline": 0,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://d2h87rbqc48mm2.cloudfront.net/ir/img/2023/ireappro-logo.webp",
+    "w": 180,
+    "h": 65,
+    "alt": "iREAP POS (Point of Sale) Mobile Android"
+   },
+   {
+    "src": "https://d2h87rbqc48mm2.cloudfront.net/ir/img/2025/beli-voucher-ireap-pro.webp",
+    "w": 87,
+    "h": 83,
+    "alt": "Get iREAP POS PRO Voucher"
+   },
+   {
+    "src": "https://d2h87rbqc48mm2.cloudfront.net/ir/img/2023/download-ireappos-melalui-google-play.webp",
+    "w": 165,
+    "h": 53,
+    "alt": "Download Aplikasi Kasir Gratis Android iREAP POS PRO"
+   },
+   {
+    "src": "https://d2h87rbqc48mm2.cloudfront.net/ir/img/2026/10/aplikasi-kasir-android-multi-cabang-online-ireap-pro.webp",
+    "w": 610,
+    "h": 454,
+    "alt": "Aplikasi Kasir Gratis iREAP POS PRO Banyak Toko - Demo"
+   },
+   {
+    "src": "https://d2h87rbqc48mm2.cloudfront.net/ir/img/2023/ireappos-award-2017-user-experience-by-finance-online.webp",
+    "w": 220,
+    "h": 134,
+    "alt": "iREAP POS Award 2017 User Experience by Finance Online"
+   },
+   {
+    "src": "https://d2h87rbqc48mm2.cloudfront.net/ir/img/2023/ireappos-award-rising-star-2017-by-finance-online.webp",
+    "w": 220,
+    "h": 134,
+    "alt": "iREAP POS Award 2017 Rising Star by Finance Online"
+   },
+   {
+    "src": "https://d2h87rbqc48mm2.cloudfront.net/ir/img/2026/detail-matrix-multiple-stores_aplikasi-kasir-android_ireappos-pro-rev2.webp",
+    "w": 1080,
+    "h": 588,
+    "alt": "Detail Matrix Konsep IREAP POS PRO, Hubungan antara Perusahaan, Toko, Perangkat/"
+   },
+   {
+    "src": "https://d2h87rbqc48mm2.cloudfront.net/ir/img/aplikasi-kasir-android-laporan-dan-analitik-web-admin-ireap-pos-pro.webp",
+    "w": 670,
+    "h": 281,
+    "alt": "Aplikasi Kasir Android iREAP POS Pro Report Screen"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Plus Jakarta Sans",
+  "headingPx": 28,
+  "headingWeight": "700",
+  "headingTransform": "none",
+  "body": "Plus Jakarta Sans",
+  "bodyPx": 20,
+  "mono": [
+   "Plus Jakarta Sans",
+   "Open Sans"
+  ],
+  "ratio": 1.4
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(37, 37, 37)",
+  "link": "rgb(21, 101, 170)",
+  "primaryCta": "rgb(214, 43, 0)"
+ },
+ "surface": {
+  "radii": [
+   "5px x8",
+   "12px x7",
+   "50px x6",
+   "999px x3"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0.75) 0px 0px 7px -4px x3",
+   "rgba(200, 16, 46, 0.15) 0px 4px 12px 0px x1",
+   "rgba(0, 0, 0, 0.07) 0px 4px 32px 0px x1",
+   "rgba(200, 16, 46, 0.35) 0px 4px 16px 0px x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 41,
+  "cssAnimationRules": 77,
+  "keyframes": 152,
+  "keyframeNames": [
+   "progress-bar-stripes",
+   "progress-bar-stripes",
+   "bounce",
+   "bounce",
+   "flash",
+   "flash",
+   "pulse",
+   "pulse",
+   "rubberBand",
+   "rubberBand",
+   "shake",
+   "shake"
+  ],
+  "transitionProps": [
+   "transform x13",
+   "all x11",
+   "border-color x6",
+   "color x5"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 1,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 1,
+  "hoverProbe": [
+   {
+    "el": "A.irh-logo",
+    "changes": {
+     "color": [
+      "rgb(21, 101, 170)",
+      "rgb(35, 82, 124)"
+     ],
+     "borderColor": [
+      "rgb(21, 101, 170)",
+      "rgb(35, 82, 124)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "BERANDA",
+    "changes": {
+     "color": [
+      "rgb(18, 32, 58)",
+      "rgb(214, 43, 0)"
+     ],
+     "borderColor": [
+      "rgb(18, 32, 58) rgb(18, 32, 58) rgba(0, 0, 0, 0)",
+      "rgb(214, 43, 0)"
+     ]
+    },
+    "transition": "color 0.15s, border-color 0.15s"
+   },
+   {
+    "el": "FITUR",
+    "changes": {
+     "color": [
+      "rgb(18, 32, 58)",
+      "rgb(214, 43, 0)"
+     ],
+     "borderColor": [
+      "rgb(18, 32, 58) rgb(18, 32, 58) rgba(0, 0, 0, 0)",
+      "rgb(214, 43, 0)"
+     ]
+    },
+    "transition": "color 0.15s, border-color 0.15s"
+   },
+   {
+    "el": "HARGA",
+    "changes": {
+     "color": [
+      "rgb(18, 32, 58)",
+      "rgb(214, 43, 0)"
+     ],
+     "borderColor": [
+      "rgb(18, 32, 58) rgb(18, 32, 58) rgba(0, 0, 0, 0)",
+      "rgb(214, 43, 0)"
+     ]
+    },
+    "transition": "color 0.15s, border-color 0.15s"
+   },
+   {
+    "el": "BERITA & TIPS",
+    "changes": {
+     "color": [
+      "rgb(18, 32, 58)",
+      "rgb(214, 43, 0)"
+     ],
+     "borderColor": [
+      "rgb(18, 32, 58) rgb(18, 32, 58) rgba(0, 0, 0, 0)",
+      "rgb(214, 43, 0)"
+     ]
+    },
+    "transition": "color 0.15s, border-color 0.15s"
+   },
+   {
+    "el": "ADD-ON APP",
+    "changes": {
+     "color": [
+      "rgb(18, 32, 58)",
+      "rgb(214, 43, 0)"
+     ],
+     "borderColor": [
+      "rgb(18, 32, 58) rgb(18, 32, 58) rgba(0, 0, 0, 0)",
+      "rgb(214, 43, 0)"
+     ]
+    },
+    "transition": "color 0.15s, border-color 0.15s"
+   },
+   {
+    "el": "PARTNER",
+    "changes": {
+     "color": [
+      "rgb(18, 32, 58)",
+      "rgb(214, 43, 0)"
+     ],
+     "borderColor": [
+      "rgb(18, 32, 58) rgb(18, 32, 58) rgba(0, 0, 0, 0)",
+      "rgb(214, 43, 0)"
+     ]
+    },
+    "transition": "color 0.15s, border-color 0.15s"
+   },
+   {
+    "el": "TENTANG IREAP",
+    "changes": {
+     "color": [
+      "rgb(18, 32, 58)",
+      "rgb(214, 43, 0)"
+     ],
+     "borderColor": [
+      "rgb(18, 32, 58) rgb(18, 32, 58) rgba(0, 0, 0, 0)",
+      "rgb(214, 43, 0)"
+     ]
+    },
+    "transition": "color 0.15s, border-color 0.15s"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 28,
+  "stickyBottom": true
+ }
+}

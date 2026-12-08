@@ -1,0 +1,889 @@
+{
+ "url": "https://www.toniandguy.com",
+ "slug": "www-toniandguy-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "TONI&GUY | Hair Salons, Professional Haircare & Education",
+ "description": "TONI&GUY: Where heritage meets the future of hair. Book a salon appointment, shop professional haircare including LABEL.M and train with the Pro Academy.",
+ "lang": "en",
+ "docHeight": 7000,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "section",
+   "cls": "shopify-section section-hero-banner",
+   "top": 39,
+   "height": 721,
+   "heading": "WELCOME TO OUR WORLD",
+   "words": 67,
+   "images": 5,
+   "svgs": 6,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 8
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "shopify-section",
+   "top": 760,
+   "height": 696,
+   "heading": "",
+   "words": 8,
+   "images": 8,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "shopify-section",
+   "top": 1456,
+   "height": 162,
+   "heading": "EXPLORE OUR WORLD",
+   "words": 8,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "shopify-section section--featured-products",
+   "top": 1618,
+   "height": 536,
+   "heading": "SHOP BESTSELLERS",
+   "words": 217,
+   "images": 18,
+   "svgs": 43,
+   "bgImage": false,
+   "cards": 145,
+   "buttons": 15
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "shopify-section section-full-width-banner",
+   "top": 2154,
+   "height": 760,
+   "heading": "THE GIFT SHOP IS NOW OPEN",
+   "words": 22,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "shopify-section section--featured-products",
+   "top": 2914,
+   "height": 618,
+   "heading": "SHOP TRENDING HAIRCARE",
+   "words": 146,
+   "images": 69,
+   "svgs": 198,
+   "bgImage": false,
+   "cards": 81,
+   "buttons": 51
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "shopify-section section-marquees",
+   "top": 3532,
+   "height": 109,
+   "heading": "",
+   "words": 111,
+   "images": 32,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 32,
+   "buttons": 0
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "shopify-section section-highlighted-product  main-product",
+   "top": 3640,
+   "height": 606,
+   "heading": "",
+   "words": 47,
+   "images": 3,
+   "svgs": 7,
+   "bgImage": false,
+   "cards": 2,
+   "buttons": 8
+  },
+  {
+   "i": 8,
+   "tag": "div",
+   "cls": "shopify-section",
+   "top": 4246,
+   "height": 170,
+   "heading": "AS SEEN ON YOU",
+   "words": 23,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 9,
+   "tag": "section",
+   "cls": "shopify-section",
+   "top": 4416,
+   "height": 609,
+   "heading": "",
+   "words": 38,
+   "images": 16,
+   "svgs": 16,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 18
+  },
+  {
+   "i": 10,
+   "tag": "section",
+   "cls": "shopify-section section-full-width-banner",
+   "top": 5025,
+   "height": 328,
+   "heading": "YOUR HAIR JOURNEY STARTS HERE",
+   "words": 28,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 11,
+   "tag": "section",
+   "cls": "shopify-section",
+   "top": 5353,
+   "height": 64,
+   "heading": "",
+   "words": 26,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 12,
+   "tag": "section",
+   "cls": "shopify-section section--featured-products",
+   "top": 5417,
+   "height": 130,
+   "heading": "THE JOURNAL",
+   "words": 8,
+   "images": 0,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 1,
+   "buttons": 3
+  },
+  {
+   "i": 13,
+   "tag": "section",
+   "cls": "shopify-section section-blog-articles",
+   "top": 5547,
+   "height": 657,
+   "heading": "TONI&GUY GIFT GUIDE",
+   "words": 768,
+   "images": 22,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 157,
+   "buttons": 2
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "WELCOME TO OUR WORLD",
+   "px": 65
+  },
+  {
+   "tag": "h2",
+   "text": "SHOP OUR BESTSELLERS",
+   "px": 49
+  },
+  {
+   "tag": "h2",
+   "text": "EXPLORE OUR WORLD",
+   "px": 38
+  },
+  {
+   "tag": "h2",
+   "text": "SHOP BESTSELLERS",
+   "px": 29
+  },
+  {
+   "tag": "h3",
+   "text": "KÉRASTASE GENESIS SERUM ANTI-CHUTE FORTIFIANT 34% OFF SELLING FAST",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "KÉRASTASE NUTRITIVE 8HR MAGIC NIGHT SERUM 29% OFF LOW STOCK",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "LABEL.M ORGANIC ORANGE BLOSSOM SHAMPOO & CONDITIONER VOLUMISING SET LOW STOCK",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "KÉRASTASE GLOSS ABSOLU GLAZE DROPS HAIR OIL 30% OFF LOW STOCK",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "LABEL.M REJUVENATING RADIANCE OIL SELLING FAST",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "LABEL.M FASHION EDITION HEALTHY HAIR MIST LOW STOCK",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "KÉRASTASE ELIXIR ULTIME ORIGINAL REFILLABLE 75ML 29% OFF",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "LABEL.M HONEY & OAT SHAMPOO & CONDITIONER MOISTURISING SET",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "KÉRASTASE PREMIÉRE INTENSIVE SHINE REPAIRING OIL 30ML 29% OFF",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "LABEL.M HEALTHY HAIR TRIO",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "GHD CHRONOS - HAIR STRAIGHTENER (BLACK) 11% OFF",
+   "px": 12
+  },
+  {
+   "tag": "h2",
+   "text": "THE GIFT SHOP IS NOW OPEN",
+   "px": 38
+  },
+  {
+   "tag": "h2",
+   "text": "SHOP TRENDING HAIRCARE",
+   "px": 29
+  },
+  {
+   "tag": "h3",
+   "text": "KÉRASTASE GENESIS SERUM ANTI-CHUTE FORTIFIANT 34% OFF SELLING FAST",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "LABEL.M REJUVENATING RADIANCE OIL SELLING FAST",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "MOROCCANOIL OIL TREATMENT 100ML 14% OFF SELLING FAST",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "LABEL.M PROTEIN SPRAY SELLING FAST",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "KÉRASTASE ELIXIR ULTIME ORIGINAL REFILLABLE 75ML 29% OFF",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "LABEL.M VIBRANT ROSE SHAMPOO & CONDITIONER COLOUR CARE SET",
+   "px": 12
+  },
+  {
+   "tag": "h3",
+   "text": "LABEL.M ANTI-FRIZZ SMOOTHING MIST",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "AS SEEN ON YOU",
+   "px": 31
+  },
+  {
+   "tag": "h2",
+   "text": "YOUR HAIR JOURNEY STARTS HERE",
+   "px": 38
+  },
+  {
+   "tag": "h2",
+   "text": "THE JOURNAL",
+   "px": 29
+  },
+  {
+   "tag": "h3",
+   "text": "TONI&GUY GIFT GUIDE",
+   "px": 22
+  },
+  {
+   "tag": "h3",
+   "text": "FESTIVE SEASON STYLING: 4 PARTY LOOKS TO INSPIRE",
+   "px": 17
+  },
+  {
+   "tag": "h3",
+   "text": "MEET THE LABEL.M MINI RADIANCE OIL BAG CHARM",
+   "px": 17
+  },
+  {
+   "tag": "h3",
+   "text": "MEET THE LABEL.M DIAMOND DUST MINI KIT",
+   "px": 17
+  },
+  {
+   "tag": "h3",
+   "text": "SALON INTERNATIONAL 2026",
+   "px": 17
+  },
+  {
+   "tag": "h3",
+   "text": "WITH LOVE FROM COS. AHLUWALIA SS27",
+   "px": 17
+  },
+  {
+   "tag": "h3",
+   "text": "THE MAKING OF DI PETSA’S WET LOOK: INSIDE THE SS27 HAIR WITH EFI DAVIES",
+   "px": 17
+  },
+  {
+   "tag": "h3",
+   "text": "WITH LOVE FROM COS: PAUL COSTELLOE SS27",
+   "px": 17
+  },
+  {
+   "tag": "h3",
+   "text": "EDITION ONE",
+   "px": 17
+  },
+  {
+   "tag": "h3",
+   "text": "BEHIND THE CHAIR - THE SECRET TO A SALON-WORTHY BLOWOUT AT HOME",
+   "px": 17
+  },
+  {
+   "tag": "h3",
+   "text": "ELEVATE YOUR WEEKLY RESET WITH RESULTS THAT SHOW",
+   "px": 17
+  },
+  {
+   "tag": "h3",
+   "text": "THE SCIENCE OF SHINE",
+   "px": 17
+  },
+  {
+   "tag": "h3",
+   "text": "HOW OUR TEAM ARE SHOPPING SPRING SALE",
+   "px": 17
+  }
+ ],
+ "nav": [
+  "BOOK",
+  "SHOP",
+  "SALONS & SERVICES",
+  "PRO ACADEMY",
+  "LOG IN",
+  "CART",
+  "LABEL.M",
+  "BRANDS",
+  "HAIR CARE",
+  "SALE",
+  "SHOP ALL",
+  "GIFT SETS",
+  "SHOP UNDER £20"
+ ],
+ "ctas": [
+  {
+   "text": "SKIP TO CONTENT",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 32,
+   "above": true
+  },
+  {
+   "text": "SEARCH",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "CART",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "BOOK HERE",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(17, 17, 17)",
+   "radius": "0px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "SHOP NOW",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "SHOP BESTSELLERS",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "SHOP ALL",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "01",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "5px",
+   "h": 30,
+   "above": true
+  },
+  {
+   "text": "02",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "5px",
+   "h": 30,
+   "above": true
+  },
+  {
+   "text": "ADD TO CART",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "ADD TO CART",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "ADD TO CART",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "ADD TO CART",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "ADD TO CART",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "ADD TO CART",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "ADD TO CART",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "ADD TO CART",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "ADD TO CART",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "ADD TO CART",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "ADD TO CART",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "VIEW ALL",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(17, 17, 17)",
+   "radius": "0px",
+   "h": 44,
+   "above": false
+  },
+  {
+   "text": "FIND YOUR GIFT",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(17, 17, 17)",
+   "radius": "0px",
+   "h": 44,
+   "above": false
+  },
+  {
+   "text": "BEST SELLERS",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(17, 17, 17)",
+   "radius": "0px",
+   "h": 46,
+   "above": false
+  },
+  {
+   "text": "RESTORATIVE MASKS",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 46,
+   "above": false
+  },
+  {
+   "text": "NOURISHING SHAMPOO & CONDITONERS",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 46,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "hidden",
+     "name": "form_type",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "utf8",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "id",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "product-id",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "section-id",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "/cart/add"
+  },
+  {
+   "fields": [
+    {
+     "type": "hidden",
+     "name": "form_type",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "utf8",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "number",
+     "name": "quantity",
+     "ph": "",
+     "label": "Quantity:",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "id",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "product-id",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "section-id",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "/cart/add"
+  },
+  {
+   "fields": [
+    {
+     "type": "hidden",
+     "name": "form_type",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "utf8",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "contact[tags]",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "email",
+     "name": "contact[email]",
+     "ph": "Email address",
+     "label": "EMAIL",
+     "inputmode": "",
+     "required": true
+    }
+   ],
+   "action": "/contact#newsletter_XeR9B8"
+  }
+ ],
+ "images": {
+  "count": 122,
+  "withAlt": 112,
+  "lazy": 47,
+  "svgInline": 363,
+  "video": 16,
+  "sample": [
+   {
+    "src": "https://toniandguy.com/cdn/shop/files/2_50d47ef4-78e1-4a3f-b477-c4b2b79f3777.png?v=1789419923&width=200",
+    "w": 200,
+    "h": 24,
+    "alt": "TONI&GUY"
+   },
+   {
+    "src": "https://toniandguy.com/cdn/shop/files/BRAND_SITE_MOCK_UP_10.png?v=1778514989&width=450",
+    "w": 282,
+    "h": 353,
+    "alt": "LABEL.M"
+   },
+   {
+    "src": "https://toniandguy.com/cdn/shop/files/Untitled_design_59.png?v=1789048641&width=450",
+    "w": 282,
+    "h": 353,
+    "alt": "BRANDS"
+   },
+   {
+    "src": "https://toniandguy.com/cdn/shop/files/Rhianna_-_2026-08-04T102255.309.jpg?v=1788863202&width=450",
+    "w": 282,
+    "h": 353,
+    "alt": "SHOP ALL"
+   },
+   {
+    "src": "https://toniandguy.com/cdn/shop/files/BF_WEBSITE_MOCK_UP_22.png?v=1793963423&width=450",
+    "w": 282,
+    "h": 353,
+    "alt": "CYBER MONDAY"
+   },
+   {
+    "src": "https://toniandguy.com/cdn/shop/files/20.jpg?v=1778515182&width=450",
+    "w": 282,
+    "h": 353,
+    "alt": "SERVICES"
+   },
+   {
+    "src": "https://toniandguy.com/cdn/shop/files/Screenshot_2026-05-12_at_12.32.14.png?v=1778585622&width=450",
+    "w": 282,
+    "h": 353,
+    "alt": "OUR SALONS"
+   },
+   {
+    "src": "https://toniandguy.com/cdn/shop/files/Screenshot_2026-05-12_at_10.50.10.png?v=1778579507&width=450",
+    "w": 282,
+    "h": 353,
+    "alt": "OUR EXPERTS"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "futura-pt",
+  "headingPx": 65,
+  "headingWeight": "400",
+  "headingTransform": "uppercase",
+  "body": "sans-serif",
+  "bodyPx": 15,
+  "mono": [
+   "futura-pt"
+  ],
+  "ratio": 4.3
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(20, 20, 20)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "5px x2"
+  ],
+  "shadows": [
+   "rgba(17, 17, 17, 0.03) 0px 6.65px 9.776px 0px, rgba(17, 17,  x3"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 236,
+  "cssAnimationRules": 87,
+  "keyframes": 83,
+  "keyframeNames": [
+   "shopify-rotator",
+   "shopify-dash",
+   "acceleratedCheckoutLoadingSkeleton",
+   "lds-ring",
+   "fade-in",
+   "pulse",
+   "swiper-preloader-spin",
+   "Loading-spinner-xaWbs",
+   "routing-slideInFromRight-tVyLe",
+   "routing-slideOutToLeft-SvKrC",
+   "routing-slideInFromLeft-XeDnc",
+   "routing-slideOutToRight-HF0Dk"
+  ],
+  "transitionProps": [
+   "transform x44",
+   "opacity x40",
+   "none x28",
+   "color x12"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 22,
+  "libs": [
+   "Swiper"
+  ],
+  "videoAutoplay": 16,
+  "stickyElements": 2,
+  "scrollRevealElements": 38,
+  "hoverProbe": []
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 38,
+  "stickyBottom": false
+ }
+}

@@ -1,0 +1,1258 @@
+{
+ "url": "https://www.firestonecompleteautocare.com",
+ "slug": "www-firestonecompleteautocare-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Tires, Oil Changes & Brakes | Firestone Complete Auto Care",
+ "description": "Firestone Complete Auto Care - New Tires, Full Service Vehicle Maintenance & Car Repair Shop - batteries, brakes, oil change, alignment & engine repair.",
+ "lang": "en",
+ "docHeight": 7296,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "",
+   "top": 0,
+   "height": 235,
+   "heading": "<Tires",
+   "words": 260,
+   "images": 29,
+   "svgs": 15,
+   "bgImage": false,
+   "cards": 14,
+   "buttons": 10
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "leaderboard-banner center",
+   "top": 0,
+   "height": 62,
+   "heading": "",
+   "words": 1,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "tire-brands__section tire-brands__section--bridgestone",
+   "top": -13798,
+   "height": 425,
+   "heading": "",
+   "words": 29,
+   "images": 0,
+   "svgs": 8,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "div",
+   "cls": "tire-brands__section tire-brands__section--firestone",
+   "top": -13798,
+   "height": 425,
+   "heading": "",
+   "words": 31,
+   "images": 0,
+   "svgs": 6,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "div",
+   "cls": "tire-brands__section tire-brands__section--suredrive tire-br",
+   "top": -13473,
+   "height": 17,
+   "heading": "",
+   "words": 4,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "alert-v1",
+   "top": 194,
+   "height": 41,
+   "heading": "",
+   "words": 15,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "hero hero-widget standard      hero-copy-wide  hero-v2   ",
+   "top": 235,
+   "height": 557,
+   "heading": "Get The Right Tires",
+   "words": 126,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 8,
+   "buttons": 18
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "tire-search-widget active",
+   "top": 268,
+   "height": 492,
+   "heading": "Get The Right Tires",
+   "words": 85,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 2,
+   "buttons": 2
+  },
+  {
+   "i": 8,
+   "tag": "section",
+   "cls": "active",
+   "top": 368,
+   "height": 316,
+   "heading": "",
+   "words": 76,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 9,
+   "tag": "section",
+   "cls": "one-and-two-marketing",
+   "top": 792,
+   "height": 421,
+   "heading": "",
+   "words": 1,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 10,
+   "tag": "section",
+   "cls": "title-text-cta   light-background   image-left   ",
+   "top": 792,
+   "height": 421,
+   "heading": "",
+   "words": 1,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 11,
+   "tag": "section",
+   "cls": "title-text-cta   dark-background   image-left  valign-bottom",
+   "top": 792,
+   "height": 204,
+   "heading": "",
+   "words": 1,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 12,
+   "tag": "section",
+   "cls": "title-text-cta   dark-background   image-left   ",
+   "top": 1009,
+   "height": 204,
+   "heading": "",
+   "words": 1,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 13,
+   "tag": "section",
+   "cls": "fifty-fifty bg-color-white",
+   "top": 1213,
+   "height": 408,
+   "heading": "NEED HELP CHOOSING TIRES?",
+   "words": 31,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 14,
+   "tag": "section",
+   "cls": "title-text-cta   dark-background   image-cover   full-width-",
+   "top": 1621,
+   "height": 370,
+   "heading": "ENJOY COMPLETE VEHICLE CARE WITH A FIRESTONE CREDIT CARD",
+   "words": 58,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 15,
+   "tag": "section",
+   "cls": "offers-sdi-wrapper",
+   "top": 1991,
+   "height": 1136,
+   "heading": "EXCLUSIVE OFFERS AND COUPONS",
+   "words": 740,
+   "images": 64,
+   "svgs": 3,
+   "bgImage": false,
+   "cards": 454,
+   "buttons": 40
+  },
+  {
+   "i": 16,
+   "tag": "header",
+   "cls": "offers-refresh__header-wrap",
+   "top": 1991,
+   "height": 95,
+   "heading": "EXCLUSIVE OFFERS AND COUPONS",
+   "words": 22,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 17,
+   "tag": "section",
+   "cls": "offers-refresh__carousel-container container",
+   "top": 2147,
+   "height": 633,
+   "heading": "OFFERS CAROUSEL",
+   "words": 655,
+   "images": 63,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 448,
+   "buttons": 24
+  },
+  {
+   "i": 18,
+   "tag": "section",
+   "cls": "offers-content-area",
+   "top": 2809,
+   "height": 318,
+   "heading": "STOP! DON'T MISS OUT ON EXCLUSIVE OFFERS, STRAIGHT TO YOUR INBOX",
+   "words": 39,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 19,
+   "tag": "section",
+   "cls": "offers-signup",
+   "top": 2809,
+   "height": 318,
+   "heading": "STOP! DON'T MISS OUT ON EXCLUSIVE OFFERS, STRAIGHT TO YOUR INBOX",
+   "words": 39,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 20,
+   "tag": "section",
+   "cls": "four-column-content  ",
+   "top": 3157,
+   "height": 541,
+   "heading": "WE KEEP YOUR CAR RUNNING NEWER LONGER",
+   "words": 65,
+   "images": 8,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 21,
+   "tag": "section",
+   "cls": "title-text-cta         ",
+   "top": 3311,
+   "height": 376,
+   "heading": "OIL CHANGES",
+   "words": 12,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 22,
+   "tag": "section",
+   "cls": "title-text-cta         ",
+   "top": 3311,
+   "height": 376,
+   "heading": "TIRE INSTALLATION",
+   "words": 13,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 23,
+   "tag": "section",
+   "cls": "title-text-cta      image-left   ",
+   "top": 3311,
+   "height": 376,
+   "heading": "BATTERIES",
+   "words": 14,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 24,
+   "tag": "section",
+   "cls": "title-text-cta      image-left   ",
+   "top": 3311,
+   "height": 376,
+   "heading": "WHEEL ALIGNMENT",
+   "words": 12,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 25,
+   "tag": "section",
+   "cls": "fifty-fifty-basic fifty-fifty-basic image  ",
+   "top": 3719,
+   "height": 315,
+   "heading": "THE TIRE ADVISOR: EVERYTHING",
+   "words": 41,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 26,
+   "tag": "section",
+   "cls": "fifty-fifty-basic fifty-fifty-basic image  ",
+   "top": 3719,
+   "height": 241,
+   "heading": "STAY SAFE ON THE ROAD WITH WINTER TIRES",
+   "words": 32,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 27,
+   "tag": "section",
+   "cls": "content-carousel   reskin",
+   "top": 4034,
+   "height": 588,
+   "heading": "COMPLETE AUTO CARE, IT'S WHAT WE'RE ALL ABOUT",
+   "words": 103,
+   "images": 1,
+   "svgs": 3,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 28,
+   "tag": "section",
+   "cls": "container",
+   "top": 5045,
+   "height": 528,
+   "heading": "AUTO CARE TIPS & ADVICE",
+   "words": 41,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 15,
+   "buttons": 11
+  },
+  {
+   "i": 29,
+   "tag": "section",
+   "cls": "container-component   margin-collapsed  max-width blog__arti",
+   "top": 5045,
+   "height": 528,
+   "heading": "AUTO CARE TIPS & ADVICE",
+   "words": 41,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 15,
+   "buttons": 11
+  },
+  {
+   "i": 30,
+   "tag": "section",
+   "cls": "title-text-cta-v2 title-text-cta-v2--bg-white title-text-cta",
+   "top": 5654,
+   "height": 117,
+   "heading": "",
+   "words": 86,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 31,
+   "tag": "footer",
+   "cls": "site-footer",
+   "top": 5795,
+   "height": 1502,
+   "heading": "HAVE QUESTIONS?",
+   "words": 203,
+   "images": 9,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 72,
+   "buttons": 1
+  },
+  {
+   "i": 32,
+   "tag": "section",
+   "cls": "title-text-cta      image-left   ",
+   "top": 5919,
+   "height": 36,
+   "heading": "HAVE QUESTIONS?",
+   "words": 4,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 33,
+   "tag": "section",
+   "cls": "container-component      footer-social-links",
+   "top": 5919,
+   "height": 68,
+   "heading": "",
+   "words": 2,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 34,
+   "tag": "section",
+   "cls": "cookie-consent-container component-wrapper",
+   "top": 689,
+   "height": 111,
+   "heading": "",
+   "words": 41,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 35,
+   "tag": "div",
+   "cls": "cc-message-section",
+   "top": 720,
+   "height": 50,
+   "heading": "",
+   "words": 41,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h3",
+   "text": "Shop For Tires",
+   "px": 17
+  },
+  {
+   "tag": "h3",
+   "text": "Shop By Tire Brands",
+   "px": 17
+  },
+  {
+   "tag": "h3",
+   "text": "FIND REPAIR SERVICES",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "SCHEDULE REPAIR SERVICES ONLINE",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "FIND MAINTENANCE SERVICES",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "SCHEDULE MAINTENANCE SERVICE ONLINE",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "YOUR CART",
+   "px": 28
+  },
+  {
+   "tag": "h2",
+   "text": "YOUR CART’S EMPTY",
+   "px": 32
+  },
+  {
+   "tag": "h1",
+   "text": "GET $70 OFF INSTANTLY ON A SET OF FOUR ELIGIBLE FIRESTONE TIRES",
+   "px": 72
+  },
+  {
+   "tag": "h2",
+   "text": "NEED HELP CHOOSING TIRES?",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "ENJOY COMPLETE VEHICLE CARE WITH A FIRESTONE CREDIT CARD",
+   "px": 32
+  },
+  {
+   "tag": "h1",
+   "text": "EXCLUSIVE OFFERS AND COUPONS",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "INSTANT SAVINGS",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "$80 OFF",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "WHEN YOU BUY FOUR ELIGIBLE BRIDGESTONE TIRES",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "INSTANT SAVINGS",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "$70 OFF",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "WHEN YOU BUY FOUR ELIGIBLE FIRESTONE TIRES",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "GET",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "$60 OFF",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "INSTANTLY ON A SET OF FOUR FIRESTONE ALL SEASON TIRES",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "BUY 3 GET 1 FREE",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "SUREDRIVE TOURING A/S TIRES",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "One Less Tire to Pay For",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "GET UP TO",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "$50 IN SAVINGS",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "ON A PENNZOIL FULL SYNTHETIC OIL CHANGE",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "$25 off instantly + $25 on a Prepaid Mastercard®",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "$14.99",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "WINTER INSPECTION PACKAGE",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Give Your Car a Little Love",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "$15 OFF",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "ANY OIL CHANGE",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Includes a New Oil Filter",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "GET UP TO",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "$55 IN SAVINGS",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "ON A DURALAST PROPOWER BATTERY",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Get a free battery installation (up to $35 value) + $20 back on a Prepaid Mastercard®",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "GET UP TO",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "$100 OFF",
+   "px": 30
+  }
+ ],
+ "nav": [
+  "Tires",
+  "Shop Tires by Type",
+  "Shop Tires by Vehicle",
+  "Shop Tires by Size",
+  "Shop with Tire Decision Guide",
+  "Tire Warranties",
+  "Shop All Bridgestone Tires",
+  "Alenza Luxury Performance",
+  "Blizzak Winter Traction",
+  "UltraWeather Outperform Every Forecast",
+  "DriveGuard Peace Of Mind",
+  "Ecopia Fuel Efficiency"
+ ],
+ "ctas": [
+  {
+   "text": "Tires",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "Shop All Bridgestone Tires",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 17,
+   "above": true
+  },
+  {
+   "text": "Shop All Firestone Tires",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 17,
+   "above": true
+  },
+  {
+   "text": "Shop All SureDrive Tires",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 17,
+   "above": true
+  },
+  {
+   "text": "SCHEDULE AN APPOINTMENT",
+   "bg": "rgb(216, 30, 5)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 50,
+   "above": true
+  },
+  {
+   "text": "SCHEDULE AN APPOINTMENT",
+   "bg": "rgb(216, 30, 5)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 50,
+   "above": true
+  },
+  {
+   "text": "My Garage Add Vehicle",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "0px",
+   "h": 32,
+   "above": true
+  },
+  {
+   "text": "My Store Find A Store",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "0px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "GET DETAILS",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(216, 29, 5)",
+   "radius": "0px",
+   "h": 16,
+   "above": true
+  },
+  {
+   "text": "TIRES FOR YOUR VEHICLE",
+   "bg": "rgb(216, 30, 5)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "5px",
+   "h": 45,
+   "above": true
+  },
+  {
+   "text": "GET TIRE PRICING",
+   "bg": "rgb(216, 30, 5)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "4px",
+   "h": 44,
+   "above": true
+  },
+  {
+   "text": "GET DETAILS",
+   "bg": "rgb(216, 30, 5)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 41,
+   "above": true
+  },
+  {
+   "text": "TRY THE TIRE DECISION GUIDE",
+   "bg": "rgb(216, 30, 5)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 41,
+   "above": false
+  },
+  {
+   "text": "APPLY TODAY",
+   "bg": "rgb(216, 30, 5)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 41,
+   "above": false
+  },
+  {
+   "text": "Tire Offers (4)",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "25px",
+   "h": 30,
+   "above": false
+  },
+  {
+   "text": "Oil Change Offers (3)",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "25px",
+   "h": 30,
+   "above": false
+  },
+  {
+   "text": "Brakes & Battery Offers (4)",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "25px",
+   "h": 30,
+   "above": false
+  },
+  {
+   "text": "Alignment Offers (3)",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "25px",
+   "h": 30,
+   "above": false
+  },
+  {
+   "text": "Firestone Credit Offers (4)",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "25px",
+   "h": 30,
+   "above": false
+  },
+  {
+   "text": "Additional Offers (3)",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "25px",
+   "h": 30,
+   "above": false
+  },
+  {
+   "text": "SEND TO ME",
+   "bg": "rgb(216, 30, 5)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "5px",
+   "h": 55,
+   "above": false
+  },
+  {
+   "text": "PRINT",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "5px",
+   "h": 55,
+   "above": false
+  },
+  {
+   "text": "SEE DETAILS",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 17,
+   "above": false
+  },
+  {
+   "text": "SEND TO ME",
+   "bg": "rgb(216, 30, 5)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "5px",
+   "h": 55,
+   "above": false
+  },
+  {
+   "text": "PRINT",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "5px",
+   "h": 55,
+   "above": false
+  },
+  {
+   "text": "SEE DETAILS",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 17,
+   "above": false
+  },
+  {
+   "text": "SEND TO ME",
+   "bg": "rgb(216, 30, 5)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "5px",
+   "h": 55,
+   "above": false
+  },
+  {
+   "text": "PRINT",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "5px",
+   "h": 55,
+   "above": false
+  },
+  {
+   "text": "SEE DETAILS",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 17,
+   "above": false
+  },
+  {
+   "text": "SEND TO ME",
+   "bg": "rgb(216, 30, 5)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "5px",
+   "h": 55,
+   "above": false
+  }
+ ],
+ "prices": [
+  "$70",
+  "$80",
+  "$60",
+  "$50",
+  "$25",
+  "$14.99",
+  "$15",
+  "$55",
+  "$35",
+  "$20",
+  "$100",
+  "$40",
+  "$120",
+  "$5",
+  "$9.99"
+ ],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "email",
+     "name": "offers-signup-email",
+     "ph": "Enter Your Email",
+     "label": "Enter Your Email *",
+     "inputmode": "",
+     "required": true
+    }
+   ],
+   "action": ""
+  },
+  {
+   "fields": [
+    {
+     "type": "text",
+     "name": "",
+     "ph": "Enter Email",
+     "label": "Enter Your Email",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": ""
+  }
+ ],
+ "images": {
+  "count": 73,
+  "withAlt": 26,
+  "lazy": 20,
+  "svgInline": 24,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://s7d1.scene7.com/is/image/bridgestone/bs-80-fcac-des-bsro-ros?fmt=png-alpha&fmt=webp&scl=1",
+    "w": 1280,
+    "h": 62,
+    "alt": "Turanza, WeatherPeak, UltraWeather & Blizzak - $80 Instant Off"
+   },
+   {
+    "src": "https://s7d1.scene7.com/is/content/bridgestone/fcac-logo-icon-global-web-bsro",
+    "w": 170,
+    "h": 34,
+    "alt": "Firestone Complete Auto Care logo"
+   },
+   {
+    "src": "https://s7d1.scene7.com/is/content/bridgestone/oil-icon-global-web-bsro",
+    "w": 33,
+    "h": 49,
+    "alt": "Oil  thumbnail"
+   },
+   {
+    "src": "https://s7d1.scene7.com/is/content/bridgestone/battery-icon-global-web-bsro",
+    "w": 33,
+    "h": 49,
+    "alt": "Batteries thumbnail"
+   },
+   {
+    "src": "https://s7d1.scene7.com/is/image/bridgestone/firestone-credit-card-images-logos-fcac-web-bsro?scl=1&fmt=png-alpha",
+    "w": 30,
+    "h": 24,
+    "alt": ""
+   },
+   {
+    "src": "https://www.firestonecompleteautocare.com/etc.clientlibs/bsro/fcac/clientlibs/clientlib-images/v1/resources/guarantees-desktop.png",
+    "w": 391,
+    "h": 39,
+    "alt": "All tires are covered by our triple guarantee"
+   },
+   {
+    "src": "https://s7d1.scene7.com/is/image/bridgestone/fs-hero-70-des-all-web-bsro?fmt=webp&scl=1",
+    "w": 1440,
+    "h": 557,
+    "alt": "Close-up view of a Firestone tire mounted on a dark alloy wheel of a red SUV."
+   },
+   {
+    "src": "https://s7d1.scene7.com/is/image/bridgestone/fs-all-season-60-des-fcac-web-bsro-merch-1?fmt=png-alpha&fmt=webp&scl=1",
+    "w": 816,
+    "h": 421,
+    "alt": "merch-1"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Ultramagnetic",
+  "headingPx": 72,
+  "headingWeight": "400",
+  "headingTransform": "uppercase",
+  "body": "Avenir",
+  "bodyPx": 14,
+  "mono": [
+   "Avenir",
+   "Ultramagnetic"
+  ],
+  "ratio": 5.1
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(51, 51, 51)",
+  "link": "rgb(216, 30, 5)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "5px x7",
+   "25px x6",
+   "10px x3",
+   "50% x3"
+  ],
+  "shadows": [
+   "rgb(232, 232, 232) 1px 6px 10px -1px x6"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 170,
+  "cssAnimationRules": 23,
+  "keyframes": 19,
+  "keyframeNames": [
+   "wait",
+   "fadeInOut",
+   "slideInFromRight",
+   "slideOutToRight",
+   "fadeIn",
+   "fadeOut",
+   "slideInFromBottom",
+   "slideOutToBottom",
+   "showme",
+   "showmeafter",
+   "swiper-preloader-spin",
+   "shimmer"
+  ],
+  "transitionProps": [
+   "transform x46",
+   "opacity x28",
+   "background-color x26",
+   "all x22"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "A.",
+    "changes": {
+     "color": [
+      "rgb(216, 30, 5)",
+      "rgb(116, 16, 3)"
+     ],
+     "borderColor": [
+      "rgb(216, 30, 5)",
+      "rgb(116, 16, 3)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Tires",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(216, 29, 5)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(216, 29, 5)"
+     ]
+    },
+    "transition": "opacity 0.3s 0.2s"
+   },
+   {
+    "el": "Auto Repair",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(216, 29, 5)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(216, 29, 5)"
+     ]
+    },
+    "transition": "opacity 0.3s 0.2s"
+   },
+   {
+    "el": "Auto Maintenance",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(216, 29, 5)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(216, 29, 5)"
+     ]
+    },
+    "transition": "opacity 0.3s 0.2s"
+   },
+   {
+    "el": "Coupons",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(216, 29, 5)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(216, 29, 5)"
+     ]
+    },
+    "transition": "opacity 0.3s 0.2s"
+   },
+   {
+    "el": "Find A Store",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(216, 29, 5)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(216, 29, 5)"
+     ]
+    },
+    "transition": "opacity 0.3s 0.2s"
+   },
+   {
+    "el": "Financing",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(216, 29, 5)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(216, 29, 5)"
+     ]
+    },
+    "transition": "opacity 0.3s 0.2s"
+   },
+   {
+    "el": "Contact Us",
+    "changes": {
+     "color": [
+      "rgb(0, 0, 0)",
+      "rgb(216, 29, 5)"
+     ],
+     "borderColor": [
+      "rgb(0, 0, 0)",
+      "rgb(216, 29, 5)"
+     ]
+    },
+    "transition": "opacity 0.3s 0.2s"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 28,
+  "stickyBottom": false
+ }
+}

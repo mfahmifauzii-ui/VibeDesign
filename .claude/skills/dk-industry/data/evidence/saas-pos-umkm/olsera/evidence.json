@@ -1,0 +1,504 @@
+{
+ "url": "https://www.olsera.com",
+ "slug": "www-olsera-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Aplikasi Kasir POS (Point of Sale) - Olsera.com",
+ "description": "Olsera bukan sekedar aplikasi kasir Point of Sales (POS). Olsera hadir untuk mendukung kemajuan bisnis UMKM dengan fitur lengkap dan harga terjangkau.",
+ "lang": "",
+ "docHeight": 10507,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "section",
+   "cls": "_overflow-hidden _position-relative _z-index-2 _hero",
+   "top": 0,
+   "height": 888,
+   "heading": "#SelaluAda Bersama Pelaku Usaha!",
+   "words": 45,
+   "images": 4,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "_hero-brand-logo",
+   "top": 888,
+   "height": 136,
+   "heading": "",
+   "words": 1,
+   "images": 30,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "py-3 py-sm-16",
+   "top": 1024,
+   "height": 1570,
+   "heading": "Lebih dari 9 tahun",
+   "words": 77,
+   "images": 6,
+   "svgs": 3,
+   "bgImage": false,
+   "cards": 7,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "_banner-slide",
+   "top": 2594,
+   "height": 875,
+   "heading": "Aplikasi kasir Olsera untuk semua Jenis Usaha",
+   "words": 54,
+   "images": 6,
+   "svgs": 3,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "olprimary py-3 py-sm-16",
+   "top": 3469,
+   "height": 250,
+   "heading": "",
+   "words": 8,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "py-section",
+   "top": 3718,
+   "height": 1716,
+   "heading": "#SelaluAda Fitur Agar Usahamu Lebih Untung!",
+   "words": 104,
+   "images": 0,
+   "svgs": 23,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "",
+   "top": 5434,
+   "height": 957,
+   "heading": "Integrasi Bersama Mitra Olsera",
+   "words": 110,
+   "images": 57,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 7,
+   "tag": "div",
+   "cls": "py-section",
+   "top": 5434,
+   "height": 957,
+   "heading": "Integrasi Bersama Mitra Olsera",
+   "words": 110,
+   "images": 57,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 8,
+   "tag": "section",
+   "cls": "",
+   "top": 6391,
+   "height": 952,
+   "heading": "Kata Media",
+   "words": 19,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 9,
+   "tag": "div",
+   "cls": "py-section",
+   "top": 6391,
+   "height": 952,
+   "heading": "Kata Media",
+   "words": 19,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 10,
+   "tag": "section",
+   "cls": "py-section",
+   "top": 7343,
+   "height": 1427,
+   "heading": "Telah membantu 85.000+ usaha",
+   "words": 366,
+   "images": 18,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 2,
+   "buttons": 2
+  },
+  {
+   "i": 11,
+   "tag": "section",
+   "cls": "py-section",
+   "top": 8770,
+   "height": 812,
+   "heading": "Membantu usaha di 500+ kota di Indonesia",
+   "words": 7,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 12,
+   "tag": "section",
+   "cls": "olprimary _position-relative",
+   "top": 9582,
+   "height": 505,
+   "heading": "#SelaluAda untuk membantu bisnismu",
+   "words": 12,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 13,
+   "tag": "section",
+   "cls": "pb-10 _footer",
+   "top": 10087,
+   "height": 420,
+   "heading": "",
+   "words": 44,
+   "images": 4,
+   "svgs": 9,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "#SelaluAda Bersama Pelaku Usaha!",
+   "px": 48
+  },
+  {
+   "tag": "h3",
+   "text": "Lebih dari 9 tahun",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "Aplikasi kasir Olsera untuk semua Jenis Usaha",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "#SelaluAda Fitur Agar Usahamu Lebih Untung!",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "Integrasi Bersama Mitra Olsera",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "Kata Media",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "Telah membantu 85.000+ usaha",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "Membantu usaha di 500+ kota di Indonesia",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "#SelaluAda untuk membantu bisnismu",
+   "px": 40
+  }
+ ],
+ "nav": [
+  "Harga",
+  "Blog"
+ ],
+ "ctas": [
+  {
+   "text": "Masuk",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0.87)",
+   "radius": "5px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "Coba Gratis",
+   "bg": "rgb(45, 159, 77)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "5px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "Coba Gratis",
+   "bg": "rgb(23, 60, 130)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "10px",
+   "h": 56,
+   "above": true
+  },
+  {
+   "text": "Jadwalkan Demo",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0.87)",
+   "radius": "10px",
+   "h": 56,
+   "above": true
+  },
+  {
+   "text": "Coba Gratis",
+   "bg": "rgb(31, 173, 31)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "10px",
+   "h": 56,
+   "above": false
+  },
+  {
+   "text": "Hubungi Kami",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgba(0, 0, 0, 0.87)",
+   "radius": "10px",
+   "h": 56,
+   "above": false
+  },
+  {
+   "text": "Coba Gratis",
+   "bg": "rgb(31, 173, 31)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "10px",
+   "h": 56,
+   "above": false
+  },
+  {
+   "text": "Jadwalkan Demo",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgba(0, 0, 0, 0.87)",
+   "radius": "10px",
+   "h": 56,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 130,
+  "withAlt": 10,
+  "lazy": 0,
+  "svgInline": 46,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://www.olsera.com/_nuxt/img/logo_text_blue.2d27144.svg",
+    "w": 107,
+    "h": 32,
+    "alt": "Olsera"
+   },
+   {
+    "src": "https://www.olsera.com/_nuxt/img/logo.917a31a.png",
+    "w": 29,
+    "h": 39,
+    "alt": ""
+   },
+   {
+    "src": "https://www.olsera.com/_nuxt/img/dynamic-circle-opacity.e04d05d.png",
+    "w": 761,
+    "h": 761,
+    "alt": ""
+   },
+   {
+    "src": "https://www.olsera.com/_nuxt/img/hero-img.8b1758c.png",
+    "w": 635,
+    "h": 546,
+    "alt": ""
+   },
+   {
+    "src": "https://www.olsera.com/_nuxt/img/dynamic-circle-fill.f06739d.png",
+    "w": 46,
+    "h": 46,
+    "alt": ""
+   },
+   {
+    "src": "https://www.olsera.com/_nuxt/img/martha-tilaar.4409811.png",
+    "w": 155,
+    "h": 40,
+    "alt": ""
+   },
+   {
+    "src": "https://www.olsera.com/_nuxt/img/tmii-kuliner.156d6e8.png",
+    "w": 71,
+    "h": 40,
+    "alt": ""
+   },
+   {
+    "src": "https://www.olsera.com/_nuxt/img/ciputra.93646a1.png",
+    "w": 159,
+    "h": 40,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Montserrat Alternates",
+  "headingPx": 48,
+  "headingWeight": "700",
+  "headingTransform": "none",
+  "body": "Montserrat",
+  "bodyPx": 12,
+  "mono": [],
+  "ratio": 4
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(25, 118, 210)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "100% x9",
+   "10px x7",
+   "5px x6",
+   "22px x3"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0.12) 0px 1px 3px 0px x53",
+   "rgba(0, 0, 0, 0.2) 0px 3px 1px -2px, rgba(0, 0, 0, 0.14) 0px x3",
+   "rgba(0, 0, 0, 0.12) 0px 24px 48px 0px x3",
+   "rgba(0, 0, 0, 0.12) 0px 1px 4px 0px, rgba(0, 0, 0, 0.1) 0px  x2"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 194,
+  "cssAnimationRules": 41,
+  "keyframes": 55,
+  "keyframeNames": [
+   "v-shake",
+   "progress-circular-dash",
+   "progress-circular-rotate",
+   "indeterminate-ltr",
+   "indeterminate-rtl",
+   "indeterminate-short-ltr",
+   "indeterminate-short-rtl",
+   "query-ltr",
+   "query-rtl",
+   "query-short-ltr",
+   "query-short-rtl",
+   "stream-ltr"
+  ],
+  "transitionProps": [
+   "all x91",
+   "transform x33",
+   "opacity x24",
+   "background-color x9"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 5,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 18,
+  "hoverProbe": [
+   {
+    "el": "Masuk",
+    "changes": {},
+    "transition": "box-shadow 0.28s cubic-bezier(0.4, 0, 0.2, 1), transform 0.28s cubic-bezier(0.4,"
+   },
+   {
+    "el": "Coba Gratis",
+    "changes": {},
+    "transition": "box-shadow 0.28s cubic-bezier(0.4, 0, 0.2, 1), transform 0.28s cubic-bezier(0.4,"
+   },
+   {
+    "el": "Harga",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgba(23, 60, 130, 0.12)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Blog",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgba(23, 60, 130, 0.12)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Jadwalkan Demo",
+    "changes": {},
+    "transition": "box-shadow 0.28s cubic-bezier(0.4, 0, 0.2, 1), transform 0.28s cubic-bezier(0.4,"
+   },
+   {
+    "el": "Standar Internasional Manajemen Keamanan",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Keamanan data bisnis Anda, terenkripsi d",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Standar Internasional Manajemen Privasi ",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 20,
+  "stickyBottom": false
+ }
+}

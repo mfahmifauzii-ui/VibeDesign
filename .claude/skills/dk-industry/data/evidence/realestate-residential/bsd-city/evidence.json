@@ -1,0 +1,531 @@
+{
+ "url": "https://www.bsdcity.com",
+ "slug": "www-bsdcity-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "BSD City pusat hunian, edukasi, hiburan | Big City, Big Opportunity",
+ "description": "BSD City merupakan kota mandiri yang dikembangkan oleh Sinar Mas Land dan menjadi pusat hunian, edukasi, hiburan dan inovasi digital.",
+ "lang": "",
+ "docHeight": 3826,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "cover false cover-basic dark cover-full cover-main",
+   "top": 0,
+   "height": 600,
+   "heading": "",
+   "words": 1,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "py-main bg-light ",
+   "top": 600,
+   "height": 269,
+   "heading": "A place where you will call home.",
+   "words": 55,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 3
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "py-main bg-light",
+   "top": 869,
+   "height": 614,
+   "heading": "LIVE HERE",
+   "words": 121,
+   "images": 12,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 15,
+   "buttons": 10
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "py-main bg-light",
+   "top": 1483,
+   "height": 112,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "py-main bg-white",
+   "top": 1595,
+   "height": 605,
+   "heading": "WHAT'S ON",
+   "words": 111,
+   "images": 12,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 24,
+   "buttons": 1
+  },
+  {
+   "i": 5,
+   "tag": "div",
+   "cls": "cover dark ",
+   "top": 2201,
+   "height": 616,
+   "heading": "BSD City is the city of the future, and was one of the first planned cities in Indonesia.",
+   "words": 59,
+   "images": 7,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "py-main bg-white  pb-sm-down-0",
+   "top": 2816,
+   "height": 424,
+   "heading": "MULTI AWARD WINNING DEVELOPER",
+   "words": 46,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 7,
+   "tag": "div",
+   "cls": "container ",
+   "top": 3241,
+   "height": 128,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "A place where you will call home.",
+   "px": 29
+  },
+  {
+   "tag": "h2",
+   "text": "LIVE HERE",
+   "px": 13
+  },
+  {
+   "tag": "h2",
+   "text": "LEARN HERE",
+   "px": 13
+  },
+  {
+   "tag": "h2",
+   "text": "WORK HERE",
+   "px": 13
+  },
+  {
+   "tag": "h2",
+   "text": "PLAY HERE",
+   "px": 13
+  },
+  {
+   "tag": "h2",
+   "text": "WHAT'S ON",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Program Terampil di Awan 2026 Bekali Siswa SMK dengan AI",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "OneSmile dan DENSO Jalin Kemitraan Strategis di BSD City",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Green Camp 2026 di BSD City, Edukasi Lingkungan Untuk Generasi Muda",
+   "px": 14
+  },
+  {
+   "tag": "h3",
+   "text": "Topping-Off SIS BSD Hiera, Perkuat Ekosistem Pendidikan di BSD City",
+   "px": 14
+  },
+  {
+   "tag": "h2",
+   "text": "BSD City is the city of the future, and was one of the first planned cities in Indonesia.",
+   "px": 29
+  },
+  {
+   "tag": "h2",
+   "text": "MULTI AWARD WINNING DEVELOPER",
+   "px": 13
+  }
+ ],
+ "nav": [
+  "Home",
+  "Facilities",
+  "News & Events",
+  "Access",
+  "E-Catalog",
+  "Login"
+ ],
+ "ctas": [
+  {
+   "text": "About BSD City",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 35,
+   "above": true
+  },
+  {
+   "text": "Developments",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 35,
+   "above": true
+  },
+  {
+   "text": "Services",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 35,
+   "above": true
+  },
+  {
+   "text": "Login",
+   "bg": "rgb(45, 48, 145)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 32,
+   "above": true
+  },
+  {
+   "text": "MORE ABOUT US",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(240, 126, 32)",
+   "radius": "0px",
+   "h": 48,
+   "above": true
+  },
+  {
+   "text": "VIEW CITY DIRECTORY",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(240, 126, 32)",
+   "radius": "0px",
+   "h": 48,
+   "above": true
+  },
+  {
+   "text": "360° TOUR",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(240, 126, 32)",
+   "radius": "0px",
+   "h": 48,
+   "above": true
+  },
+  {
+   "text": "Previous",
+   "bg": "rgb(45, 48, 145)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 42,
+   "above": false
+  },
+  {
+   "text": "Next",
+   "bg": "rgb(45, 48, 145)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 42,
+   "above": false
+  },
+  {
+   "text": "VIEW RESIDENTIAL",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(240, 126, 32)",
+   "radius": "0px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "SEND ME MORE INFORMATION",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(240, 126, 32)",
+   "radius": "0px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "UNIVERSITIES",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(240, 126, 32)",
+   "radius": "0px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "SCHOOLS",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(240, 126, 32)",
+   "radius": "0px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "VIEW OFFICES",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(240, 126, 32)",
+   "radius": "0px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "SEND ME MORE INFORMATION",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(240, 126, 32)",
+   "radius": "0px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "SHOP & DINE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(240, 126, 32)",
+   "radius": "0px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "ENTERTAINMENT & HOTELS",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(240, 126, 32)",
+   "radius": "0px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "SEE ALL",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(240, 126, 32)",
+   "radius": "0px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "LEARN MORE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(240, 126, 32)",
+   "radius": "0px",
+   "h": 48,
+   "above": false
+  },
+  {
+   "text": "ALL AWARDS",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(240, 126, 32)",
+   "radius": "0px",
+   "h": 48,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 14,
+  "withAlt": 14,
+  "lazy": 0,
+  "svgInline": 4,
+  "video": 0,
+  "sample": [
+   {
+    "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAP8AAABsCAYAAACl+mQnAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAyVpVFh0WE1MOmNvbS5hZG",
+    "w": 66,
+    "h": 30,
+    "alt": "Logo"
+   },
+   {
+    "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAfQAAAH0CAYAAADL1t+KAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAyVpVFh0WE1MOmNvbS5hZG",
+    "w": 502,
+    "h": 502,
+    "alt": "Ratio Placeholder"
+   },
+   {
+    "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAfQAAAH0CAYAAADL1t+KAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAyVpVFh0WE1MOmNvbS5hZG",
+    "w": 502,
+    "h": 502,
+    "alt": "Ratio Placeholder"
+   },
+   {
+    "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAfQAAAH0CAYAAADL1t+KAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAyVpVFh0WE1MOmNvbS5hZG",
+    "w": 502,
+    "h": 502,
+    "alt": "Ratio Placeholder"
+   },
+   {
+    "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAfQAAAH0CAYAAADL1t+KAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAyVpVFh0WE1MOmNvbS5hZG",
+    "w": 502,
+    "h": 502,
+    "alt": "Ratio Placeholder"
+   },
+   {
+    "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAfQAAAH0CAYAAADL1t+KAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAyVpVFh0WE1MOmNvbS5hZG",
+    "w": 244,
+    "h": 244,
+    "alt": "Ratio Placeholder"
+   },
+   {
+    "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAfQAAAH0CAYAAADL1t+KAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAyVpVFh0WE1MOmNvbS5hZG",
+    "w": 244,
+    "h": 244,
+    "alt": "Ratio Placeholder"
+   },
+   {
+    "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAfQAAAH0CAYAAADL1t+KAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAyVpVFh0WE1MOmNvbS5hZG",
+    "w": 244,
+    "h": 244,
+    "alt": "Ratio Placeholder"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Outfit",
+  "headingPx": 24,
+  "headingWeight": "400",
+  "headingTransform": "none",
+  "body": "Outfit",
+  "bodyPx": 13,
+  "mono": [
+   "Outfit"
+  ],
+  "ratio": 1.8
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(51, 51, 51)",
+  "link": "rgb(240, 126, 32)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "4px x4"
+  ],
+  "shadows": [
+   "rgba(0, 0, 1, 0.15) 0px 8px 16px 0px x4",
+   "rgba(255, 255, 255, 0.15) 0px 1px 0px 0px inset, rgba(0, 0,  x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 87,
+  "cssAnimationRules": 86,
+  "keyframes": 85,
+  "keyframeNames": [
+   "progress-bar-stripes",
+   "bounce",
+   "flash",
+   "pulse",
+   "rubberBand",
+   "shake",
+   "headShake",
+   "swing",
+   "tada",
+   "wobble",
+   "jello",
+   "heartBeat"
+  ],
+  "transitionProps": [
+   "all x32",
+   "none x23",
+   "opacity x10",
+   "transform x9"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "A.navbar-brand",
+    "changes": {
+     "color": [
+      "rgb(240, 126, 32)",
+      "rgb(183, 90, 12)"
+     ],
+     "borderColor": [
+      "rgb(240, 126, 32)",
+      "rgb(183, 90, 12)"
+     ]
+    },
+    "transition": "0.2s cubic-bezier(0.55, 0.085, 0.68, 0.53)"
+   },
+   {
+    "el": "Home",
+    "changes": {},
+    "transition": "0.2s cubic-bezier(0.55, 0.085, 0.68, 0.53)"
+   },
+   {
+    "el": "About BSD City",
+    "changes": {},
+    "transition": "0.2s cubic-bezier(0.55, 0.085, 0.68, 0.53)"
+   },
+   {
+    "el": "Developments",
+    "changes": {},
+    "transition": "0.2s cubic-bezier(0.55, 0.085, 0.68, 0.53)"
+   },
+   {
+    "el": "Facilities",
+    "changes": {},
+    "transition": "0.2s cubic-bezier(0.55, 0.085, 0.68, 0.53)"
+   },
+   {
+    "el": "News & Events",
+    "changes": {},
+    "transition": "0.2s cubic-bezier(0.55, 0.085, 0.68, 0.53)"
+   },
+   {
+    "el": "Access",
+    "changes": {},
+    "transition": "0.2s cubic-bezier(0.55, 0.085, 0.68, 0.53)"
+   },
+   {
+    "el": "Services",
+    "changes": {},
+    "transition": "0.2s cubic-bezier(0.55, 0.085, 0.68, 0.53)"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 14,
+  "stickyBottom": false
+ }
+}

@@ -1,0 +1,574 @@
+{
+ "url": "https://waste4change.com",
+ "slug": "waste4change-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Waste Management in Indonesia - Waste4Change",
+ "description": "Waste4Change adalah perusahaan yang menyediakan solusi pengelolaan sampah (waste management) secara bertanggung jawab dan terpercaya",
+ "lang": "id-ID",
+ "docHeight": 6585,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "sticky top-0 z-[var(--zIndex-header)] transition-all duratio",
+   "top": 2069,
+   "height": 72,
+   "heading": "",
+   "words": 11,
+   "images": 0,
+   "svgs": 23,
+   "bgImage": false,
+   "cards": 8,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "relative scroll-mt-[calc(var(--height-header)_+_3rem)] z-20",
+   "top": 0,
+   "height": 800,
+   "heading": "Mengelola Sampah Secara Bertanggung Jawab bersama Waste4Change",
+   "words": 20,
+   "images": 1,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 5
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "relative scroll-mt-[calc(var(--height-header)_+_3rem)] bg-gr",
+   "top": 800,
+   "height": 1477,
+   "heading": "LAYANAN KAMI",
+   "words": 181,
+   "images": 13,
+   "svgs": 14,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "relative scroll-mt-[calc(var(--height-header)_+_3rem)]",
+   "top": 2277,
+   "height": 564,
+   "heading": "PENCAPAIAN KAMI",
+   "words": 27,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "relative scroll-mt-[calc(var(--height-header)_+_3rem)] relat",
+   "top": 2841,
+   "height": 699,
+   "heading": "ANGGOTA DAN MITRA DARI",
+   "words": 45,
+   "images": 10,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "relative scroll-mt-[calc(var(--height-header)_+_3rem)]",
+   "top": 3540,
+   "height": 737,
+   "heading": "TESTIMONI",
+   "words": 133,
+   "images": 4,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "relative scroll-mt-[calc(var(--height-header)_+_3rem)] bg-gr",
+   "top": 4277,
+   "height": 1044,
+   "heading": "BLOG DAN BERITA",
+   "words": 129,
+   "images": 6,
+   "svgs": 8,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 7
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "relative scroll-mt-[calc(var(--height-header)_+_3rem)]",
+   "top": 5321,
+   "height": 172,
+   "heading": "Sebarkan Berita Baik Ini",
+   "words": 18,
+   "images": 0,
+   "svgs": 5,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 8,
+   "tag": "section",
+   "cls": "relative scroll-mt-[calc(var(--height-header)_+_3rem)]",
+   "top": 5493,
+   "height": 448,
+   "heading": "",
+   "words": 8,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 9,
+   "tag": "footer",
+   "cls": "",
+   "top": 5941,
+   "height": 644,
+   "heading": "",
+   "words": 99,
+   "images": 0,
+   "svgs": 9,
+   "bgImage": false,
+   "cards": 25,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Mengelola Sampah Secara Bertanggung Jawab bersama Waste4Change",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "LAYANAN KAMI",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Reduce Waste to Landfill",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Residential Waste Collection",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "CSR / ESG",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Solid Waste Management Research",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Material & Document Destruction",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Responsible Waste Recycling",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Tidak Dapat Menemukan Solusi yang Anda Cari?",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "PENCAPAIAN KAMI",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "ANGGOTA DAN MITRA DARI",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "TESTIMONI",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "BLOG DAN BERITA",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Award4Change 2023 untuk 30 Institusi dan Korporat Indonesia",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Waste4Change Sukses Tuntaskan Layanan Kemitraan dengan USAID/CCBO dalam Inovasi Pengelolaan Sampah Bertanggung Jawab",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Trend Kemasan Berkelanjutan: Botol Plastik Tanpa Label Brand",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Sebarkan Berita Baik Ini",
+   "px": 24
+  }
+ ],
+ "nav": [
+  "LAYANAN",
+  "TENTANG",
+  "RISET",
+  "BLOG & MEDIA",
+  "PORTOFOLIO",
+  "KARIER",
+  "AFFILIATE",
+  "KONTAK",
+  "ID",
+  "EN"
+ ],
+ "ctas": [
+  {
+   "text": "Cari",
+   "bg": "rgb(28, 157, 189)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3.35544e+07px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "Angkut Sampah",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3.35544e+07px",
+   "h": 34,
+   "above": true
+  },
+  {
+   "text": "Daur Ulang",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3.35544e+07px",
+   "h": 34,
+   "above": true
+  },
+  {
+   "text": "Komunitas",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3.35544e+07px",
+   "h": 34,
+   "above": true
+  },
+  {
+   "text": "Edukasi",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3.35544e+07px",
+   "h": 34,
+   "above": true
+  },
+  {
+   "text": "SEMUA LAYANAN",
+   "bg": "rgb(28, 157, 189)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3.35544e+07px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "HUBUNGI KAMI",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(28, 157, 189)",
+   "radius": "3.35544e+07px",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "TENTANG KAMI",
+   "bg": "rgb(28, 157, 189)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3.35544e+07px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "LIHAT ARTIKEL LAINNYA",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(28, 157, 189)",
+   "radius": "3.35544e+07px",
+   "h": 38,
+   "above": false
+  },
+  {
+   "text": "MULAI",
+   "bg": "rgb(28, 157, 189)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3.35544e+07px",
+   "h": 40,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "search",
+     "name": "",
+     "ph": "misal : angkut sampah kantor, konsultasi, pelatihan",
+     "label": "misal : angkut sampah kantor, konsultasi",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": ""
+  }
+ ],
+ "images": {
+  "count": 25,
+  "withAlt": 25,
+  "lazy": 25,
+  "svgInline": 65,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://waste4change.com/_ipx/f_webp/images/page/home/hero/home-hero-background.webp",
+    "w": 1280,
+    "h": 800,
+    "alt": "Image"
+   },
+   {
+    "src": "https://waste4change.com/_ipx/f_webp/images/page/service/service-page/rwtl.webp",
+    "w": 317,
+    "h": 160,
+    "alt": "Reduce Waste to Landfill"
+   },
+   {
+    "src": "https://waste4change.com/_ipx/f_webp/images/page/service/service-page/rwc.webp",
+    "w": 317,
+    "h": 160,
+    "alt": "Residential Waste Collection"
+   },
+   {
+    "src": "https://waste4change.com/_ipx/f_webp/images/page/service/service-page/csr-esg.webp",
+    "w": 317,
+    "h": 160,
+    "alt": "CSR / ESG"
+   },
+   {
+    "src": "https://waste4change.com/_ipx/f_webp/images/page/service/service-page/swmr.webp",
+    "w": 317,
+    "h": 160,
+    "alt": "Solid Waste Management Research"
+   },
+   {
+    "src": "https://waste4change.com/_ipx/f_webp/images/page/service/service-page/mdd.webp",
+    "w": 317,
+    "h": 160,
+    "alt": "Material & Document Destruction"
+   },
+   {
+    "src": "https://waste4change.com/_ipx/f_webp/images/page/service/service-page/rwr.webp",
+    "w": 317,
+    "h": 160,
+    "alt": "Responsible Waste Recycling"
+   },
+   {
+    "src": "https://waste4change.com/_ipx/f_png/images/page/home/sleek-bg.png",
+    "w": 1000,
+    "h": 174,
+    "alt": "Image"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Asap",
+  "headingPx": 48,
+  "headingWeight": "700",
+  "headingTransform": "none",
+  "body": "Asap",
+  "bodyPx": 48,
+  "mono": [],
+  "ratio": 1
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(64, 64, 64)",
+  "link": "rgb(64, 64, 64)",
+  "primaryCta": "rgb(28, 157, 189)"
+ },
+ "surface": {
+  "radii": [
+   "3.35544e+07px x25"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0 x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 19,
+  "cssAnimationRules": 6,
+  "keyframes": 13,
+  "keyframeNames": [
+   "spin-6370d9b1",
+   "spin-e8f83f16",
+   "spin",
+   "spin-6370d9b1",
+   "spin-e8f83f16",
+   "swiper-preloader-spin",
+   "spin",
+   "spin-6370d9b1",
+   "spin-e8f83f16",
+   "spin",
+   "spin",
+   "spin-fe036ec6"
+  ],
+  "transitionProps": [
+   "transform x9",
+   "all x7",
+   "height x2",
+   "opacity x2"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 1,
+  "scrollRevealElements": 2,
+  "hoverProbe": [
+   {
+    "el": "Angkut Sampah",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(28, 157, 189)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(28, 157, 189)"
+     ]
+    },
+    "transition": "color 0.2s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.2s cubic-bezier(0.4,"
+   },
+   {
+    "el": "Daur Ulang",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(28, 157, 189)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(28, 157, 189)"
+     ]
+    },
+    "transition": "color 0.2s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.2s cubic-bezier(0.4,"
+   },
+   {
+    "el": "Komunitas",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(28, 157, 189)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(28, 157, 189)"
+     ]
+    },
+    "transition": "color 0.2s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.2s cubic-bezier(0.4,"
+   },
+   {
+    "el": "Edukasi",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(28, 157, 189)"
+     ],
+     "borderColor": [
+      "rgb(255, 255, 255)",
+      "rgb(28, 157, 189)"
+     ]
+    },
+    "transition": "color 0.2s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.2s cubic-bezier(0.4,"
+   },
+   {
+    "el": "SEMUA LAYANAN",
+    "changes": {
+     "backgroundColor": [
+      "rgb(28, 157, 189)",
+      "rgb(21, 142, 161)"
+     ]
+    },
+    "transition": "0.3s cubic-bezier(0.4, 0, 0.2, 1)"
+   },
+   {
+    "el": "HUBUNGI KAMI",
+    "changes": {
+     "backgroundColor": [
+      "rgba(0, 0, 0, 0)",
+      "rgb(28, 157, 189)"
+     ],
+     "color": [
+      "rgb(28, 157, 189)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "0.3s cubic-bezier(0.4, 0, 0.2, 1)"
+   },
+   {
+    "el": "TENTANG KAMI",
+    "changes": {
+     "backgroundColor": [
+      "rgb(28, 157, 189)",
+      "rgb(21, 142, 161)"
+     ]
+    },
+    "transition": "0.3s cubic-bezier(0.4, 0, 0.2, 1)"
+   },
+   {
+    "el": "BUTTON.swiper-navigation-button-prev-",
+    "changes": {
+     "color": [
+      "rgb(28, 157, 189)",
+      "rgb(21, 142, 161)"
+     ],
+     "borderColor": [
+      "rgb(28, 157, 189)",
+      "rgb(21, 142, 161)"
+     ]
+    },
+    "transition": "transform 0.2s cubic-bezier(0.4, 0, 0.2, 1), translate 0.2s cubic-bezier(0.4, 0,"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 30,
+  "stickyBottom": false
+ }
+}

@@ -1,0 +1,616 @@
+{
+ "url": "https://www.dayaauto.co.id",
+ "slug": "www-dayaauto-co-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Daya Auto | Aplikasi Booking Service Motor Honda",
+ "description": "Daya Auto adalah aplikasi yang memudahkan kebutuhan pengguna sepeda motor Honda di Jawa Barat, Sulawesi Utara, Maluku Utara, dan Gorontalo.",
+ "lang": "en-US",
+ "docHeight": 8483,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "displayarea",
+   "top": 0,
+   "height": 800,
+   "heading": "Aplikasi Yang #BIKINGAMPANG Urusan Sepeda Motor Honda",
+   "words": 17,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "topbanner",
+   "top": 800,
+   "height": 750,
+   "heading": "",
+   "words": 1,
+   "images": 31,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "aboutarea",
+   "top": 1543,
+   "height": 608,
+   "heading": "About Us",
+   "words": 100,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "div",
+   "cls": "bulet2area",
+   "top": 2151,
+   "height": 643,
+   "heading": "Aplikasi yang #BikinGampang Urusan Sepeda Motor Honda Kamu",
+   "words": 34,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "div",
+   "cls": "fiturarea",
+   "top": 2794,
+   "height": 5313,
+   "heading": "Fitur - Fitur Unggulan",
+   "words": 1313,
+   "images": 183,
+   "svgs": 2,
+   "bgImage": true,
+   "cards": 48,
+   "buttons": 55
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Aplikasi Yang #BIKINGAMPANG Urusan Sepeda Motor Honda",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "Booking Service Motor Honda gak pake ribet dan tanpa antri",
+   "px": 24
+  },
+  {
+   "tag": "h2",
+   "text": "About Us",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "Aplikasi yang #BikinGampang Urusan Sepeda Motor Honda Kamu",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "Fitur - Fitur Unggulan",
+   "px": 40
+  },
+  {
+   "tag": "h3",
+   "text": "Servis berhasil di pesan",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "Klik “Servis” dan pilih motor",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "Perbaharui kilometer motor",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "Pilih lokasi servis (Bengkel/Rumah)",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "Klik Pilih Lokasi AHASS dan cari lokasi AHASS yang akan dituju",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "Pilih tanggal servis",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "Pilih waktu servis",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "Pilih Jenis Servis (Reguler atau Lainnya). Dan tulis keluhan apabila ada",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "Akan muncul estimasi harga. Cek kembali detail servis, klik “Lanjut”",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "Servis berhasil di pesan",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "Klik “Servis” dan pilih motor",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "Perbaharui kilometer motor",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "Pilih lokasi servis (Bengkel/Rumah)",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "Klik Pilih Lokasi AHASS dan cari lokasi AHASS yang akan dituju",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "Pilih tanggal servis",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "Pilih waktu servis",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "Pilih Jenis Servis (Reguler atau Lainnya). Dan tulis keluhan apabila ada",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "Akan muncul estimasi harga. Cek kembali detail servis, klik “Lanjut”",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "Servis berhasil di pesan",
+   "px": 19
+  },
+  {
+   "tag": "h2",
+   "text": "Fitur-Fitur Lainnya",
+   "px": 40
+  },
+  {
+   "tag": "h3",
+   "text": "Berita",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "Merchant",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "Event Honda",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "Status Asuransi",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "Voucher Promo",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "Tracking Pesanan",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "Games",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "Komunitas",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "Honda Care",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "Bandingkan Motor",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "Simulasi Kredit",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "Riding Test",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "Trade In",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "History Service",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "E-payment",
+   "px": 19
+  }
+ ],
+ "nav": [
+  "About Us",
+  "Booking Service",
+  "Dealer Network",
+  "Product",
+  "News",
+  "Contact Us",
+  "Download"
+ ],
+ "ctas": [
+  {
+   "text": "Download",
+   "bg": "rgb(224, 33, 41)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "5px",
+   "h": 39,
+   "above": true
+  },
+  {
+   "text": "1",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 25,
+   "above": false
+  },
+  {
+   "text": "2",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 25,
+   "above": false
+  },
+  {
+   "text": "3",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 25,
+   "above": false
+  },
+  {
+   "text": "4",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 25,
+   "above": false
+  },
+  {
+   "text": "5",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 25,
+   "above": false
+  },
+  {
+   "text": "6",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 25,
+   "above": false
+  },
+  {
+   "text": "7",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 25,
+   "above": false
+  },
+  {
+   "text": "8",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 25,
+   "above": false
+  },
+  {
+   "text": "9",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 25,
+   "above": false
+  },
+  {
+   "text": "BOOKING LEWAT APLIKASI !",
+   "bg": "rgba(255, 255, 255, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 55,
+   "above": true
+  },
+  {
+   "text": "Lanjutkan di Website",
+   "bg": "rgba(97, 206, 112, 0)",
+   "color": "rgb(192, 30, 41)",
+   "radius": "50px",
+   "h": 54,
+   "above": true
+  }
+ ],
+ "prices": [
+  "Rp 30.000.000."
+ ],
+ "forms": [],
+ "images": {
+  "count": 145,
+  "withAlt": 121,
+  "lazy": 113,
+  "svgInline": 4,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://www.dayaauto.co.id/wp-content/uploads/2020/07/logo-daya.png",
+    "w": 102,
+    "h": 65,
+    "alt": "logo daya"
+   },
+   {
+    "src": "https://www.dayaauto.co.id/wp-content/uploads/2025/11/logo-honda.png",
+    "w": 58,
+    "h": 58,
+    "alt": "logo honda"
+   },
+   {
+    "src": "https://www.dayaauto.co.id/wp-content/uploads/2020/05/display-hp-1-new.webp",
+    "w": 380,
+    "h": 548,
+    "alt": "display hp 1 new"
+   },
+   {
+    "src": "https://www.dayaauto.co.id/wp-content/themes/daya.2.0/img/g-play.webp",
+    "w": 150,
+    "h": 50,
+    "alt": ""
+   },
+   {
+    "src": "https://www.dayaauto.co.id/wp-content/themes/daya.2.0/img/app-store.webp",
+    "w": 150,
+    "h": 50,
+    "alt": ""
+   },
+   {
+    "src": "https://www.dayaauto.co.id/wp-content/uploads/2026/07/SLIDER-copy.jpg",
+    "w": 1024,
+    "h": 529,
+    "alt": "SLIDER copy"
+   },
+   {
+    "src": "https://www.dayaauto.co.id/wp-content/uploads/2026/12/BEAT-Desember-DA-Baru.jpg.jpeg",
+    "w": 1024,
+    "h": 518,
+    "alt": "BEAT Desember DA Baru.jpg"
+   },
+   {
+    "src": "https://www.dayaauto.co.id/wp-content/uploads/2026/12/PCX-Desember-Baner-DA-03.jpg.jpg",
+    "w": 1024,
+    "h": 507,
+    "alt": "PCX Desember Baner DA 03.jpg"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Montserrat",
+  "headingPx": 40,
+  "headingWeight": "800",
+  "headingTransform": "none",
+  "body": "Roboto",
+  "bodyPx": 16,
+  "mono": [],
+  "ratio": 2.5
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(33, 37, 41)",
+  "link": "rgb(202, 33, 40)",
+  "primaryCta": "rgb(224, 33, 41)"
+ },
+ "surface": {
+  "radii": [
+   "4px x25",
+   "5px x1",
+   "0px 24px 24px 0px x1",
+   "24px 0px 0px 24px x1"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 142,
+  "cssAnimationRules": 50,
+  "keyframes": 64,
+  "keyframeNames": [
+   "sbi-sk-scaleout",
+   "sbi-sk-scaleout",
+   "fa-spin",
+   "fa-spin",
+   "show-content-image",
+   "turn-on-visibility",
+   "turn-off-visibility",
+   "lightbox-zoom-in",
+   "lightbox-zoom-out",
+   "overlay-menu__fade-in-animation",
+   "a",
+   "eicon-spin"
+  ],
+  "transitionProps": [
+   "all x55",
+   "opacity x40",
+   "transform x24",
+   "-webkit-transform x23"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 2,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 1,
+  "hoverProbe": [
+   {
+    "el": "About Us",
+    "changes": {
+     "color": [
+      "rgb(25, 25, 25)",
+      "rgb(202, 33, 40)"
+     ],
+     "borderColor": [
+      "rgb(25, 25, 25)",
+      "rgb(202, 33, 40)"
+     ]
+    },
+    "transition": "0.4s"
+   },
+   {
+    "el": "Booking Service",
+    "changes": {
+     "color": [
+      "rgb(25, 25, 25)",
+      "rgb(202, 33, 40)"
+     ],
+     "borderColor": [
+      "rgb(25, 25, 25)",
+      "rgb(202, 33, 40)"
+     ]
+    },
+    "transition": "0.4s"
+   },
+   {
+    "el": "Dealer Network",
+    "changes": {
+     "color": [
+      "rgb(25, 25, 25)",
+      "rgb(202, 33, 40)"
+     ],
+     "borderColor": [
+      "rgb(25, 25, 25)",
+      "rgb(202, 33, 40)"
+     ]
+    },
+    "transition": "0.4s"
+   },
+   {
+    "el": "Product",
+    "changes": {
+     "color": [
+      "rgb(25, 25, 25)",
+      "rgb(202, 33, 40)"
+     ],
+     "borderColor": [
+      "rgb(25, 25, 25)",
+      "rgb(202, 33, 40)"
+     ]
+    },
+    "transition": "0.4s"
+   },
+   {
+    "el": "News",
+    "changes": {
+     "color": [
+      "rgb(25, 25, 25)",
+      "rgb(202, 33, 40)"
+     ],
+     "borderColor": [
+      "rgb(25, 25, 25)",
+      "rgb(202, 33, 40)"
+     ]
+    },
+    "transition": "0.4s"
+   },
+   {
+    "el": "Contact Us",
+    "changes": {
+     "color": [
+      "rgb(25, 25, 25)",
+      "rgb(202, 33, 40)"
+     ],
+     "borderColor": [
+      "rgb(25, 25, 25)",
+      "rgb(202, 33, 40)"
+     ]
+    },
+    "transition": "0.4s"
+   },
+   {
+    "el": "Download",
+    "changes": {},
+    "transition": "0.3s"
+   },
+   {
+    "el": "BOOKING LEWAT APLIKASI !",
+    "changes": {
+     "backgroundColor": [
+      "rgba(255, 255, 255, 0)",
+      "rgba(2, 1, 1, 0)"
+     ]
+    },
+    "transition": "0.3s"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 16,
+  "stickyBottom": true
+ }
+}

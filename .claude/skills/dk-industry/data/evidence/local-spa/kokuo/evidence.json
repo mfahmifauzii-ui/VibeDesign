@@ -1,0 +1,348 @@
+{
+ "url": "https://kokuo.co.id",
+ "slug": "kokuo-co-id",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Home | Kokuo",
+ "description": "",
+ "lang": "en",
+ "docHeight": 5611,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "section",
+   "cls": "ke5pl1 comp-m466x0f5 wixui-section fwXYgt",
+   "top": 0,
+   "height": 600,
+   "heading": "Experience Japanese Massage",
+   "words": 22,
+   "images": 8,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 5
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "ke5pl1 comp-lycxr1mt wixui-section fwXYgt",
+   "top": 600,
+   "height": 800,
+   "heading": "About Us",
+   "words": 84,
+   "images": 6,
+   "svgs": 3,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "ke5pl1 comp-m4vr62v7 wixui-section fwXYgt",
+   "top": 1400,
+   "height": 606,
+   "heading": "Treatments",
+   "words": 16,
+   "images": 18,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 8
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "ke5pl1 comp-lz5j2bto wixui-section fwXYgt",
+   "top": 2006,
+   "height": 964,
+   "heading": "Our Locations",
+   "words": 55,
+   "images": 2,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "ke5pl1 comp-lylcjet6 wixui-section fwXYgt",
+   "top": 3619,
+   "height": 521,
+   "heading": "Training Center",
+   "words": 24,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "ke5pl1 comp-ly5tuwj4-container comp-ly5tuwj4 wixui-section u",
+   "top": 4140,
+   "height": 448,
+   "heading": "Disability Inclusion",
+   "words": 77,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "ke5pl1 comp-lugmgp9y wixui-section fwXYgt",
+   "top": 4589,
+   "height": 681,
+   "heading": "",
+   "words": 1,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "ke5pl1 comp-m4f8phqx-container comp-m4f8phqx wixui-section u",
+   "top": 2970,
+   "height": 649,
+   "heading": "What Kokuo Fams Say",
+   "words": 376,
+   "images": 60,
+   "svgs": 5,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h3",
+   "text": "About Us",
+   "px": 61
+  },
+  {
+   "tag": "h3",
+   "text": "Treatments",
+   "px": 61
+  },
+  {
+   "tag": "h3",
+   "text": "Our Locations",
+   "px": 61
+  },
+  {
+   "tag": "h3",
+   "text": "Training Center",
+   "px": 61
+  },
+  {
+   "tag": "h3",
+   "text": "Disability Inclusion",
+   "px": 61
+  },
+  {
+   "tag": "h3",
+   "text": "What Kokuo Fams Say",
+   "px": 61
+  }
+ ],
+ "nav": [
+  "About",
+  "Treatments",
+  "Locations",
+  "Training Center",
+  "Disability Inclusion",
+  "Products",
+  "Contact Us"
+ ],
+ "ctas": [
+  {
+   "text": "EN",
+   "bg": "rgba(190, 226, 212, 0)",
+   "color": "rgb(65, 62, 60)",
+   "radius": "0px",
+   "h": 45,
+   "above": true
+  },
+  {
+   "text": "See All",
+   "bg": "rgb(244, 250, 247)",
+   "color": "rgb(0, 0, 238)",
+   "radius": "500px",
+   "h": 40,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 45,
+  "withAlt": 11,
+  "lazy": 7,
+  "svgInline": 17,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://static.parastorage.com/services/linguist-flags/1.1005.0/assets/flags/round/GBR.png",
+    "w": 22,
+    "h": 22,
+    "alt": "English"
+   },
+   {
+    "src": "https://static.wixstatic.com/media/0b6927_e4441d1190074a22ba112f5d3cb07dae~mv2.jpeg/v1/fill/w_1280,h_600,al_c,q_85,usm_0.66_1.00_0.01,enc_av",
+    "w": 1280,
+    "h": 600,
+    "alt": "IMG_9001.jpeg"
+   },
+   {
+    "src": "https://static.wixstatic.com/media/0b6927_96659477c93b4d139b867c7eae6a0944~mv2.png/v1/fill/w_87,h_65,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,q",
+    "w": 87,
+    "h": 65,
+    "alt": "Kokuo2.png"
+   },
+   {
+    "src": "https://static.wixstatic.com/media/0b6927_14ebcd25278e4850a0f4035107b6dd65~mv2.png/v1/fill/w_1152,h_680,fp_0.74_0.33,q_90,usm_0.66_1.00_0.01",
+    "w": 1152,
+    "h": 680,
+    "alt": "landsk.png"
+   },
+   {
+    "src": "https://static.wixstatic.com/media/0b6927_1f94535339fc43a5a46685e1faaa0f36~mv2.png/v1/crop/x_0,y_388,w_3543,h_3155/fill/w_293,h_261,fp_0.50_",
+    "w": 293,
+    "h": 261,
+    "alt": "VECTOR MKT TOOLS SOGO-01.png"
+   },
+   {
+    "src": "https://static.wixstatic.com/media/0b6927_85c12b14cc284ebd9970151e3fa4e040~mv2.jpg/v1/fill/w_273,h_363,fp_0.59_0.44,q_90,enc_avif,quality_au",
+    "w": 273,
+    "h": 363,
+    "alt": ""
+   },
+   {
+    "src": "https://static.wixstatic.com/media/0b6927_056b507e69c94fd890ec7a9e7fda55d3~mv2.jpg/v1/fill/w_273,h_363,fp_0.64_0.51,q_90,enc_avif,quality_au",
+    "w": 273,
+    "h": 363,
+    "alt": ""
+   },
+   {
+    "src": "https://static.wixstatic.com/media/0b6927_dbb90a5525a044639befcef7d97a1fc8~mv2.jpg/v1/fill/w_273,h_363,q_90,enc_avif,quality_auto/0b6927_dbb",
+    "w": 273,
+    "h": 363,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "syne",
+  "headingPx": 73,
+  "headingWeight": "400",
+  "headingTransform": "none",
+  "body": "syne",
+  "bodyPx": 16,
+  "mono": [],
+  "ratio": 4.6
+ },
+ "colors": {
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(0, 0, 238)",
+  "primaryCta": "rgba(190, 226, 212, 0)"
+ },
+ "surface": {
+  "radii": [
+   "999px x2",
+   "500px x1",
+   "50% x1"
+  ],
+  "shadows": [
+   "rgba(19, 25, 70, 0) 1.5px 3.71px 9px 0px x2"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 450,
+  "cssAnimationRules": 44,
+  "keyframes": 29,
+  "keyframeNames": [
+   "slide-horizontal-new",
+   "slide-horizontal-old",
+   "slide-vertical-new",
+   "slide-vertical-old",
+   "out-in-new",
+   "out-in-old",
+   "itemDepth02233374943__fadeIn",
+   "itemDepth12472627565__fadeIn",
+   "SlideshowRepeater_none",
+   "SlideshowRepeater_slidePrevOut",
+   "SlideshowRepeater_slidePrevIn",
+   "SlideshowRepeater_slideNextOut"
+  ],
+  "transitionProps": [
+   "opacity x180",
+   "transform x137",
+   "filter x92",
+   "all x61"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 4,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 1,
+  "scrollRevealElements": 9,
+  "hoverProbe": [
+   {
+    "el": "About",
+    "changes": {},
+    "transition": "0.08s cubic-bezier(0, 0, 1, 1)"
+   },
+   {
+    "el": "Treatments",
+    "changes": {},
+    "transition": "0.08s cubic-bezier(0, 0, 1, 1)"
+   },
+   {
+    "el": "Locations",
+    "changes": {},
+    "transition": "0.08s cubic-bezier(0, 0, 1, 1)"
+   },
+   {
+    "el": "Training Center",
+    "changes": {},
+    "transition": "0.08s cubic-bezier(0, 0, 1, 1)"
+   },
+   {
+    "el": "Disability Inclusion",
+    "changes": {},
+    "transition": "0.08s cubic-bezier(0, 0, 1, 1)"
+   },
+   {
+    "el": "Products",
+    "changes": {},
+    "transition": "0.08s cubic-bezier(0, 0, 1, 1)"
+   },
+   {
+    "el": "Contact Us",
+    "changes": {},
+    "transition": "0.08s cubic-bezier(0, 0, 1, 1)"
+   },
+   {
+    "el": "BUTTON.comp-kbgakxea_r_comp-kkmqi5lg ",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 45,
+  "stickyBottom": false
+ }
+}

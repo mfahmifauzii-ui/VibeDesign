@@ -26,6 +26,7 @@ Pola yang membuat halaman buatan AI terlihat sama satu sama lain. Satu pola belu
 | 20 | Logo klien palsu ("Trusted by" + 6 logo abu) | manual | Hapus, atau nama klien nyata sebagai teks |
 | 21 | Radius 16-24px + bayangan lembut yang sama di semua kartu | manual | Radius dan bayangan dari style row; langgar sekali dengan sengaja |
 | 22 | Animasi fade-up di setiap elemen saat scroll | manual | Gerak hanya untuk 1-2 momen bermakna; reduced motion dimatikan |
+| 23 | Catatan proses jadi copy ("Hasil benchmark dari ...", label seperti `BENCHMARK KONTEN`, kata kompetitor) | scan W14 | Tulis untuk pengunjung; riset dan istilah skill tinggal di RESEARCH.md/MASTER.md |
 
 ## Cara pakai di putaran kritik
 1. `scan.py` sekarang melaporkan bagian "Peringatan pola slop AI". Targetkan **paling banyak 2 kode W**.

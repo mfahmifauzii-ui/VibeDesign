@@ -1,0 +1,532 @@
+{
+ "url": "https://dianabatik.com",
+ "slug": "dianabatik-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Diana Batik | Batik Indonesia Autentik",
+ "description": "Belanja batik autentik Indonesia untuk wanita, pria, dan pasangan. Hadir dalam batik tulis, batik cap, kain tradisional, serta busana modern berkualitas.",
+ "lang": "id",
+ "docHeight": 3241,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "site-header wp-block-template-part",
+   "top": 283,
+   "height": 47,
+   "heading": "",
+   "words": 7,
+   "images": 1,
+   "svgs": 5,
+   "bgImage": false,
+   "cards": 5,
+   "buttons": 4
+  },
+  {
+   "i": 1,
+   "tag": "footer",
+   "cls": "site-footer wp-block-template-part",
+   "top": 2910,
+   "height": 331,
+   "heading": "Menu",
+   "words": 32,
+   "images": 0,
+   "svgs": 8,
+   "bgImage": false,
+   "cards": 9,
+   "buttons": 3
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "Batik Pria",
+   "px": 30
+  },
+  {
+   "tag": "h1",
+   "text": "Semua Prodak",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Diana Batik – AYUNA TUNIK KEBAYA VISCOSE | Tunik Raya | Baju Kurung | Tunik Lebaran",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Diana Batik – AYUNDA BLOUSE MOTIF BATIK VISCOSE | Blouse Batwing Viscose",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Diana Batik – AYUNDA BLOUSE POLOS VISCOSE | Blouse Batwing Viscose",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Diana Batik – COUPLE AYUNA TUNIK KEBAYA VISCOSE | Tunik Raya | Baju Kurung | Tunik Lebaran",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Diana Batik – COUPLE ONE SET BATIK JUPRI | Couple Batik Viscose | Busui Friendly",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Diana Batik – COUPLE ONE SET BLOUSE JUPRI SERIES | Couple Kaftan Blouse Batik | Kaftan Lebaran",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Diana Batik – COUPLE ONE SET TUNIK MANUHARA LACE | Couple Set Tunik Batik Viscose",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Diana Batik – COUPLE OUTER GAMIS BATIK VISCOSE | Couple Set Gamis Batik Viscose | Gamis Lebaran",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "Diana Batik – COUPLE SET BLOUSE ARUNA POLOS | Couple Kaftan Blouse Batik | Kaftan Lebaran",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Menu",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Kontak",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Media Sosial",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Subscribe newsletter kami",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Keranjang Anda kosong",
+   "px": 24
+  }
+ ],
+ "nav": [
+  "Beranda",
+  "Tentang Kami",
+  "Koleksi",
+  "Kategori",
+  "Belanja",
+  "Beranda",
+  "Tentang Kami",
+  "Koleksi",
+  "Kategori",
+  "Belanja"
+ ],
+ "ctas": [
+  {
+   "text": "0",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(55, 30, 21)",
+   "radius": "0px",
+   "h": 30,
+   "above": true
+  },
+  {
+   "text": "Belanja Sekarang",
+   "bg": "rgb(176, 95, 67)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "Lihat Koleksi",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(176, 95, 67)",
+   "radius": "50px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "Batik Wanita",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(13, 20, 26)",
+   "radius": "28px",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "Batik Pria",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(13, 20, 26)",
+   "radius": "28px",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "Koleksi Sarimbit",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(13, 20, 26)",
+   "radius": "28px",
+   "h": 38,
+   "above": true
+  },
+  {
+   "text": "Pilih opsi",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(24, 26, 34)",
+   "radius": "28px",
+   "h": 39,
+   "above": false
+  },
+  {
+   "text": "Pilih opsi",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(24, 26, 34)",
+   "radius": "28px",
+   "h": 39,
+   "above": false
+  },
+  {
+   "text": "Pilih opsi",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(24, 26, 34)",
+   "radius": "28px",
+   "h": 39,
+   "above": false
+  },
+  {
+   "text": "Pilih opsi",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(24, 26, 34)",
+   "radius": "28px",
+   "h": 39,
+   "above": false
+  },
+  {
+   "text": "Pilih opsi",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(24, 26, 34)",
+   "radius": "28px",
+   "h": 39,
+   "above": false
+  },
+  {
+   "text": "Pilih opsi",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(24, 26, 34)",
+   "radius": "28px",
+   "h": 39,
+   "above": false
+  },
+  {
+   "text": "Pilih opsi",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(24, 26, 34)",
+   "radius": "28px",
+   "h": 39,
+   "above": false
+  },
+  {
+   "text": "Pilih opsi",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(24, 26, 34)",
+   "radius": "28px",
+   "h": 39,
+   "above": false
+  },
+  {
+   "text": "Pilih opsi",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(24, 26, 34)",
+   "radius": "28px",
+   "h": 39,
+   "above": false
+  },
+  {
+   "text": "Berlangganan",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "Kembali ke toko",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(24, 26, 34)",
+   "radius": "28px",
+   "h": 41,
+   "above": true
+  }
+ ],
+ "prices": [
+  "Rp215.000",
+  "Rp325.000",
+  "Rp140.000",
+  "Rp90.000",
+  "Rp585.000",
+  "Rp239.000",
+  "Rp295.000",
+  "Rp495.000",
+  "Rp535.000",
+  "Rp255.000",
+  "Rp315.000",
+  "Rp595.000"
+ ],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "search",
+     "name": "s",
+     "ph": "",
+     "label": "Search",
+     "inputmode": "",
+     "required": true
+    }
+   ],
+   "action": "https://dianabatik.com/"
+  },
+  {
+   "fields": [
+    {
+     "type": "hidden",
+     "name": "group",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "id",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "tags",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "metadata.plugin",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "email",
+     "name": "email",
+     "ph": "",
+     "label": "EMAIL *",
+     "inputmode": "",
+     "required": true
+    }
+   ],
+   "action": ""
+  }
+ ],
+ "images": {
+  "count": 18,
+  "withAlt": 10,
+  "lazy": 14,
+  "svgInline": 15,
+  "video": 1,
+  "sample": [
+   {
+    "src": "https://dianabatik.com/wp-content/uploads/2026/08/PNG-Krem-1-e1788019774930-300x175.png",
+    "w": 48,
+    "h": 28,
+    "alt": "Diana Batik"
+   },
+   {
+    "src": "https://dianabatik.com/wp-content/uploads/2026/08/DSCF9063-1536x1536.jpg",
+    "w": 139,
+    "h": 139,
+    "alt": ""
+   },
+   {
+    "src": "https://dianabatik.com/wp-content/uploads/2026/08/IMG_6414.jpg",
+    "w": 139,
+    "h": 139,
+    "alt": ""
+   },
+   {
+    "src": "https://dianabatik.com/wp-content/uploads/2026/08/18-SARIMBIT-DIBA-ALI-QEQE-FAUZAN0677-1-scaled-1-e1790423792774-150x150.jpg",
+    "w": 139,
+    "h": 139,
+    "alt": ""
+   },
+   {
+    "src": "https://dianabatik.com/wp-content/uploads/2026/08/batch_diana-18-of-84-600x600.jpg",
+    "w": 309,
+    "h": 309,
+    "alt": ""
+   },
+   {
+    "src": "https://dianabatik.com/wp-content/uploads/2026/08/18-SARIMBIT-DIBA-ALI-QEQE-FAUZAN0677-1-rotated-1-edited-600x600.jpg",
+    "w": 309,
+    "h": 309,
+    "alt": ""
+   },
+   {
+    "src": "https://dianabatik.com/wp-content/uploads/2026/08/batch_20250627_154829-450x450.jpg",
+    "w": 309,
+    "h": 309,
+    "alt": ""
+   },
+   {
+    "src": "https://dianabatik.com/wp-content/uploads/2026/08/IMG_2300-600x600.jpg",
+    "w": 309,
+    "h": 309,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Montserrat",
+  "headingPx": 32,
+  "headingWeight": "700",
+  "headingTransform": "none",
+  "body": "DMSans",
+  "bodyPx": 18,
+  "mono": [
+   "DMSans"
+  ],
+  "ratio": 1.8
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(24, 26, 34)",
+  "link": "rgb(24, 26, 34)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "28px x14",
+   "9999px x7",
+   "50px x3",
+   "20px x1"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 40,
+  "cssAnimationRules": 56,
+  "keyframes": 63,
+  "keyframeNames": [
+   "overlay-menu__fade-in-animation",
+   "wc-skeleton-shimmer",
+   "wc-skeleton-shimmer",
+   "wc-skeleton-shimmer",
+   "wc-skeleton-shimmer",
+   "wc-skeleton-shimmer",
+   "wc-skeleton-shimmer",
+   "wc-skeleton-shimmer",
+   "wc-skeleton-shimmer",
+   "loading__animation",
+   "wc-skeleton-shimmer",
+   "wc-skeleton-shimmer"
+  ],
+  "transitionProps": [
+   "opacity x12",
+   "transform x7",
+   "background-color x6",
+   "all x5"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 0,
+  "libs": [
+   "AOS"
+  ],
+  "videoAutoplay": 1,
+  "stickyElements": 1,
+  "scrollRevealElements": 7,
+  "hoverProbe": [
+   {
+    "el": "Beranda",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Tentang Kami",
+    "changes": {
+     "borderColor": [
+      "rgb(55, 30, 21)",
+      "rgb(55, 30, 21) rgb(55, 30, 21) rgb(0, 0, 0)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Koleksi",
+    "changes": {
+     "borderColor": [
+      "rgb(55, 30, 21)",
+      "rgb(55, 30, 21) rgb(55, 30, 21) rgb(0, 0, 0)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Kategori",
+    "changes": {
+     "borderColor": [
+      "rgb(55, 30, 21)",
+      "rgb(55, 30, 21) rgb(55, 30, 21) rgb(0, 0, 0)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "Belanja",
+    "changes": {
+     "borderColor": [
+      "rgb(55, 30, 21)",
+      "rgb(55, 30, 21) rgb(55, 30, 21) rgb(0, 0, 0)"
+     ]
+    },
+    "transition": "all"
+   },
+   {
+    "el": "BUTTON.wp-block-search__button has-ic",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "BUTTON.wc-block-mini-cart__button",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Belanja Sekarang",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 32,
+  "stickyBottom": false
+ }
+}

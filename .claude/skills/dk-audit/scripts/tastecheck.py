@@ -16,7 +16,7 @@ still looks at the screenshots and scores the taste rubric.
             grid, or most section headings centred
 
   python3 SKILLS/dk-audit/scripts/tastecheck.py build/ --out taste/
-  python3 SKILLS/dk-audit/scripts/tastecheck.py app/index.html --app --out taste/   # 390 only, clicks every [data-nav]
+  python3 SKILLS/dk-audit/scripts/tastecheck.py app/index.html --app --out taste/   # folder tanpa index.html: memakai *.html di folder itu (mis. landing.html)   # 390 only, clicks every [data-nav]
 
 Exit 0 = no advice, 1 = advice found, 2 = Playwright/browser missing (UNVERIFIED).
 """
@@ -205,9 +205,12 @@ def main(argv=None):
         print("UNVERIFIED: Playwright tidak terpasang", file=sys.stderr)
         return 2
     t = Path(a.target)
-    pages = [t] if t.is_file() else sorted(p for p in t.rglob("index.htm*") if "node_modules" not in p.parts and "design-system" not in p.parts)
+    skip = ("node_modules", "design-system", "research", "revamp", "shots", "taste", "assets")
+    pages = [t] if t.is_file() else sorted(p for p in t.rglob("index.htm*") if not set(skip) & set(p.parts))
+    if not pages and t.is_dir():
+        pages = sorted(p for p in t.glob("*.htm*"))  # halaman tunggal bernama lain (mis. landing.html)
     if not pages:
-        print("no index.html found", file=sys.stderr)
+        print("no index.html or *.html found", file=sys.stderr)
         return 2
     out = Path(a.out)
     out.mkdir(parents=True, exist_ok=True)

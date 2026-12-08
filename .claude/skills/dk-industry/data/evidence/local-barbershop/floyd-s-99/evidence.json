@@ -1,0 +1,365 @@
+{
+ "url": "https://www.floydsbarbershop.com",
+ "slug": "www-floydsbarbershop-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Floyd’s 99 Barbershop | Haircuts Near Me & Book Online",
+ "description": "Floyd’s 99 Barbershop is for everyone. Find expert haircuts, fades, color, shaves, and grooming services near you. Choose your stylist and book online today.",
+ "lang": "en",
+ "docHeight": 5492,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "relative styles_sideBySide__5vU0B styles_responsiveLayoutOff",
+   "top": 144,
+   "height": 600,
+   "heading": "",
+   "words": 3,
+   "images": 4,
+   "svgs": 3,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 3
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "max-w-3xl mx-auto overflow-hidden",
+   "top": 744,
+   "height": 104,
+   "heading": "Walk In, You're Always Welcome!",
+   "words": 6,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "max-w-3xl mx-auto p-8",
+   "top": 848,
+   "height": 280,
+   "heading": "",
+   "words": 1,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "",
+   "top": 1128,
+   "height": 926,
+   "heading": "What Our Clients Are Saying:",
+   "words": 400,
+   "images": 0,
+   "svgs": 21,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "relative min-h-[500px] lg:min-h-[700px] z-[1] text-white py-",
+   "top": 2054,
+   "height": 748,
+   "heading": "FLOYD’S PROMISE",
+   "words": 39,
+   "images": 6,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "div",
+   "cls": "max-w-3xl mx-auto overflow-hidden",
+   "top": 2803,
+   "height": 98,
+   "heading": "7-Day Worry-Free Guarantee",
+   "words": 3,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "",
+   "top": 2901,
+   "height": 491,
+   "heading": "",
+   "words": 6,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "",
+   "top": 3392,
+   "height": 1025,
+   "heading": "MORE COOL STUFF",
+   "words": 48,
+   "images": 4,
+   "svgs": 5,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 8,
+   "tag": "div",
+   "cls": "",
+   "top": 4416,
+   "height": 96,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 9,
+   "tag": "div",
+   "cls": "max-w-3xl mx-auto overflow-hidden",
+   "top": 4512,
+   "height": 284,
+   "heading": "We're Hiring!",
+   "words": 5,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 10,
+   "tag": "div",
+   "cls": "",
+   "top": 4797,
+   "height": 96,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "Walk In, You're Always Welcome!",
+   "px": 34
+  },
+  {
+   "tag": "h2",
+   "text": "What Our Clients Are Saying:",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "FLOYD’S PROMISE",
+   "px": 60
+  },
+  {
+   "tag": "h3",
+   "text": "We don’t do basic. Every visit comes with next-level service, expert craftsmanship, and the kind of extras that make all the difference.",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "7-Day Worry-Free Guarantee",
+   "px": 34
+  },
+  {
+   "tag": "h2",
+   "text": "MORE COOL STUFF",
+   "px": 77
+  },
+  {
+   "tag": "h3",
+   "text": "Want to Own a Floyd's",
+   "px": 60
+  },
+  {
+   "tag": "h3",
+   "text": "The Club!",
+   "px": 60
+  },
+  {
+   "tag": "h3",
+   "text": "FLOYD'S RADIO",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "We're Hiring!",
+   "px": 58
+  }
+ ],
+ "nav": [
+  "CUTS",
+  "COLOR",
+  "FADES",
+  "SHAVES",
+  "Careers",
+  "Franchise With Us"
+ ],
+ "ctas": [
+  {
+   "text": "Book Now",
+   "bg": "rgb(196, 35, 23)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 40,
+   "above": true
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 20,
+  "withAlt": 13,
+  "lazy": 19,
+  "svgInline": 45,
+  "video": 1,
+  "sample": [
+   {
+    "src": "https://www.floydsbarbershop.com/_next/image?url=https%3A%2F%2Ffloyds99barber.wpenginepowered.com%2Fwp-content%2Fuploads%2F2024%2F03%2FPlaqu",
+    "w": 150,
+    "h": 100,
+    "alt": ""
+   },
+   {
+    "src": "https://www.floydsbarbershop.com/_next/image?url=https%3A%2F%2Ffloyds99barber.wpenginepowered.com%2Fwp-content%2Fuploads%2F2026%2F10%2FHomeP",
+    "w": 448,
+    "h": 370,
+    "alt": ""
+   },
+   {
+    "src": "https://www.floydsbarbershop.com/_next/image?url=https%3A%2F%2Ffloyds99barber.wpenginepowered.com%2Fwp-content%2Fuploads%2F2026%2F11%2F900X6",
+    "w": 448,
+    "h": 299,
+    "alt": ""
+   },
+   {
+    "src": "https://www.floydsbarbershop.com/_next/image?url=https%3A%2F%2Ffloyds99barber.wpenginepowered.com%2Fwp-content%2Fuploads%2F2026%2F11%2FWebsi",
+    "w": 512,
+    "h": 600,
+    "alt": ""
+   },
+   {
+    "src": "https://www.floydsbarbershop.com/_next/image?url=https%3A%2F%2Ffloyds99barber.wpenginepowered.com%2Fwp-content%2Fuploads%2F2025%2F05%2FListe",
+    "w": 1200,
+    "h": 216,
+    "alt": ""
+   },
+   {
+    "src": "https://www.floydsbarbershop.com/_next/image?url=https%3A%2F%2Ffloyds99barber.wpenginepowered.com%2Fwp-content%2Fuploads%2F2025%2F05%2FPromi",
+    "w": 1280,
+    "h": 748,
+    "alt": "BG Image"
+   },
+   {
+    "src": "https://www.floydsbarbershop.com/_next/image?url=https%3A%2F%2Ffloyds99barber.wpenginepowered.com%2Fwp-content%2Fuploads%2F2024%2F09%2Fico-s",
+    "w": 57,
+    "h": 55,
+    "alt": "Customized Consultation"
+   },
+   {
+    "src": "https://www.floydsbarbershop.com/_next/image?url=https%3A%2F%2Ffloyds99barber.wpenginepowered.com%2Fwp-content%2Fuploads%2F2024%2F09%2Fico-s",
+    "w": 101,
+    "h": 53,
+    "alt": "Expertly Crafted Cut"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "__degular_174c7e",
+  "headingPx": 18,
+  "headingWeight": "400",
+  "headingTransform": "none",
+  "body": "__degular_174c7e",
+  "bodyPx": 23,
+  "mono": [],
+  "ratio": 0.8
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(2, 8, 23)",
+  "link": "rgb(2, 8, 23)",
+  "primaryCta": "rgb(196, 35, 23)"
+ },
+ "surface": {
+  "radii": [],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 28,
+  "cssAnimationRules": 37,
+  "keyframes": 36,
+  "keyframeNames": [
+   "fa-beat",
+   "fa-bounce",
+   "fa-fade",
+   "fa-beat-fade",
+   "fa-flip",
+   "fa-shake",
+   "fa-spin",
+   "mapboxgl-spin",
+   "mapboxgl-user-location-dot-pulse",
+   "button-pop",
+   "checkmark",
+   "modal-pop"
+  ],
+  "transitionProps": [
+   "transform x13",
+   "opacity x10",
+   "color x5",
+   "background-color x5"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 1,
+  "stickyElements": 0,
+  "scrollRevealElements": 2,
+  "hoverProbe": [
+   {
+    "el": "BUTTON.",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Book Now",
+    "changes": {},
+    "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0."
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 16,
+  "stickyBottom": true
+ }
+}

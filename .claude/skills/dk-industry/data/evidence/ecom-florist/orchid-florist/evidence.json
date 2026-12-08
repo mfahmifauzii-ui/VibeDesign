@@ -1,0 +1,582 @@
+{
+ "url": "https://www.orchid-florist.com",
+ "slug": "www-orchid-florist-com",
+ "checked": "2026-12-07",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Toko Bunga di Jakarta, Florist Online Delivery - Orchid Florist",
+ "description": "Orchid Florist adalah Toko bunga online dan florist Jakarta yang menyediakan rangkaian bunga lengkap untuk berbagai acara dengan layanan pengiriman cepat dan aman.",
+ "lang": "id",
+ "docHeight": 6179,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "desktop-view clearfix",
+   "top": 0,
+   "height": 263,
+   "heading": "",
+   "words": 23,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 8,
+   "buttons": 5
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "hide-after",
+   "top": 263,
+   "height": 5268,
+   "heading": "SHOP BY OCCASIONS",
+   "words": 748,
+   "images": 65,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 23,
+   "buttons": 12
+  },
+  {
+   "i": 2,
+   "tag": "footer",
+   "cls": "footer hide-after",
+   "top": 5532,
+   "height": 647,
+   "heading": "",
+   "words": 127,
+   "images": 13,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 12,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "div",
+   "cls": "show",
+   "top": 725,
+   "height": 50,
+   "heading": "",
+   "words": 1,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "div",
+   "cls": "magic-hidden-wrapper",
+   "top": -10000,
+   "height": 10,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "Produk Baru",
+   "px": 19
+  },
+  {
+   "tag": "h2",
+   "text": "Kasih Sayang",
+   "px": 19
+  },
+  {
+   "tag": "h2",
+   "text": "Selamat",
+   "px": 19
+  },
+  {
+   "tag": "h2",
+   "text": "Ulang Tahun",
+   "px": 19
+  },
+  {
+   "tag": "h2",
+   "text": "Kelahiran",
+   "px": 19
+  },
+  {
+   "tag": "h2",
+   "text": "Bunga Wisuda",
+   "px": 19
+  },
+  {
+   "tag": "h2",
+   "text": "Lekas Sembuh",
+   "px": 19
+  },
+  {
+   "tag": "h2",
+   "text": "Dukacita",
+   "px": 19
+  },
+  {
+   "tag": "h2",
+   "text": "Buket Pengantin",
+   "px": 19
+  },
+  {
+   "tag": "h3",
+   "text": "KOTAK BUNGA",
+   "px": 10
+  },
+  {
+   "tag": "h2",
+   "text": "LUMIERE",
+   "px": 15
+  },
+  {
+   "tag": "h3",
+   "text": "KOTAK BUNGA",
+   "px": 10
+  },
+  {
+   "tag": "h2",
+   "text": "VELOURA",
+   "px": 15
+  },
+  {
+   "tag": "h3",
+   "text": "KOTAK BUNGA",
+   "px": 10
+  },
+  {
+   "tag": "h2",
+   "text": "MISTLEVA",
+   "px": 15
+  },
+  {
+   "tag": "h3",
+   "text": "KOTAK BUNGA",
+   "px": 10
+  },
+  {
+   "tag": "h2",
+   "text": "AMORETTE",
+   "px": 15
+  },
+  {
+   "tag": "h3",
+   "text": "KOTAK BUNGA",
+   "px": 10
+  },
+  {
+   "tag": "h2",
+   "text": "SOLENNE",
+   "px": 15
+  },
+  {
+   "tag": "h3",
+   "text": "KOTAK BUNGA",
+   "px": 10
+  },
+  {
+   "tag": "h2",
+   "text": "SNOLLA",
+   "px": 15
+  },
+  {
+   "tag": "h3",
+   "text": "KOTAK BUNGA",
+   "px": 10
+  },
+  {
+   "tag": "h2",
+   "text": "FLORIELLE",
+   "px": 15
+  },
+  {
+   "tag": "h3",
+   "text": "KOTAK BUNGA",
+   "px": 10
+  },
+  {
+   "tag": "h2",
+   "text": "BELLORA",
+   "px": 15
+  },
+  {
+   "tag": "h3",
+   "text": "BUNGA BERDIRI",
+   "px": 10
+  },
+  {
+   "tag": "h2",
+   "text": "ETERNAL TRIBUTE",
+   "px": 15
+  },
+  {
+   "tag": "h3",
+   "text": "BUNGA PAPAN",
+   "px": 10
+  },
+  {
+   "tag": "h2",
+   "text": "FESTIVE BLOOM",
+   "px": 15
+  },
+  {
+   "tag": "h3",
+   "text": "BUNGA MEJA",
+   "px": 10
+  },
+  {
+   "tag": "h2",
+   "text": "SWEET BLUSH",
+   "px": 15
+  },
+  {
+   "tag": "h3",
+   "text": "BUNGA MEJA",
+   "px": 10
+  },
+  {
+   "tag": "h2",
+   "text": "IMPERIAL PASTELS",
+   "px": 15
+  },
+  {
+   "tag": "h3",
+   "text": "KOTAK BUNGA",
+   "px": 10
+  },
+  {
+   "tag": "h2",
+   "text": "WHISPERING ORCHIDS",
+   "px": 15
+  },
+  {
+   "tag": "h3",
+   "text": "KOTAK BUNGA",
+   "px": 10
+  },
+  {
+   "tag": "h2",
+   "text": "MAJESTIC WHITE",
+   "px": 15
+  },
+  {
+   "tag": "h3",
+   "text": "KOTAK BUNGA",
+   "px": 10
+  },
+  {
+   "tag": "h2",
+   "text": "BLUSH WHIMSY",
+   "px": 15
+  },
+  {
+   "tag": "h3",
+   "text": "HAND BOUQUET",
+   "px": 10
+  }
+ ],
+ "nav": [
+  "KUNJUNGI BLOG",
+  "Wishlist",
+  "HAND BOUQUET",
+  "BUNGA MEJA",
+  "KOTAK BUNGA",
+  "BUNGA BERDIRI",
+  "BUNGA PAPAN",
+  "BUNGA PENGANTIN",
+  "GIFT",
+  "BERDASARKAN ACARA"
+ ],
+ "ctas": [
+  {
+   "text": "KUNJUNGI BLOG",
+   "bg": "rgb(140, 198, 63)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 41,
+   "above": true
+  },
+  {
+   "text": "IDR",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "0px",
+   "h": 18,
+   "above": true
+  },
+  {
+   "text": "ID",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "0px",
+   "h": 18,
+   "above": true
+  },
+  {
+   "text": "AKUN SAYA",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(133, 191, 63)",
+   "radius": "0px",
+   "h": 18,
+   "above": true
+  },
+  {
+   "text": "LIHAT SEMUA BEST SELLER",
+   "bg": "rgb(140, 198, 63)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 47,
+   "above": false
+  },
+  {
+   "text": "‹",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "0px",
+   "h": 17,
+   "above": false
+  },
+  {
+   "text": "›",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "0px",
+   "h": 17,
+   "above": false
+  },
+  {
+   "text": "ABOUT US",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(140, 198, 63)",
+   "radius": "0px",
+   "h": 42,
+   "above": false
+  },
+  {
+   "text": "ORDER & DELIVERY",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(140, 198, 63)",
+   "radius": "0px",
+   "h": 42,
+   "above": false
+  }
+ ],
+ "prices": [
+  "IDR 500.000\nK",
+  "IDR 600.000\nK",
+  "IDR 700.000\nK",
+  "IDR 750.000\nK",
+  "IDR 450.000\nK",
+  "IDR 550.000",
+  "IDR 2.200.000",
+  "IDR 1.000.000",
+  "IDR 3.000.000",
+  "IDR 1.300.000\nK",
+  "IDR 1.550.000\nK",
+  "IDR 2.000.000\nK",
+  "IDR 1.450.000",
+  "IDR 800.000\nK",
+  "IDR 2.000.000",
+  "IDR 500.000"
+ ],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "email",
+     "name": "email_subscribe",
+     "ph": "Tulis e-mail Anda",
+     "label": "",
+     "inputmode": "",
+     "required": true
+    },
+    {
+     "type": "button",
+     "name": "gc-subscribe",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": ""
+  }
+ ],
+ "images": {
+  "count": 73,
+  "withAlt": 57,
+  "lazy": 0,
+  "svgInline": 1,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://www.orchid-florist.com/public/themes/orchid/frontend/img/newLogo.png",
+    "w": 110,
+    "h": 151,
+    "alt": "Orchid"
+   },
+   {
+    "src": "https://www.orchid-florist.com/uploads/desktop/135fb6b84c3c58ee34cd9291a5d7043c0e8d5307.jpeg",
+    "w": 1280,
+    "h": 537,
+    "alt": "Christmas Hampers 2026"
+   },
+   {
+    "src": "https://www.orchid-florist.com/uploads/desktop/2cb4ba2da68b86496242c263f59ab1d5e60b1a0e.jpg",
+    "w": 1280,
+    "h": 537,
+    "alt": "Promo Bunga Papan"
+   },
+   {
+    "src": "https://www.orchid-florist.com/uploads/desktop/4a5b15040ad6f22ab60c5905f3d4baa1097b2d23.jpg",
+    "w": 1280,
+    "h": 537,
+    "alt": "Free Delivery "
+   },
+   {
+    "src": "https://www.orchid-florist.com/uploads/desktop/529394943d29611fb42b121772d4e13c66759dca.jpg",
+    "w": 1280,
+    "h": 537,
+    "alt": "Corporate "
+   },
+   {
+    "src": "https://www.orchid-florist.com/uploads/desktop/d87bd9bd62f0356014acf3c588e921a6dd1c06f6.jpg",
+    "w": 1280,
+    "h": 537,
+    "alt": "Wedding "
+   },
+   {
+    "src": "https://www.orchid-florist.com/uploads/545x545/47db055b9e7bcb4b764cf66ef089b92a31a95bf8.jpg",
+    "w": 334,
+    "h": 334,
+    "alt": "Produk Baru"
+   },
+   {
+    "src": "https://www.orchid-florist.com/uploads/545x545/5215ff1226abea23ff7316ed0d7b37e3b81e7143.jpg",
+    "w": 334,
+    "h": 334,
+    "alt": "Kasih Sayang"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "MontserratSemiBold",
+  "headingPx": 18,
+  "headingWeight": "700",
+  "headingTransform": "none",
+  "body": "MontserratLight",
+  "bodyPx": 14,
+  "mono": [
+   "MontserratBold",
+   "HK Grotesk"
+  ],
+  "ratio": 1.3
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(51, 51, 51)",
+  "link": "rgb(140, 198, 63)",
+  "primaryCta": "rgb(140, 198, 63)"
+ },
+ "surface": {
+  "radii": [],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 42,
+  "cssAnimationRules": 5,
+  "keyframes": 11,
+  "keyframeNames": [
+   "progress-bar-stripes",
+   "progress-bar-stripes",
+   "fa-spin",
+   "fa-spin",
+   "spin-loading",
+   "spin-loading",
+   "quicklook",
+   "quicklook",
+   "quicklook-p",
+   "quicklook-p",
+   "fadeOut"
+  ],
+  "transitionProps": [
+   "opacity x13",
+   "transform x9",
+   "all x8",
+   "none x4"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 2,
+  "hoverProbe": [
+   {
+    "el": "KUNJUNGI BLOG",
+    "changes": {
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(51, 51, 51)"
+     ],
+     "opacity": [
+      "1",
+      "0.5"
+     ]
+    },
+    "transition": "0.3s"
+   },
+   {
+    "el": "LIHAT SEMUA BEST SELLER",
+    "changes": {
+     "color": [
+      "rgb(255, 255, 255)",
+      "rgb(51, 51, 51)"
+     ]
+    },
+    "transition": "0.3s"
+   },
+   {
+    "el": "ABOUT US",
+    "changes": {
+     "backgroundColor": [
+      "rgb(255, 255, 255)",
+      "rgb(140, 198, 63)"
+     ],
+     "color": [
+      "rgb(140, 198, 63)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "0.3s"
+   },
+   {
+    "el": "ORDER & DELIVERY",
+    "changes": {
+     "backgroundColor": [
+      "rgb(255, 255, 255)",
+      "rgb(140, 198, 63)"
+     ],
+     "color": [
+      "rgb(140, 198, 63)",
+      "rgb(255, 255, 255)"
+     ]
+    },
+    "transition": "0.3s"
+   }
+  ]
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 16,
+  "stickyBottom": false
+ }
+}
