@@ -16,16 +16,16 @@ Moodboard "Padma Hotels Flagship" memakai Deep Forest Green #1F3328 + foto lemba
 - Swatch flagship diganti: Ink Green #1A2A22 (hanya teks & section gelap), Cream, Bone, Gold tipis.
 - Imaji hero jangan identik Ubud: pakai cahaya pagi lewat daun/tirai/linen/air yang tidak bisa dikenali sebagai satu lokasi. Foto lokasi spesifik baru muncul di bagian Chapters.
 
-### 2.2 Lima "rasa" terlalu mirip
-Slow, Healing, Calm, Oasis dibaca pengunjung sebagai sinonim. Tiap chapter butuh jangkar indera + momen, bukan sekadar kata sifat. Draf (konfirmasi dengan fakta properti):
+### 2.2 Lima "rasa" harus dibedakan dengan jangkar indera
+Slow, Healing, Calm, Oasis terbaca sinonim bila hanya kata sifat. Tiap chapter punya jangkar indera + momen. Semarang dan Karawang saya isi dari situs resmi dan liputan (lihat 2.7); Legian dan Bandung masih draf.
 | Properti | Rasa | Jangkar indera | Untuk momen |
 |---|---|---|---|
-| Legian | Playful | garam, sore, musik | kabur rame-rame |
+| Legian | Playful | garam, sore, musik (draf) | kabur rame-rame |
 | Ubud | Slow | kabut, air hangat, tanah | melambat, ritual |
-| Bandung | Healing | udara dingin, uap, hijau teh/pinus | pulih setelah capek |
-| Semarang | Calm | (isi: karakter kota/bangunan) | berhenti sejenak |
-| Karawang | Oasis | (isi: kantong hijau di tengah rutinitas) | akhir pekan dekat |
-Aturan: satu kata rasa, satu jangkar indera, satu kalimat. Dua baris terakhir butuh fakta dari Anda, jangan dikarang.
+| Bandung | Healing | udara dingin, uap, hijau (draf) | pulih setelah capek |
+| Semarang | **Gather** (ganti dari Calm) | taman rimbun, kolam, meja panjang, warisan multikultur kota | kumpul keluarga, perayaan |
+| Karawang | Oasis | kolam laguna, taman, satu jam dari Jakarta | akhir pekan keluarga, jeda dari kawasan industri |
+Keputusan saya: Semarang tidak cocok disebut "Calm". Situs resminya menjual "contemporary opulence" dengan taman, kolam, waterpark, kids club, dan ballroom besar. Itu hotel untuk berkumpul, bukan menyepi. "Calm" tumpang tindih dengan "Slow" Ubud. "Gather" menyatu dengan "Satu rumah": rumah tempat orang berkumpul. Kalau Anda ingin tetap Calm, tinggal kembalikan.
 
 ### 2.3 Signature Visual (wajib, HF11): "Garis Emas yang menjadi Cakrawala"
 Satu garis emas 1px mengalir sepanjang halaman: underline eyebrow, lalu garis cakrawala di Chapters dengan 5 penanda (satu per properti). Layar pertama: garis tergambar (draw) di bawah headline hero, diberi `data-signature`. Ini ide desain saya, bukan dari video; gerakannya mengikuti teknik yang teramati di bagian 4.
@@ -118,10 +118,21 @@ Catatan: 3 video Casa Momo direkam di HP (titik abu-abu yang terlihat adalah ind
 4. **Build** mobile-first satu halaman, audit `scan.py` target 0 Hard-Fail.
 5. **Ubud** menyusul dengan template sama dan token hijau.
 
+### 2.7 Temuan dari situs resmi dan liputan (cek Des 2026)
+- Grup: padmahotels.com mendaftar 5 properti: Padma Resort Legian, Padma Resort Ubud, Padma Hotel Bandung, Padma Hotel Semarang, dan **Resinda Hotel Karawang (managed by Padma Hotels)**. Bekas Sekar Alliance Hotel Management; menyebut koleksi seni di hotelnya (mendukung pilar "Art").
+- Semarang (dibuka 2022): "contemporary opulence" dari warisan multikultural Semarang; suasana resor, taman rimbun, kolam, waterpark, kids club, ballroom hingga ribuan tamu.
+- Karawang: bernama **Resinda**, bukan "Padma Karawang". "Urban resort", "tropical sophistication", kolam bergaya laguna (Emerald Pool), Resinda Oasis Park, sento Jepang, akhir pekan keluarga, juga tamu bisnis. Peringkat 5 hotel ramah-keluarga dunia di TripAdvisor Travellers' Choice 2024 (menurut artikel What's New Indonesia, Mei 2026).
+- Tiap properti sudah punya situs sendiri (padmahotelsemarang.com, resindahotel.com, dst.). Reserve di flagship = tautan ke pemesanan situs properti, bukan membangun ulang mesin booking.
+- Data berbeda antar sumber (jumlah kamar 224/236/256, bintang 4 vs 5): jangan cetak angka itu tanpa konfirmasi dari Padma.
+
+Konsekuensi untuk konsep flagship:
+1. Flagship harus punya ruang untuk keluarga dan perayaan, bukan hanya kemewahan sunyi. Manifesto "Nature, Art, Home" tetap, tapi kartu Semarang dan Karawang tampil hangat dan ramah, bukan sepi. Ini alasan lain flagship tidak boleh dibuat hijau-hutan-sunyi seperti Ubud.
+2. Karawang tampil sebagai "Resinda, by Padma" (label kecil "Managed by Padma"). Perlu konfirmasi Anda bahwa Resinda memang ingin tampil setara di flagship.
+
 ## 6. Keputusan (terkunci)
 1. Moodboard flagship dibenahi, Gold/Stone dikoreksi: setuju.
 2. Momen besar: **HOME**.
-3. Jangkar indera Semarang/Karawang: belum ada fakta; build memakai placeholder netral ("TBD") sampai diisi.
+3. Semarang = **Gather**, Karawang = **Oasis** (Resinda, by Padma); dasar di 2.2 dan 2.7. Legian/Bandung tetap draf.
 4. URL: `padmahotels.com/ubud`.
 5. Aset: placeholder (bukan untuk rilis).
 6. Pengecualian blur/`clip-path`: sudah masuk template MASTER.md dan skill.
