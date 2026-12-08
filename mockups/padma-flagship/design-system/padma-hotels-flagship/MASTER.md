@@ -36,6 +36,10 @@
   - Keputusan konten: Choose your chapter dibuka satu kalimat konsep grup lalu kartu rasa; tanpa harga, rating, atau daftar fasilitas <- bukti: Sudamala (research/padma-flagship/www-sudamalaresorts-com) dan AYANA "Four journeys" (research/padma-flagship/www-ayana-com-bali-ayana-resort)
   - Keputusan layout: tagline serif kecil di tepi bawah hero, foto tidak ditimpa teks besar <- bukti: The Trans Luxury Bandung (research/padma-flagship/www-thetranshotel-com)
   - Keputusan motion: tanpa kilau emas (shimmer) dan tanpa popup di atas hero <- bukti: keyframes ctaShimmer di research/padma-flagship/www-thetranshotel-com dan popup promo di research/padma-flagship/www-sudamalaresorts-com
+  - Keputusan layout: halaman Ubud full-bleed (padding 14px mobile, 28px desktop), foto dan panel menempel ke tepi <- bukti: research/casamomo/www-casamomo-at (padding minimal) dan research/white-desert/white-desert-com (edge-to-edge di mobile)
+  - Keputusan motion: Feel at Home di flagship = adegan objek terbang melewati kamera selagi section dikunci (8 objek, garis gerbang membesar, kata naik per kata) <- bukti: research/casamomo/feel-at-home-anatomy.md
+  - Keputusan motion: Ubud memakai kata raksasa UBUD yang larut ke kabut (blur + opacity) saat scroll, rel horizontal terkunci dengan kartu terang, kata outline SLOW bergeser, garis emas ritme harian <- bukti: research/white-desert/ubud-reference-notes.md
+  - Keputusan motion: scroll berinersia (Lenis, lerp 0.075) di seluruh situs, sentuhan tetap native <- bukti: stack Lenis terdeteksi di research/white-desert/white-desert-com dan Framer/Lenis di research/casamomo/www-casamomo-at
   - Keputusan motion: arrival wordmark terurai lalu video melebar dari kapsul, manifesto menyala kata demi kata, kartu bab bertumpuk menempel, HOME bermasker foto, headline buram ke tajam, wordmark footer bergeser <- bukti: 5 video referensi pengguna (Casa Momo x3, Balinesia, Auxalisse), bukan situs di research/
 - Resep komposisi (dari riset dan video referensi, BUKAN resep script): Arrival (wordmark + hero video) > Manifesto > HOME (momen besar) > Choose your chapter (5 kartu bertumpuk) > Pilar Slow/Grow/Art/Home (kolase) > Store teaser > Footer wordmark
 - Alasan resep script diganti: script memilih resep booking tanggal (peta, tab, katalog, jadwal) yang tidak cocok untuk situs payung grup tanpa harga; struktur diturunkan dari AYANA/Sudamala (bab) dan referensi video.
@@ -138,3 +142,11 @@
 - Token gerak di tokens.css: --ease-out, --dur-fast, --dur-base, --dur-slow. Pakai token, bukan angka mentah.
 - Audit: dk-audit (0 Hard-Fail, rubrik >= 8.5, kritik visual taste >= 9/12 setelah >= 1 putaran)
 - Anti-patterns: No spanduk cookie panjang menutup judul dan menu; No menu 11-13 item; No discount badge; No countdown; No stock room
+
+
+## Ubud (halaman properti, `/ubud`)
+Satu sistem dengan flagship; hijau hutan membawa halaman (lukisan, bukan galeri).
+- Palet Ubud: Forest #1F3328 (latar utama), Deep #16241C (rel dan ritme), Mist #DDE6DA (stay), Cream #F7F3EA (teks dan kartu), Gold #B59C71 (label dan garis, kontras 5.09:1 di Forest), teks lembut #C9D1C4 (8.58:1).
+- Display: Cormorant Garamond Light, kata raksasa UBUD huruf besar; label Marcellus; body Manrope. Tombol 44px, radius 2px.
+- Struktur: hero (kata raksasa), pernyataan di grid garis tipis, rel Four slow things (Mist, Water, Soil, Ritual), kata outline SLOW, A day at Ubud (06:00 Mist, 10:00 Water, 15:00 Clay, 19:30 Gamelan; jadwal indikatif), Stay/Eat/Restore, Stay slow + Reserve, bab Padma lain.
+- Foto placeholder dari moodboard; Villa dan Garden table masih bingkai berlabel.

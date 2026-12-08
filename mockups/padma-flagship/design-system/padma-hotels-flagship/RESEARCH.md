@@ -106,6 +106,18 @@
 - Stack & keyword: title 'Gumaya Tower Hotel - A Luxurious Five-star Business Hotel'
 - Penilaian: JANGAN ikuti hampir semuanya: kontak sebagai nav, tiga CTA bersaing, slider
 
+### Referensi inspirasi: White Desert (white-desert.com)
+- Source level: observed | Tanggal cek: 2026-12-08
+- Jenis: inspirasi (perjalanan mewah, bukan hotel; hanya untuk pola gerak dan layout, bukan pesaing langsung)
+- Evidence: research/white-desert/white-desert-com
+- Struktur konten & urutan section: hero kata raksasa, pernyataan serif, trip, camp (rel horizontal), kutipan, kata raksasa pudar, peta + statistik gelap, CTA
+- Layout: full-bleed, garis vertikal tipis, kartu terang mengambang di atas foto
+- UI Craft: Oswald uppercase raksasa + serif italic, radius 2px
+- Motion & micro-animation: Lenis, kata raksasa larut ke kabut, panel horizontal terkunci, 65 transition
+- Typography: Oswald + Cardinal Classic
+- Stack & keyword: Next.js, Lenis; title 'Luxury Adventures in Antarctica | White Desert'
+- Penilaian: IKUTI pola gerak dan full-bleed untuk Ubud; ADAPTASI kata raksasa ke serif Cormorant; JANGAN ikuti banner cookie yang menutup layar, harga di kartu, atau statistik angka tanpa sumber
+
 ## Rangkuman
 - Pola yang diikuti atau diadaptasi (sumber): narasi bab + pemilih beberapa properti (AYANA, Sudamala, Tentrem); header minimal menu-logo-Reserve (Hanging Gardens, Qunci); tagline serif kecil di tepi bawah hero (Trans); hero detail/tekstur (Komaneka); pernyataan konsep serif kecil (Tugu); JSON-LD lengkap + hreflang (Qunci, AYANA).
 - Pola yang JANGAN diikuti dan alasannya: popup/cookie di atas hero (Sudamala, Tentrem); nav putih di atas video terang (Komaneka); heading dipecah per huruf (AYANA); copy superlatif tanpa pembeda (Hanging Gardens, Tentrem); kilau emas pada tombol (Trans); bar pemesanan di hero flagship dan tiga CTA bersaing (Trans, Gumaya); hero slider pucat, Museo + Arial, ikon FontAwesome beranimasi (Tentrem); embed pihak ketiga sebagai hero (Sudamala); WhatsApp melayang (Komaneka, Hanging Gardens); halaman puluhan section tanpa ritme (Tugu, AYANA).
