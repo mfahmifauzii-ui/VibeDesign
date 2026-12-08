@@ -1,0 +1,667 @@
+{
+ "url": "https://www.komaneka.com/",
+ "slug": "www-komaneka-com",
+ "checked": "2026-12-08",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Luxury Hotels in Ubud and Keramas Beach, Bali | Komaneka",
+ "description": "Komaneka Resorts, is a collection of boutique hotels, each carefully created to fulfill travelers' expectations of upscale luxury hotel and lifestyle.",
+ "lang": "en-US",
+ "docHeight": 5045,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "section",
+   "cls": "banner",
+   "top": 0,
+   "height": 800,
+   "heading": "",
+   "words": 10,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 5,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "page-content bg-cream",
+   "top": 827,
+   "height": 1093,
+   "heading": "About",
+   "words": 437,
+   "images": 10,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 10,
+   "buttons": 10
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "section-title",
+   "top": 2020,
+   "height": 54,
+   "heading": "Our Special Offers",
+   "words": 3,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "div",
+   "cls": "section-title",
+   "top": 2929,
+   "height": 54,
+   "heading": "Key Amenities",
+   "words": 2,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "post-card reverse-on-mobile",
+   "top": 3581,
+   "height": 398,
+   "heading": "KOMANEKA",
+   "words": 26,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 4,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "instagram-list",
+   "top": 4080,
+   "height": 418,
+   "heading": "Our Latest Instagram",
+   "words": 38,
+   "images": 4,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "div",
+   "cls": "section-title text-center",
+   "top": 4080,
+   "height": 83,
+   "heading": "Our Latest Instagram",
+   "words": 5,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 7,
+   "tag": "footer",
+   "cls": "",
+   "top": 4528,
+   "height": 518,
+   "heading": "",
+   "words": 62,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 21,
+   "buttons": 0
+  },
+  {
+   "i": 8,
+   "tag": "section",
+   "cls": "widget widget_nav_menu",
+   "top": 4632,
+   "height": 218,
+   "heading": "",
+   "words": 20,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 5,
+   "buttons": 0
+  },
+  {
+   "i": 9,
+   "tag": "section",
+   "cls": "widget widget_mc4wp_form_widget",
+   "top": 4632,
+   "height": 168,
+   "heading": "",
+   "words": 11,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 10,
+   "tag": "section",
+   "cls": "widget widget_nav_menu",
+   "top": 4632,
+   "height": 288,
+   "heading": "",
+   "words": 16,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 7,
+   "buttons": 0
+  },
+  {
+   "i": 11,
+   "tag": "section",
+   "cls": "widget widget_nav_menu",
+   "top": 4632,
+   "height": 218,
+   "heading": "",
+   "words": 11,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 5,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "About",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "KOMANEKA",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "See What Others Loved The Most From Komaneka!",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "See What Others Loved The Most From Komaneka!",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "See What Others Loved The Most From Komaneka!",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "See What Others Loved The Most From Komaneka!",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "See What Others Loved The Most From Komaneka!",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "See What Others Loved The Most From Komaneka!",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "See What Others Loved The Most From Komaneka!",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "See What Others Loved The Most From Komaneka!",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "See What Others Loved The Most From Komaneka!",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "See What Others Loved The Most From Komaneka!",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Our Special Offers",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Key Amenities",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "KOMANEKA",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Art Gallery",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Our Latest Instagram",
+   "px": 36
+  }
+ ],
+ "nav": [
+  "Home",
+  "Resorts",
+  "Kitchens",
+  "Spa",
+  "Meetings & Weddings",
+  "Photos",
+  "Book Now",
+  "Home",
+  "Resorts",
+  "Kitchens",
+  "Spa",
+  "Meetings & Weddings",
+  "Photos"
+ ],
+ "ctas": [
+  {
+   "text": "Check Availability",
+   "bg": "rgb(221, 145, 55)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "3px",
+   "h": 64,
+   "above": true
+  },
+  {
+   "text": "1",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "2",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "3",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "4",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "5",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "6",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "7",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "8",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "9",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "10",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgba(0, 0, 0, 0)",
+   "radius": "0px",
+   "h": 20,
+   "above": true
+  },
+  {
+   "text": "Sign up",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(221, 145, 55)",
+   "radius": "0px",
+   "h": 40,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "hidden",
+     "name": "group",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "select-one",
+     "name": "property",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "check_in_date",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "arrival",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "check_out_date",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "departure",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "select-one",
+     "name": "adults1",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "select-one",
+     "name": "",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "code",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "submit",
+     "name": "",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "https://www.book-secure.com/index.php?s=results"
+  },
+  {
+   "fields": [
+    {
+     "type": "email",
+     "name": "EMAIL",
+     "ph": "E-mail",
+     "label": "",
+     "inputmode": "",
+     "required": true
+    },
+    {
+     "type": "submit",
+     "name": "",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "_mc4wp_honeypot",
+     "ph": "",
+     "label": "Leave this field empty if you're human:",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "_mc4wp_timestamp",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "_mc4wp_form_id",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "_mc4wp_form_element_id",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": ""
+  }
+ ],
+ "images": {
+  "count": 29,
+  "withAlt": 24,
+  "lazy": 0,
+  "svgInline": 3,
+  "video": 1,
+  "sample": [
+   {
+    "src": "https://komaneka.com/wp-content/themes/komaneka/assets/image/logo-black.svg",
+    "w": 128,
+    "h": 31,
+    "alt": "Company Logo"
+   },
+   {
+    "src": "https://komaneka.com/wp-content/uploads/2023/06/Komaneka-%E2%80%93-4.svg",
+    "w": 138,
+    "h": 58,
+    "alt": ""
+   },
+   {
+    "src": "https://komaneka.com/wp-content/uploads/2023/06/Komaneka-%E2%80%93-2.svg",
+    "w": 138,
+    "h": 58,
+    "alt": ""
+   },
+   {
+    "src": "https://komaneka.com/wp-content/uploads/2023/06/Komaneka-%E2%80%93-5.svg",
+    "w": 138,
+    "h": 58,
+    "alt": ""
+   },
+   {
+    "src": "https://komaneka.com/wp-content/uploads/2023/06/Komaneka-%E2%80%93-3.svg",
+    "w": 138,
+    "h": 58,
+    "alt": ""
+   },
+   {
+    "src": "https://komaneka.com/wp-content/uploads/2023/06/Komaneka-%E2%80%93-1.svg",
+    "w": 138,
+    "h": 58,
+    "alt": ""
+   },
+   {
+    "src": "https://komaneka.com/wp-content/uploads/2023/06/3bdec-kmf08.jpg",
+    "w": 1113,
+    "h": 500,
+    "alt": "Yoshihiko  – Komaneka at Monkey Forest"
+   },
+   {
+    "src": "https://komaneka.com/wp-content/uploads/2023/08/04519-kmf02.jpg",
+    "w": 1113,
+    "h": 500,
+    "alt": "Richie  – Komaneka at Monkey Forest"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Helvetica",
+  "headingPx": 36,
+  "headingWeight": "500",
+  "headingTransform": "none",
+  "body": "Adobe Garamond Pro",
+  "bodyPx": 18,
+  "mono": [],
+  "ratio": 2
+ },
+ "colors": {
+  "bodyBg": "rgb(255, 255, 255)",
+  "bodyText": "rgb(33, 37, 41)",
+  "link": "rgb(13, 110, 253)",
+  "primaryCta": "rgb(221, 145, 55)"
+ },
+ "surface": {
+  "radii": [],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 32,
+  "cssAnimationRules": 10,
+  "keyframes": 9,
+  "keyframeNames": [
+   "ctcBounce",
+   "ctc_fadeIn",
+   "ht_ctc_cta_stick",
+   "sbi-sk-scaleout",
+   "sbi-sk-scaleout",
+   "fa-spin",
+   "fa-spin",
+   "fancybox-loading",
+   "ht_ctc_anim_corner"
+  ],
+  "transitionProps": [
+   "all x10",
+   "opacity x3",
+   "transform x3",
+   "color x2"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 6,
+  "libs": [],
+  "videoAutoplay": 1,
+  "stickyElements": 0,
+  "scrollRevealElements": 9,
+  "hoverProbe": [
+   {
+    "el": "KOMANEKA\nArt Gallery\n\nKomaneka Fine Art ",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "KOMANEKA\nArt Gallery",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Komaneka Fine Art Gallery features uniqu",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "stack": {
+  "generator": "",
+  "detected": [
+   "WordPress",
+   "jQuery",
+   "Bootstrap"
+  ],
+  "jsonLd": [
+   "WebPage, ImageObject, BreadcrumbList, WebSite, Organization"
+  ]
+ },
+ "seo": {
+  "keywordsMeta": "",
+  "canonical": "https://komaneka.com/",
+  "hreflang": [],
+  "ogTitle": "Luxury Hotels in Ubud and Keramas Beach, Bali | Komaneka"
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 16,
+  "stickyBottom": true
+ }
+}

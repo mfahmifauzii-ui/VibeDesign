@@ -1,0 +1,522 @@
+{
+ "url": "https://www.sudamalaresorts.com/",
+ "slug": "www-sudamalaresorts-com",
+ "checked": "2026-12-08",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Sudamala Resorts, Bali, Lombok & Flores",
+ "description": "Sudamala Resorts Bali, Lombok & Flores offers lifestyle hotel and resort accommodation in Indonesia. Book direct for our best rates online.",
+ "lang": "en",
+ "docHeight": 6832,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "header",
+   "cls": "header flex flex-dir-column justify-center",
+   "top": 0,
+   "height": 131,
+   "heading": "",
+   "words": 7,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 5
+  },
+  {
+   "i": 1,
+   "tag": "footer",
+   "cls": "footer footer-dropdown",
+   "top": 5988,
+   "height": 844,
+   "heading": "Get Inspired",
+   "words": 78,
+   "images": 4,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 9,
+   "buttons": 2
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "Inspired by Indonesian Odyssey...Connecting Culture, Art and Island Charm.",
+   "px": 48
+  },
+  {
+   "tag": "h3",
+   "text": "Bali",
+   "px": 40
+  },
+  {
+   "tag": "h3",
+   "text": "Lombok",
+   "px": 40
+  },
+  {
+   "tag": "h3",
+   "text": "Flores",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "Revealing Enchanting Experiences",
+   "px": 48
+  },
+  {
+   "tag": "h3",
+   "text": "Sudamala Resort, Sanur",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Sudamala Resort, Ubud",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Amed Lodge",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Sudamala Resort, Senggigi",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Sudamala Resort, Komodo",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "Sudamala Resort, Seraya",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Discovering Serenity at Sudamala Resorts",
+   "px": 40
+  },
+  {
+   "tag": "h2",
+   "text": "The resort reflects culture, art, and community, rooted in sustainability and environmental care.",
+   "px": 48
+  },
+  {
+   "tag": "h2",
+   "text": "Get Inspired",
+   "px": 40
+  },
+  {
+   "tag": "h3",
+   "text": "Our Resorts",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "Find Us on TripAdvisor",
+   "px": 28
+  },
+  {
+   "tag": "h3",
+   "text": "Get in Touch",
+   "px": 28
+  },
+  {
+   "tag": "h2",
+   "text": "Search....",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "Stay 3 Pay 2 at Sudamala Resort, Ubud",
+   "px": 26
+  }
+ ],
+ "nav": [
+  "Skip to Content",
+  "Skip to Main Content",
+  "Skip to Navigation",
+  "Search",
+  "OUR RESORTS",
+  "RESERVE"
+ ],
+ "ctas": [
+  {
+   "text": "Toggle Menu Menu",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(25, 25, 25)",
+   "radius": "0px",
+   "h": 60,
+   "above": true
+  },
+  {
+   "text": "Search",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(25, 25, 25)",
+   "radius": "0px",
+   "h": 24,
+   "above": true
+  },
+  {
+   "text": "OUR RESORTS",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(25, 25, 25)",
+   "radius": "0px",
+   "h": 29,
+   "above": true
+  },
+  {
+   "text": "RESERVE",
+   "bg": "rgb(247, 247, 247)",
+   "color": "rgb(64, 64, 64)",
+   "radius": "0px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "Search",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 28,
+   "above": true
+  },
+  {
+   "text": "Pintasan keyboard",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 26,
+   "above": false
+  },
+  {
+   "text": "DISCOVER ALL STORIES",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(133, 133, 133)",
+   "radius": "0px",
+   "h": 17,
+   "above": false
+  },
+  {
+   "text": "SUBSCRIBE",
+   "bg": "rgb(247, 247, 247)",
+   "color": "rgb(25, 25, 25)",
+   "radius": "0px",
+   "h": 52,
+   "above": false
+  },
+  {
+   "text": "Agent Login",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 26,
+   "above": false
+  },
+  {
+   "text": "×",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(25, 25, 25)",
+   "radius": "0px",
+   "h": 40,
+   "above": true
+  },
+  {
+   "text": "Search",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "radius": "0px",
+   "h": 58,
+   "above": true
+  },
+  {
+   "text": "×",
+   "bg": "rgba(255, 255, 255, 0.9)",
+   "color": "rgb(17, 17, 17)",
+   "radius": "50%",
+   "h": 34,
+   "above": true
+  },
+  {
+   "text": "Book Now",
+   "bg": "rgb(0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "999px",
+   "h": 52,
+   "above": true
+  }
+ ],
+ "prices": [],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "text",
+     "name": "s",
+     "ph": "Search...",
+     "label": "Search",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "https://www.sudamalaresorts.com"
+  },
+  {
+   "fields": [
+    {
+     "type": "hidden",
+     "name": "input_254475cdb88ecb567660fd9e2f4750d0",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "text",
+     "name": "input_1",
+     "ph": "Name *",
+     "label": "Name*",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "email",
+     "name": "input_2",
+     "ph": "Email *",
+     "label": "Email*",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "is_submit_3",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "gform_submit",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "gform_unique_id",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "state_3",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "gform_target_page_number_3",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "gform_source_page_number_3",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "gform_field_values",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "/"
+  },
+  {
+   "fields": [
+    {
+     "type": "text",
+     "name": "s",
+     "ph": "What are you searching for?",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": "https://www.sudamalaresorts.com"
+  }
+ ],
+ "images": {
+  "count": 81,
+  "withAlt": 39,
+  "lazy": 36,
+  "svgInline": 16,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://www.sudamalaresorts.com/app/themes/sudamalaresorts/img/logo.svg",
+    "w": 110,
+    "h": 96,
+    "alt": "Sudamala Resorts Logo"
+   },
+   {
+    "src": "https://www.sudamalaresorts.com/app/uploads/2024/03/sudamala-banner-4-1280x720-c-center-1280x720-c-center.png",
+    "w": 1200,
+    "h": 675,
+    "alt": "summer-escapade-dive-into-summer-bliss"
+   },
+   {
+    "src": "https://www.sudamalaresorts.com/app/uploads/2024/03/sudamala-banner-2-1280x720-c-center.png",
+    "w": 1200,
+    "h": 675,
+    "alt": "2024/03/sudamala-banner-2.png"
+   },
+   {
+    "src": "https://www.sudamalaresorts.com/app/uploads/2024/03/sudamala-banner-3-1280x720-c-center.png",
+    "w": 1200,
+    "h": 675,
+    "alt": "2024/03/sudamala-banner-3.png"
+   },
+   {
+    "src": "https://www.sudamalaresorts.com/app/themes/sudamalaresorts/img/marker.svg",
+    "w": 20,
+    "h": 23,
+    "alt": ""
+   },
+   {
+    "src": "https://www.sudamalaresorts.com/app/themes/sudamalaresorts/img/marker.svg",
+    "w": 20,
+    "h": 23,
+    "alt": ""
+   },
+   {
+    "src": "https://www.sudamalaresorts.com/app/themes/sudamalaresorts/img/marker.svg",
+    "w": 20,
+    "h": 23,
+    "alt": ""
+   },
+   {
+    "src": "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i5!2i25!3i16!4i256!2m3!1e0!2sm!3i806573146!3m18!2sid-ID!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoa",
+    "w": 194,
+    "h": 194,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Playfair Display",
+  "headingPx": 48,
+  "headingWeight": "400",
+  "headingTransform": "none",
+  "body": "Roboto",
+  "bodyPx": 22,
+  "mono": [],
+  "ratio": 2.2
+ },
+ "colors": {
+  "bodyBg": "rgb(247, 247, 247)",
+  "bodyText": "rgb(25, 25, 25)",
+  "link": "rgb(255, 255, 255)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "50% x4",
+   "4px x1",
+   "999px x1"
+  ],
+  "shadows": [
+   "rgba(0, 0, 0, 0.35) 0px 20px 60px 0px x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 124,
+  "cssAnimationRules": 53,
+  "keyframes": 66,
+  "keyframeNames": [
+   "turn-on-visibility",
+   "turn-off-visibility",
+   "lightbox-zoom-in",
+   "lightbox-zoom-out",
+   "overlay-menu__fade-in-animation",
+   "f-spinner-rotate",
+   "f-spinner-rotate",
+   "f-spinner-dash",
+   "f-spinner-dash",
+   "f-throwOutUp",
+   "f-throwOutUp",
+   "f-throwOutDown"
+  ],
+  "transitionProps": [
+   "all x75",
+   "transform x20",
+   "opacity x19",
+   "-webkit-transform x17"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 3,
+  "libs": [
+   "GSAP",
+   "ScrollTrigger"
+  ],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 1,
+  "hoverProbe": [
+   {
+    "el": "×\nStay 3 Pay 2 at Sudamala Resort, Ubud\n",
+    "changes": {},
+    "transition": "transform 0.25s"
+   },
+   {
+    "el": "Book Now",
+    "changes": {
+     "opacity": [
+      "1",
+      "0.85"
+     ]
+    },
+    "transition": "opacity 0.15s"
+   }
+  ]
+ },
+ "stack": {
+  "generator": "",
+  "detected": [
+   "WordPress",
+   "jQuery"
+  ],
+  "jsonLd": [
+   "WebPage, BreadcrumbList, WebSite"
+  ]
+ },
+ "seo": {
+  "keywordsMeta": "",
+  "canonical": "https://www.sudamalaresorts.com/",
+  "hreflang": [],
+  "ogTitle": "Sudamala Resorts, Bali, Lombok & Flores"
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 16,
+  "stickyBottom": true
+ }
+}

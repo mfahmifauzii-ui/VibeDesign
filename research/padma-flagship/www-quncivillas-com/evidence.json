@@ -1,0 +1,513 @@
+{
+ "url": "https://www.quncivillas.com/",
+ "slug": "www-quncivillas-com",
+ "checked": "2026-12-08",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Qunci Villas Resort | Beachfront Hotel & Villas in Lombok",
+ "description": "Qunci Villas Resort is an upscale beachfront boutique resort on Mangsit Beach, Senggigi, Lombok, with 78 rooms and villas, three beachfront infinity pools, Qamboja Spa and four restaurants and bars facing the Lombok Strait.",
+ "lang": "en",
+ "docHeight": 8390,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "container mx-auto",
+   "top": 144,
+   "height": 3600,
+   "heading": "Upscale Beachfront Boutique Resort in Lombok",
+   "words": 377,
+   "images": 10,
+   "svgs": 3,
+   "bgImage": false,
+   "cards": 3,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "mt-10 bg-white py-30 px-4",
+   "top": 3784,
+   "height": 1928,
+   "heading": "Qunci Villas Resort Dining",
+   "words": 186,
+   "images": 5,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "container mx-auto py-16",
+   "top": 5712,
+   "height": 484,
+   "heading": "Discover the Qunci Villas Experience",
+   "words": 79,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "div",
+   "cls": "container mx-auto",
+   "top": 6196,
+   "height": 1316,
+   "heading": "Getting Here",
+   "words": 1039,
+   "images": 3,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 4
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Upscale Beachfront Boutique Resort in Lombok",
+   "px": 36
+  },
+  {
+   "tag": "h2",
+   "text": "Recognized by Independent Travel Experts",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "Rooms",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "Villas",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "Qunci Villas Resort Dining",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "CNY Getaway Package",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "Qamboja Spa at Qunci Villas — Spa & Wellness in Senggigi, Lombok",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "Cultural Performances",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "Joglo",
+   "px": 30
+  },
+  {
+   "tag": "h2",
+   "text": "Discover the Qunci Villas Experience",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "Boutique Beachfront Hotel Senggigi",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Quiet Hotel Lombok",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "Romantic Beachfront Lombok",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Getting Here",
+   "px": 36
+  },
+  {
+   "tag": "h3",
+   "text": "Beautiful hotel with great food and super friendly staff.",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Come for the impeccable rooms and 5-star service. Stay for the world class cuisine.",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "This place is a true paradise",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "An exceptional stay at Qunci Villas",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "The Best Stay in Senggigi",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "A Truly Memorable Dining Experience",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Qunci Villas May 2026",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Excellent in every way.",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Just divine",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "One of the best restaurant on Lombok",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Qunci evokes for travellers passing through Lombok",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Zen and chilling week-end break experience",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Unforgettable Hospitality & Pure Paradise",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "Pure Magic – We Keep Coming Back",
+   "px": 18
+  }
+ ],
+ "nav": [
+  "Book Now",
+  "Accommodation",
+  "Galleries",
+  "Experiences",
+  "Dining",
+  "Spa & Wellness",
+  "Celebrations",
+  "Exclusive Offers",
+  "Contact Us"
+ ],
+ "ctas": [
+  {
+   "text": "+",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(102, 102, 102)",
+   "radius": "2px 2px 0px 0px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "–",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(102, 102, 102)",
+   "radius": "0px 0px 2px 2px",
+   "h": 40,
+   "above": false
+  },
+  {
+   "text": "i",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(102, 102, 102)",
+   "radius": "2px",
+   "h": 22,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 18,
+  "withAlt": 15,
+  "lazy": 16,
+  "svgInline": 15,
+  "video": 1,
+  "sample": [
+   {
+    "src": "https://quncivillas.com/_next/image?url=%2Flogo.png&w=384&q=75",
+    "w": 192,
+    "h": 56,
+    "alt": "Qunci Villas Logo"
+   },
+   {
+    "src": "https://quncivillas.com/_next/image?url=https%3A%2F%2Fbackend.quncivillas.com%2Fstorage%2Fcarousel%2F01KAGQWCE6MKD5ZF76XJGQTEH4.jpg&w=828&q=",
+    "w": 293,
+    "h": 360,
+    "alt": "Qunci Villas Gallery Image 1"
+   },
+   {
+    "src": "https://quncivillas.com/_next/image?url=https%3A%2F%2Fbackend.quncivillas.com%2Fstorage%2Fcarousel%2F01KAGQX6SMJKMZMQBYXX5XH1PE.png&w=828&q=",
+    "w": 358,
+    "h": 440,
+    "alt": "Qunci Villas Gallery Image 2"
+   },
+   {
+    "src": "https://quncivillas.com/_next/image?url=https%3A%2F%2Fbackend.quncivillas.com%2Fstorage%2Fcarousel%2F01M316WK3H5ZAVXXFPXC5C69HC.JPG&w=828&q=",
+    "w": 293,
+    "h": 360,
+    "alt": "Qunci Villas Gallery Image 3"
+   },
+   {
+    "src": "https://quncivillas.com/_next/image?url=https%3A%2F%2Fbackend.quncivillas.com%2Fstorage%2Fcarousel%2F01KAGQXWN2XYGRT4GK3HBTTMSQ.png&w=828&q=",
+    "w": 293,
+    "h": 360,
+    "alt": "Qunci Villas Gallery Image 4"
+   },
+   {
+    "src": "https://quncivillas.com/_next/image?url=https%3A%2F%2Fbackend.quncivillas.com%2Fstorage%2Fcarousel%2F01K75X137Y7EB20K1XN2Q00A9X.jpg&w=828&q=",
+    "w": 293,
+    "h": 360,
+    "alt": "Qunci Villas Gallery Image 5"
+   },
+   {
+    "src": "https://quncivillas.com/_next/image?url=https%3A%2F%2Fbackend.quncivillas.com%2Fstorage%2Fcarousel%2F01KAGQYXPWNXVWZY6Q1SNZM539.png&w=1920&q",
+    "w": 293,
+    "h": 360,
+    "alt": "Qunci Villas Gallery Image 6"
+   },
+   {
+    "src": "https://quncivillas.com/_next/image?url=https%3A%2F%2Fbackend.quncivillas.com%2Fstorage%2Fcarousel%2F01K8QYM4ZX370C940P980YM4V9.jpg&w=1920&q",
+    "w": 293,
+    "h": 360,
+    "alt": "Qunci Villas Gallery Image 7"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Abhaya Libre",
+  "headingPx": 36,
+  "headingWeight": "700",
+  "headingTransform": "none",
+  "body": "Montserrat",
+  "bodyPx": 20,
+  "mono": [],
+  "ratio": 1.8
+ },
+ "colors": {
+  "bodyBg": "rgb(238, 235, 228)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(80, 75, 56)",
+  "primaryCta": "rgb(255, 255, 255)"
+ },
+ "surface": {
+  "radii": [
+   "2px 2px 0px 0px x1",
+   "0px 0px 2px 2px x1",
+   "2px x1"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 13,
+  "cssAnimationRules": 4,
+  "keyframes": 9,
+  "keyframeNames": [
+   "enter",
+   "exit",
+   "spin",
+   "ping",
+   "pulse",
+   "bounce",
+   "swiper-preloader-spin",
+   "nprogress-spinner",
+   "nprogress-spinner"
+  ],
+  "transitionProps": [
+   "transform x6",
+   "opacity x3",
+   "visibility x2",
+   "revert x1"
+  ],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 8,
+  "hoverProbe": [
+   {
+    "el": "A.title absolute left-1/2 -trans",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Book Now",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Accommodation",
+    "changes": {
+     "color": [
+      "rgb(80, 75, 56)",
+      "lab(47.7841 -0.393182 -10.0268)"
+     ],
+     "borderColor": [
+      "rgb(80, 75, 56)",
+      "lab(47.7841 -0.393182 -10.0268)"
+     ]
+    },
+    "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0."
+   },
+   {
+    "el": "Galleries",
+    "changes": {
+     "color": [
+      "rgb(80, 75, 56)",
+      "lab(47.7841 -0.393182 -10.0268)"
+     ],
+     "borderColor": [
+      "rgb(80, 75, 56)",
+      "lab(47.7841 -0.393182 -10.0268)"
+     ]
+    },
+    "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0."
+   },
+   {
+    "el": "Experiences",
+    "changes": {
+     "color": [
+      "rgb(80, 75, 56)",
+      "lab(47.7841 -0.393182 -10.0268)"
+     ],
+     "borderColor": [
+      "rgb(80, 75, 56)",
+      "lab(47.7841 -0.393182 -10.0268)"
+     ]
+    },
+    "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0."
+   },
+   {
+    "el": "Dining",
+    "changes": {
+     "color": [
+      "rgb(80, 75, 56)",
+      "lab(47.7841 -0.393182 -10.0268)"
+     ],
+     "borderColor": [
+      "rgb(80, 75, 56)",
+      "lab(47.7841 -0.393182 -10.0268)"
+     ]
+    },
+    "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0."
+   },
+   {
+    "el": "Spa & Wellness",
+    "changes": {
+     "color": [
+      "rgb(80, 75, 56)",
+      "lab(47.7841 -0.393182 -10.0268)"
+     ],
+     "borderColor": [
+      "rgb(80, 75, 56)",
+      "lab(47.7841 -0.393182 -10.0268)"
+     ]
+    },
+    "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0."
+   },
+   {
+    "el": "Celebrations",
+    "changes": {
+     "color": [
+      "rgb(80, 75, 56)",
+      "lab(47.7841 -0.393182 -10.0268)"
+     ],
+     "borderColor": [
+      "rgb(80, 75, 56)",
+      "lab(47.7841 -0.393182 -10.0268)"
+     ]
+    },
+    "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0."
+   },
+   {
+    "el": "Exclusive Offers",
+    "changes": {
+     "color": [
+      "rgb(80, 75, 56)",
+      "lab(47.7841 -0.393182 -10.0268)"
+     ],
+     "borderColor": [
+      "rgb(80, 75, 56)",
+      "lab(47.7841 -0.393182 -10.0268)"
+     ]
+    },
+    "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0."
+   },
+   {
+    "el": "Contact Us",
+    "changes": {
+     "color": [
+      "rgb(80, 75, 56)",
+      "lab(47.7841 -0.393182 -10.0268)"
+     ],
+     "borderColor": [
+      "rgb(80, 75, 56)",
+      "lab(47.7841 -0.393182 -10.0268)"
+     ]
+    },
+    "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0."
+   }
+  ]
+ },
+ "stack": {
+  "generator": "",
+  "detected": [
+   "Next.js"
+  ],
+  "jsonLd": [
+   "Review",
+   "Accommodation",
+   "Rating",
+   "Service",
+   "Offer",
+   "ImageObject, ImageObject, ImageObject, ImageObject, ImageObject, ImageObject, ImageObject, ImageObject, ImageObject, ImageObject, ImageObject, ImageObject, ImageObject, ImageObject"
+  ]
+ },
+ "seo": {
+  "keywordsMeta": "",
+  "canonical": "https://quncivillas.com/en",
+  "hreflang": [
+   "en",
+   "zh-CN",
+   "x-default"
+  ],
+  "ogTitle": "Qunci Villas Resort | Beachfront Hotel & Villas in Lombok"
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 36,
+  "stickyBottom": false
+ }
+}

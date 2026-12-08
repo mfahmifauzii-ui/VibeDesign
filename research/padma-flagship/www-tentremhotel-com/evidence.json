@@ -1,0 +1,733 @@
+{
+ "url": "https://www.tentremhotel.com/",
+ "slug": "www-tentremhotel-com",
+ "checked": "2026-12-08",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Tentrem Hotels",
+ "description": "",
+ "lang": "en-GB",
+ "docHeight": 8877,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "section",
+   "cls": "slideshow_wrapper",
+   "top": 0,
+   "height": 800,
+   "heading": "",
+   "words": 6,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 3,
+   "buttons": 3
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "select_hotel_to_submit under_slideshow",
+   "top": 750,
+   "height": 100,
+   "heading": "",
+   "words": 5,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "main_content_section layout_fifty",
+   "top": 850,
+   "height": 816,
+   "heading": "HOME",
+   "words": 43,
+   "images": 7,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 3,
+   "buttons": 3
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "rewards section alternative_bg",
+   "top": 1666,
+   "height": 750,
+   "heading": "TENTREM REWARDS",
+   "words": 27,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 2,
+   "buttons": 3
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "highlight_section section prefix_section alternative_bg dark",
+   "top": 2416,
+   "height": 1272,
+   "heading": "TENTREM SERVICED APARTMENTS",
+   "words": 801,
+   "images": 12,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 14,
+   "buttons": 26
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "highlight_section section prefix_restaurant  ",
+   "top": 3688,
+   "height": 1411,
+   "heading": "STEP INTO A UNIVERSE OF RICH FLAVORS",
+   "words": 346,
+   "images": 8,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 10,
+   "buttons": 11
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "highlight_section section prefix_meetings  ",
+   "top": 5099,
+   "height": 1241,
+   "heading": "TAILOR-MADE EVENTS JUST FOR YOU",
+   "words": 321,
+   "images": 7,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 9,
+   "buttons": 10
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "section post_preview_section",
+   "top": 6340,
+   "height": 1817,
+   "heading": "WELLNESS",
+   "words": 412,
+   "images": 9,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 1,
+   "buttons": 12
+  },
+  {
+   "i": 8,
+   "tag": "section",
+   "cls": "",
+   "top": 8307,
+   "height": 280,
+   "heading": "",
+   "words": 23,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "HOME",
+   "px": 32
+  },
+  {
+   "tag": "h2",
+   "text": "WELCOME TO HOTEL TENTREM",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "TENTREM REWARDS",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "TENTREM SERVICED APARTMENTS",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "HOTEL CHANTI SEMARANG",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "HOTEL TENTREM YOGYAKARTA",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "HOTEL TENTREM SEMARANG",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "HOTEL TENTREM JAKARTA",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "TENTREM SERVICED APARTMENTS",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "HOTEL CHANTI SEMARANG",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "HOTEL TENTREM YOGYAKARTA",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "HOTEL TENTREM SEMARANG",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "HOTEL TENTREM JAKARTA",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "TENTREM SERVICED APARTMENTS",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "HOTEL CHANTI SEMARANG",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "STEP INTO A UNIVERSE OF RICH FLAVORS",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "KAYUMANIS COFFEE SHOP",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "LIN 林",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "SUMMER PALACE CHINESE RESTAURANT",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "KAYUMANIS COFFEE SHOP",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "LIN 林",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "SUMMER PALACE CHINESE RESTAURANT",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "KAYUMANIS COFFEE SHOP",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "LIN 林",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "TAILOR-MADE EVENTS JUST FOR YOU",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "RESTAURANTS & LOUNGE",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "MULTIPURPOSE ROOM",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "TENTREM BALLROOM",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "RESTAURANTS & LOUNGE",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "MULTIPURPOSE ROOM",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "TENTREM BALLROOM",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "RESTAURANTS & LOUNGE",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "WELLNESS",
+   "px": 32
+  },
+  {
+   "tag": "h3",
+   "text": "HOTEL TENTREM YOGYAKARTA",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "HOTEL TENTREM SEMARANG",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "HOTEL TENTREM JAKARTA",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "HOTEL TENTREM YOGYAKARTA",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "HOTEL TENTREM SEMARANG",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "HOTEL TENTREM JAKARTA",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "HOTEL TENTREM YOGYAKARTA",
+   "px": 20
+  }
+ ],
+ "nav": [
+  "Tentrem Rewards",
+  "BOOK NOW",
+  "Destination",
+  "Special Offers",
+  "Contact Us",
+  "FAQ",
+  "Events",
+  "About Us"
+ ],
+ "ctas": [
+  {
+   "text": "BOOK NOW",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 238)",
+   "radius": "0px",
+   "h": 50,
+   "above": true
+  },
+  {
+   "text": "CHECK AVAILABILITY",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(102, 102, 102)",
+   "radius": "0px",
+   "h": 50,
+   "above": true
+  },
+  {
+   "text": "REGISTER NOW",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 238)",
+   "radius": "0px",
+   "h": 50,
+   "above": false
+  },
+  {
+   "text": "CHECK AVAILABILITY",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 238)",
+   "radius": "0px",
+   "h": 50,
+   "above": false
+  },
+  {
+   "text": "DISCOVER MORE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(148, 119, 85)",
+   "radius": "0px",
+   "h": 15,
+   "above": false
+  },
+  {
+   "text": "DISCOVER MORE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 238)",
+   "radius": "0px",
+   "h": 50,
+   "above": false
+  },
+  {
+   "text": "BOOK NOW",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 238)",
+   "radius": "0px",
+   "h": 50,
+   "above": false
+  },
+  {
+   "text": "DISCOVER MORE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(148, 119, 85)",
+   "radius": "0px",
+   "h": 15,
+   "above": false
+  },
+  {
+   "text": "BOOK NOW",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 238)",
+   "radius": "0px",
+   "h": 50,
+   "above": false
+  },
+  {
+   "text": "DISCOVER MORE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(148, 119, 85)",
+   "radius": "0px",
+   "h": 15,
+   "above": false
+  },
+  {
+   "text": "BOOK NOW",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 238)",
+   "radius": "0px",
+   "h": 50,
+   "above": false
+  },
+  {
+   "text": "DISCOVER MORE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(148, 119, 85)",
+   "radius": "0px",
+   "h": 15,
+   "above": false
+  },
+  {
+   "text": "CHECK AVAILABILITY",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 238)",
+   "radius": "0px",
+   "h": 50,
+   "above": false
+  },
+  {
+   "text": "DISCOVER MORE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(148, 119, 85)",
+   "radius": "0px",
+   "h": 15,
+   "above": false
+  },
+  {
+   "text": "DISCOVER MORE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 238)",
+   "radius": "0px",
+   "h": 50,
+   "above": false
+  },
+  {
+   "text": "BOOK NOW",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 238)",
+   "radius": "0px",
+   "h": 50,
+   "above": false
+  },
+  {
+   "text": "DISCOVER MORE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(148, 119, 85)",
+   "radius": "0px",
+   "h": 15,
+   "above": false
+  },
+  {
+   "text": "BOOK NOW",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 238)",
+   "radius": "0px",
+   "h": 50,
+   "above": false
+  },
+  {
+   "text": "DISCOVER MORE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(148, 119, 85)",
+   "radius": "0px",
+   "h": 15,
+   "above": false
+  },
+  {
+   "text": "BOOK NOW",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 238)",
+   "radius": "0px",
+   "h": 50,
+   "above": false
+  },
+  {
+   "text": "DISCOVER MORE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(148, 119, 85)",
+   "radius": "0px",
+   "h": 15,
+   "above": false
+  },
+  {
+   "text": "CHECK AVAILABILITY",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 238)",
+   "radius": "0px",
+   "h": 50,
+   "above": false
+  },
+  {
+   "text": "DISCOVER MORE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(148, 119, 85)",
+   "radius": "0px",
+   "h": 15,
+   "above": false
+  },
+  {
+   "text": "DISCOVER MORE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 238)",
+   "radius": "0px",
+   "h": 50,
+   "above": false
+  },
+  {
+   "text": "DISCOVER MORE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(148, 119, 85)",
+   "radius": "0px",
+   "h": 15,
+   "above": false
+  },
+  {
+   "text": "DISCOVER MORE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(148, 119, 85)",
+   "radius": "0px",
+   "h": 15,
+   "above": false
+  },
+  {
+   "text": "DISCOVER MORE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(148, 119, 85)",
+   "radius": "0px",
+   "h": 17,
+   "above": false
+  },
+  {
+   "text": "DISCOVER MORE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(148, 119, 85)",
+   "radius": "0px",
+   "h": 15,
+   "above": false
+  },
+  {
+   "text": "DISCOVER MORE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(148, 119, 85)",
+   "radius": "0px",
+   "h": 15,
+   "above": false
+  },
+  {
+   "text": "DISCOVER MORE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(148, 119, 85)",
+   "radius": "0px",
+   "h": 15,
+   "above": false
+  }
+ ],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 47,
+  "withAlt": 40,
+  "lazy": 37,
+  "svgInline": 2,
+  "video": 0,
+  "sample": [
+   {
+    "src": "https://www.hoteltentrem.com/wp-content/themes/tentrem-core/css/images/logo_group_white.png",
+    "w": 160,
+    "h": 90,
+    "alt": "Logo Tentrem Hotels"
+   },
+   {
+    "src": "https://www.hoteltentrem.com/wp-content/uploads/2025/01/Gaharu-1-Swimming-Pool-Area-Aerial-1200x768.jpg",
+    "w": 1280,
+    "h": 800,
+    "alt": ""
+   },
+   {
+    "src": "https://www.hoteltentrem.com/wp-content/uploads/2025/01/Swimming-Pool-2200px-x-1200px.jpg",
+    "w": 1280,
+    "h": 800,
+    "alt": ""
+   },
+   {
+    "src": "https://www.hoteltentrem.com/wp-content/uploads/2025/01/Amarta-Hall-Front-Exterior-1200x768.jpg",
+    "w": 1280,
+    "h": 800,
+    "alt": ""
+   },
+   {
+    "src": "https://www.hoteltentrem.com/wp-content/uploads/2025/02/icon-wijayakusuma-gold-140x70.png",
+    "w": 140,
+    "h": 70,
+    "alt": "Hotel Tentrem Jakarta"
+   },
+   {
+    "src": "https://www.hoteltentrem.com/wp-content/uploads/2025/01/HTS-Painting-1000x600.jpg",
+    "w": 576,
+    "h": 616,
+    "alt": ""
+   },
+   {
+    "src": "https://www.hoteltentrem.com/wp-content/uploads/2025/01/Swimming-Pool-2200px-x-1200px-1000x600.jpg",
+    "w": 576,
+    "h": 616,
+    "alt": ""
+   },
+   {
+    "src": "https://www.hoteltentrem.com/wp-content/uploads/2025/01/Lobby-Drop-Off-1000x600.jpg",
+    "w": 576,
+    "h": 616,
+    "alt": ""
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Museo",
+  "headingPx": 32,
+  "headingWeight": "300",
+  "headingTransform": "uppercase",
+  "body": "Arial",
+  "bodyPx": 12,
+  "mono": [],
+  "ratio": 2.7
+ },
+ "colors": {
+  "bodyBg": "rgb(248, 248, 248)",
+  "bodyText": "rgb(102, 102, 102)",
+  "link": "rgb(0, 0, 0)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "100% x8"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 116,
+  "cssAnimationRules": 35,
+  "keyframes": 26,
+  "keyframeNames": [
+   "fa-beat",
+   "fa-bounce",
+   "fa-fade",
+   "fa-beat-fade",
+   "fa-flip",
+   "fa-shake",
+   "fa-spin",
+   "show-content-image",
+   "turn-on-visibility",
+   "turn-off-visibility",
+   "lightbox-zoom-in",
+   "lightbox-zoom-out"
+  ],
+  "transitionProps": [
+   "all x70",
+   "opacity x23",
+   "transform x12",
+   "padding x7"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 4,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 0,
+  "scrollRevealElements": 2,
+  "hoverProbe": []
+ },
+ "stack": {
+  "generator": "Redux 4.4.13",
+  "detected": [
+   "WordPress",
+   "Elementor",
+   "Squarespace",
+   "jQuery"
+  ],
+  "jsonLd": [
+   "WebPage, BreadcrumbList, WebSite"
+  ]
+ },
+ "seo": {
+  "keywordsMeta": "",
+  "canonical": "https://www.hoteltentrem.com/",
+  "hreflang": [
+   "en",
+   "x-default"
+  ],
+  "ogTitle": "Tentrem Hotels"
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 26,
+  "stickyBottom": true
+ }
+}
