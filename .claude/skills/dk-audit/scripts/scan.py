@@ -712,9 +712,9 @@ class Scan:
         allt = "\n".join(t for _, t in texts)
         first = next((f for f, _ in texts if f.suffix.lower() in HTML_EXT), self.files[0])
         trans = len(re.findall(r"(?<![\w-])transition\s*:", allt))
-        entrance = re.search(r"@keyframes|(?<![\w-])animation(?:-name)?\s*:|IntersectionObserver|view-timeline|animation-timeline", allt)
+        entrance = re.search(r"@keyframes|(?<![\w-])animation(?:-name)?\s*:|IntersectionObserver|view-timeline|animation-timeline|from\s+[\"'][^\"']*motion|(?<![\w.])(?:inView|animate)\s*\(", allt)
         if trans < 3 or not entrance:
-            self.add("HF9", first, 1, f"gerak kurang: {trans} transition (min 3) dan {'ada' if entrance else 'TIDAK ada'} animasi masuk (@keyframes / animation / IntersectionObserver). Terapkan preset motion dari MASTER.md bagian 9")
+            self.add("HF9", first, 1, f"gerak kurang: {trans} transition (min 3) dan {'ada' if entrance else 'TIDAK ada'} animasi masuk (@keyframes / animation / IntersectionObserver / Motion inView-animate). Terapkan preset motion dari MASTER.md bagian 9")
         if (trans or entrance) and not re.search(r"prefers-reduced-motion", allt):
             self.add("HF9", first, 1, "ada gerak tapi tidak ada @media (prefers-reduced-motion: reduce)")
         for i, line in enumerate(m.read_text(encoding="utf-8", errors="ignore").splitlines(), 1):

@@ -91,7 +91,7 @@ assert.ok(pv.includes("https://x.test/a.png"), "gambar remote ikut diubah");
 const sk = REQUIRED_SKILLS;
 const full = systemPrompt(sk, "workspace/p", false, true);
 for (const id of sk) assert.ok(full.includes(id), `skill ${id} tidak disebut di prompt build`);
-for (const w of ["RESEARCH.md", "WebSearch", "MOTION WAJIB", "prefers-reduced-motion", "HF9", "data-signature", "tastecheck.py", "sitescan.py"]) assert.ok(full.includes(w), `prompt build tidak memuat ${w}`);
+for (const w of ["RESEARCH.md", "WebSearch", "MOTION WAJIB", "motion.dev", "prefers-reduced-motion", "HF9", "data-signature", "tastecheck.py", "sitescan.py"]) assert.ok(full.includes(w), `prompt build tidak memuat ${w}`);
 assert.ok(systemPrompt(sk, "workspace/p", false, false).includes("REVISI"));
 const mid = systemPrompt(sk, "workspace/p", false, true, "menengah");
 assert.ok(mid.includes("JALUR MENENGAH") && mid.includes("--jalur menengah") && !mid.includes("observe.py URL1"), "prompt jalur menengah salah");
