@@ -493,6 +493,14 @@ function transcript(project) {
   const lines = recs.map((m) => `${m.role === "user" ? "PENGGUNA" : "CLAUDE"}: ${String(m.text || "").replace(/\s+/g, " ").slice(0, m.role === "user" ? 1500 : 500)}`);
   return lines.join("\n").slice(-30000); // terbaru menang bila riwayat sangat panjang
 }
+// Claude hanya mengembalikan isi SKILL.md baru; server yang menulisnya. Mode -p menolak tulis ke .claude/ dan kita tidak memberi Claude akses tulis ke folder skill.
+function parseFeedbackReply(result) {
+  const m = /```skill\r?\n([\s\S]*?)\r?\n```/.exec(String(result || ""));
+  const t = m && m[1];
+  if (!t || t.length > 20000 || !/^---\r?\nname: vibe-feedback\r?\n/.test(t) || !/^## Lakukan$/m.test(t) || !/^## Hindari$/m.test(t)) return null;
+  const note = /^RINGKAS:\s*(.+)$/m.exec(result);
+  return { content: t.replace(/\s*$/, "\n"), summary: (note ? note[1] : "Feedback diperbarui").trim().slice(0, 400) };
+}
 function learnFromApproval(project) {
   const dir = projDir(project);
   if (!fs.existsSync(path.join(dir, "landing.html"))) return Promise.reject(new Error("Belum ada desain untuk disetujui"));
@@ -504,19 +512,20 @@ function learnFromApproval(project) {
   const today = new Date().toISOString().slice(0, 10);
   const prompt = [
     `Pengguna VibeDesign baru saja MENYETUJUI desain project "${name}" (${P}/landing.html). Tugasmu: belajar dari project ini supaya desain berikutnya lebih cepat disetujui.`,
-    `Bahan: (1) riwayat chat di bawah. Permintaan pengguna SETELAH halaman pertama jadi adalah REVISI = koreksi atas hasil sebelumnya; itu bukti terkuat tentang apa yang pengguna mau dan tidak mau. (2) ${P}/design-system/*/MASTER.md (keputusan desain yang akhirnya disetujui). (3) ${P}/landing.html bila perlu memastikan sesuatu.`,
-    `Perbarui ${FEEDBACK_REL} (Edit). Aturan:`,
+    `Bahan: (1) riwayat chat di bawah. Permintaan pengguna SETELAH halaman pertama jadi adalah REVISI = koreksi atas hasil sebelumnya; itu bukti terkuat tentang apa yang pengguna mau dan tidak mau. (2) ${P}/design-system/*/MASTER.md (keputusan desain yang akhirnya disetujui; baca dengan Read). (3) ${P}/landing.html bila perlu memastikan sesuatu.`,
+    `JANGAN mengedit file apa pun. Tugasmu menghasilkan isi BARU dari skill vibe-feedback di bawah. Aturan:`,
     `- Tulis pelajaran UMUM yang berlaku untuk project lain (selera, kebiasaan, hal yang selalu diminta diubah), bukan detail khusus brand ini. Satu kalimat per butir di bagian "## Lakukan" atau "## Hindari", diakhiri "(x1; sumber: ${name}, ${today}: <kutipan singkat revisi atau keputusan>)".`,
     `- Hanya pelajaran dengan bukti dari revisi atau persetujuan ini. Bila tidak ada revisi, ambil 1-3 keputusan dari MASTER.md yang membuat desain ini disetujui.`,
     `- Pelajaran yang sudah ada dan dikuatkan lagi: naikkan xN di butir lama dan tambah sumbernya, jangan menduplikasi. Yang bertentangan dengan butir lama: ganti butir lama dan sebut di sumber bahwa preferensi berubah.`,
-    `- Maksimal 40 butir; gabungkan yang mirip. Hapus "(belum ada)" bila bagian itu sudah berisi. Jangan ubah frontmatter dan jangan menulis file lain.`,
-    `Jawaban akhir: satu kalimat bahasa Indonesia santai berisi apa yang baru dipelajari.`,
+    `- Maksimal 40 butir; gabungkan yang mirip. Hapus "(belum ada)" bila bagian itu sudah berisi. Frontmatter dan dua judul bagian tetap persis.`,
+    `FORMAT BALASAN (wajib, hanya ini): satu blok kode berpenanda skill berisi ISI LENGKAP file baru (mulai dari baris ---), lalu satu baris "RINGKAS: <satu kalimat bahasa Indonesia santai tentang apa yang baru dipelajari>". Bila tidak ada pelajaran baru yang berbukti, kembalikan isi lama tanpa perubahan dengan "RINGKAS: tidak ada pelajaran baru".`,
+    ``, `ISI SKILL SAAT INI:`, "```skill", fs.readFileSync(abs, "utf8").trimEnd(), "```",
     ``, `RIWAYAT CHAT:`, transcript(project) || "(kosong)",
   ].join("\n");
   const brain = loadBrain();
   busy = true;
   return new Promise((resolve, reject) => {
-    const args = ["-p", "--output-format", "json", "--model", brain.claudeModel, "--effort", "low", "--allowedTools", "Read", "Glob", "Grep", `Edit(${FEEDBACK_REL})`];
+    const args = ["-p", "--output-format", "json", "--model", brain.claudeModel, "--effort", "low", "--allowedTools", "Read", "Glob", "Grep"];
     const c = spawn(CLAUDE_BIN, args, { cwd: process.cwd(), env: cleanEnv(), stdio: ["pipe", "pipe", "pipe"], windowsHide: true });
     const kill = setTimeout(() => c.kill(), 5 * 60 * 1000);
     let out = "";
@@ -528,10 +537,13 @@ function learnFromApproval(project) {
       if (!ev.result || ev.is_error) return reject(new Error("Claude gagal belajar dari desain ini"));
       const u = ev.usage || {};
       recordUsage("claude", brain.claudeModel, { input: (u.input_tokens || 0) + (u.cache_creation_input_tokens || 0) + (u.cache_read_input_tokens || 0), output: u.output_tokens || 0, cost: ev.total_cost_usd || 0 });
+      const learned = parseFeedbackReply(ev.result);
+      if (!learned) return reject(new Error("Claude tidak membalas dalam format yang benar, jadi tidak ada yang disimpan. Coba Setujui Desain lagi."));
+      fs.writeFileSync(abs, learned.content);
       const file = storeFile("designharness-approvals", project), db = loadStore(file);
-      (db["designharness-approvals"] ||= []).push({ id: `ap-${Date.now()}`, value: { at: Date.now(), summary: String(ev.result).slice(0, 400) } });
+      (db["designharness-approvals"] ||= []).push({ id: `ap-${Date.now()}`, value: { at: Date.now(), summary: learned.summary } });
       saveStore(file, db);
-      resolve({ summary: String(ev.result).trim().slice(0, 400), count: db["designharness-approvals"].length });
+      resolve({ summary: learned.summary, count: db["designharness-approvals"].length });
     });
     c.stdin.end(prompt);
   });
@@ -652,7 +664,7 @@ function toolLabel(name, input = {}) {
   return name;
 }
 
-export { posixAbs, systemPrompt, allowedFor, REQUIRED_SKILLS, REQUIRED_SKILLS_MENENGAH, REQUIRED_READS, requiredSkills, requiredReads, runScan };
+export { parseFeedbackReply, posixAbs, systemPrompt, allowedFor, REQUIRED_SKILLS, REQUIRED_SKILLS_MENENGAH, REQUIRED_READS, requiredSkills, requiredReads, runScan };
 // Pemeriksaan otomatis setelah brain selesai: skill yang terlewat, referensi yang tidak dibaca, dan gerbang scan.py (HF1-HF14).
 function runScan(P) {
   return new Promise((resolve) => {

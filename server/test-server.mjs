@@ -19,7 +19,7 @@ fs.writeFileSync(path.join(WS, "design-system", "lama", "tokens.css"), ":root{--
 fs.writeFileSync(path.join(WS, "design-system", "lama", "MASTER.md"), "- Project: Kopi Lama\n");
 fs.writeFileSync(path.join(WS, ".harness", "records.json"), JSON.stringify({ "designharness-messages": [{ id: "r1", value: { id: "m1", text: "halo lama" } }], "designharness-settings": [{ id: "r2", value: { key: "theme" } }] }));
 
-const { handler, chatHandler, systemPrompt, allowedFor, REQUIRED_SKILLS, REQUIRED_SKILLS_MENENGAH, requiredReads, runScan } = await import("./handler.mjs");
+const { handler, chatHandler, parseFeedbackReply, systemPrompt, allowedFor, REQUIRED_SKILLS, REQUIRED_SKILLS_MENENGAH, requiredReads, runScan } = await import("./handler.mjs");
 const act = (action, args = {}) => new Promise((resolve) => {
   const req = { method: "POST", headers: { host: "x" }, on(e, f) { if (e === "data") f(JSON.stringify({ action, args })); if (e === "end") f(); } };
   handler(req, { setHeader() {}, end(b) { resolve(JSON.parse(b)); } });
@@ -115,6 +115,12 @@ assert.match((await act("learn.approve", { project: old.id })).error, /claude/i)
 assert.match((await act("learn.approve", { project: old.id })).error, /claude/i, "brain tetap terkunci setelah learn gagal");
 assert.ok(systemPrompt([...REQUIRED_SKILLS, "vibe-feedback"], "workspace/p", false, false).includes("vibe-feedback/SKILL.md"), "prompt tidak menyuruh membaca feedback pengguna");
 assert.ok(!systemPrompt(REQUIRED_SKILLS, "workspace/p", false, false).includes("vibe-feedback/SKILL.md"), "feedback dibaca walau skill dimatikan");
+{ // Claude hanya membalas isi baru; hanya balasan berformat benar yang boleh sampai ke disk
+  const good = "---\nname: vibe-feedback\ndescription: x\n---\n\n## Lakukan\n- hero besar (x1; sumber: A, 2026-12-09: minta hero lebih besar)\n\n## Hindari\n(belum ada)\n";
+  const ok = parseFeedbackReply("```skill\n" + good + "```\nRINGKAS: hero besar disukai");
+  assert.equal(ok.summary, "hero besar disukai"); assert.ok(ok.content.includes("hero besar"));
+  for (const bad of ["Aku belum bisa menulis karena izin ditolak", "```skill\n# kosong\n```", "```skill\n" + good.replace("## Hindari", "## Lain") + "```", "```skill\n" + good.replace("name: vibe-feedback", "name: lain") + "```"]) assert.equal(parseFeedbackReply(bad), null, "balasan salah format lolos");
+}
 
 // --- lampiran video di chat: server membuat lembar frame (dilewati bila ffmpeg tidak ada)
 {
