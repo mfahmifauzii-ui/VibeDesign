@@ -22,6 +22,19 @@ Wajib minimal 1 putaran sebelum handoff, setelah halaman berfungsi. Kamu melihat
 
 Lulus taste: >= 9/12 dan tidak ada 0. Ini terpisah dari Hard-Fail dan rubrik 12 kriteria: halaman harus lulus ketiganya.
 
+## Rubrik Awwwards (jalur flagship, wajib; boleh dipakai di jalur lain)
+Juri Awwwards menilai 1-10 per kriteria dengan bobot Design 40%, Usability 30%, Creativity 20%, Content 10%. Nilai dari bukti, bukan dari kode:
+`observe.py landing.html --video --out <proyek>/audit-observe` lalu lihat `desktop-fold.png`, `mobile-fold.png`, `desktop-full.png`, dan **`scroll-sheet.png`** (16 frame rekaman scroll). Motion tidak bisa dinilai dari screenshot statis.
+
+| Kriteria | Bobot | 9-10 | 6-7 | <= 4 |
+|---|---|---|---|---|
+| Design | 40% | Art direction satu suara (foto, tipe, warna, gerak); skala tipe dramatis; tiap layar bisa jadi poster | Rapi dan konsisten, tapi bisa ditukar dengan merek lain di kategori sama | Template; kartu seragam; foto mentah campur aduk |
+| Usability | 30% | Navigasi jelas walau sinematik; CTA terlihat di tiap adegan; mobile sama kuatnya; reduced-motion layak; cepat | Adegan menghalangi sesekali (scroll-jacking terasa, teks terbaca terlambat) | Konten tersembunyi di balik animasi; mobile rusak |
+| Creativity | 20% | Ada adegan yang belum pernah dilihat di kategori ini, dan maknanya datang dari brand | Adegan dari scenes.csv dipakai dengan benar tapi tanpa pelintiran brand | Efek ditempel tanpa alasan |
+| Content | 10% | Copy spesifik, bersuara, menjawab pertanyaan 3 detik; foto nyata | Benar tapi generik | Kata klise, data karangan |
+
+Skor = 0,4 D + 0,3 U + 0,2 Cr + 0,1 Co. Target jalur flagship: **>= 7,5** dan tidak ada kriteria < 6. Tulis per kriteria: skor, bukti (frame mana di scroll-sheet / screenshot mana), satu perbaikan. Bandingkan dengan `scroll-sheet.png` referensi rasa dari RESEARCH.md: bila referensi jelas lebih hidup di frame yang sebanding, Creativity dan Design tidak boleh >= 8.
+
 ## Pertanyaan pemandu saat melihat screenshot
 - Tutup logonya: apakah masih tahu ini bengkel/bimbel/skincare/RT? Kalau tidak, signature-nya belum cukup.
 - Sipitkan mata: apakah ada satu bentuk yang paling menonjol per layar? Apakah halaman terlihat seperti tumpukan kotak dengan berat yang sama?

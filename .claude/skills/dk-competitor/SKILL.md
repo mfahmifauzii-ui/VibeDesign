@@ -12,7 +12,7 @@ Belajar dari cara kompetitor MEMBANGUN situs atau app mereka, lalu memutuskan ap
 1. Struktur konten: urutan section, headline, CTA, apa yang ditaruh di layar pertama, apa yang sengaja tidak ditampilkan.
 2. Layout: grid, hierarki, kerapatan, whitespace, pola navigasi, perilaku di mobile.
 3. UI Craft: permukaan, radius, warna, gaya ikon, perlakuan foto/ilustrasi.
-4. Motion: transition, keyframes, pustaka animasi, efek saat scroll dan hover (hasil ukur observe.py), apa yang terasa hidup dan apa yang mati.
+4. Motion: transition, keyframes, pustaka animasi, efek saat scroll dan hover, adegan scroll (sticky stage + jumlah elemen scrub), View Transitions, teks per huruf (hasil ukur observe.py; bahan baris baru `dk-motion-charts-icons/data/scenes.csv`), apa yang terasa hidup dan apa yang mati.
 5. Tipografi: font judul + body, pairing, kelas font, rasio h1/body, kebiasaan huruf kapital dan ketebalan.
 6. Cara membangun (stack): framework/CMS, pustaka animasi, JSON-LD, hasil `Stack` di observed.md.
 7. Keyword: title, meta description, H1/H2, label navigasi, teks CTA, bahasa; kata apa yang dipakai kompetitor untuk menyebut dirinya.

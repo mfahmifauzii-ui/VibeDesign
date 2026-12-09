@@ -10,6 +10,7 @@ Per URL it writes research/<slug>/ with:
                   hover diffs), status
   observed.md     human-readable summary to paste into RESEARCH.md under the competitor block
   scroll.webm     (only with --video) 1280 scroll recording to study micro-animation
+  scroll-sheet.png (with --video + ffmpeg) 4x4 frames of that recording, 0.5 s apart: look at it to judge motion
 
 Honesty rules: a site that does not load gets status "blocked" and exit code 2 for that URL; never invent data.
 RESEARCH.md may only say `Source level: observed` for a competitor when `Evidence: <this folder>` points to a
@@ -75,10 +76,11 @@ EXTRACT_JS = r"""
   const top = o => Object.entries(o).sort((a, b) => b[1] - a[1]).slice(0, 4).map(([k, v]) => k + ' x' + v);
   out.surface = { radii: top(radii), shadows: top(shadows) };
   // motion: CSS rules we can read + libraries
-  let trans = 0, anims = 0, kf = 0, reduced = false, unreadable = 0; const kfNames = [], transProps = {};
+  let trans = 0, anims = 0, kf = 0, reduced = false, unreadable = 0, viewTransition = false; const kfNames = [], transProps = {};
   for (const ss of document.styleSheets) { let rules; try { rules = ss.cssRules; } catch (e) { unreadable++; continue; }
     const walk = rs => { for (const r of rs) { if (r.type === 7) { kf++; if (kfNames.length < 12) kfNames.push(r.name); }
       else if (r.type === 4) { if (/prefers-reduced-motion/.test(r.conditionText || r.media.mediaText)) reduced = true; walk(r.cssRules); }
+      else if (/view-transition/.test(r.cssText || '')) { viewTransition = true; }
       else if (r.style) { if (r.style.transitionProperty && r.style.transitionProperty !== 'all' || r.style.transition) { trans++; (r.style.transitionProperty || '').split(',').forEach(p => { p = p.trim(); if (p) transProps[p] = (transProps[p] || 0) + 1; }); }
         if (r.style.animationName && r.style.animationName !== 'none' || r.style.animation) anims++; } } };
     walk(rules); }
@@ -89,6 +91,7 @@ EXTRACT_JS = r"""
   L('Lenis/Locomotive', w.Lenis || /lenis|locomotive/i.test(scripts) || document.querySelector('.lenis,[data-scroll-container]')); L('Swiper', w.Swiper || /swiper/i.test(scripts)); L('Three.js', w.THREE || /three/i.test(scripts));
   L('Rive', /rive/i.test(scripts)); L('Webflow IX', w.Webflow || document.querySelector('[data-w-id]'));
   out.motion = { cssTransitionRules: trans, cssAnimationRules: anims, keyframes: kf, keyframeNames: kfNames, transitionProps: top(transProps), hasReducedMotionBlock: reduced, unreadableSheets: unreadable, libs,
+    viewTransition, splitText: [...document.querySelectorAll('h1,h2,h3,a,p')].filter(e => { const k = [...e.querySelectorAll('span,div')].filter(c => !c.children.length && (c.textContent || '').trim().length === 1); return k.length >= 6; }).length,
     videoAutoplay: document.querySelectorAll('video[autoplay]').length, stickyElements: [...document.querySelectorAll('*')].filter(e => getComputedStyle(e).position === 'sticky').length };
   const meta = n => (document.querySelector('meta[name="' + n + '"],meta[property="' + n + '"]') || {}).content || '';
   const html = document.documentElement.outerHTML.slice(0, 400000);
@@ -163,6 +166,37 @@ def hover_probe(page, limit):
     return res
 
 
+STAGES_JS = r"""() => { const vh = innerHeight, seen = new Set(), out = [];
+  for (const e of document.querySelectorAll('body *')) { if (getComputedStyle(e).position !== 'sticky') continue;
+    let c = e.parentElement; while (c && c !== document.body && c.getBoundingClientRect().height < vh * 1.5) c = c.parentElement;
+    // a sticky header's wrapper spans the whole page: not a scene
+    if (!c || c === document.body || seen.has(c) || c.getBoundingClientRect().height > document.documentElement.scrollHeight * 0.6) continue; seen.add(c);
+    const r = c.getBoundingClientRect(), h = c.querySelector('h1,h2,h3');
+    c.setAttribute('data-dk-stage', out.length);
+    out.push({ top: Math.round(r.top + scrollY), heightVh: +(r.height / vh).toFixed(1), stickyVh: +(e.getBoundingClientRect().height / vh).toFixed(1),
+      heading: h ? (h.innerText || '').replace(/\s+/g, ' ').trim().slice(0, 80) : '', images: c.querySelectorAll('img,picture,video,canvas').length, svgs: c.querySelectorAll('svg').length });
+    if (out.length >= 6) break; }
+  return out; }"""
+SAMPLE_JS = r"""i => [...document.querySelector('[data-dk-stage=\"' + i + '\"]').querySelectorAll('*')].slice(0, 300).map(e => { const s = getComputedStyle(e); return s.transform + '|' + (+s.opacity).toFixed(2) + '|' + s.clipPath; })"""
+
+
+def scene_probe(page):
+    """Sticky stages taller than 1.5 viewport + how many descendants change with scroll inside them (scrub)."""
+    stages = page.evaluate(STAGES_JS)
+    vh = page.evaluate("innerHeight")
+    for i, st in enumerate(stages):
+        span = max(0, st["heightVh"] * vh - vh)
+        samples = []
+        for k in range(5):
+            page.evaluate(f"scrollTo(0, {st['top'] + span * k / 4})")
+            page.wait_for_timeout(300)
+            samples.append(page.evaluate(SAMPLE_JS, i))
+        cols = list(zip(*samples))
+        st["scrubbed"] = sum(1 for c in cols if len(set(c)) >= 3)
+    page.evaluate("scrollTo(0, 0)")
+    return stages
+
+
 def observe(url, out_root, want_video, hover_n, timeout_ms):
     slug = slugify(url)
     d = Path(out_root) / slug
@@ -199,12 +233,17 @@ def observe(url, out_root, want_video, hover_n, timeout_ms):
             data = page.evaluate(EXTRACT_JS)
             data["motion"]["scrollRevealElements"] = reveal
             data["motion"]["hoverProbe"] = hover_probe(page, hover_n)
+            data["motion"]["scenes"] = scene_probe(page)
             page.screenshot(path=str(d / "desktop-full.png"), full_page=True)
             ev.update(data)
             ctx.close()
             vids = list((d / "_vid").glob("*.webm")) if want_video else []
             if vids:
                 shutil.move(str(vids[0]), d / "scroll.webm")
+                ff = shutil.which("ffmpeg")
+                if ff:  # contact sheet: motion becomes something a model can look at (1 frame / 0.5 s)
+                    import subprocess
+                    subprocess.run([ff, "-y", "-loglevel", "error", "-i", str(d / "scroll.webm"), "-vf", "fps=2,scale=480:-1,tile=4x4", "-frames:v", "1", str(d / "scroll-sheet.png")])
                 shutil.rmtree(d / "_vid", ignore_errors=True)
             # --- mobile
             mctx = b.new_context(viewport={"width": 390, "height": 844}, device_scale_factor=2, is_mobile=True, has_touch=True, locale="id-ID")
@@ -244,6 +283,7 @@ def summary(ev):
 - Motion: {m['cssTransitionRules']} aturan transition, {m['cssAnimationRules']} aturan animation, {m['keyframes']} keyframes ({', '.join(m['keyframeNames'][:6])}); pustaka: {', '.join(m['libs']) or 'tidak terdeteksi'}; reduced-motion: {m['hasReducedMotionBlock']}; elemen muncul saat scroll: {m['scrollRevealElements']}; sticky: {m['stickyElements']}
 - Stack (cara membangun): {', '.join(ev.get('stack', {}).get('detected', []) + m['libs']) or 'tidak terdeteksi'}; generator: {ev.get('stack', {}).get('generator') or '-'}; JSON-LD: {', '.join(ev.get('stack', {}).get('jsonLd', [])) or '-'}
 - Keyword/SEO: title "{ev.get('title', '')[:90]}"; description "{ev.get('description', '')[:140]}"; meta keywords: {ev.get('seo', {}).get('keywordsMeta') or '-'}; hreflang: {', '.join(ev.get('seo', {}).get('hreflang', [])) or '-'}
+- Adegan scroll (sticky > 1,5 layar; scrub = elemen yang berubah di >= 3 dari 5 titik scroll): {'; '.join(f"{x['heading'] or '(tanpa judul)'} {x['heightVh']}vh, stage {x['stickyVh']}vh, gambar {x['images']}, svg {x['svgs']}, scrub {x.get('scrubbed', 0)}" for x in m.get('scenes', [])) or 'tidak ada'}; View Transitions: {m.get('viewTransition')}; teks dipecah per huruf: {m.get('splitText', 0)}
 - Hover (diukur):
 {hov}
 - Mobile: overflow-x {ev['mobile']['overflowX']}, h1 {ev['mobile']['h1Px']}px, bar bawah tetap {ev['mobile']['stickyBottom']}

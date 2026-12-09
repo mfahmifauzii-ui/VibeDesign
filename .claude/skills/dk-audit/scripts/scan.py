@@ -672,6 +672,11 @@ class Scan:
                 gf = {r["family"].lower(): r for r in _csv.DictReader(fh)}
         except OSError:
             return
+        try:  # Fontshare display fonts: serif ones obey the same Serif-policy
+            with open(Path(__file__).resolve().parent.parent.parent / "dk-typography" / "data" / "display-fonts.csv", newline="", encoding="utf-8") as fh:
+                gf.update({r["family"].lower(): {**r, "class": "serif-display" if r["class"] == "serif" else "sans"} for r in _csv.DictReader(fh)})
+        except OSError:
+            pass
         heads = []
         for f, r in self.css_rules:
             if not re.search(r"(^|[\s,>])(h1|h2|h3)\b|display|hero|heading|title|headline", r["sel"], re.I):
@@ -724,11 +729,15 @@ class Scan:
             self.add("HF11", first, 1, "tidak ada elemen data-signature (Signature Visual wajib, tampil di layar pertama)")
         rs = m.parent / "RESEARCH.md"
         mt = m.read_text(encoding="utf-8", errors="ignore")
+        if re.search(r"^- Jalur:\s*flagship", mt, re.M):
+            self.flagship_gate(texts, first)
         if re.search(r"^- Research status:\s*skipped-by-user", mt, re.M):
             return
         # Jalur menengah: riset ringan (>= 1 kompetitor bertingkat sumber, tanpa bukti observe.py),
         # >= 1 keputusan ber-bukti, >= 1 gambar nyata. Gerbang anti-monoton HF9-HF11 tetap sama.
         self.menengah = bool(re.search(r"^- Jalur:\s*menengah", mt, re.M))
+        # Jalur flagship: kompetitor + referensi rasa lintas industri (### Referensi N:), keduanya diamati observe.py.
+        self.flagship = bool(re.search(r"^- Jalur:\s*flagship", mt, re.M))
         need = 1 if self.menengah else 3
         if not rs.is_file():
             self.add("HF12", m, 1, "RESEARCH.md tidak ada (riset kompetitor dk-competitor wajib, >= 3 kompetitor)")
@@ -778,7 +787,7 @@ class Scan:
         if not rs.is_file() or not kw:
             return
         rt = rs.read_text(encoding="utf-8", errors="ignore")
-        need = 1 if self.menengah else 2
+        need = 1 if self.menengah or self.flagship else 2
         direct = 0
         for b in re.split(r"(?m)^###\s+Kompetitor\s*\d*[:\s]", rt)[1:]:
             name = b.splitlines()[0].strip()[:50] if b.strip() else "?"
@@ -806,9 +815,10 @@ class Scan:
             self.add("HF15", rs, 1, f"hanya {direct} kompetitor 'langsung' yang diamati dan relevan (min {need}). Direktori/agregator/artikel boleh jadi konteks, tidak dihitung")
 
     def research_evidence(self, rs, rt):
-        blocks = re.split(r"(?m)^###\s+Kompetitor\s*\d*[:\s]", rt)[1:]
-        ok = 0
-        for b in blocks:
+        parts = re.split(r"(?m)^###\s+(Kompetitor|Referensi)\s*\d*[:\s]", rt)
+        blocks = list(zip(parts[1::2], parts[2::2]))
+        ok = refs = 0
+        for kind, b in blocks:
             name = b.splitlines()[0].strip()[:50] if b.strip() else "?"
             lvl = re.search(r"Source level:\s*(observed|user-provided|memory-unverified)", b)
             if not lvl:
@@ -833,10 +843,19 @@ class Scan:
                 if not re.search(r"^- Motion & micro-animation:\s*\S", b, re.M) or re.search(r"^- Motion & micro-animation:\s*\(isi", b, re.M):
                     self.add("HF12", rs, 1, f"{name}: baris 'Motion & micro-animation' belum diisi dari observed.md")
                     continue
+                if kind == "Referensi":
+                    if not re.search(r"^- Adegan:\s*[^(\s]", b, re.M):
+                        self.add("HF12", rs, 1, f"{name}: referensi tanpa baris 'Adegan:' (salin bagian 'Adegan scroll' observed.md + apa yang dipinjam)")
+                        continue
+                    refs += 1
+                    continue
                 ok += 1
             elif not re.search(r"Blocked-reason:\s*\S", b):
                 self.add("HF12", rs, 1, f"{name}: bukan observed dan tanpa 'Blocked-reason:' (kenapa situs tidak dibuka? tulis pesan error nyata)")
-        if ok < 2:
+        if getattr(self, "flagship", False):
+            if ok < 1 or refs < 2:
+                self.add("HF12", rs, 1, f"jalur flagship: {ok} kompetitor dan {refs} referensi rasa observed (min 1 kompetitor + 2 '### Referensi N:' dengan Evidence dan baris 'Adegan:')")
+        elif ok < 2:
             self.add("HF12", rs, 1, f"hanya {ok} kompetitor observed dengan bukti (min 2 dari 3). Jalankan observe.py; bila semua situs diblokir, tulis Blocked-reason di tiap kompetitor dan Research status: memory-unverified")
 
     def research_decisions(self, m):
@@ -845,6 +864,34 @@ class Scan:
         need = 1 if getattr(self, "menengah", False) else 3
         if len(dec) < need:
             self.add("HF13", m, 1, f"MASTER.md bagian 2 hanya punya {len(dec)} (min {need}) 'Keputusan ... <- bukti: ...' (konten, layout, motion; tiap baris menyebut kompetitor/URL sumbernya)")
+
+    # ---------- HF16 (jalur flagship): a scroll scene must exist and heavy media must stay within budget.
+    IMG_MAX, VID_MAX = 600_000, 6_000_000
+
+    def flagship_gate(self, texts, first):
+        allt = "\n".join(t for _, t in texts)
+        pages = [(f, t) for f, t in texts if f.suffix.lower() in HTML_EXT]
+        if not re.search(r"data-scene\s*=", allt):
+            self.add("HF16", first, 1, "jalur flagship tanpa adegan scroll: beri elemen adegan atribut data-scene=\"<id dari scenes.csv atau referensi>\" (sticky stage / scrub)")
+        if not re.search(r"scrub\s*:|animation-timeline\s*:|ScrollTrigger|(?<![\w.])scroll\s*\(|position\s*:\s*sticky", allt):
+            self.add("HF16", first, 1, "tidak ada gerak terikat scroll (ScrollTrigger scrub, Motion scroll(), animation-timeline, atau sticky stage)")
+        ln = lambda t, i: t[:i].count("\n") + 1
+        for f, t in pages:
+            first_img = re.search(r"<img\b[^>]*>", t, re.I)
+            if first_img and re.search(r"loading=[\"']?lazy", first_img.group(0), re.I):
+                self.add("HF16", f, ln(t, first_img.start()), "gambar pertama (calon LCP) memakai loading=lazy: hapus lazy, beri fetchpriority=high")
+            for v in re.finditer(r"<video\b[^>]*>", t, re.I):
+                if "poster=" not in v.group(0).lower():
+                    self.add("HF16", f, ln(t, v.start()), "<video> tanpa poster: layar kosong sampai video dimuat")
+            for mm in re.finditer(r"""(?:src|poster)=["']([^"'#?]+)""", t, re.I):
+                src = mm.group(1)
+                if src.startswith(("http", "data:", "//")):
+                    continue
+                fp = f.parent / src
+                if fp.is_file():
+                    size, lim = fp.stat().st_size, self.VID_MAX if fp.suffix.lower() in (".mp4", ".webm", ".mov") else self.IMG_MAX
+                    if size > lim:
+                        self.add("HF16", f, ln(t, mm.start()), f"{src} {size // 1000} KB > {lim // 1000} KB: kompres (WebP/AVIF q70-80 lebar <= 2400px; video H.264/WebM tanpa audio)")
 
     def visual_gate(self, m, texts, first):
         mt = m.read_text(encoding="utf-8", errors="ignore")
@@ -992,6 +1039,7 @@ HF_NAMES = {
     "HF13": "Layout/konten tidak diturunkan dari riset (v17)",
     "HF14": "Halaman tanpa gambar nyata / gambar rusak (v17)",
     "HF15": "Industri tidak berasal dari riset / kompetitor bukan sejenis (v17.1)",
+    "HF16": "Jalur flagship: tanpa adegan scroll (data-scene + gerak terikat scroll) atau media melebihi anggaran",
 }
 AI_NAMES = {"W1": "Kata klise AI di copy", "W2": "Teks bergradasi", "W3": "Blob/orb buram sebagai dekorasi", "W4": "Glassmorphism di mana-mana",
             "W5": "Eyebrow/pill di atas hampir semua judul", "W6": "Pita angka bulat ber-plus (100+, 99%)", "W7": "Kotak ikon berulang",

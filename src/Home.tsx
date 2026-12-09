@@ -1,6 +1,7 @@
 import React, { useCallback, useEffect, useRef, useState } from "react";
-import { Plus, Trash2, X, Settings, Sun, Moon } from "lucide-react";
+import { Plus, Trash2, X, Settings, Sun, Moon, FolderOpen } from "lucide-react";
 import SettingsPanel from "./SettingsPanel";
+import { fileToB64, MAX_UPLOAD } from "./upload";
 
 type Api = (action: string, args: any) => Promise<any>;
 type Project = { id: string; name: string; updated: number; hasLanding: boolean; colors: string[] };
@@ -98,6 +99,31 @@ export default function Home({ api }: { api: Api }) {
     try { const r = await api("projects.create", { name }); location.hash = `#/p/${r.id}`; }
     catch (e: any) { setError(e.message); setBusy(false); }
   }
+  // Upload Folder = project baru bernama folder itu; isi folder jadi file project (tanpa folder induknya).
+  const folderInput = useRef<HTMLInputElement>(null);
+  const [uploadMsg, setUploadMsg] = useState("");
+  const isPhone = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+  async function uploadFolder(files: FileList | null) {
+    const all = Array.from(files || []); if (!all.length || busy) return;
+    const rel = (f: File) => ((f as any).webkitRelativePath || f.name) as string;
+    const folder = rel(all[0]).split("/")[0] || "Folder";
+    const skip = /(^|\/)(node_modules|\.git|\.harness|\.next|dist|build|\.DS_Store)(\/|$)/;
+    const list = all.filter((f) => !skip.test(rel(f)));
+    const ok = list.filter((f) => f.size <= MAX_UPLOAD).slice(0, 300);
+    const skipped = list.length - ok.length;
+    setBusy(true); setError("");
+    try {
+      const r = await api("projects.create", { name: folder });
+      let failed = 0;
+      for (const [i, f] of ok.entries()) {
+        setUploadMsg(`Mengunggah ${folder}: ${i + 1}/${ok.length}…`);
+        try { await api("files.write", { project: r.id, path: rel(f).split("/").slice(1).join("/") || f.name, content: await fileToB64(f), encoding: "base64" }); } catch { failed++; }
+      }
+      if (failed || skipped) sessionStorage.setItem("vd-upload-note", `${ok.length - failed} file diunggah${failed ? `, ${failed} gagal` : ""}${skipped ? `, ${skipped} dilewati (>3,5 MB atau lebih dari 300 file)` : ""}.`);
+      location.hash = `#/p/${r.id}`;
+    } catch (e: any) { setError(e.message); setUploadMsg(""); setBusy(false); }
+    finally { if (folderInput.current) folderInput.current.value = ""; }
+  }
   async function remove() {
     if (!del) return;
     const target = del; delDlg.current?.close();
@@ -123,6 +149,8 @@ export default function Home({ api }: { api: Api }) {
           <div className="brand-mark shrink-0" aria-hidden="true">V/</div>
           <span className="font-semibold tracking-[-0.02em] text-[15px]">VibeDesign</span>
           <button onClick={() => setSettingsOpen(true)} className="btn btn-ghost btn-sm ml-auto"><Settings size={15} /> <span className="hidden sm:inline">Settings</span></button>
+          {!isPhone && <button onClick={() => folderInput.current?.click()} disabled={busy} className="btn btn-ghost btn-sm"><FolderOpen size={15} /> <span className="hidden sm:inline">Upload Folder</span></button>}
+          <input ref={folderInput} type="file" multiple {...({ webkitdirectory: "", directory: "" } as any)} hidden aria-hidden="true" tabIndex={-1} onChange={(e) => uploadFolder(e.target.files)} />
           <button onClick={() => setCreating(true)} className="btn btn-primary btn-sm"><Plus size={15} /> Project baru</button>
         </div>
       </header>
@@ -133,6 +161,7 @@ export default function Home({ api }: { api: Api }) {
           {total !== null && <span className="mono text-[12px] text-[var(--muted)]">{total} project • tersimpan di folder workspace/ di PC ini</span>}
         </div>
         {error && <p role="alert" className="mt-3 text-[13px]">Gagal: {error}</p>}
+        {uploadMsg && <p role="status" className="mt-3 mono text-[12px] text-[var(--accent)]">{uploadMsg}</p>}
 
         <ul className="mt-6 grid gap-4 [grid-template-columns:repeat(auto-fill,minmax(260px,1fr))] list-none p-0">
           <li>

@@ -511,6 +511,16 @@ for pr in rows["product"]:
     if not {"reveal", "hover", "press", "state", "reduced"} <= roles:
         bad_mo.append(pr["slug"])
 check(not bad_mo, f"pick_motion gives reveal/hover/press/state/reduced for all products ({', '.join(bad_mo[:4]) or 'ok'}); categories without explicit tier use standard")
+scenes = list(csv.DictReader(open(SKILLS / "dk-motion-charts-icons" / "data" / "scenes.csv", encoding="utf-8")))
+bad_sc = [r["id"] for r in scenes if not r["source"].startswith("http") or not r["evidence"] or [i for i in r["motion_ids"].split(";") if i not in mids]]
+check(scenes and not bad_sc, f"scenes.csv: every scene has a source URL, evidence path and real motion ids ({', '.join(bad_sc) or len(scenes)})")
+cine = [k for r in msets if r["tier"] == "cinematic" and r["role"] == "tier" for k in r["keywords"].split(";")]
+slugs = {pr["slug"]: pr for pr in rows["product"]}
+bad_ci = [k for k in cine if k not in slugs or not S.pick_motion(slugs[k], 1)["scenes"]]
+check(cine and not bad_ci, f"cinematic tier slugs exist and get scenes ({', '.join(bad_ci) or len(cine)})")
+dfs = list(csv.DictReader(open(SKILLS / "dk-typography" / "data" / "display-fonts.csv", encoding="utf-8")))
+bad_df = [r["family"] for r in dfs if r["class"] not in ("serif", "sans") or f"f[]={r['slug']}@" not in r["css_import"] or not r["license"]]
+check(dfs and not bad_df, f"display-fonts.csv: class serif|sans, Fontshare css_import per slug, licence noted ({', '.join(bad_df) or len(dfs)})")
 objs = {r["category"] for r in csv.DictReader(open(SKILLS / "dk-style" / "data" / "objects.csv", encoding="utf-8"))}
 check(set(cats) <= objs, f"objects.csv covers every product category ({', '.join(sorted(set(cats) - objs)) or 'ok'})")
 badst = [r["id"] for r in rows["style"] if r.get("status") == "active" and (not re.match(r"^\d+-\d+px$", r["radius"]) or r["shadow"].strip().lower() in ("", "per css_cues"))]
@@ -567,6 +577,31 @@ with tempfile.TemporaryDirectory() as tmp:
     check("HF12" in scan(), "HF12 fires when an 'observed' competitor points at a missing evidence folder")
     (proj / "RESEARCH.md").write_text(rt, encoding="utf-8"); page.write_text(page.read_text(encoding="utf-8").replace('<img src="f1.png" alt="a"><img src="f2.png" alt="b">', ""), encoding="utf-8")
     check("HF14" in scan(), "HF14 fires on a page without real images")
+    # jalur flagship: competitors alone are not enough; 2 observed taste references with an 'Adegan:' line are
+    page.write_text(page.read_text(encoding="utf-8").replace("<p>Teks</p>", '<p>Teks</p><img src="f1.png" alt="a"><img src="f2.png" alt="b">'), encoding="utf-8")
+    (proj / "MASTER.md").write_text(re.sub(r"(?m)^- Jalur: \w+", "- Jalur: flagship", (proj / "MASTER.md").read_text(encoding="utf-8")), encoding="utf-8")
+    check("HF12" in scan(), "jalur flagship: HF12 fires without observed taste references")
+    ref = lambda n, ev: f"\n### Referensi {n}: R{n}\n- Source level: observed\n- Evidence: research/{ev}\n- Motion & micro-animation: scrub\n- Adegan: sticky stage 5vh, scrub 13\n"
+    (proj / "RESEARCH.md").write_text(rt + ref(1, "a") + ref(2, "b"), encoding="utf-8")
+    check("HF12" not in scan(), "jalur flagship: HF12 passes with 1+ competitor and 2 observed references")
+    check("HF16" in scan(), "jalur flagship: HF16 fires on a page without a scroll scene")
+    page.write_text(page.read_text(encoding="utf-8").replace("<p>Teks</p>", '<section data-scene="scene-cutout-stage" style="height:400vh"><div style="position:sticky;top:0">x</div></section>'), encoding="utf-8")
+    check("HF16" not in scan(), "jalur flagship: HF16 passes with data-scene + sticky stage")
+    (page.parent / "f2.png").write_bytes(b"\x89PNG" + b"0" * 700_000)
+    check("HF16" in scan(), "jalur flagship: HF16 fires on an image over the 600 KB budget")
+
+# assets.py cutout: background connected to the edge goes transparent, a light hole inside the object stays
+try:
+    from PIL import Image, ImageDraw
+    with tempfile.TemporaryDirectory() as tmp:
+        im = Image.new("RGB", (200, 160), (250, 250, 248)); d = ImageDraw.Draw(im)
+        d.ellipse((50, 30, 150, 130), fill=(40, 90, 60)); d.ellipse((90, 70, 110, 90), fill=(252, 252, 250))
+        im.save(Path(tmp) / "o.png")
+        subprocess.run([sys.executable, "-I", str(SKILLS / "dk-style" / "scripts" / "assets.py"), "cutout", str(Path(tmp) / "o.png"), "--out", str(Path(tmp) / "c")], capture_output=True)
+        c = Image.open(Path(tmp) / "c.webp").convert("RGBA")
+        check(c.getpixel((0, 0))[3] == 0 and c.getpixel((c.width // 2, c.height // 2))[3] == 255, "assets.py cutout: edge background transparent, inner light area kept")
+except ImportError:
+    print("SKIP assets.py cutout test (Pillow not installed)")
 
 print(f"\n{len(fails)} failure(s)")
 sys.exit(1 if fails else 0)

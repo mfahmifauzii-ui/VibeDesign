@@ -44,6 +44,7 @@ Definisi lengkap ada di styles.csv (CSV menang atas ringkasan ini). Radius/bayan
 - Gradien: mesh lembut / multi-titik di hero, header, atau kartu boleh selama kontras teks lolos. Hindari gradien ungu-biru "AI" sebagai default, orb neon, pelangi.
 - Warna bayangan: pakai warna campuran token (color-mix dengan --color-text) agar mode gelap ikut.
 - Aset (pola, tekstur, objek SVG, foto placeholder): references/assets.md.
+- Aset jalur flagship (perlakuan foto seragam, cut-out objek, video hero, anggaran media): `scripts/assets.py treat|cutout|video`, lihat references/assets.md bagian 0b.
 
 ## RTL
 Tiap baris gaya punya rtl_level: full (cermin bersih), partial (butuh penyesuaian komponen/motion), caveats (membawa arah baca: tipografi kinetik, timeline LTR, peta). Pakai --rtl full untuk Arab/Ibrani/Persia/Urdu (--rtl partial juga mengizinkan baris partial). Filter diterapkan sebelum pemeringkatan.

@@ -3,10 +3,10 @@ import { Md, Steps, Step } from "./Chat";
 import Home from "./Home";
 import AskQuestion, { AskQuestionSpec, AskAnswer, extractAsk, summarize } from "./AskQuestion";
 import SettingsPanel, { BrainView, CLAUDE_MODELS, JALUR_HINT } from "./SettingsPanel";
+import { fileToB64, MAX_UPLOAD, safeName } from "./upload";
 import { FolderOpen, Search, Settings, Send, Monitor, Smartphone, ExternalLink, Download, Check, X, FileText, Folder, ChevronDown, Eye, Globe, Zap, BookOpen, Terminal, CircleDot, Lock, Copy, Sparkles, Code2, Palette, Type, LayoutTemplate, ShieldCheck, Layers, Sun, Moon, Plus, Mic, Square, Play, Trash2, RotateCcw, History, Volume2 } from "lucide-react";
 type Skill = { id:string; name:string; version:string; source:string; on:boolean; core:boolean; description:string; removable:boolean; stats:{file:string; rows:number}[] };
 type Msg = { id:string; role:"user"|"ai"; text:string; tools?:string[]; steps?:Step[]; ask?:{questions:AskQuestionSpec[]; answered?:string; done?:boolean}; time:string; revisionNote?: string; refs?: string[] };
-type LearningEntry = { id:string; time:string; source:"Uploaded Skill"|"Keputusan Diskusi"|"Desain Disetujui"; skill:string; summary:string; before:string; after:string; beforeVersion:string; afterVersion:string };
 type ChatMode = "auto"|"grill";
 // Fitur voice (mic, balasan audio, setelan) disembunyikan sementara. Ubah ke true untuk menyalakan lagi.
 const VOICE_ENABLED = false;
@@ -16,7 +16,7 @@ const EFFORT_HINT: Record<string,string> = { low:"Cepat dan hemat", medium:"Seim
 const SLASH_COMMANDS = [
   { name:"model", desc:"Ganti model Claude" },
   { name:"effort", desc:"Ganti tingkat effort/berpikir" },
-  { name:"jalur", desc:"Jalur build: penuh atau menengah (riset ringan)" },
+  { name:"jalur", desc:"Jalur build: penuh, menengah (riset ringan), atau flagship (sinematik)" },
   { name:"new", desc:"Mulai sesi baru (lupakan konteks chat)" },
   { name:"usage", desc:"Pemakaian token & biaya (hari ini, 7 hari, 30 hari)" },
   { name:"help", desc:"Daftar perintah" },
@@ -32,13 +32,6 @@ async function api(action:string, args:any){
   return json.data;
 }
 function nowTime(){ return new Date().toLocaleTimeString("id-ID",{hour:"2-digit",minute:"2-digit"}); }
-function bumpVersion(v:string){
-  const clean = v.replace(/^v/,"");
-  const parts = clean.split(".").map(n=>parseInt(n,10)||0);
-  if(parts.length===2){ return `v${parts[0]}.${parts[1]+1}`; }
-  if(parts.length>=3){ parts[parts.length-1]+=1; return `v${parts.join(".")}`; }
-  return `${v}.1`;
-}
 function fmtVoice(s:number){ const m=Math.floor(s/60); const sec=s%60; return `${String(m).padStart(2,"0")}:${String(sec).padStart(2,"0")}`; }
 
 function Workspace({projectId, onHome}:{projectId:string; onHome:()=>void}){
@@ -72,6 +65,9 @@ function Workspace({projectId, onHome}:{projectId:string; onHome:()=>void}){
   const [brain, setBrain] = useState<BrainView|null>(null);
   const [slashIdx, setSlashIdx] = useState(0);
   const resetNext = useRef(false);
+  const abortRef = useRef<AbortController|null>(null);
+  // Stop: memutus stream /api/chat; server mendeteksi koneksi tertutup lalu mematikan proses claude.
+  function stopBrain(){ abortRef.current?.abort(); }
   async function loadBrain(){ try{ setBrain(await api("brain.get",{})); }catch{} }
   async function applyBrain(patch:{model?:string; effort?:string; jalur?:string}, okMsg?:string){
     try{ const v:BrainView = await api("brain.set",patch); setBrain(v); showToast(okMsg || `Brain: ${modelLabel(v.model)} • effort ${v.effort} • jalur ${v.jalur||"penuh"}`); return true; }
@@ -96,7 +92,7 @@ function Workspace({projectId, onHome}:{projectId:string; onHome:()=>void}){
       return (brain?.efforts||["low","medium","high","xhigh","max"]).filter(e=>!arg||e.startsWith(arg)).map(e=>({ key:e, title:e, desc:EFFORT_HINT[e]||"", active: brain?.effort===e, run:()=>{ done(); applyBrain({effort:e}); } }));
     }
     if(hasArg && cmd==="jalur"){
-      return (brain?.jalurs||["penuh","menengah"]).filter(j=>!arg||j.startsWith(arg)).map(j=>({ key:j, title:j, desc:JALUR_HINT[j]||"", active: (brain?.jalur||"penuh")===j, run:()=>{ done(); applyBrain({jalur:j}); } }));
+      return (brain?.jalurs||["penuh","menengah","flagship"]).filter(j=>!arg||j.startsWith(arg)).map(j=>({ key:j, title:j, desc:JALUR_HINT[j]||"", active: (brain?.jalur||"penuh")===j, run:()=>{ done(); applyBrain({jalur:j}); } }));
     }
     if(hasArg) return [];
     return SLASH_COMMANDS.filter(c=>c.name.startsWith(cmd)).map(c=>({ key:c.name, title:`/${c.name}`, desc:c.desc, run:()=>{
@@ -109,7 +105,7 @@ function Workspace({projectId, onHome}:{projectId:string; onHome:()=>void}){
   async function runSlash(text:string){
     const [cmd, ...rest] = text.slice(1).trim().split(/\s+/); const arg = rest.join(" ");
     if(cmd==="new"){ resetNext.current = true; showToast("Sesi baru. Prompt berikutnya mulai tanpa konteks lama."); return; }
-    if(cmd==="help"){ const now=nowTime(); setMessages(prev=>[...prev,{id:`h-${Date.now()}`, role:"ai", time:now, text:"Perintah: /model [nama], /effort [low|medium|high|xhigh|max], /jalur [penuh|menengah], /new, /usage, /help. Ketik / untuk daftar pilihan."}]); return; }
+    if(cmd==="help"){ const now=nowTime(); setMessages(prev=>[...prev,{id:`h-${Date.now()}`, role:"ai", time:now, text:"Perintah: /model [nama], /effort [low|medium|high|xhigh|max], /jalur [penuh|menengah|flagship], /new, /usage, /help. Ketik / untuk daftar pilihan."}]); return; }
     if(cmd==="usage"){
       let text:string;
       try{
@@ -157,39 +153,18 @@ function Workspace({projectId, onHome}:{projectId:string; onHome:()=>void}){
   const toggleNode = (key:string)=>setCollapsed(prev=>{ const n=new Set(prev); if(n.has(key)) n.delete(key); else n.add(key); return n; });
   const isPhone = typeof navigator!=="undefined" && /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
   const fmtSize = (b?:number)=> b==null ? "" : b<1024 ? `${b} B` : `${(b/1024).toFixed(1)} KB`;
-  const folderInput = useRef<HTMLInputElement>(null);
-  // Upload folder dari komputer ke project ini (disimpan di bawah nama foldernya, tidak menimpa file lain).
-  async function uploadFolder(files:FileList|null){
-    const all = Array.from(files||[]); if(!all.length) return;
-    const skip = /(^|\/)(node_modules|\.git|\.next|dist|build|\.DS_Store)(\/|$)/;
-    const list = all.filter(f=>!skip.test((f as any).webkitRelativePath||f.name));
-    const MAX_FILES = 300, MAX_BYTES = 3.5*1024*1024;
-    const ok = list.filter(f=>f.size<=MAX_BYTES).slice(0,MAX_FILES); let sent = 0, failed = 0;
-    const tooBig = list.filter(f=>f.size>MAX_BYTES).length, over = Math.max(0, list.filter(f=>f.size<=MAX_BYTES).length-MAX_FILES);
+  async function saveToPhone(){
     try{
-      for(const f of ok){
-        setOpenFolderMsg(`Mengunggah ${sent+failed+1}/${ok.length}…`);
-        const bytes = new Uint8Array(await f.arrayBuffer()); let bin = ""; for(let i=0;i<bytes.length;i+=0x8000) bin += String.fromCharCode(...bytes.subarray(i,i+0x8000));
-        try{ await api("files.write",{ path:(f as any).webkitRelativePath||f.name, content:btoa(bin), encoding:"base64" }); sent++; }catch{ failed++; }
-      }
-    } finally { if(folderInput.current) folderInput.current.value = ""; }
-    const notes = [failed&&`${failed} gagal`, tooBig&&`${tooBig} dilewati (>3,5 MB)`, over&&`${over} dilewati (batas ${MAX_FILES} file)`].filter(Boolean).join(", ");
-    setOpenFolderMsg(`${sent} file diunggah ke project${notes?` (${notes})`:""}.`); loadTree();
-  }
-  async function openOrSaveFolder(){
-    try{
-      if(isPhone){
-        const r = await api("workspace.zip",{});
-        const bin = atob(r.base64); const bytes = new Uint8Array(bin.length); for(let i=0;i<bin.length;i++) bytes[i]=bin.charCodeAt(i);
-        const url = URL.createObjectURL(new Blob([bytes],{type:"application/zip"})); const a = document.createElement("a"); a.href=url; a.download=r.name; a.click(); URL.revokeObjectURL(url);
-        setOpenFolderMsg(`${r.count} file disimpan sebagai ${r.name} (cek folder Download di HP).`);
-      } else { folderInput.current?.click(); }
+      const r = await api("workspace.zip",{});
+      const bin = atob(r.base64); const bytes = new Uint8Array(bin.length); for(let i=0;i<bin.length;i++) bytes[i]=bin.charCodeAt(i);
+      const url = URL.createObjectURL(new Blob([bytes],{type:"application/zip"})); const a = document.createElement("a"); a.href=url; a.download=r.name; a.click(); URL.revokeObjectURL(url);
+      setOpenFolderMsg(`${r.count} file disimpan sebagai ${r.name} (cek folder Download di HP).`);
     }catch(e:any){ setOpenFolderMsg(e.message); }
   }
   async function loadTree(){ try{ const r = await api("files.list",{}); setFileTree(r.tree||[]); }catch{ setFileTree([]); } }
   async function loadPreview(){ try{ const r = await api("files.preview",{}); setPreviewHtml(r.content||""); }catch{ setPreviewHtml(""); } }
   async function loadDesignInfo(){ try{ const r = await api("design.current",{}); setDesignInfo(r.design||null); }catch{ setDesignInfo(null); } }
-  useEffect(()=>{ loadTree(); loadPreview(); loadDesignInfo(); },[]);
+  useEffect(()=>{ loadTree(); loadPreview(); loadDesignInfo(); const note = sessionStorage.getItem("vd-upload-note"); if(note){ sessionStorage.removeItem("vd-upload-note"); setOpenFolderMsg(note); } },[]);
   const chatRef = useRef<HTMLDivElement>(null);
   const codeRef = useRef<HTMLTextAreaElement>(null);
   const [messages, setMessages] = useState<Msg[]>([
@@ -198,27 +173,17 @@ function Workspace({projectId, onHome}:{projectId:string; onHome:()=>void}){
   // --- Chat mode / Grill / Voice / Learning ---
   const [chatMode, setChatMode] = useState<ChatMode>("auto");
   const [modeOpen, setModeOpen] = useState(false);
-  const [plusOpen, setPlusOpen] = useState(false);
   const [voiceState, setVoiceState] = useState<VoiceState>("idle");
   const [voiceSeconds, setVoiceSeconds] = useState(0);
   const [voiceReply, setVoiceReply] = useState(false);
   const [speakingId, setSpeakingId] = useState<string|null>(null);
   const [toast, setToast] = useState("");
   const toastTimer = useRef<any>(null);
-  const [learningLog, setLearningLog] = useState<LearningEntry[]>([]);
-  const [learningRecordIds, setLearningRecordIds] = useState<Record<string,string>>({});
-  const [skillVersions, setSkillVersions] = useState<Record<string,string>>({});
-  const [skillVersionIds, setSkillVersionIds] = useState<Record<string,string>>({});
-  const [rolledBack, setRolledBack] = useState<Set<string>>(new Set());
-  const [autoLearn, setAutoLearn] = useState(true);
-  const [learnUpload, setLearnUpload] = useState(true);
-  const [learnDiscussion, setLearnDiscussion] = useState(true);
-  const [learnApproved, setLearnApproved] = useState(true);
-  const [learningSettingsId, setLearningSettingsId] = useState<string|null>(null);
-  const [diffEntry, setDiffEntry] = useState<LearningEntry|null>(null);
-  const [approveOpen, setApproveOpen] = useState(false);
-  const [approveChecks, setApproveChecks] = useState({style:true, components:true, copy:true});
-  const [skillModalOpen, setSkillModalOpen] = useState(false);
+  const [approvedCount, setApprovedCount] = useState(0);
+  const [learning, setLearning] = useState(false);
+  const [attachments, setAttachments] = useState<{path:string; name:string; note?:string}[]>([]);
+  const [uploading, setUploading] = useState("");
+  const chatFileInput = useRef<HTMLInputElement>(null);
 
   function showToast(msg:string){
     setToast(msg);
@@ -229,18 +194,13 @@ function Workspace({projectId, onHome}:{projectId:string; onHome:()=>void}){
   useEffect(()=>{
     (async()=>{
       try{
-        const [s,m,settings,learning,versions] = await Promise.all([api("records.list",{collection:"designharness-skills"}), api("records.list",{collection:"designharness-messages"}), api("records.list",{collection:"designharness-settings"}), api("records.list",{collection:"designharness-learning"}), api("records.list",{collection:"designharness-skill-versions"})]);
+        const [m,settings,approvals] = await Promise.all([api("records.list",{collection:"designharness-messages"}), api("records.list",{collection:"designharness-settings"}), api("records.list",{collection:"designharness-approvals"})]);
+        setApprovedCount((approvals?.records||[]).length);
         try{ const sk = await api("skills.list",{}); setSkills(sk.skills||[]); }catch{}
         const loadedMsgs=(m?.records||[]).map((r:any)=>r.value).filter(Boolean) as Msg[];
         if(loadedMsgs.length) setMessages(prev=>[...prev,...loadedMsgs.filter(lm=>!prev.some(p=>p.id===lm.id))]);
         const savedTheme = (settings?.records||[]).find((r:any)=>r.value?.key==="theme");
         if(savedTheme?.value?.theme==="light" || savedTheme?.value?.theme==="dark"){ setTheme(savedTheme.value.theme); setThemeRecordId(savedTheme.id); }
-        const learnSettings = (settings?.records||[]).find((r:any)=>r.value?.key==="learning");
-        if(learnSettings?.value){ setAutoLearn(learnSettings.value.autoLearn!==false); setLearnUpload(learnSettings.value.learnUpload!==false); setLearnDiscussion(learnSettings.value.learnDiscussion!==false); setLearnApproved(learnSettings.value.learnApproved!==false); setVoiceReply(!!learnSettings.value.voiceReply); setLearningSettingsId(learnSettings.id); }
-        const loadedLearning = (learning?.records||[]).map((r:any)=>({entry:r.value as LearningEntry, rid:r.id}));
-        if(loadedLearning.length){ setLearningLog(loadedLearning.map((x:any)=>x.entry).filter(Boolean)); const map:Record<string,string>={}; loadedLearning.forEach((x:any)=>{ if(x.entry?.id) map[x.entry.id]=x.rid; }); setLearningRecordIds(map); }
-        const loadedVersions = (versions?.records||[]).map((r:any)=>({v:r.value, rid:r.id}));
-        if(loadedVersions.length){ const vm:Record<string,string>={}; const im:Record<string,string>={}; loadedVersions.forEach((x:any)=>{ if(x.v?.skillId && x.v?.version){ vm[x.v.skillId]=x.v.version; im[x.v.skillId]=x.rid; } }); setSkillVersions(vm); setSkillVersionIds(im); }
       }catch{ setLoadNote("Backend belum tersedia — perubahan ditampilkan lokal."); }
     })();
   },[]);
@@ -260,63 +220,12 @@ function Workspace({projectId, onHome}:{projectId:string; onHome:()=>void}){
       else { const rec:any = await api("records.create",{collection:"designharness-settings", value:{key:"theme", theme:next}, idempotency_key:"designharness-theme"}); if(rec?.id) setThemeRecordId(rec.id); }
     }catch{}
   }
-  async function persistLearningSettings(next:{autoLearn:boolean;learnUpload:boolean;learnDiscussion:boolean;learnApproved:boolean;voiceReply:boolean}){
-    try{
-      if(learningSettingsId){ await api("records.replace",{collection:"designharness-settings", id:learningSettingsId, value:{key:"learning", ...next}}); }
-      else { const rec:any = await api("records.create",{collection:"designharness-settings", value:{key:"learning", ...next}, idempotency_key:"designharness-learning-settings"}); if(rec?.id) setLearningSettingsId(rec.id); }
-    }catch{}
-  }
-  function updateLearningSettings(patch:Partial<{autoLearn:boolean;learnUpload:boolean;learnDiscussion:boolean;learnApproved:boolean;voiceReply:boolean}>){
-    const next={autoLearn,learnUpload,learnDiscussion,learnApproved,voiceReply,...patch};
-    setAutoLearn(next.autoLearn); setLearnUpload(next.learnUpload); setLearnDiscussion(next.learnDiscussion); setLearnApproved(next.learnApproved); setVoiceReply(next.voiceReply);
-    persistLearningSettings(next);
-  }
   function toggleTheme(){
     const next = theme==="dark" ? "light" : "dark";
     setTheme(next);
     persistTheme(next, themeRecordId);
   }
 
-  async function persistSkillVersion(skillId:string, version:string){
-    try{
-      const existingId = skillVersionIds[skillId];
-      if(existingId){ await api("records.replace",{collection:"designharness-skill-versions", id:existingId, value:{skillId, version}}); }
-      else { const rec:any = await api("records.create",{collection:"designharness-skill-versions", value:{skillId, version}, idempotency_key:`skill-version-${skillId}`}); if(rec?.id) setSkillVersionIds(prev=>({...prev,[skillId]:rec.id})); }
-    }catch{}
-  }
-
-  async function addLearning(entry:Omit<LearningEntry,"id"|"time">){
-    if(!autoLearn) return;
-    const full:LearningEntry={...entry, id:`learn-${Date.now()}`, time:nowTime()};
-    setLearningLog(prev=>[full,...prev]);
-    setRolledBack(prev=>{ const n=new Set(prev); n.delete(entry.skill); return n; });
-    try{
-      const rec:any = await api("records.create",{collection:"designharness-learning", value:full, idempotency_key:`learning-${full.id}`});
-      if(rec?.id) setLearningRecordIds(prev=>({...prev,[full.id]:rec.id}));
-    }catch{}
-    setSkillVersions(prev=>({...prev,[entry.skill]:entry.afterVersion}));
-    persistSkillVersion(entry.skill, entry.afterVersion);
-  }
-
-  function skillDisplayVersion(s:Skill){ return skillVersions[s.id] || s.version; }
-  function hasUpdate(s:Skill){ return learningLog.some(e=>e.skill===s.id) && !rolledBack.has(s.id); }
-
-  async function handleRollback(s:Skill){
-    const latest = learningLog.find(e=>e.skill===s.id);
-    if(!latest){ showToast("Belum ada learning untuk skill ini."); return; }
-    const prevVersion = latest.beforeVersion || s.version;
-    setSkillVersions(prev=>({...prev,[s.id]:prevVersion}));
-    persistSkillVersion(s.id, prevVersion);
-    setRolledBack(prev=>new Set(prev).add(s.id));
-    showToast(`Versi ${s.name} dikembalikan ke ${prevVersion}.`);
-  }
-
-  async function resetLearning(){
-    const ids = Object.values(learningRecordIds);
-    for(const id of ids){ try{ await api("records.delete",{collection:"designharness-learning", id}); }catch{} }
-    setLearningLog([]); setLearningRecordIds({}); setSkillVersions({}); setRolledBack(new Set());
-    showToast("Learning direset. Skill kembali ke versi awal.");
-  }
 
   const refreshTimer = useRef<any>(null);
   // Saat brain bekerja: muat ulang tree, preview, dan spec strip (maks. sekali per 1,5 detik).
@@ -348,8 +257,9 @@ function Workspace({projectId, onHome}:{projectId:string; onHome:()=>void}){
     persistMsg(user);
     const patch = (fn:(m:Msg)=>Msg)=>setMessages(prev=>prev.map(m=>m.id===aiId?fn(m):m));
     let finalText = ""; let failed = false;
+    const ac = new AbortController(); abortRef.current = ac;
     try{
-      const res = await fetch("/api/chat",{method:"POST", headers:{"content-type":"application/json"}, body:JSON.stringify({prompt:text, reset:resetNext.current, project:projectId, mode: grill ? "grill" : "auto"})}); resetNext.current = false;
+      const res = await fetch("/api/chat",{method:"POST", signal:ac.signal, headers:{"content-type":"application/json"}, body:JSON.stringify({prompt:text, reset:resetNext.current, project:projectId, mode: grill ? "grill" : "auto"})}); resetNext.current = false;
       if(!res.ok || !res.body) throw new Error(res.status===409 ? "Brain masih bekerja." : `Server menolak (${res.status})`);
       const reader = res.body.getReader(); const dec = new TextDecoder(); let buf = "";
       const onLine = (l:string)=>{
@@ -361,7 +271,8 @@ function Workspace({projectId, onHome}:{projectId:string; onHome:()=>void}){
       };
       for(;;){ const {value,done} = await reader.read(); if(done) break; buf += dec.decode(value,{stream:true}); let k; while((k=buf.indexOf("\n"))>=0){ onLine(buf.slice(0,k)); buf = buf.slice(k+1); } }
       onLine(buf);
-    }catch(e:any){ failed = true; finalText = e.message; }
+    }catch(e:any){ if(ac.signal.aborted){ finalText = "Dihentikan. File yang sudah ditulis brain tetap ada; kirim pesan untuk melanjutkan."; } else { failed = true; finalText = e.message; } }
+    abortRef.current = null;
     patch(m=>{ // jawaban akhir = hasil akhir; narasi antar-langkah tetap di bagian proses
       const steps = [...(m.steps||[])]; const lastText = [...steps].reverse().find(s=>s.k==="text");
       const answer = failed ? `Gagal: ${finalText}` : (finalText || lastText?.v || "");
@@ -375,9 +286,14 @@ function Workspace({projectId, onHome}:{projectId:string; onHome:()=>void}){
   }
 
   function sendText(rawText?: string){
-    const text = (rawText ?? input).trim(); if(!text) return;
+    const text = (rawText ?? input).trim(); if(!text && !attachments.length) return;
     if(text.startsWith("/")){ setInput(""); runSlash(text); return; }
-    setInput(""); runBrain(text, undefined, chatMode==="grill");
+    if(uploading){ showToast("Tunggu unggahan selesai."); return; }
+    const ask = text || "Pakai file referensi ini.";
+    const refs = attachments.map(a=>a.note ? `${a.path} (video; lihat frame-nya di ${a.note})` : a.path);
+    const prompt = refs.length ? `${ask}\n\nFile referensi dari pengguna, di folder project ini (baca dengan Read sebelum mengerjakan; gambar/frame = referensi visual, bukan untuk disalin mentah): ${refs.join(", ")}` : ask;
+    const shown = attachments.length ? `${ask}\n\nLampiran: ${attachments.map(a=>a.name).join(", ")}` : undefined;
+    setInput(""); setAttachments([]); runBrain(prompt, shown, chatMode==="grill");
   }
 
   async function reloadSkills(){ try{ const sk = await api("skills.list",{}); setSkills(sk.skills||[]); }catch{} }
@@ -419,26 +335,29 @@ function Workspace({projectId, onHome}:{projectId:string; onHome:()=>void}){
     setTimeout(()=>{ setSpeakingId(null); setVoiceState("idle"); }, 2600);
   }
 
-  async function confirmApprove(){
-    if(!previewHtml) return;
-    setApproveOpen(false);
-    const areas = Object.entries(approveChecks).filter(([,v])=>v).map(([k])=>k).join(", ");
-    const current = skillVersions["dk-core"] || skills.find(s=>s.id==="dk-core")?.version || "v15";
-    const after = bumpVersion(current);
-    if(learnApproved){
-      await addLearning({source:"Desain Disetujui", skill:"dk-core", summary:`Dari desain disetujui: Landing v3 disetujui -> components/hero.md +1 pola yang disukai (${areas})`, before:`components/hero.md: pola hero lama tanpa konfirmasi ${areas}.`, after:`components/hero.md: +1 pola yang disukai dari desain yang disetujui (${areas}). Dipakai sebagai default berikutnya.`, beforeVersion:current, afterVersion:after});
-    }
-    showToast("Skill diperbarui • VibeDesign belajar dari desain ini");
+  // Setujui Desain = Claude belajar dari revisi + desain ini ke skill vibe-feedback (dipakai di build berikutnya).
+  async function approveDesign(){
+    if(!previewHtml){ showToast("Generate dulu desainnya di chat."); return; }
+    if(learning || brainBusy) return;
+    setLearning(true); showToast("Disetujui. Claude sedang belajar dari revisi dan desain ini…");
+    try{ const r = await api("learn.approve",{}); setApprovedCount(r.count); showToast(`Dipelajari: ${r.summary}`); }
+    catch(e:any){ showToast(e.message); }
+    setLearning(false);
   }
-
-  function confirmSkillModal(choice:string){
-    setSkillModalOpen(false);
-    if(choice==="merge"){
-      const current = skillVersions["dk-core"] || "v15";
-      const after = bumpVersion(current);
-      addLearning({source:"Uploaded Skill", skill:"dk-core", summary:"Dari upload: skill baru ui-ux-pro-max.md digabung ke skill utama", before:"ui-ux-pro-max.md: versi lama tanpa tambahan terbaru.", after:"ui-ux-pro-max.md: tambahan dari skill yang diunggah digabung, tanpa duplikasi aturan lama.", beforeVersion:current, afterVersion:after});
+  async function attachFiles(files:FileList|null){
+    const list = Array.from(files||[]); if(chatFileInput.current) chatFileInput.current.value = "";
+    for(const f of list){
+      if(f.size > MAX_UPLOAD){ showToast(`${f.name} lebih dari 3,5 MB, dilewati.`); continue; }
+      setUploading(`Mengunggah ${f.name}…`);
+      const path = `uploads/${Date.now()}-${safeName(f.name)}`;
+      try{
+        await api("files.write",{ path, content: await fileToB64(f), encoding:"base64" });
+        let note: string|undefined;
+        if(f.type.startsWith("video/")){ try{ note = (await api("files.videoSheet",{ path })).path; }catch(e:any){ showToast(e.message); } }
+        setAttachments(prev=>[...prev,{path, name:f.name, note}]);
+      }catch(e:any){ showToast(`${f.name}: ${e.message}`); }
     }
-    showToast("Skill diperbarui");
+    setUploading(""); loadTree();
   }
 
   function copyCode(){
@@ -452,7 +371,6 @@ function Workspace({projectId, onHome}:{projectId:string; onHome:()=>void}){
   const coreSkills = skills.filter(x=>x.core);
   const coreVersion = coreSkills.find(x=>x.id==="dk-core")?.version || "";
   const coreStats = coreSkills.flatMap(x=>x.stats);
-  const approvedCount = learningLog.filter(e=>e.source==="Desain Disetujui").length;
 
   return (
     <div data-safe-area-inset-root data-theme={theme} style={{boxSizing:"border-box", paddingTop:"var(--safe-area-inset-top)"}} className="theme-shell min-h-[100dvh] lg:h-[100dvh] lg:overflow-hidden bg-[var(--bg)] text-[var(--text)] overflow-x-clip flex flex-col">
@@ -487,8 +405,7 @@ function Workspace({projectId, onHome}:{projectId:string; onHome:()=>void}){
                   </div>); }); })(fileTree, 1, ""))}
             </div>
             <div className="mt-4 glass p-3"><p className="mono text-[11px] text-[var(--accent)]">MASTER.md</p><p className="text-[13px] leading-relaxed mt-1">{designInfo ? `${designInfo.project || "Design system"} • ${designInfo.style || "—"} • ${designInfo.heading}` : "Belum digenerate. Kirim prompt di chat untuk membuat MASTER.md."}</p></div>
-            <button onClick={openOrSaveFolder} className="btn btn-main btn-ghost w-full mt-4">{isPhone ? <><Download size={16}/> Simpan ke HP</> : <><FolderOpen size={16}/> Upload Folder</>}</button>
-            <input ref={folderInput} type="file" multiple {...({webkitdirectory:"", directory:""} as any)} hidden aria-hidden="true" tabIndex={-1} onChange={e=>uploadFolder(e.target.files)} />
+            {isPhone && <button onClick={saveToPhone} className="btn btn-main btn-ghost w-full mt-4"><Download size={16}/> Simpan ke HP</button>}
             {openFolderMsg && <p className="mt-2 text-[12px] text-[var(--accent)]">{openFolderMsg}</p>}
           </div>)}
           {tab==="skills" && (<div className="p-3 overflow-y-auto flex-1 min-h-0">
@@ -500,23 +417,12 @@ function Workspace({projectId, onHome}:{projectId:string; onHome:()=>void}){
               <div className="flex flex-wrap gap-1.5 mt-2">{coreStats.map(st=>(<span key={st.file} className="mono text-[10px] px-1.5 py-0.5 rounded border border-[var(--border)]">{st.file} <b>{st.rows}</b></span>))}</div>
               <div className="mono text-[11px] text-[var(--muted)] mt-2 flex items-center gap-1"><Globe size={11}/>bawaan • {coreSkills.length} modul</div></div>)}
             {skills.length===0 && <p className="mt-4 text-[12px] text-[var(--muted)]">Belum ada skill di .claude/skills.</p>}
-            <div className="mt-3 space-y-2">{skills.filter(s=>!s.core).map(s=>(<div key={s.id} className="glass p-3"><div className="flex items-center gap-2"><span className="font-semibold text-[13px] [overflow-wrap:anywhere]">{s.name}</span>{skillDisplayVersion(s) && <span className="mono text-[10px] text-[var(--muted)]">{skillDisplayVersion(s)}</span>}{hasUpdate(s) && <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-[var(--accent)] text-[var(--accent-ink)]">Updated</span>}<button onClick={()=>toggleSkill(s.id,!s.on)} role="switch" aria-checked={s.on} aria-label={`Aktifkan ${s.name}`} className={`ml-auto w-10 h-6 rounded-full relative shrink-0 ${s.on?"bg-[var(--accent)]":"bg-[var(--border2)]"}`}><span className={`absolute top-0.5 w-5 h-5 bg-white rounded-full shadow ${s.on?"left-[18px]":"left-0.5"}`} /></button></div>
+            <div className="mt-3 space-y-2">{skills.filter(s=>!s.core).map(s=>(<div key={s.id} className="glass p-3"><div className="flex items-center gap-2"><span className="font-semibold text-[13px] [overflow-wrap:anywhere]">{s.name}</span>{s.version && <span className="mono text-[10px] text-[var(--muted)]">{s.version}</span>}<button onClick={()=>toggleSkill(s.id,!s.on)} role="switch" aria-checked={s.on} aria-label={`Aktifkan ${s.name}`} className={`ml-auto w-10 h-6 rounded-full relative shrink-0 ${s.on?"bg-[var(--accent)]":"bg-[var(--border2)]"}`}><span className={`absolute top-0.5 w-5 h-5 bg-white rounded-full shadow ${s.on?"left-[18px]":"left-0.5"}`} /></button></div>
               <p className="text-[12px] text-[var(--muted)] leading-relaxed mt-1.5 line-clamp-3">{s.description}</p>
               {s.stats.length>0 && <div className="flex flex-wrap gap-1.5 mt-2">{s.stats.map(st=>(<span key={st.file} className="mono text-[10px] px-1.5 py-0.5 rounded border border-[var(--border)]">{st.file} <b>{st.rows}</b></span>))}</div>}
               <div className="mono text-[11px] text-[var(--muted)] mt-2 flex items-center gap-1 [overflow-wrap:anywhere]"><Globe size={11}/>{s.source}</div>
               {s.removable && <button onClick={()=>removeSkill(s.id)} className="btn btn-ghost btn-sm w-full mt-2"><Trash2 size={13}/> Hapus skill</button>}</div>))}</div>
 
-            <div className="mt-4 glass p-3">
-              <div className="flex items-center gap-2"><History size={15} className="text-[var(--accent)]"/><p className="font-bold text-[13px]">Skill Learning / Self-Update</p></div>
-              <div className="flex items-center justify-between mt-3"><span className="text-[12px] font-medium">Auto-learn dari chat ini</span><button onClick={()=>updateLearningSettings({autoLearn:!autoLearn})} aria-label="Toggle auto-learn" className={`w-10 h-6 rounded-full relative shrink-0 ${autoLearn?"bg-[var(--accent)]":"bg-[var(--border2)]"}`}><span className={`absolute top-0.5 w-5 h-5 bg-white rounded-full shadow ${autoLearn?"left-[18px]":"left-0.5"}`} /></button></div>
-              <p className="text-[11px] text-[var(--muted)] mt-1">Default ON. Makin sering dipakai, skill makin tepat sasaran.</p>
-              <button onClick={()=>setSkillModalOpen(true)} className="btn btn-ghost btn-sm w-full mt-3">Simulasi upload skill .md</button>
-              <p className="text-[11px] text-[var(--muted)] mt-2 leading-relaxed">Upload file belum tersedia — tombol ini membuka simulasi merge skill tanpa mengunggah file.</p>
-              <div className="mt-3 border-t border-[var(--border)] pt-3"><p className="mono text-[10px] text-[var(--muted)] tracking-widest">LEARNING LOG</p>
-                {learningLog.length===0 && <p className="text-[12px] text-[var(--muted)] mt-2">Belum ada learning. Setujui desain atau selesaikan Grill.</p>}
-                <div className="space-y-2 mt-2">{learningLog.map(e=>(<div key={e.id} className="glass p-2.5"><div className="flex items-center gap-2"><span className="mono text-[10px] text-[var(--muted)]">{e.time}</span><span className="text-[10px] font-bold px-1.5 py-0.5 rounded-full bg-[var(--glass-strong)] border border-[var(--border)]">{e.source}</span></div><p className="text-[12px] leading-relaxed mt-1.5 [overflow-wrap:anywhere]">{e.summary}</p><p className="mono text-[10px] text-[var(--muted)] mt-1 [overflow-wrap:anywhere]">{e.skill} • {e.beforeVersion} → {e.afterVersion}</p><button onClick={()=>setDiffEntry(e)} className="text-[11px] font-semibold text-[var(--accent)] mt-1">Lihat perubahan</button></div>))}</div>
-              </div>
-            </div>
           </div>)}
         </aside>
 
@@ -556,13 +462,14 @@ function Workspace({projectId, onHome}:{projectId:string; onHome:()=>void}){
             )}
             <div className="relative">
               <div className="glass-input p-2">
+                {(attachments.length>0 || uploading) && <div className="flex flex-wrap gap-1.5 px-1 pb-2">{attachments.map(a=>(<span key={a.path} className="inline-flex items-center gap-1 max-w-[220px] mono text-[11px] px-2 py-1 rounded-full border border-[var(--border2)]"><FileText size={12} className="shrink-0"/><span className="truncate">{a.name}</span><button onClick={()=>setAttachments(prev=>prev.filter(x=>x.path!==a.path))} aria-label={`Lepas ${a.name}`} className="shrink-0 grid place-items-center w-5 h-5"><X size={12}/></button></span>))}{uploading && <span role="status" className="mono text-[11px] text-[var(--muted)] py-1">{uploading}</span>}</div>}
                 <div className="flex items-center gap-2 px-1 pt-0.5">
                   <div className="relative">
-                    <button onClick={()=>{setPlusOpen(v=>!v); setModeOpen(false);}} aria-label="Reference" title="Upload reference belum tersedia" className="btn btn-ghost btn-icon-sm !rounded-full"><Plus size={16}/></button>
-                    {plusOpen && <div className="absolute bottom-[calc(100%+8px)] left-0 w-[280px] glass-strong p-3 z-20"><p className="font-bold text-[13px]">Upload reference</p><p className="text-[12px] text-[var(--muted)] leading-relaxed mt-1">Upload file, image, dan video belum tersedia. Reference yang tersimpan tetap bisa dipakai lewat skill yang sudah terinstall.</p><button onClick={()=>setPlusOpen(false)} className="btn btn-ghost btn-sm mt-3">Tutup</button></div>}
+                    <button onClick={()=>{ setModeOpen(false); chatFileInput.current?.click(); }} disabled={!!uploading} aria-label="Lampirkan file referensi" title="Lampirkan gambar, video, PDF, atau teks" className="btn btn-ghost btn-icon-sm !rounded-full"><Plus size={16}/></button>
+                    <input ref={chatFileInput} type="file" multiple accept="image/*,video/*,.pdf,.txt,.md,.html,.css,.json,.csv" hidden aria-hidden="true" tabIndex={-1} onChange={e=>attachFiles(e.target.files)} />
                   </div>
                   <div className="relative">
-                    <button onClick={()=>{setModeOpen(v=>!v); setPlusOpen(false);}} aria-label={`Mode chat ${chatMode}`} className="h-9 px-3 rounded-full bg-[var(--glass-strong)] border border-[var(--border)] flex items-center gap-1.5 text-[13px] font-semibold">{chatMode==="auto" ? "Auto" : "Grill"}<ChevronDown size={14}/></button>
+                    <button onClick={()=>setModeOpen(v=>!v)} aria-label={`Mode chat ${chatMode}`} className="h-9 px-3 rounded-full bg-[var(--glass-strong)] border border-[var(--border)] flex items-center gap-1.5 text-[13px] font-semibold">{chatMode==="auto" ? "Auto" : "Grill"}<ChevronDown size={14}/></button>
                     {modeOpen && <div className="absolute bottom-[calc(100%+8px)] left-0 w-[300px] max-w-[82vw] glass-strong p-2 z-20">
                       <button onClick={()=>{setChatMode("auto"); setModeOpen(false);}} className="w-full text-left p-3 rounded-xl flex items-start gap-2 hover:bg-[var(--glass)]"><span className="flex-1 min-w-0"><span className="block font-bold text-[13px]">Auto</span><span className="block text-[12px] text-[var(--muted)] leading-relaxed mt-0.5">AI mikir sendiri dari pesan lo, tanya konteks kalau kurang jelas</span></span>{chatMode==="auto" && <Check size={16} className="text-[var(--accent)] shrink-0 mt-0.5"/>}</button>
                       <button onClick={()=>{setChatMode("grill"); setModeOpen(false);}} className="w-full text-left p-3 rounded-xl flex items-start gap-2 hover:bg-[var(--glass)]"><span className="flex-1 min-w-0"><span className="block font-bold text-[13px]">Grill</span><span className="block text-[12px] text-[var(--muted)] leading-relaxed mt-0.5">Wawancara per ronde sampai semua keputusan beres, tiap pertanyaan ada rekomendasi. Baru membangun setelah kamu konfirmasi</span></span>{chatMode==="grill" && <Check size={16} className="text-[var(--accent)] shrink-0 mt-0.5"/>}</button>
@@ -570,7 +477,9 @@ function Workspace({projectId, onHome}:{projectId:string; onHome:()=>void}){
                   </div>
                   <div className="ml-auto flex items-center gap-2">
                     {VOICE_ENABLED && <button onClick={startVoice} aria-label="Voice chat" title="Voice chat" className={`btn btn-ghost btn-icon-sm !rounded-full ${voiceState==="listening"?"!border-[var(--accent)]":""}`}><Mic size={16}/></button>}
-                    <button onClick={()=>sendText()} aria-label="Kirim" className="btn btn-primary btn-icon-sm !rounded-full"><Send size={16}/></button>
+                    {brainBusy
+                      ? <button onClick={stopBrain} aria-label="Hentikan brain" title="Hentikan brain" className="btn btn-primary btn-icon-sm !rounded-full"><Square size={14} fill="currentColor"/></button>
+                      : <button onClick={()=>sendText()} aria-label="Kirim" className="btn btn-primary btn-icon-sm !rounded-full"><Send size={16}/></button>}
                   </div>
                 </div>
                 {(()=>{ const items = slashItems(); if(!items || items.length===0) return null; return (<div role="listbox" aria-label="Perintah" className="absolute bottom-[calc(100%+8px)] left-0 right-0 glass-strong p-1.5 z-30 max-h-[260px] overflow-y-auto">{items.map((it,i)=>(<button key={it.key} role="option" aria-selected={i===slashIdx} onMouseEnter={()=>setSlashIdx(i)} onClick={it.run} className={`w-full text-left px-3 py-2 rounded-[8px] flex items-center gap-2 ${i===slashIdx?"bg-[var(--glass)]":""}`}><span className="mono text-[13px] font-semibold shrink-0">{it.title}</span><span className="text-[12px] text-[var(--muted)] truncate">{it.desc}</span>{it.active && <Check size={14} className="ml-auto shrink-0 text-[var(--accent)]"/>}</button>))}</div>); })()}
@@ -596,7 +505,7 @@ function Workspace({projectId, onHome}:{projectId:string; onHome:()=>void}){
               {!previewHtml && <div className="p-6"><h3 className="text-[22px] font-bold">Belum ada preview</h3><p className="text-[13px] mt-2 text-[var(--muted)]">Kirim prompt di chat. Brain membuat landing.html lewat skill dk-*.</p></div>}
               {previewHtml && <iframe title="Preview landing.html" sandbox="" srcDoc={previewHtml} className="block w-full bg-white" style={{height:520, border:0}} />}
             </div>
-            <button onClick={()=>{ if(!previewHtml){ showToast("Generate dulu desainnya di chat."); return; } setApproveOpen(true); }} className="btn btn-main btn-primary w-full mt-3"><Check size={15}/> Setujui Desain</button>
+            <button onClick={approveDesign} disabled={learning} className="btn btn-main btn-primary w-full mt-3"><Check size={15}/> {learning ? "Claude sedang belajar…" : "Setujui Desain"}</button>
             <div className="mt-3 glass p-3"><p className="mono text-[11px] text-[var(--muted)] flex gap-1.5"><CircleDot size={13} className="text-[var(--accent)] shrink-0"/> File tersimpan di landing.html</p><p className="mono text-[11px] text-[var(--muted)] mt-1.5">Preview: {designInfo?.project || "—"} • {device} • {previewHtml ? "Dari landing.html" : "Belum digenerate"}</p>
               <div className="flex gap-2 mt-3"><button onClick={()=>setCodeOpen(true)} className="btn btn-ghost btn-flex"><Code2 size={14}/> Lihat Code</button><button onClick={downloadHtml} className="btn btn-ghost btn-flex"><Download size={14}/> Download HTML</button><button onClick={openInBrowser} className="btn btn-ghost btn-flex"><ExternalLink size={14}/> Buka di Browser</button></div>
               {(downloadMsg||copyMsg) && <p className="mt-2 text-[12px] text-[var(--accent)]">{downloadMsg || copyMsg}</p>}
@@ -628,35 +537,15 @@ function Workspace({projectId, onHome}:{projectId:string; onHome:()=>void}){
         <div className="flex items-center gap-2"><span className="text-[12px] font-semibold">Tampilan</span><button onClick={toggleTheme} className="btn btn-ghost btn-sm ml-auto">{theme==="dark" ? <Moon size={15}/> : <Sun size={15}/>} {theme==="dark" ? "Dark" : "Light"}</button></div>
         {VOICE_ENABLED && <div className="mt-5 glass p-3">
           <p className="font-bold text-[14px]">Voice</p>
-          <div className="flex items-center justify-between mt-3"><span className="text-[12.5px]">Voice Reply — AI balas dengan tombol Play audio</span><button onClick={()=>updateLearningSettings({voiceReply:!voiceReply})} aria-label="Toggle voice reply" className={`w-10 h-6 rounded-full relative shrink-0 ${voiceReply?"bg-[var(--accent)]":"bg-[var(--border2)]"}`}><span className={`absolute top-0.5 w-5 h-5 bg-white rounded-full shadow ${voiceReply?"left-[18px]":"left-0.5"}`} /></button></div>
+          <div className="flex items-center justify-between mt-3"><span className="text-[12.5px]">Voice Reply — AI balas dengan tombol Play audio</span><button onClick={()=>setVoiceReply(v=>!v)} aria-label="Toggle voice reply" className={`w-10 h-6 rounded-full relative shrink-0 ${voiceReply?"bg-[var(--accent)]":"bg-[var(--border2)]"}`}><span className={`absolute top-0.5 w-5 h-5 bg-white rounded-full shadow ${voiceReply?"left-[18px]":"left-0.5"}`} /></button></div>
           <p className="text-[11.5px] text-[var(--muted)] mt-1">State voice: idle • listening • transcribing • speaking.</p>
         </div>}
-        <div className="mt-4 glass p-3">
-          <p className="font-bold text-[14px]">Memory / Learning</p>
-          <div className="space-y-3 mt-3">
-            <div className="flex items-center justify-between gap-2"><span className="text-[12.5px]">Auto-learn dari chat ini</span><button onClick={()=>updateLearningSettings({autoLearn:!autoLearn})} aria-label="Toggle auto-learn settings" className={`w-10 h-6 rounded-full relative shrink-0 ${autoLearn?"bg-[var(--accent)]":"bg-[var(--border2)]"}`}><span className={`absolute top-0.5 w-5 h-5 bg-white rounded-full shadow ${autoLearn?"left-[18px]":"left-0.5"}`} /></button></div>
-            <div className="flex items-center justify-between gap-2"><span className="text-[12.5px]">Belajar dari upload skill</span><button onClick={()=>updateLearningSettings({learnUpload:!learnUpload})} aria-label="Toggle belajar upload" className={`w-10 h-6 rounded-full relative shrink-0 ${learnUpload?"bg-[var(--accent)]":"bg-[var(--border2)]"}`}><span className={`absolute top-0.5 w-5 h-5 bg-white rounded-full shadow ${learnUpload?"left-[18px]":"left-0.5"}`} /></button></div>
-            <div className="flex items-center justify-between gap-2"><span className="text-[12.5px]">Belajar dari keputusan diskusi</span><button onClick={()=>updateLearningSettings({learnDiscussion:!learnDiscussion})} aria-label="Toggle belajar diskusi" className={`w-10 h-6 rounded-full relative shrink-0 ${learnDiscussion?"bg-[var(--accent)]":"bg-[var(--border2)]"}`}><span className={`absolute top-0.5 w-5 h-5 bg-white rounded-full shadow ${learnDiscussion?"left-[18px]":"left-0.5"}`} /></button></div>
-            <div className="flex items-center justify-between gap-2"><span className="text-[12.5px]">Belajar dari desain yang disetujui</span><button onClick={()=>updateLearningSettings({learnApproved:!learnApproved})} aria-label="Toggle belajar desain" className={`w-10 h-6 rounded-full relative shrink-0 ${learnApproved?"bg-[var(--accent)]":"bg-[var(--border2)]"}`}><span className={`absolute top-0.5 w-5 h-5 bg-white rounded-full shadow ${learnApproved?"left-[18px]":"left-0.5"}`} /></button></div>
-          </div>
-          <button onClick={resetLearning} className="btn btn-ghost btn-sm w-full mt-4"><Trash2 size={14}/> Reset learning</button>
-        </div>
         
         </>}</div>
         <button onClick={()=>setSettingsOpen(false)} className="btn btn-main btn-ghost w-full mt-4 shrink-0">Selesai</button></div></div></div>)}
 
-      {approveOpen && (<div className="fixed inset-0 z-50 overflow-y-auto bg-black/60 pt-[max(1rem,var(--safe-area-inset-top))] pb-6 px-3"><div className="min-h-full flex items-center justify-center"><div className="w-full max-w-[480px] glass-strong p-5 shadow-2xl"><div className="flex items-start"><div><h2 className="text-[18px] font-bold">Simpan sebagai Learning?</h2><p className="text-[13px] text-[var(--muted)] mt-1">Pola dari desain ini bisa dipakai lagi oleh skill.</p></div><button onClick={()=>setApproveOpen(false)} aria-label="Tutup approve" className="btn btn-ghost btn-icon-sm ml-auto"><X size={16}/></button></div>
-        <label className="block mt-4"><span className="text-[13px] font-semibold">Ya, simpan pola ini ke skill</span></label>
-        <div className="space-y-2 mt-3">{([["style","Simpan ke style"],["components","Simpan ke components"],["copy","Simpan ke copy"]] as const).map(([key,label])=>(<label key={key} className="flex items-center gap-2.5 glass p-3 cursor-pointer"><input type="checkbox" checked={approveChecks[key]} onChange={e=>setApproveChecks(prev=>({...prev,[key]:e.target.checked}))} className="accent-[var(--accent)]" /><span className="text-[13px]">{label}</span></label>))}</div>
-        <div className="flex gap-2 mt-4"><button onClick={()=>setApproveOpen(false)} className="btn btn-ghost btn-flex">Nanti aja</button><button onClick={confirmApprove} className="btn btn-primary btn-flex"><Check size={15}/> Simpan Learning</button></div></div></div></div>)}
 
-      {skillModalOpen && (<div className="fixed inset-0 z-50 overflow-y-auto bg-black/60 pt-[max(1rem,var(--safe-area-inset-top))] pb-6 px-3"><div className="min-h-full flex items-center justify-center"><div className="w-full max-w-[480px] glass-strong p-5 shadow-2xl"><div className="flex items-start"><div><h2 className="text-[18px] font-bold">Skill baru terdeteksi</h2><p className="text-[13px] text-[var(--muted)] mt-1">Simulasi parsing skill .md — tanpa mengunggah file.</p></div><button onClick={()=>setSkillModalOpen(false)} aria-label="Tutup skill modal" className="btn btn-ghost btn-icon-sm ml-auto"><X size={16}/></button></div>
-        <div className="glass p-3 mt-4"><p className="text-[12.5px] leading-relaxed">Yang akan ditambah: aturan tone hangat + preferensi layout split. Duplikasi dengan aturan lama akan dibuang.</p></div>
-        <div className="space-y-2 mt-3"><button onClick={()=>confirmSkillModal("merge")} className="btn btn-primary w-full">Gabung ke skill yang ada</button><button onClick={()=>confirmSkillModal("new")} className="btn btn-ghost w-full">Buat skill baru</button><button onClick={()=>confirmSkillModal("learning")} className="btn btn-ghost w-full">Jadikan learning</button></div></div></div></div>)}
 
-      {diffEntry && (<div className="fixed inset-0 z-50 overflow-y-auto bg-black/60 pt-[max(1rem,var(--safe-area-inset-top))] pb-6 px-3"><div className="min-h-full flex items-center justify-center"><div className="w-full max-w-[560px] glass-strong p-5 shadow-2xl"><div className="flex items-start"><div><h2 className="text-[18px] font-bold">Perubahan skill</h2><p className="text-[13px] text-[var(--muted)] mt-1">{diffEntry.skill} • {diffEntry.beforeVersion} → {diffEntry.afterVersion}</p></div><button onClick={()=>setDiffEntry(null)} aria-label="Tutup diff" className="btn btn-ghost btn-icon-sm ml-auto"><X size={16}/></button></div>
-        <div className="grid sm:grid-cols-2 gap-3 mt-4"><div className="glass p-3"><p className="mono text-[10px] text-[var(--muted)]">BEFORE</p><p className="text-[12.5px] leading-relaxed mt-1.5 [overflow-wrap:anywhere]">{diffEntry.before}</p></div><div className="glass p-3"><p className="mono text-[10px] text-[var(--accent)]">AFTER</p><p className="text-[12.5px] leading-relaxed mt-1.5 [overflow-wrap:anywhere]">{diffEntry.after}</p></div></div>
-        <button onClick={()=>setDiffEntry(null)} className="btn btn-ghost w-full mt-4">Tutup</button></div></div></div>)}
     </div>
   );
 }

@@ -47,11 +47,13 @@ DOMAINS = {
     "recipe":     ("dk-core", "recipes.csv", ["id", "kind", "name", "shape", "fits", "description"]),
     "object":     ("dk-style", "objects.csv", ["category", "objects", "pattern", "texture", "photo_placeholder"]),
     "motionset":  ("dk-motion-charts-icons", "motion-sets.csv", ["tier", "role", "keywords", "ids", "note"]),
+    "scene":      ("dk-motion-charts-icons", "scenes.csv", ["id", "name", "layers", "timeline", "fits"]),
+    "displayfont": ("dk-typography", "display-fonts.csv", ["family", "class", "role", "tone", "best_for"]),
     # v17: imported from ui-ux-pro-max (MIT) by dk-core/scripts/import_upm.py
     "react":      ("dk-stack", "react-performance.csv", ["No", "Category", "Issue", "Keywords", "Description", "Do", "Don't"]),
     "web":        ("dk-stack", "app-interface.csv", ["No", "Category", "Issue", "Keywords", "Platform", "Description", "Do", "Don't"]),
 }
-ALIASES = {"gsap": "motion", "icon": "icons", "font": "fonts", "all-fonts": "fontsall", "colors": "color", "products": "product", "styles": "style", "charts": "chart", "stacks": "stack", "lp": "landing", "landing-page": "landing", "palettes": "palette", "voices": "voice", "type-voice": "voice", "font-context": "fontcontext", "segment": "fontcontext", "recipes": "recipe", "objects": "object", "motion-sets": "motionset", "react-performance": "react", "app-interface": "web", "app": "web"}
+ALIASES = {"gsap": "motion", "icon": "icons", "font": "fonts", "all-fonts": "fontsall", "colors": "color", "products": "product", "styles": "style", "charts": "chart", "stacks": "stack", "lp": "landing", "landing-page": "landing", "palettes": "palette", "voices": "voice", "type-voice": "voice", "font-context": "fontcontext", "segment": "fontcontext", "recipes": "recipe", "objects": "object", "motion-sets": "motionset", "scenes": "scene", "display": "displayfont", "fontshare": "displayfont", "react-performance": "react", "app-interface": "web", "app": "web"}
 DIRECTIONS = ["aman", "beda", "berani"]
 
 
@@ -356,12 +358,14 @@ def _distinct(xs, n, used):
     return out
 
 
-def pick_motion(prod, seed):
+def pick_motion(prod, seed, tier=None):
     sets, _ = load("motionset")
     mrows, _ = load("motion")
     by = {r["id"]: r for r in mrows}
     cat = prod.get("category", "")
-    tier = next((r["tier"] for r in sets if r["role"] == "tier" and cat in r["keywords"].split(";")), "standard")
+    tiers = [r for r in sets if r["role"] == "tier"]
+    # slug match (cinematic) wins over category match; --motion-tier overrides both
+    tier = tier or next((r["tier"] for r in tiers if prod.get("slug", "") in r["keywords"].split(";")), None)         or next((r["tier"] for r in tiers if cat in r["keywords"].split(";")), "standard")
     items = []
     for r in sets:
         if r["role"] in ("tier", "signature", "reduced") or r["tier"] != tier:
@@ -378,7 +382,12 @@ def pick_motion(prod, seed):
             items.append(("signature", by[cand[0]], sig["note"]))
     red = next(r for r in sets if r["role"] == "reduced")
     items.append(("reduced", by[red["ids"]], red["note"]))
-    return {"tier": tier, "items": items}
+    scenes = []
+    if tier == "cinematic":
+        q = " ".join([prod.get("name", ""), prod.get("slug", ""), cat, prod.get("primary_action", "")])
+        rows, fields = load("scene")
+        scenes = [r for _, r in bm25(rows, q, fields, 3)] or rows[:3]
+    return {"tier": tier, "items": items, "scenes": scenes}
 
 
 UX_CORE = ["ux-reduced-motion", "ux-touch-44", "ux-focus-visible", "ux-contrast", "ux-empty-action", "ux-error-specific", "ux-btn-loading", "ux-label-visible"]
@@ -427,6 +436,10 @@ def motion_md(mo):
     out = [f"- Motion tier: {mo['tier']}. Semua gerak WAJIB ada di halaman (CSS transition/@keyframes + IntersectionObserver, atau Motion via ESM untuk masuk/scroll/stagger), dan satu blok `@media (prefers-reduced-motion: reduce)`. scan.py HF9 gagal bila tidak ada. Preset adalah titik awal, bukan pagar: gerak lain boleh bila ada referensi nyata (video/situs teramati) dan ditulis sebagai baris `Keputusan motion: ... <- bukti: ...`. Pengecualian yang diizinkan: `filter: blur` (hanya teks/foto yang sedang masuk, sebentar) dan `clip-path`/radius/mask (kapsul, lengkung, kata bermasker). Default tetap transform/opacity; jangan animasikan width/height/top/left. Uji di HP kelas menengah, dan di reduced-motion semuanya jadi fade pendek. Scroll halus: pakai Lenis (lihat dk-motion-charts-icons) bila referensi memakainya atau user ingin scroll fluid."]
     for role, r, note in mo["items"]:
         out.append(f"  - [{role}] {r['id']} ({r['tier']}): {note} | CSS: {r['css_fallback']} | GSAP rujukan: {r['gsap_code'][:160]} | Do: {r['do'][:110]} | Don't: {r['dont'][:110]}")
+    if mo.get("scenes"):
+        out.append("- Tier cinematic: GSAP + ScrollTrigger (+ SplitText) boleh dipakai, Lenis untuk scroll. Halaman wajib punya >= 1 adegan scroll (scenes.csv) sebagai Signature Visual; reveal 0,9-1,4s, UI/state tetap 150-300ms. Reduced-motion: matikan scrub, sticky stage, split, dan Lenis. Kandidat adegan (teramati, ganti bila riset menunjuk yang lain):")
+        for r in mo["scenes"]:
+            out.append(f"  - {r['id']} {r['name']} [{r['source']}; bukti {r['evidence']}]: {r['scroll_length']}. Lapisan: {r['layers']}. Timeline: {r['timeline']}. Mobile: {r['mobile']}. Reduced: {r['reduced']}")
     out.append("- Token gerak di tokens.css: --ease-out, --dur-fast, --dur-base, --dur-slow. Pakai token, bukan angka mentah.")
     return "\n".join(out)
 
@@ -913,7 +926,8 @@ def main():
     ap.add_argument("--force", action="store_true", help="overwrite existing persisted files - ONLY with explicit user approval")
     ap.add_argument("--palette", default=None, help="v14: palette archetype id from dk-style/data/palettes.csv, or 'industry' for the product palette (default: seed-picked archetype)")
     ap.add_argument("--voice", default=None, help="v14: type voice id from dk-typography/data/voices.csv, or 'industry' for the product font_mood (default: seed-picked voice)")
-    ap.add_argument("--jalur", choices=["penuh", "menengah"], default="penuh", help="penuh: riset 3 kompetitor ber-bukti; menengah: riset ringan, gerbang anti-monoton tetap (scan.py membaca baris Jalur di MASTER.md)")
+    ap.add_argument("--jalur", choices=["penuh", "menengah", "flagship"], default="penuh", help="penuh: riset 3 kompetitor ber-bukti; menengah: riset ringan, gerbang anti-monoton tetap; flagship: kompetitor + referensi rasa lintas industri, motion tier cinematic + adegan scroll wajib (scan.py membaca baris Jalur di MASTER.md)")
+    ap.add_argument("--motion-tier", choices=["subtle", "standard", "complex", "cinematic"], default=None, help="ganti tier motion dari produk; cinematic = adegan scroll dari scenes.csv (GSAP/ScrollTrigger/Lenis)")
     ap.add_argument("--revamp", action="store_true", help="v15: mark MASTER.md Mode: revamp even without --brand (old colours unknown)")
     ap.add_argument("--brand", default=None, help="v15 revamp: sitescan site.json or '#primary,#accent,#bg,#text'; palette follows the existing brand")
     ap.add_argument("--font-decision", default=None, help="v15: FONT-DECISION.json from fontpick.py --write; its winner becomes the typography")
@@ -1014,7 +1028,7 @@ def main():
         vo = {"id": w["id"], "name": w["name"], "voice": w.get("class"), "heading_font": w["heading"], "body_font": w["body"],
               "mono_font": w.get("mono") or "IBM Plex Mono", "notes": "dari FONT-DECISION", "css_import": w.get("css_import") or css_import_for(w["heading"], w["body"], w.get("mono") or "IBM Plex Mono")}
     ds["font_decision"] = font
-    ds["recipes"], ds["motion"], ds["ux"], ds["objects"] = pick_recipes(p, vseed, (ds.get("industry") or {}).get("recipes")), pick_motion(p, vseed), pick_ux(p), pick_objects(p)
+    ds["recipes"], ds["motion"], ds["ux"], ds["objects"] = pick_recipes(p, vseed, (ds.get("industry") or {}).get("recipes")), pick_motion(p, vseed, a.motion_tier or ("cinematic" if a.jalur == "flagship" else None)), pick_ux(p), pick_objects(p)
     ds["revamp"] = a.revamp
     ds["jalur"] = a.jalur
     ds["industry_color"], ds["industry_typography"] = ds["color"], ds["typography"]
@@ -1095,6 +1109,8 @@ def main():
     print(f"Recipes ({'dari riset: industry.json' if rc.get('reason') else 'v16, dipilih seed, bukan riset'}): hero {rc['hero']['id']} {rc['hero']['name']} + " + ", ".join(f"{r['id']} {r['name']}" for r in rc["sections"]) + f" + {rc['close']['id']}" + (f" | app: {rc['app']['home']['id']} + " + ", ".join(r['id'] for r in rc['app']['screens']) if rc["app"] else ""))
     mo = ds["motion"]
     print(f"Motion (v16, tier {mo['tier']}): " + "; ".join(f"{role}={r['id']}" for role, r, _ in mo["items"]))
+    if mo.get("scenes"):
+        print("Scenes (cinematic): " + ", ".join(r["id"] for r in mo["scenes"]))
     print("UX rules (v16): " + ", ".join(r["id"] for r in ds["ux"]))
     print(f"Assets (v16): {ds['objects']['objects']} | pola {ds['objects']['pattern']}")
     if ds["color"]:

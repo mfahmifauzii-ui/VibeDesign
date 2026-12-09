@@ -69,7 +69,8 @@ assert.match((await act("brain.set", { effort: "ultra" })).error, /Effort/);
 assert.match((await act("brain.set", { model: "model dengan spasi" })).error, /tidak valid/);
 assert.equal((await act("brain.set", { jalur: "menengah" })).data.jalur, "menengah");
 assert.match((await act("brain.set", { jalur: "kilat" })).error, /Jalur/);
-assert.equal((await act("brain.set", { jalur: "penuh" })).data.jalur, "penuh");
+assert.equal((await act("brain.set", { jalur: "penuh" })).data.jalur, "penuh");
+
 // --- gambar AI (Cloudflare): banyak akun berurutan, token tidak dikirim balik, estimasi Neurons
 const im0 = (await act("image.get")).data;
 assert.deepEqual(im0.accounts, []); assert.equal(im0.steps, 1); assert.equal(im0.failover, true);
@@ -106,6 +107,25 @@ await act("files.write", { project: old.id, path: "landing.html", content: '<img
 const pv = (await act("files.preview", { project: old.id })).data.content;
 assert.equal((pv.match(/data:image\/png;base64,/g) || []).length, 2, "gambar lokal tidak disisipkan");
 assert.ok(pv.includes("https://x.test/a.png"), "gambar remote ikut diubah");
+assert.match((await act("files.write", { project: old.id, path: ".harness/project.json", content: "{}" })).error, /dilarang/, "upload tidak boleh menimpa metadata project");
+
+// --- auto-learn: Setujui Desain butuh landing.html; tanpa claude (tes) gagal rapi dan tidak mengunci brain
+assert.match((await act("learn.approve", { project: (await act("projects.create", { name: "Kosong" })).data.id })).error, /Belum ada desain/);
+assert.match((await act("learn.approve", { project: old.id })).error, /claude/i);
+assert.match((await act("learn.approve", { project: old.id })).error, /claude/i, "brain tetap terkunci setelah learn gagal");
+assert.ok(systemPrompt([...REQUIRED_SKILLS, "vibe-feedback"], "workspace/p", false, false).includes("vibe-feedback/SKILL.md"), "prompt tidak menyuruh membaca feedback pengguna");
+assert.ok(!systemPrompt(REQUIRED_SKILLS, "workspace/p", false, false).includes("vibe-feedback/SKILL.md"), "feedback dibaca walau skill dimatikan");
+
+// --- lampiran video di chat: server membuat lembar frame (dilewati bila ffmpeg tidak ada)
+{
+  const { spawnSync } = await import("node:child_process");
+  if (!spawnSync("ffmpeg", ["-version"]).error) {
+    const vid = path.join(WS, old.id, "uploads", "v.mp4"); fs.mkdirSync(path.dirname(vid), { recursive: true });
+    spawnSync("ffmpeg", ["-y", "-loglevel", "error", "-f", "lavfi", "-i", "testsrc=size=320x240:rate=10", "-t", "2", vid]);
+    const vs = (await act("files.videoSheet", { project: old.id, path: "uploads/v.mp4" })).data;
+    assert.equal(vs.path, "uploads/v-frames.png"); assert.ok(fs.existsSync(path.join(WS, old.id, vs.path)));
+  } else console.log("SKIP files.videoSheet (ffmpeg tidak ada)");
+}
 
 // --- prompt sistem: semua skill wajib, riset, motion, gerbang; grill = sistem Pocock tanpa tool tulis
 const sk = REQUIRED_SKILLS;
@@ -113,7 +133,14 @@ const full = systemPrompt(sk, "workspace/p", false, true);
 for (const id of sk) assert.ok(full.includes(id), `skill ${id} tidak disebut di prompt build`);
 for (const w of ["RESEARCH.md", "WebSearch", "MOTION WAJIB", "motion.dev", "Lenis", "prefers-reduced-motion", "HF9", "data-signature", "tastecheck.py", "sitescan.py"]) assert.ok(full.includes(w), `prompt build tidak memuat ${w}`);
 assert.ok(systemPrompt(sk, "workspace/p", false, false).includes("REVISI"));
+assert.ok(full.includes("PERSIST SKIP") && systemPrompt(sk, "workspace/p", false, false).includes("PERSIST SKIP"), "brain harus tahu MASTER.md yang ada diedit, bukan minta --force");
+assert.ok(systemPrompt(sk, "workspace/p", false, false).includes("JANGAN memanggil ulang semua skill"), "revisi harus ringan");
+assert.ok(systemPrompt(sk, "workspace/p", false, false, "flagship").includes("scroll-sheet.png") && !systemPrompt(sk, "workspace/p", false, false).includes("scroll-sheet.png"), "revisi flagship menilai ulang rubrik");
 const mid = systemPrompt(sk, "workspace/p", false, true, "menengah");
+const flag = systemPrompt(sk, "workspace/p", false, true, "flagship");
+assert.ok(flag.includes("JALUR FLAGSHIP") && flag.includes("--jalur flagship") && flag.includes("JALUR PENUH") && !full.includes("JALUR FLAGSHIP"), "prompt jalur flagship salah");
+assert.equal((await act("brain.set", { jalur: "flagship" })).data.jalur, "flagship");
+assert.equal((await act("brain.set", { jalur: "penuh" })).data.jalur, "penuh");
 assert.ok(mid.includes("JALUR MENENGAH") && mid.includes("--jalur menengah") && !mid.includes("observe.py URL1"), "prompt jalur menengah salah");
 for (const w of ["data-signature", "prefers-reduced-motion", "scan.py"]) assert.ok(mid.includes(w), `prompt menengah tidak memuat ${w}`);
 assert.ok(REQUIRED_SKILLS_MENENGAH.length < REQUIRED_SKILLS.length && !REQUIRED_SKILLS_MENENGAH.includes("dk-competitor"));
