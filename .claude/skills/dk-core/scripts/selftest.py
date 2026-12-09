@@ -511,6 +511,13 @@ for pr in rows["product"]:
     if not {"reveal", "hover", "press", "state", "reduced"} <= roles:
         bad_mo.append(pr["slug"])
 check(not bad_mo, f"pick_motion gives reveal/hover/press/state/reduced for all products ({', '.join(bad_mo[:4]) or 'ok'}); categories without explicit tier use standard")
+scenes = list(csv.DictReader(open(SKILLS / "dk-motion-charts-icons" / "data" / "scenes.csv", encoding="utf-8")))
+bad_sc = [r["id"] for r in scenes if not r["source"].startswith("http") or not r["evidence"] or [i for i in r["motion_ids"].split(";") if i not in mids]]
+check(scenes and not bad_sc, f"scenes.csv: every scene has a source URL, evidence path and real motion ids ({', '.join(bad_sc) or len(scenes)})")
+cine = [k for r in msets if r["tier"] == "cinematic" and r["role"] == "tier" for k in r["keywords"].split(";")]
+slugs = {pr["slug"]: pr for pr in rows["product"]}
+bad_ci = [k for k in cine if k not in slugs or not S.pick_motion(slugs[k], 1)["scenes"]]
+check(cine and not bad_ci, f"cinematic tier slugs exist and get scenes ({', '.join(bad_ci) or len(cine)})")
 objs = {r["category"] for r in csv.DictReader(open(SKILLS / "dk-style" / "data" / "objects.csv", encoding="utf-8"))}
 check(set(cats) <= objs, f"objects.csv covers every product category ({', '.join(sorted(set(cats) - objs)) or 'ok'})")
 badst = [r["id"] for r in rows["style"] if r.get("status") == "active" and (not re.match(r"^\d+-\d+px$", r["radius"]) or r["shadow"].strip().lower() in ("", "per css_cues"))]

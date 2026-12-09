@@ -1,0 +1,87 @@
+# Benchmark skill desain: dk-* vs skill UI/UX lain (2026-12-09)
+
+Pertanyaan: seberapa dekat tiap skill dengan kemampuan menghasilkan situs kelas Awwwards (acuan: Casa Momo, White Desert)?
+
+## Cara menilai
+
+Bobot mengikuti apa yang membedakan situs Awwwards dari halaman yang sekadar rapi. Juri Awwwards sendiri menilai Design 40%, Usability 30%, Creativity 20%, Content 10%; bobot di bawah memecahnya ke kemampuan yang bisa diberikan oleh sebuah skill.
+
+| # | Kriteria | Bobot |
+|---|---|---|
+| K1 | Art direction & anti-slop (tidak terlihat template) | 15 |
+| K2 | Motion & koreografi scroll (scrub, sticky stage, transisi halaman, kinetic type) | 20 |
+| K3 | Tipografi sebagai gambar (display, skala dramatis, lisensi font) | 10 |
+| K4 | Pipeline aset (foto/video art-directed, cut-out, ilustrasi) | 15 |
+| K5 | Variasi komposisi / layout | 10 |
+| K6 | Riset berbasis referensi nyata (diamati, bukan diingat) | 10 |
+| K7 | Gerbang verifikasi (a11y, fungsi, screenshot, skor) | 10 |
+| K8 | Kedalaman data/pengetahuan | 5 |
+| K9 | Ergonomi (biaya token, kecepatan, mudah dipakai) | 5 |
+
+Sumber nilai: dk-*, ui-ux-pro-max (uupm), ui-craft, dan frontend-design (resmi Anthropic) dibaca langsung dari file terpasang. Impeccable dan Taste Skill dinilai dari deskripsi publik, **tidak dipasang dan tidak diuji**. Uji hasil nyata hanya ada untuk dk-* vs uupm (ab-test/barbershop/HASIL.md) dan Padma flagship.
+
+## Skor (0-10 per kriteria, total 0-100)
+
+| Skill | K1 | K2 | K3 | K4 | K5 | K6 | K7 | K8 | K9 | **Total** |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **dk-* (VibeDesign)** | 7 | 5 | 6 | 6 | 6 | 9 | 9 | 9 | 4 | **66** |
+| ui-craft | 8 | 6 | 7 | 3 | 7 | 4 | 8 | 6 | 8 | **61,5** |
+| Impeccable (pbakaus)* | 8 | 5 | 7 | 3 | 7 | 3 | 7 | 5 | 8 | **57** |
+| Taste Skill (Leonxlnx)* | 8 | 7 | 7 | 3 | 8 | 2 | 4 | 3 | 8 | **57** |
+| frontend-design (Anthropic) | 7 | 4 | 7 | 2 | 6 | 2 | 3 | 1 | 9 | **44,5** |
+| ui-ux-pro-max | 4 | 4 | 5 | 2 | 4 | 2 | 4 | 9 | 7 | **40** |
+
+\* dari deskripsi publik. Spesialis motion (greensock/gsap-skills resmi, cinematic-scroll-skill, scroll-experience) tidak diberi total karena hanya menutup K2; nilainya di K2 kira-kira 8-9.
+
+**Tidak ada skill yang mencapai kelas Awwwards (perkiraan butuh >= 85).** Semua skill di daftar ini dibuat untuk "halaman yang benar dan tidak generik", bukan "halaman yang sinematik".
+
+## Kenapa dk-* menang, dan kenapa belum cukup
+
+Unggul:
+- **Riset teramati** (observe.py, evidence, HF12-HF15, benchmark 63 industri) tidak dimiliki skill lain. Ini fondasi yang tepat: situs Awwwards hampir selalu lahir dari referensi kuat.
+- **Gerbang** paling ketat (scan.py HF1-HF15, shotcheck, tastecheck, diversity).
+- **Aset nyata wajib** (HF14) + generator gambar gratis; skill lain cuma melarang ilustrasi jelek.
+
+Lemah (dan ini yang memisahkan dari Casa Momo / White Desert):
+1. **Plafon motion terlalu rendah dan bertentangan dengan riset sendiri.** dk-motion-charts-icons: tier Complex hanya untuk gaming/acara/agensi, durasi 300-500ms, "bukan GSAP". Padahal riset White Desert (research/white-desert/motion-notes.md) mencatat reveal 1,4s dengan jarak 20rem, 180 tween GSAP `scrub`, dan transisi halaman View Transitions. Hospitality/travel mewah justru jatuh di tier Subtle/Standard.
+2. **Resep di level section, bukan adegan.** recipes.csv (H1-H12, S1-S19) mengatur susunan layout. Casa Momo menang di koreografi: satu stage sticky 4000px, 8 objek cut-out terbang dari kedalaman, headline per-huruf masuk dari mask (research/casamomo/feel-at-home-anatomy.md). Tidak ada satuan data untuk "adegan scroll".
+3. **Aset: jumlah, bukan art direction.** HF14 meminta >= 2 gambar. Situs Awwwards dipimpin gambar: video hero, cut-out transparan, perlakuan konsisten (grain, duotone, crop). flux-1-schnell 1-4 step cukup untuk draf, belum untuk hero.
+4. **Gerbang mengukur lantai, bukan langit-langit.** HF9 lulus dengan 3 transition + 1 reveal. Tidak ada ukuran "seberapa dekat dengan referensi".
+5. **Rujukan lintas industri tidak dihargai.** White Desert dicatat "bukan kompetitor, tidak dihitung HF15". Padahal untuk target Awwwards, referensi rasa lintas industri adalah input utama.
+6. **Ergonomi berat.** 10 panggilan skill wajib + MASTER.md + RESEARCH.md + industry.json sebelum satu piksel. Bagus untuk konsistensi, mahal untuk iterasi visual yang butuh banyak putaran.
+7. **Tipografi terkunci di Google Fonts.** Situs Awwwards hampir selalu memakai display dari foundry (White Desert: Cardinal Classic). Belum ada jalur Fontshare / foundry gratis / variable font.
+
+## Yang bisa dipinjam dari skill lain
+
+| Dari | Ambil | Ke |
+|---|---|---|
+| ui-craft | Knob eksplisit MOTION_INTENSITY dan DESIGN_VARIANCE (8+ = scroll-linked, page transition, kinetic) | MASTER.md + search.py |
+| ui-craft | `score_ui` / acceptance bar angka 0-100 | dk-audit |
+| frontend-design | "Spend your boldness in one place", self-test "brief lain di kategori sama menghasilkan rencana sama?" | dk-core langkah 4 |
+| Taste Skill | Dial motion yang mengizinkan GSAP/scroll choreography bila dinaikkan | dk-motion |
+| greensock/gsap-skills | Referensi API GSAP resmi (sekarang gratis, termasuk SplitText, DrawSVG, ScrollSmoother) daripada menulis dari ingatan | dk-motion, dipasang sebagai skill rujukan |
+
+## Rencana perbaikan (urut dampak)
+
+1. **Tier motion baru "Sinematik"** untuk hospitality premium, travel mewah, fesyen, portofolio, agensi, produk peluncuran. Mengizinkan GSAP + ScrollTrigger + SplitText, Lenis, View Transitions, reveal 0,8-1,4s, scrub. Nilai awal diambil dari motion-notes White Desert dan anatomi Casa Momo, tiap baris dengan sumber. Reduced-motion tetap wajib (White Desert sendiri gagal di sini).
+2. **`scenes.csv`: katalog adegan scroll teramati.** Kolom: id, nama, sumber URL + evidence, tinggi scroll, lapisan, timeline (0-100%), kode acuan, versi mobile, reduced-motion. Isi pertama: sticky stage cut-out (Casa Momo), parallax hero film + overlay (WD), tirai clip-path antarhalaman (WD), headline per-huruf mask (Casa Momo). `observe.py` diperluas untuk mengekstrak adegan (sticky + rentang scroll + transform per progress) dari situs referensi.
+3. **Jalur `flagship`** di samping penuh/menengah: riset referensi rasa (lintas industri dihitung, `Jenis: referensi`), wajib >= 1 adegan dari scenes.csv sebagai Signature Visual, >= 3 adegan total.
+4. **Gerbang langit-langit (HF16, jalur flagship):** jalankan `observe.py` ke halaman hasil sendiri, bandingkan sidik motion dengan referensi (jumlah elemen scroll-linked, durasi reveal, jumlah sticky stage, transisi halaman). Tambah anggaran performa (LCP < 2,5s, CLS < 0,1, INP) karena adegan berat mudah merusaknya.
+5. **Pipeline aset art-directed:** cut-out (hapus latar lokal, gratis), loop video hero terkompres (WebM/MP4 < 3MB + poster), perlakuan seragam (grain, duotone, crop) per proyek, prompt gaya terkunci per proyek. Ganti HF14 untuk flagship: "gambar memimpin di >= 50% layar pertama tiap section utama".
+6. **Rubrik Awwwards di dk-audit/critique.md:** Design 40 / Usability 30 / Creativity 20 / Content 10, dinilai dari screenshot + rekaman scroll (video/GIF), bukan screenshot statis saja. Motion tidak bisa dinilai dari PNG.
+7. **Jalur font display di luar Google Fonts:** Fontshare, foundry gratis berlisensi komersial, variable font; catat lisensi di CREDITS.md.
+8. **Ringankan alur untuk iterasi visual:** setelah MASTER.md terkunci, putaran revisi cukup memuat dk-motion + dk-audit, tidak 10 skill.
+
+Perkiraan dampak bila 1-6 selesai: K2 5 -> 8, K4 6 -> 8, K5 6 -> 8, K1 7 -> 8, total sekitar 66 -> 80. Sisanya (85+) bergantung pada kualitas foto/video sumber, yang tidak bisa dijamin skill.
+
+## Sumber luar
+- https://github.com/pbakaus/impeccable (via skills.sh / tessl)
+- https://claudemarketplaces.com/skills/leonxlnx/taste-skill/design-taste-frontend-v1
+- https://cdn.jsdelivr.net/gh/greensock/gsap-skills@main/README.md
+- https://mustbesimo.github.io/cinematic-scroll-skill/
+- https://github.com/h3nryprod01/design-taste (gabungan emilkowalski + impeccable + taste)
+
+## Status (2026-12-09)
+- #1 Tier Sinematik: **selesai**. 9 preset bersumber di motion.csv, tier `cinematic` di motion-sets.csv (per slug: hotel mewah, villa, wedding, fesyen, agensi kreatif/branding, museum), `search.py --motion-tier cinematic`.
+- #2 scenes.csv: **selesai**. 5 adegan teramati (Casa Momo, White Desert), `--domain scene`, dicetak di MASTER.md bagian 9 untuk tier cinematic. `observe.py` mencatat adegan sticky (tinggi, gambar, jumlah elemen scrub), View Transitions, dan teks per huruf. Uji Casa Momo: 1 stage 5vh, 8 gambar, 13 elemen scrub.
+- #3-#8: belum.

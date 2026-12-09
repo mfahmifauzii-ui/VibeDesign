@@ -19,6 +19,15 @@ complex,hover,,motion-hover-micro-interaction-complex;motion-magnetic-hover;moti
 complex,press,,motion-press-feedback,"Tekan 0,95 boleh."
 complex,ambient,,motion-ambient-continuous-decoration-standard;motion-hero-parallax,Maks 1-2 animasi berulang per layar.
 complex,state,,motion-skeleton;motion-success-check;motion-error-shake;motion-playful-bounce,State bermain tapi jelas.
+cinematic,tier,hosp-hotel-luxury;hosp-villa;hosp-wedding;ecom-fashion;agency-creative;agency-branding;culture-museum,,"Dipilih per slug produk (bukan kategori) atau --motion-tier cinematic. Adegan scroll dari scenes.csv; nilai dari situs teramati (White Desert, Casa Momo)."
+cinematic,reveal,,motion-reveal-cinematic;motion-split-mask-headline,"Reveal 0,9-1,4s expo-out; headline display per huruf dari mask."
+cinematic,list,,motion-stagger-cards,"Stagger 80-120ms, lebih lambat dari standard."
+cinematic,hover,,motion-hover-cinematic;motion-letter-roll-hover,Tenang .3s; nav/CTA boleh huruf bergulir.
+cinematic,press,,motion-press-feedback,"Tekan 0,97."
+cinematic,page,,motion-view-transition-curtain,Transisi halaman/koleksi .8s tanpa library.
+cinematic,scroll,,motion-image-unframe;motion-hero-scrub-parallax;motion-text-scroll-fade,"Scroll-linked (scrub, ease none). Minimal satu adegan dari scenes.csv."
+cinematic,ambient,,motion-smooth-scroll,Lenis bila ada adegan scrub/sticky.
+cinematic,state,,motion-skeleton;motion-success-check;motion-toast,State tetap jelas dan cepat (150-300ms) walau halaman lambat-mewah.
 *,signature,kalkulator;calculator;estimator;simulasi;hitung;harga;biaya;cicilan;portfolio;saldo,motion-count-up,Angka berhitung naik saat input berubah.
 *,signature,tab;switcher;koleksi;collection;varian;pilih;navigator,motion-tab-slide,Panel bergeser 8px + fade.
 *,signature,progress;streak;progres;syllabus;kurikulum;kuota,motion-progress,Bar progres terisi.
