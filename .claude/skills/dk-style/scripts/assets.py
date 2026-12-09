@@ -10,13 +10,17 @@
   python3 assets.py brief "kasir warung" --sections hero,harga,kisah,penutup
         Print the image brief per section: subject, framing, alt text, 3 prompts for an image generator.
         Use when no photo can be fetched; the user (or an image tool) fills assets/, the page references them.
+  python3 assets.py gen "<prompt bahasa Inggris>" --out assets/x.jpg [--steps 4]
+        Generate gambar lewat Cloudflare Workers AI (flux-1-schnell, jatah gratis 10.000 Neurons/hari).
+        Butuh CLOUDFLARE_ACCOUNT_ID + CLOUDFLARE_API_TOKEN di .env. SATU gambar per panggilan; hasilnya
+        dicatat di CREDITS.md sebagai "ilustrasi AI". Jangan untuk foto properti/kamar nyata yang dirilis.
   python3 assets.py check PAGE_DIR
         List every <img>/background url() of the page and whether the file exists and is under 400KB.
 
 Rules (dk-style/references/assets.md section 0): >= 2 real images per page; every >320px section has an anchor;
 photos never replace the Signature Visual; always alt text; CREDITS.md for anything not made by you.
 """
-import argparse, json, os, re, shutil, sys, urllib.parse, urllib.request
+import argparse, json, os, re, shutil, sys, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
 
 
@@ -83,6 +87,44 @@ def cmd_photo(a):
     return 0
 
 
+def _env(k):
+    if os.environ.get(k):
+        return os.environ[k]
+    for d in [Path.cwd(), *Path(__file__).resolve().parents]:
+        f = d / ".env"
+        if f.exists():
+            for ln in f.read_text(encoding="utf-8").splitlines():
+                if ln.startswith(k + "="):
+                    return ln.split("=", 1)[1].strip()
+    return ""
+
+
+def cmd_gen(a):
+    import base64
+    acc, tok = _env("CLOUDFLARE_ACCOUNT_ID"), _env("CLOUDFLARE_API_TOKEN")
+    if not (acc and tok):
+        print("BLOCKED: isi CLOUDFLARE_ACCOUNT_ID dan CLOUDFLARE_API_TOKEN di .env", file=sys.stderr); return 2
+    model = "@cf/black-forest-labs/flux-1-schnell"
+    body = json.dumps({"prompt": a.prompt, "steps": min(a.steps, 8)}).encode()
+    req = urllib.request.Request(f"https://api.cloudflare.com/client/v4/accounts/{acc}/ai/run/{model}", body,
+                                 {"Authorization": f"Bearer {tok}", "Content-Type": "application/json", "User-Agent": "dk-assets/17"})
+    try:
+        res = json.load(urllib.request.urlopen(req, timeout=90))
+        img = base64.b64decode(res["result"]["image"])
+    except urllib.error.HTTPError as e:
+        print(f"GAGAL HTTP {e.code}: {e.read().decode()[:300]}", file=sys.stderr); return 2
+    except Exception as e:
+        print(f"GAGAL: {str(e)[:200]}", file=sys.stderr); return 2
+    out = Path(a.out); out.parent.mkdir(parents=True, exist_ok=True); out.write_bytes(img)
+    cr = out.parent / "CREDITS.md"
+    if not cr.exists():
+        cr.write_text("# Kredit gambar" + chr(10) * 2, encoding="utf-8")
+    with cr.open("a", encoding="utf-8") as fh:
+        fh.write(f"- `{out.name}`: ilustrasi AI ({model}, Cloudflare Workers AI), prompt: {a.prompt}" + chr(10))
+    print(f"OK {out} ({len(img) // 1024}KB)")
+    return 0
+
+
 def cmd_brief(a):
     secs = [s.strip() for s in a.sections.split(",") if s.strip()]
     print(f"# Brief gambar: {a.topic}\n")
@@ -116,10 +158,11 @@ def main():
     s.add_argument("--width", type=int, default=1280); s.add_argument("--height", type=int, default=800); s.add_argument("--scale", type=float, default=2)
     s.add_argument("--full", action="store_true"); s.add_argument("--transparent", action="store_true")
     ph = sub.add_parser("photo"); ph.add_argument("query"); ph.add_argument("--out", default="assets"); ph.add_argument("--count", type=int, default=3); ph.add_argument("--license", default="cc0,by")
+    g = sub.add_parser("gen"); g.add_argument("prompt"); g.add_argument("--out", required=True); g.add_argument("--steps", type=int, default=4)
     b = sub.add_parser("brief"); b.add_argument("topic"); b.add_argument("--sections", default="hero,fitur,bukti,penutup")
     c = sub.add_parser("check"); c.add_argument("dir")
     a = ap.parse_args()
-    return {"shot": cmd_shot, "photo": cmd_photo, "brief": cmd_brief, "check": cmd_check}[a.cmd](a)
+    return {"shot": cmd_shot, "photo": cmd_photo, "gen": cmd_gen, "brief": cmd_brief, "check": cmd_check}[a.cmd](a)
 
 
 if __name__ == "__main__":

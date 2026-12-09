@@ -14,3 +14,6 @@ __pycache__/
 research/**/*.png
 research/**/*.jpg
 research/**/*.webm
+
+# rahasia lokal
+.env
