@@ -133,6 +133,7 @@ const full = systemPrompt(sk, "workspace/p", false, true);
 for (const id of sk) assert.ok(full.includes(id), `skill ${id} tidak disebut di prompt build`);
 for (const w of ["RESEARCH.md", "WebSearch", "MOTION WAJIB", "motion.dev", "Lenis", "prefers-reduced-motion", "HF9", "data-signature", "tastecheck.py", "sitescan.py"]) assert.ok(full.includes(w), `prompt build tidak memuat ${w}`);
 assert.ok(systemPrompt(sk, "workspace/p", false, false).includes("REVISI"));
+assert.ok(full.includes("PERSIST SKIP") && systemPrompt(sk, "workspace/p", false, false).includes("PERSIST SKIP"), "brain harus tahu MASTER.md yang ada diedit, bukan minta --force");
 assert.ok(systemPrompt(sk, "workspace/p", false, false).includes("JANGAN memanggil ulang semua skill"), "revisi harus ringan");
 assert.ok(systemPrompt(sk, "workspace/p", false, false, "flagship").includes("scroll-sheet.png") && !systemPrompt(sk, "workspace/p", false, false).includes("scroll-sheet.png"), "revisi flagship menilai ulang rubrik");
 const mid = systemPrompt(sk, "workspace/p", false, true, "menengah");

@@ -65,6 +65,9 @@ function Workspace({projectId, onHome}:{projectId:string; onHome:()=>void}){
   const [brain, setBrain] = useState<BrainView|null>(null);
   const [slashIdx, setSlashIdx] = useState(0);
   const resetNext = useRef(false);
+  const abortRef = useRef<AbortController|null>(null);
+  // Stop: memutus stream /api/chat; server mendeteksi koneksi tertutup lalu mematikan proses claude.
+  function stopBrain(){ abortRef.current?.abort(); }
   async function loadBrain(){ try{ setBrain(await api("brain.get",{})); }catch{} }
   async function applyBrain(patch:{model?:string; effort?:string; jalur?:string}, okMsg?:string){
     try{ const v:BrainView = await api("brain.set",patch); setBrain(v); showToast(okMsg || `Brain: ${modelLabel(v.model)} • effort ${v.effort} • jalur ${v.jalur||"penuh"}`); return true; }
@@ -254,8 +257,9 @@ function Workspace({projectId, onHome}:{projectId:string; onHome:()=>void}){
     persistMsg(user);
     const patch = (fn:(m:Msg)=>Msg)=>setMessages(prev=>prev.map(m=>m.id===aiId?fn(m):m));
     let finalText = ""; let failed = false;
+    const ac = new AbortController(); abortRef.current = ac;
     try{
-      const res = await fetch("/api/chat",{method:"POST", headers:{"content-type":"application/json"}, body:JSON.stringify({prompt:text, reset:resetNext.current, project:projectId, mode: grill ? "grill" : "auto"})}); resetNext.current = false;
+      const res = await fetch("/api/chat",{method:"POST", signal:ac.signal, headers:{"content-type":"application/json"}, body:JSON.stringify({prompt:text, reset:resetNext.current, project:projectId, mode: grill ? "grill" : "auto"})}); resetNext.current = false;
       if(!res.ok || !res.body) throw new Error(res.status===409 ? "Brain masih bekerja." : `Server menolak (${res.status})`);
       const reader = res.body.getReader(); const dec = new TextDecoder(); let buf = "";
       const onLine = (l:string)=>{
@@ -267,7 +271,8 @@ function Workspace({projectId, onHome}:{projectId:string; onHome:()=>void}){
       };
       for(;;){ const {value,done} = await reader.read(); if(done) break; buf += dec.decode(value,{stream:true}); let k; while((k=buf.indexOf("\n"))>=0){ onLine(buf.slice(0,k)); buf = buf.slice(k+1); } }
       onLine(buf);
-    }catch(e:any){ failed = true; finalText = e.message; }
+    }catch(e:any){ if(ac.signal.aborted){ finalText = "Dihentikan. File yang sudah ditulis brain tetap ada; kirim pesan untuk melanjutkan."; } else { failed = true; finalText = e.message; } }
+    abortRef.current = null;
     patch(m=>{ // jawaban akhir = hasil akhir; narasi antar-langkah tetap di bagian proses
       const steps = [...(m.steps||[])]; const lastText = [...steps].reverse().find(s=>s.k==="text");
       const answer = failed ? `Gagal: ${finalText}` : (finalText || lastText?.v || "");
@@ -472,7 +477,9 @@ function Workspace({projectId, onHome}:{projectId:string; onHome:()=>void}){
                   </div>
                   <div className="ml-auto flex items-center gap-2">
                     {VOICE_ENABLED && <button onClick={startVoice} aria-label="Voice chat" title="Voice chat" className={`btn btn-ghost btn-icon-sm !rounded-full ${voiceState==="listening"?"!border-[var(--accent)]":""}`}><Mic size={16}/></button>}
-                    <button onClick={()=>sendText()} aria-label="Kirim" className="btn btn-primary btn-icon-sm !rounded-full"><Send size={16}/></button>
+                    {brainBusy
+                      ? <button onClick={stopBrain} aria-label="Hentikan brain" title="Hentikan brain" className="btn btn-primary btn-icon-sm !rounded-full"><Square size={14} fill="currentColor"/></button>
+                      : <button onClick={()=>sendText()} aria-label="Kirim" className="btn btn-primary btn-icon-sm !rounded-full"><Send size={16}/></button>}
                   </div>
                 </div>
                 {(()=>{ const items = slashItems(); if(!items || items.length===0) return null; return (<div role="listbox" aria-label="Perintah" className="absolute bottom-[calc(100%+8px)] left-0 right-0 glass-strong p-1.5 z-30 max-h-[260px] overflow-y-auto">{items.map((it,i)=>(<button key={it.key} role="option" aria-selected={i===slashIdx} onMouseEnter={()=>setSlashIdx(i)} onClick={it.run} className={`w-full text-left px-3 py-2 rounded-[8px] flex items-center gap-2 ${i===slashIdx?"bg-[var(--glass)]":""}`}><span className="mono text-[13px] font-semibold shrink-0">{it.title}</span><span className="text-[12px] text-[var(--muted)] truncate">{it.desc}</span>{it.active && <Check size={14} className="ml-auto shrink-0 text-[var(--accent)]"/>}</button>))}</div>); })()}
