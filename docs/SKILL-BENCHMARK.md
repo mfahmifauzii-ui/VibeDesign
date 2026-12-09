@@ -125,3 +125,27 @@ Menuju 85 (kelas Awwwards):
 3. Resep komposisi (recipes.csv) diturunkan dari situs teramati, bukan rotasi seed.
 4. Ukur LCP/CLS/INP di browser untuk jalur flagship (shotcheck atau Lighthouse).
 5. Cutout untuk latar ramai (rembg opsional) dan sumber gambar hero yang lebih baik dari flux-schnell 4 step.
+
+## Build flagship uji #1 (2026-12-09, Sonnet 5.5 medium, jalur flagship)
+
+Brief: Rumah Tiga Jalak (fiktif), villa butik 6 suite di Sidemen; referensi rasa Casa Momo + White Desert. Hasil: `workspace/uji-flagship-sidemen-cejt/landing.html`, satu putaran brain, lolos tanpa putaran perbaikan server.
+
+Yang terbukti jalan: riset 1 kompetitor + 2 referensi (observe.py --video, baris Adegan), `--jalur flagship` -> tier cinematic, font Fontshare (Boska) dengan Font-change-reason, adegan `scene-unframe-sequence` (GSAP scrub + Lenis), reduced-motion lengkap, scan.py 0 Hard-Fail (HF1-HF16), shotcheck bersih.
+
+Rubrik Awwwards (dinilai ulang dari scroll-sheet.png + screenshot, bukan dari laporan brain):
+
+| Kriteria | Brain | Ulang | Bukti |
+|---|---|---|---|
+| Design 40% | 7,5 | 7 | Hero tipografi Boska + lengkung kuat, palet satu suara. Foto hanya 4, abu, resolusi rendah, placeholder Openverse; section tengah editorial biasa. |
+| Usability 30% | 7,5 | 7 | Harga + CTA selalu terlihat, form lengkap, mobile rapi. Stage hero 320vh: frame 2-11 di scroll-sheet nyaris sama = scroll terasa macet. |
+| Creativity 20% | 7 | 6 | Satu adegan dari katalog tanpa pelintiran brand; tidak ada adegan kedua; tidak ada cut-out atau video. |
+| Content 10% | 7,5 | 7,5 | Copy spesifik (aturan rumah, sehari di rumah, suite berharga). |
+| **Total** | **7,4** | **6,9** | Target flagship 7,5 belum tercapai. |
+
+Celah skill yang terungkap:
+1. **Scroll mati di dalam adegan.** HF16 dan observe.py menghitung elemen scrub, tapi tidak mengukur berapa bagian panjang stage yang benar-benar berubah. Perlu metrik "scroll mati" (bagian stage tanpa perubahan visual) dan batasnya.
+2. **Alat aset tidak dipakai.** `treat`, `cutout`, `video` ada tetapi brain memakai 4 foto Openverse mentah. Jalur flagship perlu gerbang gambar-memimpin (jumlah dan luas gambar di layar pertama tiap section) dan menyuruh pipeline aset secara eksplisit.
+3. **Satu adegan saja.** Flagship sebaiknya menuntut >= 2 adegan berbeda; katalog 5 adegan terlalu sempit untuk variasi.
+4. **Penilaian diri brain lebih murah hati 0,5 poin.** Rubrik perlu kalibrasi: bandingkan frame scroll-sheet sendiri berdampingan dengan referensi sebelum memberi skor.
+
+Skor skill disesuaikan dengan hasil: K2 7,5 -> 7 (adegan terpakai tapi koreografinya tipis), K4 7 -> 6,5 (alat aset tidak dipakai brain). **Total 76 -> 74.**
