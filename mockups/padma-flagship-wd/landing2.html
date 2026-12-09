@@ -1,0 +1,613 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Padma Hotels | A Garden That Welcomes You Home</title>
+<meta name="description" content="Padma Hotels: a garden that welcomes you home. From arrival to going home, across Legian, Ubud, Bandung, Semarang and Karawang.">
+<meta name="theme-color" content="#F9F6F0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Marcellus&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap">
+<script>
+/* The page is complete without JS; `js` only enables hidden start states. Failsafe drops it if the script errors. */
+(function () {
+  var d = document.documentElement;
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  d.classList.add('js');
+  var seen = false; try { seen = sessionStorage.getItem('padmaGate') === '1'; } catch (e) {}
+  if (!seen) d.classList.add('js-gate');
+  window.__fs = setTimeout(function () { d.classList.remove('js', 'js-gate'); }, 8000);
+})();
+</script>
+<noscript><style>.js .reveal{opacity:1!important;transform:none!important}.gate{display:none!important}</style></noscript>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"Padma Hotels","url":"https://www.padmahotels.com/",
+ "subOrganization":[{"@type":"Hotel","name":"Padma Resort Legian"},{"@type":"Hotel","name":"Padma Resort Ubud"},{"@type":"Hotel","name":"Padma Hotel Bandung"},{"@type":"Hotel","name":"Padma Hotel Semarang","url":"https://padmahotelsemarang.com/"},{"@type":"Hotel","name":"Resinda Hotel Karawang, managed by Padma Hotels","url":"https://resindahotel.com/"}]}
+</script>
+<style>
+:root{--cream:#F9F6F0;--gold:#C2A87A;--stone:#E8E0D2;--ink:#141414;--muted:#6A6A6A;--body:#4A4A4A;
+  --font-heading:"Cormorant Garamond",Georgia,serif;--font-body:"Plus Jakarta Sans",system-ui,sans-serif;--font-label:"Marcellus",Georgia,serif;
+  --ease:cubic-bezier(.22,1,.36,1);--pad:20px;--max:1320px}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto!important}
+.lenis.lenis-stopped{overflow:hidden}
+body{margin:0;background:var(--cream);color:var(--ink);font:400 15px/1.65 var(--font-body);overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3,p{margin:0}
+a{color:inherit}
+::selection{background:var(--gold);color:var(--ink)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.display{font-family:var(--font-heading);font-weight:300}
+.eyebrow{font:400 11px/1.5 var(--font-label);letter-spacing:.32em;text-transform:uppercase}
+.gold{color:var(--gold)}.mut{color:var(--muted)}
+.arch{border-radius:999px 999px 4px 4px}
+.wrap{width:100%;max-width:var(--max);margin-inline:auto;padding-inline:var(--pad)}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:var(--cream);padding:12px 16px;z-index:200}.skip:focus{left:8px}
+.sr{position:absolute;left:-999px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:14px 28px;border:1px solid var(--gold);border-radius:2px;background:var(--ink);color:var(--cream);font:400 11px/1.4 var(--font-label);letter-spacing:.32em;text-transform:uppercase;text-decoration:none;cursor:pointer;transition:transform .45s var(--ease),border-color .45s var(--ease),background-color .45s var(--ease)}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:scale(.98)}
+.tlink{display:inline-flex;align-items:center;min-height:44px;font:400 11px/1.4 var(--font-label);letter-spacing:.32em;text-transform:uppercase;text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:4px}
+.photo{border:1px solid transparent;overflow:hidden;transition:border-color .9s var(--ease)}
+.photo img{transition:transform .9s var(--ease)}
+.photo:hover{border-color:var(--gold)}.photo:hover img{transform:scale(1.03)}
+.framed{border:1px solid var(--gold);padding:8px;background:var(--cream)}
+
+/* gate: two curtains open on arrival */
+.gate{display:none}
+.js-gate .gate{display:block;position:fixed;inset:0;z-index:80;overflow:hidden}
+.gate i{position:absolute;top:0;bottom:0;width:50%;background:var(--ink);transition:transform .75s var(--ease)}
+.gate i:first-child{left:0}.gate i:nth-child(2){right:0}
+.gate.open i:first-child{transform:translateX(-101%)}.gate.open i:nth-child(2){transform:translateX(101%)}
+.gate__mid{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:0 24px;text-align:center;transition:opacity .5s}
+.gate.open .gate__mid,.gate.open .gate__enter{opacity:0}
+.gate__logo{margin-top:24px;font:300 64px/.9 var(--font-heading);letter-spacing:12px;color:var(--cream);animation:logoIn 1.2s .15s var(--ease) both}
+.gate__line{margin-top:24px;height:1px;width:min(360px,70vw);transform-origin:left;background:var(--gold);animation:drawLine 1s .45s var(--ease) both}
+.gate__mid .eyebrow{margin-top:20px;font-size:11px;color:var(--gold)}
+.gate__enter{position:absolute;left:0;right:0;bottom:32px;text-align:center;font:400 10px/1.5 var(--font-label);letter-spacing:.32em;text-transform:uppercase;color:rgba(249,246,240,.6);transition:opacity .5s}
+@keyframes logoIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes drawLine{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes scrollCue{0%{transform:scaleY(0);transform-origin:top}45%{transform:scaleY(1);transform-origin:top}55%{transform:scaleY(1);transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+
+/* hero: pinned while the next sections slide over it */
+.hero{position:sticky;top:0;z-index:0;height:100svh;min-height:620px;overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.08);transition:transform 1.2s var(--ease)}
+.hero__shade{position:absolute;inset:0;background:linear-gradient(to top,rgba(20,20,20,.34),transparent 50%,rgba(20,20,20,.1));opacity:.55;transition:opacity .7s}
+.hero__v{position:absolute;top:18%;bottom:12%;width:1px;background:rgba(194,168,122,.8);transform-origin:center;transition:transform .7s}
+.hero__v--l{left:1.25rem}.hero__v--r{right:1.25rem}
+.hero__eb{position:absolute;left:20px;top:24px;color:var(--cream)}
+.hero__base{position:absolute;inset:auto 0 0 0;display:flex;flex-direction:column;align-items:center;padding-bottom:40px}
+.hero h1{font:300 clamp(110px,20vw,180px)/.8 var(--font-heading);color:var(--cream);text-align:center}
+.hero__cue{margin-top:28px;display:flex;flex-direction:column;align-items:center;gap:8px;color:rgba(249,246,240,.9)}
+.hero__cue .eyebrow{font-size:10px}
+.hero__cue i{display:block;width:1px;height:40px;background:var(--gold);animation:scrollCue 2s var(--ease) infinite}
+.hero .btn{position:absolute;right:20px;bottom:32px}
+
+.layer{position:relative;z-index:10;background:var(--cream)}
+
+/* 01 arrival */
+.arrival__pin{display:flex;align-items:center;overflow:hidden;padding:80px 0 48px}
+.js-on .arrival__pin{padding-block:0}
+.arrival .wrap{display:grid;gap:32px;align-items:center;position:relative}
+.arrival h2{margin-top:20px;font:300 clamp(40px,4.4vw,48px)/1.05 var(--font-heading)}
+.stories{margin-top:28px;display:grid}
+.story{grid-area:1/1;opacity:0;transform:translateY(14px);transition:opacity .3s var(--ease),transform .3s var(--ease);pointer-events:none}
+.story.on{opacity:1;transform:none;pointer-events:auto;transition:opacity .8s .3s var(--ease),transform .8s .3s var(--ease)}
+.story .eyebrow{color:var(--gold)}
+.story h3{margin-top:10px;font:italic 300 clamp(26px,3vw,34px)/1.15 var(--font-heading)}
+.story p{margin-top:14px;max-width:480px;font-size:15px;line-height:1.7;color:var(--body)}
+.dashes{margin-top:24px;display:flex;gap:8px}
+.dashes span{display:block;height:1px;width:44px;transform-origin:left;transition:transform .7s,background-color .7s}
+.carve{position:absolute;left:-40px;top:0;width:520px;height:520px;max-width:none;pointer-events:none}
+.deck-wrap{position:relative;width:100%;max-width:440px;margin-inline:auto;padding:0 36px 36px 0}
+.deck{position:relative;display:block;width:100%;aspect-ratio:4/5}
+.deck__card{position:absolute;inset:0;overflow:hidden;border:1px solid var(--gold);background:var(--cream);padding:8px;transition:transform .9s var(--ease),opacity .9s var(--ease)}
+.deck__card img{width:100%;height:100%;object-fit:cover}
+.deck__cap{margin-top:16px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.deck__cap p{min-width:0;font-size:13px;font-style:italic;line-height:1.65;color:var(--muted);overflow-wrap:anywhere}
+.deck__cap p+p{flex-shrink:0}
+@media (max-width:639px){.arrival__pin{padding-top:72px}.deck-wrap{max-width:225px;padding:0 22px 22px 0}.arrival h2{font-size:30px}.stories{margin-top:16px}.story p{font-size:14px;line-height:1.55;margin-top:8px}.dashes{margin-top:12px}.arrival .wrap{gap:16px}}
+.arrival__gap{display:none}
+.js-on .arrival__pin{position:sticky;top:0;height:100svh;min-height:560px}
+.js-on .arrival__gap{display:block;height:300vh}
+.vrule{display:none}
+
+/* topo strip */
+.topo{position:relative;z-index:10;overflow:hidden;border-block:1px solid var(--stone);background:var(--cream);padding:12px 0}
+.topo__in{will-change:transform;transition:transform .9s var(--ease)}
+.topo svg{display:block;height:44px;width:calc(100% + 120px)}
+.topo p{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:0 16px;text-align:center;background:rgba(249,246,240,.7);font-size:11px}
+
+/* 02 stay: fly-through (Casa Momo "Feel at Home"): photos pass the camera while the headline rises in */
+.fly{position:relative;z-index:10;background:var(--ink);color:var(--cream)}
+.fly__stage{padding:96px var(--pad);display:grid;gap:28px;max-width:var(--max);margin-inline:auto}
+.fly__eb{color:var(--gold)}
+.fly__head{font:300 clamp(2.6rem,1rem + 8vw,7rem)/1.02 var(--font-heading);letter-spacing:-.01em}
+.fly__head .hw{display:inline-block;overflow:hidden;vertical-align:top;padding:.04em .06em .14em}
+.fly__head .hw>span{display:inline-block;transform-origin:50% 100%}
+.fly__cards{display:grid;gap:16px;grid-template-columns:repeat(2,1fr)}
+@media (min-width:900px){.fly__cards{grid-template-columns:repeat(4,1fr)}}
+.fcard{margin:0}
+.fcard img{width:100%;aspect-ratio:4/3;object-fit:cover;border:1px solid var(--gold)}
+.fcard.p img{aspect-ratio:4/5}
+.fcard figcaption{margin-top:8px;font:italic 300 1rem/1.3 var(--font-heading);color:#CFC8B4}
+.fly__note{max-width:40ch;color:#CFC8B4}
+.fly__door{display:none}
+.fly__door path{vector-effect:non-scaling-stroke;stroke-width:1px}
+.js-on .fly{height:560svh}
+.js-on .fly__stage{position:sticky;top:0;height:100svh;overflow:hidden;display:block;padding:0;max-width:none;perspective:1200px}
+.js-on .fly__eb{position:absolute;left:var(--pad);top:72px;z-index:4}
+.js-on .fly__head{position:absolute;left:0;right:0;top:50%;translate:0 -50%;padding:0 var(--pad);z-index:2000;max-width:18ch;margin-inline:auto;text-align:center;color:#fff;mix-blend-mode:difference}
+.js-on .fly__cards{position:absolute;inset:0;display:block}
+.js-on .fly__door{display:block;position:absolute;left:50%;top:50%;height:min(80svh,720px);aspect-ratio:1/1;translate:-50% -50%;opacity:0;pointer-events:none;z-index:1;color:rgba(249,246,240,.45);will-change:transform,opacity}
+.js-on .fcard{position:absolute;left:50%;top:50%;width:min(46vw,460px);opacity:0;will-change:transform,opacity}
+.js-on .fcard img{box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.js-on .fcard figcaption{display:none}
+.js-on .fly__note{position:absolute;left:var(--pad);right:var(--pad);bottom:28px;z-index:4;text-align:center;margin-inline:auto;opacity:0;transition:opacity .6s}
+.js-on .fly__note.show{opacity:1}
+
+/* chapter nav (solid: no blur) */
+.cnav{position:sticky;top:0;z-index:30;border-block:1px solid var(--stone);background:var(--cream)}
+.cnav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 8px;padding-block:8px}
+.cnav .eyebrow{font-size:10px;color:var(--gold)}
+.cnav button{display:flex;align-items:center;gap:8px;min-height:44px;min-width:44px;padding:4px 8px;background:none;border:0;cursor:pointer;font:400 10px/1.5 var(--font-label);letter-spacing:.32em;text-transform:uppercase;color:#8A8A8A;transition:color .5s}
+.cnav button i{display:block;height:8px;width:8px;border-radius:99px;background:var(--gold);flex-shrink:0;transition:width .5s,background-color .5s}
+.cnav button[aria-current=true]{color:var(--ink)}
+.cnav button[aria-current=true] i{width:22px;background:var(--ink)}
+
+/* chapters */
+.chap{position:relative;z-index:10;background:var(--cream);overflow-x:clip}
+.chap__pin{position:sticky;top:0;height:100svh;min-height:620px;overflow:hidden}
+.chap__track{display:flex;height:100%;width:500vw;will-change:transform}
+.chap article{position:relative;flex:0 0 100vw;height:100%;display:flex;align-items:center;overflow:hidden;background:var(--cream)}
+.chap .num{position:absolute;right:12px;top:24px;font:300 clamp(90px,16vw,180px)/1 var(--font-heading);color:var(--stone);pointer-events:none}
+.chap .grid{width:100%;max-width:var(--max);margin-inline:auto;padding-inline:var(--pad);display:grid;gap:32px;align-items:center}
+.chap .framed img{width:100%;aspect-ratio:16/11;object-fit:cover}
+.chap h3{margin-top:16px;font:300 clamp(52px,7vw,96px)/.9 var(--font-heading)}
+.chap .rule{margin-top:24px;height:1px;width:64px;background:var(--gold)}
+.chap .d{margin-top:20px;max-width:420px;font-size:15px;line-height:1.7;color:var(--body)}
+.chap .acts{margin-top:32px;display:flex;flex-wrap:wrap;align-items:center;gap:16px}
+.chap .all{margin-top:32px;color:var(--muted)}
+.chap__bar{position:absolute;inset:auto 0 0 0;z-index:20;background:rgba(232,224,210,.7);transition:opacity .5s;pointer-events:none}
+.chap__bar div{position:relative;max-width:var(--max);margin-inline:auto;padding-inline:var(--pad);height:3px}
+.chap__bar span{position:absolute;inset:0 var(--pad) 0 var(--pad);display:block;height:3px;background:transparent}
+.chap__bar b{position:absolute;inset:0;display:block;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .3s}
+.chap__space{height:0}
+.js-on .chap__space{height:320vh}
+.chap__static article{height:auto;min-height:0;padding:56px 0}
+
+/* details */
+.details{position:relative;z-index:10;overflow-x:clip;background:var(--cream);padding:64px 0 120px}
+.details .wrap{display:grid;gap:24px}
+.details figcaption,.details p.c{margin-top:12px;font-size:13px;font-style:italic;line-height:1.65;color:var(--muted)}
+.details figure{margin:0}
+.details img{width:100%;object-fit:cover;aspect-ratio:1/1}
+.details figure:nth-child(2) img{aspect-ratio:4/5}
+
+/* 03 home */
+.home{position:relative;z-index:10;overflow:hidden;border-top:1px solid var(--stone);background:var(--cream);padding:120px 0}
+.home .wrap{display:grid;gap:48px;align-items:center}
+.home h2{margin-top:20px;font:300 clamp(40px,4.4vw,48px)/1.08 var(--font-heading)}
+.home .lede{margin-top:20px;max-width:560px;font-size:15px;line-height:1.7;color:var(--body)}
+.home .arch.framed img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.home .cap{margin-top:16px;text-align:center;color:var(--muted)}
+.three{margin-top:32px;display:grid;gap:12px}
+.three div{border-top:1px solid var(--gold);background:rgba(255,255,255,.6);padding:16px}
+.three .t{font-size:11px}
+.three .s{margin-top:12px;font:italic 300 22px/1.2 var(--font-heading)}
+.three .dd{margin-top:8px;font-size:13px;color:var(--muted)}
+.home .cta{margin-top:36px}
+.home .cta p{margin-top:12px;font-size:14px;color:var(--muted)}
+
+/* footer */
+.foot{position:relative;z-index:10;overflow:hidden;background:var(--ink);padding-top:56px;color:var(--cream)}
+.foot .mid{display:flex;justify-content:center}
+.foot .brand{position:relative;display:flex;align-items:center;justify-content:center;padding:40px 0}
+.foot .brand::before,.foot .brand::after{content:"";position:absolute;top:50%;height:1px;width:50%;margin-top:-.5px;background:var(--gold);z-index:0;transition:clip-path 1.2s var(--ease)}
+.foot .brand::before{left:0;clip-path:inset(0 100% 0 0)}.foot .brand::after{right:0;clip-path:inset(0 0 0 100%)}
+.foot.in .brand::before,.foot.in .brand::after{clip-path:inset(0)}
+.foot .brand p{position:relative;z-index:1;background:var(--ink);padding:0 20px;font:300 clamp(48px,9vw,84px)/1 var(--font-heading);letter-spacing:.08em}
+.foot .see{text-align:center;font:italic 300 24px/1.3 var(--font-heading);opacity:0;transition:opacity 1s}
+.foot.in .see{opacity:1}
+.foot nav{margin-top:32px;display:flex;flex-wrap:wrap;justify-content:center;gap:8px;font:400 11px/1.5 var(--font-label);letter-spacing:.32em;text-transform:uppercase;color:rgba(249,246,240,.75)}
+.foot nav a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;padding:0 8px;text-decoration:none}
+.foot nav a:hover{color:var(--gold)}
+.foot .sep{margin-top:40px;border-top:1px solid rgba(194,168,122,.3);padding-top:24px}
+.foot .legal{display:flex;flex-direction:column;justify-content:space-between;gap:8px;padding-block:20px;font-size:12px;color:rgba(249,246,240,.55)}
+
+/* reveal */
+.js .reveal{opacity:0;transform:translateY(24px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.js .reveal.is-visible{opacity:1;transform:none}
+
+@media (min-width:640px){
+  :root{--pad:32px}
+  .hero__eb{left:32px;top:32px}.hero .btn{right:32px}
+  .stay .photo img{aspect-ratio:21/8}
+  .chap .framed img{aspect-ratio:16/10}
+  .details .wrap{grid-template-columns:repeat(3,1fr)}
+  .details .wrap>:nth-child(2){margin-top:-24px}.details .wrap>:nth-child(3){margin-top:24px}
+  .details figure:nth-child(2) img{aspect-ratio:3/4}
+  .three{grid-template-columns:repeat(3,1fr)}
+  .foot .legal{flex-direction:row}
+  .hero__v--l{left:1.25rem}
+}
+@media (min-width:1024px){
+  .arrival .wrap{grid-template-columns:repeat(12,1fr)}
+  .arrival .l{grid-column:span 6}.arrival .r{grid-column:span 5}
+  .vrule{display:block;grid-column:span 1}.vrule span{display:block;margin-inline:auto;height:420px;width:1px;background:rgba(194,168,122,.5)}
+  .chap .grid{grid-template-columns:repeat(12,1fr)}
+  .chap .grid>:first-child{grid-column:span 7}.chap .grid>:last-child{grid-column:span 5}
+  .home .wrap{grid-template-columns:repeat(12,1fr)}
+  .home .wrap>:first-child{grid-column:span 5}.home .wrap>:last-child{grid-column:span 7;padding-left:32px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .hero__cue i{animation:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="gate" id="gate" aria-hidden="true">
+  <i></i><i></i>
+  <div class="gate__mid">
+    <svg width="52" height="52" viewBox="0 0 64 64" fill="none"><use href="#lotus"/></svg>
+    <p class="gate__logo">PADMA</p><div class="gate__line"></div>
+    <p class="eyebrow">Om Swastiastu — Welcome Home</p>
+  </div>
+  <p class="gate__enter">Entering Padma…</p>
+</div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="lotus" viewBox="0 0 64 64"><g stroke="#C2A87A" stroke-width=".9" fill="none">
+    <path d="M32 8 C38 18 38 28 32 34 C26 28 26 18 32 8 Z"/>
+    <path d="M32 8 C38 18 38 28 32 34 C26 28 26 18 32 8 Z" transform="rotate(26 32 36)"/>
+    <path d="M32 8 C38 18 38 28 32 34 C26 28 26 18 32 8 Z" transform="rotate(-26 32 36)"/>
+    <path d="M32 8 C38 18 38 28 32 34 C26 28 26 18 32 8 Z" transform="rotate(52 32 36)"/>
+    <path d="M32 8 C38 18 38 28 32 34 C26 28 26 18 32 8 Z" transform="rotate(-52 32 36)"/>
+    <path d="M14 42 C22 38 30 40 32 47 C24 51 16 49 14 42 Z"/><path d="M50 42 C42 38 34 40 32 47 C40 51 48 49 50 42 Z"/></g>
+    <circle cx="32" cy="46" r="2.2" stroke="#C2A87A" stroke-width=".8" fill="none"/></symbol>
+</svg>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="h1">
+    <img src="assets/hybrid/hero.webp" width="1920" height="1280" alt="View from inside the stone gate: stone pathway in the centre, turquoise pool at the end, deep green wet leaves in morning sun" fetchpriority="high">
+    <div class="hero__shade" data-shade></div>
+    <span class="hero__v hero__v--l" data-v aria-hidden="true"></span>
+    <span class="hero__v hero__v--r" data-v aria-hidden="true"></span>
+    <p class="eyebrow hero__eb">A garden that welcomes you home</p>
+    <div class="hero__base">
+      <svg width="38" height="38" viewBox="0 0 64 64" fill="none" aria-hidden="true" style="margin-bottom:12px"><use href="#lotus"/></svg>
+      <h1 id="h1">PADMA</h1>
+      <div class="hero__cue" aria-hidden="true"><span class="eyebrow">Scroll to enter</span><i></i></div>
+    </div>
+    <a class="btn" href="#home">Reserve</a>
+  </section>
+
+  <section class="layer arrival" id="arrival" aria-labelledby="ar">
+    <div class="arrival__pin">
+      <div class="wrap">
+        <div class="l" style="position:relative">
+          <svg class="carve" viewBox="0 0 500 500" fill="none" aria-hidden="true" focusable="false"><g stroke="#C2A87A" stroke-width=".7" opacity=".08" id="carve"></g></svg>
+          <div style="position:relative">
+            <p class="eyebrow gold">01 — Arrival</p>
+            <h2 id="ar">Before you check in,<br>you are already welcomed.</h2>
+            <div class="stories" id="stories" aria-live="polite"></div>
+            <div class="dashes" id="dashes" aria-hidden="true"><span></span><span></span><span></span></div>
+          </div>
+        </div>
+        <div class="vrule" aria-hidden="true"><span></span></div>
+        <div class="r">
+          <div class="deck-wrap">
+            <div class="deck" id="deck" role="group" aria-label="Arrival photos"></div>
+            <div class="deck__cap"><p id="cap"></p><p id="count"></p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="arrival__gap" aria-hidden="true"></div>
+  </section>
+
+  <div class="topo" aria-hidden="true">
+    <div class="topo__in" id="topo"><svg viewBox="0 0 1320 80" fill="none" preserveAspectRatio="none" focusable="false"><g stroke="#E8E0D2" stroke-width=".8" opacity=".9">
+      <path d="M 0 12 C 220 30, 430 -2, 660 20 S 1100 2, 1320 18"/><path d="M 0 28 C 220 46, 430 14, 660 36 S 1100 18, 1320 34"/><path d="M 0 44 C 220 62, 430 30, 660 52 S 1100 34, 1320 50"/><path d="M 0 60 C 220 78, 430 46, 660 68 S 1100 50, 1320 66"/></g></svg></div>
+    <p class="eyebrow">The stone path — to the garden</p>
+  </div>
+
+  <section class="fly" id="stay" aria-labelledby="st">
+    <div class="fly__stage">
+      <p class="eyebrow gold fly__eb">02 — Stay / Cared For</p>
+      <h2 id="st" class="fly__head">What grows here,<br>takes care of you.</h2>
+      <svg class="fly__door" data-door viewBox="0 0 740 740" fill="none" aria-hidden="true" focusable="false">
+        <g stroke="currentColor" stroke-width="1" stroke-linejoin="round">
+          <path d="M184 610V588H206V568H222V380H240V300H258V225H275V165H292V120H310L318 92H328V610Z"/>
+          <path d="M222 540H328M222 455H328M240 368H328M258 289H328M275 213H328M292 153H328"/>
+          <path d="M252 405H302V535H252Z"/><path d="M262 418H292V522H262Z"/><path d="M277 440L290 470L277 500L264 470Z"/>
+          <path d="M250 316H318V366H250Z"/><path d="M270 238H318V286H270Z"/><path d="M284 178H320V210H284Z"/><path d="M299 132H322V152H299Z"/>
+          <path d="M222 442C200 434 194 406 206 384C212 404 222 414 226 432"/>
+          <path d="M222 532C204 526 198 504 208 486C214 502 222 510 226 522"/>
+          <path d="M240 372C220 364 216 338 228 318C232 336 240 346 244 364"/>
+          <path d="M258 300C236 292 232 262 246 240C250 262 260 274 264 296"/>
+          <path d="M275 225C256 218 254 192 266 172C270 192 278 202 280 220"/>
+          <path d="M292 165C278 160 276 140 286 124C290 140 296 148 298 160"/>
+          <g transform="translate(740 0) scale(-1 1)">
+          <path d="M184 610V588H206V568H222V380H240V300H258V225H275V165H292V120H310L318 92H328V610Z"/>
+          <path d="M222 540H328M222 455H328M240 368H328M258 289H328M275 213H328M292 153H328"/>
+          <path d="M252 405H302V535H252Z"/><path d="M262 418H292V522H262Z"/><path d="M277 440L290 470L277 500L264 470Z"/>
+          <path d="M250 316H318V366H250Z"/><path d="M270 238H318V286H270Z"/><path d="M284 178H320V210H284Z"/><path d="M299 132H322V152H299Z"/>
+          <path d="M222 442C200 434 194 406 206 384C212 404 222 414 226 432"/>
+          <path d="M222 532C204 526 198 504 208 486C214 502 222 510 226 522"/>
+          <path d="M240 372C220 364 216 338 228 318C232 336 240 346 244 364"/>
+          <path d="M258 300C236 292 232 262 246 240C250 262 260 274 264 296"/>
+          <path d="M275 225C256 218 254 192 266 172C270 192 278 202 280 220"/>
+          <path d="M292 165C278 160 276 140 286 124C290 140 296 148 298 160"/>
+          </g>
+          <path d="M318 562H422M312 580H428M304 598H436M296 616H444"/>
+        </g>
+      </svg>
+      <div class="fly__cards">
+        <figure class="fcard" data-f><img src="assets/hybrid/harvest.webp" alt="Hands harvesting green beans in a dewy garden" loading="lazy"><figcaption>From the garden</figcaption></figure>
+        <figure class="fcard p" data-f><img src="assets/garden-radish.webp" alt="Hands pulling fresh radishes from dark soil" loading="lazy"><figcaption>Roots, still warm</figcaption></figure>
+        <figure class="fcard" data-f><img src="assets/hybrid/koi.webp" alt="Koi in clear water with frangipani" loading="lazy"><figcaption>A room that looks out to the garden</figcaption></figure>
+        <figure class="fcard" data-f><img src="assets/hybrid/spa.webp" alt="A spa treatment in a room facing the garden" loading="lazy"><figcaption>Care, slow and unhurried</figcaption></figure>
+        <figure class="fcard" data-f><img src="assets/hybrid/canang.webp" alt="Hands offering canang and a welcome drink" loading="lazy"><figcaption>Hands offering canang</figcaption></figure>
+        <figure class="fcard p" data-f><img src="assets/hybrid/smile.webp" alt="Candid close-up smile of a staff member" loading="lazy"><figcaption>A smile, unposed</figcaption></figure>
+        <figure class="fcard" data-f><img src="assets/hybrid/gamelan.webp" alt="Hands playing gamelan, close-up" loading="lazy"><figcaption>Gamelan that greets you</figcaption></figure>
+        <figure class="fcard" data-f><img src="assets/hybrid/packing.webp" alt="Linen bag packed with a single frangipani on top" loading="lazy"><figcaption>Going home, slowly</figcaption></figure>
+      </div>
+      <p class="fly__note">Gardens that feed the kitchen, rooms that open onto water, hands that care without hurry.</p>
+    </div>
+  </section>
+
+  <nav class="cnav" aria-label="Chapters">
+    <div class="wrap">
+      <span class="eyebrow">Chapters</span>
+      <span id="cbtns" style="display:contents"></span>
+    </div>
+  </nav>
+
+  <section class="chap" id="chapters" aria-label="Five chapters">
+    <div class="chap__pin" id="pin">
+      <div class="chap__track" id="track"></div>
+      <div class="chap__bar" id="bar" aria-hidden="true"><div><span><b id="barfill"></b></span></div></div>
+    </div>
+    <div class="chap__space" aria-hidden="true"></div>
+  </section>
+  <div id="chapend" aria-hidden="true" style="height:1px;position:relative;z-index:10;background:var(--cream)"></div>
+
+  <section class="details" aria-label="Details">
+    <div class="wrap">
+      <figure class="reveal"><div class="photo"><img src="assets/hybrid/harvest.webp" width="1920" height="1280" alt="Hands harvesting in the garden, neat rows and damp soil seen from above" loading="lazy"></div><figcaption>The garden — harvested this morning.</figcaption></figure>
+      <figure class="reveal" style="transition-delay:120ms"><div class="photo"><img src="assets/hybrid/koi.webp" width="1920" height="1280" alt="Koi in clear water with frangipani" loading="lazy"></div><figcaption>The room — looking out to the garden.</figcaption></figure>
+      <figure class="reveal" style="transition-delay:240ms"><div class="photo"><img src="assets/hybrid/spa.webp" width="1920" height="1280" alt="A spa treatment in a room facing the garden" loading="lazy"></div><figcaption>Care — slow, quiet, unhurried.</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="home" id="home" aria-labelledby="hm">
+    <div class="wrap">
+      <div class="reveal">
+        <div class="photo arch framed"><img class="arch" src="assets/hybrid/packing.webp" width="1920" height="1280" alt="Linen bag packed with a single frangipani on top" loading="lazy"></div>
+        <p class="eyebrow cap">Going home, slowly — going home, whole</p>
+      </div>
+      <div>
+        <div class="reveal">
+          <p class="eyebrow gold">03 — Going Home</p>
+          <h2 id="hm">What you take home is not a souvenir, but a slower way of living.</h2>
+          <p class="lede">Three small things from our houses, made from the garden, the hands of artisans, and time that is never rushed.</p>
+        </div>
+        <div class="three">
+          <div class="reveal"><p class="eyebrow t">Toiletries</p><p class="s">From Ubud garden</p><p class="dd">Daily care</p></div>
+          <div class="reveal" style="transition-delay:100ms"><p class="eyebrow t">Garden produce</p><p class="s">From Bandung</p><p class="dd">This season’s harvest</p></div>
+          <div class="reveal" style="transition-delay:200ms"><p class="eyebrow t">Craft</p><p class="s">From Balinese artisans</p><p class="dd">Made by hand</p></div>
+        </div>
+        <div class="cta reveal" style="transition-delay:150ms">
+          <a class="btn" href="#footer">Reserve — Begin your journey</a>
+          <p>Choose your first house. The gate is already open.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot" id="footer">
+  <div class="wrap">
+    <div class="mid"><svg width="44" height="44" viewBox="0 0 64 64" fill="none" aria-hidden="true"><use href="#lotus"/></svg></div>
+    <div class="brand"><p>PADMA</p></div>
+    <p class="see">See you at home.</p>
+    <nav aria-label="Footer"><a href="#top">Gate</a><a href="#home">Going Home</a><a href="https://www.padmahotels.com/" target="_blank" rel="noopener">Padma Hotels<span class="sr"> (opens in a new tab)</span></a></nav>
+    <div class="sep"></div>
+  </div>
+  <div class="wrap legal"><span>© Padma Hotels. Photos are illustrative, for design review only.</span><span>Tri Hita Karana — people, nature, and the divine.</span></div>
+</footer>
+
+<script>
+(function () {
+  var $ = function (s, c) { return (c || document).querySelector(s); }, $$ = function (s, c) { return Array.prototype.slice.call((c || document).querySelectorAll(s)); };
+  var root = document.documentElement, reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var clamp = function (v, a, b) { return Math.min(b === undefined ? 1 : b, Math.max(a === undefined ? 0 : a, v)); };
+
+  /* ---- data (from the Hybrid design file) ---- */
+  var welcome = [
+    { img: 'canang', alt: 'Hands offering canang and a welcome drink in soft morning light', cap: 'Hands offering canang', h: 'A small tray of flowers, placed in your hands.', t: 'Before anyone asks your name, a woven tray of petals and incense is offered. Canang is a daily offering in Bali, a quiet thank-you to the day. Here it is also how we say you were expected.' },
+    { img: 'smile', alt: 'Candid close-up smile of a staff member in warm morning light', cap: 'A smile, unposed', h: 'No script, no stage mark.', t: 'The person who greets you is not performing hospitality. The smile is the morning arriving, and we would rather you met a person than a routine. Take your time; nothing at the door is in a hurry.' },
+    { img: 'gamelan', alt: 'Hands playing gamelan, close-up', cap: 'Gamelan that greets you', h: 'The sound arrives before the key does.', t: 'Somewhere near the entrance, bronze keys are struck by hand. The notes are slow and layered, and they tell you early that the day here keeps a different pace. By the time you reach the room, you have already slowed down.' }];
+  var chapters = [
+    { n: '01', place: 'Legian', url: 'https://www.padmahotels.com/', desc: 'Turquoise water, a slow beach, and long light. Playful, yet always calm.', img: 'legian', alt: 'Turquoise beach at Legian' },
+    { n: '02', place: 'Ubud', url: 'https://www.padmahotels.com/', desc: 'A winding pool in the forest. Here, time slows down.', img: 'ubud', alt: 'Winding pool in the forest at Ubud' },
+    { n: '03', place: 'Bandung', url: 'https://www.padmahotels.com/', desc: 'A pool in the hills. Cool air, warm water.', img: 'bandung', alt: 'Pool in the hills at Bandung' },
+    { n: '04', place: 'Semarang', url: 'https://padmahotelsemarang.com/', desc: 'A quiet terrace in the middle of the city.', img: 'semarang', alt: 'Quiet terrace at Semarang' },
+    { n: '05', place: 'Karawang', url: 'https://resindahotel.com/', desc: 'An oasis for those who build, and need a pause.', img: 'karawang', alt: 'Oasis at Karawang' }];
+
+  /* ---- build: carving watermark, chapters ---- */
+  var cv = ''; for (var i = 0; i < 9; i++) cv += '<g><circle cx="250" cy="250" r="' + (28 + i * 24) + '"/><path d="M 250 ' + (18 + i * 24) + ' Q 310 ' + (110 + i * 18) + ' 250 250 Q 190 ' + (390 - i * 18) + ' 250 ' + (482 - i * 24) + '"/></g>';
+  $('#carve').innerHTML = cv;
+  $('#track').innerHTML = chapters.map(function (c) {
+    return '<article id="' + c.place.toLowerCase() + '" aria-labelledby="t-' + c.place.toLowerCase() + '"><span class="num" aria-hidden="true">' + c.n + '</span><div class="grid"><div><div class="photo framed"><img src="assets/hybrid/' + c.img + '.webp" width="1920" height="1280" alt="' + c.alt + '" loading="lazy"></div></div><div><p class="eyebrow gold">' + c.n + ' — Chapter</p><h3 id="t-' + c.place.toLowerCase() + '">' + c.place + '</h3><div class="rule"></div><p class="d">' + c.desc + '</p><div class="acts"><a class="btn" href="' + c.url + '" target="_blank" rel="noopener">Explore ' + c.place + ' →<span class="sr"> (opens in a new tab)</span></a></div><p class="eyebrow all">Legian · Ubud · Bandung · Semarang · Karawang</p></div></div></article>';
+  }).join('');
+  $('#cbtns').innerHTML = chapters.map(function (c, i) { return '<button type="button" data-i="' + i + '"><i></i>' + c.place + '</button>'; }).join('');
+
+  /* ---- arrival deck: photos and stories change with scroll  ---- */
+  var order = [0, 1, 2], shuffling = false, pending = 0;
+  var deck = $('#deck'), cap = $('#cap'), count = $('#count'), dashes = $$('#dashes span'), stories = $('#stories');
+  var offs = [{ x: 0, y: 0, r: 0, s: 1, o: 1, z: 30 }, { x: 18, y: 18, r: 2, s: .97, o: .9, z: 20 }, { x: 36, y: 36, r: 4, s: .94, o: .8, z: 10 }];
+  deck.innerHTML = welcome.map(function (w, i) { return '<span class="deck__card arch" data-c="' + i + '"><img class="arch" src="assets/hybrid/' + w.img + '.webp" width="' + (w.img === 'smile' ? 1280 : 1920) + '" height="' + (w.img === 'smile' ? 1920 : 1280) + '" alt="' + w.alt + '" loading="lazy" style="width:100%;height:100%;object-fit:cover"></span>'; }).join('');
+  stories.innerHTML = welcome.map(function (w, i) { return '<div class="story' + (i === 0 ? ' on' : '') + '"><p class="eyebrow">0' + (i + 1) + ' / 03 — ' + w.cap + '</p><h3>' + w.h + '</h3><p>' + w.t + '</p></div>'; }).join('');
+  var cards = $$('.deck__card'), sEls = $$('.story', stories);
+  function paint(lift) {
+    order.forEach(function (ci, depth) {
+      var o = offs[depth], el = cards[ci], lifting = lift && depth === 0;
+      el.style.transform = lifting ? 'translate(92px,8px) rotate(8deg) scale(1)' : 'translate(' + o.x + 'px,' + o.y + 'px) rotate(' + o.r + 'deg) scale(' + o.s + ')';
+      el.style.opacity = lifting ? .45 : o.o; el.style.zIndex = lifting ? 40 : o.z;
+      if (depth > 0) el.setAttribute('aria-hidden', 'true'); else el.removeAttribute('aria-hidden');
+    });
+    var f = order[0]; cap.textContent = welcome[f].cap; count.textContent = '0' + (f + 1) + ' / 03';
+    dashes.forEach(function (d, i) { d.style.transform = 'scaleX(' + (f === i ? 1 : .41) + ')'; d.style.background = f === i ? '#141414' : '#C2A87A'; });
+    sEls.forEach(function (el, i) { el.classList.toggle('on', i === f); });
+  }
+  function go(target) {
+    pending = target;
+    if (shuffling || target === order[0]) return;
+    shuffling = true; paint(true);
+    setTimeout(function () {
+      order = [pending].concat([0, 1, 2].filter(function (x) { return x !== pending; }));
+      shuffling = false; paint(false);
+      if (pending !== order[0]) go(pending);
+    }, reduce ? 0 : 450);
+  }
+  paint(false);
+
+  /* ---- reveal + footer ---- */
+  var io = 'IntersectionObserver' in window;
+  if (io && !reduce) {
+    var ro = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('is-visible'); ro.unobserve(e.target); } }); }, { threshold: .12 });
+    $$('.reveal').forEach(function (el) { ro.observe(el); });
+    var fo = new IntersectionObserver(function (es) { $('#footer').classList.toggle('in', es[0].isIntersecting); }, { threshold: .25 });
+    fo.observe($('#footer'));
+  } else { $$('.reveal').forEach(function (el) { el.classList.add('is-visible'); }); $('#footer').classList.add('in'); }
+
+  /* ---- Lenis (smooth scroll); native scroll if reduced motion or the CDN is blocked ---- */
+  var lenis = null;
+  if (!reduce) {
+    import('https://cdn.jsdelivr.net/npm/lenis@1/+esm').then(function (m) {
+      lenis = new m.default({ lerp: 0.075, wheelMultiplier: 0.9, smoothWheel: true });
+      window.__lenis = lenis;
+      if (root.classList.contains('js-gate')) lenis.stop();
+      var raf = function (t) { lenis.raf(t); requestAnimationFrame(raf); }; requestAnimationFrame(raf);
+      lenis.on('scroll', update);
+    }).catch(function () { lenis = null; });
+  }
+  function scrollToY(y, d) { if (lenis) lenis.scrollTo(y, { duration: d || 1.8, easing: function (x) { return 1 - Math.pow(1 - x, 4); } }); else scrollTo({ top: y, behavior: reduce ? 'auto' : 'smooth' }); }
+  $$('a[href^="#"]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      var id = a.getAttribute('href'), t = id.length > 1 && $(id);
+      if (!t || !lenis) return;
+      e.preventDefault(); scrollToY(t.getBoundingClientRect().top + scrollY);
+    });
+  });
+
+  /* ---- gate ---- */
+  var gate = $('#gate');
+  if (root.classList.contains('js-gate')) {
+    document.body.style.overflow = 'hidden';
+    setTimeout(function () { gate.classList.add('open'); }, 2500);
+    setTimeout(function () {
+      root.classList.remove('js-gate'); document.body.style.overflow = ''; if (lenis) lenis.start();
+      try { sessionStorage.setItem('padmaGate', '1'); } catch (e) {}
+    }, 3250);
+  }
+  clearTimeout(window.__fs);
+
+  /* ---- scroll motion (off for reduced motion: chapters become a vertical list) ---- */
+  var chap = $('.chap'), pin = $('#pin'), track = $('#track'), bar = $('#bar'), fill = $('#barfill'), cbtns = $$('#cbtns button');
+  if (reduce) { chap.classList.add('chap__static'); pin.style.cssText = 'position:static;height:auto;min-height:0'; track.style.cssText = 'display:block;width:auto'; $$('article', track).forEach(function (a) { a.style.cssText = 'flex:none;height:auto;padding:56px 0'; }); bar.style.display = 'none'; }
+  else root.classList.add('js-on');
+
+  var door = $('[data-door]'), fly = $('.fly'), sm = function (x) { return x * x * (3 - 2 * x); }, flyNote = $('.fly__note'), flyCards = $$('[data-f]');
+  var fh = $('.fly__head'), fl = fh.innerHTML.split(/<br\s*\/?>/i); fh.setAttribute('aria-label', fl.join(' '));
+  if (!reduce) fh.innerHTML = fl.map(function (l) { return l.trim().split(/\s+/).map(function (w) { return '<span class="hw" aria-hidden="true"><span>' + w + '</span></span>'; }).join(' '); }).join('<br>');
+  var flyWords = $$('.hw > span', fh);
+  /* depth model: every photo starts far away (stacked near the vanishing point, already visible) and flies toward the camera.
+     [start distance, x, y, tilt] with x, y as fractions of viewport width / height at scale 1 */
+  var flyCfg = [[1.2, -.30, -.14, -3], [1.7, .28, .12, 2.5], [2.2, -.22, .24, -2], [2.7, .26, -.22, 3], [3.2, -.36, .04, -2.5], [3.7, .14, .30, 2], [4.2, .38, -.08, -3], [4.7, -.10, -.28, 2.5]];
+  var flyFp = 0, mx = 0, my = 0, tx = 0, ty = 0, flyOn = false;
+  function flyRender() {
+    var W = innerWidth, H = innerHeight;
+    flyCards.forEach(function (c, i) {
+      var g = flyCfg[i], intro = sm(clamp(flyFp / .14)), dist = g[0] - flyFp * 5.2 + (1 - intro) * 1.6;
+      if (dist <= .1 || dist > 6) { c.style.opacity = '0'; return; }
+      var f = .32 / dist, sc = Math.min(f, 3);
+      var op = clamp((5.8 - dist) / 1.6) * (.55 + .45 * clamp(1.4 - dist)) * clamp((dist - .1) / .1) * intro;
+      c.style.opacity = String(op);
+      c.style.zIndex = String(1000 - Math.round(dist * 100));
+      c.style.transform = 'translate(-50%,-50%) translate(' + (g[1] * W * f - mx * 120 * f) + 'px,' + (g[2] * H * f - my * 80 * f) + 'px) rotateY(' + (-mx * 18 * Math.min(f, 1.6)) + 'deg) rotateX(' + (my * 13 * Math.min(f, 1.6)) + 'deg) rotate(' + g[3] + 'deg) scale(' + sc + ')';
+    });
+    fh.style.transform = 'translate(' + (-mx * 16) + 'px,' + (-my * 10) + 'px)';
+    /* the gate is the farthest object: it starts behind the last photo and arrives last, growing with the same perspective */
+    var di = sm(clamp(flyFp / .14)), dd = Math.max(.1, 5.3 - flyFp * 5.2 + (1 - di) * 1.6), dc = Math.min(18, .62 / Math.pow(dd, 1.41));
+    door.style.opacity = String(di * (.6 + .4 * clamp(1.4 - dd)) * (1 - clamp((flyFp - .93) / .05)));
+    door.style.transform = 'translate(' + (-mx * 26) + 'px,' + (-my * 18) + 'px) scale(' + dc + ')';
+  }
+  addEventListener('pointermove', function (e) { if (e.pointerType === 'touch') return; tx = e.clientX / innerWidth * 2 - 1; ty = e.clientY / innerHeight * 2 - 1; });
+  addEventListener('pointerleave', function () { tx = 0; ty = 0; });
+  document.addEventListener('mouseleave', function () { tx = 0; ty = 0; });
+  var lastT = 0;
+  function flyTick(t) {
+    if (!flyOn) { lastT = 0; return; }
+    var dt = lastT ? Math.min(.05, (t - lastT) / 1000) : .016; lastT = t;
+    var k = 1 - Math.exp(-dt / .22);
+    mx += (tx - mx) * k; my += (ty - my) * k;
+    flyRender(); requestAnimationFrame(flyTick);
+  }
+  if (!reduce && 'IntersectionObserver' in window) new IntersectionObserver(function (es) { var on = es[0].isIntersecting; if (on && !flyOn) { flyOn = true; requestAnimationFrame(flyTick); } else if (!on) flyOn = false; }, { threshold: 0 }).observe(fly);
+  var hero = $('.hero'), heroImg = $('.hero > img'), shade = $('[data-shade]'), vs = $$('[data-v]'), topo = $('#topo');
+  var arrival = $('#arrival'), chapEnd = $('#chapend'), endSeen = false, active = 0, lastIdx = 0, ticking = false;
+  if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { endSeen = es[0].isIntersecting; update(); }, { threshold: .05 }).observe(chapEnd);
+
+  function update() {
+    ticking = false;
+    var y = scrollY, H = innerHeight;
+    if (!reduce) {
+      var hp = clamp(y / Math.max(1, H));
+      heroImg.style.transform = 'scale(' + (1.08 - hp * .08) + ')';
+      shade.style.opacity = .55 + hp * .45;
+      vs.forEach(function (v, i) { v.style.transform = 'translateX(' + (i ? -hp * 10 : hp * 10) + 'px) scaleY(' + (1 - hp * .08) + ')'; });
+      topo.style.transform = 'translateX(' + (-((y % 240) / 240) * 120) + 'px)';
+      var top = arrival.offsetTop, span = Math.max(1, arrival.offsetHeight - H), p = clamp((y - top) / span);
+      go(Math.min(2, Math.floor(p * 3)));
+      flyFp = clamp((y - fly.offsetTop) / Math.max(1, fly.offsetHeight - H));
+      flyWords.forEach(function (w, i) {
+        var tin = clamp((flyFp - i * .02) / .08), tout = clamp((flyFp - .82 - i * .012) / .06);
+        w.style.visibility = (tin <= 0 || tout >= 1) ? 'hidden' : 'visible';
+        w.style.transform = 'translateY(' + ((1 - sm(tin)) * 130 - sm(tout) * 130) + '%) rotate(' + ((1 - sm(tin)) * 8 - sm(tout) * 8) + 'deg)';
+      });
+      flyNote.classList.toggle('show', flyFp > .8 && flyFp < .97);
+      flyRender();
+      var ct = chap.offsetTop, cs = Math.max(1, chap.offsetHeight - H), cp = clamp((y - ct) / cs);
+      track.style.transform = 'translateX(' + (-cp * (track.scrollWidth - pin.clientWidth)) + 'px)';
+      fill.style.transform = 'scaleX(' + cp + ')';
+      var vis = cp < .985 && !endSeen; bar.style.opacity = vis ? 1 : 0; bar.style.visibility = vis ? 'visible' : 'hidden';
+      active = Math.min(chapters.length - 1, Math.floor(cp * chapters.length));
+    } else { active = -1; }
+    cbtns.forEach(function (b, i) { if (i === active) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current'); });
+  }
+  addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
+  addEventListener('resize', update);
+  update();
+
+  $('#cbtns').addEventListener('click', function (e) {
+    var b = e.target.closest('button'); if (!b) return;
+    var i = +b.dataset.i;
+    if (reduce) { $('#' + chapters[i].place.toLowerCase()).scrollIntoView(); return; }
+    var top = chap.offsetTop, span = Math.max(1, chap.offsetHeight - innerHeight);
+    scrollToY(top + (i / (chapters.length - 1)) * span, 1.6);
+  });
+})();
+</script>
+</body>
+</html>
