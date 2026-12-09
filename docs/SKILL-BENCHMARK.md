@@ -91,3 +91,37 @@ Perkiraan dampak bila 1-6 selesai: K2 5 -> 8, K4 6 -> 8, K5 6 -> 8, K1 7 -> 8, t
 - #7 Font display: **selesai**. 15 font Fontshare (lisensi ITF FFL) di `display-fonts.csv`, `--domain display`, Serif-policy tetap berlaku.
 - #8 Revisi ringan: **selesai**. Prompt revisi tidak mengulang skill trace/riset; revisi flagship menilai ulang rubrik.
 - Belum diuji: satu build flagship utuh oleh brain dari brief sampai rubrik. Itu ukuran sebenarnya apakah skor naik.
+
+## Skor ulang setelah #1-#8 (2026-12-09)
+
+Kriteria dan bobot sama. Nilai skill lain tidak berubah. Nilai dk-* dinaikkan hanya sejauh fiturnya ada dan teruji unit; hasil halaman belum diuji (belum ada build flagship oleh brain).
+
+| Kriteria (bobot) | Sebelum | Sesudah | Alasan |
+|---|---|---|---|
+| K1 Art direction (15) | 7 | 7,5 | Perlakuan foto seragam, font display non-Google, rubrik Awwwards. Inti anti-slop tidak berubah. |
+| K2 Motion & scroll (20) | 5 | 7,5 | Tier cinematic, GSAP/ScrollTrigger diizinkan, 5 adegan teramati, adegan diukur di halaman sendiri. Katalog baru 5 adegan dari 2 situs. |
+| K3 Tipografi (10) | 6 | 7 | 15 font Fontshare berlisensi jelas; headline per huruf. Belum ada aturan kinetic type yang lebih luas. |
+| K4 Aset (15) | 6 | 7 | cutout, treat, video, anggaran media. Mutu sumber masih flux-schnell; cutout hanya latar polos (tanpa rembg). |
+| K5 Komposisi (10) | 6 | 6,5 | Adegan menambah lapisan di atas section. recipes.csv (H/S) belum diturunkan dari situs teramati. |
+| K6 Riset (10) | 9 | 9,5 | Referensi rasa lintas industri dihitung; adegan scroll diukur, bukan diingat. |
+| K7 Gerbang (10) | 9 | 9,5 | HF16, rubrik Awwwards, scroll-sheet. LCP/CLS belum diukur di browser. |
+| K8 Data (5) | 9 | 9 | - |
+| K9 Ergonomi (5) | 4 | 4,5 | Revisi ringan; jalur flagship justru menambah langkah build pertama. |
+| **Total** | **66** | **76** | |
+
+| Skill | Total |
+|---|---|
+| **dk-* (VibeDesign)** | **76** (dari 66) |
+| ui-craft | 61,5 |
+| Impeccable* / Taste Skill* | 57 |
+| frontend-design (Anthropic) | 44,5 |
+| ui-ux-pro-max | 40 |
+
+Perkiraan awal 80; selisih 4 poin karena: katalog adegan masih kecil, resep komposisi belum dari amatan, cutout tanpa rembg, performa belum diukur di browser.
+
+Menuju 85 (kelas Awwwards):
+1. Build flagship uji oleh brain + skor rubrik nyata. Tanpa ini semua nilai di atas adalah kemampuan, bukan hasil.
+2. scenes.csv >= 15 adegan dari >= 6 situs Awwwards teramati (observe.py --video), tiap adegan dengan evidence.
+3. Resep komposisi (recipes.csv) diturunkan dari situs teramati, bukan rotasi seed.
+4. Ukur LCP/CLS/INP di browser untuk jalur flagship (shotcheck atau Lighthouse).
+5. Cutout untuk latar ramai (rembg opsional) dan sumber gambar hero yang lebih baik dari flux-schnell 4 step.
