@@ -25,7 +25,7 @@ Tujuan: halaman yang benar DAN mudah diingat. Data (palet, font, alasan industri
 | Gerbang scan.py | Hard-Fail HF1-HF8 + 1 putaran kritik | HF1-HF11 penuh; HF12 >= 1 kompetitor, HF13 >= 1 keputusan, HF14 >= 1 gambar | HF1-HF14 penuh | HF1-HF16 (HF12 versi flagship, HF15 >= 1 langsung, HF16 adegan scroll + anggaran media) |
 | search.py | `--domain ...` | `--design-system ... --jalur menengah` | `--design-system ...` (default `--jalur penuh`) | `--design-system ... --jalur flagship` (motion tier cinematic + kandidat adegan scenes.csv) |
 
-Sebutkan jalur yang dipakai di jawaban. Jalur menengah tetap menuntut Signature Visual, motion, dan ritme yang tidak monoton: yang dipangkas hanya kedalaman riset. Di aplikasi VibeDesign jalur dipilih pengguna lewat `/jalur` atau Pengaturan.
+Sebutkan jalur yang dipakai di jawaban. **Revisi** (halaman sudah ada) tidak mengulang skill trace dan riset: MASTER.md + RESEARCH.md adalah ingatannya; panggil hanya skill yang menyangkut perubahan + dk-audit, dan perbarui baris Keputusan di MASTER.md bila keputusan berubah. Jalur menengah tetap menuntut Signature Visual, motion, dan ritme yang tidak monoton: yang dipangkas hanya kedalaman riset. Di aplikasi VibeDesign jalur dipilih pengguna lewat `/jalur` atau Pengaturan.
 
 ### Langkah Jalur Penuh
 Tiap langkah punya keluaran yang diperiksa; melewatkannya = gagal di `scan.py` (HF9-HF14) atau di pemeriksaan server. Jalur menengah memakai langkah yang sama dengan riset (langkah 2) yang diringankan.

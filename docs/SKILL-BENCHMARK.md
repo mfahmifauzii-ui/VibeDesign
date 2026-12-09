@@ -84,4 +84,10 @@ Perkiraan dampak bila 1-6 selesai: K2 5 -> 8, K4 6 -> 8, K5 6 -> 8, K1 7 -> 8, t
 ## Status (2026-12-09)
 - #1 Tier Sinematik: **selesai**. 9 preset bersumber di motion.csv, tier `cinematic` di motion-sets.csv (per slug: hotel mewah, villa, wedding, fesyen, agensi kreatif/branding, museum), `search.py --motion-tier cinematic`.
 - #2 scenes.csv: **selesai**. 5 adegan teramati (Casa Momo, White Desert), `--domain scene`, dicetak di MASTER.md bagian 9 untuk tier cinematic. `observe.py` mencatat adegan sticky (tinggi, gambar, jumlah elemen scrub), View Transitions, dan teks per huruf. Uji Casa Momo: 1 stage 5vh, 8 gambar, 13 elemen scrub.
-- #3-#8: belum.
+- #3 Jalur flagship: **selesai**. `--jalur flagship` (search.py, server, Settings, /jalur); HF12 menuntut >= 1 kompetitor + >= 2 `### Referensi N:` teramati dengan baris Adegan.
+- #4 HF16: **selesai**. `data-scene` + gerak terikat scroll, gambar pertama tidak lazy, video ber-poster, gambar <= 600 KB, video <= 6 MB. Belum: ukur LCP/CLS di browser (Lighthouse tidak dipakai).
+- #5 Aset: **selesai**. `assets.py cutout` (latar polos -> transparan), `treat` (perlakuan seragam + anggaran), `video` (MP4/WebM/poster).
+- #6 Rubrik Awwwards: **selesai**. critique.md + `observe.py --video` membuat `scroll-sheet.png` (16 frame) untuk menilai motion.
+- #7 Font display: **selesai**. 15 font Fontshare (lisensi ITF FFL) di `display-fonts.csv`, `--domain display`, Serif-policy tetap berlaku.
+- #8 Revisi ringan: **selesai**. Prompt revisi tidak mengulang skill trace/riset; revisi flagship menilai ulang rubrik.
+- Belum diuji: satu build flagship utuh oleh brain dari brief sampai rubrik. Itu ukuran sebenarnya apakah skor naik.
