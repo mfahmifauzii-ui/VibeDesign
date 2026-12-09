@@ -10,6 +10,7 @@ Per URL it writes research/<slug>/ with:
                   hover diffs), status
   observed.md     human-readable summary to paste into RESEARCH.md under the competitor block
   scroll.webm     (only with --video) 1280 scroll recording to study micro-animation
+  scroll-sheet.png (with --video + ffmpeg) 4x4 frames of that recording, 0.5 s apart: look at it to judge motion
 
 Honesty rules: a site that does not load gets status "blocked" and exit code 2 for that URL; never invent data.
 RESEARCH.md may only say `Source level: observed` for a competitor when `Evidence: <this folder>` points to a
@@ -239,6 +240,10 @@ def observe(url, out_root, want_video, hover_n, timeout_ms):
             vids = list((d / "_vid").glob("*.webm")) if want_video else []
             if vids:
                 shutil.move(str(vids[0]), d / "scroll.webm")
+                ff = shutil.which("ffmpeg")
+                if ff:  # contact sheet: motion becomes something a model can look at (1 frame / 0.5 s)
+                    import subprocess
+                    subprocess.run([ff, "-y", "-loglevel", "error", "-i", str(d / "scroll.webm"), "-vf", "fps=2,scale=480:-1,tile=4x4", "-frames:v", "1", str(d / "scroll-sheet.png")])
                 shutil.rmtree(d / "_vid", ignore_errors=True)
             # --- mobile
             mctx = b.new_context(viewport={"width": 390, "height": 844}, device_scale_factor=2, is_mobile=True, has_touch=True, locale="id-ID")

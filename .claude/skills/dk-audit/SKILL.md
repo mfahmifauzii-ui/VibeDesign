@@ -62,6 +62,9 @@ HF yang TRUE membatasi kriterianya di 0 (HF1/2->6, HF3->3, HF5/7->12, HF6->10). 
 ## Putaran kritik visual (wajib, >= 1)
 Baca `references/critique.md`. Versi singkat: jalankan tastecheck.py, **buka screenshot sebagai gambar dan lihat**, nilai K1 Hierarki, K2 Kontras ukuran, K3 Kepadatan + ritme, K4 Kekhasan (signature), K5 Aset + kedalaman, K6 Rasa akhir (masing-masing 0/1/2), tulis 3 perbaikan berdampak terbesar, terapkan, foto ulang, nilai ulang. Laporkan skor sebelum/sesudah.
 
+## Rubrik Awwwards (jalur flagship)
+Setelah gerbang lain lolos: `observe.py <landing.html> --video --out <proyek>/audit-observe`, lihat `scroll-sheet.png` + screenshot, nilai Design 40 / Usability 30 / Creativity 20 / Content 10 (`references/critique.md`). Lulus flagship = >= 7,5 dan tidak ada kriteria < 6.
+
 ## Format laporan
 Hard-Fail: HF1 FALSE, HF3 FALSE, HF5 FALSE (shot --click 0 DEAD), HF7 FALSE (ketik 1000000 -> 1.000.000; dialog konfirmasi menampilkan total) ...
 Rubrik: 1=1, 2=1, 3=1, ... jumlah 11/12 = 9,2/10
