@@ -38,6 +38,7 @@ python3 SKILLS/dk-audit/scripts/diversity.py projA/landing.html projB/landing.ht
 | HF12 | RESEARCH.md tidak ada, belum diisi, atau kompetitor bertingkat sumber valid kurang dari 3 (jalur menengah: 1) | scan.py HF12 |
 | HF13 | MASTER.md bagian 2 punya kurang dari 3 baris `Keputusan konten/layout/motion: ... <- bukti: ...` (jalur menengah: 1) | scan.py HF13 |
 | HF14 | Kurang dari 2 gambar nyata (`<img>`, `<video>`, background url; jalur menengah: 1), path gambar rusak, atau `<img>` tanpa alt; dibebaskan hanya oleh `Foto: tidak diperlukan - <alasan>` di MASTER.md bagian 8 | scan.py HF14; `assets.py check` |
+| HF16 | Jalur flagship: tidak ada `data-scene` + gerak terikat scroll (ScrollTrigger scrub, Motion `scroll()`, `animation-timeline`, sticky stage), gambar pertama `loading=lazy`, `<video>` tanpa poster, gambar lokal > 600 KB atau video > 6 MB | scan.py HF16; lalu `observe.py` ke halaman sendiri dan bandingkan baris 'Adegan scroll' dengan referensi |
 
 Laporkan tiap HF sebagai TRUE / FALSE / UNVERIFIED dengan file:line atau apa yang diklik. Data contoh mockup (angka, ulasan, nomor BPOM/NIB/halal) boleh bila diberi label "contoh" di dekatnya atau satu catatan "data contoh" yang terlihat.
 

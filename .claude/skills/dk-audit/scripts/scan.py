@@ -724,6 +724,8 @@ class Scan:
             self.add("HF11", first, 1, "tidak ada elemen data-signature (Signature Visual wajib, tampil di layar pertama)")
         rs = m.parent / "RESEARCH.md"
         mt = m.read_text(encoding="utf-8", errors="ignore")
+        if re.search(r"^- Jalur:\s*flagship", mt, re.M):
+            self.flagship_gate(texts, first)
         if re.search(r"^- Research status:\s*skipped-by-user", mt, re.M):
             return
         # Jalur menengah: riset ringan (>= 1 kompetitor bertingkat sumber, tanpa bukti observe.py),
@@ -857,6 +859,34 @@ class Scan:
         need = 1 if getattr(self, "menengah", False) else 3
         if len(dec) < need:
             self.add("HF13", m, 1, f"MASTER.md bagian 2 hanya punya {len(dec)} (min {need}) 'Keputusan ... <- bukti: ...' (konten, layout, motion; tiap baris menyebut kompetitor/URL sumbernya)")
+
+    # ---------- HF16 (jalur flagship): a scroll scene must exist and heavy media must stay within budget.
+    IMG_MAX, VID_MAX = 600_000, 6_000_000
+
+    def flagship_gate(self, texts, first):
+        allt = "\n".join(t for _, t in texts)
+        pages = [(f, t) for f, t in texts if f.suffix.lower() in HTML_EXT]
+        if not re.search(r"data-scene\s*=", allt):
+            self.add("HF16", first, 1, "jalur flagship tanpa adegan scroll: beri elemen adegan atribut data-scene=\"<id dari scenes.csv atau referensi>\" (sticky stage / scrub)")
+        if not re.search(r"scrub\s*:|animation-timeline\s*:|ScrollTrigger|(?<![\w.])scroll\s*\(|position\s*:\s*sticky", allt):
+            self.add("HF16", first, 1, "tidak ada gerak terikat scroll (ScrollTrigger scrub, Motion scroll(), animation-timeline, atau sticky stage)")
+        ln = lambda t, i: t[:i].count("\n") + 1
+        for f, t in pages:
+            first_img = re.search(r"<img\b[^>]*>", t, re.I)
+            if first_img and re.search(r"loading=[\"']?lazy", first_img.group(0), re.I):
+                self.add("HF16", f, ln(t, first_img.start()), "gambar pertama (calon LCP) memakai loading=lazy: hapus lazy, beri fetchpriority=high")
+            for v in re.finditer(r"<video\b[^>]*>", t, re.I):
+                if "poster=" not in v.group(0).lower():
+                    self.add("HF16", f, ln(t, v.start()), "<video> tanpa poster: layar kosong sampai video dimuat")
+            for mm in re.finditer(r"""(?:src|poster)=["']([^"'#?]+)""", t, re.I):
+                src = mm.group(1)
+                if src.startswith(("http", "data:", "//")):
+                    continue
+                fp = f.parent / src
+                if fp.is_file():
+                    size, lim = fp.stat().st_size, self.VID_MAX if fp.suffix.lower() in (".mp4", ".webm", ".mov") else self.IMG_MAX
+                    if size > lim:
+                        self.add("HF16", f, ln(t, mm.start()), f"{src} {size // 1000} KB > {lim // 1000} KB: kompres (WebP/AVIF q70-80 lebar <= 2400px; video H.264/WebM tanpa audio)")
 
     def visual_gate(self, m, texts, first):
         mt = m.read_text(encoding="utf-8", errors="ignore")
@@ -1004,6 +1034,7 @@ HF_NAMES = {
     "HF13": "Layout/konten tidak diturunkan dari riset (v17)",
     "HF14": "Halaman tanpa gambar nyata / gambar rusak (v17)",
     "HF15": "Industri tidak berasal dari riset / kompetitor bukan sejenis (v17.1)",
+    "HF16": "Jalur flagship: tanpa adegan scroll (data-scene + gerak terikat scroll) atau media melebihi anggaran",
 }
 AI_NAMES = {"W1": "Kata klise AI di copy", "W2": "Teks bergradasi", "W3": "Blob/orb buram sebagai dekorasi", "W4": "Glassmorphism di mana-mana",
             "W5": "Eyebrow/pill di atas hampir semua judul", "W6": "Pita angka bulat ber-plus (100+, 99%)", "W7": "Kotak ikon berulang",

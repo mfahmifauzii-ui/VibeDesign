@@ -581,6 +581,11 @@ with tempfile.TemporaryDirectory() as tmp:
     ref = lambda n, ev: f"\n### Referensi {n}: R{n}\n- Source level: observed\n- Evidence: research/{ev}\n- Motion & micro-animation: scrub\n- Adegan: sticky stage 5vh, scrub 13\n"
     (proj / "RESEARCH.md").write_text(rt + ref(1, "a") + ref(2, "b"), encoding="utf-8")
     check("HF12" not in scan(), "jalur flagship: HF12 passes with 1+ competitor and 2 observed references")
+    check("HF16" in scan(), "jalur flagship: HF16 fires on a page without a scroll scene")
+    page.write_text(page.read_text(encoding="utf-8").replace("<p>Teks</p>", '<section data-scene="scene-cutout-stage" style="height:400vh"><div style="position:sticky;top:0">x</div></section>'), encoding="utf-8")
+    check("HF16" not in scan(), "jalur flagship: HF16 passes with data-scene + sticky stage")
+    (page.parent / "f2.png").write_bytes(b"\x89PNG" + b"0" * 700_000)
+    check("HF16" in scan(), "jalur flagship: HF16 fires on an image over the 600 KB budget")
 
 print(f"\n{len(fails)} failure(s)")
 sys.exit(1 if fails else 0)
