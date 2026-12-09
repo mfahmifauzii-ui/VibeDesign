@@ -48,11 +48,12 @@ DOMAINS = {
     "object":     ("dk-style", "objects.csv", ["category", "objects", "pattern", "texture", "photo_placeholder"]),
     "motionset":  ("dk-motion-charts-icons", "motion-sets.csv", ["tier", "role", "keywords", "ids", "note"]),
     "scene":      ("dk-motion-charts-icons", "scenes.csv", ["id", "name", "layers", "timeline", "fits"]),
+    "displayfont": ("dk-typography", "display-fonts.csv", ["family", "class", "role", "tone", "best_for"]),
     # v17: imported from ui-ux-pro-max (MIT) by dk-core/scripts/import_upm.py
     "react":      ("dk-stack", "react-performance.csv", ["No", "Category", "Issue", "Keywords", "Description", "Do", "Don't"]),
     "web":        ("dk-stack", "app-interface.csv", ["No", "Category", "Issue", "Keywords", "Platform", "Description", "Do", "Don't"]),
 }
-ALIASES = {"gsap": "motion", "icon": "icons", "font": "fonts", "all-fonts": "fontsall", "colors": "color", "products": "product", "styles": "style", "charts": "chart", "stacks": "stack", "lp": "landing", "landing-page": "landing", "palettes": "palette", "voices": "voice", "type-voice": "voice", "font-context": "fontcontext", "segment": "fontcontext", "recipes": "recipe", "objects": "object", "motion-sets": "motionset", "scenes": "scene", "react-performance": "react", "app-interface": "web", "app": "web"}
+ALIASES = {"gsap": "motion", "icon": "icons", "font": "fonts", "all-fonts": "fontsall", "colors": "color", "products": "product", "styles": "style", "charts": "chart", "stacks": "stack", "lp": "landing", "landing-page": "landing", "palettes": "palette", "voices": "voice", "type-voice": "voice", "font-context": "fontcontext", "segment": "fontcontext", "recipes": "recipe", "objects": "object", "motion-sets": "motionset", "scenes": "scene", "display": "displayfont", "fontshare": "displayfont", "react-performance": "react", "app-interface": "web", "app": "web"}
 DIRECTIONS = ["aman", "beda", "berani"]
 
 

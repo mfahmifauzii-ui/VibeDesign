@@ -672,6 +672,11 @@ class Scan:
                 gf = {r["family"].lower(): r for r in _csv.DictReader(fh)}
         except OSError:
             return
+        try:  # Fontshare display fonts: serif ones obey the same Serif-policy
+            with open(Path(__file__).resolve().parent.parent.parent / "dk-typography" / "data" / "display-fonts.csv", newline="", encoding="utf-8") as fh:
+                gf.update({r["family"].lower(): {**r, "class": "serif-display" if r["class"] == "serif" else "sans"} for r in _csv.DictReader(fh)})
+        except OSError:
+            pass
         heads = []
         for f, r in self.css_rules:
             if not re.search(r"(^|[\s,>])(h1|h2|h3)\b|display|hero|heading|title|headline", r["sel"], re.I):

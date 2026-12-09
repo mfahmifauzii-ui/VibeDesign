@@ -518,6 +518,9 @@ cine = [k for r in msets if r["tier"] == "cinematic" and r["role"] == "tier" for
 slugs = {pr["slug"]: pr for pr in rows["product"]}
 bad_ci = [k for k in cine if k not in slugs or not S.pick_motion(slugs[k], 1)["scenes"]]
 check(cine and not bad_ci, f"cinematic tier slugs exist and get scenes ({', '.join(bad_ci) or len(cine)})")
+dfs = list(csv.DictReader(open(SKILLS / "dk-typography" / "data" / "display-fonts.csv", encoding="utf-8")))
+bad_df = [r["family"] for r in dfs if r["class"] not in ("serif", "sans") or f"f[]={r['slug']}@" not in r["css_import"] or not r["license"]]
+check(dfs and not bad_df, f"display-fonts.csv: class serif|sans, Fontshare css_import per slug, licence noted ({', '.join(bad_df) or len(dfs)})")
 objs = {r["category"] for r in csv.DictReader(open(SKILLS / "dk-style" / "data" / "objects.csv", encoding="utf-8"))}
 check(set(cats) <= objs, f"objects.csv covers every product category ({', '.join(sorted(set(cats) - objs)) or 'ok'})")
 badst = [r["id"] for r in rows["style"] if r.get("status") == "active" and (not re.match(r"^\d+-\d+px$", r["radius"]) or r["shadow"].strip().lower() in ("", "per css_cues"))]
