@@ -729,6 +729,8 @@ class Scan:
         # Jalur menengah: riset ringan (>= 1 kompetitor bertingkat sumber, tanpa bukti observe.py),
         # >= 1 keputusan ber-bukti, >= 1 gambar nyata. Gerbang anti-monoton HF9-HF11 tetap sama.
         self.menengah = bool(re.search(r"^- Jalur:\s*menengah", mt, re.M))
+        # Jalur flagship: kompetitor + referensi rasa lintas industri (### Referensi N:), keduanya diamati observe.py.
+        self.flagship = bool(re.search(r"^- Jalur:\s*flagship", mt, re.M))
         need = 1 if self.menengah else 3
         if not rs.is_file():
             self.add("HF12", m, 1, "RESEARCH.md tidak ada (riset kompetitor dk-competitor wajib, >= 3 kompetitor)")
@@ -778,7 +780,7 @@ class Scan:
         if not rs.is_file() or not kw:
             return
         rt = rs.read_text(encoding="utf-8", errors="ignore")
-        need = 1 if self.menengah else 2
+        need = 1 if self.menengah or self.flagship else 2
         direct = 0
         for b in re.split(r"(?m)^###\s+Kompetitor\s*\d*[:\s]", rt)[1:]:
             name = b.splitlines()[0].strip()[:50] if b.strip() else "?"
@@ -806,9 +808,10 @@ class Scan:
             self.add("HF15", rs, 1, f"hanya {direct} kompetitor 'langsung' yang diamati dan relevan (min {need}). Direktori/agregator/artikel boleh jadi konteks, tidak dihitung")
 
     def research_evidence(self, rs, rt):
-        blocks = re.split(r"(?m)^###\s+Kompetitor\s*\d*[:\s]", rt)[1:]
-        ok = 0
-        for b in blocks:
+        parts = re.split(r"(?m)^###\s+(Kompetitor|Referensi)\s*\d*[:\s]", rt)
+        blocks = list(zip(parts[1::2], parts[2::2]))
+        ok = refs = 0
+        for kind, b in blocks:
             name = b.splitlines()[0].strip()[:50] if b.strip() else "?"
             lvl = re.search(r"Source level:\s*(observed|user-provided|memory-unverified)", b)
             if not lvl:
@@ -833,10 +836,19 @@ class Scan:
                 if not re.search(r"^- Motion & micro-animation:\s*\S", b, re.M) or re.search(r"^- Motion & micro-animation:\s*\(isi", b, re.M):
                     self.add("HF12", rs, 1, f"{name}: baris 'Motion & micro-animation' belum diisi dari observed.md")
                     continue
+                if kind == "Referensi":
+                    if not re.search(r"^- Adegan:\s*[^(\s]", b, re.M):
+                        self.add("HF12", rs, 1, f"{name}: referensi tanpa baris 'Adegan:' (salin bagian 'Adegan scroll' observed.md + apa yang dipinjam)")
+                        continue
+                    refs += 1
+                    continue
                 ok += 1
             elif not re.search(r"Blocked-reason:\s*\S", b):
                 self.add("HF12", rs, 1, f"{name}: bukan observed dan tanpa 'Blocked-reason:' (kenapa situs tidak dibuka? tulis pesan error nyata)")
-        if ok < 2:
+        if getattr(self, "flagship", False):
+            if ok < 1 or refs < 2:
+                self.add("HF12", rs, 1, f"jalur flagship: {ok} kompetitor dan {refs} referensi rasa observed (min 1 kompetitor + 2 '### Referensi N:' dengan Evidence dan baris 'Adegan:')")
+        elif ok < 2:
             self.add("HF12", rs, 1, f"hanya {ok} kompetitor observed dengan bukti (min 2 dari 3). Jalankan observe.py; bila semua situs diblokir, tulis Blocked-reason di tiap kompetitor dan Research status: memory-unverified")
 
     def research_decisions(self, m):

@@ -574,6 +574,13 @@ with tempfile.TemporaryDirectory() as tmp:
     check("HF12" in scan(), "HF12 fires when an 'observed' competitor points at a missing evidence folder")
     (proj / "RESEARCH.md").write_text(rt, encoding="utf-8"); page.write_text(page.read_text(encoding="utf-8").replace('<img src="f1.png" alt="a"><img src="f2.png" alt="b">', ""), encoding="utf-8")
     check("HF14" in scan(), "HF14 fires on a page without real images")
+    # jalur flagship: competitors alone are not enough; 2 observed taste references with an 'Adegan:' line are
+    page.write_text(page.read_text(encoding="utf-8").replace("<p>Teks</p>", '<p>Teks</p><img src="f1.png" alt="a"><img src="f2.png" alt="b">'), encoding="utf-8")
+    (proj / "MASTER.md").write_text(re.sub(r"(?m)^- Jalur: \w+", "- Jalur: flagship", (proj / "MASTER.md").read_text(encoding="utf-8")), encoding="utf-8")
+    check("HF12" in scan(), "jalur flagship: HF12 fires without observed taste references")
+    ref = lambda n, ev: f"\n### Referensi {n}: R{n}\n- Source level: observed\n- Evidence: research/{ev}\n- Motion & micro-animation: scrub\n- Adegan: sticky stage 5vh, scrub 13\n"
+    (proj / "RESEARCH.md").write_text(rt + ref(1, "a") + ref(2, "b"), encoding="utf-8")
+    check("HF12" not in scan(), "jalur flagship: HF12 passes with 1+ competitor and 2 observed references")
 
 print(f"\n{len(fails)} failure(s)")
 sys.exit(1 if fails else 0)

@@ -69,7 +69,8 @@ assert.match((await act("brain.set", { effort: "ultra" })).error, /Effort/);
 assert.match((await act("brain.set", { model: "model dengan spasi" })).error, /tidak valid/);
 assert.equal((await act("brain.set", { jalur: "menengah" })).data.jalur, "menengah");
 assert.match((await act("brain.set", { jalur: "kilat" })).error, /Jalur/);
-assert.equal((await act("brain.set", { jalur: "penuh" })).data.jalur, "penuh");
+assert.equal((await act("brain.set", { jalur: "penuh" })).data.jalur, "penuh");
+
 // --- gambar AI (Cloudflare): banyak akun berurutan, token tidak dikirim balik, estimasi Neurons
 const im0 = (await act("image.get")).data;
 assert.deepEqual(im0.accounts, []); assert.equal(im0.steps, 1); assert.equal(im0.failover, true);
@@ -114,6 +115,10 @@ for (const id of sk) assert.ok(full.includes(id), `skill ${id} tidak disebut di 
 for (const w of ["RESEARCH.md", "WebSearch", "MOTION WAJIB", "motion.dev", "Lenis", "prefers-reduced-motion", "HF9", "data-signature", "tastecheck.py", "sitescan.py"]) assert.ok(full.includes(w), `prompt build tidak memuat ${w}`);
 assert.ok(systemPrompt(sk, "workspace/p", false, false).includes("REVISI"));
 const mid = systemPrompt(sk, "workspace/p", false, true, "menengah");
+const flag = systemPrompt(sk, "workspace/p", false, true, "flagship");
+assert.ok(flag.includes("JALUR FLAGSHIP") && flag.includes("--jalur flagship") && flag.includes("JALUR PENUH") && !full.includes("JALUR FLAGSHIP"), "prompt jalur flagship salah");
+assert.equal((await act("brain.set", { jalur: "flagship" })).data.jalur, "flagship");
+assert.equal((await act("brain.set", { jalur: "penuh" })).data.jalur, "penuh");
 assert.ok(mid.includes("JALUR MENENGAH") && mid.includes("--jalur menengah") && !mid.includes("observe.py URL1"), "prompt jalur menengah salah");
 for (const w of ["data-signature", "prefers-reduced-motion", "scan.py"]) assert.ok(mid.includes(w), `prompt menengah tidak memuat ${w}`);
 assert.ok(REQUIRED_SKILLS_MENENGAH.length < REQUIRED_SKILLS.length && !REQUIRED_SKILLS_MENENGAH.includes("dk-competitor"));

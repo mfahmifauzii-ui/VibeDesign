@@ -925,7 +925,7 @@ def main():
     ap.add_argument("--force", action="store_true", help="overwrite existing persisted files - ONLY with explicit user approval")
     ap.add_argument("--palette", default=None, help="v14: palette archetype id from dk-style/data/palettes.csv, or 'industry' for the product palette (default: seed-picked archetype)")
     ap.add_argument("--voice", default=None, help="v14: type voice id from dk-typography/data/voices.csv, or 'industry' for the product font_mood (default: seed-picked voice)")
-    ap.add_argument("--jalur", choices=["penuh", "menengah"], default="penuh", help="penuh: riset 3 kompetitor ber-bukti; menengah: riset ringan, gerbang anti-monoton tetap (scan.py membaca baris Jalur di MASTER.md)")
+    ap.add_argument("--jalur", choices=["penuh", "menengah", "flagship"], default="penuh", help="penuh: riset 3 kompetitor ber-bukti; menengah: riset ringan, gerbang anti-monoton tetap; flagship: kompetitor + referensi rasa lintas industri, motion tier cinematic + adegan scroll wajib (scan.py membaca baris Jalur di MASTER.md)")
     ap.add_argument("--motion-tier", choices=["subtle", "standard", "complex", "cinematic"], default=None, help="ganti tier motion dari produk; cinematic = adegan scroll dari scenes.csv (GSAP/ScrollTrigger/Lenis)")
     ap.add_argument("--revamp", action="store_true", help="v15: mark MASTER.md Mode: revamp even without --brand (old colours unknown)")
     ap.add_argument("--brand", default=None, help="v15 revamp: sitescan site.json or '#primary,#accent,#bg,#text'; palette follows the existing brand")
@@ -1027,7 +1027,7 @@ def main():
         vo = {"id": w["id"], "name": w["name"], "voice": w.get("class"), "heading_font": w["heading"], "body_font": w["body"],
               "mono_font": w.get("mono") or "IBM Plex Mono", "notes": "dari FONT-DECISION", "css_import": w.get("css_import") or css_import_for(w["heading"], w["body"], w.get("mono") or "IBM Plex Mono")}
     ds["font_decision"] = font
-    ds["recipes"], ds["motion"], ds["ux"], ds["objects"] = pick_recipes(p, vseed, (ds.get("industry") or {}).get("recipes")), pick_motion(p, vseed, a.motion_tier), pick_ux(p), pick_objects(p)
+    ds["recipes"], ds["motion"], ds["ux"], ds["objects"] = pick_recipes(p, vseed, (ds.get("industry") or {}).get("recipes")), pick_motion(p, vseed, a.motion_tier or ("cinematic" if a.jalur == "flagship" else None)), pick_ux(p), pick_objects(p)
     ds["revamp"] = a.revamp
     ds["jalur"] = a.jalur
     ds["industry_color"], ds["industry_typography"] = ds["color"], ds["typography"]

@@ -41,6 +41,8 @@ python3 SKILLS/dk-audit/scripts/diversity.py projA/landing.html projB/landing.ht
 
 Laporkan tiap HF sebagai TRUE / FALSE / UNVERIFIED dengan file:line atau apa yang diklik. Data contoh mockup (angka, ulasan, nomor BPOM/NIB/halal) boleh bila diberi label "contoh" di dekatnya atau satu catatan "data contoh" yang terlihat.
 
+Jalur flagship: HF12 menuntut >= 1 kompetitor observed + >= 2 blok `### Referensi N:` observed (Evidence + `Motion & micro-animation` + `- Adegan:`); HF15 cukup 1 kompetitor langsung.
+
 Jalur penuh: HF12 juga gagal bila kurang dari 2 kompetitor berstatus `observed` dengan folder `Evidence:` (evidence.json status ok + screenshot) atau RESEARCH.md punya < 3 keluhan pengguna bersumber. HF9-HF14 hanya berlaku untuk halaman yang dibangun lewat pipeline (MASTER.md di dalam `design-system/<slug>/`); baris `- Jalur: menengah` di MASTER.md menurunkan ambang HF12-HF14 seperti di tabel.
 
 Peringatan teks proses: W14 menandai kata seperti benchmark, kompetitor, source level, signature visual, hard-fail yang tampil sebagai teks halaman. Itu catatan riset/skill, bukan copy untuk pengunjung; pindahkan ke RESEARCH.md/MASTER.md (kata "benchmark" yang memang bermakna produk, mis. uji performa, boleh dipertahankan dengan alasan).

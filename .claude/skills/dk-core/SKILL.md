@@ -17,13 +17,13 @@ Tujuan: halaman yang benar DAN mudah diingat. Data (palet, font, alasan industri
 6. Revamp: bila situs/aplikasi lama ada (URL, halaman tersimpan, screenshot), jalankan **dk-revamp dulu**: ambil konten, warna, logo, dan font, lalu `--brand` supaya palet mengikuti brand. Jangan mendesain revamp dari teks brief saja.
 
 ## Pilih jalur
-| | Ringkas | Menengah | Penuh |
-|---|---|---|---|
-| Kapan | 1 layar / 1 komponen / 1 pertanyaan, tanpa brand baru | 1 landing page atau beberapa layar; waktu/biaya terbatas; browser tidak tersedia | Produk/brand baru, halaman multi-section penting, aplikasi multi-layar, design system |
-| Skill wajib | baca MASTER.md bila ada, maks 2 pencarian | dk-core, dk-industry, dk-style, dk-typography, dk-ux, dk-motion-charts-icons, dk-audit | semua 10 skill (+ dk-revamp) |
-| Riset | tidak ada | 1-2 kompetitor (WebSearch/WebFetch/sitescan), tanpa observe.py | >= 3 kompetitor, >= 2 diamati dengan observe.py |
-| Gerbang scan.py | Hard-Fail HF1-HF8 + 1 putaran kritik | HF1-HF11 penuh; HF12 >= 1 kompetitor, HF13 >= 1 keputusan, HF14 >= 1 gambar | HF1-HF14 penuh |
-| search.py | `--domain ...` | `--design-system ... --jalur menengah` | `--design-system ...` (default `--jalur penuh`) |
+| | Ringkas | Menengah | Penuh | Flagship |
+|---|---|---|---|---|
+| Kapan | 1 layar / 1 komponen / 1 pertanyaan, tanpa brand baru | 1 landing page atau beberapa layar; waktu/biaya terbatas; browser tidak tersedia | Produk/brand baru, halaman multi-section penting, aplikasi multi-layar, design system | Situs yang harus terasa kelas Awwwards (hotel/villa mewah, fesyen, agensi, peluncuran); pengguna memberi referensi rasa |
+| Skill wajib | baca MASTER.md bila ada, maks 2 pencarian | dk-core, dk-industry, dk-style, dk-typography, dk-ux, dk-motion-charts-icons, dk-audit | semua 10 skill (+ dk-revamp) | sama dengan penuh |
+| Riset | tidak ada | 1-2 kompetitor (WebSearch/WebFetch/sitescan), tanpa observe.py | >= 3 kompetitor, >= 2 diamati dengan observe.py | >= 1 kompetitor langsung + >= 2 `### Referensi N:` lintas industri, semua observe.py, tiap referensi punya baris `- Adegan:` |
+| Gerbang scan.py | Hard-Fail HF1-HF8 + 1 putaran kritik | HF1-HF11 penuh; HF12 >= 1 kompetitor, HF13 >= 1 keputusan, HF14 >= 1 gambar | HF1-HF14 penuh | HF1-HF15 dengan HF12 versi flagship, HF15 >= 1 langsung |
+| search.py | `--domain ...` | `--design-system ... --jalur menengah` | `--design-system ...` (default `--jalur penuh`) | `--design-system ... --jalur flagship` (motion tier cinematic + kandidat adegan scenes.csv) |
 
 Sebutkan jalur yang dipakai di jawaban. Jalur menengah tetap menuntut Signature Visual, motion, dan ritme yang tidak monoton: yang dipangkas hanya kedalaman riset. Di aplikasi VibeDesign jalur dipilih pengguna lewat `/jalur` atau Pengaturan.
 

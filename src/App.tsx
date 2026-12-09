@@ -16,7 +16,7 @@ const EFFORT_HINT: Record<string,string> = { low:"Cepat dan hemat", medium:"Seim
 const SLASH_COMMANDS = [
   { name:"model", desc:"Ganti model Claude" },
   { name:"effort", desc:"Ganti tingkat effort/berpikir" },
-  { name:"jalur", desc:"Jalur build: penuh atau menengah (riset ringan)" },
+  { name:"jalur", desc:"Jalur build: penuh, menengah (riset ringan), atau flagship (sinematik)" },
   { name:"new", desc:"Mulai sesi baru (lupakan konteks chat)" },
   { name:"usage", desc:"Pemakaian token & biaya (hari ini, 7 hari, 30 hari)" },
   { name:"help", desc:"Daftar perintah" },
@@ -96,7 +96,7 @@ function Workspace({projectId, onHome}:{projectId:string; onHome:()=>void}){
       return (brain?.efforts||["low","medium","high","xhigh","max"]).filter(e=>!arg||e.startsWith(arg)).map(e=>({ key:e, title:e, desc:EFFORT_HINT[e]||"", active: brain?.effort===e, run:()=>{ done(); applyBrain({effort:e}); } }));
     }
     if(hasArg && cmd==="jalur"){
-      return (brain?.jalurs||["penuh","menengah"]).filter(j=>!arg||j.startsWith(arg)).map(j=>({ key:j, title:j, desc:JALUR_HINT[j]||"", active: (brain?.jalur||"penuh")===j, run:()=>{ done(); applyBrain({jalur:j}); } }));
+      return (brain?.jalurs||["penuh","menengah","flagship"]).filter(j=>!arg||j.startsWith(arg)).map(j=>({ key:j, title:j, desc:JALUR_HINT[j]||"", active: (brain?.jalur||"penuh")===j, run:()=>{ done(); applyBrain({jalur:j}); } }));
     }
     if(hasArg) return [];
     return SLASH_COMMANDS.filter(c=>c.name.startsWith(cmd)).map(c=>({ key:c.name, title:`/${c.name}`, desc:c.desc, run:()=>{
@@ -109,7 +109,7 @@ function Workspace({projectId, onHome}:{projectId:string; onHome:()=>void}){
   async function runSlash(text:string){
     const [cmd, ...rest] = text.slice(1).trim().split(/\s+/); const arg = rest.join(" ");
     if(cmd==="new"){ resetNext.current = true; showToast("Sesi baru. Prompt berikutnya mulai tanpa konteks lama."); return; }
-    if(cmd==="help"){ const now=nowTime(); setMessages(prev=>[...prev,{id:`h-${Date.now()}`, role:"ai", time:now, text:"Perintah: /model [nama], /effort [low|medium|high|xhigh|max], /jalur [penuh|menengah], /new, /usage, /help. Ketik / untuk daftar pilihan."}]); return; }
+    if(cmd==="help"){ const now=nowTime(); setMessages(prev=>[...prev,{id:`h-${Date.now()}`, role:"ai", time:now, text:"Perintah: /model [nama], /effort [low|medium|high|xhigh|max], /jalur [penuh|menengah|flagship], /new, /usage, /help. Ketik / untuk daftar pilihan."}]); return; }
     if(cmd==="usage"){
       let text:string;
       try{

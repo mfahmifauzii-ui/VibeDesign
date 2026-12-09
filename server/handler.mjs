@@ -215,7 +215,7 @@ function zipDir(root) {
 const BRAIN_FILE = path.join(WORKSPACE, ".harness", "brain.json");
 const EFFORTS = ["low", "medium", "high", "xhigh", "max"];
 const MODEL_RE = /^[\w.:-]{1,80}$/;
-const JALURS = ["penuh", "menengah"];
+const JALURS = ["penuh", "menengah", "flagship"];
 const DEFAULT_BRAIN = { claudeModel: "claude-sonnet-5-5", effort: "medium", jalur: "penuh" };
 const readJson = (f, d) => { try { return { ...d, ...JSON.parse(fs.readFileSync(f, "utf8")) }; } catch { return { ...d }; } };
 const loadBrain = () => readJson(BRAIN_FILE, DEFAULT_BRAIN);
@@ -511,7 +511,7 @@ const requiredReads = (jalur) => (jalur === "menengah" ? REQUIRED_READS_MENENGAH
 const allowedFor = (P, dir, grill = false) => {
   const research = ["Read", "Glob", "Grep", "Skill", "WebSearch", "WebFetch", PY(".claude/skills/dk-revamp/scripts/sitescan.py"), PY(".claude/skills/dk-core/scripts/search.py"), PY(".claude/skills/dk-typography/scripts/fontpick.py")];
   if (grill) return research; // grill hanya membaca dan meneliti: tidak ada Write/Edit
-  return [...research, `Write(${P}/**)`, `Edit(${P}/**)`, `Write(${posixAbs(dir)}/**)`, `Edit(${posixAbs(dir)}/**)`,
+  return [...research, PY(".claude/skills/dk-competitor/scripts/observe.py"), PY(".claude/skills/dk-style/scripts/assets.py"), `Write(${P}/**)`, `Edit(${P}/**)`, `Write(${posixAbs(dir)}/**)`, `Edit(${posixAbs(dir)}/**)`,
     PY(".claude/skills/dk-audit/scripts/scan.py"), PY(".claude/skills/dk-audit/scripts/shotcheck.py"), PY(".claude/skills/dk-audit/scripts/tastecheck.py")];
 };
 
@@ -542,6 +542,7 @@ function systemPrompt(skills, P = "workspace", grill = false, firstBuild = true,
       "5. BUILD: ikuti MASTER.md bagian 2, 7, 8, 9. Signature Visual dengan data-signature di layar pertama, motion (transition, animasi masuk, prefers-reduced-motion), min 1 gambar nyata, tidak ada tiga section berbentuk sama berturut-turut.",
       `6. AUDIT: python .claude/skills/dk-audit/scripts/scan.py ${P}/landing.html --out ${P}/audit-scan.md (0 Hard-Fail) dan tastecheck.py ${P}/landing.html --out ${P}/taste. Lihat screenshot, perbaiki satu putaran.`,
     ] : firstBuild ? [
+      ...(jalur === "flagship" ? [`JALUR FLAGSHIP (build pertama, target situs kelas Awwwards). Ikuti langkah jalur penuh di bawah DENGAN perubahan berikut (perubahan ini menang bila bertentangan): (a) RISET: >= 1 kompetitor langsung + >= 2 REFERENSI RASA lintas industri yang dipilih karena motion/art direction-nya (dari pengguna atau situs kelas Awwwards), semua diamati dengan observe.py --video; tulis referensi sebagai blok "### Referensi N: Nama" di RESEARCH.md dengan Source level, Evidence, Motion & micro-animation, dan baris "- Adegan:" (salin bagian Adegan scroll dari observed.md + apa yang dipinjam). (b) DESIGN SYSTEM: tambahkan --jalur flagship (motion tier cinematic, kandidat adegan dari scenes.csv tercetak di MASTER.md bagian 9). (c) BUILD: boleh GSAP + ScrollTrigger + SplitText via ESM CDN (https://cdn.jsdelivr.net/npm/gsap@3/+esm) dan Lenis; wajib >= 1 adegan scroll (sticky stage / scrub) dari scenes.csv atau dari referensi teramati, dan adegan itu Signature Visual (data-signature + data-scene="<id scene>"). Reveal 0,9-1,4s, UI 150-300ms, reduced-motion mematikan scrub/sticky/split/Lenis. (d) AUDIT: setelah scan.py, jalankan observe.py ke landing.html sendiri dan bandingkan bagian Adegan scroll dengan referensi; tulis perbandingannya di jawaban.`] : []),
       `JALUR PENUH (build pertama). Urutan wajib, tiap langkah punya keluaran yang diperiksa otomatis oleh server dan scan.py:`,
       `0. SKILL TRACE: panggil tool Skill untuk SEMUA ini sebelum menulis halaman: ${REQUIRED_SKILLS.join(", ")} (+ dk-revamp bila ada situs lama). Baca juga referensi: dk-core/references/recipes.md, dk-style/references/assets.md, dk-audit/references/critique.md, dk-audit/references/slop-patterns.md. Server menghitung panggilan Skill dan Read-mu; yang terlewat akan kamu diminta kerjakan ulang.`,
       "1. BRIEF: nama, slug industri, platform (web/app 390), aksi utama, pengguna. Ada situs lama atau URL? Mode revamp: jalankan sitescan.py DULU (logo, warna, font, konten) dan JANGAN mendesain dari teks brief saja.",
@@ -612,7 +613,7 @@ export function chatHandler(req, res) {
     if (!reset) { try { const sid = JSON.parse(fs.readFileSync(SESSION_FILE, "utf8")).sessionId; if (UUID_RE.test(sid)) sessionId = sid; } catch {} }
     const all = listSkills(); const skills = all.filter((s) => s.on);
     const off = all.filter((s) => !s.on).map((s) => s.id);
-    const jalur = brain.jalur === "menengah" ? "menengah" : "penuh";
+    const jalur = JALURS.includes(brain.jalur) ? brain.jalur : "penuh";
     const required = requiredSkills(jalur).filter((id) => skills.some((s) => s.id === id));
     const called = new Set(), reads = new Set();
     let child = null, killed = false;
