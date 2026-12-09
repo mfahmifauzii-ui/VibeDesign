@@ -224,6 +224,31 @@ function brainView() {
   return { effort: b.effort, claudeModel: b.claudeModel, model: b.claudeModel, efforts: EFFORTS, jalur: JALURS.includes(b.jalur) ? b.jalur : "penuh", jalurs: JALURS };
 }
 
+// ---------- Gambar AI (Cloudflare Workers AI). Kunci disimpan di .env lokal (gitignore), dibaca assets.py gen. Token tidak pernah dikirim balik ke browser. ----------
+const ENV_FILE = process.env.VIBE_ENV_FILE ? path.resolve(process.env.VIBE_ENV_FILE) : path.join(process.cwd(), ".env");
+const CF_ACC_RE = /^[a-f0-9]{32}$/i, CF_TOK_RE = /^[\w-]{20,200}$/;
+export const imageNeurons = (steps) => Math.round(4 * (4.8 + 9.6 * steps)); // 1024x1024 = 4 tile 512; 4,8 per tile + 9,6 per tile per step (flux-1-schnell)
+const readEnv = () => { const m = {}; try { for (const l of fs.readFileSync(ENV_FILE, "utf8").split(/\r?\n/)) { const i = l.indexOf("="); if (i > 0 && !l.startsWith("#")) m[l.slice(0, i).trim()] = l.slice(i + 1).trim(); } } catch {} return m; };
+function writeEnv(patch) {
+  const m = { ...readEnv(), ...patch };
+  fs.mkdirSync(path.dirname(ENV_FILE), { recursive: true });
+  fs.writeFileSync(ENV_FILE, Object.entries(m).filter(([, v]) => v !== "").map(([k, v]) => `${k}=${v}`).join("\n") + "\n", { mode: 0o600 });
+}
+// Banyak akun: daftar berurutan di .env (CLOUDFLARE_ACCOUNTS = JSON satu baris). Urutan = prioritas; yang pertama dipakai dulu, sisanya cadangan bila jatah habis.
+const MAX_CF = 10;
+function readAccounts() {
+  const e = readEnv();
+  try { const a = JSON.parse(e.CLOUDFLARE_ACCOUNTS || "null"); if (Array.isArray(a)) return a.filter((x) => x && CF_ACC_RE.test(x.accountId || "") && CF_TOK_RE.test(x.token || "")).map((x) => ({ label: String(x.label || "").slice(0, 40), accountId: x.accountId, token: x.token })); } catch {}
+  if (e.CLOUDFLARE_ACCOUNT_ID && e.CLOUDFLARE_API_TOKEN) return [{ label: "Akun 1", accountId: e.CLOUDFLARE_ACCOUNT_ID, token: e.CLOUDFLARE_API_TOKEN }]; // format lama
+  return [];
+}
+const writeAccounts = (list) => writeEnv({ CLOUDFLARE_ACCOUNTS: list.length ? JSON.stringify(list) : "", CLOUDFLARE_ACCOUNT_ID: "", CLOUDFLARE_API_TOKEN: "" });
+function imageView() {
+  const e = readEnv(), steps = Math.min(8, Math.max(1, parseInt(e.CLOUDFLARE_IMAGE_STEPS, 10) || 1));
+  return { accounts: readAccounts().map((a) => ({ label: a.label, accountId: a.accountId, tokenHint: a.token.slice(-4) })), failover: e.CLOUDFLARE_FAILOVER !== "0", steps, dailyFree: 10000,
+    estimate: [1, 2, 3, 4, 5, 6, 7, 8].map((n) => ({ steps: n, neurons: imageNeurons(n), perDay: Math.floor(10000 / imageNeurons(n)) })) };
+}
+
 const cleanEnv = () => { const e = { ...process.env }; delete e.ANTHROPIC_API_KEY; delete e.ANTHROPIC_AUTH_TOKEN; return e; }; // pakai login langganan, bukan kunci API
 let loginChild = null, loginUrl = "";
 
@@ -319,6 +344,33 @@ const actions = {
     if (effort !== undefined) { if (!EFFORTS.includes(effort)) throw new Error(`Effort harus salah satu: ${EFFORTS.join(", ")}`); b.effort = effort; }
     if (model !== undefined) { if (!MODEL_RE.test(String(model))) throw new Error("Nama model tidak valid"); b.claudeModel = model; }
     fs.writeFileSync(BRAIN_FILE, JSON.stringify(b)); return brainView();
+  },
+  "image.get": () => imageView(),
+  "image.options": ({ steps, failover }) => {
+    const patch = {};
+    if (steps !== undefined) { steps = Number(steps); if (!Number.isInteger(steps) || steps < 1 || steps > 8) throw new Error("Step harus 1 sampai 8"); patch.CLOUDFLARE_IMAGE_STEPS = String(steps); }
+    if (failover !== undefined) patch.CLOUDFLARE_FAILOVER = failover ? "1" : "0";
+    writeEnv(patch); return imageView();
+  },
+  // index kosong = tambah akun baru di urutan terakhir; token boleh kosong saat mengubah (dipertahankan)
+  "image.account.save": ({ index, label, accountId, token }) => {
+    const list = readAccounts(), isNew = index === undefined || index === null;
+    accountId = String(accountId || "").trim(); token = String(token || "").trim(); label = String(label || "").trim().slice(0, 40);
+    if (!CF_ACC_RE.test(accountId)) throw new Error("Account ID harus 32 karakter heksadesimal");
+    if (isNew) { if (list.length >= MAX_CF) throw new Error(`Maksimal ${MAX_CF} akun`); if (!CF_TOK_RE.test(token)) throw new Error("Format API token tidak valid"); list.push({ label: label || `Akun ${list.length + 1}`, accountId, token }); }
+    else {
+      const a = list[index]; if (!a) throw new Error("Akun tidak ditemukan");
+      if (token && !CF_TOK_RE.test(token)) throw new Error("Format API token tidak valid");
+      list[index] = { label: label || a.label, accountId, token: token || a.token };
+    }
+    if (new Set(list.map((a) => a.accountId)).size !== list.length) throw new Error("Account ID itu sudah ada di daftar");
+    writeAccounts(list); return imageView();
+  },
+  "image.account.remove": ({ index }) => { const list = readAccounts(); if (!list[index]) throw new Error("Akun tidak ditemukan"); list.splice(index, 1); writeAccounts(list); return imageView(); },
+  "image.account.move": ({ index, dir }) => {
+    const list = readAccounts(), to = index + (dir < 0 ? -1 : 1);
+    if (!list[index] || !list[to]) throw new Error("Tidak bisa dipindah");
+    [list[index], list[to]] = [list[to], list[index]]; writeAccounts(list); return imageView();
   },
   "skills.list": () => ({ skills: listSkills() }),
   "skills.toggle": ({ id, on }) => {

@@ -623,7 +623,7 @@ function Workspace({projectId, onHome}:{projectId:string; onHome:()=>void}){
         <div role="tablist" aria-label="Bagian settings" className="grid grid-cols-3 gap-1.5 mt-4 shrink-0">{([["brain","Brain"],["api","Koneksi"],["umum","Umum"]] as const).map(([k,l])=>(<button key={k} role="tab" aria-selected={settingsTab===k} onClick={()=>setSettingsTab(k)} className={`btn btn-sm ${settingsTab===k?"btn-active":"btn-ghost"}`}>{l}</button>))}</div>
         <div className="mt-4 flex-1 min-h-0 overflow-y-auto pr-1">
         {settingsTab==="brain" && <SettingsPanel api={api} onBrain={setBrain} parts={["brain"]}/>}
-        {settingsTab==="api" && <SettingsPanel api={api} onBrain={setBrain} parts={["claude"]}/>}
+        {settingsTab==="api" && <SettingsPanel api={api} onBrain={setBrain} parts={["claude","image"]}/>}
         {settingsTab==="umum" && <>
         <div className="flex items-center gap-2"><span className="text-[12px] font-semibold">Tampilan</span><button onClick={toggleTheme} className="btn btn-ghost btn-sm ml-auto">{theme==="dark" ? <Moon size={15}/> : <Sun size={15}/>} {theme==="dark" ? "Dark" : "Light"}</button></div>
         {VOICE_ENABLED && <div className="mt-5 glass p-3">
