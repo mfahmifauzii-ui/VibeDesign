@@ -107,6 +107,25 @@ await act("files.write", { project: old.id, path: "landing.html", content: '<img
 const pv = (await act("files.preview", { project: old.id })).data.content;
 assert.equal((pv.match(/data:image\/png;base64,/g) || []).length, 2, "gambar lokal tidak disisipkan");
 assert.ok(pv.includes("https://x.test/a.png"), "gambar remote ikut diubah");
+assert.match((await act("files.write", { project: old.id, path: ".harness/project.json", content: "{}" })).error, /dilarang/, "upload tidak boleh menimpa metadata project");
+
+// --- auto-learn: Setujui Desain butuh landing.html; tanpa claude (tes) gagal rapi dan tidak mengunci brain
+assert.match((await act("learn.approve", { project: (await act("projects.create", { name: "Kosong" })).data.id })).error, /Belum ada desain/);
+assert.match((await act("learn.approve", { project: old.id })).error, /claude/i);
+assert.match((await act("learn.approve", { project: old.id })).error, /claude/i, "brain tetap terkunci setelah learn gagal");
+assert.ok(systemPrompt([...REQUIRED_SKILLS, "vibe-feedback"], "workspace/p", false, false).includes("vibe-feedback/SKILL.md"), "prompt tidak menyuruh membaca feedback pengguna");
+assert.ok(!systemPrompt(REQUIRED_SKILLS, "workspace/p", false, false).includes("vibe-feedback/SKILL.md"), "feedback dibaca walau skill dimatikan");
+
+// --- lampiran video di chat: server membuat lembar frame (dilewati bila ffmpeg tidak ada)
+{
+  const { spawnSync } = await import("node:child_process");
+  if (!spawnSync("ffmpeg", ["-version"]).error) {
+    const vid = path.join(WS, old.id, "uploads", "v.mp4"); fs.mkdirSync(path.dirname(vid), { recursive: true });
+    spawnSync("ffmpeg", ["-y", "-loglevel", "error", "-f", "lavfi", "-i", "testsrc=size=320x240:rate=10", "-t", "2", vid]);
+    const vs = (await act("files.videoSheet", { project: old.id, path: "uploads/v.mp4" })).data;
+    assert.equal(vs.path, "uploads/v-frames.png"); assert.ok(fs.existsSync(path.join(WS, old.id, vs.path)));
+  } else console.log("SKIP files.videoSheet (ffmpeg tidak ada)");
+}
 
 // --- prompt sistem: semua skill wajib, riset, motion, gerbang; grill = sistem Pocock tanpa tool tulis
 const sk = REQUIRED_SKILLS;

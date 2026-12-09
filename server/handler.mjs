@@ -15,7 +15,7 @@ fs.mkdirSync(path.dirname(STORE), { recursive: true });
 
 // ---------- Project: workspace/<id>/ berisi hasil generate + .harness/ (pesan chat, sesi brain, project.json) ----------
 const ID_RE = /^[a-z0-9][a-z0-9-]{0,47}$/;
-const PROJECT_COLLECTIONS = new Set(["designharness-messages"]); // koleksi yang disimpan per project
+const PROJECT_COLLECTIONS = new Set(["designharness-messages", "designharness-approvals"]); // koleksi yang disimpan per project
 const hdir = (d) => path.join(d, ".harness");
 function projDir(id) {
   if (!ID_RE.test(String(id))) throw new Error("Project tidak valid");
@@ -441,6 +441,18 @@ const actions = {
     const dir = projDir(project), abs = safe(dir, p); if (abs === dir) throw new Error("Path tidak valid");
     fs.mkdirSync(path.dirname(abs), { recursive: true }); fs.writeFileSync(abs, encoding === "base64" ? Buffer.from(content, "base64") : content); return { ok: true };
   },
+  // Video referensi dari chat: Claude tidak bisa menonton video, jadi server membuat lembar 12 frame yang bisa dibaca (Read).
+  "files.videoSheet": ({ project, path: p }) => new Promise((resolve, reject) => {
+    const dir = projDir(project), abs = safe(dir, p);
+    if (!fs.existsSync(abs)) return reject(new Error("Video tidak ditemukan"));
+    const out = abs.replace(/\.[^.\\/]+$/, "") + "-frames.png";
+    // shortcut: 1 frame/detik dari 12 detik pertama; video panjang perlu sampling merata bila dibutuhkan
+    execFile("ffmpeg", ["-y", "-loglevel", "error", "-i", abs, "-vf", "fps=1,scale=480:-1,tile=4x3", "-frames:v", "1", out], { timeout: 60000, windowsHide: true }, (e) => {
+      if (e) return reject(new Error(e.code === "ENOENT" ? "ffmpeg tidak terpasang, frame video tidak bisa dibuat" : "Gagal membaca video"));
+      resolve({ path: path.relative(dir, out).split(path.sep).join("/") });
+    });
+  }),
+  "learn.approve": ({ project }) => learnFromApproval(project),
   "workspace.zip": ({ project }) => {
     const d = projDir(project), { buf, count } = zipDir(d);
     if (!count) throw new Error("Belum ada file untuk disimpan");
@@ -458,6 +470,72 @@ const actions = {
 // ---------- Brain: Claude Code CLI (`claude -p`), memakai login/kuota langganan, bukan API key ----------
 const UUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 let busy = false;
+
+// ---------- Auto-learn: "Setujui Desain" -> Claude menyaring pelajaran dari revisi + desain yang disetujui ke skill vibe-feedback.
+const FEEDBACK_REL = ".claude/skills/vibe-feedback/SKILL.md";
+const FEEDBACK_TEMPLATE = `---
+name: vibe-feedback
+description: Pelajaran dari feedback pengguna VibeDesign (revisi yang diminta dan desain yang disetujui). Use before designing or revising any website, landing page, or UI in VibeDesign, to repeat what this user approved and avoid what they asked to change.
+---
+
+# Feedback pengguna
+
+Ditulis otomatis setiap pengguna menekan Setujui Desain. Butir dengan xN lebih besar lebih sering dikonfirmasi. Terapkan "Lakukan", jauhi "Hindari". Aturan keras skill dk-* (aksesibilitas, gerbang scan.py) tetap menang bila bertentangan.
+
+## Lakukan
+(belum ada)
+
+## Hindari
+(belum ada)
+`;
+function transcript(project) {
+  const recs = (loadStore(storeFile("designharness-messages", project))["designharness-messages"] || []).map((r) => r.value).filter(Boolean);
+  const lines = recs.map((m) => `${m.role === "user" ? "PENGGUNA" : "CLAUDE"}: ${String(m.text || "").replace(/\s+/g, " ").slice(0, m.role === "user" ? 1500 : 500)}`);
+  return lines.join("\n").slice(-30000); // terbaru menang bila riwayat sangat panjang
+}
+function learnFromApproval(project) {
+  const dir = projDir(project);
+  if (!fs.existsSync(path.join(dir, "landing.html"))) return Promise.reject(new Error("Belum ada desain untuk disetujui"));
+  if (busy) return Promise.reject(new Error("Brain masih bekerja, setujui setelah selesai"));
+  const abs = path.join(process.cwd(), FEEDBACK_REL);
+  if (!fs.existsSync(abs)) { fs.mkdirSync(path.dirname(abs), { recursive: true }); fs.writeFileSync(abs, FEEDBACK_TEMPLATE); }
+  const P = path.relative(process.cwd(), dir).split(path.sep).join("/");
+  const name = readProjectMeta(dir)?.name || project;
+  const today = new Date().toISOString().slice(0, 10);
+  const prompt = [
+    `Pengguna VibeDesign baru saja MENYETUJUI desain project "${name}" (${P}/landing.html). Tugasmu: belajar dari project ini supaya desain berikutnya lebih cepat disetujui.`,
+    `Bahan: (1) riwayat chat di bawah. Permintaan pengguna SETELAH halaman pertama jadi adalah REVISI = koreksi atas hasil sebelumnya; itu bukti terkuat tentang apa yang pengguna mau dan tidak mau. (2) ${P}/design-system/*/MASTER.md (keputusan desain yang akhirnya disetujui). (3) ${P}/landing.html bila perlu memastikan sesuatu.`,
+    `Perbarui ${FEEDBACK_REL} (Edit). Aturan:`,
+    `- Tulis pelajaran UMUM yang berlaku untuk project lain (selera, kebiasaan, hal yang selalu diminta diubah), bukan detail khusus brand ini. Satu kalimat per butir di bagian "## Lakukan" atau "## Hindari", diakhiri "(x1; sumber: ${name}, ${today}: <kutipan singkat revisi atau keputusan>)".`,
+    `- Hanya pelajaran dengan bukti dari revisi atau persetujuan ini. Bila tidak ada revisi, ambil 1-3 keputusan dari MASTER.md yang membuat desain ini disetujui.`,
+    `- Pelajaran yang sudah ada dan dikuatkan lagi: naikkan xN di butir lama dan tambah sumbernya, jangan menduplikasi. Yang bertentangan dengan butir lama: ganti butir lama dan sebut di sumber bahwa preferensi berubah.`,
+    `- Maksimal 40 butir; gabungkan yang mirip. Hapus "(belum ada)" bila bagian itu sudah berisi. Jangan ubah frontmatter dan jangan menulis file lain.`,
+    `Jawaban akhir: satu kalimat bahasa Indonesia santai berisi apa yang baru dipelajari.`,
+    ``, `RIWAYAT CHAT:`, transcript(project) || "(kosong)",
+  ].join("\n");
+  const brain = loadBrain();
+  busy = true;
+  return new Promise((resolve, reject) => {
+    const args = ["-p", "--output-format", "json", "--model", brain.claudeModel, "--effort", "low", "--allowedTools", "Read", "Glob", "Grep", `Edit(${FEEDBACK_REL})`];
+    const c = spawn(CLAUDE_BIN, args, { cwd: process.cwd(), env: cleanEnv(), stdio: ["pipe", "pipe", "pipe"], windowsHide: true });
+    const kill = setTimeout(() => c.kill(), 5 * 60 * 1000);
+    let out = "";
+    c.stdout.on("data", (d) => { if (out.length < 200000) out += d; });
+    c.on("error", (e) => { clearTimeout(kill); busy = false; reject(new Error(`Tidak bisa menjalankan claude: ${e.message}`)); });
+    c.on("close", () => {
+      clearTimeout(kill); busy = false;
+      let ev = {}; try { ev = JSON.parse(out); } catch {}
+      if (!ev.result || ev.is_error) return reject(new Error("Claude gagal belajar dari desain ini"));
+      const u = ev.usage || {};
+      recordUsage("claude", brain.claudeModel, { input: (u.input_tokens || 0) + (u.cache_creation_input_tokens || 0) + (u.cache_read_input_tokens || 0), output: u.output_tokens || 0, cost: ev.total_cost_usd || 0 });
+      const file = storeFile("designharness-approvals", project), db = loadStore(file);
+      (db["designharness-approvals"] ||= []).push({ id: `ap-${Date.now()}`, value: { at: Date.now(), summary: String(ev.result).slice(0, 400) } });
+      saveStore(file, db);
+      resolve({ summary: String(ev.result).trim().slice(0, 400), count: db["designharness-approvals"].length });
+    });
+    c.stdin.end(prompt);
+  });
+}
 
 const PY = (rel) => `Bash(python ${rel}:*)`;
 // Aturan izin tulis untuk folder project. Model kadang memakai path absolut (Haiku di Windows), jadi bentuk absolutnya
@@ -558,6 +636,7 @@ function systemPrompt(skills, P = "workspace", grill = false, firstBuild = true,
       ...(jalur === "flagship" ? [`Jalur flagship: bila perubahan menyentuh visual atau gerak, jalankan observe.py ${P}/landing.html --video --out ${P}/audit-observe, lihat scroll-sheet.png, dan laporkan skor rubrik Awwwards sebelum dan sesudah.`] : []),
       `Setelah mengubah, jalankan: python .claude/skills/dk-audit/scripts/scan.py ${P}/landing.html --out ${P}/audit-scan.md lalu shotcheck.py ${P}/landing.html --click --out ${P}/audit-shots dan perbaiki temuan.`,
     ]),
+    ...(skills.includes("vibe-feedback") ? [`PELAJARAN DARI PENGGUNA: baca ${FEEDBACK_REL} sebelum mendesain atau merevisi. Itu kumpulan revisi dan persetujuan pengguna ini dari project sebelumnya; terapkan "Lakukan", jauhi "Hindari" (aturan keras dk-* tetap menang).`] : []),
     `Hasil akhir: ${P}/landing.html (nama file tetap landing.html karena itu yang dipratinjau, juga untuk mockup aplikasi mobile 390px), satu file HTML mandiri (CSS inline, tanpa framework, tanpa script eksternal; Google Fonts via @import boleh; logo situs lama boleh berupa file lokal revamp/logo.*). Tulis HANYA di dalam ${P}/.`,
     "Jawab ringkas dalam Bahasa Indonesia santai (gue/lo): keputusan desain utama, hasil riset, hasil audit (angka), dan apa yang belum dicek. Jangan tempel kode di jawaban.",
     `Skill yang boleh dipakai: ${skills.join(", ") || "(tidak ada)"}.`,
@@ -669,7 +748,7 @@ export function chatHandler(req, res) {
       if (firstBuild) {
         const miss = required.filter((id) => !called.has(id));
         if (miss.length) out.push(`Skill belum dipanggil lewat tool Skill: ${miss.join(", ")}. Panggil sekarang, baca isinya, lalu terapkan yang relevan ke halaman.`);
-        const noRead = requiredReads(jalur).filter((r) => ![...reads].some((x) => x.endsWith(r)));
+        const noRead = [...requiredReads(jalur), ...(skills.some((s) => s.id === "vibe-feedback") && fs.existsSync(FEEDBACK_REL) ? ["vibe-feedback/SKILL.md"] : [])].filter((r) => ![...reads].some((x) => x.endsWith(r)));
         if (noRead.length) out.push(`Referensi belum dibaca (Read): ${noRead.join(", ")}.`);
       }
       const sc = await runScan(P);
