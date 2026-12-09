@@ -587,5 +587,18 @@ with tempfile.TemporaryDirectory() as tmp:
     (page.parent / "f2.png").write_bytes(b"\x89PNG" + b"0" * 700_000)
     check("HF16" in scan(), "jalur flagship: HF16 fires on an image over the 600 KB budget")
 
+# assets.py cutout: background connected to the edge goes transparent, a light hole inside the object stays
+try:
+    from PIL import Image, ImageDraw
+    with tempfile.TemporaryDirectory() as tmp:
+        im = Image.new("RGB", (200, 160), (250, 250, 248)); d = ImageDraw.Draw(im)
+        d.ellipse((50, 30, 150, 130), fill=(40, 90, 60)); d.ellipse((90, 70, 110, 90), fill=(252, 252, 250))
+        im.save(Path(tmp) / "o.png")
+        subprocess.run([sys.executable, "-I", str(SKILLS / "dk-style" / "scripts" / "assets.py"), "cutout", str(Path(tmp) / "o.png"), "--out", str(Path(tmp) / "c")], capture_output=True)
+        c = Image.open(Path(tmp) / "c.webp").convert("RGBA")
+        check(c.getpixel((0, 0))[3] == 0 and c.getpixel((c.width // 2, c.height // 2))[3] == 255, "assets.py cutout: edge background transparent, inner light area kept")
+except ImportError:
+    print("SKIP assets.py cutout test (Pillow not installed)")
+
 print(f"\n{len(fails)} failure(s)")
 sys.exit(1 if fails else 0)
