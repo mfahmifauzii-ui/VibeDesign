@@ -8,6 +8,7 @@ import path from "node:path";
 const WS = path.resolve(".test-workspace");
 fs.rmSync(WS, { recursive: true, force: true });
 process.env.VIBE_WORKSPACE = WS;
+process.env.VIBE_ENV_FILE = path.join(WS, "test.env"); // tes tidak boleh menyentuh .env asli
 process.env.CLAUDE_BIN = "claude-bin-yang-tidak-ada"; // tes tidak boleh memakai kuota Claude: hanya memeriksa penyusunan argumen dan jalur galat
 
 // Fixture workspace versi lama (satu project di root) untuk tes migrasi.
@@ -68,7 +69,26 @@ assert.match((await act("brain.set", { effort: "ultra" })).error, /Effort/);
 assert.match((await act("brain.set", { model: "model dengan spasi" })).error, /tidak valid/);
 assert.equal((await act("brain.set", { jalur: "menengah" })).data.jalur, "menengah");
 assert.match((await act("brain.set", { jalur: "kilat" })).error, /Jalur/);
-assert.equal((await act("brain.set", { jalur: "penuh" })).data.jalur, "penuh");
+assert.equal((await act("brain.set", { jalur: "penuh" })).data.jalur, "penuh");
+// --- gambar AI (Cloudflare): banyak akun berurutan, token tidak dikirim balik, estimasi Neurons
+const im0 = (await act("image.get")).data;
+assert.deepEqual(im0.accounts, []); assert.equal(im0.steps, 1); assert.equal(im0.failover, true);
+assert.deepEqual(im0.estimate.filter((e) => [1, 2, 4].includes(e.steps)).map((e) => e.neurons), [58, 96, 173]);
+assert.match((await act("image.options", { steps: 9 })).error, /1 sampai 8/);
+assert.equal((await act("image.options", { steps: 2, failover: false })).data.failover, false);
+assert.match((await act("image.account.save", { accountId: "pendek", token: "x" })).error, /32 karakter/);
+assert.match((await act("image.account.save", { accountId: "d0935d64fd68b7096367f1f282660bbe", token: "x y" })).error, /tidak valid/);
+const A1 = "d0935d64fd68b7096367f1f282660bbe", A2 = "a".repeat(32);
+await act("image.account.save", { label: "Utama", accountId: A1, token: "cfut_" + "a".repeat(30) + "WXYZ" });
+const im2 = (await act("image.account.save", { label: "Cadangan", accountId: A2, token: "cfut_" + "b".repeat(30) + "1234" })).data;
+assert.deepEqual(im2.accounts.map((a) => a.label), ["Utama", "Cadangan"]); assert.equal(im2.accounts[1].tokenHint, "1234");
+assert.ok(!JSON.stringify(im2).includes("cfut_"), "token bocor ke respons");
+assert.match((await act("image.account.save", { label: "Dobel", accountId: A1, token: "cfut_" + "c".repeat(30) })).error, /sudah ada/);
+assert.deepEqual((await act("image.account.move", { index: 1, dir: -1 })).data.accounts.map((a) => a.label), ["Cadangan", "Utama"]);
+assert.match((await act("image.account.move", { index: 0, dir: -1 })).error, /Tidak bisa/);
+assert.equal((await act("image.account.save", { index: 0, label: "Ganti nama", accountId: A2 })).data.accounts[0].tokenHint, "1234", "mengubah tanpa token harus mempertahankan token lama");
+assert.equal((await act("image.account.remove", { index: 0 })).data.accounts.length, 1);
+assert.equal((await act("image.account.remove", { index: 0 })).data.accounts.length, 0);
 assert.match((await act("gemini.models")).error, /tidak dikenal/, "action Gemini masih hidup");
 assert.equal((await chat({ prompt: "x", project: "tidak-ada" })).at(-1).isError, true, "chat tanpa project valid harus ditolak");
 
