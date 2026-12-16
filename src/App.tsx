@@ -53,6 +53,7 @@ function Workspace({projectId, onHome}:{projectId:string; onHome:()=>void}){
   const [downloadMsg, setDownloadMsg] = useState("");
   const [input, setInput] = useState("");
   const [previewHtml, setPreviewHtml] = useState("");
+  const [previewUrl, setPreviewUrl] = useState(""); // aplikasi React: app/dist lewat /preview/<project>/
   const [designInfo, setDesignInfo] = useState<{colors:string[]; heading:string; body:string; project:string; pattern:string; style:string}|null>(null);
   const [brainBusy, setBrainBusy] = useState(false);
   const [streamingId, setStreamingId] = useState<string|null>(null);
@@ -162,7 +163,13 @@ function Workspace({projectId, onHome}:{projectId:string; onHome:()=>void}){
     }catch(e:any){ setOpenFolderMsg(e.message); }
   }
   async function loadTree(){ try{ const r = await api("files.list",{}); setFileTree(r.tree||[]); }catch{ setFileTree([]); } }
-  async function loadPreview(){ try{ const r = await api("files.preview",{}); setPreviewHtml(r.content||""); }catch{ setPreviewHtml(""); } }
+  async function loadPreview(){
+    try{
+      const r = await api("files.preview",{});
+      if(r.kind==="app"){ setPreviewUrl(r.url||""); setPreviewHtml(""); }
+      else { setPreviewUrl(""); setPreviewHtml(r.content||""); }
+    }catch{ setPreviewHtml(""); setPreviewUrl(""); }
+  }
   async function loadDesignInfo(){ try{ const r = await api("design.current",{}); setDesignInfo(r.design||null); }catch{ setDesignInfo(null); } }
   useEffect(()=>{ loadTree(); loadPreview(); loadDesignInfo(); const note = sessionStorage.getItem("vd-upload-note"); if(note){ sessionStorage.removeItem("vd-upload-note"); setOpenFolderMsg(note); } },[]);
   const chatRef = useRef<HTMLDivElement>(null);
@@ -364,9 +371,10 @@ function Workspace({projectId, onHome}:{projectId:string; onHome:()=>void}){
     if(codeRef.current){ codeRef.current.select(); document.execCommand("copy"); setCopyMsg("Kode tersalin. Tempel di editor atau file HTML."); }
   }
   function downloadHtml(){
+    if(!previewHtml){ setDownloadMsg("Unduh HTML hanya untuk landing.html."); return; }
     const blob=new Blob([previewHtml],{type:"text/html"}); const url=URL.createObjectURL(blob); const a=document.createElement("a"); a.href=url; a.download="landing.html"; a.click(); URL.revokeObjectURL(url); setDownloadMsg("landing.html diunduh.");
   }
-  function openInBrowser(){ const url=URL.createObjectURL(new Blob([previewHtml],{type:"text/html"})); window.open(url,"_blank"); setDownloadMsg("Preview dibuka di tab baru."); }
+  function openInBrowser(){ if(previewUrl){ window.open(previewUrl,"_blank","noopener"); setDownloadMsg("Preview dibuka di tab baru."); return; } const url=URL.createObjectURL(new Blob([previewHtml],{type:"text/html"})); window.open(url,"_blank"); setDownloadMsg("Preview dibuka di tab baru."); }
 
   const coreSkills = skills.filter(x=>x.core);
   const coreVersion = coreSkills.find(x=>x.id==="dk-core")?.version || "";
@@ -502,11 +510,12 @@ function Workspace({projectId, onHome}:{projectId:string; onHome:()=>void}){
           <div className="px-3 py-3 border-b border-[var(--border)] flex items-center gap-2"><Eye size={15} className="text-[var(--accent)]"/><h2 className="text-[13px] font-bold">Preview • landing.html</h2><div className="ml-auto flex gap-1"><button onClick={()=>setDevice("desktop")} className={`btn btn-sm ${device==="desktop"?"btn-active":"btn-ghost"}`}><Monitor size={13}/>Desktop</button><button onClick={()=>setDevice("mobile")} className={`btn btn-sm ${device==="mobile"?"btn-active":"btn-ghost"}`}><Smartphone size={13}/>Mobile</button></div></div>
           <div className="p-3 flex-1 min-h-0 overflow-y-auto">
             <div className={`preview-frame ${device==="mobile"?"max-w-[300px] mx-auto":""}`}>
-              {!previewHtml && <div className="p-6"><h3 className="text-[22px] font-bold">Belum ada preview</h3><p className="text-[13px] mt-2 text-[var(--muted)]">Kirim prompt di chat. Brain membuat landing.html lewat skill dk-*.</p></div>}
+              {!previewHtml && !previewUrl && <div className="p-6"><h3 className="text-[22px] font-bold">Belum ada preview</h3><p className="text-[13px] mt-2 text-[var(--muted)]">Kirim prompt di chat. Brain membuat landing.html lewat skill dk-*, atau aplikasi React di app/.</p></div>}
               {previewHtml && <iframe title="Preview landing.html" sandbox="" srcDoc={previewHtml} className="block w-full bg-white" style={{height:520, border:0}} />}
+              {previewUrl && <iframe title="Preview aplikasi" src={previewUrl} className="block w-full bg-white" style={{height:520, border:0}} />}
             </div>
             <button onClick={approveDesign} disabled={learning} className="btn btn-main btn-primary w-full mt-3"><Check size={15}/> {learning ? "Claude sedang belajar…" : "Setujui Desain"}</button>
-            <div className="mt-3 glass p-3"><p className="mono text-[11px] text-[var(--muted)] flex gap-1.5"><CircleDot size={13} className="text-[var(--accent)] shrink-0"/> File tersimpan di landing.html</p><p className="mono text-[11px] text-[var(--muted)] mt-1.5">Preview: {designInfo?.project || "—"} • {device} • {previewHtml ? "Dari landing.html" : "Belum digenerate"}</p>
+            <div className="mt-3 glass p-3"><p className="mono text-[11px] text-[var(--muted)] flex gap-1.5"><CircleDot size={13} className="text-[var(--accent)] shrink-0"/> File tersimpan di landing.html</p><p className="mono text-[11px] text-[var(--muted)] mt-1.5">Preview: {designInfo?.project || "—"} • {device} • {previewUrl ? "Dari app/dist (React)" : previewHtml ? "Dari landing.html" : "Belum digenerate"}</p>
               <div className="flex gap-2 mt-3"><button onClick={()=>setCodeOpen(true)} className="btn btn-ghost btn-flex"><Code2 size={14}/> Lihat Code</button><button onClick={downloadHtml} className="btn btn-ghost btn-flex"><Download size={14}/> Download HTML</button><button onClick={openInBrowser} className="btn btn-ghost btn-flex"><ExternalLink size={14}/> Buka di Browser</button></div>
               {(downloadMsg||copyMsg) && <p className="mt-2 text-[12px] text-[var(--accent)]">{downloadMsg || copyMsg}</p>}
             </div>

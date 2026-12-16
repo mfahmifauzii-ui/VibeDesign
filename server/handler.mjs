@@ -2,6 +2,7 @@
 import fs from "node:fs";
 import os from "node:os";
 import zlib from "node:zlib";
+import http from "node:http";
 import path from "node:path";
 import { spawn, execFile } from "node:child_process";
 
@@ -63,6 +64,86 @@ function tree(abs, depth = 0) {
 // ---------- Skills: dipindai dari .claude/skills; kode skill tidak pernah dieksekusi ----------
 export const SKILLS_DIR = path.resolve(process.cwd(), ".claude", "skills");
 const META = path.join(WORKSPACE, ".harness", "skills-meta.json");
+// ---------- Pratinjau aplikasi: <project>/app/ (mis. Vite + React) dibangun ke app/dist, lalu disajikan di /preview/<project>/ ----------
+const APP_SUB = "app";
+const appRoot = (dir) => path.join(dir, APP_SUB);
+const appOutDir = (dir) => path.join(appRoot(dir), "dist");
+const previewKind = (dir) => (fs.existsSync(path.join(appRoot(dir), "package.json")) ? "app" : fs.existsSync(path.join(dir, "landing.html")) ? "html" : "none");
+const SRC_SKIP = new Set(["node_modules", "dist", ".git", ".harness"]);
+function newestMtime(root) {
+  let m = 0;
+  (function walk(d) {
+    for (const e of fs.readdirSync(d, { withFileTypes: true })) {
+      if (SRC_SKIP.has(e.name)) continue;
+      const p = path.join(d, e.name);
+      if (e.isDirectory()) walk(p); else m = Math.max(m, fs.statSync(p).mtimeMs);
+    }
+  })(root);
+  return m;
+}
+function runCmd(cmd, args, cwd, timeoutMs) {
+  return new Promise((resolve) => {
+    // Di Windows npm adalah npm.cmd: lewat cmd.exe /c. Argumen selalu tetap (bukan input pengguna).
+    const win = process.platform === "win32";
+    execFile(win ? "cmd.exe" : cmd, win ? ["/d", "/s", "/c", cmd, ...args] : args, { cwd, timeout: timeoutMs, maxBuffer: 8 * 1024 * 1024, windowsHide: true, env: cleanEnv() },
+      (e, out, err) => resolve(e ? { ok: false, error: String(err || out || e.message).trim().split("\n").slice(-15).join("\n") } : { ok: true }));
+  });
+}
+// Pastikan app/dist ada dan tidak lebih tua dari sumbernya. Satu build per proyek dalam satu waktu.
+const buildJobs = new Map();
+function ensureAppBuild(dir) {
+  const root = appRoot(dir), idx = path.join(appOutDir(dir), "index.html");
+  if (!fs.existsSync(path.join(root, "package.json"))) return Promise.resolve({ ok: false, error: "app/package.json tidak ada" });
+  if (fs.existsSync(idx) && fs.statSync(idx).mtimeMs >= newestMtime(root)) return Promise.resolve({ ok: true });
+  if (buildJobs.has(root)) return buildJobs.get(root);
+  const job = (async () => {
+    if (!fs.existsSync(path.join(root, "node_modules"))) {
+      const r = await runCmd("npm", ["install", "--no-audit", "--no-fund"], root, 300000);
+      if (!r.ok) return r;
+    }
+    return runCmd("npm", ["run", "build", "--", "--base", "./"], root, 180000);
+  })().finally(() => buildJobs.delete(root));
+  buildJobs.set(root, job);
+  return job;
+}
+const PREVIEW_MIME = { html: "text/html; charset=utf-8", js: "text/javascript; charset=utf-8", mjs: "text/javascript; charset=utf-8", css: "text/css; charset=utf-8", json: "application/json", map: "application/json", svg: "image/svg+xml", png: "image/png", jpg: "image/jpeg", jpeg: "image/jpeg", gif: "image/gif", webp: "image/webp", ico: "image/x-icon", woff: "font/woff", woff2: "font/woff2", ttf: "font/ttf", txt: "text/plain; charset=utf-8" };
+// Menyajikan app/dist. Sandbox iframe memakai origin opak, jadi modul ES perlu CORS "*"; isinya hanya file statis hasil build.
+export function previewHandler(req, res) {
+  const send = (code, msg) => { res.statusCode = code; res.setHeader("content-type", "text/plain; charset=utf-8"); res.end(msg); };
+  if (req.method !== "GET" && req.method !== "HEAD") return send(405, "Method tidak didukung");
+  const [project, ...rest] = new URL(req.url, "http://localhost").pathname.split("/").filter(Boolean).map(decodeURIComponent);
+  if (rest[0] && /^_v[0-9a-z]{1,12}$/.test(rest[0])) rest.shift(); // segmen versi build; angka panjang/query ?v= diblokir filter browser
+  let file;
+  try {
+    const outDir = appOutDir(projDir(project));
+    file = safe(outDir, rest.join("/") || "index.html");
+    if (!fs.statSync(file).isFile()) throw new Error("bukan file");
+  } catch { return send(404, "Pratinjau tidak ditemukan"); }
+  res.statusCode = 200;
+  res.setHeader("content-type", PREVIEW_MIME[path.extname(file).slice(1).toLowerCase()] || "application/octet-stream");
+  res.setHeader("access-control-allow-origin", "*");
+  res.setHeader("x-content-type-options", "nosniff");
+  res.setHeader("cache-control", "no-store");
+  if (req.method === "HEAD") return res.end();
+  fs.createReadStream(file).pipe(res);
+}
+
+// Pratinjau aplikasi dilayani dari origin lain (port terpisah). Kode aplikasi yang dibuat brain tidak satu origin dengan
+// UI, jadi tidak bisa memanggil /api/actions (origin ditolak). Iframe sandbox juga diblokir browser di origin yang sama.
+const PREFERRED_PREVIEW_PORT = 5174;
+let previewSrv = null, previewPort = 0; // previewPort = 0 selama server belum mendengarkan
+export function startPreviewServer() {
+  if (previewSrv) return;
+  const srv = http.createServer(previewHandler);
+  const ready = () => { previewSrv = srv; previewPort = srv.address().port; };
+  srv.once("error", () => { // port utama dipakai proses lain: pakai port acak, URL pratinjau mengikuti port aktual
+    srv.removeAllListeners("error");
+    srv.once("error", (e) => console.warn(`[vibedesign] pratinjau aplikasi tidak bisa dijalankan: ${e.message}`));
+    srv.listen(0, "127.0.0.1", ready);
+  });
+  srv.listen(PREFERRED_PREVIEW_PORT, "127.0.0.1", ready);
+}
+
 const NAME_RE = /^[a-z0-9][a-z0-9-]{0,63}$/;
 const GH_RE = /^https:\/\/github\.com\/([\w.-]+)\/([\w.-]+?)(?:\.git)?\/?$/;
 const MAX_FILES = 3000;
@@ -177,8 +258,18 @@ const git = (args, cwd) => new Promise((resolve, reject) =>
   execFile("git", args, { cwd, timeout: 120000, env: { ...process.env, GIT_TERMINAL_PROMPT: "0" } },
     (e, out, err) => (e ? reject(new Error((err || e.message).trim().split("\n").pop())) : resolve(out))));
 
-const CLAUDE_BIN = process.env.CLAUDE_BIN ||
-  [path.join(process.env.APPDATA || "", "npm", "node_modules", "@anthropic-ai", "claude-code", "bin", "claude.exe")].find((p) => fs.existsSync(p)) || "claude";
+// Cari CLI Claude Code di lokasi umum (npm global Windows, installer native, Unix). Dicek setiap kali dipakai,
+// jadi pemasangan CLI setelah server berjalan langsung terdeteksi tanpa restart.
+function claudeBin() {
+  if (process.env.CLAUDE_BIN) return process.env.CLAUDE_BIN;
+  const home = os.homedir();
+  const candidates = process.platform === "win32"
+    ? [path.join(process.env.APPDATA || "", "npm", "node_modules", "@anthropic-ai", "claude-code", "bin", "claude.exe"),
+       path.join(home, ".local", "bin", "claude.exe")]
+    : [path.join(home, ".local", "bin", "claude"), "/usr/local/bin/claude", path.join(home, ".npm-global", "bin", "claude")];
+  return candidates.find((p) => fs.existsSync(p)) || "claude"; // "claude" = biarkan PATH yang mencari
+}
+const CLAUDE_NOT_INSTALLED = "Claude Code belum terpasang. Pasang dengan: npm install -g @anthropic-ai/claude-code (lalu restart terminal), kemudian klik Hubungkan lagi.";
 // ZIP tanpa kompresi (method 0), tanpa dependensi, untuk menyimpan proyek ke perangkat lain (mis. HP).
 function zipDir(root) {
   const files = [];
@@ -394,22 +485,23 @@ const actions = {
   },
   "design.current": ({ project }) => ({ design: designOf(projDir(project)) }),
   "claude.status": () => new Promise((resolve) => {
-    execFile(CLAUDE_BIN, ["auth", "status"], { env: cleanEnv(), timeout: 15000, windowsHide: true }, (e, out) => {
-      try { const j = JSON.parse(out); resolve({ loggedIn: !!j.loggedIn, method: j.authMethod || "", email: j.email || "" }); }
-      catch { resolve({ loggedIn: false, error: "CLI claude tidak ditemukan atau tidak merespons" }); }
+    execFile(claudeBin(), ["auth", "status"], { env: cleanEnv(), timeout: 15000, windowsHide: true }, (e, out) => {
+      if (e?.code === "ENOENT") return resolve({ loggedIn: false, installed: false, error: CLAUDE_NOT_INSTALLED });
+      try { const j = JSON.parse(out); resolve({ loggedIn: !!j.loggedIn, installed: true, method: j.authMethod || "", email: j.email || "" }); }
+      catch { resolve({ loggedIn: false, installed: true, error: "CLI claude ada tetapi tidak merespons. Coba jalankan `claude auth status` di terminal." }); }
     });
   }),
   // Membungkus `claude auth login` (OAuth resmi lewat browser); aplikasi tidak pernah memegang token.
   "claude.login": () => new Promise((resolve) => {
     if (loginChild) return resolve({ started: true, url: loginUrl });
     loginUrl = "";
-    const c = spawn(CLAUDE_BIN, ["auth", "login", "--claudeai"], { env: cleanEnv(), stdio: ["ignore", "pipe", "pipe"], windowsHide: true });
+    const c = spawn(claudeBin(), ["auth", "login", "--claudeai"], { env: cleanEnv(), stdio: ["ignore", "pipe", "pipe"], windowsHide: true });
     loginChild = c;
     const t = setTimeout(() => c.kill(), 5 * 60 * 1000);
     const grab = (d) => { const m = String(d).match(/https:\/\/[^\s"']+/); if (m && !loginUrl && /^https:\/\/([\w-]+\.)*(claude\.ai|claude\.com|anthropic\.com)\//.test(m[0])) loginUrl = m[0]; };
     c.stdout.on("data", grab); c.stderr.on("data", grab);
     c.on("close", () => { clearTimeout(t); loginChild = null; });
-    c.on("error", (e) => { loginChild = null; resolve({ started: false, error: e.message }); });
+    c.on("error", (e) => { loginChild = null; resolve({ started: false, error: e.code === "ENOENT" ? CLAUDE_NOT_INSTALLED : e.message }); });
     setTimeout(() => resolve({ started: true, url: loginUrl }), 2500);
   }),
   "claude.cancelLogin": () => { loginChild?.kill(); return { ok: true }; },
@@ -421,7 +513,12 @@ const actions = {
   },
   // Pratinjau tampil di iframe srcDoc, jadi path relatif (revamp/logo.png) tidak bisa dimuat. Gambar lokal diubah jadi data URI di sini.
   "files.preview": ({ project }) => {
-    const dir = projDir(project), abs = safe(dir, "landing.html");
+    const dir = projDir(project);
+    if (previewKind(dir) === "app") {
+      const idx = path.join(appOutDir(dir), "index.html");
+      return { kind: "app", url: fs.existsSync(idx) && previewPort ? `http://127.0.0.1:${previewPort}/${project}/_v${Math.round(fs.statSync(idx).mtimeMs).toString(36)}/index.html` : "" };
+    }
+    const abs = safe(dir, "landing.html");
     const MIME = { png: "image/png", jpg: "image/jpeg", jpeg: "image/jpeg", gif: "image/gif", webp: "image/webp", svg: "image/svg+xml", ico: "image/x-icon" };
     const inline = (rel) => {
       try {
@@ -434,7 +531,7 @@ const actions = {
     const html = fs.readFileSync(abs, "utf8")
       .replace(new RegExp(`(\\bsrc=["'])(?!https?:|data:|//)([^"']+\\.${ext}(?:[?#][^"']*)?)(["'])`, "gi"), (m, a, rel, q) => a + (inline(rel) || rel) + q)
       .replace(new RegExp(`(url\\(["']?)(?!https?:|data:|//)([^"')]+\\.${ext}(?:[?#][^"')]*)?)(["']?\\))`, "gi"), (m, a, rel, q) => a + (inline(rel) || rel) + q);
-    return { path: "landing.html", content: html };
+    return { kind: "html", path: "landing.html", content: html };
   },
   "files.write": ({ project, path: p, content, encoding }) => {
     if (typeof content !== "string" || content.length > MAX_WRITE) throw new Error("Konten tidak valid atau terlalu besar");
@@ -526,7 +623,7 @@ function learnFromApproval(project) {
   busy = true;
   return new Promise((resolve, reject) => {
     const args = ["-p", "--output-format", "json", "--model", brain.claudeModel, "--effort", "low", "--allowedTools", "Read", "Glob", "Grep"];
-    const c = spawn(CLAUDE_BIN, args, { cwd: process.cwd(), env: cleanEnv(), stdio: ["pipe", "pipe", "pipe"], windowsHide: true });
+    const c = spawn(claudeBin(), args, { cwd: process.cwd(), env: cleanEnv(), stdio: ["pipe", "pipe", "pipe"], windowsHide: true });
     const kill = setTimeout(() => c.kill(), 5 * 60 * 1000);
     let out = "";
     c.stdout.on("data", (d) => { if (out.length < 200000) out += d; });
@@ -599,10 +696,13 @@ const REQUIRED_READS_MENENGAH = ["dk-audit/references/slop-patterns.md", "dk-cor
 const requiredReads = (jalur) => (jalur === "menengah" ? REQUIRED_READS_MENENGAH : REQUIRED_READS);
 
 const allowedFor = (P, dir, grill = false) => {
-  const research = ["Read", "Glob", "Grep", "Skill", "WebSearch", "WebFetch", PY(".claude/skills/dk-revamp/scripts/sitescan.py"), PY(".claude/skills/dk-core/scripts/search.py"), PY(".claude/skills/dk-typography/scripts/fontpick.py")];
+  const research = ["Read", "Glob", "Grep", "Skill", "WebSearch", "WebFetch", PY(".claude/skills/dk-revamp/scripts/sitescan.py"), PY(".claude/skills/dk-core/scripts/search.py"), PY(".claude/skills/dk-typography/scripts/fontpick.py"),
+    PY(".claude/skills/dk-competitor/scripts/observe.py")];
   if (grill) return research; // grill hanya membaca dan meneliti: tidak ada Write/Edit
-  return [...research, PY(".claude/skills/dk-competitor/scripts/observe.py"), PY(".claude/skills/dk-style/scripts/assets.py"), `Write(${P}/**)`, `Edit(${P}/**)`, `Write(${posixAbs(dir)}/**)`, `Edit(${posixAbs(dir)}/**)`,
-    PY(".claude/skills/dk-audit/scripts/scan.py"), PY(".claude/skills/dk-audit/scripts/shotcheck.py"), PY(".claude/skills/dk-audit/scripts/tastecheck.py")];
+  // Build: boleh menjalankan npm/npx/node untuk membangun aplikasi React di app/ (tidak tersedia di mode grill).
+  return [...research, `Write(${P}/**)`, `Edit(${P}/**)`, `Write(${posixAbs(dir)}/**)`, `Edit(${posixAbs(dir)}/**)`,
+    "Bash(npm:*)", "Bash(npx:*)", "Bash(node:*)",
+    PY(".claude/skills/dk-audit/scripts/scan.py"), PY(".claude/skills/dk-audit/scripts/shotcheck.py"), PY(".claude/skills/dk-audit/scripts/tastecheck.py"), PY(".claude/skills/dk-style/scripts/assets.py")];
 };
 
 function systemPrompt(skills, P = "workspace", grill = false, firstBuild = true, jalur = "penuh") {
@@ -621,6 +721,7 @@ function systemPrompt(skills, P = "workspace", grill = false, firstBuild = true,
   return [
     "Kamu adalah brain VibeDesign: harness yang membuat landing page dan mockup lewat skill dk-* (Design Knowledge). Kamu WAJIB mengikuti SEMUA skill, tanpa ada yang terlewat.",
     `Folder project ini: ${P}/ . Semua file hasil kerja ada di sana. Untuk Write dan Edit SELALU pakai path relatif dari root repo (contoh: ${P}/landing.html), jangan path absolut.`,
+    `APLIKASI REACT (bila pengguna meminta React, aplikasi interaktif, atau dashboard): bangun proyek Vite + React di ${P}/app/ (package.json dengan script "build": "vite build", vite.config dengan base "./", index.html, src/). Pasang dependensi dengan \`npm install\` di ${P}/app/ lalu verifikasi dengan \`npm run build -- --base ./\` sampai berhasil. Pratinjau memakai ${P}/app/dist yang dibangun server setelah kamu selesai. Untuk landing page biasa tetap pakai ${P}/landing.html.`,
     ...(firstBuild && jalur === "menengah" ? [
       `JALUR MENENGAH (build pertama, dipilih pengguna). Riset ringan, tetapi gerbang anti-monoton (gerak, Signature Visual, ritme, gambar) tetap berlaku:`,
       `0. SKILL TRACE: panggil tool Skill untuk: ${REQUIRED_SKILLS_MENENGAH.join(", ")} (+ dk-revamp bila ada situs lama). Baca dk-core/references/recipes.md dan dk-audit/references/slop-patterns.md.`,
@@ -664,7 +765,7 @@ function toolLabel(name, input = {}) {
   return name;
 }
 
-export { parseFeedbackReply, posixAbs, systemPrompt, allowedFor, REQUIRED_SKILLS, REQUIRED_SKILLS_MENENGAH, REQUIRED_READS, requiredSkills, requiredReads, runScan };
+export { parseFeedbackReply, posixAbs, systemPrompt, allowedFor, REQUIRED_SKILLS, REQUIRED_SKILLS_MENENGAH, REQUIRED_READS, requiredSkills, requiredReads, runScan, ensureAppBuild, previewKind, appOutDir };
 // Pemeriksaan otomatis setelah brain selesai: skill yang terlewat, referensi yang tidak dibaca, dan gerbang scan.py (HF1-HF14).
 function runScan(P) {
   return new Promise((resolve) => {
@@ -684,7 +785,7 @@ export function chatHandler(req, res) {
   const line = (obj) => res.write(JSON.stringify(obj) + "\n");
   if (req.method !== "POST") { res.statusCode = 405; return res.end(); }
   const origin = req.headers.origin;
-  if (origin && new URL(origin).host !== req.headers.host) { res.statusCode = 403; return res.end(); }
+  if (origin && (origin === "null" || new URL(origin).host !== req.headers.host)) { res.statusCode = 403; return res.end(); } // "null" = iframe sandbox tanpa origin
   let body = ""; req.on("data", (c) => { if (body.length < 20000) body += c; });
   req.on("end", async () => {
     let prompt = "", reset = false, project = "", dir = "", mode = "auto";
@@ -718,7 +819,7 @@ export function chatHandler(req, res) {
         "--append-system-prompt", systemPrompt(skills.map((s) => s.id), P, grill, firstBuild, jalur)];
       if (off.length) args.push("--disallowedTools", ...off.flatMap((id) => [`Skill(${id})`, `Read(.claude/skills/${id}/**)`]));
       if (sessionId) args.push("--resume", sessionId);
-      child = spawn(CLAUDE_BIN, args, { cwd: process.cwd(), env: cleanEnv(), stdio: ["pipe", "pipe", "pipe"], windowsHide: true });
+      child = spawn(claudeBin(), args, { cwd: process.cwd(), env: cleanEnv(), stdio: ["pipe", "pipe", "pipe"], windowsHide: true });
       const kill = setTimeout(() => child.kill(), 15 * 60 * 1000);
       child.stdin.end(text);
       let buf = "", errText = "", finished = false, result = { text: "", isError: false };
@@ -780,6 +881,11 @@ export function chatHandler(req, res) {
       const left = await problems();
       if (left.length) r = { ...r, text: `${r.text}\n\nBelum lolos pemeriksaan otomatis setelah 2 putaran perbaikan:\n- ${left.join("\n- ")}` };
     }
+    if (!killed && !grill && previewKind(dir) === "app") {
+      line({ t: "think", text: "Membangun pratinjau aplikasi (npm run build)…" });
+      const b = await ensureAppBuild(dir);
+      if (!b.ok) r = { ...r, text: `${r.text}\n\nPratinjau aplikasi gagal dibangun:\n${b.error}` };
+    }
     busy = false;
     if (!killed) { line({ t: "done", text: r.text, isError: r.isError }); res.end(); }
   });
@@ -790,7 +896,7 @@ export function handler(req, res) {
   if (req.method !== "POST") return send(405, { error: "Method tidak didukung" });
   // Tolak request lintas-origin dari halaman web lain (server hanya untuk UI ini).
   const origin = req.headers.origin;
-  if (origin && new URL(origin).host !== req.headers.host) return send(403, { error: "Origin ditolak" });
+  if (origin && (origin === "null" || new URL(origin).host !== req.headers.host)) return send(403, { error: "Origin ditolak" });
   let body = ""; let size = 0;
   req.on("data", (c) => { size += c.length; if (size > MAX_WRITE + 4096) req.destroy(); else body += c; });
   req.on("end", () => {
