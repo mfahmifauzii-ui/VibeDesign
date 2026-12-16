@@ -16,7 +16,7 @@ fs.mkdirSync(path.dirname(STORE), { recursive: true });
 
 // ---------- Project: workspace/<id>/ berisi hasil generate + .harness/ (pesan chat, sesi brain, project.json) ----------
 const ID_RE = /^[a-z0-9][a-z0-9-]{0,47}$/;
-const PROJECT_COLLECTIONS = new Set(["designharness-messages"]); // koleksi yang disimpan per project
+const PROJECT_COLLECTIONS = new Set(["designharness-messages", "designharness-approvals"]); // koleksi yang disimpan per project
 const hdir = (d) => path.join(d, ".harness");
 function projDir(id) {
   if (!ID_RE.test(String(id))) throw new Error("Project tidak valid");
@@ -306,13 +306,38 @@ function zipDir(root) {
 const BRAIN_FILE = path.join(WORKSPACE, ".harness", "brain.json");
 const EFFORTS = ["low", "medium", "high", "xhigh", "max"];
 const MODEL_RE = /^[\w.:-]{1,80}$/;
-const JALURS = ["penuh", "menengah"];
+const JALURS = ["penuh", "menengah", "flagship"];
 const DEFAULT_BRAIN = { claudeModel: "claude-sonnet-5-5", effort: "medium", jalur: "penuh" };
 const readJson = (f, d) => { try { return { ...d, ...JSON.parse(fs.readFileSync(f, "utf8")) }; } catch { return { ...d }; } };
 const loadBrain = () => readJson(BRAIN_FILE, DEFAULT_BRAIN);
 function brainView() {
   const b = loadBrain();
   return { effort: b.effort, claudeModel: b.claudeModel, model: b.claudeModel, efforts: EFFORTS, jalur: JALURS.includes(b.jalur) ? b.jalur : "penuh", jalurs: JALURS };
+}
+
+// ---------- Gambar AI (Cloudflare Workers AI). Kunci disimpan di .env lokal (gitignore), dibaca assets.py gen. Token tidak pernah dikirim balik ke browser. ----------
+const ENV_FILE = process.env.VIBE_ENV_FILE ? path.resolve(process.env.VIBE_ENV_FILE) : path.join(process.cwd(), ".env");
+const CF_ACC_RE = /^[a-f0-9]{32}$/i, CF_TOK_RE = /^[\w-]{20,200}$/;
+export const imageNeurons = (steps) => Math.round(4 * (4.8 + 9.6 * steps)); // 1024x1024 = 4 tile 512; 4,8 per tile + 9,6 per tile per step (flux-1-schnell)
+const readEnv = () => { const m = {}; try { for (const l of fs.readFileSync(ENV_FILE, "utf8").split(/\r?\n/)) { const i = l.indexOf("="); if (i > 0 && !l.startsWith("#")) m[l.slice(0, i).trim()] = l.slice(i + 1).trim(); } } catch {} return m; };
+function writeEnv(patch) {
+  const m = { ...readEnv(), ...patch };
+  fs.mkdirSync(path.dirname(ENV_FILE), { recursive: true });
+  fs.writeFileSync(ENV_FILE, Object.entries(m).filter(([, v]) => v !== "").map(([k, v]) => `${k}=${v}`).join("\n") + "\n", { mode: 0o600 });
+}
+// Banyak akun: daftar berurutan di .env (CLOUDFLARE_ACCOUNTS = JSON satu baris). Urutan = prioritas; yang pertama dipakai dulu, sisanya cadangan bila jatah habis.
+const MAX_CF = 10;
+function readAccounts() {
+  const e = readEnv();
+  try { const a = JSON.parse(e.CLOUDFLARE_ACCOUNTS || "null"); if (Array.isArray(a)) return a.filter((x) => x && CF_ACC_RE.test(x.accountId || "") && CF_TOK_RE.test(x.token || "")).map((x) => ({ label: String(x.label || "").slice(0, 40), accountId: x.accountId, token: x.token })); } catch {}
+  if (e.CLOUDFLARE_ACCOUNT_ID && e.CLOUDFLARE_API_TOKEN) return [{ label: "Akun 1", accountId: e.CLOUDFLARE_ACCOUNT_ID, token: e.CLOUDFLARE_API_TOKEN }]; // format lama
+  return [];
+}
+const writeAccounts = (list) => writeEnv({ CLOUDFLARE_ACCOUNTS: list.length ? JSON.stringify(list) : "", CLOUDFLARE_ACCOUNT_ID: "", CLOUDFLARE_API_TOKEN: "" });
+function imageView() {
+  const e = readEnv(), steps = Math.min(8, Math.max(1, parseInt(e.CLOUDFLARE_IMAGE_STEPS, 10) || 1));
+  return { accounts: readAccounts().map((a) => ({ label: a.label, accountId: a.accountId, tokenHint: a.token.slice(-4) })), failover: e.CLOUDFLARE_FAILOVER !== "0", steps, dailyFree: 10000,
+    estimate: [1, 2, 3, 4, 5, 6, 7, 8].map((n) => ({ steps: n, neurons: imageNeurons(n), perDay: Math.floor(10000 / imageNeurons(n)) })) };
 }
 
 const cleanEnv = () => { const e = { ...process.env }; delete e.ANTHROPIC_API_KEY; delete e.ANTHROPIC_AUTH_TOKEN; return e; }; // pakai login langganan, bukan kunci API
@@ -411,6 +436,33 @@ const actions = {
     if (model !== undefined) { if (!MODEL_RE.test(String(model))) throw new Error("Nama model tidak valid"); b.claudeModel = model; }
     fs.writeFileSync(BRAIN_FILE, JSON.stringify(b)); return brainView();
   },
+  "image.get": () => imageView(),
+  "image.options": ({ steps, failover }) => {
+    const patch = {};
+    if (steps !== undefined) { steps = Number(steps); if (!Number.isInteger(steps) || steps < 1 || steps > 8) throw new Error("Step harus 1 sampai 8"); patch.CLOUDFLARE_IMAGE_STEPS = String(steps); }
+    if (failover !== undefined) patch.CLOUDFLARE_FAILOVER = failover ? "1" : "0";
+    writeEnv(patch); return imageView();
+  },
+  // index kosong = tambah akun baru di urutan terakhir; token boleh kosong saat mengubah (dipertahankan)
+  "image.account.save": ({ index, label, accountId, token }) => {
+    const list = readAccounts(), isNew = index === undefined || index === null;
+    accountId = String(accountId || "").trim(); token = String(token || "").trim(); label = String(label || "").trim().slice(0, 40);
+    if (!CF_ACC_RE.test(accountId)) throw new Error("Account ID harus 32 karakter heksadesimal");
+    if (isNew) { if (list.length >= MAX_CF) throw new Error(`Maksimal ${MAX_CF} akun`); if (!CF_TOK_RE.test(token)) throw new Error("Format API token tidak valid"); list.push({ label: label || `Akun ${list.length + 1}`, accountId, token }); }
+    else {
+      const a = list[index]; if (!a) throw new Error("Akun tidak ditemukan");
+      if (token && !CF_TOK_RE.test(token)) throw new Error("Format API token tidak valid");
+      list[index] = { label: label || a.label, accountId, token: token || a.token };
+    }
+    if (new Set(list.map((a) => a.accountId)).size !== list.length) throw new Error("Account ID itu sudah ada di daftar");
+    writeAccounts(list); return imageView();
+  },
+  "image.account.remove": ({ index }) => { const list = readAccounts(); if (!list[index]) throw new Error("Akun tidak ditemukan"); list.splice(index, 1); writeAccounts(list); return imageView(); },
+  "image.account.move": ({ index, dir }) => {
+    const list = readAccounts(), to = index + (dir < 0 ? -1 : 1);
+    if (!list[index] || !list[to]) throw new Error("Tidak bisa dipindah");
+    [list[index], list[to]] = [list[to], list[index]]; writeAccounts(list); return imageView();
+  },
   "skills.list": () => ({ skills: listSkills() }),
   "skills.toggle": ({ id, on }) => {
     if (!NAME_RE.test(String(id)) || !fs.existsSync(path.join(SKILLS_DIR, id, "SKILL.md"))) throw new Error("Skill tidak ditemukan");
@@ -486,6 +538,18 @@ const actions = {
     const dir = projDir(project), abs = safe(dir, p); if (abs === dir) throw new Error("Path tidak valid");
     fs.mkdirSync(path.dirname(abs), { recursive: true }); fs.writeFileSync(abs, encoding === "base64" ? Buffer.from(content, "base64") : content); return { ok: true };
   },
+  // Video referensi dari chat: Claude tidak bisa menonton video, jadi server membuat lembar 12 frame yang bisa dibaca (Read).
+  "files.videoSheet": ({ project, path: p }) => new Promise((resolve, reject) => {
+    const dir = projDir(project), abs = safe(dir, p);
+    if (!fs.existsSync(abs)) return reject(new Error("Video tidak ditemukan"));
+    const out = abs.replace(/\.[^.\\/]+$/, "") + "-frames.png";
+    // shortcut: 1 frame/detik dari 12 detik pertama; video panjang perlu sampling merata bila dibutuhkan
+    execFile("ffmpeg", ["-y", "-loglevel", "error", "-i", abs, "-vf", "fps=1,scale=480:-1,tile=4x3", "-frames:v", "1", out], { timeout: 60000, windowsHide: true }, (e) => {
+      if (e) return reject(new Error(e.code === "ENOENT" ? "ffmpeg tidak terpasang, frame video tidak bisa dibuat" : "Gagal membaca video"));
+      resolve({ path: path.relative(dir, out).split(path.sep).join("/") });
+    });
+  }),
+  "learn.approve": ({ project }) => learnFromApproval(project),
   "workspace.zip": ({ project }) => {
     const d = projDir(project), { buf, count } = zipDir(d);
     if (!count) throw new Error("Belum ada file untuk disimpan");
@@ -503,6 +567,84 @@ const actions = {
 // ---------- Brain: Claude Code CLI (`claude -p`), memakai login/kuota langganan, bukan API key ----------
 const UUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 let busy = false;
+
+// ---------- Auto-learn: "Setujui Desain" -> Claude menyaring pelajaran dari revisi + desain yang disetujui ke skill vibe-feedback.
+const FEEDBACK_REL = ".claude/skills/vibe-feedback/SKILL.md";
+const FEEDBACK_TEMPLATE = `---
+name: vibe-feedback
+description: Pelajaran dari feedback pengguna VibeDesign (revisi yang diminta dan desain yang disetujui). Use before designing or revising any website, landing page, or UI in VibeDesign, to repeat what this user approved and avoid what they asked to change.
+---
+
+# Feedback pengguna
+
+Ditulis otomatis setiap pengguna menekan Setujui Desain. Butir dengan xN lebih besar lebih sering dikonfirmasi. Terapkan "Lakukan", jauhi "Hindari". Aturan keras skill dk-* (aksesibilitas, gerbang scan.py) tetap menang bila bertentangan.
+
+## Lakukan
+(belum ada)
+
+## Hindari
+(belum ada)
+`;
+function transcript(project) {
+  const recs = (loadStore(storeFile("designharness-messages", project))["designharness-messages"] || []).map((r) => r.value).filter(Boolean);
+  const lines = recs.map((m) => `${m.role === "user" ? "PENGGUNA" : "CLAUDE"}: ${String(m.text || "").replace(/\s+/g, " ").slice(0, m.role === "user" ? 1500 : 500)}`);
+  return lines.join("\n").slice(-30000); // terbaru menang bila riwayat sangat panjang
+}
+// Claude hanya mengembalikan isi SKILL.md baru; server yang menulisnya. Mode -p menolak tulis ke .claude/ dan kita tidak memberi Claude akses tulis ke folder skill.
+function parseFeedbackReply(result) {
+  const m = /```skill\r?\n([\s\S]*?)\r?\n```/.exec(String(result || ""));
+  const t = m && m[1];
+  if (!t || t.length > 20000 || !/^---\r?\nname: vibe-feedback\r?\n/.test(t) || !/^## Lakukan$/m.test(t) || !/^## Hindari$/m.test(t)) return null;
+  const note = /^RINGKAS:\s*(.+)$/m.exec(result);
+  return { content: t.replace(/\s*$/, "\n"), summary: (note ? note[1] : "Feedback diperbarui").trim().slice(0, 400) };
+}
+function learnFromApproval(project) {
+  const dir = projDir(project);
+  if (!fs.existsSync(path.join(dir, "landing.html"))) return Promise.reject(new Error("Belum ada desain untuk disetujui"));
+  if (busy) return Promise.reject(new Error("Brain masih bekerja, setujui setelah selesai"));
+  const abs = path.join(process.cwd(), FEEDBACK_REL);
+  if (!fs.existsSync(abs)) { fs.mkdirSync(path.dirname(abs), { recursive: true }); fs.writeFileSync(abs, FEEDBACK_TEMPLATE); }
+  const P = path.relative(process.cwd(), dir).split(path.sep).join("/");
+  const name = readProjectMeta(dir)?.name || project;
+  const today = new Date().toISOString().slice(0, 10);
+  const prompt = [
+    `Pengguna VibeDesign baru saja MENYETUJUI desain project "${name}" (${P}/landing.html). Tugasmu: belajar dari project ini supaya desain berikutnya lebih cepat disetujui.`,
+    `Bahan: (1) riwayat chat di bawah. Permintaan pengguna SETELAH halaman pertama jadi adalah REVISI = koreksi atas hasil sebelumnya; itu bukti terkuat tentang apa yang pengguna mau dan tidak mau. (2) ${P}/design-system/*/MASTER.md (keputusan desain yang akhirnya disetujui; baca dengan Read). (3) ${P}/landing.html bila perlu memastikan sesuatu.`,
+    `JANGAN mengedit file apa pun. Tugasmu menghasilkan isi BARU dari skill vibe-feedback di bawah. Aturan:`,
+    `- Tulis pelajaran UMUM yang berlaku untuk project lain (selera, kebiasaan, hal yang selalu diminta diubah), bukan detail khusus brand ini. Satu kalimat per butir di bagian "## Lakukan" atau "## Hindari", diakhiri "(x1; sumber: ${name}, ${today}: <kutipan singkat revisi atau keputusan>)".`,
+    `- Hanya pelajaran dengan bukti dari revisi atau persetujuan ini. Bila tidak ada revisi, ambil 1-3 keputusan dari MASTER.md yang membuat desain ini disetujui.`,
+    `- Pelajaran yang sudah ada dan dikuatkan lagi: naikkan xN di butir lama dan tambah sumbernya, jangan menduplikasi. Yang bertentangan dengan butir lama: ganti butir lama dan sebut di sumber bahwa preferensi berubah.`,
+    `- Maksimal 40 butir; gabungkan yang mirip. Hapus "(belum ada)" bila bagian itu sudah berisi. Frontmatter dan dua judul bagian tetap persis.`,
+    `FORMAT BALASAN (wajib, hanya ini): satu blok kode berpenanda skill berisi ISI LENGKAP file baru (mulai dari baris ---), lalu satu baris "RINGKAS: <satu kalimat bahasa Indonesia santai tentang apa yang baru dipelajari>". Bila tidak ada pelajaran baru yang berbukti, kembalikan isi lama tanpa perubahan dengan "RINGKAS: tidak ada pelajaran baru".`,
+    ``, `ISI SKILL SAAT INI:`, "```skill", fs.readFileSync(abs, "utf8").trimEnd(), "```",
+    ``, `RIWAYAT CHAT:`, transcript(project) || "(kosong)",
+  ].join("\n");
+  const brain = loadBrain();
+  busy = true;
+  return new Promise((resolve, reject) => {
+    const args = ["-p", "--output-format", "json", "--model", brain.claudeModel, "--effort", "low", "--allowedTools", "Read", "Glob", "Grep"];
+    const c = spawn(claudeBin(), args, { cwd: process.cwd(), env: cleanEnv(), stdio: ["pipe", "pipe", "pipe"], windowsHide: true });
+    const kill = setTimeout(() => c.kill(), 5 * 60 * 1000);
+    let out = "";
+    c.stdout.on("data", (d) => { if (out.length < 200000) out += d; });
+    c.on("error", (e) => { clearTimeout(kill); busy = false; reject(new Error(`Tidak bisa menjalankan claude: ${e.message}`)); });
+    c.on("close", () => {
+      clearTimeout(kill); busy = false;
+      let ev = {}; try { ev = JSON.parse(out); } catch {}
+      if (!ev.result || ev.is_error) return reject(new Error("Claude gagal belajar dari desain ini"));
+      const u = ev.usage || {};
+      recordUsage("claude", brain.claudeModel, { input: (u.input_tokens || 0) + (u.cache_creation_input_tokens || 0) + (u.cache_read_input_tokens || 0), output: u.output_tokens || 0, cost: ev.total_cost_usd || 0 });
+      const learned = parseFeedbackReply(ev.result);
+      if (!learned) return reject(new Error("Claude tidak membalas dalam format yang benar, jadi tidak ada yang disimpan. Coba Setujui Desain lagi."));
+      fs.writeFileSync(abs, learned.content);
+      const file = storeFile("designharness-approvals", project), db = loadStore(file);
+      (db["designharness-approvals"] ||= []).push({ id: `ap-${Date.now()}`, value: { at: Date.now(), summary: learned.summary } });
+      saveStore(file, db);
+      resolve({ summary: learned.summary, count: db["designharness-approvals"].length });
+    });
+    c.stdin.end(prompt);
+  });
+}
 
 const PY = (rel) => `Bash(python ${rel}:*)`;
 // Aturan izin tulis untuk folder project. Model kadang memakai path absolut (Haiku di Windows), jadi bentuk absolutnya
@@ -584,27 +726,31 @@ function systemPrompt(skills, P = "workspace", grill = false, firstBuild = true,
       `JALUR MENENGAH (build pertama, dipilih pengguna). Riset ringan, tetapi gerbang anti-monoton (gerak, Signature Visual, ritme, gambar) tetap berlaku:`,
       `0. SKILL TRACE: panggil tool Skill untuk: ${REQUIRED_SKILLS_MENENGAH.join(", ")} (+ dk-revamp bila ada situs lama). Baca dk-core/references/recipes.md dan dk-audit/references/slop-patterns.md.`,
       "1. BRIEF: nama, slug industri, platform, aksi utama, pengguna. Ada situs lama? jalankan sitescan.py dulu.",
-      `2. RISET RINGAN: 1-2 kompetitor nyata (WebSearch + WebFetch, atau sitescan.py --fonts-only). observe.py dan bagian Suara pengguna boleh dilewati. Tulis di ${P}/design-system/<slug>/RESEARCH.md dengan Source level jujur, lalu 3 klise + 2 celah.`,
+      `2. RISET RINGAN: 1-2 kompetitor nyata (WebSearch + WebFetch, atau sitescan.py --fonts-only). observe.py boleh dilewati. Tulis di ${P}/design-system/<slug>/RESEARCH.md dengan Source level jujur dan Penilaian Ikuti/Adaptasi/JANGAN ikuti.`,
       INDUSTRY_STEP(P),
       `3. DESIGN SYSTEM: python .claude/skills/dk-core/scripts/search.py "<brief>" --design-system -p "<Nama>" --industry ${P}/industry.json --persist --tokens both --jalur menengah --out ${P} (atau --product <slug> pengganti --industry bila katalog sudah punya industrinya). Resep komposisi datang dari industry.json, bukan dari seed.`,
       "4. KONSEP: isi semua `(isi ...)` di MASTER.md; minimal 1 baris `Keputusan konten/layout/motion: ... <- bukti: ...`.",
       "5. BUILD: ikuti MASTER.md bagian 2, 7, 8, 9. Signature Visual dengan data-signature di layar pertama, motion (transition, animasi masuk, prefers-reduced-motion), min 1 gambar nyata, tidak ada tiga section berbentuk sama berturut-turut.",
       `6. AUDIT: python .claude/skills/dk-audit/scripts/scan.py ${P}/landing.html --out ${P}/audit-scan.md (0 Hard-Fail) dan tastecheck.py ${P}/landing.html --out ${P}/taste. Lihat screenshot, perbaiki satu putaran.`,
     ] : firstBuild ? [
+      ...(jalur === "flagship" ? [`JALUR FLAGSHIP (build pertama, target situs kelas Awwwards). Ikuti langkah jalur penuh di bawah DENGAN perubahan berikut (perubahan ini menang bila bertentangan): (a) RISET: >= 1 kompetitor langsung + >= 2 REFERENSI RASA lintas industri yang dipilih karena motion/art direction-nya (dari pengguna atau situs kelas Awwwards), semua diamati dengan observe.py --video; tulis referensi sebagai blok "### Referensi N: Nama" di RESEARCH.md dengan Source level, Evidence, Motion & micro-animation, dan baris "- Adegan:" (salin bagian Adegan scroll dari observed.md + apa yang dipinjam). (b) DESIGN SYSTEM: tambahkan --jalur flagship (motion tier cinematic, kandidat adegan dari scenes.csv tercetak di MASTER.md bagian 9). (c) BUILD: boleh GSAP + ScrollTrigger + SplitText via ESM CDN (https://cdn.jsdelivr.net/npm/gsap@3/+esm) dan Lenis; wajib >= 1 adegan scroll (sticky stage / scrub) dari scenes.csv atau dari referensi teramati, dan adegan itu Signature Visual (data-signature + data-scene="<id scene>"). Reveal 0,9-1,4s, UI 150-300ms, reduced-motion mematikan scrub/sticky/split/Lenis. (d) AUDIT: setelah scan.py, jalankan observe.py ke landing.html sendiri dan bandingkan bagian Adegan scroll dengan referensi; jalankan dengan --video, lihat scroll-sheet.png, dan nilai rubrik Awwwards (dk-audit/references/critique.md: Design 40, Usability 30, Creativity 20, Content 10; lulus >= 7,5, tidak ada kriteria < 6). Tulis skor + perbandingan di jawaban.`] : []),
       `JALUR PENUH (build pertama). Urutan wajib, tiap langkah punya keluaran yang diperiksa otomatis oleh server dan scan.py:`,
       `0. SKILL TRACE: panggil tool Skill untuk SEMUA ini sebelum menulis halaman: ${REQUIRED_SKILLS.join(", ")} (+ dk-revamp bila ada situs lama). Baca juga referensi: dk-core/references/recipes.md, dk-style/references/assets.md, dk-audit/references/critique.md, dk-audit/references/slop-patterns.md. Server menghitung panggilan Skill dan Read-mu; yang terlewat akan kamu diminta kerjakan ulang.`,
       "1. BRIEF: nama, slug industri, platform (web/app 390), aksi utama, pengguna. Ada situs lama atau URL? Mode revamp: jalankan sitescan.py DULU (logo, warna, font, konten) dan JANGAN mendesain dari teks brief saja.",
-      `2. RISET (dk-competitor, rinci, tidak boleh dilewati): cari minimal 3 kompetitor nyata di industri yang sama dengan WebSearch, lalu AMATI situsnya: \`python .claude/skills/dk-competitor/scripts/observe.py URL1 URL2 URL3 --out ${P}/research --video\` (screenshot desktop+mobile, urutan section, headline/CTA/harga, font+warna terukur, transition/keyframes/pustaka animasi, hover micro-animation terukur) dan \`python .claude/skills/dk-revamp/scripts/sitescan.py URL --fonts-only --out ${P}/revamp/competitors/<nama>.json\`. Lihat screenshot-nya sendiri. Situs yang diblokir ditulis jujur (Blocked-reason), jangan dikarang. Isi ${P}/design-system/<slug>/RESEARCH.md: per kompetitor Evidence (folder observe.py), Konten & urutan section, Pain Point spesifik, User Flow minimal 5 langkah, UI Craft, UX Micro-Mechanics, Motion & micro-animation (salin dari observed.md), Typography, tingkat sumber. Bagian "Suara pengguna": >= 3 keluhan nyata dari ulasan App Store/Play Store/G2/forum lengkap dengan URL (WebSearch + WebFetch). Tutup dengan 3 klise, 2 celah, peta tipografi. Jangan mengarang angka kompetitor.`,
+      `2. RISET (dk-competitor, rinci, tidak boleh dilewati): cari minimal 3 kompetitor nyata di industri yang sama dengan WebSearch, lalu AMATI situsnya: \`python .claude/skills/dk-competitor/scripts/observe.py URL1 URL2 URL3 --out ${P}/research --video\` (screenshot desktop+mobile, urutan section, headline/CTA/harga, font+warna terukur, transition/keyframes/pustaka animasi, hover micro-animation terukur) dan \`python .claude/skills/dk-revamp/scripts/sitescan.py URL --fonts-only --out ${P}/revamp/competitors/<nama>.json\`. Lihat screenshot-nya sendiri. Situs yang diblokir ditulis jujur (Blocked-reason), jangan dikarang. Isi ${P}/design-system/<slug>/RESEARCH.md: per kompetitor Evidence (folder observe.py), struktur konten & urutan section, Layout, UI Craft, Motion & micro-animation (salin dari observed.md), Typography (pairing), Stack & keyword (dari observed.md), tingkat sumber, dan Penilaian Ikuti/Adaptasi/JANGAN ikuti dengan alasan (yang jelek ditandai JANGAN ikuti agar tidak tersalin). Pain point dan keluhan pengguna tidak wajib. Tutup dengan Rangkuman: pola yang diikuti, pola yang JANGAN diikuti, peta pasangan font, keyword segmen. Jangan mengarang angka kompetitor.`,
       INDUSTRY_STEP(P),
       `3. DESIGN SYSTEM: python .claude/skills/dk-core/scripts/search.py "<brief>" --design-system -p "<Nama>" --industry ${P}/industry.json (atau --product <slug>) --persist --tokens both --out ${P} (revamp: tambah --brand ${P}/revamp/site.json --font-decision ...; kompetitor: --competitor "Nama:Heading,Body"). Script memakai industri + resep dari industry.json, memilih preset motion, aturan UX, objek aset, palet, suara font, dan menulis MASTER.md + RESEARCH.md + tokens.`,
-      "4. KONSEP: isi SEMUA teks `(isi ...)` di MASTER.md (thesis, klise dan celah dari RESEARCH.md, Signature Move, Signature Visual, state map, keluarga aset, copy). Tidak boleh ada `(isi` tersisa.",
+      "4. KONSEP: isi SEMUA teks `(isi ...)` di MASTER.md (thesis, rangkuman dari RESEARCH.md, Signature Move, Signature Visual, state map, keluarga aset, copy). Tidak boleh ada `(isi` tersisa.",
       `5. KOMPOSISI: urutan section, isi, dan layout DITURUNKAN dari pola kompetitor dan keluhan pengguna: tulis >= 3 baris "Keputusan konten/layout/motion: ... <- bukti: <kompetitor/URL>" di MASTER.md bagian 2 (HF13). Resep script hanya cadangan; ganti atau buang dengan alasan tertulis, dan jangan jadi pola 3-kartu/3-langkah seragam bila riset tidak mendukungnya. 6. ASET: halaman wajib punya gambar nyata (>= 2, HF14): screenshot produk dari halamanmu sendiri via \`python .claude/skills/dk-style/scripts/assets.py shot ...\`, foto berlisensi via \`assets.py photo "<kueri>" --out ${P}/assets\` (CREDITS.md), atau \`assets.py brief\` bila internet tertutup (minta pengguna menaruh foto). Plus objek, pola, tekstur dari bagian 8 MASTER.md; Signature Visual diberi atribut data-signature dan tampil di layar pertama.`,
-      "7. BUILD: ikuti dk-ux (semua aturan di bagian 7 MASTER.md), dk-stack, dk-typography, dk-tokens (pakai tokens.css). MOTION WAJIB: terapkan SEMUA preset di bagian 9 MASTER.md dengan CSS transition/@keyframes + IntersectionObserver kecil (HTML mandiri, tanpa pustaka eksternal), hanya transform/opacity, plus blok @media (prefers-reduced-motion: reduce). Hero punya gerak masuk, tiap tombol/kartu interaktif punya hover/press/focus bergerak, Signature Visual bergerak bermakna. Halaman statis tanpa gerak dianggap gagal (HF9).",
+      "7. BUILD: ikuti dk-ux (semua aturan di bagian 7 MASTER.md), dk-stack, dk-typography, dk-tokens (pakai tokens.css). MOTION WAJIB: terapkan SEMUA preset di bagian 9 MASTER.md. Animasi masuk, stagger, dan scroll pakai Motion (motion.dev): `<script type=\"module\">import { animate, inView, stagger, scroll } from \"https://cdn.jsdelivr.net/npm/motion@latest/+esm\"</script>` (lihat dk-motion-charts-icons, bagian Motion). Scroll halus berinersia pakai Lenis (`import(\"https://cdn.jsdelivr.net/npm/lenis@1/+esm\")`, bagian Smooth scroll) untuk halaman editorial/hospitality/agensi atau bila referensi/user memintanya; matikan di reduced-motion dan bungkus try/catch. Hover/press/focus tetap CSS transition (min 3). Konten harus tetap terlihat bila skrip gagal dimuat (jangan sembunyikan dengan CSS awal; set state awal lewat JS), default transform/opacity (blur dan clip-path boleh bila ada referensi nyata, catat sebagai Keputusan motion di MASTER.md), plus blok @media (prefers-reduced-motion: reduce). Hero punya gerak masuk, tiap tombol/kartu interaktif punya hover/press/focus bergerak, Signature Visual bergerak bermakna. Halaman statis tanpa gerak dianggap gagal (HF9).",
       `8. AUDIT: python .claude/skills/dk-audit/scripts/scan.py ${P}/landing.html --out ${P}/audit-scan.md (0 Hard-Fail termasuk HF9 gerak, HF10 placeholder, HF11 signature, HF12 riset ber-bukti observe.py, HF13 keputusan dari riset, HF14 gambar nyata), python .claude/skills/dk-audit/scripts/shotcheck.py ${P}/landing.html --click --out ${P}/audit-shots, python .claude/skills/dk-audit/scripts/tastecheck.py ${P}/landing.html --out ${P}/taste. Lihat screenshot-nya sendiri, nilai taste (>= 9/12), perbaiki, ulang sekali. Laporkan angka hasil ukur, jangan menebak.`,
     ] : [
-      "REVISI: landing.html sudah ada, edit file yang ada, jangan ulang dari nol. Tetap patuhi MASTER.md, RESEARCH.md, motion (HF9) dan semua gerbang scan.py. Panggil skill yang relevan dengan perubahan (mis. dk-motion-charts-icons untuk gerak, dk-ux untuk form/state, dk-typography untuk font).",
+      "REVISI RINGAN: landing.html sudah ada, edit file yang ada, jangan ulang dari nol. MASTER.md dan RESEARCH.md sudah menyimpan keputusan dan riset: JANGAN memanggil ulang semua skill dan JANGAN riset ulang kecuali pengguna meminta referensi/arah baru. Panggil hanya skill yang menyangkut perubahan (gerak: dk-motion-charts-icons; form/state: dk-ux; font: dk-typography; warna/gaya/aset: dk-style) dan dk-audit. Tetap patuhi MASTER.md, motion (HF9), dan semua gerbang scan.py. Keputusan yang berubah ditulis ulang di MASTER.md (baris Keputusan ... <- bukti).",
+      ...(jalur === "flagship" ? [`Jalur flagship: bila perubahan menyentuh visual atau gerak, jalankan observe.py ${P}/landing.html --video --out ${P}/audit-observe, lihat scroll-sheet.png, dan laporkan skor rubrik Awwwards sebelum dan sesudah.`] : []),
       `Setelah mengubah, jalankan: python .claude/skills/dk-audit/scripts/scan.py ${P}/landing.html --out ${P}/audit-scan.md lalu shotcheck.py ${P}/landing.html --click --out ${P}/audit-shots dan perbaiki temuan.`,
     ]),
+    `MASTER.md/RESEARCH.md yang sudah ada: bila search.py mencetak "PERSIST SKIP ... exists", itu BUKAN galat dan JANGAN minta izin --force ke pengguna. Baca file yang ada lalu perbarui bagian yang perlu dengan Edit.`,
+    ...(skills.includes("vibe-feedback") ? [`PELAJARAN DARI PENGGUNA: baca ${FEEDBACK_REL} sebelum mendesain atau merevisi. Itu kumpulan revisi dan persetujuan pengguna ini dari project sebelumnya; terapkan "Lakukan", jauhi "Hindari" (aturan keras dk-* tetap menang).`] : []),
     `Hasil akhir: ${P}/landing.html (nama file tetap landing.html karena itu yang dipratinjau, juga untuk mockup aplikasi mobile 390px), satu file HTML mandiri (CSS inline, tanpa framework, tanpa script eksternal; Google Fonts via @import boleh; logo situs lama boleh berupa file lokal revamp/logo.*). Tulis HANYA di dalam ${P}/.`,
     "Jawab ringkas dalam Bahasa Indonesia santai (gue/lo): keputusan desain utama, hasil riset, hasil audit (angka), dan apa yang belum dicek. Jangan tempel kode di jawaban.",
     `Skill yang boleh dipakai: ${skills.join(", ") || "(tidak ada)"}.`,
@@ -619,7 +765,7 @@ function toolLabel(name, input = {}) {
   return name;
 }
 
-export { posixAbs, systemPrompt, allowedFor, REQUIRED_SKILLS, REQUIRED_SKILLS_MENENGAH, REQUIRED_READS, requiredSkills, requiredReads, runScan, ensureAppBuild, previewKind, appOutDir };
+export { parseFeedbackReply, posixAbs, systemPrompt, allowedFor, REQUIRED_SKILLS, REQUIRED_SKILLS_MENENGAH, REQUIRED_READS, requiredSkills, requiredReads, runScan, ensureAppBuild, previewKind, appOutDir };
 // Pemeriksaan otomatis setelah brain selesai: skill yang terlewat, referensi yang tidak dibaca, dan gerbang scan.py (HF1-HF14).
 function runScan(P) {
   return new Promise((resolve) => {
@@ -661,7 +807,7 @@ export function chatHandler(req, res) {
     if (!reset) { try { const sid = JSON.parse(fs.readFileSync(SESSION_FILE, "utf8")).sessionId; if (UUID_RE.test(sid)) sessionId = sid; } catch {} }
     const all = listSkills(); const skills = all.filter((s) => s.on);
     const off = all.filter((s) => !s.on).map((s) => s.id);
-    const jalur = brain.jalur === "menengah" ? "menengah" : "penuh";
+    const jalur = JALURS.includes(brain.jalur) ? brain.jalur : "penuh";
     const required = requiredSkills(jalur).filter((id) => skills.some((s) => s.id === id));
     const called = new Set(), reads = new Set();
     let child = null, killed = false;
@@ -716,7 +862,7 @@ export function chatHandler(req, res) {
       if (firstBuild) {
         const miss = required.filter((id) => !called.has(id));
         if (miss.length) out.push(`Skill belum dipanggil lewat tool Skill: ${miss.join(", ")}. Panggil sekarang, baca isinya, lalu terapkan yang relevan ke halaman.`);
-        const noRead = requiredReads(jalur).filter((r) => ![...reads].some((x) => x.endsWith(r)));
+        const noRead = [...requiredReads(jalur), ...(skills.some((s) => s.id === "vibe-feedback") && fs.existsSync(FEEDBACK_REL) ? ["vibe-feedback/SKILL.md"] : [])].filter((r) => ![...reads].some((x) => x.endsWith(r)));
         if (noRead.length) out.push(`Referensi belum dibaca (Read): ${noRead.join(", ")}.`);
       }
       const sc = await runScan(P);

@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Padma Hotels • Boutique Stays in Indonesia</title>
+<meta name="description" content="Personally designed rooms between quiet minimalism and warm coziness, in Ubud, Bandung and Semarang.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gilda+Display&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0e1201;--cream:#fff0ca;--clay:#b45f37;--serif:"Gilda Display",Georgia,serif;--sans:Inter,system-ui,sans-serif}
+*{box-sizing:border-box;margin:0}
+html{background:var(--ink)}
+html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!important}
+body{background:var(--ink);color:var(--cream);font:400 16px/1.5 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--cream);outline-offset:3px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* nav: small cream pills, fixed top-right like Casa Momo */
+.logo{position:fixed;left:clamp(16px,2vw,32px);top:20px;z-index:50;font:400 22px var(--serif);letter-spacing:.04em;mix-blend-mode:difference;color:#fff}
+nav{position:fixed;right:clamp(16px,2vw,32px);top:16px;z-index:50;display:flex;gap:2px;padding:3px;border-radius:6px;background:rgba(14,18,1,.62)}
+nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;font-size:14px;border-radius:4px}
+nav a:hover{background:rgba(255,240,202,.14)}
+nav a.book{background:var(--cream);color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 18px;border-radius:4px;background:var(--cream);color:var(--ink);font-size:14px}
+.btn:hover{background:#fff}
+
+/* 1 hero */
+.hero{position:relative;height:100svh;min-height:560px;overflow:hidden}
+.hero img{position:absolute;inset:-6%;width:112%;height:112%;object-fit:cover;filter:saturate(.95)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,18,1,.35),rgba(14,18,1,0) 30%,rgba(14,18,1,.45))}
+.hero h1{position:absolute;inset:0;z-index:2;font:400 clamp(4.5rem,1rem + 17vw,19rem)/.86 var(--serif);letter-spacing:-.01em;pointer-events:none}
+.hero h1 span{position:absolute;display:block;overflow:hidden;padding-bottom:.08em}
+.hero h1 span i{display:block;font-style:normal;transform:translateY(105%);animation:rise 1.4s cubic-bezier(.16,1,.3,1) forwards}
+.hero h1 .a{left:clamp(14px,2vw,32px);top:56px}.hero h1 .b{right:clamp(14px,2vw,32px);bottom:20px}
+.hero h1 .b i{animation-delay:.18s}
+@keyframes rise{to{transform:none}}
+.hero .btn{position:absolute;left:clamp(14px,2vw,32px);bottom:20px;z-index:3}
+.hero .sr-h{position:absolute;opacity:0}
+
+/* 2 statement */
+.statement{min-height:100svh;padding:clamp(120px,22vh,220px) clamp(16px,2vw,32px) 48px;display:flex;align-items:flex-start}
+.statement p{font:400 clamp(2rem,1rem + 4.4vw,5.6rem)/1.06 var(--sans);letter-spacing:-.03em;max-width:15em;margin-left:auto;text-align:right}
+.statement em{font-style:normal;color:var(--cream)}.statement p{color:rgba(255,240,202,.92)}
+.statement .w{opacity:.3;transition:opacity .5s}.statement .w.on{opacity:1}
+
+/* 3 boutique list */
+.suite{padding:48px clamp(16px,2vw,32px) 120px}
+.suite__t{display:flex;align-items:baseline;justify-content:space-between;border-top:1px solid rgba(255,240,202,.25);padding-top:14px;margin-bottom:28px;font-size:14px}
+.suite h2{font:400 clamp(3rem,1rem + 7vw,8rem)/.95 var(--serif)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+.card{position:relative;display:block;aspect-ratio:3/4;overflow:hidden;border-radius:4px}
+.card img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s cubic-bezier(.16,1,.3,1)}
+.card:hover img{transform:scale(1.05)}
+.card figcaption{position:absolute;left:0;right:0;bottom:0;padding:48px 16px 16px;background:linear-gradient(0deg,rgba(14,18,1,.75),transparent);font-size:14px}
+.card b{display:block;font:400 clamp(1.6rem,1rem + 1.4vw,2.4rem)/1.05 var(--serif)}
+.rv{opacity:0;transform:translateY(40px);transition:opacity 1.2s cubic-bezier(.16,1,.3,1),transform 1.2s cubic-bezier(.16,1,.3,1)}
+.rv.on{opacity:1;transform:none}
+
+/* 4 feel at home: tall sticky stage, objects fly from depth */
+.fly{height:520vh;position:relative}
+.stage{position:sticky;top:0;height:100svh;overflow:hidden;perspective:1200px;background:var(--ink)}
+.arch{position:absolute;left:50%;top:50%;width:min(62vw,640px);transform:translate(-50%,-50%);opacity:0;color:var(--cream);will-change:transform,opacity}
+.o{position:absolute;left:50%;top:50%;width:clamp(190px,28vw,460px);aspect-ratio:1;opacity:0;will-change:transform,opacity;pointer-events:none}
+.o img{width:100%;height:100%;object-fit:contain}
+.fly h2{position:absolute;inset:0;z-index:3000;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font:400 clamp(3rem,1rem + 9vw,10rem)/.95 var(--serif);pointer-events:none}
+.hw{display:inline-block;overflow:hidden;padding:.06em .04em;vertical-align:top}.hw>span{display:inline-block;transform-origin:50% 100%;will-change:transform}
+
+/* 5 hi + philosophy */
+.hi{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,64px);padding:120px clamp(16px,2vw,32px)}
+.hi img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px}
+.hi h2{font:400 clamp(2.6rem,1rem + 5vw,6.4rem)/.98 var(--serif);margin-bottom:24px}
+.hi p{max-width:30em;font-size:clamp(1rem,.9rem + .5vw,1.35rem);color:rgba(255,240,202,.85)}
+.phil{padding:40px clamp(16px,2vw,32px) 140px;border-top:1px solid rgba(255,240,202,.25);margin:0 clamp(16px,2vw,32px);padding-inline:0}
+.phil h3{font-size:14px;font-weight:400;margin:14px 0 28px}
+.phil p{font:400 clamp(1.8rem,1rem + 3vw,4rem)/1.1 var(--sans);letter-spacing:-.03em;max-width:17em}
+
+/* 6 reviews */
+.rev{padding:0 clamp(16px,2vw,32px) 140px}
+.rev h2{font:400 clamp(2.4rem,1rem + 4vw,5rem)/1 var(--serif);margin-bottom:32px}
+.rg{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.rg blockquote{border:1px solid rgba(255,240,202,.25);border-radius:4px;padding:24px;display:flex;flex-direction:column;gap:20px;justify-content:space-between;min-height:220px}
+.rg q{font-size:1.1rem;line-height:1.4;quotes:none}.rg cite{font-size:14px;font-style:normal;opacity:.7}
+
+/* 7 locations + footer clay */
+.loc{padding:0 clamp(16px,2vw,32px) 120px}
+.loc h2{font:400 clamp(2.4rem,1rem + 4vw,5rem)/1 var(--serif);margin-bottom:24px}
+.loc ul{list-style:none;padding:0;border-top:1px solid rgba(255,240,202,.25)}
+.loc li{display:flex;justify-content:space-between;align-items:center;gap:16px;border-bottom:1px solid rgba(255,240,202,.25);padding:22px 0;font:400 clamp(1.4rem,1rem + 1.6vw,2.4rem)/1.1 var(--serif)}
+.loc li span{font:400 14px var(--sans);opacity:.7}
+footer{background:var(--clay);color:var(--cream);padding:96px clamp(16px,2vw,32px) 40px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:24px;font-size:15px}
+footer ul{list-style:none;padding:0;display:grid;gap:4px}footer a{display:inline-flex;min-height:44px;align-items:center}footer a:hover{text-decoration:underline}
+footer small{grid-column:1/-1;opacity:.75;font-size:12px;margin-top:48px}
+
+@media (max-width:760px){
+ nav a{padding:0 10px;font-size:13px}nav a:not(.book):nth-child(n+3){display:none}
+ .cards,.rg,.hi{grid-template-columns:1fr}.statement p{text-align:left;margin-left:0}
+ footer{grid-template-columns:1fr 1fr}.o{width:clamp(180px,52vw,320px)}
+}
+@media (prefers-reduced-motion:reduce){
+ .hero h1 span i{animation:none;transform:none}.rv{opacity:1;transform:none;transition:none}.statement .w{opacity:1}
+ .fly{height:auto}.stage{position:static;height:auto;padding:96px 16px;perspective:none}.fly h2{position:static;margin-bottom:32px}
+ .arch{display:none}.o{position:static;opacity:1;transform:none!important;display:inline-block;width:42%;margin:2%}
+}
+</style>
+</head>
+<body>
+<a class="logo" href="#top" aria-label="Padma Hotels home">PADMA HOTELS</a>
+<nav aria-label="Main"><a href="#hotels">Hotels</a><a href="#about">About</a><a href="#contact">Contact</a><a class="book" href="#contact">Book Now ↗</a></nav>
+
+<main id="top">
+<section class="hero" aria-label="Padma Hotels">
+  <img width="1024" height="1024" src="assets/hero.jpg" alt="A warm hotel suite at golden hour with rattan chairs, a brass floor lamp and linen curtains (AI illustration)">
+  <h1 aria-label="Padma Hotels"><span class="a" aria-hidden="true"><i>PADMA</i></span><span class="b" aria-hidden="true"><i>HOTELS</i></span></h1>
+  <a class="btn" href="#contact">Book Your Stay ↗</a>
+</section>
+
+<section class="statement" aria-label="Philosophy">
+  <p id="stmt">Between quiet minimalism and warm coziness a room emerges where you can arrive, breathe and <em>let go.</em></p>
+</section>
+
+<section class="suite" id="hotels">
+  <div class="suite__t"><span>Hotels</span><span>03 properties</span></div>
+  <h2 class="rv">Ubud, Bandung, Semarang</h2>
+  <div class="cards">
+    <a class="card rv" href="#contact"><img width="1024" height="1024" src="assets/lounge.jpg" alt="Lounge corner with a carved wooden daybed and terracotta pots (AI illustration)" loading="lazy"><figcaption><b>Padma Ubud</b>Rice terraces, slow mornings</figcaption></a>
+    <a class="card rv" href="#contact"><img width="1024" height="1024" src="assets/garden.jpg" alt="Courtyard garden at dusk with frangipani and lanterns (AI illustration)" loading="lazy"><figcaption><b>Padma Bandung</b>Cool hills, long dinners</figcaption></a>
+    <a class="card rv" href="#contact"><img width="1024" height="1024" src="assets/hero.jpg" alt="Suite with rattan chairs in golden light (AI illustration)" loading="lazy"><figcaption><b>Padma Semarang</b>Old city, quiet courtyards</figcaption></a>
+  </div>
+</section>
+
+<section class="fly" id="fly" aria-label="Feel at home">
+  <div class="stage">
+    <svg class="arch" viewBox="0 0 400 520" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M30 500V200C30 90 110 20 200 20s170 70 170 180v300M30 500h340M90 500V220c0-60 50-110 110-110s110 50 110 110v280M140 330h120M140 400h120"/></svg>
+    <div class="o" data-f><img width="480" height="480" src="assets/o-chair.webp" alt=""></div>
+    <div class="o" data-f><img width="480" height="480" src="assets/o-cushion.webp" alt=""></div>
+    <div class="o" data-f><img width="480" height="480" src="assets/o-lamp.webp" alt=""></div>
+    <div class="o" data-f><img width="480" height="480" src="assets/o-flower.webp" alt=""></div>
+    <div class="o" data-f><img width="480" height="480" src="assets/o-radio.webp" alt=""></div>
+    <div class="o" data-f><img width="480" height="480" src="assets/o-jar.webp" alt=""></div>
+    <div class="o" data-f><img width="480" height="480" src="assets/o-plant.webp" alt=""></div>
+    <div class="o" data-f><img width="480" height="480" src="assets/o-painting.webp" alt=""></div>
+    <h2 class="fly__head">Feel at Home.<br>Beautifully.</h2>
+  </div>
+</section>
+
+<section class="hi" id="about">
+  <img width="1024" height="1024" src="assets/lounge.jpg" alt="A quiet corner of a Padma hotel lounge (AI illustration)" loading="lazy">
+  <div><h2 class="rv">Hi, we're Padma.</h2><p class="rv">Three small hotels, each designed by hand: vintage teak, woven rattan, brass lamps and the smell of frangipani. No lobby theatre. Just a good bed, a slow breakfast and people who remember your name.</p></div>
+</section>
+<section class="phil"><h3>Our philosophy</h3><p class="rv">Fewer things, chosen with care. A room should feel lived in the moment you open the door.</p></section>
+
+<section class="rev" aria-label="Reviews"><h2 class="rv">Recent reviews</h2>
+  <div class="rg">
+    <blockquote class="rv"><q>The kind of quiet you cannot buy at a big resort. I slept eleven hours.</q><cite>Anika, Ubud, 5 nights</cite></blockquote>
+    <blockquote class="rv"><q>Every object in the room had a story, and the staff told it with a smile.</q><cite>Dimas, Bandung, 3 nights</cite></blockquote>
+    <blockquote class="rv"><q>We came for a weekend and extended twice. The courtyard at dusk is perfect.</q><cite>Lena, Semarang, 4 nights</cite></blockquote>
+  </div>
+</section>
+<section class="loc"><h2 class="rv">Locations</h2>
+  <ul><li>Padma Ubud <span>Bali</span></li><li>Padma Bandung <span>West Java</span></li><li>Padma Semarang <span>Central Java</span></li></ul>
+</section>
+</main>
+
+<footer id="contact">
+  <ul><li><a href="#hotels">Hotels</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li></ul>
+  <ul><li><a href="#">Instagram</a></li><li><a href="#">LinkedIn</a></li></ul>
+  <ul><li><a href="mailto:stay@padma.example">stay@padma.example</a></li><li>+62 000 0000 000</li></ul>
+  <small>Design mockup. Images are AI illustrations (Cloudflare Workers AI, flux-1-schnell), for review only, not for release.</small>
+</footer>
+
+<script>
+(function(){
+  var reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  var clamp=function(x){return Math.max(0,Math.min(1,x))},sm=function(x){return x*x*(3-2*x)};
+  var $=function(s,r){return(r||document).querySelector(s)},$$=function(s,r){return[].slice.call((r||document).querySelectorAll(s))};
+
+  /* statement: words light up with scroll */
+  var st=$('#stmt'),stHtml=st.innerHTML;
+  st.innerHTML=stHtml.replace(/(<em>)(.*?)(<\/em>)|([^<\s]+)/g,function(m,a,b,c,w){return a?'<em>'+b.split(' ').map(function(x){return'<span class="w">'+x+'</span>'}).join(' ')+'</em>':'<span class="w">'+w+'</span>'});
+  var sw=$$('.w',st);
+
+  /* reveal */
+  if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.15});$$('.rv').forEach(function(e){io.observe(e)})}else $$('.rv').forEach(function(e){e.classList.add('on')});
+
+  /* fly-through */
+  var fly=$('#fly'),cards=$$('[data-f]'),arch=$('.arch'),fh=$('.fly__head');
+  var fl=fh.innerHTML.split(/<br\s*\/?>/i);fh.setAttribute('aria-label',fl.join(' '));
+  if(!reduce)fh.innerHTML=fl.map(function(l){return l.trim().split(/\s+/).map(function(w){return'<span class="hw" aria-hidden="true"><span>'+w+'</span></span>'}).join(' ')}).join('<br>');
+  var words=$$('.hw > span',fh);
+  var cfg=[[1.2,-.30,-.14,-3],[1.7,.28,.12,2.5],[2.2,-.22,.24,-2],[2.7,.26,-.22,3],[3.2,-.36,.04,-2.5],[3.7,.14,.30,2],[4.2,.38,-.08,-3],[4.7,-.10,-.28,2.5]];
+  var fp=0,mx=0,my=0,tx=0,ty=0,on=false,last=0;
+  function render(){
+    var W=innerWidth,H=innerHeight,intro=sm(clamp(fp/.14));
+    cards.forEach(function(c,i){
+      var g=cfg[i],dist=g[0]-fp*5.2+(1-intro)*1.6;
+      if(dist<=.1||dist>6){c.style.opacity='0';return}
+      var f=.32/dist,sc=Math.min(f,3);
+      c.style.opacity=String(clamp((5.8-dist)/1.6)*(.55+.45*clamp(1.4-dist))*clamp((dist-.1)/.1)*intro);
+      c.style.zIndex=String(1000-Math.round(dist*100));
+      c.style.transform='translate(-50%,-50%) translate('+(g[1]*W*f-mx*120*f)+'px,'+(g[2]*H*f-my*80*f)+'px) rotateY('+(-mx*18*Math.min(f,1.6))+'deg) rotateX('+(my*13*Math.min(f,1.6))+'deg) rotate('+g[3]+'deg) scale('+sc+')';
+    });
+    arch.style.opacity=String(.2*clamp(fp/.2)*(1-clamp((fp-.85)/.1)));
+    arch.style.transform='translate(-50%,-50%) scale('+(.7+fp*2.6)+')';
+  }
+  function tick(t){
+    if(!on){last=0;return}
+    var dt=last?Math.min(.05,(t-last)/1000):.016;last=t;var k=1-Math.exp(-dt/.22);
+    mx+=(tx-mx)*k;my+=(ty-my)*k;render();requestAnimationFrame(tick);
+  }
+  addEventListener('pointermove',function(e){if(e.pointerType==='touch')return;tx=e.clientX/innerWidth*2-1;ty=e.clientY/innerHeight*2-1});
+  if(!reduce&&'IntersectionObserver' in window)new IntersectionObserver(function(es){var v=es[0].isIntersecting;if(v&&!on){on=true;requestAnimationFrame(tick)}else if(!v)on=false}).observe(fly);
+
+  var ticking=false;
+  function update(){
+    ticking=false;if(reduce)return;
+    var y=scrollY,H=innerHeight;
+    var hp=clamp(y/H);$('.hero img').style.transform='scale('+(1.0+hp*.06)+')';
+    var r=st.getBoundingClientRect(),sp=clamp((H*.85-r.top)/(r.height*.9+H*.3));
+    sw.forEach(function(w,i){w.classList.toggle('on',i/sw.length<sp*1.15)});
+    fp=clamp((y-fly.offsetTop)/Math.max(1,fly.offsetHeight-H));
+    words.forEach(function(w,i){var a=clamp((fp-i*.02)/.08),o=clamp((fp-.82-i*.012)/.06);w.style.visibility=(a<=0||o>=1)?'hidden':'visible';w.style.transform='translateY('+((1-sm(a))*130-sm(o)*130)+'%) rotate('+((1-sm(a))*8-sm(o)*8)+'deg)'});
+    render();
+  }
+  addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(update)}},{passive:true});
+  addEventListener('resize',update);
+  update();
+
+  /* Lenis smooth scroll */
+  if(!reduce)import('https://cdn.jsdelivr.net/npm/lenis@1/+esm').then(function(m){var l=new m.default({lerp:.075,wheelMultiplier:.9});window.__lenis=l;l.on('scroll',update);var raf=function(t){l.raf(t);requestAnimationFrame(raf)};requestAnimationFrame(raf)}).catch(function(){});
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Marcellus&family=Manrope:wght@400;500;600&display=swap');
+:root {
+  --color-primary: #1A2A22;
+  --color-secondary: #B59C71;
+  --color-cta: #1A2A22;
+  --color-background: #F7F3EA;
+  --color-surface: #EDE8DB;
+  --color-text: #1A2A22;
+  --color-text-muted: #626256;
+  --color-border: #D8D1BE;
+  --color-success: #2E7D5B;
+  --color-warning: #8A5F17;
+  --color-error: #A93C2E;
+  --color-on-primary: #F7F3EA;
+  --color-gold-on-dark: #B59C71; --color-ink-deep: #1A2A22;
+  --color-on-cta: #F7F3EA;
+  --font-heading: "Cormorant Garamond", Georgia, serif;
+  --font-label: "Marcellus", "Cormorant Garamond", Georgia, serif;
+  --font-body: "Manrope", system-ui, sans-serif;
+  --font-mono: ui-monospace, monospace;
+  --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px; --space-6: 24px; --space-8: 32px; --space-12: 48px; --space-16: 64px; --space-24: 96px; --space-32: 128px;
+  --text-xs: 12px; --text-sm: 14px; --text-base: 16px; --text-lg: 20px; --text-xl: 24px; --text-2xl: 32px; --text-3xl: 40px; --text-4xl: 56px; --text-5xl: 80px; --text-6xl: 112px;
+  --radius-sm: 0px; --radius-control: 2px; --radius-card: 2px;
+  --tap-min: 44px; --content-max: 1200px; --app-max: 480px;
+  --shadow-1: 0 1px 3px color-mix(in srgb, var(--color-text) 10%, transparent);
+  --shadow-2: 0 8px 24px color-mix(in srgb, var(--color-text) 12%, transparent);
+  --border-w: 1px;
+  --text-display: clamp(2.75rem, 1.2rem + 7vw, 7rem); --text-display-app: clamp(2rem, 1rem + 6vw, 2.75rem);
+  --leading-display: 1.05; --tracking-display: -0.01em; --leading-body: 1.55;
+  --section-y: clamp(4rem, 2rem + 8vw, 9rem); --group-gap: var(--space-4); --block-gap: clamp(2rem, 1rem + 4vw, 4rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --dur-fast: 150ms; --dur-base: 250ms; --dur-slow: 500ms;
+}

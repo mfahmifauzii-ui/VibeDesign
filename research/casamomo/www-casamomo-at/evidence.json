@@ -1,0 +1,486 @@
+{
+ "url": "https://www.casamomo.at",
+ "slug": "www-casamomo-at",
+ "checked": "2026-12-08",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Casa Momo • Boutique Apartments in Graz",
+ "description": "Personally designed apartments for short and longer stays, between quiet minimalism and warm coziness. Discover boutique, garden, loft and urban apartments.",
+ "lang": "en",
+ "docHeight": 17693,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "section",
+   "cls": "framer-1xtxml1",
+   "top": 0,
+   "height": 800,
+   "heading": "",
+   "words": 37,
+   "images": 2,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "framer-1ao0xob",
+   "top": 801,
+   "height": 795,
+   "heading": "",
+   "words": 17,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "framer-1c97q5r hidden-o5o8qi",
+   "top": 1596,
+   "height": 800,
+   "heading": "",
+   "words": 4,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "framer-chahzh",
+   "top": 2396,
+   "height": 320,
+   "heading": "Apartments",
+   "words": 3,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "framer-mefgjz",
+   "top": 2716,
+   "height": 3940,
+   "heading": "Boutique N°1",
+   "words": 64,
+   "images": 9,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "framer-1cs5c92",
+   "top": 6656,
+   "height": 1239,
+   "heading": "Hi, I'm Moritz",
+   "words": 129,
+   "images": 1,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "div",
+   "cls": "framer-14rt0li-container",
+   "top": 7895,
+   "height": 4000,
+   "heading": "FeelatHome.Beautifully.",
+   "words": 1,
+   "images": 8,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 7,
+   "tag": "div",
+   "cls": "framer-1kqde9i",
+   "top": 11896,
+   "height": 700,
+   "heading": "",
+   "words": 14,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 8,
+   "tag": "div",
+   "cls": "framer-lanjrj",
+   "top": 12596,
+   "height": 800,
+   "heading": "",
+   "words": 4,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 9,
+   "tag": "section",
+   "cls": "framer-wdibp9",
+   "top": 13396,
+   "height": 320,
+   "heading": "My Philosophy",
+   "words": 2,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 10,
+   "tag": "section",
+   "cls": "framer-12fvlh6",
+   "top": 13716,
+   "height": 739,
+   "heading": "Design",
+   "words": 71,
+   "images": 0,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 11,
+   "tag": "div",
+   "cls": "framer-c0inle",
+   "top": 14455,
+   "height": 1291,
+   "heading": "Recent Reviews",
+   "words": 371,
+   "images": 5,
+   "svgs": 26,
+   "bgImage": false,
+   "cards": 12,
+   "buttons": 0
+  },
+  {
+   "i": 12,
+   "tag": "section",
+   "cls": "framer-10bxu26",
+   "top": 15746,
+   "height": 1058,
+   "heading": "Locations",
+   "words": 51,
+   "images": 1,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 13,
+   "tag": "footer",
+   "cls": "framer-18na9ah",
+   "top": 16804,
+   "height": 889,
+   "heading": "",
+   "words": 216,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 2,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h2",
+   "text": "Apartments",
+   "px": 64
+  },
+  {
+   "tag": "h2",
+   "text": "Boutique N°1",
+   "px": 19
+  },
+  {
+   "tag": "h2",
+   "text": "Boutique N°2",
+   "px": 19
+  },
+  {
+   "tag": "h2",
+   "text": "Boutique N°3",
+   "px": 19
+  },
+  {
+   "tag": "h2",
+   "text": "Boutique N°4",
+   "px": 19
+  },
+  {
+   "tag": "h2",
+   "text": "Loft N°1",
+   "px": 19
+  },
+  {
+   "tag": "h2",
+   "text": "Loft N°2",
+   "px": 19
+  },
+  {
+   "tag": "h2",
+   "text": "Loft N°3",
+   "px": 19
+  },
+  {
+   "tag": "h2",
+   "text": "Garden N°1",
+   "px": 19
+  },
+  {
+   "tag": "h2",
+   "text": "Urban N°1",
+   "px": 19
+  },
+  {
+   "tag": "h2",
+   "text": "Hi, I'm Moritz",
+   "px": 120
+  },
+  {
+   "tag": "h2",
+   "text": "My Philosophy",
+   "px": 64
+  },
+  {
+   "tag": "h3",
+   "text": "Design",
+   "px": 26
+  },
+  {
+   "tag": "h3",
+   "text": "Warmth",
+   "px": 26
+  },
+  {
+   "tag": "h3",
+   "text": "Vintage",
+   "px": 26
+  },
+  {
+   "tag": "h2",
+   "text": "Recent Reviews",
+   "px": 64
+  },
+  {
+   "tag": "h2",
+   "text": "Recent Reviews",
+   "px": 64
+  },
+  {
+   "tag": "h2",
+   "text": "Recent Reviews",
+   "px": 64
+  },
+  {
+   "tag": "h2",
+   "text": "Recent Reviews",
+   "px": 64
+  },
+  {
+   "tag": "h2",
+   "text": "Recent Reviews",
+   "px": 64
+  },
+  {
+   "tag": "h2",
+   "text": "Recent Reviews",
+   "px": 64
+  },
+  {
+   "tag": "h2",
+   "text": "Recent Reviews",
+   "px": 64
+  },
+  {
+   "tag": "h2",
+   "text": "Locations",
+   "px": 120
+  }
+ ],
+ "nav": [
+  "Apartments A A p p a a r r t t m m e e n",
+  "About A A b b o o u u t t",
+  "Contact C C o o n n t t a a c c t t",
+  "Book Now B B o o o o k k N N o o w w"
+ ],
+ "ctas": [],
+ "prices": [],
+ "forms": [],
+ "images": {
+  "count": 19,
+  "withAlt": 13,
+  "lazy": 18,
+  "svgInline": 46,
+  "video": 1,
+  "sample": [
+   {
+    "src": "https://framerusercontent.com/images/jHPR40TEGNdp27MUIjYyaJnHRGU.jpg?width=1920&height=1080&scale-down-to=1920",
+    "w": 1284,
+    "h": 804,
+    "alt": ""
+   },
+   {
+    "src": "https://hn1voalbgqbviafn.public.blob.vercel-storage.com/Images/Casa-Momo-Cover-Image-1.webp",
+    "w": 640,
+    "h": 520,
+    "alt": "Sunlit apartment interior with herringbone parquet floor, tall windows and a woo"
+   },
+   {
+    "src": "https://hn1voalbgqbviafn.public.blob.vercel-storage.com/Images/Boutique-1-Cover.webp",
+    "w": 586,
+    "h": 680,
+    "alt": "Boutique N°1 • bed with a navy headboard, tufted cushions and a green table lamp"
+   },
+   {
+    "src": "https://hn1voalbgqbviafn.public.blob.vercel-storage.com/Images/Boutique-2-Cover.webp",
+    "w": 586,
+    "h": 453,
+    "alt": "Boutique N°2 • living room with a rust-orange velvet sofa, a green lounge chair "
+   },
+   {
+    "src": "https://hn1voalbgqbviafn.public.blob.vercel-storage.com/Images/Boutique-3-Cover.webp",
+    "w": 586,
+    "h": 453,
+    "alt": "Boutique N°3 • dining table with wooden chairs and a mountain painting, seen thr"
+   },
+   {
+    "src": "https://hn1voalbgqbviafn.public.blob.vercel-storage.com/Images/Boutique-4-Cover.webp",
+    "w": 586,
+    "h": 680,
+    "alt": "Boutique N°4 • living room with a grey sofa, round side tables, a yellow rug and"
+   },
+   {
+    "src": "https://hn1voalbgqbviafn.public.blob.vercel-storage.com/Images/Loft-1-Cover.webp",
+    "w": 586,
+    "h": 680,
+    "alt": "Loft N°1 • bed with linen and green velvet cushions under a skylight and an oliv"
+   },
+   {
+    "src": "https://hn1voalbgqbviafn.public.blob.vercel-storage.com/Images/Loft-2-Cover.webp",
+    "w": 586,
+    "h": 453,
+    "alt": "Loft N°2 • attic dining corner with a blue table, wire chairs and dried eucalypt"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Inter",
+  "headingPx": 16,
+  "headingWeight": "400",
+  "headingTransform": "none",
+  "body": "EL PACRE Regular",
+  "bodyPx": 160,
+  "mono": [],
+  "ratio": 0.1
+ },
+ "colors": {
+  "bodyBg": "rgb(46, 48, 28)",
+  "bodyText": "rgb(0, 0, 0)",
+  "link": "rgb(14, 18, 1)",
+  "primaryCta": ""
+ },
+ "surface": {
+  "radii": [
+   "2px x5",
+   "4px x5"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 4,
+  "cssAnimationRules": 6,
+  "keyframes": 3,
+  "keyframeNames": [
+   "casa-pulse",
+   "casa-scroll-hint",
+   "__framer-editorbar-spinner-spin"
+  ],
+  "transitionProps": [
+   "opacity x2",
+   "unset x1",
+   "visibility x1",
+   "display x1"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 0,
+  "libs": [
+   "Framer Motion",
+   "Lenis/Locomotive"
+  ],
+  "videoAutoplay": 0,
+  "stickyElements": 1,
+  "scrollRevealElements": 259,
+  "hoverProbe": [
+   {
+    "el": "Apartments\nA\nA\np\np\na\na\nr\nr\nt\nt\nm\nm\ne\ne\nn",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "About\nA\nA\nb\nb\no\no\nu\nu\nt\nt",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Contact\nC\nC\no\no\nn\nn\nt\nt\na\na\nc\nc\nt\nt",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Book Now\nB\nB\no\no\no\no\nk\nk\n \n \nN\nN\no\no\nw\nw",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "stack": {
+  "generator": "Framer d96cbe8",
+  "detected": [
+   "Framer"
+  ],
+  "jsonLd": [
+   "LodgingBusiness"
+  ]
+ },
+ "seo": {
+  "keywordsMeta": "",
+  "canonical": "https://www.casamomo.at/",
+  "hreflang": [
+   "en",
+   "x-default"
+  ],
+  "ogTitle": "Casa Momo • Boutique Apartments in Graz"
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 16,
+  "stickyBottom": false
+ }
+}

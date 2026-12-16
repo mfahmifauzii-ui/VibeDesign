@@ -38,8 +38,11 @@ python3 SKILLS/dk-audit/scripts/diversity.py projA/landing.html projB/landing.ht
 | HF12 | RESEARCH.md tidak ada, belum diisi, atau kompetitor bertingkat sumber valid kurang dari 3 (jalur menengah: 1) | scan.py HF12 |
 | HF13 | MASTER.md bagian 2 punya kurang dari 3 baris `Keputusan konten/layout/motion: ... <- bukti: ...` (jalur menengah: 1) | scan.py HF13 |
 | HF14 | Kurang dari 2 gambar nyata (`<img>`, `<video>`, background url; jalur menengah: 1), path gambar rusak, atau `<img>` tanpa alt; dibebaskan hanya oleh `Foto: tidak diperlukan - <alasan>` di MASTER.md bagian 8 | scan.py HF14; `assets.py check` |
+| HF16 | Jalur flagship: tidak ada `data-scene` + gerak terikat scroll (ScrollTrigger scrub, Motion `scroll()`, `animation-timeline`, sticky stage), gambar pertama `loading=lazy`, `<video>` tanpa poster, gambar lokal > 600 KB atau video > 6 MB | scan.py HF16; lalu `observe.py` ke halaman sendiri dan bandingkan baris 'Adegan scroll' dengan referensi |
 
 Laporkan tiap HF sebagai TRUE / FALSE / UNVERIFIED dengan file:line atau apa yang diklik. Data contoh mockup (angka, ulasan, nomor BPOM/NIB/halal) boleh bila diberi label "contoh" di dekatnya atau satu catatan "data contoh" yang terlihat.
+
+Jalur flagship: HF12 menuntut >= 1 kompetitor observed + >= 2 blok `### Referensi N:` observed (Evidence + `Motion & micro-animation` + `- Adegan:`); HF15 cukup 1 kompetitor langsung.
 
 Jalur penuh: HF12 juga gagal bila kurang dari 2 kompetitor berstatus `observed` dengan folder `Evidence:` (evidence.json status ok + screenshot) atau RESEARCH.md punya < 3 keluhan pengguna bersumber. HF9-HF14 hanya berlaku untuk halaman yang dibangun lewat pipeline (MASTER.md di dalam `design-system/<slug>/`); baris `- Jalur: menengah` di MASTER.md menurunkan ambang HF12-HF14 seperti di tabel.
 
@@ -58,6 +61,9 @@ HF yang TRUE membatasi kriterianya di 0 (HF1/2->6, HF3->3, HF5/7->12, HF6->10). 
 
 ## Putaran kritik visual (wajib, >= 1)
 Baca `references/critique.md`. Versi singkat: jalankan tastecheck.py, **buka screenshot sebagai gambar dan lihat**, nilai K1 Hierarki, K2 Kontras ukuran, K3 Kepadatan + ritme, K4 Kekhasan (signature), K5 Aset + kedalaman, K6 Rasa akhir (masing-masing 0/1/2), tulis 3 perbaikan berdampak terbesar, terapkan, foto ulang, nilai ulang. Laporkan skor sebelum/sesudah.
+
+## Rubrik Awwwards (jalur flagship)
+Setelah gerbang lain lolos: `observe.py <landing.html> --video --out <proyek>/audit-observe`, lihat `scroll-sheet.png` + screenshot, nilai Design 40 / Usability 30 / Creativity 20 / Content 10 (`references/critique.md`). Lulus flagship = >= 7,5 dan tidak ada kriteria < 6.
 
 ## Format laporan
 Hard-Fail: HF1 FALSE, HF3 FALSE, HF5 FALSE (shot --click 0 DEAD), HF7 FALSE (ketik 1000000 -> 1.000.000; dialog konfirmasi menampilkan total) ...

@@ -1,0 +1,825 @@
+{
+ "url": "https://www.thetranshotel.com/",
+ "slug": "www-thetranshotel-com",
+ "checked": "2026-12-08",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "The Trans Luxury Hotel Bandung | Official 5-Star Website",
+ "description": "Experience unmatched 5-star luxury at The Trans Luxury Hotel Bandung. Book premium rooms, world-class facilities, and direct access to Trans Studio Mall.",
+ "lang": "en-US",
+ "docHeight": 12051,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "section",
+   "cls": "hero hero--center ready video-visible",
+   "top": 29,
+   "height": 800,
+   "heading": "Where Contemporary Luxury Meets Legacy",
+   "words": 29,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 6
+  },
+  {
+   "i": 1,
+   "tag": "section",
+   "cls": "about-editorial section-active",
+   "top": 829,
+   "height": 755,
+   "heading": "Where Contemporary Luxury Meets Legacy",
+   "words": 126,
+   "images": 2,
+   "svgs": 0,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "section",
+   "cls": "section section-active",
+   "top": 1584,
+   "height": 721,
+   "heading": "Five-Star Signatures",
+   "words": 118,
+   "images": 5,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 3,
+   "tag": "section",
+   "cls": "art-section",
+   "top": 2305,
+   "height": 717,
+   "heading": "The Art of Stay",
+   "words": 180,
+   "images": 22,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 11,
+   "buttons": 2
+  },
+  {
+   "i": 4,
+   "tag": "section",
+   "cls": "section",
+   "top": 3022,
+   "height": 907,
+   "heading": "Experiences Around Us",
+   "words": 45,
+   "images": 4,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 2,
+   "buttons": 0
+  },
+  {
+   "i": 5,
+   "tag": "section",
+   "cls": "section",
+   "top": 3929,
+   "height": 1863,
+   "heading": "The Art of Dining",
+   "words": 35,
+   "images": 6,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 6,
+   "tag": "section",
+   "cls": "section",
+   "top": 5792,
+   "height": 576,
+   "heading": "Leisure",
+   "words": 45,
+   "images": 17,
+   "svgs": 2,
+   "bgImage": true,
+   "cards": 0,
+   "buttons": 2
+  },
+  {
+   "i": 7,
+   "tag": "section",
+   "cls": "section",
+   "top": 6367,
+   "height": 1673,
+   "heading": "Exclusive Venues",
+   "words": 53,
+   "images": 22,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 3
+  },
+  {
+   "i": 8,
+   "tag": "section",
+   "cls": "",
+   "top": 8040,
+   "height": 848,
+   "heading": "Exclusive Offers",
+   "words": 159,
+   "images": 20,
+   "svgs": 2,
+   "bgImage": false,
+   "cards": 10,
+   "buttons": 32
+  },
+  {
+   "i": 9,
+   "tag": "section",
+   "cls": "section alt",
+   "top": 8888,
+   "height": 1136,
+   "heading": "Gallery",
+   "words": 38,
+   "images": 69,
+   "svgs": 1,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 22
+  },
+  {
+   "i": 10,
+   "tag": "section",
+   "cls": "section",
+   "top": 10023,
+   "height": 926,
+   "heading": "Location",
+   "words": 57,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 3
+  },
+  {
+   "i": 11,
+   "tag": "section",
+   "cls": "section",
+   "top": 10949,
+   "height": 627,
+   "heading": "Don't Miss Our Exclusive Update",
+   "words": 14,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 1
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "Where Contemporary Luxury Meets Legacy",
+   "px": 35
+  },
+  {
+   "tag": "h2",
+   "text": "Where Contemporary Luxury Meets Legacy",
+   "px": 56
+  },
+  {
+   "tag": "h2",
+   "text": "Five-Star Signatures",
+   "px": 56
+  },
+  {
+   "tag": "h3",
+   "text": "Integrated Experiences",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Culinary Excellence",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Urban Sanctuary",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Prestige Event Spaces",
+   "px": 16
+  },
+  {
+   "tag": "h3",
+   "text": "Signature Celebrations",
+   "px": 16
+  },
+  {
+   "tag": "h2",
+   "text": "The Art of Stay",
+   "px": 56
+  },
+  {
+   "tag": "h3",
+   "text": "CLUB PREMIER",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "CELEBRITY SUITE",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "PRESIDENTIAL SUITE",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "PREMIER ROOM",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "PREMIER SKYLINE ROOM",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "CLUB PREMIER",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "CELEBRITY SUITE",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "PRESIDENTIAL SUITE",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "PREMIER ROOM",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "PREMIER SKYLINE ROOM",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "CLUB PREMIER",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Experiences Around Us",
+   "px": 56
+  },
+  {
+   "tag": "h3",
+   "text": "Trans Studio Mall Bandung",
+   "px": 22
+  },
+  {
+   "tag": "h3",
+   "text": "Trans Studio Bandung",
+   "px": 22
+  },
+  {
+   "tag": "h2",
+   "text": "The Art of Dining",
+   "px": 56
+  },
+  {
+   "tag": "h3",
+   "text": "THE RESTAURANT",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "THE 18TH RESTAURANT AND LOUNGE",
+   "px": 18
+  },
+  {
+   "tag": "h3",
+   "text": "THE LOUNGE",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Leisure",
+   "px": 56
+  },
+  {
+   "tag": "h2",
+   "text": "Exclusive Venues",
+   "px": 56
+  },
+  {
+   "tag": "h3",
+   "text": "TRANS GRAND BALLROOM",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "TRANS BOARDROOM",
+   "px": 20
+  },
+  {
+   "tag": "h3",
+   "text": "TRANS CONVENTION CENTRE",
+   "px": 20
+  },
+  {
+   "tag": "h2",
+   "text": "Exclusive Offers",
+   "px": 56
+  },
+  {
+   "tag": "h3",
+   "text": "Playful Stays, Endless Fun",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Carnival of Wonders",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "THG Apps Special Offer",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Pay Early, Save More",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Playful Stays, Endless Fun",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "Carnival of Wonders",
+   "px": 24
+  },
+  {
+   "tag": "h3",
+   "text": "THG Apps Special Offer",
+   "px": 24
+  }
+ ],
+ "nav": [
+  "THE HOTEL",
+  "THE ROOMS & SUITES",
+  "MEETINGS",
+  "WEDDING & EVENTS",
+  "DINING",
+  "LEISURE",
+  "GALLERY",
+  "EXCLUSIVE OFFERS",
+  "NEARBY ATTRACTION",
+  "OUR HOTEL & VENUE"
+ ],
+ "ctas": [
+  {
+   "text": "1 NIGHT Tue, Dec 8 - Wed, Dec 9",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(17, 17, 17)",
+   "radius": "10px",
+   "h": 79,
+   "above": true
+  },
+  {
+   "text": "−",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(17, 17, 17)",
+   "radius": "50%",
+   "h": 32,
+   "above": true
+  },
+  {
+   "text": "+",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(17, 17, 17)",
+   "radius": "50%",
+   "h": 32,
+   "above": true
+  },
+  {
+   "text": "−",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(17, 17, 17)",
+   "radius": "50%",
+   "h": 32,
+   "above": true
+  },
+  {
+   "text": "+",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(17, 17, 17)",
+   "radius": "50%",
+   "h": 32,
+   "above": true
+  },
+  {
+   "text": "BOOK NOW",
+   "bg": "rgb(17, 17, 17)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "35px",
+   "h": 36,
+   "above": true
+  },
+  {
+   "text": "SEE MORE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(31, 31, 31)",
+   "radius": "0px",
+   "h": 16,
+   "above": false
+  },
+  {
+   "text": "SEE MORE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(31, 31, 31)",
+   "radius": "0px",
+   "h": 16,
+   "above": false
+  },
+  {
+   "text": "VIEW MORE",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(24, 24, 24)",
+   "radius": "0px",
+   "h": 44,
+   "above": false
+  },
+  {
+   "text": "BOOK NOW",
+   "bg": "rgb(17, 17, 17)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 44,
+   "above": false
+  },
+  {
+   "text": "VIEW MORE",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(24, 24, 24)",
+   "radius": "0px",
+   "h": 44,
+   "above": false
+  },
+  {
+   "text": "BOOK NOW",
+   "bg": "rgb(17, 17, 17)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 44,
+   "above": false
+  },
+  {
+   "text": "VIEW MORE",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(24, 24, 24)",
+   "radius": "0px",
+   "h": 44,
+   "above": false
+  },
+  {
+   "text": "BOOK NOW",
+   "bg": "rgb(17, 17, 17)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 44,
+   "above": false
+  },
+  {
+   "text": "VIEW MORE",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(24, 24, 24)",
+   "radius": "0px",
+   "h": 44,
+   "above": false
+  },
+  {
+   "text": "BOOK NOW",
+   "bg": "rgb(17, 17, 17)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 44,
+   "above": false
+  },
+  {
+   "text": "VIEW MORE",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(24, 24, 24)",
+   "radius": "0px",
+   "h": 44,
+   "above": false
+  },
+  {
+   "text": "BOOK NOW",
+   "bg": "rgb(17, 17, 17)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 44,
+   "above": false
+  },
+  {
+   "text": "VIEW MORE",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(24, 24, 24)",
+   "radius": "0px",
+   "h": 44,
+   "above": false
+  },
+  {
+   "text": "BOOK NOW",
+   "bg": "rgb(17, 17, 17)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 44,
+   "above": false
+  },
+  {
+   "text": "VIEW MORE",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(24, 24, 24)",
+   "radius": "0px",
+   "h": 44,
+   "above": false
+  },
+  {
+   "text": "BOOK NOW",
+   "bg": "rgb(17, 17, 17)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 44,
+   "above": false
+  },
+  {
+   "text": "VIEW MORE",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(24, 24, 24)",
+   "radius": "0px",
+   "h": 44,
+   "above": false
+  },
+  {
+   "text": "BOOK NOW",
+   "bg": "rgb(17, 17, 17)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 44,
+   "above": false
+  }
+ ],
+ "prices": [
+  "IDR 1,967K",
+  "IDR 4,328K",
+  "IDR 600K",
+  "IDR 1,674K"
+ ],
+ "forms": [
+  {
+   "fields": [
+    {
+     "type": "hidden",
+     "name": "checkin",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "checkout",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "promoCode",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "rooms",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "hidden",
+     "name": "guests",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    }
+   ],
+   "action": ""
+  },
+  {
+   "fields": [
+    {
+     "type": "text",
+     "name": "hotel_hp_url",
+     "ph": "",
+     "label": "",
+     "inputmode": "",
+     "required": false
+    },
+    {
+     "type": "email",
+     "name": "email",
+     "ph": "Your email address",
+     "label": "",
+     "inputmode": "email",
+     "required": true
+    }
+   ],
+   "action": ""
+  }
+ ],
+ "images": {
+  "count": 65,
+  "withAlt": 62,
+  "lazy": 63,
+  "svgInline": 16,
+  "video": 1,
+  "sample": [
+   {
+    "src": "https://thetranshotel.com/wp-content/uploads/2026/05/Logo-300x120pxl-White-150x60.png",
+    "w": 148,
+    "h": 64,
+    "alt": "The Trans Luxury Hotel Bandung (white)"
+   },
+   {
+    "src": "https://thetranshotel.com/wp-content/uploads/2026/05/Logo-136x120pxl-Color.png",
+    "w": 148,
+    "h": 64,
+    "alt": "The Trans Luxury Hotel Bandung (color)"
+   },
+   {
+    "src": "https://thetranshotel.com/wp-content/uploads/2026/05/thg_logo_white-243x300.png",
+    "w": 52,
+    "h": 64,
+    "alt": "Trans Hotel Group (white)"
+   },
+   {
+    "src": "https://thetranshotel.com/wp-content/uploads/2026/05/thglogo-243x300.png",
+    "w": 52,
+    "h": 64,
+    "alt": "Trans Hotel Group (color)"
+   },
+   {
+    "src": "https://thetranshotel.com/wp-content/uploads/hotel-theme-cache/485-hotel-hero-1920x1080-c.webp",
+    "w": 1265,
+    "h": 800,
+    "alt": "The Trans Luxury Hotel Bandung"
+   },
+   {
+    "src": "https://thetranshotel.com/wp-content/themes/hotel-theme/assets/images/signatures/check-mark.png",
+    "w": 16,
+    "h": 16,
+    "alt": "dates"
+   },
+   {
+    "src": "https://thetranshotel.com/wp-content/uploads/2026/05/house-door-44x44.png",
+    "w": 28,
+    "h": 28,
+    "alt": "rooms"
+   },
+   {
+    "src": "https://thetranshotel.com/wp-content/uploads/2026/05/cake-44x44.png",
+    "w": 28,
+    "h": 28,
+    "alt": "guests"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "Spectral",
+  "headingPx": 35,
+  "headingWeight": "500",
+  "headingTransform": "none",
+  "body": "Montserrat",
+  "bodyPx": 16,
+  "mono": [
+   "Montserrat"
+  ],
+  "ratio": 2.2
+ },
+ "colors": {
+  "bodyBg": "rgb(10, 10, 10)",
+  "bodyText": "rgb(27, 29, 31)",
+  "link": "rgb(253, 253, 253)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "50% x5",
+   "10px x3",
+   "15px x1",
+   "35px x1"
+  ],
+  "shadows": [
+   "rgba(15, 18, 20, 0.08) 0px 0px 0px 1px x10",
+   "rgba(0, 0, 0, 0.25) 0px 10px 24px 0px x2",
+   "rgba(0, 0, 0, 0.08) 0px 6px 18px 0px x1",
+   "rgba(0, 0, 0, 0.1) 0px 16px 60px 0px x1"
+  ]
+ },
+ "motion": {
+  "cssTransitionRules": 176,
+  "cssAnimationRules": 42,
+  "keyframes": 34,
+  "keyframeNames": [
+   "ctaShimmer",
+   "slideOut",
+   "fadeIn",
+   "progressReveal",
+   "slideUp",
+   "slideInImage",
+   "fadeIn",
+   "fadeOut",
+   "slideUp",
+   "slideDown",
+   "modalFadeIn",
+   "modalSlideUp"
+  ],
+  "transitionProps": [
+   "transform x73",
+   "opacity x49",
+   "color x33",
+   "all x31"
+  ],
+  "hasReducedMotionBlock": true,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 1,
+  "stickyElements": 3,
+  "scrollRevealElements": 13,
+  "hoverProbe": [
+   {
+    "el": "BUTTON.modal__close",
+    "changes": {
+     "transform": [
+      "none",
+      "matrix(1.06, 0, 0, 1.06, 0, 0)"
+     ],
+     "boxShadow": [
+      "rgba(0, 0, 0, 0.25) 0px 2px 10px 0px",
+      "rgba(0, 0, 0, 0.35) 0px 4px 14px 0px"
+     ],
+     "backgroundColor": [
+      "rgba(17, 17, 17, 0.55)",
+      "rgba(17, 17, 17, 0.82)"
+     ]
+    },
+    "transition": "background 0.2s, transform 0.2s, box-shadow 0.2s"
+   }
+  ]
+ },
+ "stack": {
+  "generator": "",
+  "detected": [
+   "WordPress"
+  ],
+  "jsonLd": [
+   "WebPage, BreadcrumbList, WebSite, Organization",
+   "Hotel"
+  ]
+ },
+ "seo": {
+  "keywordsMeta": "",
+  "canonical": "https://thetranshotel.com/",
+  "hreflang": [],
+  "ogTitle": "The Trans Luxury Hotel Bandung | Official 5-Star Website"
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 20,
+  "stickyBottom": true
+ }
+}

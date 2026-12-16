@@ -1,0 +1,460 @@
+{
+ "url": "https://www.ayana.com/bali/ayana-resort/",
+ "slug": "www-ayana-com-bali-ayana-resort",
+ "checked": "2026-12-08",
+ "status": "ok",
+ "reason": "",
+ "httpStatus": 200,
+ "title": "Cliff-Top Beach Resort in Bali — Rock Bar, Spa & Ocean Pools | AYANA Resort",
+ "description": "Award-winning cliff-top resort on 90 hectares in Jimbaran, Bali. Home to Rock Bar, Ocean Beach Pool, AYANA Kids Club, SAKA Museum (TIME's Greatest Places), and 30 dining venues. 20 min from Bali airport. Book direct for best rates.",
+ "lang": "en",
+ "docHeight": 13625,
+ "sections": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "c_main_ttl js_page_nav",
+   "top": 67,
+   "height": 733,
+   "heading": "",
+   "words": 4,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 1,
+   "tag": "nav",
+   "cls": "c_main_nav js_page_nav",
+   "top": 67,
+   "height": 733,
+   "heading": "",
+   "words": 2,
+   "images": 0,
+   "svgs": 5,
+   "bgImage": false,
+   "cards": 1,
+   "buttons": 0
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "c_main_body",
+   "top": 0,
+   "height": 11806,
+   "heading": "A Y A N A AYANA B A L I BALI R E S O R T RESORT",
+   "words": 1102,
+   "images": 11,
+   "svgs": 27,
+   "bgImage": false,
+   "cards": 101,
+   "buttons": 10
+  },
+  {
+   "i": 3,
+   "tag": "div",
+   "cls": "js_story_button",
+   "top": 0,
+   "height": 800,
+   "heading": "",
+   "words": 1,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 0,
+   "buttons": 0
+  },
+  {
+   "i": 4,
+   "tag": "button",
+   "cls": "ht_chapters_btn js_chapter_btn js_story_buttonTrigger",
+   "top": 803,
+   "height": 258,
+   "heading": "",
+   "words": 8,
+   "images": 0,
+   "svgs": 0,
+   "bgImage": false,
+   "cards": 3,
+   "buttons": 0
+  }
+ ],
+ "headings": [
+  {
+   "tag": "h1",
+   "text": "A Y A N A AYANA B A L I BALI R E S O R T RESORT",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "FOUR JOURNEYS THAT WILL TAKE YOU TO A BLUE PARADISE FOUR JOURNEYS THAT WILL TAKE YOU TO A BLUE PARADISE FOUR JOURNEYS THAT WILL TAKE YOU TO ",
+   "px": 33
+  },
+  {
+   "tag": "h2",
+   "text": "W h e r e t h e f o r e s t g r e e t s t h e s e a i n e m b r a c e Where the forest greets the sea in embrace W h e r e t h e f o r e s t",
+   "px": 45
+  },
+  {
+   "tag": "h2",
+   "text": "B a l i n e s e t r a d i t i o n s h o l d a s a c r e d p l a c e Balinese traditions hold a sacred place B a l i n e s e t r a d i t i o ",
+   "px": 45
+  },
+  {
+   "tag": "h2",
+   "text": "I m m e r s e i n n a t u r e ' s v i b r a n t b l o o m Immerse in nature's vibrant bloom I m m e r s e i n n a t u r e ' s v i b r a n t ",
+   "px": 45
+  },
+  {
+   "tag": "h2",
+   "text": "Tropical breezes grace classical rooms Tropical breezes grace classical rooms Tropical breezes grace classical rooms Tropical breezes grace ",
+   "px": 33
+  },
+  {
+   "tag": "h3",
+   "text": "Information for your stay",
+   "px": 17
+  },
+  {
+   "tag": "h2",
+   "text": "Frequently Asked Questions",
+   "px": 17
+  },
+  {
+   "tag": "h2",
+   "text": "Hotels",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Dining",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Spa",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Experiences",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Weddings",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Meetings",
+   "px": 18
+  },
+  {
+   "tag": "h2",
+   "text": "Offers",
+   "px": 18
+  }
+ ],
+ "nav": [
+  "AYANA",
+  "BALI BALI",
+  "Hotels",
+  "Dining",
+  "Spa",
+  "Experiences",
+  "Weddings",
+  "Meetings",
+  "Offers",
+  "Resort Map",
+  "Curated Journeys",
+  "Access",
+  "Reserve",
+  "Rooms"
+ ],
+ "ctas": [
+  {
+   "text": "Chapter 01 W h e r e t h e f o r e s t g r e e t s t h e s e",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 981,
+   "above": false
+  },
+  {
+   "text": "Chapter 02 B a l i n e s e t r a d i t i o n s h o l d a s a",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 981,
+   "above": false
+  },
+  {
+   "text": "Chapter 03 I m m e r s e i n n a t u r e ' s v i b r a n t b",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(255, 255, 255)",
+   "radius": "0px",
+   "h": 981,
+   "above": false
+  },
+  {
+   "text": "Recommended ways to spend time around the resort Recommended",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "0px",
+   "h": 140,
+   "above": false
+  },
+  {
+   "text": "Accommodation package plans Accommodation package plans",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "0px",
+   "h": 140,
+   "above": false
+  },
+  {
+   "text": "We offer itineraries to help you enjoy AYANA BALI to the ful",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "0px",
+   "h": 140,
+   "above": false
+  },
+  {
+   "text": "How far is AYANA Bali from Ngurah Rai Airport?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "0px",
+   "h": 140,
+   "above": false
+  },
+  {
+   "text": "Does AYANA Bali offer airport transfers, and what do they co",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "0px",
+   "h": 140,
+   "above": false
+  },
+  {
+   "text": "What are the check-in and check-out times at AYANA Bali?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "0px",
+   "h": 140,
+   "above": false
+  },
+  {
+   "text": "Where is breakfast served at each AYANA Bali hotel?",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "0px",
+   "h": 140,
+   "above": false
+  },
+  {
+   "text": "Chapter 01 Chapter 02 Chapter 03 View Details",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(51, 51, 51)",
+   "radius": "0px",
+   "h": 258,
+   "above": false
+  }
+ ],
+ "prices": [
+  "USD 100",
+  "Rp 580,800",
+  "Rp 935,000"
+ ],
+ "forms": [],
+ "images": {
+  "count": 11,
+  "withAlt": 5,
+  "lazy": 0,
+  "svgInline": 106,
+  "video": 1,
+  "sample": [
+   {
+    "src": "https://www.ayana.com/img/ht/resort/_r/map_highligh@2x.webp",
+    "w": 697,
+    "h": 473,
+    "alt": ""
+   },
+   {
+    "src": "https://files-r2.ayana.com/r/kv-01_N2DY3A.webp",
+    "w": 1280,
+    "h": 1156,
+    "alt": ""
+   },
+   {
+    "src": "https://files-r2.ayana.com/cdn-cgi/image/width=1680,fit=scale-down,format=webp,quality=85/r/kv-02_FTHt8w.webp",
+    "w": 1280,
+    "h": 1600,
+    "alt": ""
+   },
+   {
+    "src": "https://files-r2.ayana.com/cdn-cgi/image/width=1680,fit=scale-down,format=webp,quality=85/r/chapter-01_czUy0A.webp",
+    "w": 1227,
+    "h": 1178,
+    "alt": ""
+   },
+   {
+    "src": "https://files-r2.ayana.com/cdn-cgi/image/width=1680,fit=scale-down,format=webp,quality=85/r/chapter-02_ycpI-A.webp",
+    "w": 1227,
+    "h": 1178,
+    "alt": ""
+   },
+   {
+    "src": "https://files-r2.ayana.com/cdn-cgi/image/width=1680,fit=scale-down,format=webp,quality=85/r/chapter-03_VLpS7g.webp",
+    "w": 1227,
+    "h": 1178,
+    "alt": ""
+   },
+   {
+    "src": "https://files-r2.ayana.com/cdn-cgi/image/width=1680,fit=scale-down,format=webp,quality=85/media/76dd9cfe-62ec-4b1a-acd6-038461de2cbd/hero_pc",
+    "w": 1104,
+    "h": 883,
+    "alt": "Elegant bedroom with carved wood canopy, seating area, and balcony overlooking g"
+   },
+   {
+    "src": "https://files-r2.ayana.com/cdn-cgi/image/width=800,fit=scale-down,format=webp,quality=85/media/4367f841-678b-4454-bd7c-b86ac6c044e7/hero_pc.",
+    "w": 427,
+    "h": 341,
+    "alt": "Indoor seating area with round wooden tables, a fruit bowl, and balcony views of"
+   }
+  ]
+ },
+ "fonts": {
+  "heading": "sans-serif",
+  "headingPx": 18,
+  "headingWeight": "400",
+  "headingTransform": "none",
+  "body": "helvetica-neue-lt-pro",
+  "bodyPx": 14,
+  "mono": [],
+  "ratio": 1.3
+ },
+ "colors": {
+  "bodyBg": "rgb(77, 75, 73)",
+  "bodyText": "rgb(51, 51, 51)",
+  "link": "rgb(51, 51, 51)",
+  "primaryCta": "rgba(0, 0, 0, 0)"
+ },
+ "surface": {
+  "radii": [
+   "2px x3",
+   "1.778px x1"
+  ],
+  "shadows": []
+ },
+ "motion": {
+  "cssTransitionRules": 0,
+  "cssAnimationRules": 0,
+  "keyframes": 0,
+  "keyframeNames": [],
+  "transitionProps": [],
+  "hasReducedMotionBlock": false,
+  "unreadableSheets": 0,
+  "libs": [],
+  "videoAutoplay": 0,
+  "stickyElements": 10,
+  "scrollRevealElements": 0,
+  "hoverProbe": [
+   {
+    "el": "BUTTON.c_ham js_ham is_headerShow",
+    "changes": {
+     "transform": [
+      "matrix(1, 0, 0, 1, 0, 13.6844)",
+      "matrix(1, 0, 0, 1, 0, 0)"
+     ],
+     "opacity": [
+      "0",
+      "0.996227"
+     ]
+    },
+    "transition": "opacity 0.4s cubic-bezier(0.77, 0, 0.175, 1), transform 0.3s cubic-bezier(0.165,"
+   },
+   {
+    "el": "Hotels",
+    "changes": {
+     "opacity": [
+      "1",
+      "0.3"
+     ]
+    },
+    "transition": "opacity 0.05s cubic-bezier(0.19, 1, 0.22, 1)"
+   },
+   {
+    "el": "Reserve AYANA Resort",
+    "changes": {},
+    "transition": "color 0.05s cubic-bezier(0.19, 1, 0.22, 1)"
+   },
+   {
+    "el": "Chapter\n01\nWhere the forest greets \nthe ",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Chapter\n02\nBalinese traditions \nhold a s",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Chapter\n03\nImmerse in nature's \nvibrant ",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Rooms\nTropical breezes \ngrace classical ",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Chapter 01\nW\nh\ne\nr\ne\n \nt\nh\ne\n \nf\no\nr\ne\ns",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Chapter 02\nB\na\nl\ni\nn\ne\ns\ne\n \nt\nr\na\nd\ni\nt",
+    "changes": {},
+    "transition": "all"
+   },
+   {
+    "el": "Chapter 03\nI\nm\nm\ne\nr\ns\ne\n \ni\nn\n \nn\na\nt\nu",
+    "changes": {},
+    "transition": "all"
+   }
+  ]
+ },
+ "stack": {
+  "generator": "",
+  "detected": [
+   "Bootstrap"
+  ],
+  "jsonLd": [
+   "Hotel",
+   "BreadcrumbList"
+  ]
+ },
+ "seo": {
+  "keywordsMeta": "",
+  "canonical": "https://www.ayana.com/bali/ayana-resort/",
+  "hreflang": [
+   "en",
+   "ja",
+   "zh",
+   "ko",
+   "zh-Hant",
+   "x-default"
+  ],
+  "ogTitle": "Cliff-Top Beach Resort in Bali — Rock Bar, Spa & Ocean Pools | AYANA Resort"
+ },
+ "mobile": {
+  "overflowX": false,
+  "h1Px": 18,
+  "stickyBottom": true
+ }
+}

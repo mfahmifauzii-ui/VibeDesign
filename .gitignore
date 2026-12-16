@@ -9,3 +9,11 @@ audit-scan.md
 .clippy/
 .claude/settings.local.json
 __pycache__/
+
+# Bukti riset: simpan teks, bukan gambar/video (besar)
+research/**/*.png
+research/**/*.jpg
+research/**/*.webm
+
+# rahasia lokal
+.env

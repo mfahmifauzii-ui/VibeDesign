@@ -8,6 +8,7 @@ import path from "node:path";
 const WS = path.resolve(".test-workspace");
 fs.rmSync(WS, { recursive: true, force: true });
 process.env.VIBE_WORKSPACE = WS;
+process.env.VIBE_ENV_FILE = path.join(WS, "test.env"); // tes tidak boleh menyentuh .env asli
 process.env.CLAUDE_BIN = "claude-bin-yang-tidak-ada"; // tes tidak boleh memakai kuota Claude: hanya memeriksa penyusunan argumen dan jalur galat
 
 // Fixture workspace versi lama (satu project di root) untuk tes migrasi.
@@ -18,7 +19,7 @@ fs.writeFileSync(path.join(WS, "design-system", "lama", "tokens.css"), ":root{--
 fs.writeFileSync(path.join(WS, "design-system", "lama", "MASTER.md"), "- Project: Kopi Lama\n");
 fs.writeFileSync(path.join(WS, ".harness", "records.json"), JSON.stringify({ "designharness-messages": [{ id: "r1", value: { id: "m1", text: "halo lama" } }], "designharness-settings": [{ id: "r2", value: { key: "theme" } }] }));
 
-const { handler, chatHandler, systemPrompt, allowedFor, REQUIRED_SKILLS, REQUIRED_SKILLS_MENENGAH, requiredReads, runScan } = await import("./handler.mjs");
+const { handler, chatHandler, parseFeedbackReply, systemPrompt, allowedFor, REQUIRED_SKILLS, REQUIRED_SKILLS_MENENGAH, requiredReads, runScan } = await import("./handler.mjs");
 const act = (action, args = {}) => new Promise((resolve) => {
   const req = { method: "POST", headers: { host: "x" }, on(e, f) { if (e === "data") f(JSON.stringify({ action, args })); if (e === "end") f(); } };
   handler(req, { setHeader() {}, end(b) { resolve(JSON.parse(b)); } });
@@ -69,6 +70,26 @@ assert.match((await act("brain.set", { model: "model dengan spasi" })).error, /t
 assert.equal((await act("brain.set", { jalur: "menengah" })).data.jalur, "menengah");
 assert.match((await act("brain.set", { jalur: "kilat" })).error, /Jalur/);
 assert.equal((await act("brain.set", { jalur: "penuh" })).data.jalur, "penuh");
+
+// --- gambar AI (Cloudflare): banyak akun berurutan, token tidak dikirim balik, estimasi Neurons
+const im0 = (await act("image.get")).data;
+assert.deepEqual(im0.accounts, []); assert.equal(im0.steps, 1); assert.equal(im0.failover, true);
+assert.deepEqual(im0.estimate.filter((e) => [1, 2, 4].includes(e.steps)).map((e) => e.neurons), [58, 96, 173]);
+assert.match((await act("image.options", { steps: 9 })).error, /1 sampai 8/);
+assert.equal((await act("image.options", { steps: 2, failover: false })).data.failover, false);
+assert.match((await act("image.account.save", { accountId: "pendek", token: "x" })).error, /32 karakter/);
+assert.match((await act("image.account.save", { accountId: "d0935d64fd68b7096367f1f282660bbe", token: "x y" })).error, /tidak valid/);
+const A1 = "d0935d64fd68b7096367f1f282660bbe", A2 = "a".repeat(32);
+await act("image.account.save", { label: "Utama", accountId: A1, token: "cfut_" + "a".repeat(30) + "WXYZ" });
+const im2 = (await act("image.account.save", { label: "Cadangan", accountId: A2, token: "cfut_" + "b".repeat(30) + "1234" })).data;
+assert.deepEqual(im2.accounts.map((a) => a.label), ["Utama", "Cadangan"]); assert.equal(im2.accounts[1].tokenHint, "1234");
+assert.ok(!JSON.stringify(im2).includes("cfut_"), "token bocor ke respons");
+assert.match((await act("image.account.save", { label: "Dobel", accountId: A1, token: "cfut_" + "c".repeat(30) })).error, /sudah ada/);
+assert.deepEqual((await act("image.account.move", { index: 1, dir: -1 })).data.accounts.map((a) => a.label), ["Cadangan", "Utama"]);
+assert.match((await act("image.account.move", { index: 0, dir: -1 })).error, /Tidak bisa/);
+assert.equal((await act("image.account.save", { index: 0, label: "Ganti nama", accountId: A2 })).data.accounts[0].tokenHint, "1234", "mengubah tanpa token harus mempertahankan token lama");
+assert.equal((await act("image.account.remove", { index: 0 })).data.accounts.length, 1);
+assert.equal((await act("image.account.remove", { index: 0 })).data.accounts.length, 0);
 assert.match((await act("gemini.models")).error, /tidak dikenal/, "action Gemini masih hidup");
 assert.equal((await chat({ prompt: "x", project: "tidak-ada" })).at(-1).isError, true, "chat tanpa project valid harus ditolak");
 
@@ -86,14 +107,46 @@ await act("files.write", { project: old.id, path: "landing.html", content: '<img
 const pv = (await act("files.preview", { project: old.id })).data.content;
 assert.equal((pv.match(/data:image\/png;base64,/g) || []).length, 2, "gambar lokal tidak disisipkan");
 assert.ok(pv.includes("https://x.test/a.png"), "gambar remote ikut diubah");
+assert.match((await act("files.write", { project: old.id, path: ".harness/project.json", content: "{}" })).error, /dilarang/, "upload tidak boleh menimpa metadata project");
+
+// --- auto-learn: Setujui Desain butuh landing.html; tanpa claude (tes) gagal rapi dan tidak mengunci brain
+assert.match((await act("learn.approve", { project: (await act("projects.create", { name: "Kosong" })).data.id })).error, /Belum ada desain/);
+assert.match((await act("learn.approve", { project: old.id })).error, /claude/i);
+assert.match((await act("learn.approve", { project: old.id })).error, /claude/i, "brain tetap terkunci setelah learn gagal");
+assert.ok(systemPrompt([...REQUIRED_SKILLS, "vibe-feedback"], "workspace/p", false, false).includes("vibe-feedback/SKILL.md"), "prompt tidak menyuruh membaca feedback pengguna");
+assert.ok(!systemPrompt(REQUIRED_SKILLS, "workspace/p", false, false).includes("vibe-feedback/SKILL.md"), "feedback dibaca walau skill dimatikan");
+{ // Claude hanya membalas isi baru; hanya balasan berformat benar yang boleh sampai ke disk
+  const good = "---\nname: vibe-feedback\ndescription: x\n---\n\n## Lakukan\n- hero besar (x1; sumber: A, 2026-12-09: minta hero lebih besar)\n\n## Hindari\n(belum ada)\n";
+  const ok = parseFeedbackReply("```skill\n" + good + "```\nRINGKAS: hero besar disukai");
+  assert.equal(ok.summary, "hero besar disukai"); assert.ok(ok.content.includes("hero besar"));
+  for (const bad of ["Aku belum bisa menulis karena izin ditolak", "```skill\n# kosong\n```", "```skill\n" + good.replace("## Hindari", "## Lain") + "```", "```skill\n" + good.replace("name: vibe-feedback", "name: lain") + "```"]) assert.equal(parseFeedbackReply(bad), null, "balasan salah format lolos");
+}
+
+// --- lampiran video di chat: server membuat lembar frame (dilewati bila ffmpeg tidak ada)
+{
+  const { spawnSync } = await import("node:child_process");
+  if (!spawnSync("ffmpeg", ["-version"]).error) {
+    const vid = path.join(WS, old.id, "uploads", "v.mp4"); fs.mkdirSync(path.dirname(vid), { recursive: true });
+    spawnSync("ffmpeg", ["-y", "-loglevel", "error", "-f", "lavfi", "-i", "testsrc=size=320x240:rate=10", "-t", "2", vid]);
+    const vs = (await act("files.videoSheet", { project: old.id, path: "uploads/v.mp4" })).data;
+    assert.equal(vs.path, "uploads/v-frames.png"); assert.ok(fs.existsSync(path.join(WS, old.id, vs.path)));
+  } else console.log("SKIP files.videoSheet (ffmpeg tidak ada)");
+}
 
 // --- prompt sistem: semua skill wajib, riset, motion, gerbang; grill = sistem Pocock tanpa tool tulis
 const sk = REQUIRED_SKILLS;
 const full = systemPrompt(sk, "workspace/p", false, true);
 for (const id of sk) assert.ok(full.includes(id), `skill ${id} tidak disebut di prompt build`);
-for (const w of ["RESEARCH.md", "WebSearch", "MOTION WAJIB", "prefers-reduced-motion", "HF9", "data-signature", "tastecheck.py", "sitescan.py"]) assert.ok(full.includes(w), `prompt build tidak memuat ${w}`);
+for (const w of ["RESEARCH.md", "WebSearch", "MOTION WAJIB", "motion.dev", "Lenis", "prefers-reduced-motion", "HF9", "data-signature", "tastecheck.py", "sitescan.py"]) assert.ok(full.includes(w), `prompt build tidak memuat ${w}`);
 assert.ok(systemPrompt(sk, "workspace/p", false, false).includes("REVISI"));
+assert.ok(full.includes("PERSIST SKIP") && systemPrompt(sk, "workspace/p", false, false).includes("PERSIST SKIP"), "brain harus tahu MASTER.md yang ada diedit, bukan minta --force");
+assert.ok(systemPrompt(sk, "workspace/p", false, false).includes("JANGAN memanggil ulang semua skill"), "revisi harus ringan");
+assert.ok(systemPrompt(sk, "workspace/p", false, false, "flagship").includes("scroll-sheet.png") && !systemPrompt(sk, "workspace/p", false, false).includes("scroll-sheet.png"), "revisi flagship menilai ulang rubrik");
 const mid = systemPrompt(sk, "workspace/p", false, true, "menengah");
+const flag = systemPrompt(sk, "workspace/p", false, true, "flagship");
+assert.ok(flag.includes("JALUR FLAGSHIP") && flag.includes("--jalur flagship") && flag.includes("JALUR PENUH") && !full.includes("JALUR FLAGSHIP"), "prompt jalur flagship salah");
+assert.equal((await act("brain.set", { jalur: "flagship" })).data.jalur, "flagship");
+assert.equal((await act("brain.set", { jalur: "penuh" })).data.jalur, "penuh");
 assert.ok(mid.includes("JALUR MENENGAH") && mid.includes("--jalur menengah") && !mid.includes("observe.py URL1"), "prompt jalur menengah salah");
 for (const w of ["data-signature", "prefers-reduced-motion", "scan.py"]) assert.ok(mid.includes(w), `prompt menengah tidak memuat ${w}`);
 assert.ok(REQUIRED_SKILLS_MENENGAH.length < REQUIRED_SKILLS.length && !REQUIRED_SKILLS_MENENGAH.includes("dk-competitor"));
