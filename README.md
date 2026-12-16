@@ -84,7 +84,7 @@ flowchart LR
 - Node.js 22 atau lebih baru
 - Python 3 (menjalankan skrip skill `dk-*`)
 - Google Chrome (dipakai audit `shotcheck.py`, tidak perlu mengunduh Chromium)
-- [Claude Code CLI](https://claude.com/claude-code) dengan akun Claude
+- [Claude Code CLI](https://claude.com/claude-code) dengan akun Claude (langkah di bawah)
 
 ```bash
 git clone https://github.com/mfahmifauzii-ui/VibeDesign.git
@@ -93,6 +93,14 @@ npm install
 pip install playwright     # hanya untuk audit visual
 npm run dev
 ```
+
+**Menghubungkan Claude (sekali saja)**
+
+1. Pasang Claude Code CLI: `npm install -g @anthropic-ai/claude-code`
+2. Tutup dan buka lagi terminal, lalu cek dengan `claude --version`.
+3. Di aplikasi, klik **Hubungkan Claude** lalu **Hubungkan dengan Claude** dan selesaikan login di browser. Atau jalankan `claude auth login` di terminal.
+
+Kalau CLI belum terpasang, dialog akan menampilkan perintah instalasi di atas. Server mencari CLI di lokasi umum (npm global, `~/.local/bin`, `/usr/local/bin`), jadi tidak perlu restart setelah memasangnya. Untuk lokasi lain, isi variabel `CLAUDE_BIN` dengan path ke `claude`/`claude.exe`.
 
 Buka `http://localhost:5173`. Satu perintah menjalankan UI dan server lokal.
 

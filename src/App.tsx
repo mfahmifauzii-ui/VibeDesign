@@ -60,6 +60,7 @@ function Workspace({projectId, onHome}:{projectId:string; onHome:()=>void}){
   const [downloadMsg, setDownloadMsg] = useState("");
   const [input, setInput] = useState("");
   const [previewHtml, setPreviewHtml] = useState("");
+  const [previewUrl, setPreviewUrl] = useState(""); // aplikasi React: app/dist lewat /preview/<project>/
   const [designInfo, setDesignInfo] = useState<{colors:string[]; heading:string; body:string; project:string; pattern:string; style:string}|null>(null);
   const [brainBusy, setBrainBusy] = useState(false);
   const [streamingId, setStreamingId] = useState<string|null>(null);
@@ -72,6 +73,7 @@ function Workspace({projectId, onHome}:{projectId:string; onHome:()=>void}){
   const [brain, setBrain] = useState<BrainView|null>(null);
   const [slashIdx, setSlashIdx] = useState(0);
   const resetNext = useRef(false);
+  const brainAbort = useRef<AbortController|null>(null);
   async function loadBrain(){ try{ setBrain(await api("brain.get",{})); }catch{} }
   async function applyBrain(patch:{model?:string; effort?:string; jalur?:string}, okMsg?:string){
     try{ const v:BrainView = await api("brain.set",patch); setBrain(v); showToast(okMsg || `Brain: ${modelLabel(v.model)} • effort ${v.effort} • jalur ${v.jalur||"penuh"}`); return true; }
@@ -187,7 +189,13 @@ function Workspace({projectId, onHome}:{projectId:string; onHome:()=>void}){
     }catch(e:any){ setOpenFolderMsg(e.message); }
   }
   async function loadTree(){ try{ const r = await api("files.list",{}); setFileTree(r.tree||[]); }catch{ setFileTree([]); } }
-  async function loadPreview(){ try{ const r = await api("files.preview",{}); setPreviewHtml(r.content||""); }catch{ setPreviewHtml(""); } }
+  async function loadPreview(){
+    try{
+      const r = await api("files.preview",{});
+      if(r.kind==="app"){ setPreviewUrl(r.url||""); setPreviewHtml(""); }
+      else { setPreviewUrl(""); setPreviewHtml(r.content||""); }
+    }catch{ setPreviewHtml(""); setPreviewUrl(""); }
+  }
   async function loadDesignInfo(){ try{ const r = await api("design.current",{}); setDesignInfo(r.design||null); }catch{ setDesignInfo(null); } }
   useEffect(()=>{ loadTree(); loadPreview(); loadDesignInfo(); },[]);
   const chatRef = useRef<HTMLDivElement>(null);
@@ -347,9 +355,10 @@ function Workspace({projectId, onHome}:{projectId:string; onHome:()=>void}){
     setMessages(prev=>[...prev,user,{id:aiId, role:"ai", text:"", steps:[], time:now}]); setBrainBusy(true); setStreamingId(aiId); setCopyMsg(""); setDownloadMsg("");
     persistMsg(user);
     const patch = (fn:(m:Msg)=>Msg)=>setMessages(prev=>prev.map(m=>m.id===aiId?fn(m):m));
-    let finalText = ""; let failed = false;
+    let finalText = ""; let failed = false; let stopped = false;
+    const ctl = new AbortController(); brainAbort.current = ctl;
     try{
-      const res = await fetch("/api/chat",{method:"POST", headers:{"content-type":"application/json"}, body:JSON.stringify({prompt:text, reset:resetNext.current, project:projectId, mode: grill ? "grill" : "auto"})}); resetNext.current = false;
+      const res = await fetch("/api/chat",{method:"POST", signal: ctl.signal, headers:{"content-type":"application/json"}, body:JSON.stringify({prompt:text, reset:resetNext.current, project:projectId, mode: grill ? "grill" : "auto"})}); resetNext.current = false;
       if(!res.ok || !res.body) throw new Error(res.status===409 ? "Brain masih bekerja." : `Server menolak (${res.status})`);
       const reader = res.body.getReader(); const dec = new TextDecoder(); let buf = "";
       const onLine = (l:string)=>{
@@ -361,12 +370,13 @@ function Workspace({projectId, onHome}:{projectId:string; onHome:()=>void}){
       };
       for(;;){ const {value,done} = await reader.read(); if(done) break; buf += dec.decode(value,{stream:true}); let k; while((k=buf.indexOf("\n"))>=0){ onLine(buf.slice(0,k)); buf = buf.slice(k+1); } }
       onLine(buf);
-    }catch(e:any){ failed = true; finalText = e.message; }
+    }catch(e:any){ if(e?.name==="AbortError") stopped = true; else { failed = true; finalText = e.message; } }
+    brainAbort.current = null;
     patch(m=>{ // jawaban akhir = hasil akhir; narasi antar-langkah tetap di bagian proses
       const steps = [...(m.steps||[])]; const lastText = [...steps].reverse().find(s=>s.k==="text");
-      const answer = failed ? `Gagal: ${finalText}` : (finalText || lastText?.v || "");
+      const answer = stopped ? "⏹ Claude dihentikan. Kirim pesan baru untuk melanjutkan." : failed ? `Gagal: ${finalText}` : (finalText || lastText?.v || "");
       if(lastText && lastText.v.trim()===answer.trim()) steps.splice(steps.lastIndexOf(lastText),1);
-      const ex = failed ? {text: answer, questions: []} : extractAsk(answer);
+      const ex = failed || stopped ? {text: answer, questions: []} : extractAsk(answer);
       return {...m, steps, text: ex.text, ask: ex.questions.length ? {questions: ex.questions, done: ex.done} : undefined};
     });
     setBrainBusy(false); setStreamingId(null);
@@ -374,6 +384,7 @@ function Workspace({projectId, onHome}:{projectId:string; onHome:()=>void}){
     setMessages(prev=>{ const ai = prev.find(m=>m.id===aiId); if(ai) persistMsg(ai); return prev; });
   }
 
+  function stopBrain(){ brainAbort.current?.abort(); }
   function sendText(rawText?: string){
     const text = (rawText ?? input).trim(); if(!text) return;
     if(text.startsWith("/")){ setInput(""); runSlash(text); return; }
@@ -445,9 +456,10 @@ function Workspace({projectId, onHome}:{projectId:string; onHome:()=>void}){
     if(codeRef.current){ codeRef.current.select(); document.execCommand("copy"); setCopyMsg("Kode tersalin. Tempel di editor atau file HTML."); }
   }
   function downloadHtml(){
+    if(!previewHtml){ setDownloadMsg("Unduh HTML hanya untuk landing.html."); return; }
     const blob=new Blob([previewHtml],{type:"text/html"}); const url=URL.createObjectURL(blob); const a=document.createElement("a"); a.href=url; a.download="landing.html"; a.click(); URL.revokeObjectURL(url); setDownloadMsg("landing.html diunduh.");
   }
-  function openInBrowser(){ const url=URL.createObjectURL(new Blob([previewHtml],{type:"text/html"})); window.open(url,"_blank"); setDownloadMsg("Preview dibuka di tab baru."); }
+  function openInBrowser(){ if(previewUrl){ window.open(previewUrl,"_blank","noopener"); setDownloadMsg("Preview dibuka di tab baru."); return; } const url=URL.createObjectURL(new Blob([previewHtml],{type:"text/html"})); window.open(url,"_blank"); setDownloadMsg("Preview dibuka di tab baru."); }
 
   const coreSkills = skills.filter(x=>x.core);
   const coreVersion = coreSkills.find(x=>x.id==="dk-core")?.version || "";
@@ -570,7 +582,9 @@ function Workspace({projectId, onHome}:{projectId:string; onHome:()=>void}){
                   </div>
                   <div className="ml-auto flex items-center gap-2">
                     {VOICE_ENABLED && <button onClick={startVoice} aria-label="Voice chat" title="Voice chat" className={`btn btn-ghost btn-icon-sm !rounded-full ${voiceState==="listening"?"!border-[var(--accent)]":""}`}><Mic size={16}/></button>}
-                    <button onClick={()=>sendText()} aria-label="Kirim" className="btn btn-primary btn-icon-sm !rounded-full"><Send size={16}/></button>
+                    {brainBusy
+                      ? <button onClick={stopBrain} aria-label="Hentikan Claude" title="Hentikan Claude" className="btn btn-primary btn-icon-sm !rounded-full"><Square size={14} fill="currentColor"/></button>
+                      : <button onClick={()=>sendText()} aria-label="Kirim" className="btn btn-primary btn-icon-sm !rounded-full"><Send size={16}/></button>}
                   </div>
                 </div>
                 {(()=>{ const items = slashItems(); if(!items || items.length===0) return null; return (<div role="listbox" aria-label="Perintah" className="absolute bottom-[calc(100%+8px)] left-0 right-0 glass-strong p-1.5 z-30 max-h-[260px] overflow-y-auto">{items.map((it,i)=>(<button key={it.key} role="option" aria-selected={i===slashIdx} onMouseEnter={()=>setSlashIdx(i)} onClick={it.run} className={`w-full text-left px-3 py-2 rounded-[8px] flex items-center gap-2 ${i===slashIdx?"bg-[var(--glass)]":""}`}><span className="mono text-[13px] font-semibold shrink-0">{it.title}</span><span className="text-[12px] text-[var(--muted)] truncate">{it.desc}</span>{it.active && <Check size={14} className="ml-auto shrink-0 text-[var(--accent)]"/>}</button>))}</div>); })()}
@@ -593,11 +607,12 @@ function Workspace({projectId, onHome}:{projectId:string; onHome:()=>void}){
           <div className="px-3 py-3 border-b border-[var(--border)] flex items-center gap-2"><Eye size={15} className="text-[var(--accent)]"/><h2 className="text-[13px] font-bold">Preview • landing.html</h2><div className="ml-auto flex gap-1"><button onClick={()=>setDevice("desktop")} className={`btn btn-sm ${device==="desktop"?"btn-active":"btn-ghost"}`}><Monitor size={13}/>Desktop</button><button onClick={()=>setDevice("mobile")} className={`btn btn-sm ${device==="mobile"?"btn-active":"btn-ghost"}`}><Smartphone size={13}/>Mobile</button></div></div>
           <div className="p-3 flex-1 min-h-0 overflow-y-auto">
             <div className={`preview-frame ${device==="mobile"?"max-w-[300px] mx-auto":""}`}>
-              {!previewHtml && <div className="p-6"><h3 className="text-[22px] font-bold">Belum ada preview</h3><p className="text-[13px] mt-2 text-[var(--muted)]">Kirim prompt di chat. Brain membuat landing.html lewat skill dk-*.</p></div>}
+              {!previewHtml && !previewUrl && <div className="p-6"><h3 className="text-[22px] font-bold">Belum ada preview</h3><p className="text-[13px] mt-2 text-[var(--muted)]">Kirim prompt di chat. Brain membuat landing.html lewat skill dk-*, atau aplikasi React di app/.</p></div>}
               {previewHtml && <iframe title="Preview landing.html" sandbox="" srcDoc={previewHtml} className="block w-full bg-white" style={{height:520, border:0}} />}
+              {previewUrl && <iframe title="Preview aplikasi" src={previewUrl} className="block w-full bg-white" style={{height:520, border:0}} />}
             </div>
-            <button onClick={()=>{ if(!previewHtml){ showToast("Generate dulu desainnya di chat."); return; } setApproveOpen(true); }} className="btn btn-main btn-primary w-full mt-3"><Check size={15}/> Setujui Desain</button>
-            <div className="mt-3 glass p-3"><p className="mono text-[11px] text-[var(--muted)] flex gap-1.5"><CircleDot size={13} className="text-[var(--accent)] shrink-0"/> File tersimpan di landing.html</p><p className="mono text-[11px] text-[var(--muted)] mt-1.5">Preview: {designInfo?.project || "—"} • {device} • {previewHtml ? "Dari landing.html" : "Belum digenerate"}</p>
+            <button onClick={()=>{ if(!previewHtml && !previewUrl){ showToast("Generate dulu desainnya di chat."); return; } setApproveOpen(true); }} className="btn btn-main btn-primary w-full mt-3"><Check size={15}/> Setujui Desain</button>
+            <div className="mt-3 glass p-3"><p className="mono text-[11px] text-[var(--muted)] flex gap-1.5"><CircleDot size={13} className="text-[var(--accent)] shrink-0"/> File tersimpan di landing.html</p><p className="mono text-[11px] text-[var(--muted)] mt-1.5">Preview: {designInfo?.project || "—"} • {device} • {previewUrl ? "Dari app/dist (React)" : previewHtml ? "Dari landing.html" : "Belum digenerate"}</p>
               <div className="flex gap-2 mt-3"><button onClick={()=>setCodeOpen(true)} className="btn btn-ghost btn-flex"><Code2 size={14}/> Lihat Code</button><button onClick={downloadHtml} className="btn btn-ghost btn-flex"><Download size={14}/> Download HTML</button><button onClick={openInBrowser} className="btn btn-ghost btn-flex"><ExternalLink size={14}/> Buka di Browser</button></div>
               {(downloadMsg||copyMsg) && <p className="mt-2 text-[12px] text-[var(--accent)]">{downloadMsg || copyMsg}</p>}
             </div>

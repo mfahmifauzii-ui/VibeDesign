@@ -104,6 +104,9 @@ const ga = allowedFor("workspace/p", path.join(WS, "p"), true), ba = allowedFor(
 assert.ok(!ga.some((x) => /^(Write|Edit)/.test(x)), "grill boleh menulis file");
 assert.ok(ga.includes("WebSearch") && ga.includes("WebFetch"), "grill tidak boleh meneliti");
 assert.ok(ba.some((x) => x.includes("sitescan.py")) && ba.includes("WebFetch") && ba.some((x) => x.includes("tastecheck.py")), "allowlist build kurang alat riset/audit");
+assert.ok(ga.some((x) => x.includes("observe.py")) && ba.some((x) => x.includes("observe.py")), "observe.py tidak diizinkan untuk riset");
+assert.ok(ba.some((x) => x.includes("assets.py")), "assets.py tidak diizinkan untuk build");
+assert.ok(ba.includes("Bash(npm:*)") && ba.includes("Bash(node:*)") && !ga.some((x) => x.startsWith("Bash(npm")), "npm/node harus hanya untuk build, bukan grill");
 
 // --- gerbang proses: halaman statis tanpa riset gagal di scan
 const pj = (await act("projects.create", { name: "Warung Uji" })).data;
