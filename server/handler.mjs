@@ -5,7 +5,7 @@ import zlib from "node:zlib";
 import http from "node:http";
 import path from "node:path";
 import { spawn, execFile } from "node:child_process";
-import { MOTORS, isVdjSkill, vdjRequired, vdjAllowed, vdjGrillPatch, vdjSystemPrompt, vdjFileProblems, runVdjLint, vdjTarget, parseCriticReply, criticProblems, criticPrompt, collectCriticEvidence, criticCard } from "./vdj.mjs";
+import { isVdjSkill, vdjRequired, vdjAllowed, vdjGrillPatch, vdjSystemPrompt, vdjFileProblems, runVdjLint, vdjTarget, parseCriticReply, criticProblems, criticPrompt, collectCriticEvidence, criticCard } from "./vdj.mjs";
 
 // VIBE_WORKSPACE hanya untuk tes: tes tidak boleh menyentuh workspace/ milik pengguna.
 export const WORKSPACE = path.resolve(process.env.VIBE_WORKSPACE || path.join(process.cwd(), "workspace"));
@@ -199,7 +199,7 @@ function skillInfo(id, meta) {
     : [];
   const m = meta[id] || {};
   const version = fm.version || (fm.description || "").match(/\bv\d+(?:\.\d+)*\b/)?.[0] || "";
-  const core = id.startsWith("dk-") || isVdjSkill(id); // modul bawaan "VibeDesign" (dk-* dan vdj*): selalu aktif
+  const core = isVdjSkill(id); // modul bawaan "VibeDesign" (vdj*): selalu aktif
   return { id, name: fm.name || id, description: fm.description || "", version, core, on: core || m.on !== false, source: m.source || "lokal", removable: !!m.installed, stats };
 }
 
@@ -311,12 +311,12 @@ const BRAIN_FILE = path.join(WORKSPACE, ".harness", "brain.json");
 const EFFORTS = ["low", "medium", "high", "xhigh", "max"];
 const MODEL_RE = /^[\w.:-]{1,80}$/;
 const JALURS = ["penuh", "menengah", "flagship"];
-const DEFAULT_BRAIN = { claudeModel: "claude-sonnet-5-5", effort: "medium", jalur: "penuh", motor: "vdj" }; // motor: vdj (skill vdj*) atau dk (skill dk-*, gerbang scan.py)
+const DEFAULT_BRAIN = { claudeModel: "claude-sonnet-5-5", effort: "medium", jalur: "penuh" };
 const readJson = (f, d) => { try { return { ...d, ...JSON.parse(fs.readFileSync(f, "utf8")) }; } catch { return { ...d }; } };
 const loadBrain = () => readJson(BRAIN_FILE, DEFAULT_BRAIN);
 function brainView() {
   const b = loadBrain();
-  return { effort: b.effort, claudeModel: b.claudeModel, model: b.claudeModel, efforts: EFFORTS, jalur: JALURS.includes(b.jalur) ? b.jalur : "penuh", jalurs: JALURS, motor: MOTORS.includes(b.motor) ? b.motor : "vdj", motors: MOTORS };
+  return { effort: b.effort, claudeModel: b.claudeModel, model: b.claudeModel, efforts: EFFORTS, jalur: JALURS.includes(b.jalur) ? b.jalur : "penuh", jalurs: JALURS };
 }
 
 // ---------- Gambar AI (Cloudflare Workers AI). Kunci disimpan di .env lokal (gitignore), dibaca assets.py gen. Token tidak pernah dikirim balik ke browser. ----------
@@ -441,9 +441,8 @@ const actions = {
   "brain.get": () => brainView(),
   "usage.get": () => readUsage(),
   "usage.quota": () => readQuota(),
-  "brain.set": ({ model, effort, jalur, motor }) => {
+  "brain.set": ({ model, effort, jalur }) => {
     const b = loadBrain();
-    if (motor !== undefined) { if (!MOTORS.includes(motor)) throw new Error(`Motor harus salah satu: ${MOTORS.join(", ")}`); b.motor = motor; }
     if (jalur !== undefined) { if (!JALURS.includes(jalur)) throw new Error(`Jalur harus salah satu: ${JALURS.join(", ")}`); b.jalur = jalur; }
     if (effort !== undefined) { if (!EFFORTS.includes(effort)) throw new Error(`Effort harus salah satu: ${EFFORTS.join(", ")}`); b.effort = effort; }
     if (model !== undefined) { if (!MODEL_RE.test(String(model))) throw new Error("Nama model tidak valid"); b.claudeModel = model; }
@@ -479,7 +478,7 @@ const actions = {
   "skills.list": () => ({ skills: listSkills() }),
   "skills.toggle": ({ id, on }) => {
     if (!NAME_RE.test(String(id)) || !fs.existsSync(path.join(SKILLS_DIR, id, "SKILL.md"))) throw new Error("Skill tidak ditemukan");
-    if (id.startsWith("dk-") || isVdjSkill(id)) throw new Error("VibeDesign (modul bawaan) selalu aktif");
+    if (isVdjSkill(id)) throw new Error("VibeDesign (modul bawaan) selalu aktif");
     const meta = loadMeta(); meta[id] = { ...meta[id], on: !!on }; saveMeta(meta); return { id, on: !!on };
   },
   "skills.install": async ({ url }) => {
@@ -594,7 +593,7 @@ description: Pelajaran dari feedback pengguna VibeDesign (revisi yang diminta da
 
 # Feedback pengguna
 
-Ditulis otomatis setiap pengguna menekan Setujui Desain. Butir dengan xN lebih besar lebih sering dikonfirmasi. Terapkan "Lakukan", jauhi "Hindari". Aturan keras skill dk-* (aksesibilitas, gerbang scan.py) tetap menang bila bertentangan.
+Ditulis otomatis setiap pengguna menekan Setujui Desain. Butir dengan xN lebih besar lebih sering dikonfirmasi. Terapkan "Lakukan", jauhi "Hindari". Aturan keras skill vdj (aksesibilitas, lint 0 FAIL) tetap menang bila bertentangan.
 
 ## Lakukan
 (belum ada)
@@ -618,7 +617,7 @@ function parseFeedbackReply(result) {
 // Satu panggilan claude -p untuk kritikus independen: folder kerja = folder bukti sementara (di luar repo), hanya alat baca, tanpa konteks desain.
 function runCriticClaude(stage, brain) {
   return new Promise((resolve) => {
-    const args = ["-p", "--output-format", "json", "--model", brain.claudeModel, "--effort", brain.effort || "medium", "--allowedTools", "Read", "Glob"];
+    const args = ["-p", "--output-format", "json", "--model", brain.claudeModel, "--effort", "medium", "--allowedTools", "Read", "Glob"];
     const c = spawn(claudeBin(), args, { cwd: stage, env: cleanEnv(), stdio: ["pipe", "pipe", "pipe"], windowsHide: true });
     const kill = setTimeout(() => c.kill(), 8 * 60 * 1000);
     let out = "";
@@ -683,7 +682,6 @@ function learnFromApproval(project) {
   });
 }
 
-const PY = (rel) => `Bash(python ${rel}:*)`;
 // Aturan izin tulis untuk folder project. Model kadang memakai path absolut (Haiku di Windows), jadi bentuk absolutnya
 // (POSIX: D:\x -> //d/x) ikut diizinkan, tetap hanya untuk folder project ini.
 function posixAbs(p) { const a = path.resolve(p).split(path.sep).join("/"); const m = a.match(/^([A-Za-z]):(.*)$/); return "//" + (m ? m[1].toLowerCase() + m[2] : a.replace(/^\//, "")); }
@@ -711,6 +709,7 @@ const USAGE_FILE = () => path.join(hdir(WORKSPACE), "usage.json");
 const readUsage = () => { try { return JSON.parse(fs.readFileSync(USAGE_FILE(), "utf8")); } catch { return {}; } };
 function recordUsage(provider, model, u) {
   try {
+    if (process.env.VDJ_USAGE_LOG) fs.appendFileSync(process.env.VDJ_USAGE_LOG, JSON.stringify({ model, ...u }) + "\n"); // tanpa isi chat; untuk benchmark biaya
     const all = readUsage(), day = new Date().toISOString().slice(0, 10), k = `${provider}:${model}`;
     const e = ((all[day] ||= {})[k] ||= { runs: 0, input: 0, output: 0, cost: 0 });
     e.runs += 1; e.input += u.input || 0; e.output += u.output || 0; e.cost += u.cost || 0;
@@ -719,33 +718,11 @@ function recordUsage(provider, model, u) {
   } catch {}
 }
 
-// Daftar skill yang WAJIB dipanggil (tool Skill) sebelum halaman pertama ditulis. Server memeriksa ini dari aliran tool_use.
-// v17.1: industri HARUS lahir dari riset. Claude menulis industry.json setelah riset; search.py --industry memvalidasi dan memakainya (termasuk resep komposisi).
-const INDUSTRY_STEP = (P) => `INDUSTRI DARI RISET (wajib, setelah riset dan sebelum search.py): jangan menyerahkan pemilihan industri ke pencocokan kata. Cek katalog dulu: python .claude/skills/dk-core/scripts/search.py "<brief>" --domain product. Bila ada baris yang JELAS cocok (tanpa WARNING weak match), pakai --product <slug>. Bila tidak ada, TULIS ${P}/industry.json dari hasil risetmu (kamu yang menambahkan industri baru; jangan memaksa ke baris yang salah). Isi JSON: slug (huruf kecil-strip), name, category (salah satu kategori katalog: Agency, Agritech, Automotive, Consumer App, Crypto, E-commerce, Editorial, Edtech, Events, Fintech, Gaming, Healthcare, Hospitality, Legal, Local Service, Logistics, Manufacturing, Nonprofit, Public Service, Real Estate, SaaS), decision_profile, three_second_question, primary_action, regulation_trust, style_priority (1-3 id dari dk-style/data/styles.csv dipisah ;), color_mood, font_mood ("A + B + C"), anti_patterns, signature_move_type, completeness_required, font_segment (opsional, id dari font-context.csv), keywords (>= 2 kata yang mengidentifikasi industri; scan.py mencarinya di halaman kompetitor), evidence ([{source, note}] >= 2 sumber risetmu), recipes ({hero: id H*, sections: 3-5 id S* berbentuk beda, reason: >= 40 huruf yang menunjuk temuan riset}; pilih dari dk-core/data/recipes.csv sesuai pola kompetitor dan keluhan pengguna, bukan karena urutan). Validasi: python .claude/skills/dk-core/scripts/search.py --validate-industry ${P}/industry.json sampai VALID. Di RESEARCH.md tiap kompetitor wajib punya baris "Jenis: langsung|direktori|artikel": hanya situs bisnis sejenis (langsung) yang dihitung sebagai kompetitor; direktori, agregator, dan artikel hanya konteks.`;
+const allowedFor = (P, dir, grill = false) => vdjAllowed(P, dir, grill, posixAbs);
 
-const REQUIRED_SKILLS = ["dk-core", "dk-competitor", "dk-industry", "dk-style", "dk-typography", "dk-ux", "dk-motion-charts-icons", "dk-stack", "dk-tokens", "dk-audit"];
-// Jalur menengah: riset ringan (1-2 kompetitor, tanpa observe.py), gerbang anti-monoton tetap penuh.
-const REQUIRED_SKILLS_MENENGAH = ["dk-core", "dk-industry", "dk-style", "dk-typography", "dk-ux", "dk-motion-charts-icons", "dk-audit"];
-const requiredSkills = (jalur) => (jalur === "menengah" ? REQUIRED_SKILLS_MENENGAH : REQUIRED_SKILLS);
-// Referensi yang WAJIB dibaca (Read) pada build pertama.
-const REQUIRED_READS = ["dk-style/references/assets.md", "dk-audit/references/critique.md", "dk-audit/references/slop-patterns.md", "dk-core/references/recipes.md"];
-const REQUIRED_READS_MENENGAH = ["dk-audit/references/slop-patterns.md", "dk-core/references/recipes.md"];
-const requiredReads = (jalur) => (jalur === "menengah" ? REQUIRED_READS_MENENGAH : REQUIRED_READS);
-
-const allowedFor = (P, dir, grill = false, motor = "dk") => {
-  if (motor === "vdj") return vdjAllowed(P, dir, grill, posixAbs);
-  const research = ["Read", "Glob", "Grep", "Skill", "WebSearch", "WebFetch", PY(".claude/skills/dk-revamp/scripts/sitescan.py"), PY(".claude/skills/dk-core/scripts/search.py"), PY(".claude/skills/dk-typography/scripts/fontpick.py"),
-    PY(".claude/skills/dk-competitor/scripts/observe.py")];
-  if (grill) return research; // grill hanya membaca dan meneliti: tidak ada Write/Edit
-  // Build: boleh menjalankan npm/npx/node untuk membangun aplikasi React di app/ (tidak tersedia di mode grill).
-  return [...research, `Write(${P}/**)`, `Edit(${P}/**)`, `Write(${posixAbs(dir)}/**)`, `Edit(${posixAbs(dir)}/**)`,
-    "Bash(npm:*)", "Bash(npx:*)", "Bash(node:*)",
-    PY(".claude/skills/dk-audit/scripts/scan.py"), PY(".claude/skills/dk-audit/scripts/shotcheck.py"), PY(".claude/skills/dk-audit/scripts/tastecheck.py"), PY(".claude/skills/dk-style/scripts/assets.py")];
-};
-
-function systemPrompt(skills, P = "workspace", grill = false, firstBuild = true, jalur = "penuh", motor = "dk") {
-  if (!grill && motor === "vdj") return vdjSystemPrompt(skills, P, firstBuild, jalur, FEEDBACK_REL);
-  if (grill) return ((g) => (motor === "vdj" ? vdjGrillPatch(g) : g))([
+function systemPrompt(skills, P = "workspace", grill = false, firstBuild = true, jalur = "penuh") {
+  if (!grill) return vdjSystemPrompt(skills, P, firstBuild, jalur, FEEDBACK_REL);
+  return vdjGrillPatch([
     "Kamu adalah brain VibeDesign dalam MODE GRILL. Jangan membuat atau mengubah file apa pun dan jangan menjalankan skrip desain yang menulis file. Tugasmu mewawancarai pengguna tanpa henti sampai kamu dan pengguna punya pemahaman bersama yang utuh sebelum satu baris desain dibuat.",
     "SISTEM GRILL (pohon keputusan, per ronde):",
     "1. Petakan brief sebagai POHON KEPUTUSAN: tiap keputusan bercabang menjadi keputusan turunannya. FRONTIER = semua keputusan yang prasyaratnya sudah beres, yaitu yang bisa ditanyakan SEKARANG tanpa menebak jawaban yang belum didengar.",
@@ -757,43 +734,6 @@ function systemPrompt(skills, P = "workspace", grill = false, firstBuild = true,
     "SELESAI hanya bila frontier kosong, yaitu semua cabang sudah dikunjungi dan tidak ada yang diasumsikan diam-diam. Saat itu tulis RINGKASAN PEMAHAMAN BERSAMA (keputusan per cabang, asumsi yang kamu ambil, risiko) lalu akhiri dengan blok vibe-questions berisi tepat satu pertanyaan konfirmasi dengan {\"done\":true,\"questions\":[{\"id\":\"confirm\",\"header\":\"Konfirmasi\",\"question\":\"Pemahaman bersama ini sudah benar dan siap dibangun?\",\"multiSelect\":false,\"options\":[{\"label\":\"Ya, mulai bangun\",\"recommended\":true},{\"label\":\"Belum, ada yang perlu diubah\"}]}]}. Jangan bertindak sebelum pengguna mengonfirmasi.",
     "Jawab dalam Bahasa Indonesia santai (gue/lo). Skill yang boleh dipakai: " + (skills.join(", ") || "(tidak ada)") + ".",
   ].join("\n"));
-  return [
-    "Kamu adalah brain VibeDesign: harness yang membuat landing page dan mockup lewat skill dk-* (Design Knowledge). Kamu WAJIB mengikuti SEMUA skill, tanpa ada yang terlewat.",
-    `Folder project ini: ${P}/ . Semua file hasil kerja ada di sana. Untuk Write dan Edit SELALU pakai path relatif dari root repo (contoh: ${P}/landing.html), jangan path absolut.`,
-    `APLIKASI REACT (bila pengguna meminta React, aplikasi interaktif, atau dashboard): bangun proyek Vite + React di ${P}/app/ (package.json dengan script "build": "vite build", vite.config dengan base "./", index.html, src/). Pasang dependensi dengan \`npm install\` di ${P}/app/ lalu verifikasi dengan \`npm run build -- --base ./\` sampai berhasil. Pratinjau memakai ${P}/app/dist yang dibangun server setelah kamu selesai. Untuk landing page biasa tetap pakai ${P}/landing.html.`,
-    ...(firstBuild && jalur === "menengah" ? [
-      `JALUR MENENGAH (build pertama, dipilih pengguna). Riset ringan, tetapi gerbang anti-monoton (gerak, Signature Visual, ritme, gambar) tetap berlaku:`,
-      `0. SKILL TRACE: panggil tool Skill untuk: ${REQUIRED_SKILLS_MENENGAH.join(", ")} (+ dk-revamp bila ada situs lama). Baca dk-core/references/recipes.md dan dk-audit/references/slop-patterns.md.`,
-      "1. BRIEF: nama, slug industri, platform, aksi utama, pengguna. Ada situs lama? jalankan sitescan.py dulu.",
-      `2. RISET RINGAN: 1-2 kompetitor nyata (WebSearch + WebFetch, atau sitescan.py --fonts-only). observe.py boleh dilewati. Tulis di ${P}/design-system/<slug>/RESEARCH.md dengan Source level jujur dan Penilaian Ikuti/Adaptasi/JANGAN ikuti.`,
-      INDUSTRY_STEP(P),
-      `3. DESIGN SYSTEM: python .claude/skills/dk-core/scripts/search.py "<brief>" --design-system -p "<Nama>" --industry ${P}/industry.json --persist --tokens both --jalur menengah --out ${P} (atau --product <slug> pengganti --industry bila katalog sudah punya industrinya). Resep komposisi datang dari industry.json, bukan dari seed.`,
-      "4. KONSEP: isi semua `(isi ...)` di MASTER.md; minimal 1 baris `Keputusan konten/layout/motion: ... <- bukti: ...`.",
-      "5. BUILD: ikuti MASTER.md bagian 2, 7, 8, 9. Signature Visual dengan data-signature di layar pertama, motion (transition, animasi masuk, prefers-reduced-motion), min 1 gambar nyata, tidak ada tiga section berbentuk sama berturut-turut.",
-      `6. AUDIT: python .claude/skills/dk-audit/scripts/scan.py ${P}/landing.html --out ${P}/audit-scan.md (0 Hard-Fail) dan tastecheck.py ${P}/landing.html --out ${P}/taste. Lihat screenshot, perbaiki satu putaran.`,
-    ] : firstBuild ? [
-      ...(jalur === "flagship" ? [`JALUR FLAGSHIP (build pertama, target situs kelas Awwwards). Ikuti langkah jalur penuh di bawah DENGAN perubahan berikut (perubahan ini menang bila bertentangan): (a) RISET: >= 1 kompetitor langsung + >= 2 REFERENSI RASA lintas industri yang dipilih karena motion/art direction-nya (dari pengguna atau situs kelas Awwwards), semua diamati dengan observe.py --video; tulis referensi sebagai blok "### Referensi N: Nama" di RESEARCH.md dengan Source level, Evidence, Motion & micro-animation, dan baris "- Adegan:" (salin bagian Adegan scroll dari observed.md + apa yang dipinjam). (b) DESIGN SYSTEM: tambahkan --jalur flagship (motion tier cinematic, kandidat adegan dari scenes.csv tercetak di MASTER.md bagian 9). (c) BUILD: boleh GSAP + ScrollTrigger + SplitText via ESM CDN (https://cdn.jsdelivr.net/npm/gsap@3/+esm) dan Lenis; wajib >= 1 adegan scroll (sticky stage / scrub) dari scenes.csv atau dari referensi teramati, dan adegan itu Signature Visual (data-signature + data-scene="<id scene>"). Reveal 0,9-1,4s, UI 150-300ms, reduced-motion mematikan scrub/sticky/split/Lenis. (d) AUDIT: setelah scan.py, jalankan observe.py ke landing.html sendiri dan bandingkan bagian Adegan scroll dengan referensi; jalankan dengan --video, lihat scroll-sheet.png, dan nilai rubrik Awwwards (dk-audit/references/critique.md: Design 40, Usability 30, Creativity 20, Content 10; lulus >= 7,5, tidak ada kriteria < 6). Tulis skor + perbandingan di jawaban.`] : []),
-      `JALUR PENUH (build pertama). Urutan wajib, tiap langkah punya keluaran yang diperiksa otomatis oleh server dan scan.py:`,
-      `0. SKILL TRACE: panggil tool Skill untuk SEMUA ini sebelum menulis halaman: ${REQUIRED_SKILLS.join(", ")} (+ dk-revamp bila ada situs lama). Baca juga referensi: dk-core/references/recipes.md, dk-style/references/assets.md, dk-audit/references/critique.md, dk-audit/references/slop-patterns.md. Server menghitung panggilan Skill dan Read-mu; yang terlewat akan kamu diminta kerjakan ulang.`,
-      "1. BRIEF: nama, slug industri, platform (web/app 390), aksi utama, pengguna. Ada situs lama atau URL? Mode revamp: jalankan sitescan.py DULU (logo, warna, font, konten) dan JANGAN mendesain dari teks brief saja.",
-      `2. RISET (dk-competitor, rinci, tidak boleh dilewati): cari minimal 3 kompetitor nyata di industri yang sama dengan WebSearch, lalu AMATI situsnya: \`python .claude/skills/dk-competitor/scripts/observe.py URL1 URL2 URL3 --out ${P}/research --video\` (screenshot desktop+mobile, urutan section, headline/CTA/harga, font+warna terukur, transition/keyframes/pustaka animasi, hover micro-animation terukur) dan \`python .claude/skills/dk-revamp/scripts/sitescan.py URL --fonts-only --out ${P}/revamp/competitors/<nama>.json\`. Lihat screenshot-nya sendiri. Situs yang diblokir ditulis jujur (Blocked-reason), jangan dikarang. Isi ${P}/design-system/<slug>/RESEARCH.md: per kompetitor Evidence (folder observe.py), struktur konten & urutan section, Layout, UI Craft, Motion & micro-animation (salin dari observed.md), Typography (pairing), Stack & keyword (dari observed.md), tingkat sumber, dan Penilaian Ikuti/Adaptasi/JANGAN ikuti dengan alasan (yang jelek ditandai JANGAN ikuti agar tidak tersalin). Pain point dan keluhan pengguna tidak wajib. Tutup dengan Rangkuman: pola yang diikuti, pola yang JANGAN diikuti, peta pasangan font, keyword segmen. Jangan mengarang angka kompetitor.`,
-      INDUSTRY_STEP(P),
-      `3. DESIGN SYSTEM: python .claude/skills/dk-core/scripts/search.py "<brief>" --design-system -p "<Nama>" --industry ${P}/industry.json (atau --product <slug>) --persist --tokens both --out ${P} (revamp: tambah --brand ${P}/revamp/site.json --font-decision ...; kompetitor: --competitor "Nama:Heading,Body"). Script memakai industri + resep dari industry.json, memilih preset motion, aturan UX, objek aset, palet, suara font, dan menulis MASTER.md + RESEARCH.md + tokens.`,
-      "4. KONSEP: isi SEMUA teks `(isi ...)` di MASTER.md (thesis, rangkuman dari RESEARCH.md, Signature Move, Signature Visual, state map, keluarga aset, copy). Tidak boleh ada `(isi` tersisa.",
-      `5. KOMPOSISI: urutan section, isi, dan layout DITURUNKAN dari pola kompetitor dan keluhan pengguna: tulis >= 3 baris "Keputusan konten/layout/motion: ... <- bukti: <kompetitor/URL>" di MASTER.md bagian 2 (HF13). Resep script hanya cadangan; ganti atau buang dengan alasan tertulis, dan jangan jadi pola 3-kartu/3-langkah seragam bila riset tidak mendukungnya. 6. ASET: halaman wajib punya gambar nyata (>= 2, HF14): screenshot produk dari halamanmu sendiri via \`python .claude/skills/dk-style/scripts/assets.py shot ...\`, foto berlisensi via \`assets.py photo "<kueri>" --out ${P}/assets\` (CREDITS.md), atau \`assets.py brief\` bila internet tertutup (minta pengguna menaruh foto). Plus objek, pola, tekstur dari bagian 8 MASTER.md; Signature Visual diberi atribut data-signature dan tampil di layar pertama.`,
-      "7. BUILD: ikuti dk-ux (semua aturan di bagian 7 MASTER.md), dk-stack, dk-typography, dk-tokens (pakai tokens.css). MOTION WAJIB: terapkan SEMUA preset di bagian 9 MASTER.md. Animasi masuk, stagger, dan scroll pakai Motion (motion.dev): `<script type=\"module\">import { animate, inView, stagger, scroll } from \"https://cdn.jsdelivr.net/npm/motion@latest/+esm\"</script>` (lihat dk-motion-charts-icons, bagian Motion). Scroll halus berinersia pakai Lenis (`import(\"https://cdn.jsdelivr.net/npm/lenis@1/+esm\")`, bagian Smooth scroll) untuk halaman editorial/hospitality/agensi atau bila referensi/user memintanya; matikan di reduced-motion dan bungkus try/catch. Hover/press/focus tetap CSS transition (min 3). Konten harus tetap terlihat bila skrip gagal dimuat (jangan sembunyikan dengan CSS awal; set state awal lewat JS), default transform/opacity (blur dan clip-path boleh bila ada referensi nyata, catat sebagai Keputusan motion di MASTER.md), plus blok @media (prefers-reduced-motion: reduce). Hero punya gerak masuk, tiap tombol/kartu interaktif punya hover/press/focus bergerak, Signature Visual bergerak bermakna. Halaman statis tanpa gerak dianggap gagal (HF9).",
-      `8. AUDIT: python .claude/skills/dk-audit/scripts/scan.py ${P}/landing.html --out ${P}/audit-scan.md (0 Hard-Fail termasuk HF9 gerak, HF10 placeholder, HF11 signature, HF12 riset ber-bukti observe.py, HF13 keputusan dari riset, HF14 gambar nyata), python .claude/skills/dk-audit/scripts/shotcheck.py ${P}/landing.html --click --out ${P}/audit-shots, python .claude/skills/dk-audit/scripts/tastecheck.py ${P}/landing.html --out ${P}/taste. Lihat screenshot-nya sendiri, nilai taste (>= 9/12), perbaiki, ulang sekali. Laporkan angka hasil ukur, jangan menebak.`,
-    ] : [
-      "REVISI RINGAN: landing.html sudah ada, edit file yang ada, jangan ulang dari nol. MASTER.md dan RESEARCH.md sudah menyimpan keputusan dan riset: JANGAN memanggil ulang semua skill dan JANGAN riset ulang kecuali pengguna meminta referensi/arah baru. Panggil hanya skill yang menyangkut perubahan (gerak: dk-motion-charts-icons; form/state: dk-ux; font: dk-typography; warna/gaya/aset: dk-style) dan dk-audit. Tetap patuhi MASTER.md, motion (HF9), dan semua gerbang scan.py. Keputusan yang berubah ditulis ulang di MASTER.md (baris Keputusan ... <- bukti).",
-      ...(jalur === "flagship" ? [`Jalur flagship: bila perubahan menyentuh visual atau gerak, jalankan observe.py ${P}/landing.html --video --out ${P}/audit-observe, lihat scroll-sheet.png, dan laporkan skor rubrik Awwwards sebelum dan sesudah.`] : []),
-      `Setelah mengubah, jalankan: python .claude/skills/dk-audit/scripts/scan.py ${P}/landing.html --out ${P}/audit-scan.md lalu shotcheck.py ${P}/landing.html --click --out ${P}/audit-shots dan perbaiki temuan.`,
-    ]),
-    `MASTER.md/RESEARCH.md yang sudah ada: bila search.py mencetak "PERSIST SKIP ... exists", itu BUKAN galat dan JANGAN minta izin --force ke pengguna. Baca file yang ada lalu perbarui bagian yang perlu dengan Edit.`,
-    ...(skills.includes("vibe-feedback") ? [`PELAJARAN DARI PENGGUNA: baca ${FEEDBACK_REL} sebelum mendesain atau merevisi. Itu kumpulan revisi dan persetujuan pengguna ini dari project sebelumnya; terapkan "Lakukan", jauhi "Hindari" (aturan keras dk-* tetap menang).`] : []),
-    `Hasil akhir: ${P}/landing.html (nama file tetap landing.html karena itu yang dipratinjau, juga untuk mockup aplikasi mobile 390px), satu file HTML mandiri (CSS inline, tanpa framework, tanpa script eksternal; Google Fonts via @import boleh; logo situs lama boleh berupa file lokal revamp/logo.*). Tulis HANYA di dalam ${P}/.`,
-    "Jawab ringkas dalam Bahasa Indonesia santai (gue/lo): keputusan desain utama, hasil riset, hasil audit (angka), dan apa yang belum dicek. Jangan tempel kode di jawaban.",
-    `Skill yang boleh dipakai: ${skills.join(", ") || "(tidak ada)"}.`,
-  ].join("\n");
 }
 
 function toolLabel(name, input = {}) {
@@ -804,22 +744,7 @@ function toolLabel(name, input = {}) {
   return name;
 }
 
-export { parseFeedbackReply, posixAbs, systemPrompt, allowedFor, vdjRequired, vdjFileProblems, vdjTarget, parseCriticReply, criticProblems, REQUIRED_SKILLS, REQUIRED_SKILLS_MENENGAH, REQUIRED_READS, requiredSkills, requiredReads, runScan, ensureAppBuild, previewKind, appOutDir };
-// Pemeriksaan otomatis setelah brain selesai: skill yang terlewat, referensi yang tidak dibaca, dan gerbang scan.py (HF1-HF14).
-function runScan(P) {
-  return new Promise((resolve) => {
-    execFile("python", [".claude/skills/dk-audit/scripts/scan.py", `${P}/landing.html`, "--json"], { cwd: process.cwd(), timeout: 60000, maxBuffer: 8 * 1024 * 1024, windowsHide: true }, (e, out) => {
-      try {
-        const d = JSON.parse(out);
-        const gate = (d.findings || []).filter((f) => f.code !== "TK" && !f.code.startsWith("W"));
-        const seen = {}; const lines = [];
-        for (const f of gate) { seen[f.code] = (seen[f.code] || 0) + 1; if (seen[f.code] <= 2) lines.push(`${f.code} ${f.file}:${f.line} ${String(f.msg).slice(0, 150)}`); }
-        resolve({ ok: true, count: gate.length, lines });
-      } catch { resolve({ ok: false, count: 0, lines: [] }); }
-    });
-  });
-}
-
+export { parseFeedbackReply, posixAbs, systemPrompt, allowedFor, vdjRequired, vdjFileProblems, vdjTarget, parseCriticReply, criticProblems, ensureAppBuild, previewKind, appOutDir };
 export function chatHandler(req, res) {
   const line = (obj) => res.write(JSON.stringify(obj) + "\n");
   if (req.method !== "POST") { res.statusCode = 405; return res.end(); }
@@ -839,7 +764,7 @@ export function chatHandler(req, res) {
 
     const brain = loadBrain();
     const grill = mode === "grill";
-    const motor = MOTORS.includes(brain.motor) ? brain.motor : "vdj";
+    const motor = "vdj";
     const landing = path.join(dir, "landing.html");
     const appPkg = path.join(appRoot(dir), "package.json");
     // motor vdj: proyek app (app/package.json) juga dianggap punya hasil, tanpa landing.html tiruan
@@ -850,20 +775,20 @@ export function chatHandler(req, res) {
     let sessionId = null;
     if (!reset) { try { const sid = JSON.parse(fs.readFileSync(SESSION_FILE, "utf8")).sessionId; if (UUID_RE.test(sid)) sessionId = sid; } catch {} }
     const all = listSkills(); const skills = all.filter((s) => s.on);
-    const off = all.filter((s) => !s.on || (motor === "vdj" ? s.id.startsWith("dk-") : isVdjSkill(s.id))).map((s) => s.id); // motor aktif tidak bersaing dengan skill motor lain
+    const off = all.filter((s) => !s.on || s.id.startsWith("dk-")).map((s) => s.id); // skill dk-* lama yang masih terpasang di mesin pengguna tidak dipakai
     const jalur = JALURS.includes(brain.jalur) ? brain.jalur : "penuh";
     const hasApp = /\b(?:app|react|cms|dashboard|admin|aplikasi)\b/i.test(prompt) || fs.existsSync(path.join(appRoot(dir), "package.json"));
-    const required = (motor === "vdj" ? vdjRequired(hasApp) : requiredSkills(jalur)).filter((id) => skills.some((s) => s.id === id));
+    const required = vdjRequired(hasApp).filter((id) => skills.some((s) => s.id === id));
     const called = new Set(), reads = new Set();
     let child = null, killed = false;
     res.on("close", () => { killed = true; if (child && child.exitCode === null) child.kill(); });
 
     // Satu putaran `claude -p`; mengembalikan teks akhir. Event dialirkan ke klien apa adanya.
-    const runOnce = (text) => new Promise((resolve) => {
-      const args = ["-p", "--output-format", "stream-json", "--verbose", "--model", brain.claudeModel, "--effort", brain.effort, "--allowedTools", ...allowedFor(P, dir, grill, motor),
-        "--append-system-prompt", systemPrompt(skills.filter((s) => !off.includes(s.id)).map((s) => s.id), P, grill, firstBuild, jalur, motor)];
+    const runOnce = (text, fresh = false) => new Promise((resolve) => {
+      const args = ["-p", "--output-format", "stream-json", "--verbose", "--model", brain.claudeModel, "--effort", brain.effort, "--allowedTools", ...allowedFor(P, dir, grill),
+        "--append-system-prompt", systemPrompt(skills.filter((s) => !off.includes(s.id)).map((s) => s.id), P, grill, fresh ? false : firstBuild, jalur)];
       if (off.length) args.push("--disallowedTools", ...off.flatMap((id) => [`Skill(${id})`, `Read(.claude/skills/${id}/**)`]));
-      if (sessionId) args.push("--resume", sessionId);
+      if (sessionId && !fresh) args.push("--resume", sessionId); // fresh = sesi baru berkonteks kecil (putaran perbaikan kritikus; menghindari mengirim ulang konteks build yang besar)
       child = spawn(claudeBin(), args, { cwd: process.cwd(), env: cleanEnv(), stdio: ["pipe", "pipe", "pipe"], windowsHide: true });
       const kill = setTimeout(() => child.kill(), 15 * 60 * 1000);
       child.stdin.end(text);
@@ -915,14 +840,6 @@ export function chatHandler(req, res) {
         if (lint.ok && lint.count) out.push(`lint vdj-ui menemukan ${lint.count} FAIL: ${lint.lines.join(" | ")}`);
         return out;
       }
-      if (firstBuild) {
-        const miss = required.filter((id) => !called.has(id));
-        if (miss.length) out.push(`Skill belum dipanggil lewat tool Skill: ${miss.join(", ")}. Panggil sekarang, baca isinya, lalu terapkan yang relevan ke halaman.`);
-        const noRead = [...requiredReads(jalur), ...(skills.some((s) => s.id === "vibe-feedback") && fs.existsSync(FEEDBACK_REL) ? ["vibe-feedback/SKILL.md"] : [])].filter((r) => ![...reads].some((x) => x.endsWith(r)));
-        if (noRead.length) out.push(`Referensi belum dibaca (Read): ${noRead.join(", ")}.`);
-      }
-      const sc = await runScan(P);
-      if (sc.ok && sc.count) out.push(`scan.py menemukan ${sc.count} Hard-Fail: ${sc.lines.join(" | ")}`);
       return out;
     };
 
@@ -954,7 +871,7 @@ export function chatHandler(req, res) {
         if (bad.length && !killed) {
           before = c.parsed.total;
           line({ t: "think", text: `Kritikus independen: total ${before}. Satu putaran perbaikan: ${bad.slice(0, 3).join(" || ")}` });
-          r = await runOnce(`KRITIKUS INDEPENDEN (buta, dari tangkapan layar) menilai mockup ini ${before}/10 dan menemukan masalah. Perbaiki yang berdampak terbesar dulu, lalu jalankan lint.mjs sampai 0 FAIL dan LIHAT tangkapannya:\n- ${bad.join(`\n- `)}`);
+          r = await runOnce(`KRITIKUS INDEPENDEN (buta, dari tangkapan layar) menilai mockup ini ${before}/10 dan menemukan masalah. Ini sesi baru: baca ${P}/.vdj/design.md (sistem desain) dan hanya berkas yang disebut temuan. Perbaiki yang berdampak terbesar dulu (berkas yang butuh banyak perubahan ditulis ulang utuh dengan satu Write), lalu jalankan lint.mjs sampai 0 FAIL dan LIHAT satu tangkapan per rute yang kamu ubah:\n- ${bad.join(`\n- `)}`, true);
           if (!r.isError && !killed) { line({ t: "think", text: "Menilai ulang oleh kritikus independen…" }); const c2 = await critic(); if (c2.ok) c = c2; }
         }
         try { const jd = path.join(dir, ".jury", "server"); fs.mkdirSync(jd, { recursive: true }); fs.writeFileSync(path.join(jd, "kartu-skor.md"), criticCard(c.parsed, before)); } catch {}

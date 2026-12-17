@@ -1,0 +1,28 @@
+{
+ "label": "be7171",
+ "target": "bench/arena/experience/awwwards/index.html",
+ "shots": 16,
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "costUSD": 0.502,
+ "parsed": {
+  "total": 6,
+  "scores": {
+   "design": 6,
+   "usability": 5,
+   "creativity": 7,
+   "content": 7
+  },
+  "fixes": [
+   "1. [Usability] 1280-s6, 390-s7, 390-s8: header transparan menimpa judul, paragraf, dan slider. Beri header latar atau blend, atau sembunyikan saat konten lewat di bawahnya.",
+   "2. [Usability] 1280-s5, 390-s7: label \"Jam\" yang menempel menimpa teks. Pindahkan ke jalur khusus atau ke tepi kanan, dengan latar pelat.",
+   "3. [Content] teks-terlihat.txt: hapus penafian mockup/karangan/pengganti foto dari halaman yang terlihat.",
+   "4. [Design] 1280-s4: separuh kanan kosong. Pakai grid asimetris yang mengisi bidang atau beri gambar skala penuh.",
+   "5. [Design] 1280-s5/s6: pola zig-zag yang repetitif. Bedakan tiap karya, misalnya satu full-bleed, satu diptych, satu seri frame.",
+   "6. [Usability] bukti: form kontak tidak tertangkap. Pastikan bagian kontak dan state kirimnya terlihat dan teruji.",
+   "7. [Design] 1280-s2: teks hero kontrasnya rendah di atas lorong terang. Tambahkan scrim atau pindahkan teks ke area gelap.",
+   "8. [Creativity] 1280-s8: slider jam hanya muncul sekali. Sambungkan ke gambar karya agar setiap proyek juga bisa digeser jamnya."
+  ]
+ },
+ "raw": "Bacaan ide: Situs studio foto arsitektur Yogyakarta yang dibangun dari gagasan \"menunggu cahaya\": huruf LO|RONG terbelah oleh sebuah lorong yang terbuka saat digulir, jam di pojok kiri bawah ikut berjalan, dan ada slider untuk menggeser jam kunjungan.\nTotal: 6.0\nDesign: 6 | 1280-s1, 1280-s4, 1280-s6, 390-s7 | Bagus: di 1280-s1 tipografi condensed raksasa LO|RONG dibelah panel lorong, dan palet abu-krem dengan aksen jingga pada slider di 1280-s8 terasa tertahan. Kurang: di 1280-s4 karya pertama hanya mengisi separuh kiri, separuh kanan kosong total. Header tanpa latar menimpa teks: \"cahaya. Kami menunggu\" bertumpuk dengan \"Studio Lorong\" di 1280-s6, judul \"BALAI WARGA PUGERAN\" tertimpa nav di 390-s7. Gambar kerja berupa ilustrasi vektor datar, bukan foto, padahal ini situs fotografer.\nUsability: 5 | 390-s7, 390-s8, 1280-s5, 1280-s2 | Label jam di kiri bawah menimpa konten: \"Jam 10.54\" bertabrakan dengan paragraf di 1280-s5, \"Jam 13.30\" tak terbaca di 390-s7. Di 390-s8 label \"Jam kunjungan: 06.00\" dan slider terjepit di bawah header. Saat transisi di 1280-s2, teks hero berwarna terang di atas ilustrasi terang sehingga kontrasnya lemah. Tidak ada tangkapan yang memperlihatkan form kontak, jadi alur sampai ke \"Kirim kabar\" tidak terbukti. Nav mobile masih muat.\nCreativity: 7 | 1280-s1, 1280-s2, 1280-s8 | Gagasannya bisa disebut dalam satu kalimat: huruf terbelah menjadi lorong cahaya yang terbuka saat digulir. Jam berjalan dan slider \"Jam Cahaya\" memperpanjang konsep itu. Di luar itu, daftar karya berpola gambar + judul yang selang-seling kiri-kanan dan terasa umum.\nContent: 7 | teks-terlihat.txt, 1280-s4, 390-s8 | Copy spesifik dan masuk akal: \"Koridor selebar 1,1 meter\", \"38 frame dalam satu pagi\", tarif bertingkat beserta jumlah frame. Namun ada penafian yang ikut tampil di halaman: \"Angka contoh untuk mockup\", \"karangan untuk presentasi\", \"ilustrasi cahaya buatan kode, pengganti foto studio\", dan ini merusak kredibilitas.\nTes cepat: a) Ya. 1280-s1 kuat sebagai poster: wordmark terbelah lorong, komposisinya berani. b) Sebagian. Hero, slider, dan tarif punya bentuk sendiri, tetapi empat karya memakai pola yang sama. c) Sebagian dirancang (tarif menumpuk dengan rapi di 390-s8), tetapi ada tabrakan header dan label jam di 390-s7/s8, dan hero 390-s1 terasa sempit. d) Yang paling terasa buatan template ada di 1280-s5/s6: susunan gambar–judul–meta–paragraf yang selang-seling zig-zag, plus ruang kosong yang tidak dipakai. e) Sebagian besar tidak jalan: konsep \"Lorong\" dan jam cahaya terikat pada nama. Hanya bagian karya dan tarif yang bisa dipindah ke merek lain.\nPerbaikan:\n1. [Usability] 1280-s6, 390-s7, 390-s8: header transparan menimpa judul, paragraf, dan slider. Beri header latar atau blend, atau sembunyikan saat konten lewat di bawahnya.\n2. [Usability] 1280-s5, 390-s7: label \"Jam\" yang menempel menimpa teks. Pindahkan ke jalur khusus atau ke tepi kanan, dengan latar pelat.\n3. [Content] teks-terlihat.txt: hapus penafian mockup/karangan/pengganti foto dari halaman yang terlihat.\n4. [Design] 1280-s4: separuh kanan kosong. Pakai grid asimetris yang mengisi bidang atau beri gambar skala penuh.\n5. [Design] 1280-s5/s6: pola zig-zag yang repetitif. Bedakan tiap karya, misalnya satu full-bleed, satu diptych, satu seri frame.\n6. [Usability] bukti: form kontak tidak tertangkap. Pastikan bagian kontak dan state kirimnya terlihat dan teruji.\n7. [Design] 1280-s2: teks hero kontrasnya rendah di atas lorong terang. Tambahkan scrim atau pindahkan teks ke area gelap.\n8. [Creativity] 1280-s8: slider jam hanya muncul sekali. Sambungkan ke gambar karya agar setiap proyek juga bisa digeser jamnya."
+}

@@ -1,0 +1,28 @@
+{
+ "label": "72fb41",
+ "target": "workspace/bench-experience-vdj-o19s/landing.html",
+ "shots": 15,
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "costUSD": 0.453,
+ "parsed": {
+  "total": 7,
+  "scores": {
+   "design": 7,
+   "usability": 7,
+   "creativity": 7,
+   "content": 7
+  },
+  "fixes": [
+   "1. [Design] 390-s4: foto Balai Baca memuat huruf rusak \"ARY YLLI\" dan semua foto terasa buatan. Ganti dengan foto asli, atau pangkas bagian yang memuat huruf rusak.",
+   "2. [Design] 1280-s3/1280-s4: foto hero dan foto SD Tanah Liat dipakai ulang sebagai thumbnail. Gunakan foto lain dari setiap proyek supaya karya tidak terasa tipis.",
+   "3. [Usability] 390-s1: nav mobile hanya menyisakan Kirim brief. Tambahkan menu atau tautan lompat ke Karya dan Jam kerja.",
+   "4. [Content] 1280-s7/390-s8: nomor 0812-0000-0000 dan email .example adalah placeholder. Isi dengan kontak nyata.",
+   "5. [Creativity] 1280-s2: deret statistik zig-zag terasa template. Jadikan bagian dari bahasa jam, misalnya sebagai pita waktu, atau ringkas menjadi satu kalimat.",
+   "6. [Usability] 1280-s3: slider jam ambil tampak interaktif tetapi tidak jelas fungsinya. Buat jelas sebagai penanda statis, atau beri interaksi yang menampilkan foto pada jam itu.",
+   "7. [Design] 1280-s1: foto hero terpotong di bingkai pertama. Kecilkan tinggi wordmark atau foto agar caption jam 06:12 ikut terlihat di atas lipatan.",
+   "8. [Usability] 1280-s7: form belum menunjukkan state validasi atau sukses. Tambahkan state kirim, error, dan konfirmasi \"kami balas dalam dua hari kerja\"."
+  ]
+ },
+ "raw": "Bacaan ide: Situs fotografer arsitektur dua orang di Yogyakarta yang menjual \"jam cahaya\": setiap proyek diberi penanda jam pemotretan, dan proses kerjanya disusun sebagai satu hari yang mengikuti matahari.\nTotal: 7.0\nDesign: 7 | 1280-s1, 1280-s5, 390-s4 | Wordmark \"LORONG\" sangat besar dengan tanda sudut ala jendela bidik di atas foto bata, palet abu batu ditambah satu aksen jingga matahari yang konsisten, dan peralihan ke section gelap bertimeline jam di 1280-s5 memberi ritme yang jelas. Cacatnya: foto hero Rumah Celah dipakai ulang sebagai thumbnail (1280-s3), foto SD Tanah Liat tampil dua kali (thumbnail 1280-s3 lalu full-bleed 1280-s4/s5), dan foto Balai Baca di 390-s4 memuat huruf rusak \"ARY YLLI\" yang khas gambar buatan.\nUsability: 7 | 1280-s7, 390-s1, 390-s8 | Alurnya lurus, dari siapa kami, ke karya, proses, harga \"mulai Rp 4,5 juta\" (1280-s6), lalu form brief dengan label jelas dan placeholder contoh. Di mobile tombol Kirim brief selebar layar (390-s8). Kekurangannya: nav mobile kehilangan \"Karya\" dan \"Jam kerja\" (390-s1), slider \"jam ambil\" di daftar karya tampak bisa digeser tetapi kemungkinan hanya dekorasi, dan tidak terlihat state kirim, error, atau sukses pada form.\nCreativity: 7 | 1280-s3, 1280-s5, 1280-s2 | Gagasannya bisa disebut dalam satu kalimat: arsitektur dibaca lewat jam cahaya. Gagasan ini dijalankan di caption hero \"06:12 · cahaya langit lewat celah atap\", di slider jam ambil per proyek, dan di timeline H-1 16:00 sampai 17:45 Senja. Kebalikannya, deret statistik \"2 / 10 / 134 / 1\" yang dibuat zig-zag (1280-s2) adalah pola template.\nContent: 7 | teks-terlihat.txt, 1280-s6, 1280-s7 | Copy-nya spesifik dan berkarakter: \"sebelum penghuninya mengubah segalanya\", \"Interior tanpa lampu\", \"Atap miring kami biarkan masuk bingkai\", plus nama orang, luas bangunan, dan harga. Tetapi masih ada placeholder: \"WhatsApp 0812-0000-0000\" dan \"halo@studiolorong.example\".\nTes cepat: a) Cukup kuat. Wordmark besar dan foto lorong bata yang dibingkai tanda bidik terbaca sebagai poster, tetapi pada bingkai pertama desktop foto terpotong di tengah dan caption jam yang menjadi ide utamanya belum terlihat. b) Sebagian besar berbeda bentuk: statistik, teks dua kolom, daftar tabel, foto full-bleed, timeline gelap, form. Hanya \"Yang kami kerjakan\" yang terasa kosong dan lemah. c) Dirancang dengan cukup baik: daftar karya berubah menjadi kartu dengan foto di atas, statistik menjadi grid 2x2, CTA selebar layar. Tetapi nav dipangkas tanpa pengganti, dan wordmark nyaris menyentuh tepi kanan layar. d) Deret angka statistik zig-zag (1280-s2), dan foto yang terasa buatan AI dengan huruf rusak (390-s4). e) Sebagian besar tetap jalan karena kontennya terikat pada orang, lokasi Jawa Tengah/DIY, dan metode jam cahaya. Hanya hero wordmark yang bisa ditukar begitu saja.\nPerbaikan:\n1. [Design] 390-s4: foto Balai Baca memuat huruf rusak \"ARY YLLI\" dan semua foto terasa buatan. Ganti dengan foto asli, atau pangkas bagian yang memuat huruf rusak.\n2. [Design] 1280-s3/1280-s4: foto hero dan foto SD Tanah Liat dipakai ulang sebagai thumbnail. Gunakan foto lain dari setiap proyek supaya karya tidak terasa tipis.\n3. [Usability] 390-s1: nav mobile hanya menyisakan Kirim brief. Tambahkan menu atau tautan lompat ke Karya dan Jam kerja.\n4. [Content] 1280-s7/390-s8: nomor 0812-0000-0000 dan email .example adalah placeholder. Isi dengan kontak nyata.\n5. [Creativity] 1280-s2: deret statistik zig-zag terasa template. Jadikan bagian dari bahasa jam, misalnya sebagai pita waktu, atau ringkas menjadi satu kalimat.\n6. [Usability] 1280-s3: slider jam ambil tampak interaktif tetapi tidak jelas fungsinya. Buat jelas sebagai penanda statis, atau beri interaksi yang menampilkan foto pada jam itu.\n7. [Design] 1280-s1: foto hero terpotong di bingkai pertama. Kecilkan tinggi wordmark atau foto agar caption jam 06:12 ikut terlihat di atas lipatan.\n8. [Usability] 1280-s7: form belum menunjukkan state validasi atau sukses. Tambahkan state kirim, error, dan konfirmasi \"kami balas dalam dua hari kerja\"."
+}

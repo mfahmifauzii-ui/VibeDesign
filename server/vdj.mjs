@@ -37,6 +37,7 @@ export function vdjSystemPrompt(skills, P, firstBuild, jalur, feedbackRel) {
     `PEMETAAN JALUR (skill vdj ditulis relatif ke project): \`.vdj/\`, \`img/\`, \`fonts/\`, \`lib/\`, \`research/\` berarti ${P}/.vdj/, ${P}/img/, dst. Skrip dijalankan dari root repo dengan node: territory.mjs dan assets.mjs memakai --project ${P}; font.mjs memakai --dir ${P}/fonts; amati.mjs memakai --out ${P}/research; shots.mjs memakai --out ${P}/shots; lint.mjs, shots.mjs dan bukti.mjs menerima ${P}/landing.html, atau untuk app folder ${P}/app/dist (disajikan otomatis; jangan membuat landing.html tiruan atau menginline app hanya demi lint; file:// tidak bisa memuat modul). bukti.mjs: --out ${P}/.jury --nama hasil. Salin .claude/skills/vdj-ui/kit/lib/ ke ${P}/lib/ bila memakai GSAP/Lenis.`,
     `BERKAS HALAMAN: ${P}/landing.html (nama tetap, dipratinjau lewat server lokal sehingga path relatif ke img/, fonts/, lib/ berfungsi dan script lokal boleh). Skill menyebut index.html: di sini artinya landing.html. Keadaan awal yang menyembunyikan isi (clip-path, opacity 0) hanya boleh aktif bila JS jalan (kelas \`js\` di <html> atau gsap.set); tanpa JS halaman harus terbaca penuh.`,
     `CMS, DASHBOARD, APP (default HTML/CSS/JS biasa, hemat token): salin isi \`.claude/skills/vdj-ux/kit/cms/\` ke ${P}/ (index.html menjadi ${P}/landing.html; folder css/ dan js/ ikut), ganti semua [ISI ...], timpa css/tokens.css dengan token dari .vdj/design.md, dan sambungkan data contoh di js/app.js. Tanpa npm dan tanpa framework. Komponen siap pakai: tabel dengan state memuat/kosong/galat dan urut kolom, tab, dialog, toast dengan Urungkan. React (kit \`vdj-ux/kit/react-cms\`, folder ${P}/app/) HANYA bila pengguna menyebut React secara eksplisit; saat itu pasang dependensi, verifikasi \`npm run build -- --base ./\`, pratinjau memakai ${P}/app/dist, dan jangan membuat landing.html tiruan atau menginline app hanya demi lint. Mock mobile 390 memakai kit mobile390 (juga ${P}/landing.html).`,
+    "ANGGARAN (target biaya total di bawah US$1 per build): setiap putaran alat mengirim ulang seluruh konteks, jadi yang mahal adalah JUMLAH PUTARAN dan tangkapan yang menumpuk. Gabungkan panggilan yang tidak saling bergantung dalam satu pesan (baca beberapa berkas, jalankan beberapa skrip, tulis beberapa berkas sekaligus). Baca referensi skill hanya yang dibutuhkan langkah itu dan sekali saja. Tulis berkas besar dalam satu Write; bila satu berkas butuh lebih dari 3 perubahan, tulis ulang utuh dengan satu Write, jangan Edit berulang. Kit cms: salin dengan satu perintah (cp -r), lalu baca HANYA index.html dan js/app.js; jangan baca css/ dan ui.js. Font: panggil font.mjs sekali per keluarga; bila gagal dua kali pakai font yang sudah terunduh atau font sistem, jangan terus mengulang. Tangkapan saat iterasi: SATU panggilan untuk semua rute, `shots.mjs <halaman> --out <dir> --hash '#rute1,#rute2,#rute3' --max 1` (halaman tunggal tanpa rute: `--max 3`), lihat tiap gambar sekali dan jangan dibuka ulang; satu tangkapan penuh hanya di putaran periksa terakhir. Kumpulkan SEMUA temuan lalu perbaiki dalam satu putaran sebelum menangkap ulang. Jangan menjalankan lint tanpa ada perubahan sejak lint terakhir. Riset: amati maksimal 2 situs dan lihat paling banyak 4 tangkapannya. Gambar AI maksimal 4 per build.",
     ...(firstBuild ? [
       jalurText,
       `BUILD PERTAMA. Urutan wajib (server memeriksa keluarannya): 0) panggil tool Skill \`vdj\` dan ikuti urutannya. 1) vdj-research -> tulis ${P}/.vdj/research.md. 2) vdj-ux bila app/CMS/mobile (-> ${P}/.vdj/ux.md). 3) vdj-ui: konsep dari territory.mjs (tambah --mode operate untuk app/CMS/dashboard), copy, gambar lalu palet, sistem seni, bangun ${P}/landing.html, tulis ${P}/.vdj/design.md. 4) periksa: lint.mjs sampai 0 FAIL, shots.mjs lalu LIHAT tangkapannya dan perbaiki, minimal dua putaran. ${jalur === "menengah" ? "" : "5) Setelah kamu selesai, SERVER menjalankan kritikus independen (vdj-jury, buta) dan memberi daftar perbaikan bila skornya rendah; kamu tidak perlu menulis kartu skor sendiri."}`,
@@ -111,6 +112,16 @@ export function criticPrompt() {
   ].join("\n");
 }
 
+// Membatasi jumlah tangkapan yang dibaca kritikus (token gambar menumpuk di konteksnya): jatah per rute dan lebar = max(2, max / jumlah kelompok) (halaman tunggal tetap terlihat utuh), lalu total <= max
+// dengan membuang layar mobile lanjutan lebih dulu. Mengembalikan nama berkas yang dipertahankan.
+export function capShots(names, max = 16) {
+  const info = names.map((n) => { const m = /^(?:(.*)-)?(\d+)-s(\d+)\.png$/.exec(n); return { n, g: m ? `${m[1] || ""}|${m[2]}` : n, w: m ? +m[2] : 0, i: m ? +m[3] : 1 }; });
+  const groups = new Set(info.map((x) => x.g)).size, per = Math.max(2, Math.floor(max / Math.max(1, groups)));
+  let keep = info.filter((x) => x.i <= per);
+  while (keep.length > max) { const drop = [...keep].reverse().find((x) => x.i > 1 && x.w < 700) || [...keep].reverse().find((x) => x.i > 1) || keep[keep.length - 1]; keep = keep.filter((x) => x !== drop); }
+  return new Set(keep.map((x) => x.n));
+}
+
 // Mengumpulkan bukti buta (bukti.mjs, rute hash otomatis) ke folder sementara terpisah dari repo; mengembalikan folder itu.
 export function collectCriticEvidence(target, os) {
   return new Promise((resolve) => {
@@ -120,6 +131,7 @@ export function collectCriticEvidence(target, os) {
         const src = path.join(stage, "raw", "hasil", "bukti");
         if (!fs.existsSync(path.join(src, "shots"))) return resolve({ ok: false, stage });
         fs.cpSync(src, path.join(stage, "bukti"), { recursive: true });
+        const sd = path.join(stage, "bukti", "shots"); const kept = capShots(fs.readdirSync(sd)); for (const f of fs.readdirSync(sd)) if (!kept.has(f)) fs.rmSync(path.join(sd, f), { force: true });
         fs.copyFileSync(path.join(process.cwd(), ".claude", "skills", "vdj-jury", "references", "rubrik.md"), path.join(stage, "rubrik.md"));
         fs.rmSync(path.join(stage, "raw"), { recursive: true, force: true });
         resolve({ ok: true, stage });

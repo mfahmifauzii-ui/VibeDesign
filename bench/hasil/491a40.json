@@ -1,0 +1,28 @@
+{
+ "label": "491a40",
+ "target": "bench/arena/experience/uupm/index.html",
+ "shots": 15,
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "costUSD": 0.457,
+ "parsed": {
+  "total": 6.1,
+  "scores": {
+   "design": 6,
+   "usability": 6,
+   "creativity": 6,
+   "content": 7
+  },
+  "fixes": [
+   "1. [Design] 1280-s2: \"foto\" berupa ilustrasi vektor datar untuk studio fotografi; ganti dengan foto nyata atau foto pengganti yang meyakinkan, berikut keterangan jam pemotretannya.",
+   "2. [Usability] 1280-s3: header semi-transparan membuat judul section tembus dan bertumpuk dengan menu; buat latar header pekat atau beri blur yang cukup tebal.",
+   "3. [Design] 1280-s1: bingkai pertama setengah kosong dan gambar terpotong; susun judul dan foto berdampingan di atas lipatan supaya hero menjadi poster.",
+   "4. [Usability] 390-s1: mobile tidak punya akses ke Karya, Cara kerja, dan Studio; tambahkan menu ringkas atau tautan lompat.",
+   "5. [Content] 1280-s3: tertulis \"Enam dari 142\" tetapi hanya lima karya yang tampil; tambahkan karya keenam atau ubah angkanya.",
+   "6. [Usability] 1280-s3: \"Klik untuk melihat catatan pemotretan\" tanpa tujuan yang terlihat; tampilkan layar detail karya atau hapus janji itu.",
+   "7. [Content] 1280-s7: kontak .example dan 0000 0000 masih placeholder, dan tidak ada state setelah kirim; isi kontak yang kredibel dan rancang pesan sukses.",
+   "8. [Usability] 390-s8: nomor telepon terpecah \"+62 / 812\"; cegah pemutusan baris pada nomor dan letakkan email serta telepon di baris terpisah."
+  ]
+ },
+ "raw": "Bacaan ide: Studio foto arsitektur dua orang di Yogyakarta yang menjual \"satu bangunan, satu hari, jam cahaya yang dipilih\". Semuanya dibungkus editorial krem dengan serif ramping dan aksen merah bata.\n\nTotal: 6.1\n\nDesign: 6 | 1280-s1, 1280-s3, 1280-s4, 1280-s2, 1280-s3, 1280-s6 | Kelebihannya: serif ramping dengan kata miring merah bata \"lorong\" (1280-s1), grid karya asimetris dengan nomor miring 01–05 (1280-s3, 1280-s4), dan palet krem–bata–hijau tua yang konsisten. Kekurangannya: separuh kanan hero kosong dan gambarnya terpotong di tepi bawah (1280-s1). Header semi-transparan membuat judul \"Karya terpilih\" dan \"Satu bangunan, satu hari\" tembus dan bertumpuk dengan menu (1280-s3, 1280-s6). Semua \"foto\" berupa ilustrasi vektor datar, padahal situs ini menjual fotografi.\n\nUsability: 6 | 1280-s7, 390-s1, 390-s2, 390-s8, 1280-s3 | Alurnya jelas: karya, cara kerja, harga, lalu formulir. Label formulir dan contoh isian juga spesifik (1280-s7). Di mobile, menu disederhanakan menjadi satu tombol \"Tanya proyek\" (390-s1), tetapi tidak ada akses ke Karya, Cara kerja, atau Studio. Teks tembus di bawah header muncul di hampir setiap tangkapan mobile (390-s2, 390-s8). Nomor telepon terpecah \"+62 / 812\" (390-s8). Kalimat \"Klik untuk melihat catatan pemotretan\" (1280-s3) tidak punya bukti tujuan, dan tidak ada state sukses formulir.\n\nCreativity: 6 | 1280-s1, 1280-s3, 1280-s2 | Gagasannya bisa disebut dalam satu kalimat: memotret cahaya pada jam tertentu (\"Rumah Kotagede, 16.40\"). Ilustrasi lengkung dengan bayangan panjang di SD Tamansari (1280-s3) menjadi momen paling diingat. Strukturnya sendiri tetap pola standar situs studio: hero, angka statistik, grid, empat langkah, harga, formulir (1280-s2).\n\nContent: 7 | teks-terlihat.txt, 1280-s6, 1280-s3 | Copy-nya sangat spesifik, misalnya \"lima lengkung, lima jam cahaya\", \"Kisi kayu jati bekas\", harga mulai Rp 4,5 jt, dan pembagian peran Laras/Dimas (1280-s6). Ada dua masalah. Tertulis \"Enam dari 142\", padahal yang tampil hanya lima karya (1280-s3 sampai 1280-s5). Kontaknya juga masih placeholder (.example, 0000 0000).\n\nTes cepat: a) Lemah sebagai poster. Judulnya kuat, tetapi separuh kanan kosong dan gambarnya terpotong di tepi (1280-s1). b) Sebagian. Karya, langkah, harga, dan formulir berbeda bentuk, tetapi ketiga judul section memakai pola garis + judul + subjudul yang sama. c) Sebagian dirancang: offset gambar asimetris dipertahankan (390-s3, 390-s4). Namun navigasi hilang, teks tembus di bawah header, dan nomor telepon terpecah. d) Paling terasa AI/template: baris statistik \"142 / 38 media / 7 hari\" (1280-s2) dan empat langkah bernomor (1280-s6). e) Sebagian besar tetap berjalan karena copy menyebut nama, lokasi, dan bangunan spesifik. Namun ilustrasi vektor generik bisa dipakai studio mana pun.\n\nPerbaikan:\n1. [Design] 1280-s2: \"foto\" berupa ilustrasi vektor datar untuk studio fotografi; ganti dengan foto nyata atau foto pengganti yang meyakinkan, berikut keterangan jam pemotretannya.\n2. [Usability] 1280-s3: header semi-transparan membuat judul section tembus dan bertumpuk dengan menu; buat latar header pekat atau beri blur yang cukup tebal.\n3. [Design] 1280-s1: bingkai pertama setengah kosong dan gambar terpotong; susun judul dan foto berdampingan di atas lipatan supaya hero menjadi poster.\n4. [Usability] 390-s1: mobile tidak punya akses ke Karya, Cara kerja, dan Studio; tambahkan menu ringkas atau tautan lompat.\n5. [Content] 1280-s3: tertulis \"Enam dari 142\" tetapi hanya lima karya yang tampil; tambahkan karya keenam atau ubah angkanya.\n6. [Usability] 1280-s3: \"Klik untuk melihat catatan pemotretan\" tanpa tujuan yang terlihat; tampilkan layar detail karya atau hapus janji itu.\n7. [Content] 1280-s7: kontak .example dan 0000 0000 masih placeholder, dan tidak ada state setelah kirim; isi kontak yang kredibel dan rancang pesan sukses.\n8. [Usability] 390-s8: nomor telepon terpecah \"+62 / 812\"; cegah pemutusan baris pada nomor dan letakkan email serta telepon di baris terpisah."
+}

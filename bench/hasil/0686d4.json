@@ -1,0 +1,28 @@
+{
+ "label": "0686d4",
+ "target": "bench/arena/experience/baseline/index.html",
+ "shots": 16,
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "costUSD": 0.504,
+ "parsed": {
+  "total": 5.4,
+  "scores": {
+   "design": 5,
+   "usability": 5,
+   "creativity": 6,
+   "content": 6
+  },
+  "fixes": [
+   "1. [Design] 1280-s2..s6: setiap proyek hanya berupa bidang krem kosong. Ganti dengan foto bangunan sungguhan yang diambil pada jam yang tertera, dan biarkan bidang cahaya menjadi lapisan di atas foto itu.",
+   "2. [Usability] 1280-s3/s4/s7, 390-s2/s4/s8: teks tembus di balik header semi-transparan. Beri header latar padat atau blur yang cukup kuat, dan tambahkan scroll-padding.",
+   "3. [Usability] 390-s1: \"Karya\" dan \"Satu hari\" hilang di mobile. Tambahkan menu ringkas atau tautan section.",
+   "4. [Content] 1280-s2: copy menjanjikan \"Enam bangunan\" tetapi hanya lima yang tampil. Tambahkan proyek keenam atau ubah angkanya.",
+   "5. [Design] 1280-s1: separuh kanan hero kosong dan keterangan \"Rumah Tepi Code, 09.40\" tidak punya gambar. Isi dengan foto hero.",
+   "6. [Creativity] 1280-s2..s6: komposisi tiap proyek seragam. Variasikan skala dan crop, misalnya satu foto penuh lebar dan satu diptych.",
+   "7. [Usability] 390-s3/s4: jarak kosong 300px+ antar proyek. Padatkan ruang itu atau isi dengan gambar.",
+   "8. [Content] 390-s8: tulisan footer \"Mockup… Foto digantikan\" merusak kepercayaan. Hapus."
+  ]
+ },
+ "raw": "Bacaan ide: Studio foto arsitektur Yogyakarta yang menjadikan pergerakan matahari sebagai alur halaman: jam di header maju saat digulir dan bidang cahaya miring bergeser dari satu proyek ke proyek berikutnya.\n\nTotal: 5.4\nDesign: 5 | 1280-s1, 1280-s2..s6, 1280-s8, 390-s4 | Tipografi grotesk tebal \"Lorong\" dan palet abu-hangat dengan aksen kuning terasa tegas (1280-s1). Blok \"nol\" yang disorot dan footer gelap memberi kontras ritme yang baik (1280-s8). Masalahnya, kelima layar proyek hanya berisi bidang krem di atas abu-abu, tanpa satu pun gambar, sehingga sekitar 60% kanvas kosong (1280-s2..s6). Header semi-transparan menumpuk dengan teks di bawahnya: \"Tahun 2023\" dan \"Survei cahaya\" tembus terbaca (1280-s3, 1280-s4, 1280-s7, 390-s2, 390-s4).\nUsability: 5 | 390-s1, 1280-s7, 390-s8 | Alurnya jelas: hero, karya, proses, bukti, lalu formulir, dan formulir di mobile lengkap serta mudah dibaca (390-s8). Tetapi di mobile menu \"Karya\" dan \"Satu hari\" hilang tanpa pengganti, hanya \"Hubungi\" yang tersisa (390-s1). Teks yang bertumpuk dengan header membuat isi sulit dibaca (390-s2, 390-s4, 390-s8 \"Jawa Ten… pulau dengan jadwal\"). Ada juga ruang kosong panjang di antara proyek (390-s3).\nCreativity: 6 | 1280-s1→1280-s8 | Gagasannya bisa disebut dalam satu kalimat: jam WIB di header bergerak dari 07.00 ke 16.35 seiring guliran, dan bidang cahaya berpindah posisi. Ini satu momen khas yang sungguhan. Namun \"cahaya\" itu hanya trapesium krem polos, tanpa bayangan pada bangunan nyata, jadi idenya tidak sampai ke puncaknya.\nContent: 6 | teks-terlihat.txt, 1280-s8, 390-s8 | Copy-nya spesifik dan berkarakter, misalnya \"Pukul dua belas kurang, ia berhenti punya bayangan\", \"kursi plastik\", dan \"24 sudut, lensa shift\". Tetapi situs fotografi ini tidak menampilkan satu foto pun. Teks menjanjikan \"Enam bangunan\" padahal hanya lima h3 yang muncul, dan footer menyebut ini \"Mockup… Foto digantikan\" (390-s8).\n\nTes cepat: a) Setengah kuat. Wordmark besar dan jam cukup berkarakter, tetapi separuh kanan 1280-s1 kosong dan teks \"Rumah Tepi Code, 09.40\" menjadi keterangan untuk gambar yang tidak ada. b) Tidak. Lima layar proyek (1280-s2..s6) bentuknya sama: teks kecil dan trapesium yang hanya berpindah posisi. Bentuk baru muncul di bagian proses, statistik, dan formulir. c) Sebagian dirancang: formulir dan daftar proses rapi. Tetapi navigasinya dibuang, tumpukan dengan header muncul di hampir semua layar, dan bentang kosongnya panjang (390-s3). d) Paling terasa template: bidang warna menggantikan foto (1280-s4) dan pola \"angka besar + kata disorot + testimoni\" (1280-s8). e) Sebagian besar tetap jalan. Tanpa foto, tidak ada yang membedakan studio ini kecuali copy dan nama tempat di Yogyakarta.\n\nPerbaikan:\n1. [Design] 1280-s2..s6: setiap proyek hanya berupa bidang krem kosong. Ganti dengan foto bangunan sungguhan yang diambil pada jam yang tertera, dan biarkan bidang cahaya menjadi lapisan di atas foto itu.\n2. [Usability] 1280-s3/s4/s7, 390-s2/s4/s8: teks tembus di balik header semi-transparan. Beri header latar padat atau blur yang cukup kuat, dan tambahkan scroll-padding.\n3. [Usability] 390-s1: \"Karya\" dan \"Satu hari\" hilang di mobile. Tambahkan menu ringkas atau tautan section.\n4. [Content] 1280-s2: copy menjanjikan \"Enam bangunan\" tetapi hanya lima yang tampil. Tambahkan proyek keenam atau ubah angkanya.\n5. [Design] 1280-s1: separuh kanan hero kosong dan keterangan \"Rumah Tepi Code, 09.40\" tidak punya gambar. Isi dengan foto hero.\n6. [Creativity] 1280-s2..s6: komposisi tiap proyek seragam. Variasikan skala dan crop, misalnya satu foto penuh lebar dan satu diptych.\n7. [Usability] 390-s3/s4: jarak kosong 300px+ antar proyek. Padatkan ruang itu atau isi dengan gambar.\n8. [Content] 390-s8: tulisan footer \"Mockup… Foto digantikan\" merusak kepercayaan. Hapus."
+}

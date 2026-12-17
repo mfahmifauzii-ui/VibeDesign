@@ -1,0 +1,92 @@
+[
+ {
+  "brief": "operate",
+  "who": "vdj",
+  "target": "workspace/bench-cms-vdj-x5fe/landing.html",
+  "label": "e86cf4"
+ },
+ {
+  "brief": "operate",
+  "who": "baseline",
+  "target": "bench/arena/operate/baseline/index.html",
+  "label": "8393af"
+ },
+ {
+  "brief": "operate",
+  "who": "uupm",
+  "target": "bench/arena/operate/uupm/index.html",
+  "label": "52af98"
+ },
+ {
+  "brief": "operate",
+  "who": "impeccable",
+  "target": "bench/arena/operate/impeccable/index.html",
+  "label": "7f3496"
+ },
+ {
+  "brief": "operate",
+  "who": "awwwards",
+  "target": "bench/arena/operate/awwwards/index.html",
+  "label": "49fe20"
+ },
+ {
+  "brief": "persuade",
+  "who": "vdj",
+  "target": "workspace/bench-biaya-landing-igwt/landing.html",
+  "label": "813cef"
+ },
+ {
+  "brief": "persuade",
+  "who": "baseline",
+  "target": "bench/arena/persuade/baseline/index.html",
+  "label": "f4d098"
+ },
+ {
+  "brief": "persuade",
+  "who": "uupm",
+  "target": "bench/arena/persuade/uupm/index.html",
+  "label": "ebb644"
+ },
+ {
+  "brief": "persuade",
+  "who": "impeccable",
+  "target": "bench/arena/persuade/impeccable/index.html",
+  "label": "7c81af"
+ },
+ {
+  "brief": "persuade",
+  "who": "awwwards",
+  "target": "bench/arena/persuade/awwwards/index.html",
+  "label": "21358c"
+ },
+ {
+  "brief": "experience",
+  "who": "vdj",
+  "target": "workspace/bench-experience-vdj-o19s/landing.html",
+  "label": "72fb41"
+ },
+ {
+  "brief": "experience",
+  "who": "baseline",
+  "target": "bench/arena/experience/baseline/index.html",
+  "label": "0686d4"
+ },
+ {
+  "brief": "experience",
+  "who": "uupm",
+  "target": "bench/arena/experience/uupm/index.html",
+  "label": "491a40"
+ },
+ {
+  "brief": "experience",
+  "who": "impeccable",
+  "target": "bench/arena/experience/impeccable/index.html",
+  "label": "b5f9a5"
+ },
+ {
+  "brief": "experience",
+  "who": "awwwards",
+  "target": "bench/arena/experience/awwwards/index.html",
+  "label": "be7171"
+ }
+]

@@ -19,7 +19,7 @@ fs.writeFileSync(path.join(WS, "design-system", "lama", "tokens.css"), ":root{--
 fs.writeFileSync(path.join(WS, "design-system", "lama", "MASTER.md"), "- Project: Kopi Lama\n");
 fs.writeFileSync(path.join(WS, ".harness", "records.json"), JSON.stringify({ "designharness-messages": [{ id: "r1", value: { id: "m1", text: "halo lama" } }], "designharness-settings": [{ id: "r2", value: { key: "theme" } }] }));
 
-const { handler, chatHandler, parseFeedbackReply, systemPrompt, allowedFor, REQUIRED_SKILLS, REQUIRED_SKILLS_MENENGAH, requiredReads, runScan, vdjRequired, vdjFileProblems, previewHandler, vdjTarget, parseCriticReply, criticProblems } = await import("./handler.mjs");
+const { handler, chatHandler, parseFeedbackReply, systemPrompt, allowedFor, vdjRequired, vdjFileProblems, previewHandler, vdjTarget, parseCriticReply, criticProblems } = await import("./handler.mjs");
 const act = (action, args = {}) => new Promise((resolve) => {
   const req = { method: "POST", headers: { host: "x" }, on(e, f) { if (e === "data") f(JSON.stringify({ action, args })); if (e === "end") f(); } };
   handler(req, { setHeader() {}, end(b) { resolve(JSON.parse(b)); } });
@@ -113,8 +113,8 @@ assert.match((await act("files.write", { project: old.id, path: ".harness/projec
 assert.match((await act("learn.approve", { project: (await act("projects.create", { name: "Kosong" })).data.id })).error, /Belum ada desain/);
 assert.match((await act("learn.approve", { project: old.id })).error, /claude/i);
 assert.match((await act("learn.approve", { project: old.id })).error, /claude/i, "brain tetap terkunci setelah learn gagal");
-assert.ok(systemPrompt([...REQUIRED_SKILLS, "vibe-feedback"], "workspace/p", false, false).includes("vibe-feedback/SKILL.md"), "prompt tidak menyuruh membaca feedback pengguna");
-assert.ok(!systemPrompt(REQUIRED_SKILLS, "workspace/p", false, false).includes("vibe-feedback/SKILL.md"), "feedback dibaca walau skill dimatikan");
+assert.ok(systemPrompt([...vdjRequired(false), "vibe-feedback"], "workspace/p", false, false).includes("vibe-feedback/SKILL.md"), "prompt tidak menyuruh membaca feedback pengguna");
+assert.ok(!systemPrompt(vdjRequired(false), "workspace/p", false, false).includes("vibe-feedback/SKILL.md"), "feedback dibaca walau skill dimatikan");
 { // Claude hanya membalas isi baru; hanya balasan berformat benar yang boleh sampai ke disk
   const good = "---\nname: vibe-feedback\ndescription: x\n---\n\n## Lakukan\n- hero besar (x1; sumber: A, 2026-12-09: minta hero lebih besar)\n\n## Hindari\n(belum ada)\n";
   const ok = parseFeedbackReply("```skill\n" + good + "```\nRINGKAS: hero besar disukai");
@@ -133,64 +133,18 @@ assert.ok(!systemPrompt(REQUIRED_SKILLS, "workspace/p", false, false).includes("
   } else console.log("SKIP files.videoSheet (ffmpeg tidak ada)");
 }
 
-// --- prompt sistem: semua skill wajib, riset, motion, gerbang; grill = sistem Pocock tanpa tool tulis
-const sk = REQUIRED_SKILLS;
-const full = systemPrompt(sk, "workspace/p", false, true);
-for (const id of sk) assert.ok(full.includes(id), `skill ${id} tidak disebut di prompt build`);
-for (const w of ["RESEARCH.md", "WebSearch", "MOTION WAJIB", "motion.dev", "Lenis", "prefers-reduced-motion", "HF9", "data-signature", "tastecheck.py", "sitescan.py"]) assert.ok(full.includes(w), `prompt build tidak memuat ${w}`);
-assert.ok(systemPrompt(sk, "workspace/p", false, false).includes("REVISI"));
-assert.ok(full.includes("PERSIST SKIP") && systemPrompt(sk, "workspace/p", false, false).includes("PERSIST SKIP"), "brain harus tahu MASTER.md yang ada diedit, bukan minta --force");
-assert.ok(systemPrompt(sk, "workspace/p", false, false).includes("JANGAN memanggil ulang semua skill"), "revisi harus ringan");
-assert.ok(systemPrompt(sk, "workspace/p", false, false, "flagship").includes("scroll-sheet.png") && !systemPrompt(sk, "workspace/p", false, false).includes("scroll-sheet.png"), "revisi flagship menilai ulang rubrik");
-const mid = systemPrompt(sk, "workspace/p", false, true, "menengah");
-const flag = systemPrompt(sk, "workspace/p", false, true, "flagship");
-assert.ok(flag.includes("JALUR FLAGSHIP") && flag.includes("--jalur flagship") && flag.includes("JALUR PENUH") && !full.includes("JALUR FLAGSHIP"), "prompt jalur flagship salah");
+// --- prompt sistem: jalur, grill = sistem Pocock tanpa tool tulis
 assert.equal((await act("brain.set", { jalur: "flagship" })).data.jalur, "flagship");
 assert.equal((await act("brain.set", { jalur: "penuh" })).data.jalur, "penuh");
-assert.ok(mid.includes("JALUR MENENGAH") && mid.includes("--jalur menengah") && !mid.includes("observe.py URL1"), "prompt jalur menengah salah");
-for (const w of ["data-signature", "prefers-reduced-motion", "scan.py"]) assert.ok(mid.includes(w), `prompt menengah tidak memuat ${w}`);
-assert.ok(REQUIRED_SKILLS_MENENGAH.length < REQUIRED_SKILLS.length && !REQUIRED_SKILLS_MENENGAH.includes("dk-competitor"));
-assert.ok(requiredReads("menengah").length < requiredReads("penuh").length);
-const gp = systemPrompt(sk, "workspace/p", true);
+const gp = systemPrompt(["vdj"], "workspace/p", true);
 for (const w of ["FRONTIER", "POHON KEPUTUSAN", "ronde", "recommended", "done", "tidak dibatasi 4"]) assert.ok(gp.includes(w), `prompt grill tidak memuat ${w}`);
 const ga = allowedFor("workspace/p", path.join(WS, "p"), true), ba = allowedFor("workspace/p", path.join(WS, "p"), false);
 assert.ok(!ga.some((x) => /^(Write|Edit)/.test(x)), "grill boleh menulis file");
 assert.ok(ga.includes("WebSearch") && ga.includes("WebFetch"), "grill tidak boleh meneliti");
-assert.ok(ba.some((x) => x.includes("sitescan.py")) && ba.includes("WebFetch") && ba.some((x) => x.includes("tastecheck.py")), "allowlist build kurang alat riset/audit");
-assert.ok(ga.some((x) => x.includes("observe.py")) && ba.some((x) => x.includes("observe.py")), "observe.py tidak diizinkan untuk riset");
-assert.ok(ba.some((x) => x.includes("assets.py")), "assets.py tidak diizinkan untuk build");
-assert.ok(ba.includes("Bash(npm:*)") && ba.includes("Bash(node:*)") && !ga.some((x) => x.startsWith("Bash(npm")), "npm/node harus hanya untuk build, bukan grill");
+assert.ok(ba.includes("Bash(npm:*)") && ba.includes("Bash(node:*)") && !ga.some((x) => x.startsWith("Bash(npm")), "npm/node hanya untuk build");
 
-// --- gerbang proses: halaman statis tanpa riset gagal di scan
-const pj = (await act("projects.create", { name: "Warung Uji" })).data;
-const pdir = path.join(WS, pj.id);
-const { execFileSync } = await import("node:child_process");
-execFileSync("python", [".claude/skills/dk-core/scripts/search.py", "kasir umkm toko", "--design-system", "-p", "Warung Uji", "--persist", "--tokens", "both", "--out", path.relative(process.cwd(), pdir)], { stdio: "ignore" });
-fs.writeFileSync(path.join(pdir, "landing.html"), "<!doctype html><html lang=id><head><title>x</title></head><body><main><h1>Halo</h1></main></body></html>");
-const sc = await runScan(path.relative(process.cwd(), pdir).split(path.sep).join("/"));
-assert.equal(sc.ok, true);
-const joined = sc.lines.join(" ");
-for (const c of ["HF9", "HF10", "HF11", "HF12"]) assert.ok(joined.includes(c), `scan server tidak menandai ${c}`);
 
-// --- jalur menengah: 1 kompetitor tanpa bukti observe.py cukup untuk HF12; anti-monoton (HF9/HF11) tetap
-const pm = (await act("projects.create", { name: "Warung Tengah" })).data;
-const mdir = path.join(WS, pm.id);
-execFileSync("python", [".claude/skills/dk-core/scripts/search.py", "kasir umkm toko", "--design-system", "-p", "Warung Tengah", "--persist", "--jalur", "menengah", "--out", path.relative(process.cwd(), mdir)], { stdio: "ignore" });
-const ms = fs.readdirSync(path.join(mdir, "design-system")).find((d) => fs.existsSync(path.join(mdir, "design-system", d, "MASTER.md")));
-const mfile = path.join(mdir, "design-system", ms, "MASTER.md");
-assert.match(fs.readFileSync(mfile, "utf8"), /^- Jalur: menengah/m);
-fs.writeFileSync(path.join(mdir, "design-system", ms, "RESEARCH.md"), "# Riset\n\n### Kompetitor 1: Moka\n- Source level: memory-unverified\n- Blocked-reason: jalur menengah, tanpa observe.py\n");
-fs.writeFileSync(path.join(mdir, "landing.html"), "<!doctype html><html lang=id><head><title>x</title></head><body><main><h1>Halo</h1></main></body></html>");
-const msc = await runScan(path.relative(process.cwd(), mdir).split(path.sep).join("/"));
-const mj = msc.lines.join(" ");
-assert.ok(!mj.includes("HF12"), `jalur menengah masih menuntut riset penuh: ${mj}`);
-for (const c of ["HF9", "HF11"]) assert.ok(mj.includes(c), `jalur menengah melonggarkan ${c}`);
-
-// --- motor vdj: brain, prompt, izin alat, gerbang berkas, pratinjau situs
-assert.equal((await act("brain.get")).data.motor, "vdj", "motor default harus vdj");
-assert.match((await act("brain.set", { motor: "xyz" })).error, /Motor/);
-assert.equal((await act("brain.set", { motor: "dk" })).data.motor, "dk");
-assert.equal((await act("brain.set", { motor: "vdj" })).data.motor, "vdj");
+// --- prompt vdj, izin alat, gerbang berkas, pratinjau situs
 assert.match((await act("skills.toggle", { id: "vdj-ui", on: false })).error, /selalu aktif/, "skill vdj harus inti");
 const vs = ["vdj", "vdj-research", "vdj-ux", "vdj-ui", "vdj-jury"];
 const vfull = systemPrompt(vs, "workspace/p", false, true, "penuh", "vdj");
@@ -237,6 +191,8 @@ const reply = ["Bacaan ide: CMS meja redaksi.", "Total: 6.2", "Design: 6 | a.png
 const pc = parseCriticReply(reply);
 assert.equal(pc.total, 6.2); assert.deepEqual(pc.scores, { design: 6, usability: 6, creativity: 6, content: 8 }); assert.equal(pc.fixes.length, 2);
 assert.equal(parseCriticReply("ngawur tanpa format"), null);
+{ const { capShots } = await import("./vdj.mjs"); const mk = (rs, c) => rs.flatMap((r) => [1280, 390].flatMap((w) => Array.from({ length: c }, (_, i) => `${r}${w}-s${i + 1}.png`)));
+  assert.equal(capShots(mk([""], 7)).size, 14, "halaman tunggal tetap utuh"); const k = capShots(mk(["", "a-", "b-", "c-", "d-"], 4)); assert.equal(k.size, 16); assert.ok(k.has("a-1280-s1.png") && k.has("d-390-s1.png"), "tiap rute punya wakil"); }
 assert.equal(parseCriticReply(reply.replace("Total: 6.2", "**Total:** 7,4")).total, 7.4, "markdown tebal dan koma desimal harus terbaca");
 assert.ok(criticProblems(pc, "penuh").length > 0, "total 6.2 di bawah ambang penuh 6.5 harus memicu perbaikan");
 assert.ok(criticProblems({ ...pc, total: 7.0 }, "penuh").length === 0, "total 7.0 lolos jalur penuh");

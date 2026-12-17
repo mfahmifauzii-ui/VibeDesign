@@ -1,5 +1,8 @@
 <div align="center">
 
+> **Catatan:** motor lama `dk-*` (Design Knowledge) sudah dihapus dari repo; motor desain sekarang skill `vdj*` (lihat docs/VDJ-V3-STATUS.md dan docs/VDJ-BENCHMARK.md). Bagian di bawah yang menyebut `dk-*`, scan.py atau HF1-HF15 menjelaskan motor lama dan perlu ditulis ulang.
+
+
 # VibeDesign
 
 **Ceritakan bisnismu lewat chat. Dapatkan halaman atau mockup yang desainnya diambil dari data, diaudit di browser sungguhan, dan tersimpan di PC-mu.**

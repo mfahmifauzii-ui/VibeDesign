@@ -1,0 +1,28 @@
+{
+ "label": "49fe20",
+ "target": "bench/arena/operate/awwwards/index.html",
+ "shots": 5,
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "costUSD": 0.334,
+ "parsed": {
+  "total": 5.8,
+  "scores": {
+   "design": 6,
+   "usability": 5,
+   "creativity": 6,
+   "content": 7
+  },
+  "fixes": [
+   "1. [Usability] 390-s1.png: navigasi mobile tidak terlihat, jadi tampilkan bar bawah Naskah/Jadwal/Penulis yang menempel dan beri penanda aktif.",
+   "2. [Usability] 1280-s1.png: badge sidebar \"Naskah 11\" bertentangan dengan \"Semua 14\", jadi samakan angkanya atau beri label yang jelas (misalnya \"aktif 11\").",
+   "3. [Design] 1280-s1.png: chip filter pecah dua baris, jadi rapatkan chip dan perkecil lebar pencarian agar muat satu baris, atau kelompokkan alur Ide→Terbit sebagai satu segmented bar.",
+   "4. [Usability] bukti/shots: layar Editor, Jadwal terbit, dan Penulis tidak punya tangkapan, jadi sertakan agar alur sunting sampai terbit dan daftar cek bisa dinilai.",
+   "5. [Design] 1280-s1.png: merah untuk \"TERJADWAL\" menyesatkan, jadi simpan merah untuk \"Perlu sunting\" atau tenggat dan beri Terjadwal warna netral atau biru tua.",
+   "6. [Creativity] 1280-s1.png: ritme satu tabel panjang terasa datar, jadi tambahkan pita \"Terbit besok 06.00\" berisi naskah yang terjadwal di atas tabel sebagai momen khas dan fokus kerja.",
+   "7. [Usability] 390-s1.png: chip \"Perlu sunting\" terpotong tanpa isyarat, jadi beri fade atau panah di tepi, atau ganti dengan dropdown status.",
+   "8. [Content] 390-s2.png: rubrik hilang di kartu mobile, jadi tampilkan rubrik di baris meta bersama penulis."
+  ]
+ },
+ "raw": "Bacaan ide: Ruang redaksi untuk koran desa \"Suara Kampung\", di mana redaktur harian memantau naskah warga lewat daftar berstatus yang ditandai seperti cap stempel di kertas.\n\nTotal: 5.8\n\nDesign: 6 | 1280-s1.png, 1280-s2.png, 390-s1.png | Hierarkinya jelas: judul serif \"Daftar naskah\" besar dengan garis tebal di bawahnya, sidebar hijau gelap, dan judul naskah serif yang dipadukan dengan meta sans. Palet hijau-krem terasa tenang. Status berupa cap miring dengan warna berbeda per status. Cacatnya: chip filter pecah dua baris dan \"Terbit\" tertinggal sendirian di 1280-s1. Merah dipakai untuk \"TERJADWAL\", jadi status yang normal terbaca seperti peringatan. Di luar itu, isinya hanya satu tabel panjang yang ritmenya monoton.\n\nUsability: 5 | 1280-s1.png, 390-s1.png, pagar-mekanis.txt | Filter, pencarian, dan kolom tabel terbaca dengan baik. Angka tidak cocok: sidebar \"Naskah 11\", padahal chip \"Semua 14\". Di 390, navigasi (Naskah/Jadwal/Penulis ada di teks terlihat) tidak tampak di tangkapan mana pun. Chip \"Perlu sunting 2\" terpotong di tepi tanpa petunjuk bisa digulir. Kolom Rubrik hilang di mobile. Layar Editor, Jadwal, dan Penulis ada di teks tetapi tidak ditangkap, sehingga alur kerjanya tidak terbukti. pagar-mekanis \"tidak tersedia\".\n\nCreativity: 6 | 1280-s1.png, 1280-s2.png, 390-s2.png | Ada satu momen khas, yaitu label status berupa cap stempel miring ala meja redaksi. Ritmenya cocok untuk CMS. Selain itu, polanya umum: sidebar, chip, tabel.\n\nContent: 7 | teks-terlihat.txt, 1280-s2.png | Copy sangat spesifik dan masuk akal: \"Harga cabai rawit turun Rp8.000 dalam sepekan di Pasar Kamis\", dusun per penulis, jumlah kata, \"terbit pukul 06.00\", dan daftar cek sebelum terbit. Naskah Ide memakai \"Belum ada isi\" yang jujur. Minusnya, hitungan 11 dan 14 tidak cocok.\n\nTes cepat: a) Lumayan sebagai poster. Judul serif dengan garis dan cap berwarna punya karakter, tetapi bingkainya didominasi tabel dan tidak ada titik fokus seperti \"yang harus dikerjakan hari ini\". b) Tidak. 1280-s1/s2 dan 390-s1/s2/s3 semuanya daftar yang sama. 390-s2 dan 390-s3 bahkan sebagian besar tumpang-tindih. c) Setengah dirancang. Baris diubah menjadi kartu dan pencarian dipindah ke atas, tetapi navigasi tidak terlihat, chip terpotong, dan Rubrik dibuang. d) Pola sidebar, chip pill, dan tabel di 1280-s1 adalah templat admin standar. e) Sebagian besar tetap jalan karena strukturnya generik. Yang mengikatnya ke koran desa hanyalah copy dan cap stempel.\n\nPerbaikan:\n1. [Usability] 390-s1.png: navigasi mobile tidak terlihat, jadi tampilkan bar bawah Naskah/Jadwal/Penulis yang menempel dan beri penanda aktif.\n2. [Usability] 1280-s1.png: badge sidebar \"Naskah 11\" bertentangan dengan \"Semua 14\", jadi samakan angkanya atau beri label yang jelas (misalnya \"aktif 11\").\n3. [Design] 1280-s1.png: chip filter pecah dua baris, jadi rapatkan chip dan perkecil lebar pencarian agar muat satu baris, atau kelompokkan alur Ide→Terbit sebagai satu segmented bar.\n4. [Usability] bukti/shots: layar Editor, Jadwal terbit, dan Penulis tidak punya tangkapan, jadi sertakan agar alur sunting sampai terbit dan daftar cek bisa dinilai.\n5. [Design] 1280-s1.png: merah untuk \"TERJADWAL\" menyesatkan, jadi simpan merah untuk \"Perlu sunting\" atau tenggat dan beri Terjadwal warna netral atau biru tua.\n6. [Creativity] 1280-s1.png: ritme satu tabel panjang terasa datar, jadi tambahkan pita \"Terbit besok 06.00\" berisi naskah yang terjadwal di atas tabel sebagai momen khas dan fokus kerja.\n7. [Usability] 390-s1.png: chip \"Perlu sunting\" terpotong tanpa isyarat, jadi beri fade atau panah di tepi, atau ganti dengan dropdown status.\n8. [Content] 390-s2.png: rubrik hilang di kartu mobile, jadi tampilkan rubrik di baris meta bersama penulis."
+}

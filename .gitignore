@@ -17,3 +17,5 @@ research/**/*.webm
 
 # rahasia lokal
 .env
+bench/vendor/
+bench/arena/

@@ -82,3 +82,8 @@ Cara menekan (belum dikerjakan, lihat backlog): jalur `menengah` (tanpa kritikus
 - `file://` memblokir modul ES dan membuat `cssRules` stylesheet eksternal tidak terbaca: lint membaca CSS dari disk dan menyajikan folder lewat server lokal.
 - Gambar AI: default `assets.mjs` 1 step (draf, hemat kuota); pakai `--steps 4` untuk mockup klien. Potong tulisan ngawai di gambar.
 - Chrome/Edge harus ada (`VDJ_CHROME` bila tidak terdeteksi).
+
+## 10. Pembaruan 2026-12-17 (tumpang tindih, biaya, benchmark)
+- Deskripsi 11 skill `dk-*` dipersempit (hanya terpicu bila diminta eksplisit atau motor dk), jadi tidak bersaing dengan `vdj` di sesi Claude Code biasa. Motor dk di aplikasi tetap jalan karena dipanggil lewat daftar wajib, bukan deskripsi.
+- Biaya: lihat docs/VDJ-BENCHMARK.md. Landing/portofolio ~US$0,95; CMS ~US$1,1-1,45 (belum < US$1). Alat bantu: `bench/run-build.mjs`, env `VDJ_USAGE_LOG`, `shots.mjs --max` dan `--hash` banyak rute, `capShots`, putaran perbaikan kritikus lewat sesi baru.
+- Benchmark head-to-head (5 peserta x 3 brief, juri buta): VDJ 6,67, Impeccable 6,40, UUPM 6,17, baseline 6,07, Awwwards 5,97. Selisih kecil, n=1; belum ada klaim "bersaing" yang kuat.
