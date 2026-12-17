@@ -1,6 +1,8 @@
 # VibeDesign
 
-Base brain desain: skill `dk-*` (Design Knowledge) di `.claude/skills/`, sumber asli `D:\design-knowledge-v15`. Isi SKILL.md berbahasa Indonesia (description tetap campuran untuk pemicu); jangan menambah label versi baru di dokumen.
+Status terkini, struktur, alur, biaya, hasil uji, dan backlog VDJ: **docs/VDJ-V3-STATUS.md** (baca ini dulu); riset dan alasan keputusan: docs/VDJ-V3-RISET.md.
+Motor desain default: skill `vdj` (router), `vdj-research`, `vdj-ux`, `vdj-ui`, `vdj-jury` di `.claude/skills/` (server/vdj.mjs; docs/VDJ-V3-RISET.md). Brain memakai `motor` di brain.json (`vdj` default, `dk` = motor lama; perintah chat `/motor`): motor aktif menonaktifkan skill motor lain untuk brain. Gerbang motor vdj: skill trace (vdj, vdj-research, vdj-ui, +vdj-ux untuk app), `.vdj/research.md`, `.vdj/design.md`, `vdj-ui/scripts/lint.mjs` 0 FAIL, lalu SERVER menjalankan kritikus independen buta (`vdj-jury`, `claude -p` baru dengan hanya bukti di folder sementara; jalur penuh ambang 6,5, flagship 7,5, kriteria < 5 juga memicu) dan satu putaran perbaikan; kartu ada di `.jury/server/kartu-skor.md`. Lint memeriksa 1280 dan 390 di setiap rute #hash (tabel digulir di mobile = FAIL). Halaman vdj dipratinjau lewat server pratinjau (`/site/`), bukan srcDoc. v2 lama ada di `.claude/_arsip/vdj-v2`.
+Motor lama: skill `dk-*` (Design Knowledge), sumber asli `D:\design-knowledge-v15`. Isi SKILL.md berbahasa Indonesia (description tetap campuran untuk pemicu); jangan menambah label versi baru di dokumen.
 Sebelum mengubah UI: baca `design-system/vibedesign/MASTER.md` (graphite-lime + Geist), pakai token dari `tokens.css` / `src/index.css`.
 Cari data: `python .claude/skills/dk-core/scripts/search.py "<brief>" --domain <product|style|ux|...>`
 Audit sebelum handoff: `python .claude/skills/dk-audit/scripts/scan.py src --out audit-scan.md` (target 0 Hard-Fail). Halaman hasil generate wajib punya motion (HF9), riset (RESEARCH.md), dan Signature Visual.

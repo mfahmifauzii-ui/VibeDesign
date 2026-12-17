@@ -1,0 +1,118 @@
+{
+ "url": "https://www.bluebottlecoffee.com",
+ "observedAt": "2026-12-16T07:06:31.841Z",
+ "tics": {
+  "upperTracked": 0,
+  "dotJoin": 0,
+  "tinyLabels": 5,
+  "emoji": 0,
+  "purpleBlue": 0,
+  "cardGroups": 0,
+  "monoRatio": 0
+ },
+ "floor": {
+  "signature": 0,
+  "h1Bottom": 107,
+  "ctaVisible": false,
+  "wordsFirstView": 103,
+  "nestedCards": 0,
+  "tapSmall": 0,
+  "minLeft": 160,
+  "overflowX": false,
+  "imgNoAlt": 0,
+  "deadLinks": 0,
+  "residue": false,
+  "fakeProof": [],
+  "lang": "en-US"
+ },
+ "shape": {
+  "radius": {
+   "sharp": 1,
+   "small": 0,
+   "medium": 1,
+   "large": 0,
+   "pill": 0
+  },
+  "shadows": 0,
+  "gradients": 1,
+  "purpleBlue": 0,
+  "cardGroups": 0,
+  "cardCount": 0
+ },
+ "type": {
+  "head": "-apple-system",
+  "body": "-apple-system",
+  "families": [
+   "-apple-system"
+  ],
+  "sizes": [
+   15,
+   30,
+   13,
+   60
+  ],
+  "centeredRatio": 0.02,
+  "monoRatio": 0,
+  "serifHeading": false,
+  "condensedHead": false
+ },
+ "color": {
+  "bg": "#ffffff",
+  "bgs": [
+   [
+    "#ffffff",
+    0.73
+   ],
+   [
+    "#ebebeb",
+    0.27
+   ]
+  ],
+  "accents": [
+   "#0051c3"
+  ],
+  "dark": false
+ },
+ "motion": {
+  "ready": "",
+  "glState": "",
+  "bigCanvas": false,
+  "anims": 2,
+  "keyframes": false,
+  "gsap": false,
+  "lenis": false,
+  "three": false,
+  "motionLib": false,
+  "reveal": false,
+  "reducedMotion": false
+ },
+ "sectionCount": 4,
+ "docH": 1021,
+ "hero": {
+  "h1": "Sorry, you have been blocked",
+  "h1Size": 60,
+  "h1Align": "left",
+  "h1Upper": false,
+  "image": 1
+ },
+ "imagery": {
+  "imgs": 0,
+  "bgImgs": 2,
+  "svgs": 0,
+  "canvases": 0
+ },
+ "m": {
+  "tapSmall": 0,
+  "overflowX": false
+ },
+ "findings": [
+  {
+   "code": "R16-console",
+   "level": "FAIL"
+  },
+  {
+   "code": "R6-hero-fold",
+   "level": "WARN"
+  }
+ ]
+}

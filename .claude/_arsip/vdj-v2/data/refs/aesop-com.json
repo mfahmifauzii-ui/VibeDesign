@@ -1,0 +1,114 @@
+{
+ "url": "https://www.aesop.com",
+ "observedAt": "2026-12-16T07:06:40.250Z",
+ "tics": {
+  "upperTracked": 0,
+  "dotJoin": 0,
+  "tinyLabels": 5,
+  "emoji": 0,
+  "purpleBlue": 0,
+  "cardGroups": 0,
+  "monoRatio": 0.06
+ },
+ "floor": {
+  "signature": 0,
+  "h1Bottom": 178,
+  "ctaVisible": false,
+  "wordsFirstView": 37,
+  "nestedCards": 0,
+  "tapSmall": 0,
+  "minLeft": 192,
+  "overflowX": false,
+  "imgNoAlt": 0,
+  "deadLinks": 0,
+  "residue": false,
+  "fakeProof": [],
+  "lang": "en-us"
+ },
+ "shape": {
+  "radius": {
+   "sharp": 1,
+   "small": 0,
+   "medium": 0,
+   "large": 0,
+   "pill": 0
+  },
+  "shadows": 0,
+  "gradients": 0,
+  "purpleBlue": 0,
+  "cardGroups": 0,
+  "cardCount": 0
+ },
+ "type": {
+  "head": "system-ui",
+  "body": "monospace",
+  "families": [
+   "system-ui",
+   "monospace"
+  ],
+  "sizes": [
+   16,
+   12,
+   24,
+   40
+  ],
+  "centeredRatio": 0.27,
+  "monoRatio": 0.06,
+  "serifHeading": false,
+  "condensedHead": false
+ },
+ "color": {
+  "bg": "#000000",
+  "bgs": [],
+  "accents": [
+   "#82b6ff"
+  ],
+  "dark": true
+ },
+ "motion": {
+  "ready": "",
+  "glState": "",
+  "bigCanvas": false,
+  "anims": 4,
+  "keyframes": true,
+  "gsap": false,
+  "lenis": false,
+  "three": false,
+  "motionLib": false,
+  "reveal": false,
+  "reducedMotion": true
+ },
+ "sectionCount": 2,
+ "docH": 800,
+ "hero": {
+  "h1": "www.aesop.com",
+  "h1Size": 40,
+  "h1Align": "start",
+  "h1Upper": false,
+  "image": 0
+ },
+ "imagery": {
+  "imgs": 1,
+  "bgImgs": 0,
+  "svgs": 0,
+  "canvases": 0
+ },
+ "m": {
+  "tapSmall": 0,
+  "overflowX": false
+ },
+ "findings": [
+  {
+   "code": "R16-console",
+   "level": "FAIL"
+  },
+  {
+   "code": "R6-hero-fold",
+   "level": "WARN"
+  },
+  {
+   "code": "R17-hero-visual",
+   "level": "WARN"
+  }
+ ]
+}

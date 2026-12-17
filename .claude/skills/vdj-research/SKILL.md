@@ -1,0 +1,49 @@
+---
+name: vdj-research
+description: Riset sebelum mendesain mockup: paket industri (isi wajib, anti-pola, tugas pengguna dari data DK dan UUPM) dan rasa dari 2-3 situs nyata yang diamati di browser. Use when starting a website, landing page, app, CMS or dashboard mockup and you need industry facts, must-have content, competitor or reference sites, or when the user names an industry or says riset, referensi, kompetitor. Dipanggil oleh skill vdj sebagai langkah pertama; hasilnya `.vdj/research.md` dibaca vdj-ux dan vdj-ui. Do NOT use to pick colors, fonts or visual style.
+---
+
+# vdj-research
+
+Tugas: memberi fakta dan rasa, **bukan arah visual**. Data industri hanya masukan: isi apa yang wajib ada, siapa penggunanya, apa yang harus dihindari. Warna, font, dan gaya diputuskan di `vdj-ui` dari konsep dan gambar. Tabel industri yang dijadikan sumber gaya menghasilkan halaman seperti template.
+
+Keluaran: `.vdj/research.md` (maks 30 baris). Hemat token: satu pencarian industri, maksimal tiga situs, tidak ada esai.
+
+## Alur
+
+1. **Industri.** `node .claude/skills/vdj-research/scripts/industri.mjs "<brief atau industri>"`. Keluarannya: baris industri (tugas pengguna, pertanyaan 3 detik, aksi utama, isi wajib, kepercayaan, hindari), situs yang pernah diamati, pola landing umum.
+   - Pilih baris yang paling cocok dengan brief. Abaikan baris yang jelas salah (pencarian berbasis kata, kadang ada derau).
+   - Keluar "INDUSTRI BELUM ADA": jangan mengarang. Minta 1-2 referensi dari pengguna, atau lewati ke langkah 2 dan simpulkan dari situs yang diamati. Tulis "industri tidak ada di data" di research.md.
+   - Data berasal dari UUPM dan DK (`data/*.csv`, dibangun oleh `scripts/bangun-data.py`). Kolom gaya sengaja tidak dibawa. Nama merek di `referensi.csv` adalah situs yang diamati, bukan model untuk ditiru.
+2. **Pilih situs untuk dilihat (2 sampai 3).** Satu sekategori (dari `referensi.csv`, dari pengguna, atau dicari), dua **lintas industri** yang rasanya relevan (misal toko roti memandang majalah, aplikasi kasir memandang alat tulis). Untuk mockup `operate`, pilih produk yang pola kerjanya mirip.
+3. **Amati.** `node .claude/skills/vdj-research/scripts/amati.mjs <url...> --out research --shots 4`. Hasil per situs di `research/<host>/`: `obs.md` (judul, h1, font, warna, CTA, nav, heading, pustaka gerak) dan tangkapan per layar desktop dan satu mobile.
+   - **Lihat tangkapannya** (bukan hanya obs.md); gambar menunjukkan rasa yang tidak ada di angka.
+   - Situs yang menolak (bot, login) dilewati dengan catatan; jangan memaksa.
+4. **Putuskan per situs** satu baris tiap kolom: *rasa* (apa yang membuatnya terasa begitu), *struktur yang diikuti*, *yang tidak ditiru*. Ambil struktur dan kualitas, bukan pakaian (palet, font, aset).
+5. **Tulis `.vdj/research.md`** dengan format di bawah.
+
+## Format `.vdj/research.md`
+
+```
+# Riset: <nama proyek>
+Mode: persuade | experience | operate | read    Platform: web | app 390
+Industri: <baris terpilih, atau "tidak ada di data">
+Pengguna dan tugasnya: <1 baris>
+Pertanyaan 3 detik: <dari data>
+Aksi utama: <dari data atau asumsi>
+Isi wajib: <daftar singkat>
+Kepercayaan: <apa yang membuat pengguna percaya>
+Hindari: <anti-pola industri>
+Referensi:
+- <host>: rasa ... | ikuti ... | jangan ...
+- <host>: ...
+Asumsi: <yang ditebak karena data tidak ada>
+```
+
+## Aturan
+
+- Jangan menyalin teks, palet, font, atau aset dari situs yang diamati. Pelajari strukturnya.
+- Jangan menyebut "berdasarkan riset" tanpa isi: setiap kesimpulan menunjuk satu hal yang terlihat di tangkapan.
+- Data `isi_wajib` adalah daftar minimum untuk mockup, bukan jaminan lengkap; tambahkan dari akal sehat industrinya.
+- Jangan menambah baris produk ke `industri.csv` tanpa sumber.
+- Pembacaan lanjutan: `references/membaca-situs.md` (apa yang dilihat dari sebuah situs).

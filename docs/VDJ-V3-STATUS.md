@@ -1,0 +1,84 @@
+# VDJ v3: status dan serah-terima (2026-12-17)
+
+Dokumen ini ringkasan agar konteks tidak hilang. Riset dan alasan keputusan ada di `docs/VDJ-V3-RISET.md`. Branch: `vdj-v2` (isinya sekarang VDJ v3).
+
+## 1. Tujuan
+
+Skill untuk membuat **mockup klien** (website, landing, portofolio, web app, CMS, dashboard, layar mobile 390px) yang terlihat dibuat manusia, bukan AI. Gambar AI dan nama/angka karangan yang masuk akal diperbolehkan. Bukan situs produksi.
+
+## 2. Struktur
+
+```
+.claude/skills/
+  vdj/            router (urutan dan kapan melewati langkah)
+  vdj-research/   fakta industri (CSV dari DK + UUPM) + amati 2-3 situs nyata   -> .vdj/research.md
+  vdj-ux/         layar, alur, state, aturan UX (378 aturan); kit cms (HTML/CSS/JS), mobile390, react-cms (hanya bila diminta) -> .vdj/ux.md
+  vdj-ui/         konsep, copy, gambar lalu palet, tipografi, layout, gerak, bangun, periksa   -> .vdj/design.md + halaman
+  vdj-jury/       kritikus buta: bukti (tangkapan, lint, teks) -> kartu skor
+.claude/_arsip/vdj-v2/   v2 lama (dipindah, bukan dihapus)
+server/vdj.mjs    motor vdj untuk brain (prompt, izin alat, gerbang, kritikus independen)
+server/handler.mjs  percabangan motor: brain.motor = vdj (default) | dk (motor lama)
+```
+Berkas serah-terima antar skill: `.vdj/research.md`, `.vdj/ux.md`, `.vdj/design.md` (di folder proyek), `.jury/` (bukti dan kartu skor).
+
+Skrip utama (jalankan dari akar repo dengan node):
+- `vdj-research/scripts/industri.mjs "<brief>"`, `amati.mjs <url...> --out research`
+- `vdj-ux/scripts/ux.mjs "<kata>" [--platform web|app]`
+- `vdj-ui/scripts/territory.mjs --brief "<brief>" [--mode operate]` (undian 2 dari 5 wilayah ide + pola layout), `font.mjs search|google|fontshare`, `assets.mjs gen "<prompt>" --out img/x.jpg --steps 4 --project <dir>`, `shots.mjs <halaman|folder|URL> --out <dir> [--hash #rute]`, `probe.mjs`, `lint.mjs <halaman|folder|URL>`
+- `vdj-jury/scripts/bukti.mjs <halaman|folder|URL> --nama x --out .jury [--rute ...]` (rute #hash otomatis terdeteksi)
+- Data CSV dibangun ulang dengan `vdj-research/scripts/bangun-data.py` dan `vdj-ux/scripts/bangun-data.py`.
+
+## 3. Alur
+
+`vdj` memilih mode (persuade, experience, operate, read) lalu: vdj-research -> (vdj-ux untuk operate/app) -> vdj-ui (konsep tiga ide dari wilayah berbeda, copy, gambar lalu palet, sistem seni, bangun statis dulu lalu gerak, periksa dua putaran) -> kritikus independen.
+
+Prinsip yang terbukti di uji: konsep dan satu variabel driver dulu, bukan aturan; gambar dulu baru palet (palet diturunkan dari gambar); layout statis lengkap sebelum gerak; tangkapan harus per layar; data industri hanya masukan (UUPM sebagai sumber gaya menghasilkan halaman seperti template).
+
+## 4. Dua lingkaran perbaikan (bagaimana sistem "jadi lebih baik")
+
+**Lingkaran dalam (otomatis, per proyek):** brain membangun -> gerbang server (skill trace, `.vdj/research.md`, `.vdj/design.md`, `lint.mjs` 0 FAIL termasuk 390 dan tiap rute #hash) -> kritikus independen dijalankan server (`claude -p` baru, hanya bukti, folder sementara di luar repo) -> bila total < ambang (penuh 6,5; flagship 7,5) atau ada kriteria < 5: satu putaran perbaikan oleh brain -> penilaian ulang. Kartu di `<proyek>/.jury/server/kartu-skor.md`. Ini memperbaiki **satu proyek**, tidak mengubah skill.
+
+**Lingkaran luar (manual, belum otomatis):** temuan kritikus yang berulang diubah menjadi perubahan di skill. Contoh yang sudah terjadi: tabel terpotong di mobile -> kit `cms` dapat layout mobile + `lint.mjs` aturan `tabel-mobile`; garis samping tebal -> aturan `side-stripe`; skor sendiri terlalu tinggi 1,3 -> kritikus dipindah ke server; kerangka mirip antar proyek -> `territory.mjs` mengundi pola layout. Data pendukung: `.jury/kalibrasi.csv` (di proyek) dan tombol Setujui Desain (`learn.approve` -> `vibe-feedback`). **Belum ada** otomatisasi yang mengubah skill dari temuan kritikus; itu dikerjakan manual (lihat backlog).
+
+## 5. Server dan aplikasi
+
+- `brain.motor`: `vdj` (default) atau `dk`; perintah chat `/motor`, pilihan di Pengaturan. Motor aktif menonaktifkan skill motor lain untuk brain.
+- Halaman vdj dipratinjau lewat server pratinjau di jalur `/site/` (JS dan berkas lokal jalan), bukan srcDoc tanpa script. App React: `app/dist`.
+- Proyek app (`app/package.json`) dihitung punya hasil jadi; lint memeriksa `app/dist` (disajikan otomatis oleh skrip).
+- CMS/dashboard default HTML/CSS/JS biasa (kit `vdj-ux/kit/cms`), React hanya bila pengguna menyebut React (terlalu boros token).
+- Tes: `npm test` (tanpa biaya). Tes mencakup prompt, izin alat, gerbang berkas, pratinjau situs, parsing kritikus.
+
+## 6. Hasil uji nyata (CMS redaksi "Suara Kampung", brief yang sama)
+
+| Build | Cara | Biaya | Penilaian |
+|---|---|---|---|
+| 1 | React, motor vdj | ~US$2,10, 113 alat, ~14 mnt | skor sendiri 7,4 |
+| 2 | HTML, kit cms lama | ~US$1,36, 71 alat, ~8,7 mnt | skor sendiri 7,5; **kritikus buta 6,2** (mobile rusak) |
+| 3 | HTML, kit cms mobile + lint mobile + kritikus server | ~US$2,2 (build + kritikus), 85 alat | **kritikus independen 7,1** |
+
+Halaman uji lain (barbershop, perbandingan UUPM vs Awwwards vs VDJ slice, Kasirku) ada di `workspace/` (diabaikan git). Perbandingan: metode Awwwards (konsep + driver) jauh di atas UUPM (hasil bergaya template SaaS).
+
+## 7. Kenapa mahal, dan cara menekan
+
+Sumber biaya (token masuk 5,9 juta, keluar 73 ribu pada build 3): (1) ~85 putaran alat, tiap putaran mengirim ulang seluruh konteks (cache murah tapi menumpuk); (2) tiap tangkapan layar yang dibaca tinggal di konteks untuk semua putaran berikutnya; (3) membaca skill dan referensi; (4) menulis halaman besar (output paling mahal per token); (5) kritikus membaca 20+ gambar (~90 ribu token). Perbandingan lama: build motor dk rata-rata ~US$1 per run (landing, bukan CMS).
+
+Cara menekan (belum dikerjakan, lihat backlog): jalur `menengah` (tanpa kritikus, riset ringan); batasi putaran tangkapan dan perkecil gambar yang dibaca brain; kit yang lebih lengkap supaya brain menulis lebih sedikit; effort `low` untuk kritikus; hanya tangkap rute yang berubah pada revisi.
+
+## 8. Belum teruji / backlog (berurutan)
+
+1. Cabang perbaikan otomatis setelah kritikus belum pernah terpicu (skor 7,1 > 6,5). Uji dengan ambang buatan.
+2. Optimasi biaya (bagian 7), ukur sebelum dan sesudah.
+3. Lingkaran luar: ubah temuan kritikus yang berulang menjadi usulan perubahan skill secara semi-otomatis (agregasi `.jury/kalibrasi.csv`).
+4. Temuan kritikus build 3 yang belum ditangani di skill: beranda desktop masih "dasbor umum" (perlu resep komposisi operate yang lebih berani), detail naskah tertimbun di mobile (lembar bawah), tab filter terpotong tanpa petunjuk, bukti untuk state Papan dan form tidak ada (bukti.mjs hanya tangkap rute, bukan dialog/state).
+5. Mode persuade/experience belum diuji lewat server (hanya operate); kalibrasi skor mockup baru 2 titik.
+6. dk-core masih terpasang dan bersaing memicu di sesi Claude Code biasa (di luar aplikasi). Keputusan pengguna: persempit atau nonaktifkan.
+7. Tombol "Unduh HTML" hanya untuk halaman srcDoc lama; halaman vdj belum bisa diunduh.
+
+## 9. Gotcha lingkungan (hemat waktu)
+
+- Alat `Bash`/Python menghapus atau mengubah backslash dalam heredoc: tulis regex JS dengan alat Edit/Write, atau pakai `chr(92)` di Python.
+- Penampil gambar menyimpan cache per path: simpan tangkapan ke direktori baru tiap putaran.
+- Tangkapan layar harus per layar (`shots.mjs`); halaman setinggi seluruh dokumen merusak `100svh`.
+- `file://` memblokir modul ES dan membuat `cssRules` stylesheet eksternal tidak terbaca: lint membaca CSS dari disk dan menyajikan folder lewat server lokal.
+- Gambar AI: default `assets.mjs` 1 step (draf, hemat kuota); pakai `--steps 4` untuk mockup klien. Potong tulisan ngawai di gambar.
+- Chrome/Edge harus ada (`VDJ_CHROME` bila tidak terdeteksi).

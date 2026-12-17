@@ -1,0 +1,26 @@
+id,tic,bobot,ganti_dengan
+T1,Gradien ungu-biru atau biru-cyan,P0,bidang warna datar dari gambar atau konsep
+T2,Teks judul bergradien,P0,bobot dan ukuran
+T3,Glassmorphism sebagai satu-satunya ide,P0,permukaan solid dengan satu efek yang punya alasan
+T4,Tiga kartu fitur identik (ikon di kotak bulat + judul + kalimat),P0,daftar; tabel; atau bentuk berbeda per butir
+T5,Kartu di dalam kartu,P0,garis pemisah atau jarak
+T6,Garis tebal di satu sisi kartu berradius,HIGH,border penuh atau ikon di depan
+T7,Hero tengah di atas gumpalan gradien,HIGH,hero dari konsep (poster; foto; pernyataan)
+T8,Eyebrow kapital berjarak di atas tiap heading,HIGH,hapus; bila perlu satu kalimat biasa
+T9,Nomor 01/02/03 untuk isi yang bukan urutan,HIGH,hapus
+T10,String meta dipisah titik-tengah (A · B · C),MED,kalimat biasa
+T11,Label mono untuk semua teks kecil,HIGH,font teks biasa; mono hanya untuk data
+T12,Panah → di setiap tautan,MED,panah hanya di CTA utama bila bermakna
+T13,Inter / Fraunces / Instrument Serif / Playfair sebagai refleks,HIGH,pilih dari font.csv sesuai konsep
+T14,Krem hangat + serif kontras tinggi + terracotta,HIGH,palet dari gambar dan konsep
+T15,Hitam + satu aksen hijau asam atau vermilion sebagai identitas,HIGH,palet dari konsep
+T16,Tata letak koran: garis rambut di mana-mana radius nol,MED,hierarki lewat skala dan ruang
+T17,Satu kata judul diberi italic atau warna sebagai satu-satunya ide tipografi,MED,hierarki lewat ukuran dan struktur kalimat
+T18,Fade-up di setiap section dan hover scale di setiap kartu,HIGH,satu momen khas
+T19,Emoji sebagai ikon,HIGH,SVG satu keluarga
+T20,Tombol pil di mana-mana,MED,radius konsisten dari sistem
+T21,Metrik pahlawan (angka besar + label kecil + dekor) tanpa fakta nyata,HIGH,fakta sebagai kalimat
+T22,Bayangan lembut sama di semua elemen,MED,satu deklarasi elevasi: border atau bayangan
+T23,Gambar stok generik atau ilustrasi 3D membuat-buat,HIGH,gambar satu keluarga dari konsep
+T24,Kata isian (seamless elevate unleash solusi terbaik),HIGH,kalimat spesifik dari jangkar fakta
+T25,Semua section rata tengah dengan lebar container sama,HIGH,bentuk berbeda per section

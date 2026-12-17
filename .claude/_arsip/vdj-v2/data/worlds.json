@@ -1,0 +1,1162 @@
+{
+ "_doc": "Katalog dunia visual VDJ. Dunia = sistem (grid, logika tipe, logika warna, kepadatan) dari artefak/tradisi grafis nyata; BUKAN properti untuk digambar. Lolos hanya bila: bisa memandu layout, tidak memaksa ilustrasi yang model tak bisa buat, dan bukan tampilan default AI. Mode operate: hanya meminjamkan tipe, palet, kepadatan, satu gerakan. Hex = akar token; ink/ground wajib kontras >= 4.5.",
+ "families": [
+  "cetak",
+  "papan-penunjuk",
+  "notasi-instrumen",
+  "arsitektur-material",
+  "alam-sains",
+  "layar-lama",
+  "busana-benda",
+  "administrasi",
+  "budaya-nusantara"
+ ],
+ "worlds": [
+  {
+   "id": "timetable-swiss",
+   "name": "Jadwal kereta cetak",
+   "family": "cetak",
+   "source": "jadwal kereta/bus cetak: kolom garis rambut, angka tabular, satu merah sinyal",
+   "mode": [
+    "persuade",
+    "operate",
+    "read"
+   ],
+   "ground": "light",
+   "palette": {
+    "ground": "#F5F5F2",
+    "ink": "#14181C",
+    "accent": "#D6001C",
+    "accent2": "#5B6770"
+   },
+   "type": {
+    "display": "Schibsted Grotesk",
+    "body": "Hanken Grotesk",
+    "mono": "IBM Plex Mono",
+    "voice": "grotesk netral, angka tabular besar"
+   },
+   "signature": "tabel waktu sebagai struktur halaman; satu garis merah menandai 'sekarang'",
+   "density": "dense",
+   "motion": "baris menggulir seperti papan jadwal saat filter diganti",
+   "ban": "jangan gambar kereta atau logo operator",
+   "fits": [
+    "transport",
+    "logistics",
+    "saas",
+    "events",
+    "clinic"
+   ],
+   "avoid": []
+  },
+  {
+   "id": "classified-newsprint",
+   "name": "Iklan baris koran",
+   "family": "cetak",
+   "source": "kolom iklan baris koran: kolom sempit, judul tebal sebaris, garis pemisah tipis",
+   "mode": [
+    "persuade",
+    "read",
+    "operate"
+   ],
+   "ground": "mid",
+   "palette": {
+    "ground": "#E4E2DC",
+    "ink": "#1A1A1A",
+    "accent": "#B3261E",
+    "accent2": "#2F4858"
+   },
+   "type": {
+    "display": "Newsreader",
+    "body": "Source Serif 4",
+    "mono": null,
+    "voice": "serif koran padat, judul sebaris tebal"
+   },
+   "signature": "daftar penawaran dalam kolom koran bernomor kode, bukan kartu",
+   "density": "dense",
+   "motion": "tidak ada gerak dekoratif; hanya penanda baca bergeser",
+   "ban": "jangan tiru masthead 'Berita Harian' literal",
+   "fits": [
+    "media",
+    "retail",
+    "local",
+    "property",
+    "jobs"
+   ],
+   "avoid": [
+    "kids",
+    "luxury"
+   ]
+  },
+  {
+   "id": "riso-zine",
+   "name": "Zine risograf",
+   "family": "cetak",
+   "source": "zine dua warna risograf: salah-registrasi, halftone, warna stabilo",
+   "mode": [
+    "persuade",
+    "experience"
+   ],
+   "ground": "light",
+   "palette": {
+    "ground": "#ECEEF0",
+    "ink": "#1D2A5C",
+    "accent": "#E5421A",
+    "accent2": "#2FA7A0"
+   },
+   "type": {
+    "display": "Bricolage Grotesque",
+    "body": "Instrument Sans",
+    "mono": null,
+    "voice": "grotesk ekspresif, lebar berat"
+   },
+   "signature": "dua lapisan warna yang sengaja meleset 3px dan tekstur halftone pada gambar",
+   "density": "balanced",
+   "motion": "lapisan warna bergeser saat hover (registrasi bergerak)",
+   "ban": "jangan tambah noise/grain ke seluruh halaman",
+   "fits": [
+    "art",
+    "music",
+    "events",
+    "education",
+    "community",
+    "cafe"
+   ],
+   "avoid": [
+    "finance",
+    "legal",
+    "clinic"
+   ]
+  },
+  {
+   "id": "seed-catalogue",
+   "name": "Katalog bibit",
+   "family": "cetak",
+   "source": "sampul sachet bibit dan katalog benih: panel warna datar, ilustrasi tanaman, harga per sachet",
+   "mode": [
+    "persuade",
+    "operate"
+   ],
+   "ground": "light",
+   "palette": {
+    "ground": "#F7F4EA",
+    "ink": "#1F3326",
+    "accent": "#D94F30",
+    "accent2": "#3A7D44"
+   },
+   "type": {
+    "display": "Young Serif",
+    "body": "Figtree",
+    "mono": null,
+    "voice": "serif gemuk ramah + sans bulat"
+   },
+   "signature": "setiap produk adalah panel sachet dengan warna sendiri, disusun seperti rak",
+   "density": "balanced",
+   "motion": "sachet terangkat dari rak saat hover",
+   "ban": "jangan ilustrasi daun pengisi",
+   "fits": [
+    "agri",
+    "food",
+    "retail",
+    "garden",
+    "ngo"
+   ],
+   "avoid": [
+    "finance",
+    "ai"
+   ]
+  },
+  {
+   "id": "apothecary-label",
+   "name": "Label apotek tua",
+   "family": "cetak",
+   "source": "label botol apotek: bingkai berlapis, resep dan takaran, nomor batch",
+   "mode": [
+    "persuade",
+    "read"
+   ],
+   "ground": "light",
+   "palette": {
+    "ground": "#EEF1EA",
+    "ink": "#17302A",
+    "accent": "#2F6B5B",
+    "accent2": "#9A6B2F"
+   },
+   "type": {
+    "display": "Cormorant Infant",
+    "body": "Public Sans",
+    "mono": "Courier Prime",
+    "voice": "serif berkontras halus + label ketikan"
+   },
+   "signature": "produk dijelaskan seperti resep: komposisi, takaran, aturan pakai, nomor batch",
+   "density": "balanced",
+   "motion": "bingkai garis tergambar saat masuk viewport",
+   "ban": "jangan tipografi kapital berjarak untuk semua label",
+   "fits": [
+    "beauty",
+    "wellness",
+    "herbal",
+    "health",
+    "food"
+   ],
+   "avoid": [
+    "gaming",
+    "logistics"
+   ]
+  },
+  {
+   "id": "atlas-plate",
+   "name": "Plat atlas",
+   "family": "cetak",
+   "source": "plat atlas kartografi: wilayah berwarna, garis grat, legenda, kontur",
+   "mode": [
+    "persuade",
+    "experience",
+    "read"
+   ],
+   "ground": "light",
+   "palette": {
+    "ground": "#F4F1E8",
+    "ink": "#1B2A41",
+    "accent": "#C8553D",
+    "accent2": "#2A9D8F"
+   },
+   "type": {
+    "display": "Libre Caslon Text",
+    "body": "Albert Sans",
+    "mono": null,
+    "voice": "serif atlas + sans ringan untuk legenda"
+   },
+   "signature": "halaman adalah satu peta yang bisa dibaca: lokasi, rute, dan legenda sebagai navigasi",
+   "density": "balanced",
+   "motion": "garis rute tergambar mengikuti scroll",
+   "ban": "jangan pin Google Maps generik",
+   "fits": [
+    "travel",
+    "property",
+    "logistics",
+    "hotel",
+    "education"
+   ],
+   "avoid": [
+    "fintech"
+   ]
+  },
+  {
+   "id": "airport-wayfinding",
+   "name": "Penunjuk arah bandara",
+   "family": "papan-penunjuk",
+   "source": "sistem penunjuk arah bandara: piktogram, panah, kode gerbang, blok warna penanda zona",
+   "mode": [
+    "operate",
+    "persuade",
+    "read"
+   ],
+   "ground": "light",
+   "palette": {
+    "ground": "#F4F6F8",
+    "ink": "#0D2B45",
+    "accent": "#B36B00",
+    "accent2": "#00796B"
+   },
+   "type": {
+    "display": "Archivo",
+    "body": "Archivo",
+    "mono": null,
+    "voice": "grotesk lebar menengah, bobot tegas, kode besar"
+   },
+   "signature": "setiap area punya kode + warna zona dan panah arah yang konsisten",
+   "density": "balanced",
+   "motion": "panah dan kode bergeser sinkron saat berpindah halaman",
+   "ban": "jangan pakai kuning-hitam sebagai kostum penuh",
+   "fits": [
+    "saas",
+    "logistics",
+    "education",
+    "gov",
+    "events",
+    "clinic"
+   ],
+   "avoid": []
+  },
+  {
+   "id": "enamel-shopfront",
+   "name": "Papan enamel toko",
+   "family": "papan-penunjuk",
+   "source": "papan enamel porselen jalanan: huruf putih di biru kobalt/hijau, tepi putih, sudut membulat",
+   "mode": [
+    "persuade",
+    "experience"
+   ],
+   "ground": "dark",
+   "palette": {
+    "ground": "#0F3B5F",
+    "ink": "#F6F3EA",
+    "accent": "#E4B343",
+    "accent2": "#C0392B"
+   },
+   "type": {
+    "display": "Chivo",
+    "body": "Public Sans",
+    "mono": null,
+    "voice": "grotesk tebal kapital judul pendek, body bersih"
+   },
+   "signature": "hero sebagai papan enamel dengan tepi putih dan sekrup; nama usaha ditulis sebesar papan",
+   "density": "airy",
+   "motion": "papan menggantung dan sedikit berayun saat masuk",
+   "ban": "jangan paku/karat tekstur realistis",
+   "fits": [
+    "barber",
+    "cafe",
+    "retail",
+    "local",
+    "repair"
+   ],
+   "avoid": [
+    "ai",
+    "fintech"
+   ]
+  },
+  {
+   "id": "warung-handpainted",
+   "name": "Papan cat tangan warung",
+   "family": "budaya-nusantara",
+   "source": "papan cat tangan warung, bengkel, dan tukang cukur: huruf miring bergaris luar, merah-kuning-biru",
+   "mode": [
+    "persuade",
+    "experience"
+   ],
+   "ground": "light",
+   "palette": {
+    "ground": "#F7D417",
+    "ink": "#161616",
+    "accent": "#D7261E",
+    "accent2": "#1E5BB8"
+   },
+   "type": {
+    "display": "Dela Gothic One",
+    "body": "Figtree",
+    "mono": null,
+    "voice": "huruf papan tebal miring + body bersih"
+   },
+   "signature": "daftar harga dan layanan ditulis sebagai papan cat tangan yang dipaku berderet",
+   "density": "balanced",
+   "motion": "huruf 'dicat' per huruf dengan kuas saat masuk",
+   "ban": "jangan meniru tulisan tangan palsu tidak terbaca",
+   "fits": [
+    "food",
+    "repair",
+    "barber",
+    "local",
+    "retail",
+    "automotive"
+   ],
+   "avoid": [
+    "fintech",
+    "legal",
+    "clinic"
+   ]
+  },
+  {
+   "id": "angkot-livery",
+   "name": "Livery angkot",
+   "family": "budaya-nusantara",
+   "source": "cat angkot kota: garis diagonal berlapis, airbrush, nomor trayek besar",
+   "mode": [
+    "persuade",
+    "experience"
+   ],
+   "ground": "light",
+   "palette": {
+    "ground": "#FAFAF5",
+    "ink": "#102A43",
+    "accent": "#008C8C",
+    "accent2": "#FF6B1A"
+   },
+   "type": {
+    "display": "Anybody",
+    "body": "Rethink Sans",
+    "mono": null,
+    "voice": "display lebar-miring berat + sans ramah"
+   },
+   "signature": "nomor trayek raksasa sebagai penanda section dan garis diagonal sebagai pemisah",
+   "density": "balanced",
+   "motion": "garis livery melintas cepat saat transisi halaman",
+   "ban": "jangan gambar mobil atau stiker kaca",
+   "fits": [
+    "transport",
+    "youth",
+    "events",
+    "music",
+    "food"
+   ],
+   "avoid": [
+    "legal",
+    "clinic"
+   ]
+  },
+  {
+   "id": "batik-indigo",
+   "name": "Batik indigo",
+   "family": "budaya-nusantara",
+   "source": "kain batik: ritme motif berulang diagonal, nila pekat, soga, emas tipis, retakan lilin",
+   "mode": [
+    "persuade",
+    "experience"
+   ],
+   "ground": "dark",
+   "palette": {
+    "ground": "#14213D",
+    "ink": "#F1EFE7",
+    "accent": "#C9A24B",
+    "accent2": "#C07A52"
+   },
+   "type": {
+    "display": "Marcellus",
+    "body": "Albert Sans",
+    "mono": null,
+    "voice": "serif klasik bersih + sans halus"
+   },
+   "signature": "motif sebagai ritme struktural (pemisah, latar kartu, kursor) bukan wallpaper",
+   "density": "airy",
+   "motion": "motif bergeser pelan berlapis seperti kain ditiup",
+   "ban": "jangan wallpaper batik di seluruh latar",
+   "fits": [
+    "fashion",
+    "hotel",
+    "gov",
+    "wedding",
+    "culture",
+    "craft"
+   ],
+   "avoid": [
+    "developer",
+    "gaming"
+   ]
+  },
+  {
+   "id": "tenun-ikat",
+   "name": "Tenun ikat",
+   "family": "budaya-nusantara",
+   "source": "kain tenun ikat: pita horizontal, berlian bertangga, merah ocher dan hitam",
+   "mode": [
+    "persuade",
+    "experience"
+   ],
+   "ground": "light",
+   "palette": {
+    "ground": "#F2ECE0",
+    "ink": "#1E1A17",
+    "accent": "#A63A2B",
+    "accent2": "#2E4B3F"
+   },
+   "type": {
+    "display": "Yatra One",
+    "body": "Public Sans",
+    "mono": null,
+    "voice": "display kriya bertekstur halus + sans netral"
+   },
+   "signature": "pita tenun sebagai grid: tinggi section mengikuti pita, motif berlian bertangga sebagai ikon",
+   "density": "balanced",
+   "motion": "pita bergeser horizontal berbeda kecepatan",
+   "ban": "jangan pattern fill acak",
+   "fits": [
+    "fashion",
+    "craft",
+    "hotel",
+    "culture",
+    "retail"
+   ],
+   "avoid": [
+    "fintech",
+    "ai"
+   ]
+  },
+  {
+   "id": "wayang-shadow",
+   "name": "Wayang kulit",
+   "family": "budaya-nusantara",
+   "source": "layar kelir wayang kulit: cahaya dari belakang, siluet berlapis, bayangan bergerak",
+   "mode": [
+    "experience",
+    "persuade"
+   ],
+   "ground": "dark",
+   "palette": {
+    "ground": "#1A0E09",
+    "ink": "#F6E3C0",
+    "accent": "#E8A33D",
+    "accent2": "#8B3A2B"
+   },
+   "type": {
+    "display": "Cormorant Infant",
+    "body": "Albert Sans",
+    "mono": null,
+    "voice": "serif halus tinggi + sans ringan"
+   },
+   "signature": "cerita dibaca sebagai adegan berlapis di balik layar yang diterangi; parallax siluet",
+   "density": "airy",
+   "motion": "layer siluet bergerak berbeda kecepatan, cahaya berkedip lilin",
+   "ban": "jangan gunakan tokoh wayang sebagai ilustrasi pengisi",
+   "fits": [
+    "culture",
+    "art",
+    "education",
+    "heritage",
+    "events",
+    "media"
+   ],
+   "avoid": [
+    "fintech",
+    "clinic",
+    "saas"
+   ]
+  },
+  {
+   "id": "peta-pelayaran",
+   "name": "Peta pelayaran",
+   "family": "budaya-nusantara",
+   "source": "peta navigasi laut: kedalaman, mawar angin, garis lintasan, tabel pasang surut",
+   "mode": [
+    "persuade",
+    "experience",
+    "read"
+   ],
+   "ground": "light",
+   "palette": {
+    "ground": "#EAF1EF",
+    "ink": "#0F2A3F",
+    "accent": "#C8553D",
+    "accent2": "#1F7A8C"
+   },
+   "type": {
+    "display": "Libre Caslon Text",
+    "body": "Work Sans",
+    "mono": "IBM Plex Mono",
+    "voice": "serif peta + angka tabular"
+   },
+   "signature": "setiap bagian adalah titik di peta; kedalaman dan jarak sebagai data utama",
+   "density": "balanced",
+   "motion": "garis lintasan tergambar; mawar angin berputar ke arah scroll",
+   "ban": "jangan jangkar dan tali sebagai hiasan",
+   "fits": [
+    "travel",
+    "maritime",
+    "logistics",
+    "fishing",
+    "education"
+   ],
+   "avoid": [
+    "beauty"
+   ]
+  },
+  {
+   "id": "toko-kelontong",
+   "name": "Rak toko kelontong",
+   "family": "budaya-nusantara",
+   "source": "rak toko kelontong: kemasan beragam rapat, stiker harga, papan harga coret",
+   "mode": [
+    "operate",
+    "persuade"
+   ],
+   "ground": "light",
+   "palette": {
+    "ground": "#F8F7F2",
+    "ink": "#1B1B1B",
+    "accent": "#E63946",
+    "accent2": "#1D70B8"
+   },
+   "type": {
+    "display": "Rubik",
+    "body": "Rubik",
+    "mono": "Space Mono",
+    "voice": "sans bulat tebal + angka harga mono"
+   },
+   "signature": "produk berjejer seperti rak dengan stiker harga; kepadatan tinggi tetap terbaca",
+   "density": "dense",
+   "motion": "stiker harga berkedip sekali saat berubah",
+   "ban": "jangan ilustrasi keranjang belanja pengisi",
+   "fits": [
+    "retail",
+    "commerce",
+    "local",
+    "food",
+    "pos"
+   ],
+   "avoid": [
+    "luxury",
+    "legal"
+   ]
+  },
+  {
+   "id": "lab-notebook",
+   "name": "Buku catatan lab",
+   "family": "notasi-instrumen",
+   "source": "buku catatan kertas milimeter: coretan pensil, anotasi pena merah, tempelan data",
+   "mode": [
+    "persuade",
+    "read",
+    "operate"
+   ],
+   "ground": "light",
+   "palette": {
+    "ground": "#E9EFF4",
+    "ink": "#1D2B3A",
+    "accent": "#C73E55",
+    "accent2": "#2E6F95"
+   },
+   "type": {
+    "display": "Familjen Grotesk",
+    "body": "Source Serif 4",
+    "mono": "JetBrains Mono",
+    "voice": "grotesk teknis + serif baca + mono anotasi"
+   },
+   "signature": "anotasi pena merah di atas konten asli (panah, lingkaran) sebagai penjelas",
+   "density": "balanced",
+   "motion": "coretan tergambar saat masuk",
+   "ban": "jangan font tulisan tangan panjang",
+   "fits": [
+    "education",
+    "saas",
+    "research",
+    "developer",
+    "health"
+   ],
+   "avoid": [
+    "luxury"
+   ]
+  },
+  {
+   "id": "tide-table",
+   "name": "Tabel pasang surut",
+   "family": "notasi-instrumen",
+   "source": "tabel pasang surut: baris waktu, bilah tipis tinggi air, angka tabular, hijau laut",
+   "mode": [
+    "operate",
+    "read"
+   ],
+   "ground": "light",
+   "palette": {
+    "ground": "#F2F7F6",
+    "ink": "#12303A",
+    "accent": "#0F7B7B",
+    "accent2": "#C9852B"
+   },
+   "type": {
+    "display": "Hanken Grotesk",
+    "body": "Hanken Grotesk",
+    "mono": "IBM Plex Mono",
+    "voice": "sans netral + angka tabular rapi"
+   },
+   "signature": "data sebagai bilah tipis inline dalam baris tabel; ritme baris yang tenang",
+   "density": "dense",
+   "motion": "bilah tumbuh pelan saat data dimuat",
+   "ban": "jangan grafik ombak dekoratif",
+   "fits": [
+    "analytics",
+    "logistics",
+    "saas",
+    "gov",
+    "finance"
+   ],
+   "avoid": [
+    "kids"
+   ]
+  },
+  {
+   "id": "musical-score",
+   "name": "Partitur musik",
+   "family": "notasi-instrumen",
+   "source": "partitur: garis paranada, ritme birama, notasi dinamika",
+   "mode": [
+    "persuade",
+    "experience"
+   ],
+   "ground": "light",
+   "palette": {
+    "ground": "#FAFAF7",
+    "ink": "#121212",
+    "accent": "#B3261E",
+    "accent2": "#3D5A80"
+   },
+   "type": {
+    "display": "Instrument Serif",
+    "body": "Instrument Sans",
+    "mono": null,
+    "voice": "serif tipis tinggi + sans bersih"
+   },
+   "signature": "halaman bergulir seperti birama; garis paranada sebagai penuntun baca dan pemisah",
+   "density": "airy",
+   "motion": "playhead bergerak melintas mengikuti scroll",
+   "ban": "jangan not balok dekoratif",
+   "fits": [
+    "music",
+    "education",
+    "events",
+    "art",
+    "media"
+   ],
+   "avoid": [
+    "logistics",
+    "gov"
+   ]
+  },
+  {
+   "id": "contact-sheet",
+   "name": "Lembar kontak kamar gelap",
+   "family": "notasi-instrumen",
+   "source": "lembar kontak foto: bingkai berderet, coretan grease pencil, cahaya safelight",
+   "mode": [
+    "experience",
+    "persuade"
+   ],
+   "ground": "dark",
+   "palette": {
+    "ground": "#121110",
+    "ink": "#EAE5DB",
+    "accent": "#E4572E",
+    "accent2": "#8FA6B2"
+   },
+   "type": {
+    "display": "Syne",
+    "body": "Hanken Grotesk",
+    "mono": "Courier Prime",
+    "voice": "display lebar + nomor bingkai ketikan"
+   },
+   "signature": "karya sebagai lembar kontak bernomor; yang dipilih dilingkari grease pencil lalu membesar",
+   "density": "balanced",
+   "motion": "bingkai terpilih membesar menjadi satu layar penuh",
+   "ban": "jangan efek film grain di seluruh halaman",
+   "fits": [
+    "photography",
+    "agency",
+    "portfolio",
+    "art",
+    "fashion"
+   ],
+   "avoid": [
+    "clinic",
+    "gov"
+   ]
+  },
+  {
+   "id": "terrazzo-floor",
+   "name": "Lantai terrazzo",
+   "family": "arsitektur-material",
+   "source": "lantai terrazzo: serpihan warna dalam resin, potongan tidak beraturan",
+   "mode": [
+    "persuade",
+    "experience"
+   ],
+   "ground": "light",
+   "palette": {
+    "ground": "#E9E6E1",
+    "ink": "#1E1D1C",
+    "accent": "#D44A30",
+    "accent2": "#2F6F73"
+   },
+   "type": {
+    "display": "Gabarito",
+    "body": "Albert Sans",
+    "mono": null,
+    "voice": "display geometris ramah + sans netral"
+   },
+   "signature": "serpihan warna jadi sistem ikon dan penanda; setiap section punya satu serpihan dominan",
+   "density": "balanced",
+   "motion": "serpihan jatuh dan menetap saat scroll",
+   "ban": "jangan pola terrazzo sebagai wallpaper",
+   "fits": [
+    "interior",
+    "hospitality",
+    "beauty",
+    "cafe",
+    "design"
+   ],
+   "avoid": [
+    "fintech",
+    "legal"
+   ]
+  },
+  {
+   "id": "breeze-block",
+   "name": "Roster bata tropis",
+   "family": "arsitektur-material",
+   "source": "arsitektur modernis tropis: roster berlubang, bayangan jatuh, hijau tanaman, beton",
+   "mode": [
+    "persuade",
+    "experience"
+   ],
+   "ground": "light",
+   "palette": {
+    "ground": "#E6E4DC",
+    "ink": "#1D2A22",
+    "accent": "#3C7A52",
+    "accent2": "#C47A4A"
+   },
+   "type": {
+    "display": "Syne",
+    "body": "Public Sans",
+    "mono": null,
+    "voice": "display lebar tegas + sans netral"
+   },
+   "signature": "bayangan roster bergerak sepanjang hari melintasi hero dan kartu",
+   "density": "airy",
+   "motion": "bayangan bergeser mengikuti scroll (waktu hari)",
+   "ban": "jangan foto stok vila generik",
+   "fits": [
+    "property",
+    "hotel",
+    "architecture",
+    "wellness",
+    "cafe"
+   ],
+   "avoid": [
+    "gaming"
+   ]
+  },
+  {
+   "id": "brutalist-concrete",
+   "name": "Papan beton brutalis",
+   "family": "arsitektur-material",
+   "source": "signage beton brutalis: huruf besar tertanam, abu mentah, blok masif",
+   "mode": [
+    "persuade",
+    "experience"
+   ],
+   "ground": "mid",
+   "palette": {
+    "ground": "#B9B9B3",
+    "ink": "#101010",
+    "accent": "#A81D08",
+    "accent2": "#2B2B2B"
+   },
+   "type": {
+    "display": "Archivo",
+    "body": "Archivo",
+    "mono": "Space Mono",
+    "voice": "grotesk lebar ekstrim + mono data"
+   },
+   "signature": "huruf raksasa terpotong tepi layar sebagai arsitektur halaman",
+   "density": "balanced",
+   "motion": "blok bergeser kaku seperti slab beton",
+   "ban": "jangan tekstur beton foto",
+   "fits": [
+    "agency",
+    "art",
+    "culture",
+    "architecture",
+    "media"
+   ],
+   "avoid": [
+    "kids",
+    "wellness",
+    "clinic"
+   ]
+  },
+  {
+   "id": "azulejo-tile",
+   "name": "Katalog ubin keramik",
+   "family": "arsitektur-material",
+   "source": "ubin keramik biru-putih: modul persegi, pola bertemu di sudut",
+   "mode": [
+    "persuade",
+    "experience"
+   ],
+   "ground": "light",
+   "palette": {
+    "ground": "#F7F9FB",
+    "ink": "#0B2A5B",
+    "accent": "#1F5FBF",
+    "accent2": "#C79A2B"
+   },
+   "type": {
+    "display": "Gloock",
+    "body": "Albert Sans",
+    "mono": null,
+    "voice": "serif tebal beraksen + sans halus"
+   },
+   "signature": "modul persegi sebagai grid; pola ubin hanya di sudut dan pemisah",
+   "density": "balanced",
+   "motion": "ubin berputar 90 derajat sebagai transisi antar-bagian",
+   "ban": "jangan wallpaper ubin",
+   "fits": [
+    "hospitality",
+    "food",
+    "retail",
+    "interior",
+    "culture"
+   ],
+   "avoid": [
+    "developer",
+    "ai"
+   ]
+  },
+  {
+   "id": "herbarium-sheet",
+   "name": "Lembar herbarium",
+   "family": "alam-sains",
+   "source": "lembar herbarium: spesimen dilekatkan, label ketikan, nomor koleksi",
+   "mode": [
+    "persuade",
+    "read"
+   ],
+   "ground": "light",
+   "palette": {
+    "ground": "#EEF1E6",
+    "ink": "#243026",
+    "accent": "#6E8F2F",
+    "accent2": "#B5532F"
+   },
+   "type": {
+    "display": "Newsreader",
+    "body": "Public Sans",
+    "mono": "Courier Prime",
+    "voice": "serif baca + label mesin ketik"
+   },
+   "signature": "setiap item adalah spesimen dengan label koleksi; nama latin/kode sebagai metadata",
+   "density": "balanced",
+   "motion": "label mesin tik muncul huruf per huruf",
+   "ban": "jangan daun ilustrasi pengisi",
+   "fits": [
+    "wellness",
+    "education",
+    "beauty",
+    "agri",
+    "science"
+   ],
+   "avoid": [
+    "gaming",
+    "fintech"
+   ]
+  },
+  {
+   "id": "split-flap",
+   "name": "Papan split-flap",
+   "family": "layar-lama",
+   "source": "papan keberangkatan mekanik: lembar angka berputar, amber di charcoal",
+   "mode": [
+    "persuade",
+    "operate"
+   ],
+   "ground": "dark",
+   "palette": {
+    "ground": "#1B1D1F",
+    "ink": "#F2EFE6",
+    "accent": "#F5B93E",
+    "accent2": "#7C8A94"
+   },
+   "type": {
+    "display": "Barlow Condensed",
+    "body": "Barlow",
+    "mono": "IBM Plex Mono",
+    "voice": "grotesk kondensed papan + angka mono"
+   },
+   "signature": "angka dan status berubah dengan balik lembar mekanik",
+   "density": "dense",
+   "motion": "flip mekanik saat nilai berubah (singkat, 280ms)",
+   "ban": "jangan suara klik atau papan bandara literal",
+   "fits": [
+    "travel",
+    "logistics",
+    "events",
+    "transport",
+    "status"
+   ],
+   "avoid": [
+    "beauty",
+    "kids"
+   ]
+  },
+  {
+   "id": "workwear-label",
+   "name": "Label pakaian kerja",
+   "family": "busana-benda",
+   "source": "label tenun pakaian kerja/denim: jahitan tepi, kode ukuran, kain indigo",
+   "mode": [
+    "persuade",
+    "experience"
+   ],
+   "ground": "light",
+   "palette": {
+    "ground": "#F2F0EA",
+    "ink": "#1C2B45",
+    "accent": "#A86A00",
+    "accent2": "#7A8DA6"
+   },
+   "type": {
+    "display": "Zilla Slab",
+    "body": "Public Sans",
+    "mono": "Courier Prime",
+    "voice": "slab pekerja + label ketikan"
+   },
+   "signature": "spesifikasi produk dibaca seperti label: kain, ukuran, perawatan; jahitan sebagai pembatas",
+   "density": "balanced",
+   "motion": "jahitan menjahit garis saat scroll",
+   "ban": "jangan tekstur denim foto",
+   "fits": [
+    "fashion",
+    "barber",
+    "repair",
+    "craft",
+    "retail"
+   ],
+   "avoid": [
+    "fintech",
+    "ai"
+   ]
+  },
+  {
+   "id": "vinyl-sleeve",
+   "name": "Sampul piringan hitam",
+   "family": "busana-benda",
+   "source": "sampul piringan jazz: tipografi besar terpotong, foto dua warna, katalog nomor",
+   "mode": [
+    "persuade",
+    "experience"
+   ],
+   "ground": "light",
+   "palette": {
+    "ground": "#DCE3E6",
+    "ink": "#0E1A22",
+    "accent": "#C8440C",
+    "accent2": "#2B6E8F"
+   },
+   "type": {
+    "display": "Bricolage Grotesque",
+    "body": "Instrument Sans",
+    "mono": null,
+    "voice": "grotesk ekspresif besar terpotong"
+   },
+   "signature": "foto dua warna + tipografi terpotong tepi; nomor katalog sebagai penanda",
+   "density": "airy",
+   "motion": "piringan berputar saat hover pada item",
+   "ban": "jangan cakram vinil ilustrasi",
+   "fits": [
+    "music",
+    "media",
+    "events",
+    "art",
+    "cafe"
+   ],
+   "avoid": [
+    "clinic",
+    "legal"
+   ]
+  },
+  {
+   "id": "carbon-form",
+   "name": "Formulir karbon",
+   "family": "administrasi",
+   "source": "formulir rangkap karbon: lembar pastel kuning-merah-biru, kotak isian bernomor",
+   "mode": [
+    "operate",
+    "persuade"
+   ],
+   "ground": "light",
+   "palette": {
+    "ground": "#FBF7E6",
+    "ink": "#1B2640",
+    "accent": "#C0392B",
+    "accent2": "#2F6DB5"
+   },
+   "type": {
+    "display": "Libre Franklin",
+    "body": "Libre Franklin",
+    "mono": "Courier Prime",
+    "voice": "grotesk administratif + isian mesin ketik"
+   },
+   "signature": "alur sebagai lembar rangkap bertumpuk; status berpindah dari lembar ke lembar",
+   "density": "dense",
+   "motion": "lembar bergeser berlapis saat langkah maju",
+   "ban": "jangan kop surat dan cap instansi palsu",
+   "fits": [
+    "gov",
+    "legal",
+    "saas",
+    "insurance",
+    "education"
+   ],
+   "avoid": [
+    "kids",
+    "fashion"
+   ]
+  },
+  {
+   "id": "ledger-ruled",
+   "name": "Buku besar berlajur",
+   "family": "administrasi",
+   "source": "buku besar akuntan: kolom hijau, garis ganda total, angka sejajar desimal",
+   "mode": [
+    "operate",
+    "read",
+    "persuade"
+   ],
+   "ground": "light",
+   "palette": {
+    "ground": "#E8F0E6",
+    "ink": "#10261C",
+    "accent": "#B0332A",
+    "accent2": "#2F6B4F"
+   },
+   "type": {
+    "display": "Source Serif 4",
+    "body": "IBM Plex Sans",
+    "mono": "IBM Plex Mono",
+    "voice": "serif akuntansi + sans + angka mono"
+   },
+   "signature": "angka sejajar desimal dan garis ganda untuk total; merah untuk selisih",
+   "density": "dense",
+   "motion": "total dihitung naik saat kolom bertambah",
+   "ban": "jangan koin dan grafik panah naik",
+   "fits": [
+    "finance",
+    "fintech",
+    "accounting",
+    "saas",
+    "umkm"
+   ],
+   "avoid": [
+    "kids",
+    "fashion"
+   ]
+  },
+  {
+   "id": "patent-drawing",
+   "name": "Gambar paten",
+   "family": "notasi-instrumen",
+   "source": "gambar paten: garis teknis, penomoran komponen, panah rujukan, 'FIG.'",
+   "mode": [
+    "persuade",
+    "experience",
+    "read"
+   ],
+   "ground": "light",
+   "palette": {
+    "ground": "#FBFBF9",
+    "ink": "#14161A",
+    "accent": "#1F4FD1",
+    "accent2": "#6B7280"
+   },
+   "type": {
+    "display": "Familjen Grotesk",
+    "body": "Hanken Grotesk",
+    "mono": "IBM Plex Mono",
+    "voice": "grotesk teknis + penomoran mono"
+   },
+   "signature": "produk digambar garis dengan callout bernomor yang menjadi daftar fitur",
+   "density": "balanced",
+   "motion": "garis produk tergambar, callout muncul berurutan",
+   "ban": "jangan ikon garis generik pengganti gambar produk",
+   "fits": [
+    "hardware",
+    "product",
+    "engineering",
+    "tech",
+    "automotive"
+   ],
+   "avoid": [
+    "food",
+    "beauty"
+   ]
+  }
+ ]
+}

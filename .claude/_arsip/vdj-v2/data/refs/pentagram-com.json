@@ -1,0 +1,128 @@
+{
+ "url": "https://www.pentagram.com",
+ "observedAt": "2026-12-16T07:10:00.454Z",
+ "tics": {
+  "upperTracked": 0,
+  "dotJoin": 0,
+  "tinyLabels": 141,
+  "emoji": 0,
+  "purpleBlue": 0,
+  "cardGroups": 1,
+  "monoRatio": 0
+ },
+ "floor": {
+  "signature": 0,
+  "h1Bottom": 42,
+  "ctaVisible": true,
+  "wordsFirstView": 308,
+  "nestedCards": 0,
+  "tapSmall": 0,
+  "minLeft": 24,
+  "overflowX": false,
+  "imgNoAlt": 0,
+  "deadLinks": 33,
+  "residue": false,
+  "fakeProof": [],
+  "lang": "en-US"
+ },
+ "shape": {
+  "radius": {
+   "sharp": 65,
+   "small": 8,
+   "medium": 6,
+   "large": 1,
+   "pill": 0
+  },
+  "shadows": 0,
+  "gradients": 0,
+  "purpleBlue": 0,
+  "cardGroups": 1,
+  "cardCount": 3
+ },
+ "type": {
+  "head": "plain",
+  "body": "plain",
+  "families": [
+   "plain"
+  ],
+  "sizes": [
+   16,
+   13,
+   32,
+   52
+  ],
+  "centeredRatio": 0.04,
+  "monoRatio": 0,
+  "serifHeading": false,
+  "condensedHead": false
+ },
+ "color": {
+  "bg": "#222222",
+  "bgs": [
+   [
+    "#222222",
+    0.38
+   ],
+   [
+    "#e3e4e5",
+    0.33
+   ],
+   [
+    "#000000",
+    0.21
+   ],
+   [
+    "#ffffff",
+    0.08
+   ]
+  ],
+  "accents": [],
+  "dark": true
+ },
+ "motion": {
+  "ready": "",
+  "glState": "",
+  "bigCanvas": false,
+  "anims": 329,
+  "keyframes": true,
+  "gsap": true,
+  "lenis": false,
+  "three": false,
+  "motionLib": false,
+  "reveal": false,
+  "reducedMotion": true
+ },
+ "sectionCount": 2,
+ "docH": 24499,
+ "hero": {
+  "h1": "Pentagram",
+  "h1Size": 19,
+  "h1Align": "start",
+  "h1Upper": false,
+  "image": 1
+ },
+ "imagery": {
+  "imgs": 291,
+  "bgImgs": 49,
+  "svgs": 21,
+  "canvases": 0
+ },
+ "m": {
+  "tapSmall": 21,
+  "overflowX": false
+ },
+ "findings": [
+  {
+   "code": "R7-words",
+   "level": "WARN"
+  },
+  {
+   "code": "R8-tap-target",
+   "level": "WARN"
+  },
+  {
+   "code": "R10-dead-link",
+   "level": "WARN"
+  }
+ ]
+}

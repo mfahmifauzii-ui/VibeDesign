@@ -1,0 +1,116 @@
+{
+ "url": "https://vercel.com",
+ "observedAt": "2026-12-16T07:02:01.323Z",
+ "tics": {
+  "upperTracked": 0,
+  "dotJoin": 0,
+  "tinyLabels": 6,
+  "emoji": 0,
+  "purpleBlue": 0,
+  "cardGroups": 0,
+  "monoRatio": 0.02
+ },
+ "floor": {
+  "signature": 0,
+  "h1Bottom": 406,
+  "ctaVisible": true,
+  "wordsFirstView": 79,
+  "nestedCards": 0,
+  "tapSmall": 0,
+  "minLeft": 24,
+  "overflowX": false,
+  "imgNoAlt": 0,
+  "deadLinks": 0,
+  "residue": false,
+  "fakeProof": [],
+  "lang": "en"
+ },
+ "shape": {
+  "radius": {
+   "sharp": 1,
+   "small": 0,
+   "medium": 11,
+   "large": 3,
+   "pill": 10
+  },
+  "shadows": 11,
+  "gradients": 9,
+  "purpleBlue": 0,
+  "cardGroups": 0,
+  "cardCount": 0
+ },
+ "type": {
+  "head": "geistsans",
+  "body": "geist mono",
+  "families": [
+   "geistsans",
+   "geist mono"
+  ],
+  "sizes": [
+   14,
+   16,
+   24,
+   13
+  ],
+  "centeredRatio": 0.04,
+  "monoRatio": 0.02,
+  "serifHeading": false,
+  "condensedHead": false
+ },
+ "color": {
+  "bg": "#000000",
+  "bgs": [
+   [
+    "#000000",
+    1
+   ]
+  ],
+  "accents": [
+   "#52a8ff",
+   "#0070f3"
+  ],
+  "dark": true
+ },
+ "motion": {
+  "ready": "",
+  "glState": "",
+  "bigCanvas": true,
+  "anims": 165,
+  "keyframes": true,
+  "gsap": false,
+  "lenis": false,
+  "three": true,
+  "motionLib": false,
+  "reveal": true,
+  "reducedMotion": true
+ },
+ "sectionCount": 2,
+ "docH": 5670,
+ "hero": {
+  "h1": "Agentic Infrastructure",
+  "h1Size": 64,
+  "h1Align": "left",
+  "h1Upper": false,
+  "image": 1
+ },
+ "imagery": {
+  "imgs": 8,
+  "bgImgs": 1,
+  "svgs": 25,
+  "canvases": 2
+ },
+ "m": {
+  "tapSmall": 91,
+  "overflowX": false
+ },
+ "findings": [
+  {
+   "code": "R16-console",
+   "level": "FAIL"
+  },
+  {
+   "code": "R8-tap-target",
+   "level": "WARN"
+  }
+ ]
+}

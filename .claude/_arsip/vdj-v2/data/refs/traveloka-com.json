@@ -1,0 +1,140 @@
+{
+ "url": "https://www.traveloka.com",
+ "observedAt": "2026-12-16T07:10:58.587Z",
+ "tics": {
+  "upperTracked": 0,
+  "dotJoin": 0,
+  "tinyLabels": 141,
+  "emoji": 0,
+  "purpleBlue": 0,
+  "cardGroups": 0,
+  "monoRatio": 0
+ },
+ "floor": {
+  "signature": 0,
+  "h1Bottom": 202,
+  "ctaVisible": false,
+  "wordsFirstView": 120,
+  "nestedCards": 0,
+  "tapSmall": 0,
+  "minLeft": 16,
+  "overflowX": false,
+  "imgNoAlt": 48,
+  "deadLinks": 0,
+  "residue": false,
+  "fakeProof": [
+   "#1",
+   "4.9/5",
+   "4.9/5"
+  ],
+  "lang": "en-id"
+ },
+ "shape": {
+  "radius": {
+   "sharp": 8,
+   "small": 0,
+   "medium": 99,
+   "large": 2,
+   "pill": 56
+  },
+  "shadows": 53,
+  "gradients": 2,
+  "purpleBlue": 0,
+  "cardGroups": 0,
+  "cardCount": 0
+ },
+ "type": {
+  "head": "godwit",
+  "body": "godwit",
+  "families": [
+   "godwit"
+  ],
+  "sizes": [
+   16,
+   14,
+   12,
+   24
+  ],
+  "centeredRatio": 0.09,
+  "monoRatio": 0,
+  "serifHeading": false,
+  "condensedHead": false
+ },
+ "color": {
+  "bg": "#05285d",
+  "bgs": [
+   [
+    "#05285d",
+    0.33
+   ],
+   [
+    "#0b0b0b",
+    0.29
+   ],
+   [
+    "#1c2930",
+    0.22
+   ],
+   [
+    "#ffffff",
+    0.16
+   ]
+  ],
+  "accents": [
+   "#f96d01",
+   "#0194f3",
+   "#0770cd"
+  ],
+  "dark": true
+ },
+ "motion": {
+  "ready": "",
+  "glState": "",
+  "bigCanvas": false,
+  "anims": 16,
+  "keyframes": true,
+  "gsap": false,
+  "lenis": false,
+  "three": false,
+  "motionLib": false,
+  "reveal": false,
+  "reducedMotion": false
+ },
+ "sectionCount": 5,
+ "docH": 5134,
+ "hero": {
+  "h1": "The top choice to explore the world",
+  "h1Size": 32,
+  "h1Align": "left",
+  "h1Upper": false,
+  "image": 1
+ },
+ "imagery": {
+  "imgs": 127,
+  "bgImgs": 1,
+  "svgs": 104,
+  "canvases": 0
+ },
+ "m": {
+  "tapSmall": 0,
+  "overflowX": false
+ },
+ "findings": [
+  {
+   "code": "R16-console",
+   "level": "FAIL"
+  },
+  {
+   "code": "R6-hero-fold",
+   "level": "WARN"
+  },
+  {
+   "code": "R10-alt",
+   "level": "FAIL"
+  },
+  {
+   "code": "R10-fake-proof",
+   "level": "WARN"
+  }
+ ]
+}

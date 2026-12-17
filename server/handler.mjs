@@ -5,6 +5,7 @@ import zlib from "node:zlib";
 import http from "node:http";
 import path from "node:path";
 import { spawn, execFile } from "node:child_process";
+import { MOTORS, isVdjSkill, vdjRequired, vdjAllowed, vdjGrillPatch, vdjSystemPrompt, vdjFileProblems, runVdjLint, vdjTarget, parseCriticReply, criticProblems, criticPrompt, collectCriticEvidence, criticCard } from "./vdj.mjs";
 
 // VIBE_WORKSPACE hanya untuk tes: tes tidak boleh menyentuh workspace/ milik pengguna.
 export const WORKSPACE = path.resolve(process.env.VIBE_WORKSPACE || path.join(process.cwd(), "workspace"));
@@ -108,6 +109,7 @@ function ensureAppBuild(dir) {
 }
 const PREVIEW_MIME = { html: "text/html; charset=utf-8", js: "text/javascript; charset=utf-8", mjs: "text/javascript; charset=utf-8", css: "text/css; charset=utf-8", json: "application/json", map: "application/json", svg: "image/svg+xml", png: "image/png", jpg: "image/jpeg", jpeg: "image/jpeg", gif: "image/gif", webp: "image/webp", ico: "image/x-icon", woff: "font/woff", woff2: "font/woff2", ttf: "font/ttf", txt: "text/plain; charset=utf-8" };
 // Menyajikan app/dist. Sandbox iframe memakai origin opak, jadi modul ES perlu CORS "*"; isinya hanya file statis hasil build.
+const SITE_EXT = /\.(?:html|css|js|mjs|json|png|jpe?g|gif|webp|svg|ico|woff2?|ttf|txt)$/i;
 export function previewHandler(req, res) {
   const send = (code, msg) => { res.statusCode = code; res.setHeader("content-type", "text/plain; charset=utf-8"); res.end(msg); };
   if (req.method !== "GET" && req.method !== "HEAD") return send(405, "Method tidak didukung");
@@ -115,7 +117,9 @@ export function previewHandler(req, res) {
   if (rest[0] && /^_v[0-9a-z]{1,12}$/.test(rest[0])) rest.shift(); // segmen versi build; angka panjang/query ?v= diblokir filter browser
   let file;
   try {
-    const outDir = appOutDir(projDir(project));
+    const site = rest[0] === "site"; if (site) rest.shift(); // situs vdj: sajikan folder project (tanpa folder titik, hanya ekstensi statis)
+    if (site && (rest.some((x) => x.startsWith(".")) || !SITE_EXT.test(rest.join("/")))) throw new Error("ditolak");
+    const outDir = site ? projDir(project) : appOutDir(projDir(project));
     file = safe(outDir, rest.join("/") || "index.html");
     if (!fs.statSync(file).isFile()) throw new Error("bukan file");
   } catch { return send(404, "Pratinjau tidak ditemukan"); }
@@ -195,7 +199,7 @@ function skillInfo(id, meta) {
     : [];
   const m = meta[id] || {};
   const version = fm.version || (fm.description || "").match(/\bv\d+(?:\.\d+)*\b/)?.[0] || "";
-  const core = id.startsWith("dk-"); // modul bawaan "VibeDesign": selalu aktif
+  const core = id.startsWith("dk-") || isVdjSkill(id); // modul bawaan "VibeDesign" (dk-* dan vdj*): selalu aktif
   return { id, name: fm.name || id, description: fm.description || "", version, core, on: core || m.on !== false, source: m.source || "lokal", removable: !!m.installed, stats };
 }
 
@@ -307,12 +311,12 @@ const BRAIN_FILE = path.join(WORKSPACE, ".harness", "brain.json");
 const EFFORTS = ["low", "medium", "high", "xhigh", "max"];
 const MODEL_RE = /^[\w.:-]{1,80}$/;
 const JALURS = ["penuh", "menengah", "flagship"];
-const DEFAULT_BRAIN = { claudeModel: "claude-sonnet-5-5", effort: "medium", jalur: "penuh" };
+const DEFAULT_BRAIN = { claudeModel: "claude-sonnet-5-5", effort: "medium", jalur: "penuh", motor: "vdj" }; // motor: vdj (skill vdj*) atau dk (skill dk-*, gerbang scan.py)
 const readJson = (f, d) => { try { return { ...d, ...JSON.parse(fs.readFileSync(f, "utf8")) }; } catch { return { ...d }; } };
 const loadBrain = () => readJson(BRAIN_FILE, DEFAULT_BRAIN);
 function brainView() {
   const b = loadBrain();
-  return { effort: b.effort, claudeModel: b.claudeModel, model: b.claudeModel, efforts: EFFORTS, jalur: JALURS.includes(b.jalur) ? b.jalur : "penuh", jalurs: JALURS };
+  return { effort: b.effort, claudeModel: b.claudeModel, model: b.claudeModel, efforts: EFFORTS, jalur: JALURS.includes(b.jalur) ? b.jalur : "penuh", jalurs: JALURS, motor: MOTORS.includes(b.motor) ? b.motor : "vdj", motors: MOTORS };
 }
 
 // ---------- Gambar AI (Cloudflare Workers AI). Kunci disimpan di .env lokal (gitignore), dibaca assets.py gen. Token tidak pernah dikirim balik ke browser. ----------
@@ -343,10 +347,18 @@ function imageView() {
 const cleanEnv = () => { const e = { ...process.env }; delete e.ANTHROPIC_API_KEY; delete e.ANTHROPIC_AUTH_TOKEN; return e; }; // pakai login langganan, bukan kunci API
 let loginChild = null, loginUrl = "";
 
+// Ringkasan desain proyek vdj dari .vdj/design.md: palet (kode hex pertama), font, bacaan konsep.
+function vdjDesignOf(dir) {
+  let md = ""; try { md = fs.readFileSync(path.join(dir, ".vdj", "design.md"), "utf8"); } catch { return null; }
+  const colors = [...new Set(md.match(/#[0-9a-fA-F]{6}/g) || [])].slice(0, 5);
+  const pick = (re) => md.match(re)?.[1]?.trim().slice(0, 80) || "";
+  return { slug: "vdj", colors, heading: pick(/[Dd]isplay[^A-Za-z]*([A-Z][A-Za-z ]{2,28})/), body: pick(/(?:teks|isi|body)[^A-Za-z]*([A-Z][A-Za-z ]{2,28})/i), project: pick(/^#\s*(.+?)(?: [—-] |$)/m), pattern: "", style: pick(/^-?\s*Ide:\s*(.+)$/m) };
+}
+
 // Ringkasan design system terbaru di sebuah project (palet, font, pola) dari tokens.css + MASTER.md.
 function designOf(dir) {
   const root = path.join(dir, "design-system");
-  if (!fs.existsSync(root)) return null;
+  if (!fs.existsSync(root)) return vdjDesignOf(dir);
   const dirs = fs.readdirSync(root, { withFileTypes: true }).filter((e) => e.isDirectory() && fs.existsSync(path.join(root, e.name, "tokens.css")))
     .map((e) => ({ name: e.name, t: fs.statSync(path.join(root, e.name, "tokens.css")).mtimeMs })).sort((a, b) => b.t - a.t);
   if (!dirs.length) return null;
@@ -367,7 +379,7 @@ function listProjects({ offset = 0, limit = 500 } = {}) {
       const d = path.join(WORKSPACE, e.name), meta = readProjectMeta(d);
       const mt = (p) => { try { return fs.statSync(p).mtimeMs; } catch { return 0; } };
       const updated = Math.max(meta.created || 0, mt(path.join(d, "landing.html")), mt(path.join(hdir(d), "records.json")), mt(path.join(hdir(d), "project.json")));
-      return { id: e.name, name: meta.name, created: meta.created || 0, updated, hasLanding: fs.existsSync(path.join(d, "landing.html")) };
+      return { id: e.name, name: meta.name, created: meta.created || 0, updated, hasLanding: fs.existsSync(path.join(d, "landing.html")) || fs.existsSync(path.join(appRoot(d), "package.json")) };
     })
     .sort((a, b) => b.updated - a.updated);
   const page = all.slice(Math.max(0, offset | 0), Math.max(0, offset | 0) + Math.min(100, Math.max(1, limit | 0)));
@@ -429,8 +441,9 @@ const actions = {
   "brain.get": () => brainView(),
   "usage.get": () => readUsage(),
   "usage.quota": () => readQuota(),
-  "brain.set": ({ model, effort, jalur }) => {
+  "brain.set": ({ model, effort, jalur, motor }) => {
     const b = loadBrain();
+    if (motor !== undefined) { if (!MOTORS.includes(motor)) throw new Error(`Motor harus salah satu: ${MOTORS.join(", ")}`); b.motor = motor; }
     if (jalur !== undefined) { if (!JALURS.includes(jalur)) throw new Error(`Jalur harus salah satu: ${JALURS.join(", ")}`); b.jalur = jalur; }
     if (effort !== undefined) { if (!EFFORTS.includes(effort)) throw new Error(`Effort harus salah satu: ${EFFORTS.join(", ")}`); b.effort = effort; }
     if (model !== undefined) { if (!MODEL_RE.test(String(model))) throw new Error("Nama model tidak valid"); b.claudeModel = model; }
@@ -466,7 +479,7 @@ const actions = {
   "skills.list": () => ({ skills: listSkills() }),
   "skills.toggle": ({ id, on }) => {
     if (!NAME_RE.test(String(id)) || !fs.existsSync(path.join(SKILLS_DIR, id, "SKILL.md"))) throw new Error("Skill tidak ditemukan");
-    if (id.startsWith("dk-")) throw new Error("VibeDesign (modul bawaan) selalu aktif");
+    if (id.startsWith("dk-") || isVdjSkill(id)) throw new Error("VibeDesign (modul bawaan) selalu aktif");
     const meta = loadMeta(); meta[id] = { ...meta[id], on: !!on }; saveMeta(meta); return { id, on: !!on };
   },
   "skills.install": async ({ url }) => {
@@ -517,6 +530,10 @@ const actions = {
     if (previewKind(dir) === "app") {
       const idx = path.join(appOutDir(dir), "index.html");
       return { kind: "app", url: fs.existsSync(idx) && previewPort ? `http://127.0.0.1:${previewPort}/${project}/_v${Math.round(fs.statSync(idx).mtimeMs).toString(36)}/index.html` : "" };
+    }
+    if (fs.existsSync(path.join(dir, ".vdj")) && fs.existsSync(path.join(dir, "landing.html")) && previewPort) { // halaman vdj: butuh JS dan berkas lokal, jadi lewat server pratinjau (bukan srcDoc tanpa script)
+      const m = Math.round(fs.statSync(path.join(dir, "landing.html")).mtimeMs).toString(36);
+      return { kind: "app", url: `http://127.0.0.1:${previewPort}/${project}/_v${m}/site/landing.html` };
     }
     const abs = safe(dir, "landing.html");
     const MIME = { png: "image/png", jpg: "image/jpeg", jpeg: "image/jpeg", gif: "image/gif", webp: "image/webp", svg: "image/svg+xml", ico: "image/x-icon" };
@@ -598,9 +615,29 @@ function parseFeedbackReply(result) {
   const note = /^RINGKAS:\s*(.+)$/m.exec(result);
   return { content: t.replace(/\s*$/, "\n"), summary: (note ? note[1] : "Feedback diperbarui").trim().slice(0, 400) };
 }
+// Satu panggilan claude -p untuk kritikus independen: folder kerja = folder bukti sementara (di luar repo), hanya alat baca, tanpa konteks desain.
+function runCriticClaude(stage, brain) {
+  return new Promise((resolve) => {
+    const args = ["-p", "--output-format", "json", "--model", brain.claudeModel, "--effort", brain.effort || "medium", "--allowedTools", "Read", "Glob"];
+    const c = spawn(claudeBin(), args, { cwd: stage, env: cleanEnv(), stdio: ["pipe", "pipe", "pipe"], windowsHide: true });
+    const kill = setTimeout(() => c.kill(), 8 * 60 * 1000);
+    let out = "";
+    c.stdout.on("data", (d) => { if (out.length < 400000) out += d; });
+    c.on("error", (e) => { clearTimeout(kill); resolve({ ok: false, text: `tidak bisa menjalankan claude: ${e.message}` }); });
+    c.on("close", () => {
+      clearTimeout(kill); let ev = {}; try { ev = JSON.parse(out); } catch {}
+      if (!ev.result || ev.is_error) return resolve({ ok: false, text: "kritikus gagal menjawab" });
+      const u = ev.usage || {};
+      recordUsage("claude", brain.claudeModel, { input: (u.input_tokens || 0) + (u.cache_creation_input_tokens || 0) + (u.cache_read_input_tokens || 0), output: u.output_tokens || 0, cost: ev.total_cost_usd || 0 });
+      resolve({ ok: true, text: ev.result });
+    });
+    c.stdin.end(criticPrompt());
+  });
+}
+
 function learnFromApproval(project) {
   const dir = projDir(project);
-  if (!fs.existsSync(path.join(dir, "landing.html"))) return Promise.reject(new Error("Belum ada desain untuk disetujui"));
+  if (!fs.existsSync(path.join(dir, "landing.html")) && !fs.existsSync(path.join(appRoot(dir), "package.json"))) return Promise.reject(new Error("Belum ada desain untuk disetujui"));
   if (busy) return Promise.reject(new Error("Brain masih bekerja, setujui setelah selesai"));
   const abs = path.join(process.cwd(), FEEDBACK_REL);
   if (!fs.existsSync(abs)) { fs.mkdirSync(path.dirname(abs), { recursive: true }); fs.writeFileSync(abs, FEEDBACK_TEMPLATE); }
@@ -609,7 +646,7 @@ function learnFromApproval(project) {
   const today = new Date().toISOString().slice(0, 10);
   const prompt = [
     `Pengguna VibeDesign baru saja MENYETUJUI desain project "${name}" (${P}/landing.html). Tugasmu: belajar dari project ini supaya desain berikutnya lebih cepat disetujui.`,
-    `Bahan: (1) riwayat chat di bawah. Permintaan pengguna SETELAH halaman pertama jadi adalah REVISI = koreksi atas hasil sebelumnya; itu bukti terkuat tentang apa yang pengguna mau dan tidak mau. (2) ${P}/design-system/*/MASTER.md (keputusan desain yang akhirnya disetujui; baca dengan Read). (3) ${P}/landing.html bila perlu memastikan sesuatu.`,
+    `Bahan: (1) riwayat chat di bawah. Permintaan pengguna SETELAH halaman pertama jadi adalah REVISI = koreksi atas hasil sebelumnya; itu bukti terkuat tentang apa yang pengguna mau dan tidak mau. (2) ${P}/design-system/*/MASTER.md atau ${P}/.vdj/design.md (keputusan desain yang akhirnya disetujui; baca dengan Read). (3) ${P}/landing.html bila perlu memastikan sesuatu.`,
     `JANGAN mengedit file apa pun. Tugasmu menghasilkan isi BARU dari skill vibe-feedback di bawah. Aturan:`,
     `- Tulis pelajaran UMUM yang berlaku untuk project lain (selera, kebiasaan, hal yang selalu diminta diubah), bukan detail khusus brand ini. Satu kalimat per butir di bagian "## Lakukan" atau "## Hindari", diakhiri "(x1; sumber: ${name}, ${today}: <kutipan singkat revisi atau keputusan>)".`,
     `- Hanya pelajaran dengan bukti dari revisi atau persetujuan ini. Bila tidak ada revisi, ambil 1-3 keputusan dari MASTER.md yang membuat desain ini disetujui.`,
@@ -695,7 +732,8 @@ const REQUIRED_READS = ["dk-style/references/assets.md", "dk-audit/references/cr
 const REQUIRED_READS_MENENGAH = ["dk-audit/references/slop-patterns.md", "dk-core/references/recipes.md"];
 const requiredReads = (jalur) => (jalur === "menengah" ? REQUIRED_READS_MENENGAH : REQUIRED_READS);
 
-const allowedFor = (P, dir, grill = false) => {
+const allowedFor = (P, dir, grill = false, motor = "dk") => {
+  if (motor === "vdj") return vdjAllowed(P, dir, grill, posixAbs);
   const research = ["Read", "Glob", "Grep", "Skill", "WebSearch", "WebFetch", PY(".claude/skills/dk-revamp/scripts/sitescan.py"), PY(".claude/skills/dk-core/scripts/search.py"), PY(".claude/skills/dk-typography/scripts/fontpick.py"),
     PY(".claude/skills/dk-competitor/scripts/observe.py")];
   if (grill) return research; // grill hanya membaca dan meneliti: tidak ada Write/Edit
@@ -705,8 +743,9 @@ const allowedFor = (P, dir, grill = false) => {
     PY(".claude/skills/dk-audit/scripts/scan.py"), PY(".claude/skills/dk-audit/scripts/shotcheck.py"), PY(".claude/skills/dk-audit/scripts/tastecheck.py"), PY(".claude/skills/dk-style/scripts/assets.py")];
 };
 
-function systemPrompt(skills, P = "workspace", grill = false, firstBuild = true, jalur = "penuh") {
-  if (grill) return [
+function systemPrompt(skills, P = "workspace", grill = false, firstBuild = true, jalur = "penuh", motor = "dk") {
+  if (!grill && motor === "vdj") return vdjSystemPrompt(skills, P, firstBuild, jalur, FEEDBACK_REL);
+  if (grill) return ((g) => (motor === "vdj" ? vdjGrillPatch(g) : g))([
     "Kamu adalah brain VibeDesign dalam MODE GRILL. Jangan membuat atau mengubah file apa pun dan jangan menjalankan skrip desain yang menulis file. Tugasmu mewawancarai pengguna tanpa henti sampai kamu dan pengguna punya pemahaman bersama yang utuh sebelum satu baris desain dibuat.",
     "SISTEM GRILL (pohon keputusan, per ronde):",
     "1. Petakan brief sebagai POHON KEPUTUSAN: tiap keputusan bercabang menjadi keputusan turunannya. FRONTIER = semua keputusan yang prasyaratnya sudah beres, yaitu yang bisa ditanyakan SEKARANG tanpa menebak jawaban yang belum didengar.",
@@ -717,7 +756,7 @@ function systemPrompt(skills, P = "workspace", grill = false, firstBuild = true,
     "FORMAT SATU RONDE: satu atau dua kalimat pengantar (apa yang sudah kamu pahami dan fakta yang kamu temukan), lalu SATU blok kode ber-penanda vibe-questions berisi JSON valid: {\"round\":1,\"questions\":[{\"id\":\"q1\",\"header\":\"Pengguna\",\"question\":\"...\",\"multiSelect\":false,\"options\":[{\"label\":\"...\",\"description\":\"...\",\"recommended\":true},{\"label\":\"...\",\"description\":\"...\"}]}]}. header maksimal 14 karakter. Tiap pertanyaan 2 sampai 4 opsi konkret dan TEPAT SATU yang recommended. Jangan membuat opsi 'Lainnya' (UI menambahkannya).",
     "SELESAI hanya bila frontier kosong, yaitu semua cabang sudah dikunjungi dan tidak ada yang diasumsikan diam-diam. Saat itu tulis RINGKASAN PEMAHAMAN BERSAMA (keputusan per cabang, asumsi yang kamu ambil, risiko) lalu akhiri dengan blok vibe-questions berisi tepat satu pertanyaan konfirmasi dengan {\"done\":true,\"questions\":[{\"id\":\"confirm\",\"header\":\"Konfirmasi\",\"question\":\"Pemahaman bersama ini sudah benar dan siap dibangun?\",\"multiSelect\":false,\"options\":[{\"label\":\"Ya, mulai bangun\",\"recommended\":true},{\"label\":\"Belum, ada yang perlu diubah\"}]}]}. Jangan bertindak sebelum pengguna mengonfirmasi.",
     "Jawab dalam Bahasa Indonesia santai (gue/lo). Skill yang boleh dipakai: " + (skills.join(", ") || "(tidak ada)") + ".",
-  ].join("\n");
+  ].join("\n"));
   return [
     "Kamu adalah brain VibeDesign: harness yang membuat landing page dan mockup lewat skill dk-* (Design Knowledge). Kamu WAJIB mengikuti SEMUA skill, tanpa ada yang terlewat.",
     `Folder project ini: ${P}/ . Semua file hasil kerja ada di sana. Untuk Write dan Edit SELALU pakai path relatif dari root repo (contoh: ${P}/landing.html), jangan path absolut.`,
@@ -765,7 +804,7 @@ function toolLabel(name, input = {}) {
   return name;
 }
 
-export { parseFeedbackReply, posixAbs, systemPrompt, allowedFor, REQUIRED_SKILLS, REQUIRED_SKILLS_MENENGAH, REQUIRED_READS, requiredSkills, requiredReads, runScan, ensureAppBuild, previewKind, appOutDir };
+export { parseFeedbackReply, posixAbs, systemPrompt, allowedFor, vdjRequired, vdjFileProblems, vdjTarget, parseCriticReply, criticProblems, REQUIRED_SKILLS, REQUIRED_SKILLS_MENENGAH, REQUIRED_READS, requiredSkills, requiredReads, runScan, ensureAppBuild, previewKind, appOutDir };
 // Pemeriksaan otomatis setelah brain selesai: skill yang terlewat, referensi yang tidak dibaca, dan gerbang scan.py (HF1-HF14).
 function runScan(P) {
   return new Promise((resolve) => {
@@ -800,23 +839,29 @@ export function chatHandler(req, res) {
 
     const brain = loadBrain();
     const grill = mode === "grill";
+    const motor = MOTORS.includes(brain.motor) ? brain.motor : "vdj";
     const landing = path.join(dir, "landing.html");
-    const firstBuild = !fs.existsSync(landing);
-    const mtimeBefore = fs.existsSync(landing) ? fs.statSync(landing).mtimeMs : 0;
+    const appPkg = path.join(appRoot(dir), "package.json");
+    // motor vdj: proyek app (app/package.json) juga dianggap punya hasil, tanpa landing.html tiruan
+    const hasDeliverable = () => fs.existsSync(landing) || (motor === "vdj" && fs.existsSync(appPkg));
+    const stamp = () => Math.max(fs.existsSync(landing) ? fs.statSync(landing).mtimeMs : 0, motor === "vdj" && fs.existsSync(appPkg) ? newestMtime(appRoot(dir)) : 0);
+    const firstBuild = !hasDeliverable();
+    const mtimeBefore = stamp();
     let sessionId = null;
     if (!reset) { try { const sid = JSON.parse(fs.readFileSync(SESSION_FILE, "utf8")).sessionId; if (UUID_RE.test(sid)) sessionId = sid; } catch {} }
     const all = listSkills(); const skills = all.filter((s) => s.on);
-    const off = all.filter((s) => !s.on).map((s) => s.id);
+    const off = all.filter((s) => !s.on || (motor === "vdj" ? s.id.startsWith("dk-") : isVdjSkill(s.id))).map((s) => s.id); // motor aktif tidak bersaing dengan skill motor lain
     const jalur = JALURS.includes(brain.jalur) ? brain.jalur : "penuh";
-    const required = requiredSkills(jalur).filter((id) => skills.some((s) => s.id === id));
+    const hasApp = /\b(?:app|react|cms|dashboard|admin|aplikasi)\b/i.test(prompt) || fs.existsSync(path.join(appRoot(dir), "package.json"));
+    const required = (motor === "vdj" ? vdjRequired(hasApp) : requiredSkills(jalur)).filter((id) => skills.some((s) => s.id === id));
     const called = new Set(), reads = new Set();
     let child = null, killed = false;
     res.on("close", () => { killed = true; if (child && child.exitCode === null) child.kill(); });
 
     // Satu putaran `claude -p`; mengembalikan teks akhir. Event dialirkan ke klien apa adanya.
     const runOnce = (text) => new Promise((resolve) => {
-      const args = ["-p", "--output-format", "stream-json", "--verbose", "--model", brain.claudeModel, "--effort", brain.effort, "--allowedTools", ...allowedFor(P, dir, grill),
-        "--append-system-prompt", systemPrompt(skills.map((s) => s.id), P, grill, firstBuild, jalur)];
+      const args = ["-p", "--output-format", "stream-json", "--verbose", "--model", brain.claudeModel, "--effort", brain.effort, "--allowedTools", ...allowedFor(P, dir, grill, motor),
+        "--append-system-prompt", systemPrompt(skills.filter((s) => !off.includes(s.id)).map((s) => s.id), P, grill, firstBuild, jalur, motor)];
       if (off.length) args.push("--disallowedTools", ...off.flatMap((id) => [`Skill(${id})`, `Read(.claude/skills/${id}/**)`]));
       if (sessionId) args.push("--resume", sessionId);
       child = spawn(claudeBin(), args, { cwd: process.cwd(), env: cleanEnv(), stdio: ["pipe", "pipe", "pipe"], windowsHide: true });
@@ -855,10 +900,21 @@ export function chatHandler(req, res) {
 
     // Masalah yang ditemukan server setelah satu putaran: [] = bersih.
     const problems = async () => {
-      if (grill || !fs.existsSync(landing)) return [];
-      const touched = fs.statSync(landing).mtimeMs !== mtimeBefore;
+      if (grill || !hasDeliverable()) return [];
+      const touched = stamp() !== mtimeBefore;
       if (!firstBuild && !touched) return [];
       const out = [];
+      if (motor === "vdj") {
+        if (firstBuild) {
+          const miss = required.filter((id) => !called.has(id));
+          if (miss.length) out.push(`Skill belum dipanggil lewat tool Skill: ${miss.join(", ")}. Panggil sekarang, baca isinya, lalu terapkan alurnya.`);
+          out.push(...vdjFileProblems(dir, jalur, true));
+        }
+        if (fs.existsSync(appPkg) && !fs.existsSync(path.join(appOutDir(dir), "index.html"))) out.push(`app/dist belum ada: jalankan npm install lalu npm run build -- --base ./ di ${P}/app/ sampai berhasil.`);
+        const lint = await runVdjLint(vdjTarget(P, dir));
+        if (lint.ok && lint.count) out.push(`lint vdj-ui menemukan ${lint.count} FAIL: ${lint.lines.join(" | ")}`);
+        return out;
+      }
       if (firstBuild) {
         const miss = required.filter((id) => !called.has(id));
         if (miss.length) out.push(`Skill belum dipanggil lewat tool Skill: ${miss.join(", ")}. Panggil sekarang, baca isinya, lalu terapkan yang relevan ke halaman.`);
@@ -880,6 +936,31 @@ export function chatHandler(req, res) {
     if (!r.isError && !killed) {
       const left = await problems();
       if (left.length) r = { ...r, text: `${r.text}\n\nBelum lolos pemeriksaan otomatis setelah 2 putaran perbaikan:\n- ${left.join("\n- ")}` };
+    }
+    // Kritikus independen (vdj-jury) dijalankan SERVER pada jalur penuh/flagship setelah gerbang lolos; satu putaran perbaikan bila skornya rendah.
+    if (!killed && !grill && !r.isError && motor === "vdj" && jalur !== "menengah" && hasDeliverable()) {
+      const critic = async () => {
+        const ev = await collectCriticEvidence(vdjTarget(P, dir), os);
+        if (!ev.ok) { try { fs.rmSync(ev.stage, { recursive: true, force: true }); } catch {} return { ok: false, why: "bukti tidak bisa dikumpulkan (browser Chrome/Edge tidak ditemukan?)" }; }
+        const rep = await runCriticClaude(ev.stage, brain);
+        try { fs.rmSync(ev.stage, { recursive: true, force: true }); } catch {}
+        const parsed = rep.ok ? parseCriticReply(rep.text) : null;
+        return parsed ? { ok: true, parsed } : { ok: false, why: rep.ok ? "balasan kritikus tidak dikenali" : rep.text };
+      };
+      line({ t: "think", text: "Menjalankan kritikus independen (vdj-jury, buta)…" });
+      let c = await critic(), before = null;
+      if (c.ok) {
+        const bad = criticProblems(c.parsed, jalur);
+        if (bad.length && !killed) {
+          before = c.parsed.total;
+          line({ t: "think", text: `Kritikus independen: total ${before}. Satu putaran perbaikan: ${bad.slice(0, 3).join(" || ")}` });
+          r = await runOnce(`KRITIKUS INDEPENDEN (buta, dari tangkapan layar) menilai mockup ini ${before}/10 dan menemukan masalah. Perbaiki yang berdampak terbesar dulu, lalu jalankan lint.mjs sampai 0 FAIL dan LIHAT tangkapannya:\n- ${bad.join(`\n- `)}`);
+          if (!r.isError && !killed) { line({ t: "think", text: "Menilai ulang oleh kritikus independen…" }); const c2 = await critic(); if (c2.ok) c = c2; }
+        }
+        try { const jd = path.join(dir, ".jury", "server"); fs.mkdirSync(jd, { recursive: true }); fs.writeFileSync(path.join(jd, "kartu-skor.md"), criticCard(c.parsed, before)); } catch {}
+        const sc = c.parsed.scores;
+        r = { ...r, text: `${r.text}\n\n**Kritikus independen (server, buta): total ${c.parsed.total}** (Design ${sc.design}, Usability ${sc.usability}, Creativity ${sc.creativity}, Content ${sc.content})${before != null ? `, sebelum perbaikan ${before}` : ""}. Kartu: ${P}/.jury/server/kartu-skor.md` };
+      } else r = { ...r, text: `${r.text}\n\nKritikus independen tidak bisa dijalankan: ${c.why}.` };
     }
     if (!killed && !grill && previewKind(dir) === "app") {
       line({ t: "think", text: "Membangun pratinjau aplikasi (npm run build)…" });

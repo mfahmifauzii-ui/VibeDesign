@@ -1,0 +1,89 @@
+{
+ "n": 28,
+ "calibratedAt": "2026-12-16T07:14:46.406Z",
+ "rates": {
+  "R8-tap-target": 0.75,
+  "R16-console": 0.5,
+  "R6-hero-fold": 0.43,
+  "R10-alt": 0.29,
+  "R10-dead-link": 0.21,
+  "R17-hero-visual": 0.14,
+  "R7-words": 0.14,
+  "R10-fake-proof": 0.14,
+  "R1-eyebrow": 0.11,
+  "R3-emoji": 0.11,
+  "R4-gradient": 0.11,
+  "R5-card-in-card": 0.11,
+  "R14-no-imagery": 0.07,
+  "R11-rut": 0.07,
+  "R2-dot-meta": 0.04,
+  "F7-lang": 0.04
+ },
+ "stats": {
+  "eyebrow": {
+   "p50": 0,
+   "p90": 1,
+   "max": 9
+  },
+  "dotJoin": {
+   "p50": 0,
+   "p90": 0,
+   "max": 12
+  },
+  "nestedCards": {
+   "p50": 0,
+   "p90": 7,
+   "max": 11
+  },
+  "wordsFirstView": {
+   "p50": 76,
+   "p90": 197,
+   "max": 308
+  },
+  "tapSmall": {
+   "p50": 20,
+   "p90": 78,
+   "max": 97
+  },
+  "monoPct": {
+   "p50": 0,
+   "p90": 3,
+   "max": 6
+  },
+  "emoji": {
+   "p50": 0,
+   "p90": 1,
+   "max": 16
+  },
+  "sections": {
+   "p50": 3,
+   "p90": 15,
+   "max": 16
+  },
+  "cardGroups": {
+   "p50": 0,
+   "p90": 2,
+   "max": 6
+  }
+ },
+ "facts": {
+  "heroCentered": 0.25,
+  "heroHasImage": 0.86,
+  "serifHeading": 0.07,
+  "condensedHead": 0,
+  "dark": 0.43,
+  "usesGsap": 0.11,
+  "usesLenis": 0.21,
+  "usesThreeOrCanvas": 0.36,
+  "bigCanvas": 0.29,
+  "reducedMotion": 0.71
+ },
+ "source": "observe.mjs",
+ "thresholds": {
+  "eyebrowFail": 2,
+  "dotFail": 2,
+  "nestedCardsWarn": 8,
+  "wordsWarn": 198,
+  "monoWarn": 0.06
+ }
+}

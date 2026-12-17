@@ -1,0 +1,137 @@
+{
+ "url": "https://stripe.com",
+ "observedAt": "2026-12-16T06:58:48.584Z",
+ "tics": {
+  "upperTracked": 0,
+  "dotJoin": 0,
+  "tinyLabels": 358,
+  "emoji": 0,
+  "purpleBlue": 3,
+  "cardGroups": 4,
+  "monoRatio": 0.03
+ },
+ "floor": {
+  "signature": 0,
+  "h1Bottom": 445,
+  "ctaVisible": true,
+  "wordsFirstView": 109,
+  "nestedCards": 7,
+  "tapSmall": 0,
+  "minLeft": 4,
+  "overflowX": false,
+  "imgNoAlt": 0,
+  "deadLinks": 0,
+  "residue": false,
+  "fakeProof": [],
+  "lang": "en-US"
+ },
+ "shape": {
+  "radius": {
+   "sharp": 63,
+   "small": 88,
+   "medium": 64,
+   "large": 0,
+   "pill": 0
+  },
+  "shadows": 24,
+  "gradients": 28,
+  "purpleBlue": 3,
+  "cardGroups": 4,
+  "cardCount": 19
+ },
+ "type": {
+  "head": "sohne-var",
+  "body": "sourcecodepro",
+  "families": [
+   "sohne-var",
+   "sourcecodepro"
+  ],
+  "sizes": [
+   16,
+   10,
+   26,
+   22
+  ],
+  "centeredRatio": 0.1,
+  "monoRatio": 0.03,
+  "serifHeading": false,
+  "condensedHead": false
+ },
+ "color": {
+  "bg": "#ffffff",
+  "bgs": [
+   [
+    "#ffffff",
+    0.62
+   ],
+   [
+    "#f8fafd",
+    0.15
+   ],
+   [
+    "#e5edf5",
+    0.11
+   ],
+   [
+    "#0d1738",
+    0.1
+   ],
+   [
+    "#3b4766",
+    0.01
+   ]
+  ],
+  "accents": [
+   "#533afd",
+   "#0000ee",
+   "#839bc8"
+  ],
+  "dark": false
+ },
+ "motion": {
+  "ready": "",
+  "glState": "",
+  "bigCanvas": true,
+  "anims": 789,
+  "keyframes": false,
+  "gsap": false,
+  "lenis": false,
+  "three": true,
+  "motionLib": false,
+  "reveal": false,
+  "reducedMotion": true
+ },
+ "sectionCount": 9,
+ "docH": 14906,
+ "hero": {
+  "h1": "Financial infrastructure to grow your revenue. Accept payments, handle business banking,1 ",
+  "h1Size": 48,
+  "h1Align": "start",
+  "h1Upper": false,
+  "image": 1
+ },
+ "imagery": {
+  "imgs": 51,
+  "bgImgs": 1,
+  "svgs": 248,
+  "canvases": 7
+ },
+ "m": {
+  "tapSmall": 97,
+  "overflowX": false
+ },
+ "findings": [
+  {
+   "code": "R4-gradient",
+   "level": "WARN"
+  },
+  {
+   "code": "R5-card-in-card",
+   "level": "WARN"
+  },
+  {
+   "code": "R8-tap-target",
+   "level": "WARN"
+  }
+ ]
+}

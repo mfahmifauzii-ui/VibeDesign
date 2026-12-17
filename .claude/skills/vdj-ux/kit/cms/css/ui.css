@@ -1,0 +1,94 @@
+/* VDJ operate kit styles. Variables from tokens.css only. Density follows the world; layout stays standard. */
+.field{display:grid;gap:var(--space-1)}
+.field label{font-weight:600;font-size:var(--step-m1)}
+.field input,.field select{min-height:44px;padding:0 var(--space-2);border:1.5px solid var(--color-line);border-radius:var(--radius-m);background:var(--color-surface);color:var(--color-ink)}
+.field input[aria-invalid="true"]{border-color:var(--color-danger)}
+.field__error{color:var(--color-danger);font-size:var(--step-m1)}
+.field__hint{color:var(--color-ink-soft);font-size:var(--step-m1)}
+.btn--danger{background:var(--color-danger);color:var(--color-on-danger)}
+.tag{display:inline-flex;align-items:center;min-height:24px;padding:0 var(--space-2);border-radius:var(--radius-s);font-size:var(--step-m1);font-weight:600;background:var(--color-surface-2);color:var(--color-ink)}
+.tag--accent{background:var(--color-accent);color:var(--color-on-accent)}
+.tag--good{background:var(--color-success);color:var(--color-on-success)}
+.tag--bad{background:var(--color-danger);color:var(--color-on-danger)}
+.card{background:var(--color-surface);border:1px solid var(--color-line);border-radius:var(--radius-m);padding:var(--space-4)}
+.card__head{display:flex;justify-content:space-between;align-items:center;margin-bottom:var(--space-3)}
+.card__head h3{font-size:var(--step-1)}
+.skeleton{display:grid;gap:var(--space-2)}
+.skeleton span{display:block;height:20px;border-radius:var(--radius-s);background:linear-gradient(90deg,var(--color-surface-2),var(--color-line),var(--color-surface-2));background-size:200% 100%;animation:vdj-shimmer 1.4s linear infinite}
+@keyframes vdj-shimmer{to{background-position:-200% 0}}
+.table-wrap{overflow-x:auto}
+.table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.table th,.table td{padding:var(--space-2) var(--space-3);border-bottom:1px solid var(--color-line);text-align:left}
+.table th{font-size:var(--step-m1);color:var(--color-ink-soft);font-weight:600}
+.table tbody tr:hover{background:var(--color-surface)}
+.th-btn{all:unset;cursor:pointer;display:inline-flex;min-height:44px;align-items:center}
+.th-btn:focus-visible{outline:2px solid var(--color-accent-ink)}
+.table tbody tr[tabindex]{cursor:pointer}
+.state{padding:var(--space-6);text-align:center;color:var(--color-ink-soft)}
+.state--error{color:var(--color-danger)}
+.tabs__list{display:flex;gap:var(--space-1);border-bottom:1px solid var(--color-line);margin-bottom:var(--space-4)}
+.tabs__list [role=tab]{min-height:44px;padding:0 var(--space-3);border:0;background:none;color:var(--color-ink-soft);cursor:pointer;border-bottom:2px solid transparent}
+.tabs__list [aria-selected=true]{color:var(--color-ink);border-bottom-color:var(--color-accent)}
+.dialog{max-width:min(92vw,520px);border:1px solid var(--color-line);border-radius:var(--radius-m);background:var(--color-ground);color:var(--color-ink);padding:var(--space-5)}
+.dialog::backdrop{background:rgb(0 0 0 / .45)}
+.dialog--danger h3{color:var(--color-danger)}
+.toaster{position:fixed;right:var(--space-4);bottom:var(--space-4);display:grid;gap:var(--space-2);z-index:50}
+.toast{padding:var(--space-3) var(--space-4);border-radius:var(--radius-m);background:var(--color-ink);color:var(--color-ground)}
+.toast--bad{background:var(--color-danger);color:var(--color-on-danger)}
+.list{list-style:none;margin:0;padding:0}
+.list li{padding:var(--space-3) 0;border-bottom:1px solid var(--color-line)}
+/* Shell layout for operate screens. Tokens only. */
+.shell{display:grid;grid-template-columns:240px minmax(0,1fr);min-height:100svh}
+.shell__nav{position:sticky;top:0;align-self:start;height:100svh;display:flex;flex-direction:column;gap:var(--space-5);padding:var(--space-4);background:var(--color-surface);border-right:1px solid var(--color-line)}
+.shell__nav .brand{display:inline-flex;align-items:center;min-height:44px;font-family:var(--font-display);font-size:var(--step-1);color:var(--color-ink);text-decoration:none}
+.shell__nav nav{display:grid;gap:var(--space-1)}
+.shell__nav nav a{display:flex;align-items:center;min-height:44px;padding:0 var(--space-3);border-radius:var(--radius-m);color:var(--color-ink);text-decoration:none}
+.shell__nav nav a[aria-current=page]{background:var(--color-surface-2);font-weight:600}
+.shell__nav nav a:hover{background:var(--color-surface-2)}
+.shell__top{display:flex;align-items:center;justify-content:space-between;gap:var(--space-4);padding:var(--space-4) var(--space-5);border-bottom:1px solid var(--color-line)}
+.shell__top h1{font-size:var(--step-3)}
+.shell__main main{padding:var(--space-5);max-width:var(--container)}
+.form{display:grid;gap:var(--space-4);max-width:420px}
+/* Tambahan kit HTML biasa */
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 var(--space-4);border:0;border-radius:var(--radius-m);background:var(--color-accent);color:var(--color-on-accent);font:inherit;font-weight:600;cursor:pointer}
+.btn--ghost{background:transparent;color:var(--color-ink);border:1.5px solid var(--color-line)}
+.btn[disabled]{opacity:.6;cursor:default}
+.btn:focus-visible,.shell__nav a:focus-visible,[role=tab]:focus-visible,tr[tabindex]:focus-visible{outline:2px solid var(--color-accent-ink);outline-offset:2px}
+.dialog form{display:grid;gap:var(--space-4);margin-top:var(--space-3)}
+.dialog .actions{display:flex;justify-content:flex-end;gap:var(--space-2)}
+.view[hidden]{display:none}
+@media (prefers-reduced-motion:reduce){.skeleton span{animation:none}}
+/* Komponen tambahan: strip angka (4 sel desktop, 2x2 mobile) */
+.stat-strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--space-3)}
+.stat-strip>*{min-width:0}
+/* MOBILE (<=860px): bar atas ringkas + tab bawah, tabel jadi kartu bertumpuk, aksi lebar penuh. Dirancang untuk 390px, bukan menyusut. */
+@media (max-width:860px){
+  .shell{grid-template-columns:1fr;padding-bottom:calc(64px + env(safe-area-inset-bottom))}
+  .shell__nav{position:sticky;top:0;z-index:10;height:56px;flex-direction:row;align-items:center;gap:var(--space-3);padding:0 var(--space-4);border-right:0;border-bottom:1px solid var(--color-line)}
+  .shell__nav .brand{min-height:44px;font-size:var(--step-0)}
+  .shell__nav nav{position:fixed;left:0;right:0;bottom:0;z-index:20;height:calc(64px + env(safe-area-inset-bottom));padding-bottom:env(safe-area-inset-bottom);grid-auto-flow:column;grid-auto-columns:1fr;gap:0;background:var(--color-surface);border-top:1px solid var(--color-line)}
+  .shell__nav nav a{justify-content:center;border-radius:0;padding:0 var(--space-1);min-height:64px;font-size:var(--step-m1);text-align:center}
+  .shell__nav nav a[aria-current=page]{background:transparent;box-shadow:inset 0 -3px 0 var(--color-accent)}
+  .shell__top{flex-direction:column;align-items:stretch;gap:var(--space-3);padding:var(--space-4)}
+  .shell__top h1{font-size:var(--step-2)}
+  .shell__top .btn{width:100%}
+  .shell__main main{padding:var(--space-4)}
+  .card{padding:var(--space-3)}
+  .card__head{flex-wrap:wrap;gap:var(--space-2)}
+  .stat-strip{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .tabs__list{overflow-x:auto;scrollbar-width:none}
+  .tabs__list [role=tab]{white-space:nowrap;flex:none}
+  .dialog{max-width:94vw;width:94vw}
+  .toaster{left:var(--space-3);right:var(--space-3);bottom:calc(72px + env(safe-area-inset-bottom))}
+}
+/* Tabel jadi kartu bertumpuk: sel pertama = judul penuh, sel lain = "label  nilai" sebaris. Butuh data-label (diisi UI.table). */
+@media (max-width:640px){
+  .table-wrap{overflow:visible}
+  .table thead{display:none}
+  .table,.table tbody{display:block}
+  .table tr{display:grid;gap:var(--space-1);padding:var(--space-3) 0;border-bottom:1px solid var(--color-line)}
+  .table td{display:flex;justify-content:space-between;align-items:baseline;gap:var(--space-3);padding:2px 0;border:0;text-align:left!important}
+  .table td::before{content:attr(data-label);color:var(--color-ink-soft);font-size:var(--step-m1);flex:none}
+  .table td:first-child{display:block;font-weight:600}
+  .table td:first-child::before{display:none}
+}

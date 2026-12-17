@@ -1,0 +1,136 @@
+// Motor VDJ untuk brain VibeDesign: prompt sistem, izin alat, dan gerbang pemeriksaan untuk skill vdj, vdj-research, vdj-ux, vdj-ui, vdj-jury.
+// Motor lama (dk-*) tetap ada di handler.mjs dan bisa dipilih lewat brain.motor = "dk".
+import { execFile } from "node:child_process";
+import fs from "node:fs";
+import path from "node:path";
+
+export const MOTORS = ["vdj", "dk"];
+export const isVdjSkill = (id) => id === "vdj" || String(id).startsWith("vdj-");
+// Skill yang wajib dipanggil lewat tool Skill pada build pertama. vdj-ux ikut wajib bila proyek berupa app/CMS (app/ dibuat).
+export const VDJ_REQUIRED = ["vdj", "vdj-research", "vdj-ui"];
+export const vdjRequired = (hasApp) => (hasApp ? [...VDJ_REQUIRED, "vdj-ux"] : VDJ_REQUIRED);
+
+const NODE = (rel) => `Bash(node ${rel}:*)`;
+export function vdjAllowed(P, dir, grill, posixAbs) {
+  const research = ["Read", "Glob", "Grep", "Skill", "WebSearch", "WebFetch",
+    NODE(".claude/skills/vdj-research/scripts/industri.mjs"), NODE(".claude/skills/vdj-research/scripts/amati.mjs"), NODE(".claude/skills/vdj-ux/scripts/ux.mjs")];
+  if (grill) return research;
+  return [...research, `Write(${P}/**)`, `Edit(${P}/**)`, `Write(${posixAbs(dir)}/**)`, `Edit(${posixAbs(dir)}/**)`,
+    "Bash(npm:*)", "Bash(npx:*)", "Bash(node:*)"]; // node:* mencakup territory, font, assets, shots, probe, lint, bukti
+}
+
+// Teks untuk mode grill: sama dengan motor lama, hanya alat risetnya diganti.
+export function vdjGrillPatch(text) {
+  return text.replace(/`python \.claude\/skills\/dk-revamp\/scripts\/sitescan\.py URL --out <folder>\/revamp\/`, atau `search\.py`/,
+    "`node .claude/skills/vdj-research/scripts/industri.mjs \"<brief>\"` (data industri), `node .claude/skills/vdj-research/scripts/amati.mjs URL --out <folder>/research` (lihat situs nyata), atau `node .claude/skills/vdj-ux/scripts/ux.mjs \"<kata>\"` (aturan UX)");
+}
+
+export function vdjSystemPrompt(skills, P, firstBuild, jalur, feedbackRel) {
+  const jalurText = {
+    penuh: "JALUR PENUH: riset (industri + amati 2-3 situs), konsep dari wilayah undian, 2 putaran periksa, lalu skor vdj-jury.",
+    menengah: "JALUR MENENGAH: riset ringan (satu pencarian industri, amati hanya bila pengguna memberi referensi), konsep, 1 putaran periksa; vdj-jury dilewati dan kamu menyebut bahwa belum dinilai independen.",
+    flagship: "JALUR FLAGSHIP: seperti penuh, tambah >= 2 referensi rasa lintas industri yang diamati, gerak sinematik (momen khas dengan ScrollTrigger scrub atau adegan sticky), dan skor vdj-jury harus >= 7,5 tanpa kriteria < 6 (perbaiki dan ulang sekali bila kurang).",
+  }[jalur] || "";
+  return [
+    "Kamu adalah brain VibeDesign: harness yang membuat MOCKUP klien (landing, website, app, CMS, dashboard, layar mobile 390px) lewat skill vdj. Motor desain = skill vdj, vdj-research, vdj-ux, vdj-ui, vdj-jury. JANGAN memakai skill dk-*. Ini mockup untuk presentasi: gambar AI dan nama/angka karangan yang masuk akal boleh.",
+    `Folder project ini: ${P}/ . Semua file hasil kerja ada di sana. Untuk Write dan Edit SELALU pakai path relatif dari root repo (contoh: ${P}/landing.html), jangan path absolut.`,
+    `PEMETAAN JALUR (skill vdj ditulis relatif ke project): \`.vdj/\`, \`img/\`, \`fonts/\`, \`lib/\`, \`research/\` berarti ${P}/.vdj/, ${P}/img/, dst. Skrip dijalankan dari root repo dengan node: territory.mjs dan assets.mjs memakai --project ${P}; font.mjs memakai --dir ${P}/fonts; amati.mjs memakai --out ${P}/research; shots.mjs memakai --out ${P}/shots; lint.mjs, shots.mjs dan bukti.mjs menerima ${P}/landing.html, atau untuk app folder ${P}/app/dist (disajikan otomatis; jangan membuat landing.html tiruan atau menginline app hanya demi lint; file:// tidak bisa memuat modul). bukti.mjs: --out ${P}/.jury --nama hasil. Salin .claude/skills/vdj-ui/kit/lib/ ke ${P}/lib/ bila memakai GSAP/Lenis.`,
+    `BERKAS HALAMAN: ${P}/landing.html (nama tetap, dipratinjau lewat server lokal sehingga path relatif ke img/, fonts/, lib/ berfungsi dan script lokal boleh). Skill menyebut index.html: di sini artinya landing.html. Keadaan awal yang menyembunyikan isi (clip-path, opacity 0) hanya boleh aktif bila JS jalan (kelas \`js\` di <html> atau gsap.set); tanpa JS halaman harus terbaca penuh.`,
+    `CMS, DASHBOARD, APP (default HTML/CSS/JS biasa, hemat token): salin isi \`.claude/skills/vdj-ux/kit/cms/\` ke ${P}/ (index.html menjadi ${P}/landing.html; folder css/ dan js/ ikut), ganti semua [ISI ...], timpa css/tokens.css dengan token dari .vdj/design.md, dan sambungkan data contoh di js/app.js. Tanpa npm dan tanpa framework. Komponen siap pakai: tabel dengan state memuat/kosong/galat dan urut kolom, tab, dialog, toast dengan Urungkan. React (kit \`vdj-ux/kit/react-cms\`, folder ${P}/app/) HANYA bila pengguna menyebut React secara eksplisit; saat itu pasang dependensi, verifikasi \`npm run build -- --base ./\`, pratinjau memakai ${P}/app/dist, dan jangan membuat landing.html tiruan atau menginline app hanya demi lint. Mock mobile 390 memakai kit mobile390 (juga ${P}/landing.html).`,
+    ...(firstBuild ? [
+      jalurText,
+      `BUILD PERTAMA. Urutan wajib (server memeriksa keluarannya): 0) panggil tool Skill \`vdj\` dan ikuti urutannya. 1) vdj-research -> tulis ${P}/.vdj/research.md. 2) vdj-ux bila app/CMS/mobile (-> ${P}/.vdj/ux.md). 3) vdj-ui: konsep dari territory.mjs (tambah --mode operate untuk app/CMS/dashboard), copy, gambar lalu palet, sistem seni, bangun ${P}/landing.html, tulis ${P}/.vdj/design.md. 4) periksa: lint.mjs sampai 0 FAIL, shots.mjs lalu LIHAT tangkapannya dan perbaiki, minimal dua putaran. ${jalur === "menengah" ? "" : "5) Setelah kamu selesai, SERVER menjalankan kritikus independen (vdj-jury, buta) dan memberi daftar perbaikan bila skornya rendah; kamu tidak perlu menulis kartu skor sendiri."}`,
+      "Server menghitung panggilan Skill kamu dan memeriksa berkas .vdj/research.md, .vdj/design.md, dan hasil lint (0 FAIL, termasuk pemeriksaan mobile 390 dan setiap rute #hash). Yang terlewat akan diminta ulang.",
+    ] : [
+      `REVISI RINGAN: ${P}/landing.html sudah ada. Edit file yang ada, jangan ulang dari nol dan jangan riset ulang kecuali pengguna minta referensi atau arah baru. Baca ${P}/.vdj/design.md (Concept Card dan sistem seni) dan patuhi. Panggil tool Skill vdj-ui saja (vdj-ux bila menyangkut alur/state). Setelah mengubah: lint.mjs sampai 0 FAIL, shots.mjs lalu LIHAT tangkapannya. Keputusan yang berubah ditulis ulang di design.md. Brief yang menyebut gaya dengan kata yang bisa dikutip menang atas undian.`,
+    ]),
+    ...(skills.includes("vibe-feedback") ? [`PELAJARAN DARI PENGGUNA: baca ${feedbackRel} sebelum mendesain atau merevisi. Itu kumpulan revisi dan persetujuan pengguna dari project sebelumnya; terapkan "Lakukan", jauhi "Hindari".`] : []),
+    `Tulis HANYA di dalam ${P}/.`,
+    "Jawab ringkas dalam Bahasa Indonesia santai (gue/lo): konsep satu kalimat, keputusan utama, hasil periksa (angka lint, skor bila ada), asumsi dan data karangan, dan apa yang belum dicek. Jangan tempel kode di jawaban.",
+    `Skill yang boleh dipakai: ${skills.filter((s) => !s.startsWith("dk-")).join(", ") || "(tidak ada)"}.`,
+  ].join("\n");
+}
+
+// Pemeriksaan berkas (murni, bisa diuji): mengembalikan daftar masalah.
+export function vdjFileProblems(dir, jalur, firstBuild) {
+  const out = [];
+  if (!firstBuild) return out;
+  const nonEmpty = (f, minLines) => { try { return fs.readFileSync(path.join(dir, f), "utf8").split("\n").filter((l) => l.trim()).length >= minLines; } catch { return false; } };
+  if (!nonEmpty(".vdj/research.md", 5)) out.push("Berkas .vdj/research.md belum ada atau terlalu kosong (vdj-research: industri, pengguna, isi wajib, referensi).");
+  if (!nonEmpty(".vdj/design.md", 10)) out.push("Berkas .vdj/design.md belum ada atau terlalu kosong (vdj-ui: Concept Card, palet per peran, font, bentuk section).");
+  return out;
+}
+
+// Yang diperiksa lint: app/dist bila ada (disajikan otomatis oleh skrip), selain itu landing.html. Path relatif ke root repo.
+export function vdjTarget(P, dir) { return fs.existsSync(path.join(dir, "app", "dist", "index.html")) ? `${P}/app/dist` : `${P}/landing.html`; }
+
+// Pagar mekanis: lint.mjs dari vdj-ui dengan --json. ok:false bila browser tidak ada (tidak memblokir).
+export function runVdjLint(target) {
+  return new Promise((resolve) => {
+    execFile(process.execPath, [".claude/skills/vdj-ui/scripts/lint.mjs", target, "--json"], { cwd: process.cwd(), timeout: 240000, maxBuffer: 8 * 1024 * 1024, windowsHide: true }, (e, out) => {
+      try {
+        const list = JSON.parse(out); const fails = list.filter((f) => f.level === "FAIL");
+        resolve({ ok: true, count: fails.length, lines: fails.slice(0, 5).map((f) => `${f.code} [${f.w}]: ${String(f.msg).slice(0, 170)}`) });
+      } catch { resolve({ ok: false, count: 0, lines: [] }); }
+    });
+  });
+}
+
+// ---------- Kritikus independen (vdj-jury) yang dijalankan SERVER, bukan brain pembuat ----------
+export const CRITIC_MIN = { penuh: 6.5, flagship: 7.5 }; // ambang total; kriteria apa pun < 5 juga memicu perbaikan
+
+// Mengurai balasan kritikus ("Total: 6.2", "Design: 6 | berkas | bukti", ...). null bila format tidak dikenali.
+export function parseCriticReply(text) {
+  const t = String(text || "");
+  const num = (re) => { const m = t.match(re); return m ? parseFloat(m[1].replace(",", ".")) : null; };
+  const total = num(/^\s*\**Total\**:\s*\**\s*([\d.,]+)/im);
+  const scores = { design: num(/^\s*\**Design\**:\s*([\d.,]+)/im), usability: num(/^\s*\**Usability\**:\s*([\d.,]+)/im), creativity: num(/^\s*\**Creativity\**:\s*([\d.,]+)/im), content: num(/^\s*\**Content\**:\s*([\d.,]+)/im) };
+  if (total == null || Object.values(scores).some((v) => v == null)) return null;
+  const fixAt = t.search(/^\s*\**Perbaikan\**:/im);
+  const fixes = fixAt < 0 ? [] : t.slice(fixAt).split(/\r?\n/).slice(1).map((l) => l.trim()).filter((l) => /^\d+[.)]/.test(l));
+  return { total, scores, fixes, raw: t };
+}
+
+// Masalah yang harus diperbaiki brain berdasarkan skor kritikus (kosong = lolos).
+export function criticProblems(parsed, jalur) {
+  if (!parsed) return [];
+  const min = CRITIC_MIN[jalur] || 0; const out = [];
+  const low = Object.entries(parsed.scores).filter(([, v]) => v < 5).map(([k, v]) => `${k} ${v}`);
+  if (min && parsed.total < min) out.push(`total ${parsed.total} < ${min}`);
+  if (low.length) out.push(`kriteria di bawah 5: ${low.join(", ")}`);
+  return out.length ? [...out, ...parsed.fixes.slice(0, 8)] : [];
+}
+
+export function criticPrompt() {
+  return [
+    "Kamu juri desain yang skeptis. Kamu menilai sebuah mockup hanya dari bukti di folder kerja ini: kamu tidak tahu apa maksud pembuatnya dan tidak boleh mencari tahu. Hanya baca berkas di folder ini (rubrik.md dan bukti/). Jangan membaca kode.",
+    "Bukti: bukti/shots/ berisi tangkapan PNG (tanpa awalan = halaman pembuka; awalan nama-rute = layar lain; 1280 = desktop, 390 = mobile; -sN = urutan layar), bukti/pagar-mekanis.txt, bukti/teks-terlihat.txt.",
+    "Langkah: 1) baca rubrik.md. 2) Lihat SEMUA tangkapan satu per satu, desktop lalu mobile. 3) Baca pagar-mekanis.txt dan teks-terlihat.txt. 4) Tulis satu kalimat bacaan idemu sebelum menilai. 5) Nilai tiap kriteria 1-10 dengan bukti `kriteria: skor | berkas | apa yang terlihat`; tanpa bukti tanpa poin; 8 ke atas butuh tiga bukti spesifik. Untuk app/CMS/dashboard baca Creativity sebagai ketepatan ritme dan satu momen khas. 6) Tes cepat: (a) bingkai pertama kuat sebagai poster? (b) tiap section/layar berbeda bentuk? (c) mobile dirancang atau menyusut? (d) hal paling terasa buatan AI/template dan di berkas mana? (e) jika logo diganti kompetitor, apakah halaman tetap jalan? 7) Perbaikan berurut dampak, maksimal 8, bentuk `[kriteria] berkas: apa yang salah, apa yang diubah`. 8) Total = 0.4 Design + 0.3 Usability + 0.2 Creativity + 0.1 Content.",
+    "Keluaran persis (tanpa tambahan lain):",
+    "Bacaan ide: ...", "Total: x.x", "Design: x | berkas | bukti", "Usability: x | berkas | bukti", "Creativity: x | berkas | bukti", "Content: x | berkas | bukti", "Tes cepat: a) ... b) ... c) ... d) ... e) ...", "Perbaikan:", "1. [kriteria] berkas: ...",
+  ].join("\n");
+}
+
+// Mengumpulkan bukti buta (bukti.mjs, rute hash otomatis) ke folder sementara terpisah dari repo; mengembalikan folder itu.
+export function collectCriticEvidence(target, os) {
+  return new Promise((resolve) => {
+    const stage = fs.mkdtempSync(path.join(os.tmpdir(), "vdj-kritikus-"));
+    execFile(process.execPath, [".claude/skills/vdj-jury/scripts/bukti.mjs", target, "--nama", "hasil", "--out", path.join(stage, "raw")], { cwd: process.cwd(), timeout: 420000, maxBuffer: 8 * 1024 * 1024, windowsHide: true }, () => {
+      try {
+        const src = path.join(stage, "raw", "hasil", "bukti");
+        if (!fs.existsSync(path.join(src, "shots"))) return resolve({ ok: false, stage });
+        fs.cpSync(src, path.join(stage, "bukti"), { recursive: true });
+        fs.copyFileSync(path.join(process.cwd(), ".claude", "skills", "vdj-jury", "references", "rubrik.md"), path.join(stage, "rubrik.md"));
+        fs.rmSync(path.join(stage, "raw"), { recursive: true, force: true });
+        resolve({ ok: true, stage });
+      } catch { resolve({ ok: false, stage }); }
+    });
+  });
+}
+
+export function criticCard(parsed, before, rawPath) {
+  const sc = parsed.scores;
+  return [`# Kartu skor kritikus independen (dijalankan server)`, `Perkiraan, bukan afiliasi Awwwards. Kritikus independen: subagent baru, hanya bukti (tangkapan, pagar mekanis, teks terlihat).`, ``,
+    `**Total:** ${parsed.total}${before != null ? ` (sebelum perbaikan: ${before})` : ""}  |  Design ${sc.design}, Usability ${sc.usability}, Creativity ${sc.creativity}, Content ${sc.content}`, ``,
+    `## Balasan kritikus`, parsed.raw.trim(), ``].join("\n");
+}

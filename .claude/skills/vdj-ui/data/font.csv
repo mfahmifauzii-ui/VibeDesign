@@ -1,0 +1,49 @@
+nama,sumber,slug,peran,karakter,cocok_untuk
+Switzer,fontshare,switzer,text|display,Swiss netral mirip Neue Montreal,studio|saas|korporat
+General Sans,fontshare,general-sans,text,sedikit geometris ramah presisi,umum|lokal|jasa
+Satoshi,fontshare,satoshi,text|display,geometris modern sangat populer (pakai dengan alasan),produk|startup
+Supreme,fontshare,supreme,text,x-height tinggi tajam condong teknis,teknologi|app
+Synonym,fontshare,synonym,text,grotesk berkarakter di huruf a g,editorial|kreatif
+Cabinet Grotesk,fontshare,cabinet-grotesk,display,tebal berkarakter untuk judul,merek|lokal|makanan
+Clash Display,fontshare,clash-display,display,tebal kontemporer,merek|kreatif
+Clash Grotesk,fontshare,clash-grotesk,display|text,tebal kontemporer,merek|kreatif
+Panchang,fontshare,panchang,display,ultra lebar arsitektural,teknologi|arsitektur
+Tanker,fontshare,tanker,display,condensed berat gaya poster,acara|olahraga|musik
+Melodrama,fontshare,melodrama,display,condensed kontras tinggi dramatis,fashion|budaya
+Zodiak,fontshare,zodiak,display|text,serif kontemporer tajam miring bagus,editorial|budaya
+Gambetta,fontshare,gambetta,display|text,klasik halus,editorial|hospitality
+Erode,fontshare,erode,display|text,serif lembut kontemporer,wellness|makanan
+Sentient,fontshare,sentient,text|display,serif sastra tenang,penerbit|budaya
+Boska,fontshare,boska,display,serif kontras tinggi dramatis,fashion|kuliner
+Gambarino,fontshare,gambarino,display,serif satu bobot penuh gaya,kuliner|butik
+Azeret Mono,fontshare,azeret-mono,accent,mono geometris presisi,data|teknis
+Inter Tight,google,Inter Tight,text,Inter potongan rapat netral sampai anonim,app|dashboard
+Instrument Sans,google,Instrument Sans,text,agak condensed editorial teknis punya sumbu lebar,studio|produk
+Schibsted Grotesk,google,Schibsted Grotesk,text|display,grotesk koran hangat kokoh,media|lokal
+Host Grotesk,google,Host Grotesk,text,bersih sedikit humanis,umum
+Hanken Grotesk,google,Hanken Grotesk,text,geometris ringan,umum|app
+Mona Sans,google,Mona Sans,display|text,lebar dan bobot variabel,merek|produk
+Geist,google,Geist,text,grotesk bergaya developer,developer|saas
+Familjen Grotesk,google,Familjen Grotesk,text|display,Skandinavia idiosinkratik,kreatif
+Bricolage Grotesque,google,Bricolage Grotesque,display,grotesk ekspresif ukuran optis,merek|kreatif
+Big Shoulders Display,google,Big Shoulders Display,display,condensed industrial banyak bobot,bengkel|olahraga|lokal
+Anton,google,Anton,display,ultra condensed poster (pakai sangat besar),acara|olahraga
+Unbounded,google,Unbounded,display,lebar membulat techno,web3|game
+Syne,google,Syne,display,lebar nyeleneh sekolah seni,kreatif|seni
+Funnel Display,google,Funnel Display,display,grotesk tampilan modern berkarakter,merek|produk
+Archivo,google,Archivo,display|text,lebar variabel 62-125 satu keluarga dua kepribadian,lokal|umum
+Newsreader,google,Newsreader,text|display,ukuran optis editorial,media|penerbit
+Gloock,google,Gloock,display,serif berat kontras tinggi,kuliner|budaya
+Young Serif,google,Young Serif,display,serif lama hangat,kuliner|lokal
+Bodoni Moda,google,Bodoni Moda,display,kontras fashion ukuran optis,fashion|beauty
+Libre Caslon Display,google,Libre Caslon Display,display,anggun seperti buku,butik|budaya
+Hedvig Letters Serif,google,Hedvig Letters Serif,display|text,kontemporer sedikit aneh memorable,kreatif|budaya
+Italiana,google,Italiana,display,kapital tipis fashion,fashion|beauty
+JetBrains Mono,google,JetBrains Mono,accent,mono untuk data dan kode,developer|data
+DM Mono,google,DM Mono,accent,mono lembut,data|teknis
+IBM Plex Mono,google,IBM Plex Mono,accent,mono netral,developer|data
+Fragment Mono,google,Fragment Mono,accent,mono berkarakter,kreatif|teknis
+Martian Mono,google,Martian Mono,accent,mono lebar berkarakter,teknis|produk
+Caveat,google,Caveat,accent,tulisan tangan untuk catatan bermakna,lokal|kreatif
+Nothing You Could Do,google,Nothing You Could Do,accent,tulisan tangan kasual,lokal|kreatif
+Pinyon Script,google,Pinyon Script,accent,skrip formal satu aksen,pernikahan|butik

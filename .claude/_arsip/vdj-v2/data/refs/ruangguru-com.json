@@ -1,0 +1,146 @@
+{
+ "url": "https://www.ruangguru.com",
+ "observedAt": "2026-12-16T07:11:37.961Z",
+ "tics": {
+  "upperTracked": 0,
+  "dotJoin": 0,
+  "tinyLabels": 61,
+  "emoji": 1,
+  "purpleBlue": 9,
+  "cardGroups": 2,
+  "monoRatio": 0
+ },
+ "floor": {
+  "signature": 0,
+  "h1Bottom": 245,
+  "ctaVisible": true,
+  "wordsFirstView": 150,
+  "nestedCards": 7,
+  "tapSmall": 0,
+  "minLeft": 64,
+  "overflowX": false,
+  "imgNoAlt": 0,
+  "deadLinks": 6,
+  "residue": false,
+  "fakeProof": [
+   "4.8/5"
+  ],
+  "lang": "id"
+ },
+ "shape": {
+  "radius": {
+   "sharp": 0,
+   "small": 3,
+   "medium": 38,
+   "large": 12,
+   "pill": 39
+  },
+  "shadows": 30,
+  "gradients": 33,
+  "purpleBlue": 9,
+  "cardGroups": 2,
+  "cardCount": 9
+ },
+ "type": {
+  "head": "inter",
+  "body": "inter",
+  "families": [
+   "inter"
+  ],
+  "sizes": [
+   14,
+   12,
+   16,
+   10
+  ],
+  "centeredRatio": 0.13,
+  "monoRatio": 0,
+  "serifHeading": false,
+  "condensedHead": false
+ },
+ "color": {
+  "bg": "#f2f5fa",
+  "bgs": [
+   [
+    "#f2f5fa",
+    0.82
+   ],
+   [
+    "#0a2540",
+    0.14
+   ],
+   [
+    "#ffffff",
+    0.04
+   ]
+  ],
+  "accents": [
+   "#007bff",
+   "#13939e",
+   "#f26d0f"
+  ],
+  "dark": false
+ },
+ "motion": {
+  "ready": "",
+  "glState": "",
+  "bigCanvas": false,
+  "anims": 37,
+  "keyframes": true,
+  "gsap": false,
+  "lenis": false,
+  "three": false,
+  "motionLib": false,
+  "reveal": false,
+  "reducedMotion": false
+ },
+ "sectionCount": 3,
+ "docH": 5848,
+ "hero": {
+  "h1": "Bimbel Online & Offline Terbesar, Terlengkap, dan Terbukti di Indonesia",
+  "h1Size": 28,
+  "h1Align": "start",
+  "h1Upper": false,
+  "image": 1
+ },
+ "imagery": {
+  "imgs": 204,
+  "bgImgs": 30,
+  "svgs": 0,
+  "canvases": 0
+ },
+ "m": {
+  "tapSmall": 35,
+  "overflowX": false
+ },
+ "findings": [
+  {
+   "code": "R16-console",
+   "level": "FAIL"
+  },
+  {
+   "code": "R3-emoji",
+   "level": "FAIL"
+  },
+  {
+   "code": "R4-gradient",
+   "level": "WARN"
+  },
+  {
+   "code": "R5-card-in-card",
+   "level": "WARN"
+  },
+  {
+   "code": "R8-tap-target",
+   "level": "WARN"
+  },
+  {
+   "code": "R10-dead-link",
+   "level": "WARN"
+  },
+  {
+   "code": "R10-fake-proof",
+   "level": "WARN"
+  }
+ ]
+}

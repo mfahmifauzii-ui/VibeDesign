@@ -1,0 +1,127 @@
+{
+ "url": "https://www.notion.com",
+ "observedAt": "2026-12-16T07:02:18.589Z",
+ "tics": {
+  "upperTracked": 0,
+  "dotJoin": 0,
+  "tinyLabels": 28,
+  "emoji": 0,
+  "purpleBlue": 0,
+  "cardGroups": 0,
+  "monoRatio": 0.02
+ },
+ "floor": {
+  "signature": 0,
+  "h1Bottom": 337,
+  "ctaVisible": true,
+  "wordsFirstView": 57,
+  "nestedCards": 0,
+  "tapSmall": 0,
+  "minLeft": 48,
+  "overflowX": false,
+  "imgNoAlt": 2,
+  "deadLinks": 0,
+  "residue": false,
+  "fakeProof": [],
+  "lang": "en-us"
+ },
+ "shape": {
+  "radius": {
+   "sharp": 0,
+   "small": 0,
+   "medium": 39,
+   "large": 21,
+   "pill": 27
+  },
+  "shadows": 39,
+  "gradients": 10,
+  "purpleBlue": 0,
+  "cardGroups": 0,
+  "cardCount": 0
+ },
+ "type": {
+  "head": "die grotesk",
+  "body": "system-ui",
+  "families": [
+   "system-ui",
+   "die grotesk",
+   "ia writer mono",
+   "-apple-system"
+  ],
+  "sizes": [
+   14,
+   16,
+   12,
+   13
+  ],
+  "centeredRatio": 0.07,
+  "monoRatio": 0.02,
+  "serifHeading": false,
+  "condensedHead": false
+ },
+ "color": {
+  "bg": "#f6f5f4",
+  "bgs": [
+   [
+    "#f6f5f4",
+    0.82
+   ],
+   [
+    "#ffffff",
+    0.18
+   ]
+  ],
+  "accents": [
+   "#c1408a",
+   "#0075de",
+   "#dd5b00"
+  ],
+  "dark": false
+ },
+ "motion": {
+  "ready": "",
+  "glState": "",
+  "bigCanvas": false,
+  "anims": 169,
+  "keyframes": true,
+  "gsap": false,
+  "lenis": false,
+  "three": false,
+  "motionLib": false,
+  "reveal": false,
+  "reducedMotion": true
+ },
+ "sectionCount": 2,
+ "docH": 4751,
+ "hero": {
+  "h1": "A shared brain for your team and agents.",
+  "h1Size": 80,
+  "h1Align": "center",
+  "h1Upper": false,
+  "image": 1
+ },
+ "imagery": {
+  "imgs": 110,
+  "bgImgs": 0,
+  "svgs": 181,
+  "canvases": 0
+ },
+ "m": {
+  "tapSmall": 42,
+  "overflowX": false
+ },
+ "findings": [
+  {
+   "code": "R16-console",
+   "level": "FAIL"
+  },
+  {
+   "code": "R8-tap-target",
+   "level": "WARN"
+  },
+  {
+   "code": "R10-alt",
+   "level": "FAIL"
+  }
+ ]
+}

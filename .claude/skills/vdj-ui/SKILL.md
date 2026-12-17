@@ -1,0 +1,64 @@
+---
+name: vdj-ui
+description: Tampilan UI untuk MOCKUP klien yang harus terlihat dibuat manusia, bukan AI: konsep, copy, gambar dan palet, tipografi, layout, gerak, lalu pemeriksaan dengan mata. Use when designing, building or redesigning a website, landing page, portfolio, showcase, web app, CMS, dashboard or 390px mobile screen mockup. Dipanggil oleh skill vdj setelah vdj-research (dan vdj-ux untuk operate/app). Do NOT trigger for logo-only, slide-only or non-UI coding.
+---
+
+# vdj-ui
+
+Tugas: membuat tampilan yang punya **ide**, bukan sekadar bersih. Kualitas datang dari urutan ini: konsep, copy, gambar, palet, layout, gerak, lalu mata. Daftar larangan hanya pagar, bukan sumber desain.
+
+Ini **mockup untuk klien**: gambar AI dan angka/nama karangan boleh, asal masuk akal dan konsisten. Jangan memakai logo atau nama merek nyata milik pihak lain.
+
+Masukan: `.vdj/research.md` (dari vdj-research), `.vdj/ux.md` (bila operate/app). Keluaran: `.vdj/design.md` (maks 40 baris) dan halaman jadi. Node 22+ dan Chrome/Edge (`VDJ_CHROME` bila tidak terdeteksi). Semua skrip dijalankan dari akar proyek dengan `node .claude/skills/vdj-ui/scripts/<nama>.mjs`.
+
+## Alur (urut, jangan lompat)
+
+1. **Masukan.** Baca `.vdj/research.md`. Tidak ada: tulis 3 baris asumsi (siapa, tugasnya, isi wajib) dan jalan. Mode: `persuade` (landing), `experience` (portofolio, showcase), `operate` (app, CMS, dashboard), `read` (docs, artikel). Mode `operate` dan `read` membaca `references/permukaan.md` dulu.
+2. **Konsep** (persuade, experience). `scripts/territory.mjs --brief "<brief>"` (tambah `--mode operate` untuk app/CMS/dashboard: pola bentuk layar, bukan section landing) menarik 2 dari 5 wilayah ide **dan** satu pola layout (hero + 3 keluarga section wajib) supaya hasil antar-brief tidak seragam. Pola itu wajib dipakai; menyimpang hanya bila isi menuntut, tulis alasannya. Tulis tiga ide satu kalimat: dua dari wilayah undian, satu bebas. Beri tiap ide: jangkar fakta, variabel driver, momen khas, kata kerja gerak, frame yang akan di-screenshot orang. Nilai 1-5 (orisinal, cocok, bisa dikode, portabel: makin rendah makin baik). Pilih satu. Isi **Concept Card** di `.vdj/design.md`. Baca `references/konsep.md`. Uji tukar: ganti subjeknya dengan yang lain; bila ide tetap jalan, itu gaya, bukan konsep. Satu ide boleh sedikit mundur ke gaya bila brief klien menuntutnya; tulis alasannya.
+3. **Copy.** Tulis dulu, sebelum layout: headline, satu kalimat apa produknya, label, mikrokopi, dari jangkar fakta. Baca `references/copy.md`.
+4. **Gambar, lalu palet.** Tulis style bible (cahaya, lensa, palet, grain) ke `.vdj/style.txt`, generate 3 sampai 6 gambar dengan `scripts/assets.mjs` (default 1 step = draf hemat kuota; pakai `--steps 4` setelah komposisi dipilih, `--final` setelah pengguna menyetujui), **lihat tiap gambar**, buang yang salah, potong tulisan ngawai. Turunkan palet dari gambar yang lolos, bukan dari tabel warna. Tanpa foto (operate): palet dari merek atau dari paket industri. Baca `references/gambar.md`.
+5. **Sistem seni** di `.vdj/design.md`: palet per peran (4 sampai 6), font dari `scripts/font.mjs` (cari di `data/font.csv`), skala tipe, grid, ritme spasi, bentuk tiap section (keluarga layout berbeda, tiap keluarga paling banyak sekali), wireframe ASCII, uji genericness: "apakah model generik sampai ke sini?". Baca `references/arah-seni.md`, `tipografi.md`, `layout.md`.
+6. **Bangun.** Layout **statis lengkap dulu** dengan gerak mati. Lalu satu driver, momen khas, intro. Token di `:root`, HTML semantik (siap diekspor). **Keadaan awal yang menyembunyikan isi (clip-path, opacity 0) hanya boleh aktif bila JS jalan**: tambahkan kelas `js` ke `<html>` di awal skrip dan tulis CSS awalnya sebagai `.js .fig{...}`, atau atur lewat `gsap.set`. Tanpa JS (pratinjau tersandbox, crawler, reduced-motion) halaman harus terbaca penuh. Nama berkas halaman `index.html`; di aplikasi VibeDesign memakai `landing.html`. Mobile 390 didesain ulang, bukan dikecilkan. Gunakan `kit/lib` (GSAP, ScrollTrigger, Lenis lokal) dan resep di `kit/resep.md`. Baca `references/gerak.md`.
+7. **Periksa**, minimal dua putaran. `scripts/shots.mjs` (tangkapan per layar), `scripts/lint.mjs` (pagar mekanis; menerima halaman, folder seperti `app/dist`, atau URL), `scripts/probe.mjs` bila ada yang janggal. Baca `references/periksa.md`. Lihat **setiap** tangkapan. Skor sendiri dengan rubrik, perbaiki skor terendah dulu. Pemeriksa terpisah: skill `vdj-jury` bila tersedia.
+
+## Aturan keras
+
+**Hierarki dan layout**
+- Satu titik fokus per layar. Setiap bingkai statis harus terlihat seperti poster; gerak memperkuat komposisi, tidak menyelamatkannya.
+- Bentuk section berbeda dari tetangganya. Dilarang: tiga kartu sama, semua rata tengah, satu container untuk semuanya.
+- Ritme spasi tidak konstan: 3 sampai 4 "suasana" (rapat, normal, lega, layar penuh) dibagikan sengaja.
+- UI tetap (nav, jam, tombol) tidak boleh menimpa isi. Bila menimpa: minggir saat skrol turun, kembali saat skrol naik.
+
+**Tipografi dan warna**
+- Tipe yang bekerja: satu keluarga atau dua yang jelas berbeda, skala dengan lompatan besar, judul tampilan dengan tracking negatif per ukuran.
+- Palet 4 sampai 6 peran, satu aksen dipakai hemat. Teks pada bidang berwarna: turunan warna bidangnya, bukan abu.
+- Jangan: gradien ungu-biru, teks gradien, glassmorphism sebagai satu-satunya ide, eyebrow kapital di tiap heading, nomor 01/02/03 untuk isi yang bukan urutan, label mono di mana-mana, krem + serif + terracotta sebagai refleks. Daftar penuh: `data/tic-ai.csv`.
+
+**Gerak**
+- Satu momen khas yang dikerjakan matang, bukan efek di semua tempat. Satu animator per elemen. Hanya `transform`, `opacity`, `clip-path`.
+- Satu jam: ticker GSAP. Jangan `addEventListener('scroll')` atau loop `requestAnimationFrame` sendiri.
+- `prefers-reduced-motion`: tanpa smooth scroll, tanpa scrub, semua isi terlihat penuh.
+- Sistem yang membawa konsep punya keadaan diam (bernapas pelan) kecuali konsepnya memang tenang.
+
+**Pemakaian**
+- Tombol utama dan target sentuh minimal 44px. Fokus terlihat. Alt untuk setiap gambar bermakna.
+- Operate: state nyata (memuat, kosong, galat, sukses), satu aksi utama per layar.
+
+**Yang dilarang dikerjakan di sini:** menyalin kode dari referensi lain tanpa memahami, menulis ulang fondasi tiap kali (pakai kit), membaca lebih dari tangkapan yang perlu.
+
+## Peta referensi (baca sesuai langkah, bukan semuanya)
+
+| File | Langkah |
+|---|---|
+| `references/konsep.md` | 2 |
+| `references/copy.md` | 3 |
+| `references/gambar.md` | 4 |
+| `references/arah-seni.md`, `tipografi.md`, `layout.md` | 5 |
+| `references/gerak.md`, `kit/resep.md` | 6 |
+| `references/periksa.md` | 7 |
+| `references/permukaan.md` | 1 (operate, read, mobile) |
+| `data/wilayah-konsep.csv`, `font.csv`, `pasangan-font.csv`, `tic-ai.csv` | dipakai skrip |
+
+## Atribusi
+
+Alur konsep, arah seni, tipografi, layout dan gerak disarikan dari skill `awwwards` dan `jury` oleh juliobsz (MIT), dan rubrik dari beberapa skill anti-slop lain (lihat `THIRD_PARTY_NOTICES.md`).

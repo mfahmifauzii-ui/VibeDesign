@@ -1,0 +1,112 @@
+{
+ "url": "https://basecamp.com",
+ "observedAt": "2026-12-16T07:04:24.625Z",
+ "tics": {
+  "upperTracked": 0,
+  "dotJoin": 0,
+  "tinyLabels": 15,
+  "emoji": 0,
+  "purpleBlue": 0,
+  "cardGroups": 0,
+  "monoRatio": 0
+ },
+ "floor": {
+  "signature": 0,
+  "h1Bottom": 330,
+  "ctaVisible": false,
+  "wordsFirstView": 189,
+  "nestedCards": 0,
+  "tapSmall": 0,
+  "minLeft": 15,
+  "overflowX": false,
+  "imgNoAlt": 0,
+  "deadLinks": 0,
+  "residue": false,
+  "fakeProof": [],
+  "lang": "en"
+ },
+ "shape": {
+  "radius": {
+   "sharp": 141,
+   "small": 0,
+   "medium": 4,
+   "large": 0,
+   "pill": 18
+  },
+  "shadows": 159,
+  "gradients": 69,
+  "purpleBlue": 0,
+  "cardGroups": 0,
+  "cardCount": 0
+ },
+ "type": {
+  "head": "graphik",
+  "body": "monaspace",
+  "families": [
+   "graphik",
+   "monaspace"
+  ],
+  "sizes": [
+   14,
+   17,
+   15,
+   20
+  ],
+  "centeredRatio": 0.65,
+  "monoRatio": 0,
+  "serifHeading": false,
+  "condensedHead": false
+ },
+ "color": {
+  "bg": "#ffffff",
+  "bgs": [],
+  "accents": [],
+  "dark": false
+ },
+ "motion": {
+  "ready": "",
+  "glState": "",
+  "bigCanvas": true,
+  "anims": 299,
+  "keyframes": true,
+  "gsap": false,
+  "lenis": false,
+  "three": true,
+  "motionLib": false,
+  "reveal": false,
+  "reducedMotion": true
+ },
+ "sectionCount": 16,
+ "docH": 8396,
+ "hero": {
+  "h1": "Manage any project, coordinate every team. Master your company with Basecamp.",
+  "h1Size": 44.2562,
+  "h1Align": "center",
+  "h1Upper": false,
+  "image": 1
+ },
+ "imagery": {
+  "imgs": 133,
+  "bgImgs": 15,
+  "svgs": 7,
+  "canvases": 1
+ },
+ "m": {
+  "tapSmall": 53,
+  "overflowX": false
+ },
+ "findings": [
+  {
+   "code": "R6-hero-fold",
+   "level": "WARN"
+  },
+  {
+   "code": "R7-words",
+   "level": "WARN"
+  },
+  {
+   "code": "R8-tap-target",
+   "level": "WARN"
+  }
+ ]
+}

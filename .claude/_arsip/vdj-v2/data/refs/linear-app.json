@@ -1,0 +1,129 @@
+{
+ "url": "https://linear.app",
+ "observedAt": "2026-12-16T06:59:13.920Z",
+ "tics": {
+  "upperTracked": 0,
+  "dotJoin": 0,
+  "tinyLabels": 109,
+  "emoji": 0,
+  "purpleBlue": 0,
+  "cardGroups": 1,
+  "monoRatio": 0.01
+ },
+ "floor": {
+  "signature": 0,
+  "h1Bottom": 385,
+  "ctaVisible": true,
+  "wordsFirstView": 76,
+  "nestedCards": 6,
+  "tapSmall": 0,
+  "minLeft": 0,
+  "overflowX": false,
+  "imgNoAlt": 0,
+  "deadLinks": 0,
+  "residue": false,
+  "fakeProof": [],
+  "lang": "en"
+ },
+ "shape": {
+  "radius": {
+   "sharp": 9,
+   "small": 0,
+   "medium": 9,
+   "large": 3,
+   "pill": 24
+  },
+  "shadows": 18,
+  "gradients": 3,
+  "purpleBlue": 0,
+  "cardGroups": 1,
+  "cardCount": 4
+ },
+ "type": {
+  "head": "inter variable",
+  "body": "berkeley mono",
+  "families": [
+   "inter variable",
+   "berkeley mono"
+  ],
+  "sizes": [
+   18,
+   14,
+   32,
+   15
+  ],
+  "centeredRatio": 0.05,
+  "monoRatio": 0.01,
+  "serifHeading": false,
+  "condensedHead": false
+ },
+ "color": {
+  "bg": "#08090a",
+  "bgs": [
+   [
+    "#08090a",
+    0.55
+   ],
+   [
+    "#ffffff",
+    0.27
+   ],
+   [
+    "#090a0b",
+    0.05
+   ],
+   [
+    "#101112",
+    0.05
+   ],
+   [
+    "#0f1011",
+    0.04
+   ]
+  ],
+  "accents": [
+   "#5e6ad2",
+   "#e4f222",
+   "#828fff"
+  ],
+  "dark": true
+ },
+ "motion": {
+  "ready": "",
+  "glState": "",
+  "bigCanvas": false,
+  "anims": 171,
+  "keyframes": true,
+  "gsap": false,
+  "lenis": false,
+  "three": false,
+  "motionLib": false,
+  "reveal": false,
+  "reducedMotion": true
+ },
+ "sectionCount": 2,
+ "docH": 8731,
+ "hero": {
+  "h1": "Where your teams plan, build, and review software",
+  "h1Size": 44,
+  "h1Align": "start",
+  "h1Upper": false,
+  "image": 1
+ },
+ "imagery": {
+  "imgs": 12,
+  "bgImgs": 1,
+  "svgs": 123,
+  "canvases": 0
+ },
+ "m": {
+  "tapSmall": 43,
+  "overflowX": false
+ },
+ "findings": [
+  {
+   "code": "R8-tap-target",
+   "level": "WARN"
+  }
+ ]
+}

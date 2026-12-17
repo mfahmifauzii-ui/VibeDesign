@@ -2,7 +2,7 @@ import React, { useEffect, useMemo, useRef, useState } from "react";
 import { Md, Steps, Step } from "./Chat";
 import Home from "./Home";
 import AskQuestion, { AskQuestionSpec, AskAnswer, extractAsk, summarize } from "./AskQuestion";
-import SettingsPanel, { BrainView, CLAUDE_MODELS, JALUR_HINT } from "./SettingsPanel";
+import SettingsPanel, { BrainView, CLAUDE_MODELS, JALUR_HINT, MOTOR_HINT } from "./SettingsPanel";
 import { fileToB64, MAX_UPLOAD, safeName } from "./upload";
 import { FolderOpen, Search, Settings, Send, Monitor, Smartphone, ExternalLink, Download, Check, X, FileText, Folder, ChevronDown, Eye, Globe, Zap, BookOpen, Terminal, CircleDot, Lock, Copy, Sparkles, Code2, Palette, Type, LayoutTemplate, ShieldCheck, Layers, Sun, Moon, Plus, Mic, Square, Play, Trash2, RotateCcw, History, Volume2 } from "lucide-react";
 type Skill = { id:string; name:string; version:string; source:string; on:boolean; core:boolean; description:string; removable:boolean; stats:{file:string; rows:number}[] };
@@ -16,6 +16,7 @@ const EFFORT_HINT: Record<string,string> = { low:"Cepat dan hemat", medium:"Seim
 const SLASH_COMMANDS = [
   { name:"model", desc:"Ganti model Claude" },
   { name:"effort", desc:"Ganti tingkat effort/berpikir" },
+  { name:"motor", desc:"Motor desain: vdj (default) atau dk (motor lama)" },
   { name:"jalur", desc:"Jalur build: penuh, menengah (riset ringan), atau flagship (sinematik)" },
   { name:"new", desc:"Mulai sesi baru (lupakan konteks chat)" },
   { name:"usage", desc:"Pemakaian token & biaya (hari ini, 7 hari, 30 hari)" },
@@ -70,7 +71,7 @@ function Workspace({projectId, onHome}:{projectId:string; onHome:()=>void}){
   // Stop: memutus stream /api/chat; server mendeteksi koneksi tertutup lalu mematikan proses claude.
   function stopBrain(){ abortRef.current?.abort(); }
   async function loadBrain(){ try{ setBrain(await api("brain.get",{})); }catch{} }
-  async function applyBrain(patch:{model?:string; effort?:string; jalur?:string}, okMsg?:string){
+  async function applyBrain(patch:{model?:string; effort?:string; jalur?:string; motor?:string}, okMsg?:string){
     try{ const v:BrainView = await api("brain.set",patch); setBrain(v); showToast(okMsg || `Brain: ${modelLabel(v.model)} • effort ${v.effort} • jalur ${v.jalur||"penuh"}`); return true; }
     catch(e:any){ showToast(e.message); return false; }
   }
@@ -92,6 +93,9 @@ function Workspace({projectId, onHome}:{projectId:string; onHome:()=>void}){
     if(hasArg && cmd==="effort"){
       return (brain?.efforts||["low","medium","high","xhigh","max"]).filter(e=>!arg||e.startsWith(arg)).map(e=>({ key:e, title:e, desc:EFFORT_HINT[e]||"", active: brain?.effort===e, run:()=>{ done(); applyBrain({effort:e}); } }));
     }
+    if(hasArg && cmd==="motor"){
+      return (brain?.motors||["vdj","dk"]).filter(m=>!arg||m.startsWith(arg)).map(m=>({ key:m, title:m, desc:MOTOR_HINT[m]||"", active:(brain?.motor||"vdj")===m, run:()=>{ done(); applyBrain({motor:m}); } }));
+    }
     if(hasArg && cmd==="jalur"){
       return (brain?.jalurs||["penuh","menengah","flagship"]).filter(j=>!arg||j.startsWith(arg)).map(j=>({ key:j, title:j, desc:JALUR_HINT[j]||"", active: (brain?.jalur||"penuh")===j, run:()=>{ done(); applyBrain({jalur:j}); } }));
     }
@@ -99,6 +103,7 @@ function Workspace({projectId, onHome}:{projectId:string; onHome:()=>void}){
     return SLASH_COMMANDS.filter(c=>c.name.startsWith(cmd)).map(c=>({ key:c.name, title:`/${c.name}`, desc:c.desc, run:()=>{
       if(c.name==="model"){ setInput("/model "); setSlashIdx(0); }
       else if(c.name==="effort"){ setInput("/effort "); setSlashIdx(0); }
+      else if(c.name==="motor"){ setInput("/motor "); setSlashIdx(0); }
       else if(c.name==="jalur"){ setInput("/jalur "); setSlashIdx(0); }
       else { done(); runSlash(`/${c.name}`); }
     } }));
@@ -106,7 +111,7 @@ function Workspace({projectId, onHome}:{projectId:string; onHome:()=>void}){
   async function runSlash(text:string){
     const [cmd, ...rest] = text.slice(1).trim().split(/\s+/); const arg = rest.join(" ");
     if(cmd==="new"){ resetNext.current = true; showToast("Sesi baru. Prompt berikutnya mulai tanpa konteks lama."); return; }
-    if(cmd==="help"){ const now=nowTime(); setMessages(prev=>[...prev,{id:`h-${Date.now()}`, role:"ai", time:now, text:"Perintah: /model [nama], /effort [low|medium|high|xhigh|max], /jalur [penuh|menengah|flagship], /new, /usage, /help. Ketik / untuk daftar pilihan."}]); return; }
+    if(cmd==="help"){ const now=nowTime(); setMessages(prev=>[...prev,{id:`h-${Date.now()}`, role:"ai", time:now, text:"Perintah: /model [nama], /effort [low|medium|high|xhigh|max], /motor [vdj|dk], /jalur [penuh|menengah|flagship], /new, /usage, /help. Ketik / untuk daftar pilihan."}]); return; }
     if(cmd==="usage"){
       let text:string;
       try{
@@ -130,8 +135,9 @@ function Workspace({projectId, onHome}:{projectId:string; onHome:()=>void}){
     }
     if(cmd==="model" && arg){ await applyBrain({model:arg}); return; }
     if(cmd==="effort" && arg){ await applyBrain({effort:arg.toLowerCase()}); return; }
+    if(cmd==="motor" && arg){ await applyBrain({motor:arg.toLowerCase()}); return; }
     if(cmd==="jalur" && arg){ await applyBrain({jalur:arg.toLowerCase()}); return; }
-    if(cmd==="model" || cmd==="effort" || cmd==="jalur"){ setInput(`/${cmd} `); return; }
+    if(cmd==="model" || cmd==="effort" || cmd==="jalur" || cmd==="motor"){ setInput(`/${cmd} `); return; }
     showToast(`Perintah /${cmd} tidak dikenal. Ketik /help.`);
   }
   async function checkClaude(){ try{ const r = await api("claude.status",{}); setClaude(r); return r; }catch{ setClaude({loggedIn:false, error:"Server tidak merespons"}); return null; } }
@@ -510,7 +516,7 @@ function Workspace({projectId, onHome}:{projectId:string; onHome:()=>void}){
           <div className="px-3 py-3 border-b border-[var(--border)] flex items-center gap-2"><Eye size={15} className="text-[var(--accent)]"/><h2 className="text-[13px] font-bold">Preview • landing.html</h2><div className="ml-auto flex gap-1"><button onClick={()=>setDevice("desktop")} className={`btn btn-sm ${device==="desktop"?"btn-active":"btn-ghost"}`}><Monitor size={13}/>Desktop</button><button onClick={()=>setDevice("mobile")} className={`btn btn-sm ${device==="mobile"?"btn-active":"btn-ghost"}`}><Smartphone size={13}/>Mobile</button></div></div>
           <div className="p-3 flex-1 min-h-0 overflow-y-auto">
             <div className={`preview-frame ${device==="mobile"?"max-w-[300px] mx-auto":""}`}>
-              {!previewHtml && !previewUrl && <div className="p-6"><h3 className="text-[22px] font-bold">Belum ada preview</h3><p className="text-[13px] mt-2 text-[var(--muted)]">Kirim prompt di chat. Brain membuat landing.html lewat skill dk-*, atau aplikasi React di app/.</p></div>}
+              {!previewHtml && !previewUrl && <div className="p-6"><h3 className="text-[22px] font-bold">Belum ada preview</h3><p className="text-[13px] mt-2 text-[var(--muted)]">Kirim prompt di chat. Brain membuat landing.html lewat skill vdj (atau dk-* bila motor lama), atau aplikasi React di app/.</p></div>}
               {previewHtml && <iframe title="Preview landing.html" sandbox="" srcDoc={previewHtml} className="block w-full bg-white" style={{height:520, border:0}} />}
               {previewUrl && <iframe title="Preview aplikasi" src={previewUrl} className="block w-full bg-white" style={{height:520, border:0}} />}
             </div>

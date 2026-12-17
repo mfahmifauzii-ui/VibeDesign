@@ -1,0 +1,126 @@
+{
+ "url": "https://www.airbnb.com",
+ "observedAt": "2026-12-16T07:03:42.056Z",
+ "tics": {
+  "upperTracked": 0,
+  "dotJoin": 0,
+  "tinyLabels": 3,
+  "emoji": 0,
+  "purpleBlue": 0,
+  "cardGroups": 0,
+  "monoRatio": 0
+ },
+ "floor": {
+  "signature": 0,
+  "h1Bottom": 1,
+  "ctaVisible": true,
+  "wordsFirstView": 143,
+  "nestedCards": 2,
+  "tapSmall": 0,
+  "minLeft": 16,
+  "overflowX": false,
+  "imgNoAlt": 1,
+  "deadLinks": 0,
+  "residue": false,
+  "fakeProof": [],
+  "lang": "en"
+ },
+ "shape": {
+  "radius": {
+   "sharp": 0,
+   "small": 0,
+   "medium": 0,
+   "large": 1,
+   "pill": 6
+  },
+  "shadows": 2,
+  "gradients": 3,
+  "purpleBlue": 0,
+  "cardGroups": 0,
+  "cardCount": 0
+ },
+ "type": {
+  "head": "airbnb cereal vf",
+  "body": "airbnb cereal vf",
+  "families": [
+   "airbnb cereal vf"
+  ],
+  "sizes": [
+   14,
+   16,
+   22,
+   26
+  ],
+  "centeredRatio": 0.18,
+  "monoRatio": 0,
+  "serifHeading": false,
+  "condensedHead": false
+ },
+ "color": {
+  "bg": "#f7f7f7",
+  "bgs": [
+   [
+    "#f7f7f7",
+    0.52
+   ],
+   [
+    "#000000",
+    0.39
+   ],
+   [
+    "#ffffff",
+    0.08
+   ]
+  ],
+  "accents": [
+   "#ff385c"
+  ],
+  "dark": false
+ },
+ "motion": {
+  "ready": "",
+  "glState": "",
+  "bigCanvas": false,
+  "anims": 106,
+  "keyframes": true,
+  "gsap": false,
+  "lenis": false,
+  "three": false,
+  "motionLib": false,
+  "reveal": false,
+  "reducedMotion": true
+ },
+ "sectionCount": 0,
+ "docH": 800,
+ "hero": {
+  "h1": "Airbnb homepage",
+  "h1Size": 28,
+  "h1Align": "start",
+  "h1Upper": false,
+  "image": 0
+ },
+ "imagery": {
+  "imgs": 1,
+  "bgImgs": 0,
+  "svgs": 12,
+  "canvases": 5
+ },
+ "m": {
+  "tapSmall": 43,
+  "overflowX": false
+ },
+ "findings": [
+  {
+   "code": "R8-tap-target",
+   "level": "WARN"
+  },
+  {
+   "code": "R10-alt",
+   "level": "FAIL"
+  },
+  {
+   "code": "R17-hero-visual",
+   "level": "WARN"
+  }
+ ]
+}

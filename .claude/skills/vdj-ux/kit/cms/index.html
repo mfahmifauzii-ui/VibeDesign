@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[ISI nama produk]</title>
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/ui.css">
+</head>
+<body>
+<div class="shell">
+  <aside class="shell__nav" aria-label="Navigasi utama">
+    <a class="brand" href="#daftar">[ISI nama produk]</a>
+    <nav><a href="#daftar" aria-current="page">[ISI menu 1]</a><a href="#pengaturan">[ISI menu 2]</a></nav>
+  </aside>
+  <div class="shell__main">
+    <header class="shell__top"><h1>[ISI judul layar]</h1><button class="btn" id="aksi-utama" type="button">[ISI aksi utama]</button></header>
+    <main>
+      <section class="view" id="view-daftar" aria-label="[ISI nama layar]">
+        <div id="tabs" class="tabs">
+          <div role="tablist" class="tabs__list">
+            <button role="tab" id="t-a" data-id="a" aria-controls="p-a" type="button">[ISI tab 1]</button>
+            <button role="tab" id="t-b" data-id="b" aria-controls="p-b" type="button">[ISI tab 2]</button>
+          </div>
+          <div role="tabpanel" id="p-a" aria-labelledby="t-a">
+            <section class="card"><header class="card__head"><h3>[ISI judul kartu]</h3><button class="btn btn--ghost" id="muat-ulang" type="button">Muat ulang</button></header><div id="tabel"></div></section>
+          </div>
+          <div role="tabpanel" id="p-b" aria-labelledby="t-b" hidden><p class="state">[ISI layar tab 2]</p></div>
+        </div>
+      </section>
+      <section class="view" id="view-pengaturan" hidden aria-label="[ISI nama layar 2]"><p class="state">[ISI layar 2]</p></section>
+    </main>
+  </div>
+</div>
+<dialog class="dialog" id="dlg-baru" aria-labelledby="dlg-judul">
+  <h3 id="dlg-judul">[ISI judul dialog]</h3>
+  <form id="form-baru">
+    <div class="field"><label for="f-nama">[ISI label]</label><input id="f-nama" required></div>
+    <div class="actions"><button class="btn btn--ghost" type="button" id="dlg-batal">Batal</button><button class="btn" type="submit">Simpan</button></div>
+  </form>
+</dialog>
+<div class="toaster" aria-live="polite"></div>
+<script src="js/ui.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

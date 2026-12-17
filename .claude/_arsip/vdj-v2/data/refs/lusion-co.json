@@ -1,0 +1,126 @@
+{
+ "url": "https://lusion.co",
+ "observedAt": "2026-12-16T07:07:43.510Z",
+ "tics": {
+  "upperTracked": 0,
+  "dotJoin": 12,
+  "tinyLabels": 9,
+  "emoji": 1,
+  "purpleBlue": 0,
+  "cardGroups": 0,
+  "monoRatio": 0
+ },
+ "floor": {
+  "signature": 0,
+  "h1Bottom": 156,
+  "ctaVisible": true,
+  "wordsFirstView": 36,
+  "nestedCards": 5,
+  "tapSmall": 0,
+  "minLeft": 57,
+  "overflowX": false,
+  "imgNoAlt": 0,
+  "deadLinks": 0,
+  "residue": false,
+  "fakeProof": [],
+  "lang": "en"
+ },
+ "shape": {
+  "radius": {
+   "sharp": 0,
+   "small": 0,
+   "medium": 3,
+   "large": 2,
+   "pill": 11
+  },
+  "shadows": 3,
+  "gradients": 1,
+  "purpleBlue": 0,
+  "cardGroups": 0,
+  "cardCount": 0
+ },
+ "type": {
+  "head": "aeonik",
+  "body": "aeonik",
+  "families": [
+   "aeonik"
+  ],
+  "sizes": [
+   12,
+   21,
+   19,
+   14
+  ],
+  "centeredRatio": 0.07,
+  "monoRatio": 0,
+  "serifHeading": false,
+  "condensedHead": false
+ },
+ "color": {
+  "bg": "#ffffff",
+  "bgs": [
+   [
+    "#ffffff",
+    0.72
+   ],
+   [
+    "#121416",
+    0.28
+   ]
+  ],
+  "accents": [
+   "#1a2ffb"
+  ],
+  "dark": false
+ },
+ "motion": {
+  "ready": "",
+  "glState": "",
+  "bigCanvas": true,
+  "anims": 64,
+  "keyframes": true,
+  "gsap": false,
+  "lenis": false,
+  "three": true,
+  "motionLib": false,
+  "reveal": false,
+  "reducedMotion": false
+ },
+ "sectionCount": 5,
+ "docH": 800,
+ "hero": {
+  "h1": "We create 3D visual storytelling and interactive web experiences that help brands stand ou",
+  "h1Size": 32,
+  "h1Align": "start",
+  "h1Upper": false,
+  "image": 1
+ },
+ "imagery": {
+  "imgs": 0,
+  "bgImgs": 16,
+  "svgs": 32,
+  "canvases": 3
+ },
+ "m": {
+  "tapSmall": 1,
+  "overflowX": false
+ },
+ "findings": [
+  {
+   "code": "R16-console",
+   "level": "FAIL"
+  },
+  {
+   "code": "R2-dot-meta",
+   "level": "FAIL"
+  },
+  {
+   "code": "R3-emoji",
+   "level": "FAIL"
+  },
+  {
+   "code": "R8-tap-target",
+   "level": "WARN"
+  }
+ ]
+}

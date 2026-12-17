@@ -1,0 +1,14 @@
+/* Token dasar NETRAL agar kit bisa jalan sendiri. vdj-ui menimpa nilai ini dengan token dari .vdj/design.md
+   (warna dari merek atau paket industri, font dari font.csv). Jangan memakai nilai ini apa adanya untuk hasil akhir. */
+:root{
+  --color-ground:#f6f6f4; --color-surface:#ffffff; --color-surface-2:#ecece8; --color-ink:#16181a; --color-ink-soft:#5a5f63; --color-line:#d9d9d4;
+  --color-accent:#1f5eff; --color-accent-ink:#1646c4; --color-on-accent:#ffffff;
+  --color-danger:#c4281c; --color-on-danger:#ffffff; --color-success:#1a7f4b; --color-on-success:#ffffff;
+  --font-display:system-ui,-apple-system,"Segoe UI",sans-serif; --font-body:system-ui,-apple-system,"Segoe UI",sans-serif;
+  --weight-display:700; --weight-strong:600;
+  --space-1:4px; --space-2:8px; --space-3:12px; --space-4:16px; --space-5:24px; --space-6:32px; --space-8:56px;
+  --radius-s:6px; --radius-m:10px; --radius-l:16px;
+  --step-m1:.8125rem; --step-0:1rem; --step-1:1.25rem; --step-2:1.5rem; --step-3:2rem; --step-4:2.75rem; --step-6:4.5rem;
+  --dur-1:120ms; --dur-2:200ms; --dur-3:320ms; --ease-out:cubic-bezier(.22,1,.36,1);
+  --container:1200px; --gutter:clamp(16px,3vw,40px);
+}

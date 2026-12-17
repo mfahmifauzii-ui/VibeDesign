@@ -19,7 +19,7 @@ fs.writeFileSync(path.join(WS, "design-system", "lama", "tokens.css"), ":root{--
 fs.writeFileSync(path.join(WS, "design-system", "lama", "MASTER.md"), "- Project: Kopi Lama\n");
 fs.writeFileSync(path.join(WS, ".harness", "records.json"), JSON.stringify({ "designharness-messages": [{ id: "r1", value: { id: "m1", text: "halo lama" } }], "designharness-settings": [{ id: "r2", value: { key: "theme" } }] }));
 
-const { handler, chatHandler, parseFeedbackReply, systemPrompt, allowedFor, REQUIRED_SKILLS, REQUIRED_SKILLS_MENENGAH, requiredReads, runScan } = await import("./handler.mjs");
+const { handler, chatHandler, parseFeedbackReply, systemPrompt, allowedFor, REQUIRED_SKILLS, REQUIRED_SKILLS_MENENGAH, requiredReads, runScan, vdjRequired, vdjFileProblems, previewHandler, vdjTarget, parseCriticReply, criticProblems } = await import("./handler.mjs");
 const act = (action, args = {}) => new Promise((resolve) => {
   const req = { method: "POST", headers: { host: "x" }, on(e, f) { if (e === "data") f(JSON.stringify({ action, args })); if (e === "end") f(); } };
   handler(req, { setHeader() {}, end(b) { resolve(JSON.parse(b)); } });
@@ -186,5 +186,62 @@ const mj = msc.lines.join(" ");
 assert.ok(!mj.includes("HF12"), `jalur menengah masih menuntut riset penuh: ${mj}`);
 for (const c of ["HF9", "HF11"]) assert.ok(mj.includes(c), `jalur menengah melonggarkan ${c}`);
 
+// --- motor vdj: brain, prompt, izin alat, gerbang berkas, pratinjau situs
+assert.equal((await act("brain.get")).data.motor, "vdj", "motor default harus vdj");
+assert.match((await act("brain.set", { motor: "xyz" })).error, /Motor/);
+assert.equal((await act("brain.set", { motor: "dk" })).data.motor, "dk");
+assert.equal((await act("brain.set", { motor: "vdj" })).data.motor, "vdj");
+assert.match((await act("skills.toggle", { id: "vdj-ui", on: false })).error, /selalu aktif/, "skill vdj harus inti");
+const vs = ["vdj", "vdj-research", "vdj-ux", "vdj-ui", "vdj-jury"];
+const vfull = systemPrompt(vs, "workspace/p", false, true, "penuh", "vdj");
+assert.ok(vfull.includes("vdj-research") && vfull.includes("landing.html") && vfull.includes("lint.mjs") && vfull.includes("kritikus independen"), "prompt vdj penuh kurang langkah");
+assert.ok(!vfull.includes("scan.py") && !vfull.includes("MASTER.md") && !vfull.includes("search.py"), "prompt vdj masih menyebut gerbang dk");
+const vmid = systemPrompt(vs, "workspace/p", false, true, "menengah", "vdj");
+assert.ok(vmid.includes("JALUR MENENGAH") && !vmid.includes("SERVER menjalankan kritikus"), "jalur menengah vdj harus melewati juri");
+assert.ok(systemPrompt(vs, "workspace/p", false, false, "penuh", "vdj").includes("REVISI RINGAN") && systemPrompt(vs, "workspace/p", false, false, "penuh", "vdj").includes(".vdj/design.md"));
+assert.ok(systemPrompt(vs, "workspace/p", false, true, "flagship", "vdj").includes("JALUR FLAGSHIP"));
+const vg = systemPrompt(vs, "workspace/p", true, true, "penuh", "vdj");
+assert.ok(vg.includes("industri.mjs") && !vg.includes("sitescan.py URL"), "grill vdj harus memakai alat riset vdj");
+const va = allowedFor("workspace/p", path.join(WS, "p"), false, "vdj"), vga = allowedFor("workspace/p", path.join(WS, "p"), true, "vdj");
+assert.ok(va.some((x) => x.includes("Write(workspace/p/**)")) && va.includes("Bash(node:*)") && !va.some((x) => x.includes("scan.py")), "izin build vdj salah");
+assert.ok(!vga.some((x) => x.startsWith("Write") || x.startsWith("Edit") || x === "Bash(node:*)") && vga.some((x) => x.includes("industri.mjs")), "grill vdj tidak boleh menulis");
+assert.deepEqual(vdjRequired(false), ["vdj", "vdj-research", "vdj-ui"]);
+assert.ok(vdjRequired(true).includes("vdj-ux"));
+const vd = path.join(WS, "vproj"); fs.mkdirSync(path.join(vd, ".vdj"), { recursive: true });
+assert.equal(vdjFileProblems(vd, "penuh", true).length, 2, "proyek kosong harus melaporkan research dan design");
+assert.equal(vdjFileProblems(vd, "menengah", true).length, 2);
+assert.equal(vdjFileProblems(vd, "penuh", false).length, 0, "revisi tidak menuntut berkas build pertama");
+fs.writeFileSync(path.join(vd, ".vdj", "research.md"), ["a","b","c","d","e","f"].join(String.fromCharCode(10))); fs.writeFileSync(path.join(vd, ".vdj", "design.md"), Array.from({ length: 12 }, (_, i) => "baris " + i).join(String.fromCharCode(10)));
+assert.deepEqual(vdjFileProblems(vd, "penuh", true), [], "berkas lengkap harus lolos");
+// pratinjau situs vdj: sajikan folder project, tolak folder titik dan ekstensi non-statis
+const vpj = (await act("projects.create", { name: "Situs Vdj" })).data.id; const vpdir = path.join(WS, vpj);
+fs.mkdirSync(path.join(vpdir, "img"), { recursive: true }); fs.mkdirSync(path.join(vpdir, ".vdj"), { recursive: true });
+fs.writeFileSync(path.join(vpdir, "landing.html"), "<html>vdj</html>"); fs.writeFileSync(path.join(vpdir, "img", "a.png"), "PNG"); fs.writeFileSync(path.join(vpdir, ".vdj", "design.md"), "rahasia"); fs.writeFileSync(path.join(vpdir, "notes.md"), "x");
+const vpv = (url) => { let r = { code: 0, body: "" }; previewHandler({ method: "GET", url }, { setHeader() {}, set statusCode(c) { r.code = c; }, get statusCode() { return r.code; }, end(b) { r.body += b || ""; }, write(b) { r.body += b; }, on() {}, once() {}, emit() {}, writableEnded: false }); return r; };
+assert.equal(vpv(`/${vpj}/_vabc/site/landing.html`).code, 200, "landing.html situs harus tersaji");
+assert.equal(vpv(`/${vpj}/_vabc/site/img/a.png`).code, 200);
+assert.equal(vpv(`/${vpj}/_vabc/site/.vdj/design.md`).code, 404, "folder titik tidak boleh tersaji");
+assert.equal(vpv(`/${vpj}/_vabc/site/notes.md`).code, 404, "ekstensi non-statis tidak boleh tersaji");
+assert.equal(vpv(`/${vpj}/_vabc/site/../../x.html`).code, 404);
+const vdd = (await act("projects.list")).data.projects.find((x) => x.id === vpj);
+assert.ok(vdd, "proyek vdj terdaftar");
+
+// --- target lint vdj: app/dist bila ada, selain itu landing.html; prompt memberi tahu brain
+assert.equal(vdjTarget("workspace/q", path.join(WS, "belum-ada")), "workspace/q/landing.html");
+fs.mkdirSync(path.join(vd, "app", "dist"), { recursive: true }); fs.writeFileSync(path.join(vd, "app", "dist", "index.html"), "<html></html>");
+assert.equal(vdjTarget("workspace/vproj", vd), "workspace/vproj/app/dist", "proyek app harus diperiksa lewat app/dist");
+assert.ok(systemPrompt(vs, "workspace/p", false, true, "penuh", "vdj").includes("app/dist") && systemPrompt(vs, "workspace/p", false, true, "penuh", "vdj").includes("jangan membuat landing.html tiruan"));
+
+// --- kritikus independen: parsing balasan, ambang, perbaikan
+const reply = ["Bacaan ide: CMS meja redaksi.", "Total: 6.2", "Design: 6 | a.png | x", "Usability: 6 | b.png | y", "Creativity: 6 | c.png | z", "Content: 8 | d.png | w", "Tes cepat: a) ya", "Perbaikan:", "1. [Usability] artikel-390-s1.png: tabel dipotong", "2. [Design] 1280-s1.png: kartu seragam"].join(String.fromCharCode(10));
+const pc = parseCriticReply(reply);
+assert.equal(pc.total, 6.2); assert.deepEqual(pc.scores, { design: 6, usability: 6, creativity: 6, content: 8 }); assert.equal(pc.fixes.length, 2);
+assert.equal(parseCriticReply("ngawur tanpa format"), null);
+assert.equal(parseCriticReply(reply.replace("Total: 6.2", "**Total:** 7,4")).total, 7.4, "markdown tebal dan koma desimal harus terbaca");
+assert.ok(criticProblems(pc, "penuh").length > 0, "total 6.2 di bawah ambang penuh 6.5 harus memicu perbaikan");
+assert.ok(criticProblems({ ...pc, total: 7.0 }, "penuh").length === 0, "total 7.0 lolos jalur penuh");
+assert.ok(criticProblems({ ...pc, total: 7.0 }, "flagship").length > 0, "total 7.0 belum cukup untuk flagship (7.5)");
+assert.ok(criticProblems({ ...pc, total: 8, scores: { ...pc.scores, content: 4 } }, "penuh").length > 0, "kriteria < 5 harus memicu perbaikan");
+await new Promise((r) => setTimeout(r, 400)); // biarkan aliran file pratinjau selesai sebelum workspace uji dihapus
 console.log("OK semua tes lolos");
 fs.rmSync(WS, { recursive: true, force: true });

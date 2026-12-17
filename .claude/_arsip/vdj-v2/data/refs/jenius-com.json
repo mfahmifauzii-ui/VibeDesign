@@ -1,0 +1,141 @@
+{
+ "url": "https://www.jenius.com",
+ "observedAt": "2026-12-16T07:12:28.902Z",
+ "tics": {
+  "upperTracked": 0,
+  "dotJoin": 0,
+  "tinyLabels": 0,
+  "emoji": 0,
+  "purpleBlue": 0,
+  "cardGroups": 0,
+  "monoRatio": 0
+ },
+ "floor": {
+  "signature": 0,
+  "h1Bottom": 350,
+  "ctaVisible": true,
+  "wordsFirstView": 40,
+  "nestedCards": 0,
+  "tapSmall": 0,
+  "minLeft": 85,
+  "overflowX": false,
+  "imgNoAlt": 8,
+  "deadLinks": 1,
+  "residue": false,
+  "fakeProof": [],
+  "lang": "id"
+ },
+ "shape": {
+  "radius": {
+   "sharp": 0,
+   "small": 0,
+   "medium": 28,
+   "large": 12,
+   "pill": 9
+  },
+  "shadows": 22,
+  "gradients": 0,
+  "purpleBlue": 0,
+  "cardGroups": 0,
+  "cardCount": 0
+ },
+ "type": {
+  "head": "jenius sans",
+  "body": "roboto",
+  "families": [
+   "jenius sans",
+   "roboto"
+  ],
+  "sizes": [
+   16,
+   22,
+   32,
+   20
+  ],
+  "centeredRatio": 0.18,
+  "monoRatio": 0,
+  "serifHeading": false,
+  "condensedHead": false
+ },
+ "color": {
+  "bg": "#f6f6f6",
+  "bgs": [
+   [
+    "#f6f6f6",
+    0.25
+   ],
+   [
+    "#20a4dc",
+    0.22
+   ],
+   [
+    "#ffffff",
+    0.16
+   ],
+   [
+    "#00a4de",
+    0.14
+   ],
+   [
+    "#4846dd",
+    0.03
+   ]
+  ],
+  "accents": [
+   "#20a4dc",
+   "#00a4de",
+   "#057dca"
+  ],
+  "dark": false
+ },
+ "motion": {
+  "ready": "",
+  "glState": "",
+  "bigCanvas": false,
+  "anims": 216,
+  "keyframes": true,
+  "gsap": false,
+  "lenis": false,
+  "three": false,
+  "motionLib": false,
+  "reveal": false,
+  "reducedMotion": true
+ },
+ "sectionCount": 15,
+ "docH": 8861,
+ "hero": {
+  "h1": "Kelola Keuangan\nLebih Simpel",
+  "h1Size": 64,
+  "h1Align": "left",
+  "h1Upper": false,
+  "image": 1
+ },
+ "imagery": {
+  "imgs": 15,
+  "bgImgs": 13,
+  "svgs": 0,
+  "canvases": 0
+ },
+ "m": {
+  "tapSmall": 27,
+  "overflowX": false
+ },
+ "findings": [
+  {
+   "code": "R16-console",
+   "level": "FAIL"
+  },
+  {
+   "code": "R8-tap-target",
+   "level": "WARN"
+  },
+  {
+   "code": "R10-alt",
+   "level": "FAIL"
+  },
+  {
+   "code": "R10-dead-link",
+   "level": "WARN"
+  }
+ ]
+}

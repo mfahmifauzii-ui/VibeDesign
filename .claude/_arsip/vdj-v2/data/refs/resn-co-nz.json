@@ -1,0 +1,121 @@
+{
+ "url": "https://resn.co.nz",
+ "observedAt": "2026-12-16T07:07:32.209Z",
+ "tics": {
+  "upperTracked": 1,
+  "dotJoin": 0,
+  "tinyLabels": 1,
+  "emoji": 0,
+  "purpleBlue": 0,
+  "cardGroups": 0,
+  "monoRatio": 0
+ },
+ "floor": {
+  "signature": 0,
+  "h1Bottom": 0,
+  "ctaVisible": false,
+  "wordsFirstView": 3,
+  "nestedCards": 0,
+  "tapSmall": 0,
+  "minLeft": 587,
+  "overflowX": false,
+  "imgNoAlt": 0,
+  "deadLinks": 1,
+  "residue": false,
+  "fakeProof": [],
+  "lang": ""
+ },
+ "shape": {
+  "radius": {
+   "sharp": 0,
+   "small": 0,
+   "medium": 0,
+   "large": 0,
+   "pill": 0
+  },
+  "shadows": 0,
+  "gradients": 0,
+  "purpleBlue": 0,
+  "cardGroups": 0,
+  "cardCount": 0
+ },
+ "type": {
+  "head": "fort-medium",
+  "body": "fort-medium",
+  "families": [
+   "fort-medium"
+  ],
+  "sizes": [
+   9
+  ],
+  "centeredRatio": 1,
+  "monoRatio": 0,
+  "serifHeading": false,
+  "condensedHead": false
+ },
+ "color": {
+  "bg": "#000000",
+  "bgs": [
+   [
+    "#000000",
+    0.5
+   ],
+   [
+    "#141214",
+    0.5
+   ]
+  ],
+  "accents": [],
+  "dark": true
+ },
+ "motion": {
+  "ready": "",
+  "glState": "",
+  "bigCanvas": true,
+  "anims": 0,
+  "keyframes": true,
+  "gsap": false,
+  "lenis": false,
+  "three": true,
+  "motionLib": false,
+  "reveal": false,
+  "reducedMotion": false
+ },
+ "sectionCount": 3,
+ "docH": 800,
+ "hero": {
+  "h1": "",
+  "h1Size": 0,
+  "h1Align": "",
+  "h1Upper": false,
+  "image": 1
+ },
+ "imagery": {
+  "imgs": 0,
+  "bgImgs": 0,
+  "svgs": 2,
+  "canvases": 2
+ },
+ "m": {
+  "tapSmall": 0,
+  "overflowX": false
+ },
+ "findings": [
+  {
+   "code": "R1-eyebrow",
+   "level": "WARN"
+  },
+  {
+   "code": "R6-hero-fold",
+   "level": "WARN"
+  },
+  {
+   "code": "F7-lang",
+   "level": "WARN"
+  },
+  {
+   "code": "R10-dead-link",
+   "level": "WARN"
+  }
+ ]
+}
