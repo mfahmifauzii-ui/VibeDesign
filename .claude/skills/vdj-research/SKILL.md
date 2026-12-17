@@ -19,6 +19,7 @@ Keluaran: `.vdj/research.md` (maks 30 baris). Hemat token: satu pencarian indust
 3. **Amati.** `node .claude/skills/vdj-research/scripts/amati.mjs <url...> --out research --shots 4`. Hasil per situs di `research/<host>/`: `obs.md` (judul, h1, font, warna, CTA, nav, heading, pustaka gerak) dan tangkapan per layar desktop dan satu mobile.
    - **Lihat tangkapannya** (bukan hanya obs.md); gambar menunjukkan rasa yang tidak ada di angka.
    - Situs yang menolak (bot, login) dilewati dengan catatan; jangan memaksa.
+   - **Peta kompetitor teks (opsional, prototipe).** Bila Obscura terpasang (`VDJ_OBSCURA` atau PATH): `node .claude/skills/vdj-research/scripts/peta.mjs <url 4-10 kompetitor> --out .vdj/kompetitor.md`. Keluaran maks 40 baris: h1, urutan seksi, CTA, bukti, lalu sintesis (seksi wajib, peluang pembeda, CTA terbanyak). Hanya struktur dan copy, jangan menilai warna/efek dari engine ini. Isi manual satu kalimat "celah pembeda". Tanpa Obscura, lewati.
 4. **Putuskan per situs** satu baris tiap kolom: *rasa* (apa yang membuatnya terasa begitu), *struktur yang diikuti*, *yang tidak ditiru*. Ambil struktur dan kualitas, bukan pakaian (palet, font, aset).
 5. **Tulis `.vdj/research.md`** dengan format di bawah.
 
