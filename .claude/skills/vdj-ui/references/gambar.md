@@ -23,3 +23,11 @@ Situs yang terlihat dibuat manusia dipimpin gambar atau tipe, bukan kartu. Gamba
 ## Perlakuan konsisten
 
 Satu rasio bingkai, satu cara terbuka (clip-path), satu hover. Overlay gradien hanya untuk keterbacaan teks di atas gambar, bukan dekorasi.
+
+## Perlakuan seragam dan menutup tanda "buatan AI" (murah, tanpa generate ulang)
+Juri paling sering mengeluh: foto terasa stok/render, ada huruf rusak di dalam foto, foto yang sama dipakai berulang. Jangan generate ulang untuk itu; tangani di CSS dan komposisi.
+- **Satu perlakuan untuk semua foto**: kelas `.foto` dengan `filter: contrast(1.05) saturate(.85)` dan lapisan grain/duotone tipis (`::after` dengan `mix-blend-mode: multiply` memakai warna palet pada opasitas .12-.2, ditambah grain SVG feTurbulence). Foto berbeda sumber jadi satu keluarga dan kilau render AI hilang.
+- **Buang huruf rusak dengan komposisi**: bila gambar memuat tulisan ngawur, potong dengan `object-fit: cover` + `object-position` ke bagian tanpa tulisan, atau tutup dengan elemen desain (label, bidang warna). Jangan menampilkannya utuh.
+- **Satu foto, satu tempat**: bila terpaksa memakai ulang, ubah crop jauh berbeda (`object-position`, `scale`) dan hindari memakai foto hero sebagai thumbnail. Lint memberi WARN `foto-berulang`.
+- **Kurangi ketergantungan pada foto**: untuk sebagian section pakai tipografi besar, diagram/ilustrasi SVG sederhana dari palet, atau data visual bermakna. Setengah foto + setengah desain terbaca lebih sengaja daripada semua foto AI.
+- **Jangan menulis catatan pembuat di halaman** ("angka ilustrasi", "mockup"); letakkan di `.vdj/design.md`. Nomor telepon dan email isi dengan nilai yang meyakinkan (contoh `0812-5550-1234`, `halo@namabrand.id`). Lint FAIL `catatan-bocor`.

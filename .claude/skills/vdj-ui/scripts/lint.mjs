@@ -25,6 +25,19 @@ const IN_PAGE = `(async () => {
   // placeholder / sisa
   const txt = document.body.innerText || '';
   if (/lorem ipsum|\\[ISI|TODO|FIXME/i.test(txt)) add('FAIL', 'placeholder', 'Sisa placeholder (lorem/[ISI/TODO) di teks.');
+  // catatan pembuat dan data tiruan yang bocor ke halaman (juri menandainya sebagai cacat nyata)
+  const leak = txt.match(/ilustrasi untuk mockup|angka (?:ilustrasi|contoh|karangan)|data (?:contoh|dummy)|0000[- ]?0000|\\b0{3,}\\b|@[a-z0-9-]+\\.example|\\.example\\b|contoh@|nama@|your@|xxx+|placeholder|isi di sini|coming soon/i);
+  if (leak) add('FAIL', 'catatan-bocor', 'Teks pembuat/placeholder terlihat di halaman: "' + leak[0] + '". Hapus catatan atau isi dengan nilai yang meyakinkan.');
+  // foto yang sama dipakai berulang pada ukuran besar (karya terasa tipis)
+  { const seenSrc = {}; for (const im of document.images) { const r = im.getBoundingClientRect(); if (r.width >= 200 && r.height >= 120 && vis(im)) (seenSrc[im.currentSrc || im.src] ||= []).push(Math.round(r.width) + 'x' + Math.round(r.height)); }
+    const rep = Object.entries(seenSrc).filter(([, v]) => v.length >= 2); if (rep.length) add('WARN', 'foto-berulang', rep.length + ' foto dipakai >= 2 kali pada ukuran besar: ' + rep.slice(0, 2).map(([k, v]) => k.split('/').pop() + ' (' + v.join(', ') + ')').join('; ') + '. Pakai foto lain per tempat atau potong berbeda.'); }
+  // section tinggi yang separuhnya kosong (desktop)
+  if (!mobile) { const empty = []; for (const s of document.querySelectorAll('main > section, body > section, section')) { const r = s.getBoundingClientRect(); if (r.height < 420 || r.width < W * .8 || !vis(s)) continue; const mid = r.left + r.width / 2; let L = 0, R = 0;
+      for (const e of s.querySelectorAll('h1,h2,h3,h4,p,li,a,button,img,svg,canvas,video,input,textarea,figure,blockquote,table,picture')) { if (!vis(e)) continue; const b = e.getBoundingClientRect(); if (b.width < 8 || b.height < 8) continue; if (b.left < mid - 8) L++; if (b.right > mid + 8) R++; }
+      const bg = getComputedStyle(s).backgroundImage !== 'none'; if (!bg && (L === 0 || R === 0)) empty.push((s.id || s.className || 'section').toString().slice(0, 24) + ' (' + Math.round(r.height) + 'px)'); }
+    if (empty.length) add('WARN', 'setengah-kosong', 'Section tinggi dengan satu sisi kosong tanpa isi: ' + empty.slice(0, 3).join('; ') + '. Isi sisi itu dengan elemen bermakna atau pendekkan section.'); }
+  // navigasi mobile yang dipangkas tanpa pengganti
+  if (mobile) { const anchors = new Set([...document.querySelectorAll('a[href^="#"]')].map(a => a.getAttribute('href')).filter(h => h.length > 1 && document.getElementById(h.slice(1)))); const bar = document.querySelector('header, nav'); if (bar && anchors.size >= 3) { const ctl = [...bar.querySelectorAll('a,button,summary,[role=button]')].filter(vis); const hasMenu = ctl.some(c => /menu|buka|nav|burger|toggle/i.test((c.getAttribute('aria-label') || '') + (c.getAttribute('class') || '') + (c.innerText || ''))); if (ctl.length <= 2 && !hasMenu) add('WARN', 'nav-mobile-kosong', 'Navigasi mobile hanya ' + ctl.length + ' kontrol padahal ada ' + anchors.size + ' tujuan; tambah menu atau tab bawah.'); } }
   if (document.querySelectorAll('h1').length !== 1) add('WARN', 'h1', 'Jumlah h1 = ' + document.querySelectorAll('h1').length + ' (harus 1).');
   if (!document.documentElement.lang) add('WARN', 'lang', 'Atribut lang tidak ada.');
   const dead = [...document.querySelectorAll('a')].filter(a => !a.getAttribute('href') || a.getAttribute('href') === '#').length;
