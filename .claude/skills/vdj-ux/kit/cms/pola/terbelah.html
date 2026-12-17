@@ -1,0 +1,9 @@
+<!-- Beranda TERBELAH (master-detail): daftar di kiri, detail di kanan. Mobile: ketuk baris = detail layar penuh + tombol Kembali (pola.js). -->
+<div class="p-terbelah">
+  <div class="p-terbelah__list" role="listbox" aria-label="[ISI nama daftar]">
+    <button class="p-baris" type="button" role="option" aria-selected="true" data-judul="[ISI judul 1]"><strong>[ISI judul 1]</strong><span class="p-meta">[ISI ringkasan, tanggal]</span></button>
+    <button class="p-baris" type="button" role="option" aria-selected="false" data-judul="[ISI judul 2]"><strong>[ISI judul 2]</strong><span class="p-meta">[ISI]</span></button>
+    <button class="p-baris" type="button" role="option" aria-selected="false" data-judul="[ISI judul 3]"><strong>[ISI judul 3]</strong><span class="p-meta">[ISI]</span></button>
+  </div>
+  <article class="p-terbelah__detail"><button class="btn btn--ghost p-kembali" type="button">Kembali</button><h2 data-judul>[ISI judul terpilih]</h2><p class="p-meta">[ISI metadata]</p><p>[ISI isi detail]</p><div class="actions"><button class="btn" type="button">[ISI aksi utama]</button></div></article>
+</div>

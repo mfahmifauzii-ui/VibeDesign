@@ -27,9 +27,10 @@ const FAMS = ['poster', 'daftar indeks + pratinjau (HANYA bila isi benar-benar d
 const OP = o.mode === 'operate';
 const HEROES_OP = ['triase (daftar yang butuh keputusan hari ini sebagai pembuka)', 'satu angka kunci + tren + tindakan berikutnya', 'papan kolom status (kanban)', 'jadwal/kalender sebagai beranda', 'daftar + detail terbelah (master-detail)', 'editor kerja langsung sebagai beranda', 'kotak cari besar sebagai beranda'];
 const FAMS_OP = ['tabel dengan panel detail yang menggeser isi (bukan menimpa)', 'garis waktu per tanggal', 'papan kolom status', 'kartu orang/entitas dengan jejak aktivitas', 'formulir bertahap (wizard) dengan progres', 'kalender bulan', 'daftar dikelompokkan per tenggat atau hari', 'denah/peta bila isi spasial', 'editor dua kolom (isi + pratinjau)', 'satu grafik yang menjawab satu pertanyaan'];
+const HERO_ID = ['triase', 'kunci', 'papan', 'jadwal', 'terbelah', 'editor', 'cari'];
 const hero = (OP ? HEROES_OP : HEROES)[Math.floor(rnd() * (OP ? HEROES_OP : HEROES).length)];
 const fp = [...(OP ? FAMS_OP : FAMS)]; const fams = []; while (fams.length < 3) fams.push(fp.splice(Math.floor(rnd() * fp.length), 1)[0]);
-console.log(OP ? `\nPOLA LAYAR UNDIAN (operate)` : `\nPOLA LAYOUT UNDIAN`); console.log(`  ${OP ? 'beranda' : 'hero'}: ${hero}`); for (const f of fams) console.log(`  ${OP ? 'layar wajib berbentuk' : 'section wajib'}: ${f}`);
+console.log(OP ? `\nPOLA LAYAR UNDIAN (operate)` : `\nPOLA LAYOUT UNDIAN`); console.log(`  ${OP ? 'beranda' : 'hero'}: ${hero}`); if (OP) console.log(`  resep beranda: vdj-ux/references/beranda-operate.md (id ${HERO_ID[HEROES_OP.indexOf(hero)]}); kerangka: vdj-ux/kit/cms/pola/${HERO_ID[HEROES_OP.indexOf(hero)]}.html`); for (const f of fams) console.log(`  ${OP ? 'layar wajib berbentuk' : 'section wajib'}: ${f}`);
 console.log(`  Wajib dipakai. Menyimpang hanya bila isi brief menuntut; tulis satu baris alasannya di design.md. Section lain bebas, tapi bentuk tiap section berbeda dari tetangganya.`);
 console.log(`\nIde ketiga: bebas, boleh dari ${free.join(', ')}. Tulis 3 ide, nilai, pilih satu, isi Concept Card di .vdj/design.md.`);
 try { const d = join(o.project, '.vdj'); mkdirSync(d, { recursive: true }); writeFileSync(join(d, 'territory.json'), JSON.stringify({ brief: o.brief, reroll: o.reroll, wilayah: pick, hero, fams }, null, 1)); } catch {}

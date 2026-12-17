@@ -51,7 +51,7 @@ Kit: cms | mobile390 | react-cms (hanya bila diminta) | tidak ada
 
 ## Referensi
 
-`references/state.md` (isi tiap state), `references/layar-alur.md` (layar, alur, onboarding, CMS), `references/form-tabel.md` (form, tabel, filter, grafik), `references/navigasi-mobile.md` (navigasi, bottom sheet, sentuh, area aman). Baca hanya yang dipakai.
+`references/state.md` (isi tiap state), `references/layar-alur.md` (layar, alur, onboarding, CMS), `references/beranda-operate.md` (7 pola beranda + kerangka di `kit/cms/pola/`; wajib dibaca untuk beranda operate), `references/form-tabel.md` (form, tabel, filter, grafik), `references/navigasi-mobile.md` (navigasi, bottom sheet, sentuh, area aman). Baca hanya yang dipakai.
 
 ## Atribusi
 
