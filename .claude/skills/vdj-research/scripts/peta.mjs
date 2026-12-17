@@ -29,9 +29,11 @@ const uniq = xs => [...new Set(xs)];
 function baca(html) {
   const h = html.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<noscript[\s\S]*?<\/noscript>/gi, '');
   const meta = (h.match(/<meta[^>]+name=["']description["'][^>]*content=["']([^"']*)/i) || [])[1] || '';
-  const nav = uniq(all((h.match(/<(?:header|nav)[\s\S]*?<\/(?:header|nav)>/i) || [''])[0], /<a[^>]*>([\s\S]*?)<\/a>/gi).filter(x => x.length < 24)).slice(0, 8);
-  const cta = uniq(all(h, /<(?:a|button)[^>]*>([\s\S]*?)<\/(?:a|button)>/gi).filter(x => x.length >= 3 && x.length < 28 &&
-    /^(get|start|try|book|buy|sign|join|request|talk|contact|shop|order|see|view|learn|download|mulai|coba|daftar|pesan|hubungi|beli|lihat|booking)/i.test(x))).slice(0, 4);
+  const nav = uniq(all((h.match(/<(?:header|nav)[\s\S]*?<\/(?:header|nav)>/i) || [''])[0], /<a[^>]*>([\s\S]*?)<\/a>/gi).map(x => x.replace(/^(.+?)\s+\1$/, '$1')).filter(x => x.length < 24)).slice(0, 8);
+  const rapat = x => { const w = x.split(' '); const n = w.length / 2; return Number.isInteger(n) && w.slice(0, n).join(' ') === w.slice(n).join(' ') ? w.slice(0, n).join(' ') : x; };
+  const cta = [...new Map(all(h, /<(?:a|button)[^>]*>([\s\S]*?)<\/(?:a|button)>/gi).map(rapat).filter(x => x.length >= 3 && x.length < 28 &&
+    /^(get|start|try|book|buy|sign up|join|request|talk|contact|shop|order|see|view|learn|download|mulai|coba|daftar|pesan|hubungi|beli|lihat|booking)/i.test(x) && !/^(sign in|log in|masuk)/i.test(x)).map(x => [x.toLowerCase(), x])).values()].slice(0, 4);
+  const linkTeks = all(h, /<a[^>]*>([\s\S]*?)<\/a>/gi);
   const body = strip(h);
   return {
     title: strip((h.match(/<title[^>]*>([\s\S]*?)<\/title>/i) || [])[1] || ''),
@@ -39,9 +41,9 @@ function baca(html) {
     h1: all(h, /<h1[^>]*>([\s\S]*?)<\/h1>/gi)[0] || '',
     h2: uniq(all(h, /<h2[^>]*>([\s\S]*?)<\/h2>/gi)).slice(0, 12),
     nav, cta,
-    harga: /(\$|€|£|Rp\.?)\s?\d|\/\s?(mo|month|bln|bulan)\b|pricing|harga/i.test(body),
-    bukti: [/trusted by|dipercaya|used by|customers?/i.test(body) && 'logo/pelanggan', /testimonial|what (our )?(customers|clients) say|ulasan|review/i.test(body) && 'testimoni',
-      /\b\d{1,3}(,\d{3})+\+?|\b\d+(\.\d+)?\s?(k|m|rb|jt)\+/i.test(body) && 'angka', /case stud|studi kasus/i.test(body) && 'studi kasus', /faq|frequently|pertanyaan/i.test(body) && 'FAQ'].filter(Boolean),
+    harga: linkTeks.some(x => /^(pricing|plans?|harga|paket)\b/i.test(x)) || all(h, /<h2[^>]*>([\s\S]*?)<\/h2>/gi).some(x => /pricing|harga|plans?\b/i.test(x)) || /(\$|€|£|Rp\.?)\s?\d+([.,]\d+)?\s?(\/|per)\s?(mo|month|bln|bulan|user)/i.test(body),
+    bukti: [/(trusted by|used by|loved by|powering|dipercaya oleh|dipakai oleh)/i.test(body) && 'logo/pelanggan', (/<blockquote/i.test(h) || /testimonial|what (our )?(customers|users|clients) say|kata (pelanggan|mereka)|ulasan pelanggan/i.test(body)) && 'testimoni',
+      /\b(\d{1,3}(,\d{3})+|\d+(\.\d+)?\s?[kKmMbB]|\d+(\.\d+)?\s?(rb|jt))\+?\s+(customers|users|teams|companies|businesses|developers|pelanggan|pengguna|bisnis|perusahaan|downloads)/i.test(body) && 'angka', /case stud|studi kasus|customer stor/i.test(body) && 'studi kasus', /\bfaq\b|frequently asked|pertanyaan (umum|yang sering)/i.test(body) && 'FAQ'].filter(Boolean),
     kata: body.split(' ').length,
   };
 }
