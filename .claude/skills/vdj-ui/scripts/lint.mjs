@@ -2,8 +2,8 @@
 // vdj-ui lint: PAGAR mekanis, bukan sumber kualitas. Diukur di browser asli pada 1280 dan 390.
 //   node lint.mjs <halaman.html|file-url> [--json]
 // FAIL = perbaiki sebelum diserahkan. WARN = perbaiki atau pahami alasannya. Kualitas visual dinilai dengan mata (references/periksa.md).
-import { resolve } from 'node:path';
-import { readFileSync } from 'node:fs';
+import { resolve, dirname, join } from 'node:path';
+import { readFileSync, statSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { launch } from './lib/cdp.mjs';
 import { resolveTarget } from './lib/static.mjs';
@@ -139,9 +139,21 @@ const IN_PAGE = `(async () => {
     scrollTo(0, 0);
     if (hits.size) add('WARN', 'ui-tetap-menimpa', 'UI tetap menimpa teks pada ' + hits.size + ' posisi: ' + [...hits].slice(0, 3).join('; '));
   }
+  // nada cerita (design.md: "Nada: cerita"): satu ajakan, tanpa harga dan form booking terlihat di beranda
+  if (window.__nada && !window.__light) {
+    const lab = t => t.trim().toLowerCase().replace(/\\s+/g, ' ');
+    const acts = [...document.querySelectorAll('a,button')].filter(e => vis(e) && (e.textContent || '').trim().length < 40 && /\\b(pesan|reserve|book(?:ing)?|cek ketersediaan|check availability|beli|buy|cek tanggal|lihat kamar|lihat tarif)\\b/i.test(e.textContent || ''));
+    const labels = [...new Set(acts.map(e => lab(e.textContent)))];
+    if (labels.length > 1) add('FAIL', 'nada-jualan', 'Nada cerita: ' + labels.length + ' label ajakan berbeda terlihat (' + labels.slice(0, 5).join(' | ') + '). Pakai SATU label (mis. Reserve) dan hapus sisanya; panel pemesanan baru muncul setelah label itu diklik.');
+    const harga = (document.body.innerText || '').match(/(?:IDR|Rp\\.?|USD|US\\$|\\$)\\s?\\d[\\d.,]*/);
+    if (harga) add('FAIL', 'nada-jualan', 'Nada cerita: harga terlihat di beranda ("' + harga[0] + '"). Pindahkan tarif ke halaman kamar; beranda bercerita.');
+    const tgl = [...document.querySelectorAll('input[type=date],input[type=datetime-local],select')].filter(vis).length;
+    if (tgl) add('FAIL', 'nada-jualan', 'Nada cerita: ' + tgl + ' kontrol formulir pemesanan terlihat di beranda (tanggal/tamu/resor). Sembunyikan di balik satu tombol Reserve.');
+  }
   return out;
 })()`;
 
+let nada = false; try { const d = statSync(resolve(target)).isDirectory() ? resolve(target) : dirname(resolve(target)); nada = /^\s*Nada:\s*cerita/im.test(readFileSync(join(d, '.vdj', 'design.md'), 'utf8')); } catch {}
 const rt = await resolveTarget(target); // URL, folder (mis. app/dist, disajikan otomatis), atau berkas
 const b = await launch();
 const all = [];
@@ -156,6 +168,7 @@ try {
     let extra = '';
     for (const h of hrefs) { try { extra += h.startsWith('file:') ? readFileSync(fileURLToPath(h), 'utf8') : await (await fetch(h)).text(); extra += '\n'; } catch {} }
     await p.eval('window.__extraCss = ' + JSON.stringify(extra));
+    await p.eval('window.__nada = ' + nada);
     let res = await p.eval(IN_PAGE);
     // app satu halaman dengan rute hash (nav/sidebar): periksa tiap rute juga (tabel di layar tersembunyi baru terlihat setelah dibuka)
     const routes = await p.eval(`[...new Set([...document.querySelectorAll('nav a[href^="#"], aside a[href^="#"]')].map(a => a.getAttribute('href')).filter(h => h.length > 1 && document.getElementById('view-' + h.slice(1)) || document.querySelector('[data-view="' + h.slice(1) + '"]')))].slice(0, 6)`);

@@ -57,6 +57,7 @@ Masukan: `.vdj/research.md` (dari vdj-research), `.vdj/ux.md` (bila operate/app)
 | `references/gerak.md`, `kit/resep.md` | 6 |
 | `references/periksa.md` | 7 |
 | `references/permukaan.md` | 1 (operate, read, mobile) |
+| `references/nada-cerita.md` | 1 (resor, hotel mewah, brand editorial: `Nada: cerita`) |
 | `data/wilayah-konsep.csv`, `font.csv`, `pasangan-font.csv`, `tic-ai.csv` | dipakai skrip |
 
 ## Atribusi

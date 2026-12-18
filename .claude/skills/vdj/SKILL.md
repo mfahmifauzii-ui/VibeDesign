@@ -18,7 +18,8 @@ Ini **mockup untuk klien**: gambar AI dan angka karangan yang masuk akal diperbo
 
 ## Langkah
 
-1. **Mode dan platform.** Dari brief: `persuade` (landing, penjualan), `experience` (portofolio, showcase), `operate` (app, CMS, dashboard), `read` (docs, artikel). Platform: `web` atau `app` (mock 390px). Bila dua hal kabur dan mengubah arsitektur (platform, siapa penggunanya, tujuan bisnis) tanya satu kali; selain itu tulis asumsi satu baris dan jalan. Buat folder proyek dengan subfolder `.vdj/`.
+1. **Nada (cerita atau jual).** Bila brief menyebut resor, hotel mewah, villa, wellness, fine dining, couture, atau brand yang dirasakan bukan dibeli: mode `experience` dengan `Nada: cerita` (satu ajakan, tanpa harga dan form booking di beranda; baca `vdj-ui/references/nada-cerita.md`). Toko, SaaS, promo, lead gen: `Nada: jual`. Tulis nadanya di `.vdj/design.md`.
+1b. **Mode dan platform.** Dari brief: `persuade` (landing, penjualan), `experience` (portofolio, showcase), `operate` (app, CMS, dashboard), `read` (docs, artikel). Platform: `web` atau `app` (mock 390px). Bila dua hal kabur dan mengubah arsitektur (platform, siapa penggunanya, tujuan bisnis) tanya satu kali; selain itu tulis asumsi satu baris dan jalan. Buat folder proyek dengan subfolder `.vdj/`.
 2. **vdj-research.** Selalu, tapi hemat: satu pencarian industri; amati situs hanya untuk `persuade`/`experience` atau bila pengguna memberi referensi. Mode `operate`: amati produk dengan pola kerja mirip.
 3. **vdj-ux.** Wajib untuk `operate` dan app 390. Untuk `persuade`/`experience`: lewati skill ini kecuali ada form, booking, atau alur yang rumit; cukup tulis alur ke aksi utama di design.md.
 4. **vdj-ui.** Selalu. Menulis `design.md`, membangun halaman penuh, memeriksa dengan lint dan tangkapan.
