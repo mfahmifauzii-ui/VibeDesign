@@ -24,6 +24,12 @@ Keluaran: `.vdj/research.md` (maks 30 baris). Hemat token: satu pencarian indust
 4. **Putuskan per situs** satu baris tiap kolom: *rasa* (apa yang membuatnya terasa begitu), *struktur yang diikuti*, *yang tidak ditiru*. Ambil struktur dan kualitas, bukan pakaian (palet, font, aset).
 5. **Tulis `.vdj/research.md`** dengan format di bawah.
 
+## Perpustakaan layout dan alat bedah struktur
+
+- `scripts/layout.mjs --brief "<brief>" --project <dir>`: undian referensi layout dari situs nyata sesuai industri (data `data/layout-referensi.csv`, tiap baris: hero, urutan section, ritme warna, tipografi, yang diambil, yang dijauhi). Dipakai vdj-ui langkah 2.
+- `scripts/struktur.mjs <url...> --out research`: membongkar kerangka sebuah situs (tabel section dengan bentuk, kolom, teks terbesar, media, sticky; plus `full.png` satu halaman penuh). Lihat `full.png` sebelum menulis catatan. Banyak situs memblokir bot atau memakai virtual scroll (tinggi 1 layar); lewati dan catat.
+- Menambah referensi baru: amati dengan `struktur.mjs`, lihat tangkapannya, lalu tambah satu baris ke `layout-referensi.csv` hanya bila situs memang lolos standar (brand ternama atau pemenang Awwwards). Kolom `kelas`: `awwwards` hanya bila terverifikasi; selain itu `brand`.
+
 ## Format `.vdj/research.md`
 
 ```

@@ -186,10 +186,12 @@ assert.deepEqual(vdjFileProblems(vd, "penuh", true), [], "alasan menyimpang haru
 // gerbang font: territory persuade tanpa font.json ditolak, lolos bila font.json ada atau ada alasan menyimpang
 const dzOri = fs.readFileSync(path.join(vd, ".vdj", "design.md"), "utf8"); fs.writeFileSync(path.join(vd, ".vdj", "design.md"), dzOri.replace(/menyimpang/gi, "berbeda"));
 fs.writeFileSync(path.join(vd, ".vdj", "territory.json"), JSON.stringify({ mode: "persuade" }));
-assert.equal(vdjFileProblems(vd, "penuh", true).length, 1, "persuade tanpa font.json harus ditolak");
+assert.equal(vdjFileProblems(vd, "penuh", true).length, 2, "persuade tanpa font.json dan layout.json harus ditolak (dua masalah)");
 fs.writeFileSync(path.join(vd, ".vdj", "font.json"), JSON.stringify({ id: "x" }));
+assert.equal(vdjFileProblems(vd, "penuh", true).length, 1, "persuade tanpa layout.json harus ditolak");
+fs.writeFileSync(path.join(vd, ".vdj", "layout.json"), JSON.stringify({ referensi: [] }));
 assert.deepEqual(vdjFileProblems(vd, "penuh", true), [], "font.json ada harus lolos");
-fs.rmSync(path.join(vd, ".vdj", "font.json"));
+fs.rmSync(path.join(vd, ".vdj", "font.json")); fs.rmSync(path.join(vd, ".vdj", "layout.json"));
 fs.writeFileSync(path.join(vd, ".vdj", "design.md"), dzOri);
 fs.rmSync(path.join(vd, ".vdj", "territory.json"));
 // pratinjau situs vdj: sajikan folder project, tolak folder titik dan ekstensi non-statis

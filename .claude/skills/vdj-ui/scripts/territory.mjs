@@ -30,7 +30,13 @@ const FAMS_OP = ['tabel dengan panel detail yang menggeser isi (bukan menimpa)',
 const HERO_ID = ['triase', 'kunci', 'papan', 'jadwal', 'terbelah', 'editor', 'cari'];
 const hero = (OP ? HEROES_OP : HEROES)[Math.floor(rnd() * (OP ? HEROES_OP : HEROES).length)];
 const fp = [...(OP ? FAMS_OP : FAMS)]; const fams = []; while (fams.length < 3) fams.push(fp.splice(Math.floor(rnd() * fp.length), 1)[0]);
-console.log(OP ? `\nPOLA LAYAR UNDIAN (operate)` : `\nPOLA LAYOUT UNDIAN`); console.log(`  ${OP ? 'beranda' : 'hero'}: ${hero}`); if (OP) console.log(`  resep beranda: vdj-ux/references/beranda-operate.md (id ${HERO_ID[HEROES_OP.indexOf(hero)]}); kerangka: vdj-ux/kit/cms/pola/${HERO_ID[HEROES_OP.indexOf(hero)]}.html`); for (const f of fams) console.log(`  ${OP ? 'layar wajib berbentuk' : 'section wajib'}: ${f}`);
+if (OP) {
+console.log(`\nPOLA LAYAR UNDIAN (operate)`); console.log(`  ${OP ? 'beranda' : 'hero'}: ${hero}`); if (OP) console.log(`  resep beranda: vdj-ux/references/beranda-operate.md (id ${HERO_ID[HEROES_OP.indexOf(hero)]}); kerangka: vdj-ux/kit/cms/pola/${HERO_ID[HEROES_OP.indexOf(hero)]}.html`); for (const f of fams) console.log(`  ${OP ? 'layar wajib berbentuk' : 'section wajib'}: ${f}`);
 console.log(`  Wajib dipakai. Menyimpang hanya bila isi brief menuntut; tulis satu baris alasannya di design.md. Section lain bebas, tapi bentuk tiap section berbeda dari tetangganya.`);
+} else {
+  console.log(`\nLAYOUT: tidak diundi acak (pola acak membuat hasil seragam). Ambil dari referensi nyata sesuai industri:`);
+  console.log(`  node .claude/skills/vdj-research/scripts/layout.mjs --brief ${JSON.stringify(o.brief || '<brief>')} --project ${o.project || '<dir>'}`);
+  console.log(`  Pilih referensi, tulis di .vdj/design.md apa yang diambil dan apa yang sengaja tidak, simpan dengan --save <id,id>.`);
+}
 console.log(`\nIde ketiga: bebas, boleh dari ${free.join(', ')}. Tulis 3 ide, nilai, pilih satu, isi Concept Card di .vdj/design.md.`);
 try { const d = join(o.project, '.vdj'); mkdirSync(d, { recursive: true }); writeFileSync(join(d, 'territory.json'), JSON.stringify({ brief: o.brief, reroll: o.reroll, wilayah: pick, hero, fams, ...(OP ? { mode: 'operate', pola: HERO_ID[HEROES_OP.indexOf(hero)] } : {}) }, null, 1)); } catch {}
