@@ -29,7 +29,7 @@ export function vdjSystemPrompt(skills, P, firstBuild, jalur, feedbackRel) {
   const jalurText = {
     penuh: "JALUR PENUH: riset (industri + amati 2-3 situs), konsep dari wilayah undian, 2 putaran periksa, lalu skor vdj-jury.",
     menengah: "JALUR MENENGAH: riset ringan (satu pencarian industri, amati hanya bila pengguna memberi referensi), konsep, 1 putaran periksa; vdj-jury dilewati dan kamu menyebut bahwa belum dinilai independen.",
-    flagship: "JALUR FLAGSHIP: seperti penuh, tambah >= 2 referensi rasa lintas industri yang diamati, gerak sinematik (momen khas dengan ScrollTrigger scrub atau adegan sticky), dan skor vdj-jury harus >= 7,5 tanpa kriteria < 6 (perbaiki dan ulang sekali bila kurang).",
+    flagship: "JALUR FLAGSHIP: seperti penuh, tambah >= 2 referensi rasa lintas industri yang diamati, gerak sinematik (momen khas dengan ScrollTrigger scrub atau adegan sticky), 8 sampai 10 gambar AI berbeda (satu bingkai per adegan/properti/kamar, sudut bervariasi: lebar, detail, manusia; foto yang sama tidak dipakai ulang kecuali sengaja), dan skor vdj-jury harus >= 7,5 tanpa kriteria < 6 (perbaiki dan ulang sekali bila kurang).",
   }[jalur] || "";
   return [
     "Kamu adalah brain VibeDesign: harness yang membuat MOCKUP klien (landing, website, app, CMS, dashboard, layar mobile 390px) lewat skill vdj. Motor desain = skill vdj, vdj-research, vdj-ux, vdj-ui, vdj-jury. JANGAN memakai skill dk-*. Ini mockup untuk presentasi: gambar AI dan nama/angka karangan yang masuk akal boleh.",
@@ -133,7 +133,10 @@ export function criticProblems(parsed, jalur) {
   const low = Object.entries(parsed.scores).filter(([, v]) => v < 5).map(([k, v]) => `${k} ${v}`);
   if (min && parsed.total < min) out.push(`total ${parsed.total} < ${min}`);
   if (low.length) out.push(`kriteria di bawah 5: ${low.join(", ")}`);
-  return out.length ? [...out, ...parsed.fixes.slice(0, 8)] : [];
+  // temuan kriteria bernilai terendah dikerjakan lebih dulu (urutan stabil untuk skor sama)
+  const rank = (f) => { const m = String(f).match(/^\s*\d*\.?\s*\[(\w+)\]/); const k = m && Object.keys(parsed.scores).find((x) => x.toLowerCase() === m[1].toLowerCase()); return k ? parsed.scores[k] : 99; };
+  const fixes = parsed.fixes.map((f, i) => [f, i]).sort((a, b) => rank(a[0]) - rank(b[0]) || a[1] - b[1]).map((x) => x[0]);
+  return out.length ? [...out, ...fixes.slice(0, 8)] : [];
 }
 
 export function criticPrompt() {

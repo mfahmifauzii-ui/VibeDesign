@@ -5,7 +5,7 @@ Situs yang terlihat dibuat manusia dipimpin gambar atau tipe, bukan kartu. Gamba
 ## Urutan
 
 1. **Style bible** (`.vdj/style.txt`, 3 sampai 5 baris): cahaya, lensa, palet, grain, sudut pandang. Contoh: "foto dokumenter 35mm, cahaya tungsten hangat, grain halus, kedalaman medan dangkal, tanpa teks". `assets.mjs` menempelkannya di depan setiap prompt, jadi semua gambar satu keluarga.
-2. **Daftar slot** dari konsep: gambar apa yang dibutuhkan tiap section (3 sampai 6 cukup). Subjek spesifik untuk bisnis ini (tempat, orang, benda), bukan stok umum. Satu bingkai per "jam" atau bab bila konsepnya naratif.
+2. **Daftar slot** dari konsep: gambar apa yang dibutuhkan tiap section (3 sampai 6 cukup; **jalur flagship 8 sampai 10**, satu bingkai per adegan, properti, atau kamar, dengan sudut berbeda; jangan memakai foto yang sama berulang, juri membaca itu sebagai situs miskin gambar). Subjek spesifik untuk bisnis ini (tempat, orang, benda), bukan stok umum. Satu bingkai per "jam" atau bab bila konsepnya naratif.
 3. **Generate**: `node .claude/skills/vdj-ui/scripts/assets.mjs gen "<prompt Inggris>" --out img/<nama>.jpg --steps 4`. Satu gambar per panggilan. 4 step cukup untuk mockup; 1 step terlalu kasar.
 4. **Lihat tiap gambar.** Buang yang cacat tangan atau wajah. Cari tulisan ngawai (papan, label, pisau, poster): potong dengan `object-position` atau `transform: scale()`, atau generate ulang. Prompt: tambahkan "no text, no signs, no logos".
 5. **Turunkan palet dari gambar yang lolos.** Ambil hijau, kuning, krem dari foto, bukan dari tabel industri. Satu aksen kecil dari benda di gambar atau dari budaya subjek (merah tiang barber).

@@ -213,6 +213,8 @@ assert.equal(parseCriticReply("ngawur tanpa format"), null);
 assert.equal(parseCriticReply(reply.replace("Total: 6.2", "**Total:** 7,4")).total, 7.4, "markdown tebal dan koma desimal harus terbaca");
 assert.ok(criticProblems(pc, "penuh").length > 0, "total 6.2 di bawah ambang penuh 6.5 harus memicu perbaikan");
 assert.ok(criticProblems({ ...pc, total: 7.0 }, "penuh").length === 0, "total 7.0 lolos jalur penuh");
+const po = criticProblems({ ...pc, total: 6.0, scores: { Design: 7, Usability: 5.5, Creativity: 8, Content: 7 }, fixes: ["1. [Design] a", "2. [Creativity] b", "3. [Usability] c"] }, "penuh");
+assert.ok(po.findIndex((x) => x.includes("[Usability]")) < po.findIndex((x) => x.includes("[Design]")), "temuan kriteria terendah harus diurut paling awal");
 assert.ok(criticProblems({ ...pc, total: 7.0 }, "flagship").length > 0, "total 7.0 belum cukup untuk flagship (7.5)");
 assert.ok(criticProblems({ ...pc, total: 8, scores: { ...pc.scores, content: 4 } }, "penuh").length > 0, "kriteria < 5 harus memicu perbaikan");
 await new Promise((r) => setTimeout(r, 400)); // biarkan aliran file pratinjau selesai sebelum workspace uji dihapus
