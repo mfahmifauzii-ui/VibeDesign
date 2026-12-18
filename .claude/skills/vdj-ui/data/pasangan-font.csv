@@ -1,9 +1,117 @@
-display,text,aksen,catatan
-Switzer,Zodiak miring,,Switzer di semua tempat; Zodiak miring hanya untuk kutipan
-Archivo lebar 800,Archivo normal 400,,satu keluarga dua kepribadian
-Big Shoulders Display,Host Grotesk,,kapital raksasa + teks bersih
-Cabinet Grotesk 800,General Sans,,judul tebal berkarakter + teks ramah
-Supreme,Supreme,Martian Mono,meta dan timecode saja
-Bodoni Moda,Instrument Sans,,serif kontras tinggi + UI bersih
-Panchang,General Sans,,wordmark dan judul pendek saja
-Schibsted Grotesk,Schibsted Grotesk,Caveat,catatan tangan hanya bila memuat informasi
+id,display,text,aksen,industri,mood,catatan
+fraunces-dm-sans,Fraunces,DM Sans,,kesehatan|kuliner|anak|umkm,hangat|editorial,"serif lembut hangat untuk judul, teks bersih"
+dm-serif-display-figtree,DM Serif Display,Figtree,,kuliner|hospitality|kecantikan,hangat|editorial,"judul serif kontras ramah, menu dan majalah"
+cormorant-garamond-hanken-grotesk,Cormorant Garamond,Hanken Grotesk,,luxury|hospitality|kecantikan|fashion,mewah|tenang,"garamond halus, ukuran besar saja"
+libre-caslon-display-instrument-sans,Libre Caslon Display,Instrument Sans,,media|hukum|luxury,editorial|tegas,"caslon besar tegas, teks netral"
+abril-fatface-work-sans,Abril Fatface,Work Sans,,fashion|media|event,berani|editorial,"didone gemuk, hanya untuk judul pendek"
+rozha-one-be-vietnam-pro,Rozha One,Be Vietnam Pro,,fashion|kecantikan|kuliner,berani|mewah,didone condong dramatis
+yeseva-one-mulish,Yeseva One,Mulish,,kecantikan|fashion,hangat|mewah,"serif feminin, teks ringan"
+prata-karla,Prata,Karla,,luxury|properti|arsitektur,mewah|tenang,didone ringan anggun
+marcellus-source-serif-4,Marcellus,Source Serif 4,,arsitektur|hukum|properti|hospitality,tenang|editorial,"roman terukir, kesan bangunan"
+cinzel-eb-garamond,Cinzel,EB Garamond,,hukum|luxury|hospitality,mewah|retro,"kapital monumental, heritage"
+old-standard-tt-public-sans,Old Standard TT,Public Sans,,hukum|edukasi|ngo|media,editorial|tegas,"didone akademik, institusi"
+noto-serif-display-inter-tight,Noto Serif Display,Inter Tight,,media|luxury|fashion,editorial|tegas,"serif kontras ekstrem, headline berita"
+zilla-slab-public-sans,Zilla Slab,Public Sans,,ngo|edukasi|alam|umkm,hangat,"slab humanis, komunitas"
+roboto-slab-ibm-plex-sans,Roboto Slab,IBM Plex Sans,,industri|otomotif|b2b,teknis|tegas,slab netral teknis
+alfa-slab-one-dm-sans,Alfa Slab One,DM Sans,,kuliner|olahraga|otomotif,berani|retro,slab gemuk poster
+chonburi-mulish,Chonburi,Mulish,,kuliner|travel|hospitality|umkm,hangat|berani,didone berat eksotis
+shrikhand-nunito,Shrikhand,Nunito,,kuliner|anak|event|umkm,playful|retro,"script gemuk, judul satu dua kata"
+bagel-fat-one-quicksand,Bagel Fat One,Quicksand,,anak|kuliner|game|ecommerce,playful,bulat gemuk ceria
+space-grotesk-ibm-plex-sans-space-mono,Space Grotesk,IBM Plex Sans,Space Mono,saas|teknologi|startup|fintech,teknis|futuris,"grotesk teknis, mono untuk data"
+sora-public-sans,Sora,Public Sans,,fintech|teknologi|b2b,futuris|tenang,"geometris lebar, teks institusi"
+outfit-figtree,Outfit,Figtree,,saas|kesehatan|edukasi|startup,tenang|hangat,geometris bersih ramah
+lexend-source-serif-4,Lexend,Source Serif 4,,edukasi|kesehatan|ngo,tenang,sans jernih + serif baca
+plus-jakarta-sans-dm-sans,Plus Jakarta Sans,DM Sans,,fintech|saas|umkm|ecommerce,tenang,modern ramah pasar indonesia
+albert-sans-literata,Albert Sans,Literata,,media|edukasi|ngo,editorial|tenang,"sans judul, serif baca panjang"
+red-hat-display-red-hat-mono,Red Hat Display,Red Hat Mono,,teknologi|fintech|b2b,teknis|tegas,"satu keluarga, mono untuk angka"
+raleway-crimson-pro,Raleway,Crimson Pro,,hospitality|kecantikan|travel,mewah|tenang,ringan elegan
+josefin-sans-spectral,Josefin Sans,Spectral,,fashion|kecantikan|hospitality,mewah|retro,"art deco, jarak huruf lega"
+jost-eb-garamond,Jost,EB Garamond,,arsitektur|fashion|luxury,tenang|mewah,futura modern + garamond
+onest-reddit-sans,Onest,Reddit Sans,,saas|umkm|ecommerce,tenang,netral modern
+epilogue-karla,Epilogue,Karla,,agensi|media|startup,berani|editorial,grotesk tebal berkarakter
+urbanist-mulish,Urbanist,Mulish,,properti|saas|travel,tenang,geometris urban rapi
+sen-public-sans,Sen,Public Sans,,agensi|arsitektur|edukasi,tenang,geometris tenang kreatif
+anybody-space-mono,Anybody,Space Mono,,musik|event|game|agensi,berani|futuris,"sumbu lebar variabel, eksperimental"
+gabarito-nunito,Gabarito,Nunito,,anak|edukasi|game|ecommerce,playful,geometris ceria
+geologica-ibm-plex-sans,Geologica,IBM Plex Sans,,industri|b2b|otomotif|teknologi,teknis,kaku modern
+rethink-sans-source-serif-4,Rethink Sans,Source Serif 4,,kesehatan|ngo|edukasi,hangat,grotesk hangat + serif baca
+kumbh-sans-crimson-pro,Kumbh Sans,Crimson Pro,,kecantikan|properti|travel,tenang,luas bersih
+chivo-chivo-mono,Chivo,Chivo Mono,,media|teknologi|agensi,tegas|teknis,satu keluarga banyak bobot
+rubik-karla,Rubik,Karla,,anak|game|ecommerce|olahraga,playful,sudut membulat ramah
+archivo-archivo,Archivo,Archivo,,olahraga|otomotif|industri,tegas|berani,pakai lebar 125 bobot 800 untuk judul
+bebas-neue-barlow,Bebas Neue,Barlow,,olahraga|otomotif|musik|event,berani|tegas,kapital condensed klasik
+oswald-source-serif-4,Oswald,Source Serif 4,,media|olahraga|ngo,tegas|editorial,condensed berita
+barlow-condensed-public-sans,Barlow Condensed,Public Sans,,industri|otomotif|b2b,tegas|teknis,condensed industri rapi
+league-gothic-instrument-sans,League Gothic,Instrument Sans,,media|event|musik|fashion,berani|editorial,"sangat sempit, ukuran raksasa"
+fjalla-one-spectral,Fjalla One,Spectral,,alam|travel|olahraga|ngo,tegas|hangat,outdoor humanis
+antonio-hanken-grotesk,Antonio,Hanken Grotesk,,fashion|agensi|musik,tegas|editorial,condensed ramping
+teko-barlow,Teko,Barlow,,game|olahraga|teknologi,berani|teknis,condensed teknis
+staatliches-karla,Staatliches,Karla,,event|musik|kuliner,retro|berani,kapital pipih retro
+passion-one-nunito,Passion One,Nunito,,olahraga|kuliner|anak,berani|playful,gemuk berat sport
+dela-gothic-one-be-vietnam-pro,Dela Gothic One,Be Vietnam Pro,,fashion|musik|agensi|game,brutal|berani,gothic super berat
+rubik-mono-one-dm-mono,Rubik Mono One,DM Mono,,fashion|musik|agensi,brutal|retro,mono lebar gemuk streetwear
+bungee-work-sans,Bungee,Work Sans,,event|otomotif|kuliner,retro|berani,signage urban
+climate-crisis-space-grotesk,Climate Crisis,Space Grotesk,,ngo|musik|agensi,brutal|berani,"eksperimental, sekali di hero"
+tilt-warp-figtree,Tilt Warp,Figtree,,game|anak|ecommerce,playful|berani,miring gemuk
+titan-one-quicksand,Titan One,Quicksand,,anak|game,playful,gemuk bulat
+righteous-hanken-grotesk,Righteous,Hanken Grotesk,,musik|game|teknologi,retro|futuris,retro futuris
+gasoek-one-instrument-sans,Gasoek One,Instrument Sans,,fashion|musik|agensi,brutal,gemuk ekstrem
+fredoka-nunito,Fredoka,Nunito,,anak|edukasi|kesehatan,playful|hangat,bulat ceria
+baloo-2-mulish,Baloo 2,Mulish,,umkm|anak|kuliner|ecommerce,hangat|playful,bulat hangat
+permanent-marker-dm-sans,Permanent Marker,DM Sans,,kuliner|umkm|event|anak,playful|hangat,"spidol, hanya judul pendek"
+author-satoshi,Author,Satoshi,,media|edukasi|agensi,editorial|tenang,humanis kontras tinggi
+chillax-general-sans,Chillax,General Sans,,saas|startup|anak|kesehatan,playful|tenang,rounded santai
+excon-switzer,Excon,Switzer,,agensi|fashion|musik|startup,berani|editorial,poster tegas
+array-geist,Array,Geist,,teknologi|startup|fintech,futuris|teknis,lebar teknis
+telma-satoshi,Telma,Satoshi,,kuliner|umkm|kecantikan,playful|hangat,kontras organik
+bespoke-serif-supreme,Bespoke Serif,Supreme,,media|kesehatan|hospitality|arsitektur,hangat|editorial,serif humanis
+stardom-general-sans,Stardom,General Sans,,fashion|luxury|kecantikan,mewah|editorial,serif glamor
+nippo-ibm-plex-mono,Nippo,IBM Plex Mono,,teknologi|game|industri,teknis|futuris,condensed teknis
+switzer-zodiak,Switzer,Zodiak,,arsitektur|media|hospitality,editorial|tenang,Switzer + Zodiak miring hanya untuk kutipan
+cabinet-grotesk-general-sans,Cabinet Grotesk,General Sans,,agensi|startup|umkm,berani|hangat,judul berkarakter + teks ramah
+big-shoulders-display-host-grotesk,Big Shoulders Display,Host Grotesk,,olahraga|industri|event,tegas|berani,kapital raksasa
+panchang-general-sans,Panchang,General Sans,,teknologi|otomotif|game,futuris|berani,wordmark dan judul pendek
+bodoni-moda-instrument-sans,Bodoni Moda,Instrument Sans,,fashion|luxury|media,mewah|editorial,serif kontras tinggi + UI bersih
+supreme-supreme-martian-mono,Supreme,Supreme,Martian Mono,teknologi|saas|b2b,teknis,mono untuk meta dan timecode
+schibsted-grotesk-schibsted-grotesk-caveat,Schibsted Grotesk,Schibsted Grotesk,Caveat,media|umkm|kuliner,hangat|editorial,catatan tangan hanya bila memuat informasi
+gambetta-satoshi,Gambetta,Satoshi,,kesehatan|hospitality|kecantikan,hangat|tenang,serif lembut
+erode-switzer,Erode,Switzer,,media|edukasi|ngo,editorial|hangat,serif humanis
+sentient-general-sans,Sentient,General Sans,,luxury|arsitektur|kecantikan,tenang|mewah,serif ramping
+boska-instrument-sans,Boska,Instrument Sans,,hospitality|kuliner|fashion,hangat|mewah,serif berkarakter
+gloock-hanken-grotesk,Gloock,Hanken Grotesk,,media|hukum|luxury,editorial|tegas,serif gemuk elegan
+young-serif-dm-sans,Young Serif,DM Sans,,umkm|kuliner|ngo|hospitality,hangat|retro,serif hangat retro
+hedvig-letters-serif-inter-tight,Hedvig Letters Serif,Inter Tight,,edukasi|media|ngo,editorial,serif humanis rapi
+italiana-hanken-grotesk,Italiana,Hanken Grotesk,,luxury|kecantikan|fashion,mewah|tenang,"ramping, ukuran besar"
+syne-instrument-sans,Syne,Instrument Sans,,agensi|musik|arsitektur,berani|futuris,lebar nyentrik
+unbounded-figtree,Unbounded,Figtree,,game|startup|teknologi,futuris|berani,"bulat lebar, judul pendek"
+funnel-display-geist,Funnel Display,Geist,,saas|startup|teknologi,tenang|teknis,modern bersih
+mona-sans-mona-sans,Mona Sans,Mona Sans,,saas|b2b|fintech,teknis|tenang,"satu keluarga, lebar variabel"
+bricolage-grotesque-instrument-sans,Bricolage Grotesque,Instrument Sans,,agensi|startup|umkm,berani|hangat,optik variabel berkarakter
+familjen-grotesk-ibm-plex-mono,Familjen Grotesk,IBM Plex Mono,,fintech|saas|b2b,teknis|tenang,grotesk + mono data
+newsreader-inter-tight,Newsreader,Inter Tight,,media|edukasi|hukum,editorial|tenang,serif berita
+anton-inter-tight,Anton,Inter Tight,,olahraga|otomotif|event|media,tegas|berani,condensed berat
+tanker-satoshi,Tanker,Satoshi,,umkm|event|musik,berani|playful,gemuk condensed
+melodrama-switzer,Melodrama,Switzer,,fashion|kecantikan|media,mewah|editorial,serif dramatis
+clash-display-general-sans,Clash Display,General Sans,,agensi|startup|fashion,berani|editorial,judul berkarakter
+clash-grotesk-satoshi,Clash Grotesk,Satoshi,,saas|agensi,tegas|berani,grotesk tegas
+cormorant-garamond-mulish-pinyon-script,Cormorant Garamond,Mulish,Pinyon Script,hospitality|event|kecantikan,mewah|retro,script hanya untuk satu dua kata (undangan)
+fraunces-public-sans,Fraunces,Public Sans,,alam|kesehatan|ngo,hangat|tenang,serif lembut + teks institusi
+zilla-slab-karla,Zilla Slab,Karla,,alam|travel|umkm,hangat|retro,"slab hangat, kesan lapak"
+fjalla-one-literata,Fjalla One,Literata,,alam|travel|olahraga,tegas|hangat,outdoor + serif baca
+cormorant-garamond-public-sans,Cormorant Garamond,Public Sans,,properti|luxury|kesehatan,tenang|mewah,garamond halus + teks netral
+marcellus-albert-sans,Marcellus,Albert Sans,,properti|arsitektur|hospitality,tenang,roman terukir + sans tenang
+urbanist-source-serif-4,Urbanist,Source Serif 4,,properti|kesehatan,tenang,geometris + serif baca
+josefin-sans-mulish,Josefin Sans,Mulish,,properti|travel|kecantikan,tenang|retro,art deco ringan
+raleway-dm-sans,Raleway,DM Sans,,travel|hospitality,tenang,ringan elegan
+sora-ibm-plex-sans,Sora,IBM Plex Sans,,fintech|b2b|saas,teknis,geometris lebar + sans korporat
+manrope-ibm-plex-serif,Manrope,IBM Plex Serif,,fintech|hukum|b2b,tenang|editorial,sans lembut + serif institusi
+outfit-public-sans,Outfit,Public Sans,,ecommerce|kesehatan|fintech,tenang,bersih netral
+lexend-figtree,Lexend,Figtree,,kesehatan|edukasi|ecommerce,tenang,jernih dan ramah
+ibm-plex-serif-ibm-plex-sans,IBM Plex Serif,IBM Plex Sans,,hukum|fintech|b2b|industri,tegas|teknis,satu superfamili korporat
+source-serif-4-public-sans,Source Serif 4,Public Sans,,kesehatan|hukum|ngo,tenang|editorial,serif jelas + teks netral
+chivo-ibm-plex-sans,Chivo,IBM Plex Sans,,industri|otomotif|b2b,tegas,grotesk tegas
+roboto-slab-work-sans,Roboto Slab,Work Sans,,industri|alam,tegas|hangat,slab kokoh
+archivo-work-sans,Archivo,Work Sans,,industri|ecommerce,tegas,grotesk lebar
+rubik-public-sans,Rubik,Public Sans,,ecommerce|fintech,playful|tenang,sudut bulat + netral
+be-vietnam-pro-source-serif-4,Be Vietnam Pro,Source Serif 4,,travel|ecommerce|kesehatan,hangat,humanis + serif baca
+wix-madefor-display-figtree,Wix Madefor Display,Figtree,,kesehatan|saas|ecommerce,tenang,humanis produk

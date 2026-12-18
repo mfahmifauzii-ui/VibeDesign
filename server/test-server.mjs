@@ -183,6 +183,14 @@ assert.deepEqual(vdjFileProblems(vd, "penuh", true), [], "pola dipakai harus lol
 fs.rmSync(path.join(vd, "css"), { recursive: true }); fs.rmSync(path.join(vd, "landing.html"));
 fs.appendFileSync(path.join(vd, ".vdj", "design.md"), "\nPola undian: menyimpang karena isi spasial");
 assert.deepEqual(vdjFileProblems(vd, "penuh", true), [], "alasan menyimpang harus lolos");
+// gerbang font: territory persuade tanpa font.json ditolak, lolos bila font.json ada atau ada alasan menyimpang
+const dzOri = fs.readFileSync(path.join(vd, ".vdj", "design.md"), "utf8"); fs.writeFileSync(path.join(vd, ".vdj", "design.md"), dzOri.replace(/menyimpang/gi, "berbeda"));
+fs.writeFileSync(path.join(vd, ".vdj", "territory.json"), JSON.stringify({ mode: "persuade" }));
+assert.equal(vdjFileProblems(vd, "penuh", true).length, 1, "persuade tanpa font.json harus ditolak");
+fs.writeFileSync(path.join(vd, ".vdj", "font.json"), JSON.stringify({ id: "x" }));
+assert.deepEqual(vdjFileProblems(vd, "penuh", true), [], "font.json ada harus lolos");
+fs.rmSync(path.join(vd, ".vdj", "font.json"));
+fs.writeFileSync(path.join(vd, ".vdj", "design.md"), dzOri);
 fs.rmSync(path.join(vd, ".vdj", "territory.json"));
 // pratinjau situs vdj: sajikan folder project, tolak folder titik dan ekstensi non-statis
 const vpj = (await act("projects.create", { name: "Situs Vdj" })).data.id; const vpdir = path.join(WS, vpj);

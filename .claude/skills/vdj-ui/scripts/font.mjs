@@ -20,6 +20,56 @@ if (args[0] === 'search') {
   console.log('\nUnduh: node font.mjs <fontshare|google> <slug|Family> <bobot> --as "Nama"');
   process.exit(0);
 }
+// vdj-ui: `node font.mjs pair --brief "<brief>" [--industri a,b] [--mood x,y] [--n 3] [--reroll N] [--exclude id,id] [--project dir] [--save id]`
+// Undian pasangan font yang cocok industri (data/pasangan-font.csv, tag industri dan mood), seed dari brief + reroll.
+// Font yang sudah dipakai proyek lain di workspace/*/.vdj/font.json dihindari supaya antar-proyek tidak seragam.
+if (args[0] === 'pair') {
+  const here = path.dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1'));
+  const parse = (f) => { const [h, ...rs] = fs.readFileSync(path.join(here, '..', 'data', f), 'utf8').trim().split(/\r?\n/); const cols = h.split(','); return rs.map((r) => { const v = []; let cur = '', q = false; for (const ch of r) { if (ch === '"') q = !q; else if (ch === ',' && !q) { v.push(cur); cur = ''; } else cur += ch; } v.push(cur); return Object.fromEntries(cols.map((c, i) => [c, v[i] || ''])); }); };
+  const o = (k, d) => { const i = args.indexOf(`--${k}`); return i > -1 ? args[i + 1] : d; };
+  const brief = (o('brief', '') || '').toLowerCase();
+  const KW = { kesehatan: 'klinik|dokter|gigi|rumah sakit|kesehatan|health|medis|apotek|terapi|dental|fisioterapi', kuliner: 'restoran|cafe|kafe|makan|kuliner|bakery|roti|dapur|menu|catering|food|warung|resto', kopi: 'kopi|coffee|roaster|roastery|teh|tea|minuman', fintech: 'fintech|pembayaran|payment|bank|pinjaman|investasi|keuangan|dompet|asuransi|akuntansi|pembukuan|pajak', saas: 'saas|software|platform|dashboard|aplikasi web|crm|erp', teknologi: 'teknologi|tech|\\bai|\\bit|developer|cloud|cyber|data|api|robot|iot', edukasi: 'sekolah|kursus|bootcamp|belajar|edukasi|kampus|universitas|course|akademi|\\bles', properti: 'properti|rumah|apartemen|real estate|perumahan|kpr|interior', fashion: 'fashion|busana|pakaian|brand baju|streetwear|butik|couture|sepatu', kecantikan: 'kecantikan|skincare|salon|spa|beauty|kosmetik|makeup|barber|wellness', otomotif: 'mobil|motor|otomotif|bengkel|kendaraan|\\bev|\\bcar', travel: 'travel|wisata|tour|liburan|tiket|trip|destinasi', hospitality: 'hotel|resor|resort|villa|penginapan|homestay|glamping', hukum: 'hukum|pengacara|law|notaris|legal|konsultan hukum', agensi: 'agensi|agency|studio|kreatif|portofolio|portfolio|desain|branding|produksi', anak: 'anak|kids|bayi|baby|parenting|playgroup|mainan', olahraga: 'olahraga|gym|fitness|futsal|sport|yoga|lari|golf|padel|klub', musik: 'musik|music|band|konser|festival|label|\\bdj', umkm: 'umkm|toko|usaha|warung|lokal|jasa|laundry|service|katering', ngo: 'ngo|yayasan|donasi|sosial|komunitas|nonprofit|relawan|charity', industri: 'pabrik|manufaktur|konstruksi|logistik|industri|tambang|kontraktor|distribusi', media: 'media|berita|majalah|blog|artikel|podcast|newsletter|jurnal', game: 'game|esports|gaming|gim', ecommerce: 'e-commerce|ecommerce|toko online|marketplace|belanja|shop|retail', luxury: 'mewah|luxury|premium|eksklusif|jewelry|perhiasan', alam: 'alam|pertanian|kebun|organik|lingkungan|outdoor|camping|hutan|nature', event: 'event|pameran|expo|wedding|pernikahan|konferensi|acara', arsitektur: 'arsitek|arsitektur|studio desain|kontraktor|interior', startup: 'startup|mvp|launch|rilis produk', b2b: 'b2b|enterprise|korporat|perusahaan|solusi bisnis|konsultan' };
+  let tags = (o('industri', '') || '').split(',').filter(Boolean);
+  if (!tags.length) {
+    // kata utuh (bukan potongan: "Bandung" bukan "band"); urut kemunculan di brief, tag pertama paling berat
+    const hits = Object.entries(KW).map(([t, re]) => { const m = new RegExp('(?:^|[^a-z0-9])(?:' + re.replace(/ /g, '\\s') + ')(?![a-z0-9])').exec(' ' + brief + ' '); return m ? [t, m.index] : null; }).filter(Boolean).sort((a, b) => a[1] - b[1]);
+    tags = hits.map(([t]) => t);
+  }
+  if (tags.includes('kopi') && !tags.includes('kuliner')) tags.push('kuliner');
+  const moods = (o('mood', '') || '').split(',').filter(Boolean);
+  const n = +o('n', 3), reroll = +o('reroll', 0);
+  const excl = new Set((o('exclude', '') || '').split(',').filter(Boolean));
+  const proj = o('project', '');
+  // riwayat: display yang sudah dipakai proyek lain
+  const used = new Set();
+  try { const ws = path.join(process.cwd(), 'workspace'); for (const d of fs.readdirSync(ws)) { const f = path.join(ws, d, '.vdj', 'font.json'); if (fs.existsSync(f) && path.resolve(path.join(ws, d)) !== path.resolve(proj || '-')) { try { const j = JSON.parse(fs.readFileSync(f, 'utf8')); if (j.display) used.add(j.display); } catch {} } } } catch {}
+  const pairs = parse('pasangan-font.csv'), fonts = Object.fromEntries(parse('font.csv').map((f) => [f.nama, f]));
+  if (o('save')) {
+    const p0 = pairs.find((p) => p.id === o('save')); if (!p0) { console.error('id tidak ada'); process.exit(1); }
+    if (!proj) { console.error('--save perlu --project'); process.exit(1); }
+    const dir = path.join(proj, '.vdj'); fs.mkdirSync(dir, { recursive: true }); fs.writeFileSync(path.join(dir, 'font.json'), JSON.stringify({ id: p0.id, display: p0.display, text: p0.text, aksen: p0.aksen, tags }, null, 1)); console.log('tersimpan', p0.id); process.exit(0);
+  }
+  let seed = 2166136261; for (const ch of brief + '|' + reroll) { seed ^= ch.charCodeAt(0); seed = Math.imul(seed, 16777619) >>> 0; }
+  const rnd = () => { seed = (seed + 0x6D2B79F5) >>> 0; let t = seed; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+  const score = (p) => { const it = p.industri.split('|'), mo = p.mood.split('|'); return (tags.length ? tags.reduce((a, t, i) => a + (it.includes(t) ? (i === 0 ? 4 : 2) : 0), 0) : 1) + moods.filter((m) => mo.includes(m)).length; };
+  let pool = pairs.filter((p) => !excl.has(p.id) && !used.has(p.display));
+  const matched = tags.length ? pool.filter((p) => score(p) >= 2) : pool;
+  console.log(`INDUSTRI: ${tags.length ? tags.join(', ') : 'tidak terdeteksi (undian bebas; beri --industri)'}${moods.length ? ' | MOOD: ' + moods.join(', ') : ''}`);
+  if (used.size) console.log(`Dihindari (dipakai proyek lain): ${[...used].join(', ')}`);
+  console.log(`Kandidat sesuai: ${matched.length} dari ${pairs.length} pasangan\n`);
+  const pick = []; let cand = matched.slice();
+  while (pick.length < n && cand.length) {
+    const w = cand.map((p) => Math.pow(score(p), 2)); let r = rnd() * w.reduce((a, b) => a + b, 0), i = 0; while (r > w[i] && i < cand.length - 1) { r -= w[i]; i++; }
+    const c = cand[i]; pick.push(c); cand = cand.filter((p) => p.display !== c.display && p.mood.split('|')[0] !== c.mood.split('|')[0] || (cand.length < 6 && p.display !== c.display));
+  }
+  pick.forEach((p, k) => {
+    console.log(`${k + 1}. ${p.id}\n   display: ${p.display} | teks: ${p.text}${p.aksen ? ' | aksen: ' + p.aksen : ''}\n   industri: ${p.industri.replace(/\|/g, ', ')} | mood: ${p.mood.replace(/\|/g, ', ')}\n   catatan: ${p.catatan}`);
+    for (const nm of new Set([p.display, p.text, p.aksen].filter(Boolean))) { const f = fonts[nm]; if (f) console.log(`   unduh: node .claude/skills/vdj-ui/scripts/font.mjs ${f.sumber} ${f.sumber === 'google' ? '"' + f.slug + '"' : f.slug} ${f.bobot.replace(/;/g, ',')} --dir ${proj ? proj + '/fonts' : 'fonts'}`); }
+  });
+  console.log('\nPilih satu (boleh reroll: --reroll N), tulis alasan di .vdj/design.md, simpan: node font.mjs pair --save <id> --project <dir>');
+  console.log('Yang tidak dipilih bukan alasan memakai Inter/Playfair/Fraunces-refleks. Menyimpang dari undian hanya bila brief menyebut font atau gaya yang bisa dikutip.');
+  process.exit(0);
+}
 const flags = new Set(args.filter((a) => a === '--italic' || a === '--ext' || a === '--next'));
 const opt = (k, d) => { const i = args.indexOf(`--${k}`); return i > -1 ? args[i + 1] : d; };
 const [provider, family, weights = '400'] = args.filter((a, i) => !a.startsWith('--') && !['--dir', '--as'].includes(args[i - 1]));

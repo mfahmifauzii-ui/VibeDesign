@@ -8,7 +8,7 @@ Tentukan peran: **display** (suara pembuat gambar), **text** (baca dan UI), opsi
 
 Pilih suara dari konsep: konsep museum butuh kehalusan label; konsep "compile" butuh mono; merek bidang-warna butuh grotesk berat.
 
-Cari di `data/font.csv` (`node scripts/font.mjs search "<kata>"`), lalu unduh lokal: `node scripts/font.mjs fontshare <slug> 500,800 --as "Nama"` atau `google "<Family>" 400,700`. Letakkan di `fonts/` proyek, jangan memakai CDN. Pasangan yang terbukti di `data/pasangan-font.csv`.
+**Pasangan font diundi, bukan dipilih dari kebiasaan.** `node scripts/font.mjs pair --brief "<brief>" --project <dir>` memilih 3 kandidat dari `data/pasangan-font.csv` (116 pasangan bertag industri dan mood; tag terdeteksi dari brief, atau beri `--industri kesehatan,anak --mood hangat`). Pilih satu, tulis alasannya di design.md, simpan dengan `--save <id>`. `--reroll N` mengundi ulang, `--exclude id` mencoret. Font yang sudah dipakai proyek lain di `workspace/*/.vdj/font.json` otomatis dihindari. Server menolak proyek persuade/experience tanpa `.vdj/font.json`. Peran per font ada di `data/font.csv` (`node scripts/font.mjs search "<kata>"` untuk mencari aksen), lalu unduh lokal: `node scripts/font.mjs fontshare <slug> 500,800 --as "Nama"` atau `google "<Family>" 400,700`. Letakkan di `fonts/` proyek, jangan memakai CDN. Pasangan yang terbukti di `data/pasangan-font.csv`.
 
 Hindari sebagai refleks: Inter, Fraunces, Instrument Serif, Playfair. Jangan memilih font "karena populer".
 

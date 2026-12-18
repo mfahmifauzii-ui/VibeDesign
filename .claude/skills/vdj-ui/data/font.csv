@@ -1,49 +1,150 @@
-nama,sumber,slug,peran,karakter,cocok_untuk
-Switzer,fontshare,switzer,text|display,Swiss netral mirip Neue Montreal,studio|saas|korporat
-General Sans,fontshare,general-sans,text,sedikit geometris ramah presisi,umum|lokal|jasa
-Satoshi,fontshare,satoshi,text|display,geometris modern sangat populer (pakai dengan alasan),produk|startup
-Supreme,fontshare,supreme,text,x-height tinggi tajam condong teknis,teknologi|app
-Synonym,fontshare,synonym,text,grotesk berkarakter di huruf a g,editorial|kreatif
-Cabinet Grotesk,fontshare,cabinet-grotesk,display,tebal berkarakter untuk judul,merek|lokal|makanan
-Clash Display,fontshare,clash-display,display,tebal kontemporer,merek|kreatif
-Clash Grotesk,fontshare,clash-grotesk,display|text,tebal kontemporer,merek|kreatif
-Panchang,fontshare,panchang,display,ultra lebar arsitektural,teknologi|arsitektur
-Tanker,fontshare,tanker,display,condensed berat gaya poster,acara|olahraga|musik
-Melodrama,fontshare,melodrama,display,condensed kontras tinggi dramatis,fashion|budaya
-Zodiak,fontshare,zodiak,display|text,serif kontemporer tajam miring bagus,editorial|budaya
-Gambetta,fontshare,gambetta,display|text,klasik halus,editorial|hospitality
-Erode,fontshare,erode,display|text,serif lembut kontemporer,wellness|makanan
-Sentient,fontshare,sentient,text|display,serif sastra tenang,penerbit|budaya
-Boska,fontshare,boska,display,serif kontras tinggi dramatis,fashion|kuliner
-Gambarino,fontshare,gambarino,display,serif satu bobot penuh gaya,kuliner|butik
-Azeret Mono,fontshare,azeret-mono,accent,mono geometris presisi,data|teknis
-Inter Tight,google,Inter Tight,text,Inter potongan rapat netral sampai anonim,app|dashboard
-Instrument Sans,google,Instrument Sans,text,agak condensed editorial teknis punya sumbu lebar,studio|produk
-Schibsted Grotesk,google,Schibsted Grotesk,text|display,grotesk koran hangat kokoh,media|lokal
-Host Grotesk,google,Host Grotesk,text,bersih sedikit humanis,umum
-Hanken Grotesk,google,Hanken Grotesk,text,geometris ringan,umum|app
-Mona Sans,google,Mona Sans,display|text,lebar dan bobot variabel,merek|produk
-Geist,google,Geist,text,grotesk bergaya developer,developer|saas
-Familjen Grotesk,google,Familjen Grotesk,text|display,Skandinavia idiosinkratik,kreatif
-Bricolage Grotesque,google,Bricolage Grotesque,display,grotesk ekspresif ukuran optis,merek|kreatif
-Big Shoulders Display,google,Big Shoulders Display,display,condensed industrial banyak bobot,bengkel|olahraga|lokal
-Anton,google,Anton,display,ultra condensed poster (pakai sangat besar),acara|olahraga
-Unbounded,google,Unbounded,display,lebar membulat techno,web3|game
-Syne,google,Syne,display,lebar nyeleneh sekolah seni,kreatif|seni
-Funnel Display,google,Funnel Display,display,grotesk tampilan modern berkarakter,merek|produk
-Archivo,google,Archivo,display|text,lebar variabel 62-125 satu keluarga dua kepribadian,lokal|umum
-Newsreader,google,Newsreader,text|display,ukuran optis editorial,media|penerbit
-Gloock,google,Gloock,display,serif berat kontras tinggi,kuliner|budaya
-Young Serif,google,Young Serif,display,serif lama hangat,kuliner|lokal
-Bodoni Moda,google,Bodoni Moda,display,kontras fashion ukuran optis,fashion|beauty
-Libre Caslon Display,google,Libre Caslon Display,display,anggun seperti buku,butik|budaya
-Hedvig Letters Serif,google,Hedvig Letters Serif,display|text,kontemporer sedikit aneh memorable,kreatif|budaya
-Italiana,google,Italiana,display,kapital tipis fashion,fashion|beauty
-JetBrains Mono,google,JetBrains Mono,accent,mono untuk data dan kode,developer|data
-DM Mono,google,DM Mono,accent,mono lembut,data|teknis
-IBM Plex Mono,google,IBM Plex Mono,accent,mono netral,developer|data
-Fragment Mono,google,Fragment Mono,accent,mono berkarakter,kreatif|teknis
-Martian Mono,google,Martian Mono,accent,mono lebar berkarakter,teknis|produk
-Caveat,google,Caveat,accent,tulisan tangan untuk catatan bermakna,lokal|kreatif
-Nothing You Could Do,google,Nothing You Could Do,accent,tulisan tangan kasual,lokal|kreatif
-Pinyon Script,google,Pinyon Script,accent,skrip formal satu aksen,pernikahan|butik
+nama,sumber,slug,peran,karakter,cocok_untuk,bobot
+Switzer,fontshare,switzer,text|display,Swiss netral mirip Neue Montreal,agensi|arsitektur|edukasi|fashion|hospitality|kecantikan|media|musik|ngo|startup,400;500;700
+General Sans,fontshare,general-sans,text,sedikit geometris ramah presisi,agensi|anak|arsitektur|fashion|game|kecantikan|kesehatan|luxury|otomotif|saas|startup|teknologi|umkm,400;500;700
+Satoshi,fontshare,satoshi,text|display,geometris modern sangat populer (pakai dengan alasan),agensi|edukasi|event|hospitality|kecantikan|kesehatan|kuliner|media|musik|saas|umkm,400;500;700
+Supreme,fontshare,supreme,text,x-height tinggi tajam condong teknis,arsitektur|b2b|hospitality|kesehatan|media|saas|teknologi,400;500;700
+Synonym,fontshare,synonym,text,grotesk berkarakter di huruf a g,editorial|kreatif,400;500;700
+Cabinet Grotesk,fontshare,cabinet-grotesk,display,tebal berkarakter untuk judul,agensi|startup|umkm,400;500;700
+Clash Display,fontshare,clash-display,display,tebal kontemporer,agensi|fashion|startup,400;500;700
+Clash Grotesk,fontshare,clash-grotesk,display|text,tebal kontemporer,agensi|saas,400;500;700
+Panchang,fontshare,panchang,display,ultra lebar arsitektural,game|otomotif|teknologi,400;500;700
+Tanker,fontshare,tanker,display,condensed berat gaya poster,event|musik|umkm,400;500;700
+Melodrama,fontshare,melodrama,display,condensed kontras tinggi dramatis,fashion|kecantikan|media,400;500;700
+Zodiak,fontshare,zodiak,display|text,serif kontemporer tajam miring bagus,arsitektur|hospitality|media,400;500;700
+Gambetta,fontshare,gambetta,display|text,klasik halus,hospitality|kecantikan|kesehatan,400;500;700
+Erode,fontshare,erode,display|text,serif lembut kontemporer,edukasi|media|ngo,400;500;700
+Sentient,fontshare,sentient,text|display,serif sastra tenang,arsitektur|kecantikan|luxury,400;500;700
+Boska,fontshare,boska,display,serif kontras tinggi dramatis,fashion|hospitality|kuliner,400;500;700
+Gambarino,fontshare,gambarino,display,serif satu bobot penuh gaya,kuliner|butik,400;500;700
+Azeret Mono,fontshare,azeret-mono,accent,mono geometris presisi,data|teknis,400;500;700
+Inter Tight,google,Inter Tight,text,Inter potongan rapat netral sampai anonim,edukasi|event|fashion|hukum|luxury|media|ngo|olahraga|otomotif,400;500;700
+Instrument Sans,google,Instrument Sans,text,agak condensed editorial teknis punya sumbu lebar,agensi|arsitektur|event|fashion|hospitality|hukum|kuliner|luxury|media|musik|startup|umkm,400;500;700
+Schibsted Grotesk,google,Schibsted Grotesk,text|display,grotesk koran hangat kokoh,kuliner|media|umkm,400;500;700
+Host Grotesk,google,Host Grotesk,text,bersih sedikit humanis,event|industri|olahraga,400;500;700
+Hanken Grotesk,google,Hanken Grotesk,text,geometris ringan,agensi|fashion|game|hospitality|hukum|kecantikan|luxury|media|musik|teknologi,400;500;700
+Mona Sans,google,Mona Sans,display|text,lebar dan bobot variabel,b2b|fintech|saas,400;500;700
+Geist,google,Geist,text,grotesk bergaya developer,fintech|saas|startup|teknologi,400;500;700
+Familjen Grotesk,google,Familjen Grotesk,text|display,Skandinavia idiosinkratik,b2b|fintech|saas,400;500;700
+Bricolage Grotesque,google,Bricolage Grotesque,display,grotesk ekspresif ukuran optis,agensi|startup|umkm,400;500;700
+Big Shoulders Display,google,Big Shoulders Display,display,condensed industrial banyak bobot,event|industri|olahraga,400;500;700
+Anton,google,Anton,display,ultra condensed poster (pakai sangat besar),event|media|olahraga|otomotif,400;500;700
+Unbounded,google,Unbounded,display,lebar membulat techno,game|startup|teknologi,400;500;700
+Syne,google,Syne,display,lebar nyeleneh sekolah seni,agensi|arsitektur|musik,400;500;700
+Funnel Display,google,Funnel Display,display,grotesk tampilan modern berkarakter,saas|startup|teknologi,400;500;700
+Archivo,google,Archivo,display|text,lebar variabel 62-125 satu keluarga dua kepribadian,ecommerce|industri|olahraga|otomotif,400;500;700
+Newsreader,google,Newsreader,text|display,ukuran optis editorial,edukasi|hukum|media,400;500;700
+Gloock,google,Gloock,display,serif berat kontras tinggi,hukum|luxury|media,400;500;700
+Young Serif,google,Young Serif,display,serif lama hangat,hospitality|kuliner|ngo|umkm,400;500;700
+Bodoni Moda,google,Bodoni Moda,display,kontras fashion ukuran optis,fashion|luxury|media,400;500;700
+Libre Caslon Display,google,Libre Caslon Display,display,anggun seperti buku,hukum|luxury|media,400;500;700
+Hedvig Letters Serif,google,Hedvig Letters Serif,display|text,kontemporer sedikit aneh memorable,edukasi|media|ngo,400;500;700
+Italiana,google,Italiana,display,kapital tipis fashion,fashion|kecantikan|luxury,400;500;700
+JetBrains Mono,google,JetBrains Mono,accent,mono untuk data dan kode,developer|data,400;500;700
+DM Mono,google,DM Mono,accent,mono lembut,agensi|fashion|musik,400;500;700
+IBM Plex Mono,google,IBM Plex Mono,accent,mono netral,b2b|fintech|game|industri|saas|teknologi,400;500;700
+Fragment Mono,google,Fragment Mono,accent,mono berkarakter,kreatif|teknis,400;500;700
+Martian Mono,google,Martian Mono,accent,mono lebar berkarakter,b2b|saas|teknologi,400;500;700
+Caveat,google,Caveat,accent,tulisan tangan untuk catatan bermakna,kuliner|media|umkm,400;500;700
+Nothing You Could Do,google,Nothing You Could Do,accent,tulisan tangan kasual,lokal|kreatif,400;500;700
+Pinyon Script,google,Pinyon Script,accent,skrip formal satu aksen,event|hospitality|kecantikan,400;500;700
+Fraunces,google,Fraunces,display,"serif lembut variabel, optik hangat bisa nyentrik",alam|anak|kesehatan|kuliner|ngo|umkm,400;600;800
+DM Serif Display,google,DM Serif Display,display,"serif kontras tinggi hangat, judul editorial",hospitality|kecantikan|kuliner,400
+Cormorant Garamond,google,Cormorant Garamond,display,"garamond halus kontras tajam, mewah tenang",event|fashion|hospitality|kecantikan|kesehatan|luxury|properti,400;600;700
+Abril Fatface,google,Abril Fatface,display,"didone gemuk poster, fashion dan majalah",event|fashion|media,400
+Rozha One,google,Rozha One,display,didone berat condong dramatis,fashion|kecantikan|kuliner,400
+Yeseva One,google,Yeseva One,display,serif feminin berkarakter,fashion|kecantikan,400
+Prata,google,Prata,display,didone ringan anggun,arsitektur|luxury|properti,400
+Marcellus,google,Marcellus,display,"roman terukir, arsitektural",arsitektur|hospitality|hukum|properti,400
+Cinzel,google,Cinzel,display,"kapital roman monumental, heritage",hospitality|hukum|luxury,400;700
+Spectral,google,Spectral,text,serif baca editorial rapi,alam|fashion|hospitality|kecantikan|ngo|olahraga|travel,300;400;600
+Source Serif 4,google,Source Serif 4,text,serif baca netral tajam,arsitektur|ecommerce|edukasi|hospitality|hukum|kesehatan|media|ngo|olahraga|properti|travel,400;600
+Literata,google,Literata,text,serif baca nyaman untuk artikel panjang,alam|edukasi|media|ngo|olahraga|travel,400;600
+Crimson Pro,google,Crimson Pro,text,serif buku klasik,hospitality|kecantikan|properti|travel,400;600
+EB Garamond,google,EB Garamond,text,"garamond buku, literer",arsitektur|fashion|hospitality|hukum|luxury,400;500
+Old Standard TT,google,Old Standard TT,display,"didone akademik, hukum dan institusi",edukasi|hukum|media|ngo,400;700
+Playfair Display,google,Playfair Display,display,"serif kontras populer, pakai dengan alasan",,600;800
+Noto Serif Display,google,Noto Serif Display,display,serif display kontras ekstrem,fashion|luxury|media,400;700
+Bitter,google,Bitter,text,slab serif ramah untuk baca,,400;700
+Zilla Slab,google,Zilla Slab,display,slab humanis hangat,alam|edukasi|ngo|travel|umkm,500;700
+Roboto Slab,google,Roboto Slab,display,slab netral teknis,alam|b2b|industri|otomotif,400;700
+Alfa Slab One,google,Alfa Slab One,display,slab gemuk poster retro,kuliner|olahraga|otomotif,400
+Chonburi,google,Chonburi,display,"didone berat eksotis, kuliner dan budaya",hospitality|kuliner|travel|umkm,400
+Shrikhand,google,Shrikhand,display,script gemuk playful retro,anak|event|kuliner|umkm,400
+Bagel Fat One,google,Bagel Fat One,display,bulat gemuk ceria,anak|ecommerce|game|kuliner,400
+Space Grotesk,google,Space Grotesk,display,grotesk teknis kuirky futuris,agensi|fintech|musik|ngo|saas|startup|teknologi,400;500;700
+Manrope,google,Manrope,text,geometris lembut serbaguna,b2b|fintech|hukum,400;600;800
+Sora,google,Sora,display,geometris lebar teknologi,b2b|fintech|saas|teknologi,400;600;800
+Outfit,google,Outfit,display,geometris bersih ramah,ecommerce|edukasi|fintech|kesehatan|saas|startup,400;600;800
+Lexend,google,Lexend,text,"dirancang untuk keterbacaan, lega",ecommerce|edukasi|kesehatan|ngo,400;600;800
+Figtree,google,Figtree,text,ramah bersih untuk produk,anak|ecommerce|edukasi|game|hospitality|kecantikan|kesehatan|kuliner|saas|startup|teknologi,400;600;800
+Plus Jakarta Sans,google,Plus Jakarta Sans,display,grotesk modern asia tenggara,ecommerce|fintech|saas|umkm,400;600;800
+Be Vietnam Pro,google,Be Vietnam Pro,text,humanis modern luas bobotnya,agensi|ecommerce|fashion|game|kecantikan|kesehatan|kuliner|musik|travel,400;600;800
+Albert Sans,google,Albert Sans,display,grotesk geometris tenang,arsitektur|edukasi|hospitality|media|ngo|properti,400;600;800
+Red Hat Display,google,Red Hat Display,display,geometris tegas untuk judul,b2b|fintech|teknologi,400;700;900
+Raleway,google,Raleway,display,elegan ringan klasik web,hospitality|kecantikan|travel,400;600;800
+Josefin Sans,google,Josefin Sans,display,geometris vintage art deco,fashion|hospitality|kecantikan|properti|travel,300;400;700
+Jost,google,Jost,display,"futura modern, minimal",arsitektur|fashion|luxury,400;500;700
+Onest,google,Onest,text,grotesk netral modern,ecommerce|saas|umkm,400;600;800
+DM Sans,google,DM Sans,text,geometris rendah kontras ramah,anak|ecommerce|event|fintech|hospitality|kesehatan|kuliner|ngo|olahraga|otomotif|saas|travel|umkm,400;600
+Public Sans,google,Public Sans,text,"netral institusi, dokumen",agensi|alam|arsitektur|b2b|ecommerce|edukasi|fintech|hukum|industri|kesehatan|luxury|media|ngo|otomotif|properti|teknologi|umkm,400;600
+Work Sans,google,Work Sans,text,grotesk fungsional,alam|ecommerce|event|fashion|industri|kuliner|media|otomotif,400;600;800
+Karla,google,Karla,text,grotesk kasual berkarakter,agensi|alam|anak|arsitektur|ecommerce|event|game|kuliner|luxury|media|musik|olahraga|properti|startup|travel|umkm,400;600
+Epilogue,google,Epilogue,display,grotesk editorial tebal,agensi|media|startup,400;600;800
+Urbanist,google,Urbanist,display,geometris urban rapi,kesehatan|properti|saas|travel,400;600;800
+Sen,google,Sen,display,"geometris tenang, kreatif",agensi|arsitektur|edukasi,400;700;800
+Mulish,google,Mulish,text,minimalis bersih,anak|ecommerce|event|fashion|hospitality|kecantikan|kuliner|properti|saas|travel|umkm,400;600;800
+Commissioner,google,Commissioner,text,humanis modern serbaguna,,400;600;800
+Anybody,google,Anybody,display,"sumbu lebar variabel, gaya eksperimental",agensi|event|game|musik,400;700;900
+Gabarito,google,Gabarito,display,geometris ceria tegas,anak|ecommerce|edukasi|game,400;600;800
+Geologica,google,Geologica,display,geometris kaku modern,b2b|industri|otomotif|teknologi,400;600;800
+Golos Text,google,Golos Text,text,humanis jernih,,400;600;800
+Rethink Sans,google,Rethink Sans,display,grotesk hangat modern,edukasi|kesehatan|ngo,400;600;800
+Sofia Sans,google,Sofia Sans,text,humanis rapat netral,,400;600;800
+Kumbh Sans,google,Kumbh Sans,display,geometris luas bersih,kecantikan|properti|travel,400;600;800
+Chivo,google,Chivo,display,grotesk tegas banyak bobot,agensi|b2b|industri|media|otomotif|teknologi,400;700;900
+Rubik,google,Rubik,display,sudut membulat ramah,anak|ecommerce|fintech|game|olahraga,400;600;800
+Barlow,google,Barlow,text,industri rapi mirip sinyal jalan,event|game|musik|olahraga|otomotif|teknologi,400;600;800
+Wix Madefor Display,google,Wix Madefor Display,display,humanis bersih untuk produk,ecommerce|kesehatan|saas,400;600;800
+Reddit Sans,google,Reddit Sans,text,humanis modern ramah,ecommerce|saas|umkm,400;600;800
+Bebas Neue,google,Bebas Neue,display,"kapital condensed klasik, olahraga dan poster",event|musik|olahraga|otomotif,400
+Oswald,google,Oswald,display,condensed tegas berita dan event,media|ngo|olahraga,400;600;700
+Barlow Condensed,google,Barlow Condensed,display,condensed industri rapi,b2b|industri|otomotif,500;700;800
+League Gothic,google,League Gothic,display,condensed sangat sempit poster,event|fashion|media|musik,400
+Fjalla One,google,Fjalla One,display,condensed humanis outdoor,alam|ngo|olahraga|travel,400
+Antonio,google,Antonio,display,condensed ramping modern,agensi|fashion|musik,400;700
+Teko,google,Teko,display,condensed teknis game,game|olahraga|teknologi,400;600;700
+Staatliches,google,Staatliches,display,kapital pipih retro poster,event|kuliner|musik,400
+Passion One,google,Passion One,display,gemuk berat sport,anak|kuliner|olahraga,400;700
+Dela Gothic One,google,Dela Gothic One,display,"gothic super berat jepang, brutal",agensi|fashion|game|musik,400
+Rubik Mono One,google,Rubik Mono One,display,"mono lebar gemuk, streetwear",agensi|fashion|musik,400
+Bungee,google,Bungee,display,signage vertikal urban,event|kuliner|otomotif,400
+Climate Crisis,google,Climate Crisis,display,gemuk meleleh eksperimental,agensi|musik|ngo,400
+Tilt Warp,google,Tilt Warp,display,miring gemuk playful modern,anak|ecommerce|game,400
+Titan One,google,Titan One,display,gemuk bulat anak dan game,anak|game,400
+Lilita One,google,Lilita One,display,gemuk ramah kasual,,400
+Righteous,google,Righteous,display,retro futuris tebal,game|musik|teknologi,400
+Gasoek One,google,Gasoek One,display,"gemuk ekstrem korea, streetwear",agensi|fashion|musik,400
+Fredoka,google,Fredoka,display,bulat ceria anak,anak|edukasi|kesehatan,400;600
+Baloo 2,google,Baloo 2,display,bulat hangat india-sea,anak|ecommerce|kuliner|umkm,400;600;800
+Quicksand,google,Quicksand,text,bulat ringan ramah,anak|ecommerce|game|kuliner,400;600;700
+Nunito,google,Nunito,text,bulat lembut serbaguna,anak|ecommerce|edukasi|event|game|kesehatan|kuliner|olahraga|umkm,400;600;800
+Permanent Marker,google,Permanent Marker,aksen,"spidol tangan, catatan dan stiker",anak|event|kuliner|umkm,400
+Kalam,google,Kalam,aksen,tulisan tangan terbaca,,400;700
+Gochi Hand,google,Gochi Hand,aksen,tulisan tangan playful,,400
+Shadows Into Light,google,Shadows Into Light,aksen,coretan tipis santai,,400
+Homemade Apple,google,Homemade Apple,aksen,tanda tangan dan catatan pribadi,,400
+Space Mono,google,Space Mono,aksen,mono kuirky retro-teknis,agensi|event|fintech|game|musik|saas|startup|teknologi,400;700
+Fira Code,google,Fira Code,aksen,"mono kode, developer",,400;600
+Red Hat Mono,google,Red Hat Mono,aksen,mono ramah rapi,b2b|fintech|teknologi,400;600
+Chivo Mono,google,Chivo Mono,aksen,mono grotesk modern,agensi|media|teknologi,400;600
+IBM Plex Sans,google,IBM Plex Sans,text,sans korporat teknis,b2b|fintech|hukum|industri|otomotif|saas|startup|teknologi,400;600
+IBM Plex Serif,google,IBM Plex Serif,text,serif korporat teknis,b2b|fintech|hukum|industri,400;600
+Author,fontshare,author,text,"humanis kontras tinggi, editorial",agensi|edukasi|media,400;700
+Ranade,fontshare,ranade,text,humanis hangat modern,,400;700
+Chillax,fontshare,chillax,display,rounded geometris santai,anak|kesehatan|saas|startup,400;600;700
+Excon,fontshare,excon,display,kapital wide-ish poster tegas,agensi|fashion|musik|startup,400;700;900
+Array,fontshare,array,display,lebar teknis futuris,fintech|startup|teknologi,400;600;700
+Telma,fontshare,telma,display,kontras playful organik,kecantikan|kuliner|umkm,400;700
+Bespoke Serif,fontshare,bespoke-serif,display,serif humanis hangat berkarakter,arsitektur|hospitality|kesehatan|media,400;700
+Stardom,fontshare,stardom,display,serif kontras glamor,fashion|kecantikan|luxury,400
+Nippo,fontshare,nippo,display,condensed teknis jepang,game|industri|teknologi,400;700
