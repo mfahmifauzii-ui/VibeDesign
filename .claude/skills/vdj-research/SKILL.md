@@ -11,6 +11,7 @@ Keluaran: `.vdj/research.md` (maks 30 baris). Hemat token: satu pencarian indust
 
 ## Alur
 
+0. **Klien (wajib bila brief menyebut merek/bisnis nyata).** Brief dari pengguna bisa salah atau mengarang. Cari situs resmi klien (dari brief, atau tebak domain yang masuk akal lalu amati), jalankan `amati.mjs <situs resmi> <situs tiap properti/cabang> --out research`, lalu catat **fakta yang terlihat**: nama dan jumlah properti/cabang, lokasi, angka dan fasilitas yang tertulis, produk atau tipe kamar, program (loyalty, app), tampilan situs sekarang. Nama yang tidak ada di situs resmi DILARANG dipakai sebagai fakta (jangan menambah properti, lokasi, atau layanan). Bila brief bertentangan dengan situs resmi, ikuti situs resmi dan tulis koreksinya di jawaban akhir. Klien fiktif atau situs tidak bisa dibuka: tulis `Fakta klien: tidak ada (klien fiktif)` atau `tidak terverifikasi`, dan semua nama jadi asumsi.
 1. **Industri.** `node .claude/skills/vdj-research/scripts/industri.mjs "<brief atau industri>"`. Keluarannya: baris industri (tugas pengguna, pertanyaan 3 detik, aksi utama, isi wajib, kepercayaan, hindari), situs yang pernah diamati, pola landing umum.
    - Pilih baris yang paling cocok dengan brief. Abaikan baris yang jelas salah (pencarian berbasis kata, kadang ada derau).
    - Keluar "INDUSTRI BELUM ADA": jangan mengarang. Minta 1-2 referensi dari pengguna, atau lewati ke langkah 2 dan simpulkan dari situs yang diamati. Tulis "industri tidak ada di data" di research.md.
@@ -28,6 +29,8 @@ Keluaran: `.vdj/research.md` (maks 30 baris). Hemat token: satu pencarian indust
 ```
 # Riset: <nama proyek>
 Mode: persuade | experience | operate | read    Platform: web | app 390
+Fakta klien: <fakta terverifikasi dari situs resmi dengan URL sumbernya (properti, lokasi, angka, program), atau "tidak ada (klien fiktif)">
+Tampilan situs klien sekarang: <1 baris: apa yang generik/lemah, yang harus dilampaui>
 Industri: <baris terpilih, atau "tidak ada di data">
 Pengguna dan tugasnya: <1 baris>
 Pertanyaan 3 detik: <dari data>
