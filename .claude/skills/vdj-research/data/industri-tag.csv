@@ -1,0 +1,386 @@
+nama,tag
+Fintech - Banking Konsumen,fintech
+Fintech - BPR / Koperasi,fintech
+Fintech - Investasi,fintech
+Fintech - Payment / QRIS,fintech
+SaaS - Dashboard B2B,saas|b2b|industri
+SaaS - AI Tool,saas|teknologi
+SaaS - DevTools,saas|teknologi
+E-commerce - Fashion,fashion|ecommerce
+E-commerce - Food / F&B,kuliner|ecommerce
+E-commerce - General / Marketplace,ecommerce
+Healthcare - Klinik,kesehatan
+Healthcare - Apotek,kesehatan
+Healthcare - Mental Health,kesehatan
+Edtech - Kursus Online,edukasi
+Edtech - Sekolah / Kampus,edukasi
+Edtech - Anak / Playful,anak|edukasi
+Hospitality - Hotel Mewah,luxury|hospitality
+Hospitality - Villa / Resort,hospitality
+Hospitality - Restoran,kuliner|hospitality
+Real Estate - Residensial,properti
+Real Estate - Komersial,properti
+Real Estate - Agen / Portal,properti
+Automotive - Dealer,otomotif
+Automotive - Rental,otomotif|umkm
+Automotive - Bengkel / Service,otomotif
+Agency - Kreatif,agensi
+Agency - Digital / Tech,agensi|teknologi
+Agency - Branding,agensi
+Media - Berita,media
+Media - Majalah / Lifestyle,media
+Media - Podcast / Video,musik|media|agensi
+Nonprofit - Donasi,ngo
+Nonprofit - Komunitas,ngo
+Nonprofit - Yayasan,ngo
+Consumer - Fitness,olahraga
+Consumer - Keuangan Pribadi,fintech
+Consumer - Travel,travel
+Crypto - Exchange,crypto|fintech
+Crypto - Wallet,crypto|fintech
+Crypto - DeFi,crypto|fintech
+Gaming - Casual,game
+Gaming - Esports,game
+Gaming - RPG / Cozy,game
+Manufacturing - B2B,b2b|industri
+Manufacturing - Logistik,b2b|industri
+Manufacturing - Energi,b2b|industri
+Legal - Law Firm,hukum
+Legal - Notaris / PPAT,hukum
+Legal - LegalTech,hukum
+"Local - Home Service (service ac, tukang, perbaikan rumah)",umkm
+Local - Beauty / Salon,kecantikan|umkm
+Local - Les / Kursus Lokal,edukasi|umkm
+Fintech - Asuransi,fintech
+SaaS - HR / People,saas|teknologi
+E-commerce - Grocery,ecommerce
+Healthcare - Dental,kesehatan
+Edtech - Bootcamp,edukasi
+Hospitality - Cafe / Coffee,kopi|kuliner|hospitality
+Real Estate - Kost / Sewa,properti
+Automotive - EV / Charging,otomotif
+Fintech - E-Wallet / Dompet Digital,fintech
+Fintech - Paylater / BNPL,fintech
+Fintech - P2P Lending (LPBBTI),fintech
+Fintech - Bank Syariah,fintech
+Fintech - Emas Digital,fintech
+Fintech - PPOB / Agen Pulsa & Tagihan,fintech
+Nonprofit - Zakat / Infak / Wakaf,ngo
+Hospitality - Travel Umrah & Haji Khusus,travel
+Hospitality - Katering & Nasi Box,kuliner|hospitality
+Hospitality - Cloud Kitchen / Warung Online,kuliner
+Hospitality - Bakery & Kue,kuliner|hospitality
+Hospitality - Desa Wisata / Homestay,pemerintah|hospitality|travel
+Hospitality - Wedding Organizer / Venue,hospitality|event
+Edtech - Pesantren / Sekolah Islam,edukasi
+Edtech - Bimbel / Les UTBK,edukasi
+Edtech - Universitas / PMB,edukasi
+Edtech - Kursus Bahasa / LKP,edukasi
+E-commerce - Toko Online UMKM,ecommerce|umkm
+E-commerce - Batik & Wastra,fashion|ecommerce
+E-commerce - Busana Muslim / Hijab (modest wear),fashion|ecommerce
+E-commerce - Skincare Lokal,kecantikan|ecommerce|umkm
+E-commerce - Grosir / Distributor FMCG,ecommerce|b2b|industri
+E-commerce - Toko Bangunan / Material,ecommerce|b2b|industri
+Events - Tiket Konser & Festival,musik|event
+Consumer App - Undangan Digital,event
+Consumer App - Ojek & Taksi Online,travel
+Local Service - Laundry Kiloan,umkm
+Local Service - Gym & Fitness Center,olahraga|umkm
+Local Service - Sewa Lapangan Futsal / Badminton,hospitality|olahraga|umkm
+Automotive - Bengkel Motor,otomotif
+Automotive - Motor Listrik,otomotif
+Logistics - Ekspedisi / Kurir,b2b|industri
+Public Service - Layanan Desa / Kelurahan Digital,pemerintah
+Public Service - Pajak Daerah (PBB/PKB),pemerintah
+Healthcare - Posyandu / Tumbuh Kembang Anak,kesehatan|anak
+Healthcare - Telemedis,kesehatan
+Healthcare - Jamu & Herbal,kesehatan
+Agritech - Marketplace Hasil Tani,alam|ecommerce
+Agritech - Budidaya Perikanan,alam
+SaaS - POS / Kasir UMKM,saas|umkm|teknologi
+SaaS - Akuntansi & Invoice UMKM,fintech|saas|umkm
+Editorial - Kreator / Link-in-bio,media|agensi
+Editorial - Portal Berita Lokal,media|umkm
+Real Estate - Developer Perumahan / KPR,properti|saas|teknologi
+Agency - Software House / Konsultan IT,agensi|teknologi
+Aplikasi - Media Sosial,ngo|media|aplikasi
+Aplikasi - Dating,aplikasi
+SaaS - Produktivitas,saas|teknologi
+Aplikasi - Hewan Peliharaan,alam|aplikasi
+SaaS - Dashboard IoT / Smart Home,saas|teknologi
+E-commerce - Subscription Box,ecommerce
+Media - Streaming Musik,musik|media
+Media - Streaming Video / OTT,media
+SaaS - Lowongan Kerja,ngo|saas|teknologi
+E-commerce - Marketplace P2P,ecommerce
+Konstruksi / Arsitektur,arsitektur|b2b|industri
+Lokal - Studio Foto,agensi|umkm
+Real Estate - Coworking,properti
+Edukasi - Daycare / Penitipan Anak,anak|edukasi
+Kesehatan - Perawatan Lansia,kesehatan
+Kesehatan - Klinik Hewan,kesehatan|alam
+E-commerce - Florist / Toko Tanaman,alam|ecommerce
+Aplikasi - Maskapai,travel|aplikasi
+Media - Newsletter,media
+E-commerce - Produk Digital,ecommerce
+Nonprofit - Komunitas Keagamaan,ngo
+Lokal - Klub Olahraga,olahraga|umkm
+Budaya - Museum / Galeri,budaya|media
+Budaya - Bioskop / Teater,budaya|media
+SaaS - Keamanan Siber,saas|teknologi
+SaaS - Biotech / Life Science,saas|b2b|industri
+Energi - Climate Tech / Energi Bersih,b2b|industri
+Aplikasi - Chat / Pesan,aplikasi
+Aplikasi - Catatan / Menulis,aplikasi
+Aplikasi - Habit Tracker,aplikasi
+Aplikasi - Resep / Masak,kuliner|aplikasi
+Aplikasi - Meditasi,kesehatan|aplikasi
+Aplikasi - Cuaca,alam|aplikasi
+Aplikasi - Jurnal Harian,media|aplikasi
+SaaS - CRM,saas|teknologi
+SaaS - Inventori / Stok,saas|teknologi|aplikasi
+Edukasi - Flashcard,edukasi
+Aplikasi - Booking / Janji Temu,aplikasi
+SaaS - Invoice / Tagihan,fintech|saas|teknologi
+Aplikasi - Kalender / Penjadwalan,aplikasi
+Aplikasi - Password Manager,aplikasi
+Aplikasi - Patungan / Bagi Tagihan,fintech|aplikasi
+Kesehatan - Pengingat Obat,kesehatan
+Aplikasi - Sleep Tracker,kesehatan|aplikasi
+Aplikasi - Pelacak Siklus,kesehatan|aplikasi
+Edukasi - LMS,edukasi
+SaaS - Survey / Form Builder,saas|teknologi
+Aplikasi - CV Builder,aplikasi
+Nonprofit - Crowdfunding,ngo
+Legaltech - Tanda Tangan Elektronik,hukum|saas|teknologi
+SaaS - Portal Integrasi Partner,saas|teknologi
+SaaS - Status Page,saas|teknologi
+Media - Forum / Diskusi,media
+E-commerce - Lelang,ecommerce
+Kesehatan - Portal Pasien,kesehatan
+Aplikasi - Cari Parkir,travel|saas|aplikasi
+Aplikasi - Panduan Transportasi Umum,travel|aplikasi
+Aplikasi - VPN / Privasi,aplikasi
+Aplikasi - SOS / Darurat,aplikasi
+Aplikasi - Editor Foto,agensi|aplikasi
+Aplikasi - Link-in-Bio,agensi|aplikasi
+Aplikasi - Perawatan Tanaman,alam|aplikasi
+Aplikasi - Kalori / Nutrisi,kesehatan|aplikasi
+Gaming - Puzzle Casual,game
+Edukasi - Belajar Alat Musik,edukasi|musik|media
+Edukasi - Latihan Coding,edukasi
+SaaS - Dashboard Analitik,saas|teknologi
+Media - Wiki / Ensiklopedia,media
+SaaS - Knowledge Base / Dokumentasi,saas|teknologi
+SaaS - Landing Proyek Open Source,startup|saas|teknologi
+Web - Platform Ulasan,media
+Web - Direktori / Listing,media
+Local - Barbershop,kecantikan|umkm
+Local - Spa & Pijat,kecantikan|umkm
+Local - Optik,kecantikan|umkm
+Local - Petshop & Grooming,alam|umkm
+Local - Jasa Pindahan,umkm
+Local - Percetakan,umkm
+Local - Studio Interior,arsitektur|properti|umkm
+"Local - Kursus Keterampilan (kursus mengemudi, kursus musik, kursus komputer)",edukasi|musik|media
+"Local - Toko Elektronik & HP (toko elektronik, toko hp, handphone, gadget)",ecommerce|umkm
+"Local - Toko Buku (toko buku, buku online, bookstore)",ecommerce|umkm
+"Local - Jual Beli Mobil Bekas (mobil bekas, mobil second, dealer mobil bekas)",otomotif|umkm
+"Local - Rental Perlengkapan Pesta (rental tenda pesta, sewa kursi, sewa alat pesta, sewa alat event)",event|umkm
+"Local - Bank Sampah (bank sampah, setor sampah, jemput sampah, daur ulang, pengelolaan sampah)",fintech|umkm
+"Local - Cleaning Service Rumah (cleaning service, jasa bersih rumah, jasa kebersihan, house cleaning)",umkm
+SaaS (General),saas|b2b|industri
+Micro SaaS,startup|saas|teknologi
+E-commerce,ecommerce
+E-commerce Luxury,luxury|ecommerce
+B2B Service,b2b|industri
+Financial Dashboard,fintech|agensi|saas
+Analytics Dashboard,saas|teknologi
+Healthcare App,kesehatan|aplikasi
+Educational App,edukasi|aplikasi
+Creative Agency,agensi
+Portfolio/Personal,agensi
+Gaming,game
+Government/Public Service,pemerintah
+Fintech/Crypto,crypto|fintech
+Social Media App,media|aplikasi
+Productivity Tool,saas|teknologi
+Design System/Component Library,saas|teknologi
+AI/Chatbot Platform,saas|teknologi
+NFT/Web3 Platform,crypto|fintech
+Creator Economy Platform,agensi
+Remote Work/Collaboration Tool,saas|teknologi
+Mental Health App,kesehatan|aplikasi
+Pet Tech App,alam|aplikasi
+Smart Home/IoT Dashboard,saas|teknologi
+EV/Charging Ecosystem,otomotif
+Subscription Box Service,ngo|ecommerce|saas
+Podcast Platform,musik|media
+Dating App,aplikasi
+Micro-Credentials/Badges Platform,edukasi
+Knowledge Base/Documentation,saas|teknologi
+Hyperlocal Services,umkm
+Beauty/Spa/Wellness Service,kecantikan
+Luxury/Premium Brand,luxury
+Restaurant/Food Service,kuliner|b2b|industri
+Fitness/Gym App,olahraga|aplikasi
+Real Estate/Property,properti
+Travel/Tourism Agency,hospitality|travel|agensi
+Hotel/Hospitality,hospitality
+Wedding/Event Planning,hospitality|event
+Legal Services,hukum
+Insurance Platform,fintech
+Banking/Traditional Finance,fintech
+Online Course/E-learning,edukasi
+Non-profit/Charity,ngo
+Music Streaming,musik|media
+Video Streaming/OTT,media
+Job Board/Recruitment,ngo|saas
+Marketplace (P2P),ecommerce
+Logistics/Delivery,b2b|industri
+Agriculture/Farm Tech,alam
+Construction/Architecture,arsitektur|b2b|industri
+Automotive/Car Dealership,otomotif
+Photography Studio,agensi
+Coworking Space,properti
+Home Services (Plumber/Electrician),umkm
+Childcare/Daycare,anak|edukasi
+Senior Care/Elderly,kesehatan
+Medical Clinic,kesehatan
+Pharmacy/Drug Store,kesehatan
+Dental Practice,kesehatan
+Veterinary Clinic,kesehatan|alam
+Florist/Plant Shop,alam|ecommerce
+Bakery/Cafe,kopi|kuliner
+Brewery/Winery,kuliner
+Airline,travel|aplikasi
+News/Media Platform,media
+Magazine/Blog,media
+Freelancer Platform,agensi
+Marketing Agency,media|agensi
+Event Management,event
+Membership/Community,ngo|saas
+Newsletter Platform,media
+Digital Products/Downloads,ecommerce
+Church/Religious Organization,ngo
+Sports Team/Club,olahraga
+Museum/Gallery,budaya
+Theater/Cinema,budaya
+Language Learning App,edukasi|aplikasi
+Coding Bootcamp,edukasi
+Cybersecurity Platform,saas|teknologi
+Developer Tool / IDE,saas|teknologi
+Biotech / Life Sciences,b2b|industri
+Space Tech / Aerospace,teknologi
+Architecture / Interior,arsitektur|properti
+Quantum Computing Interface,teknologi
+Biohacking / Longevity App,kecantikan|kesehatan
+Autonomous Drone Fleet Manager,b2b|industri|teknologi
+Generative Art Platform,budaya|teknologi
+Spatial Computing OS / App,teknologi|aplikasi
+Sustainable Energy / Climate Tech,b2b|industri
+Personal Finance Tracker,fintech|aplikasi
+Chat & Messaging App,aplikasi|teknologi
+Notes & Writing App,media|aplikasi
+Habit Tracker,aplikasi
+Food Delivery / On-Demand,kuliner|b2b|industri
+Ride Hailing / Transportation,travel
+Recipe & Cooking App,kuliner
+Meditation & Mindfulness,kecantikan|kesehatan
+Weather App,alam|b2b|industri
+Diary & Journal App,kesehatan|media|aplikasi
+CRM & Client Management,saas|teknologi
+Inventory & Stock Management,saas|aplikasi
+Flashcard & Study Tool,edukasi
+Booking & Appointment App,aplikasi
+Invoice & Billing Tool,fintech
+Grocery & Shopping List,ecommerce
+Timer & Pomodoro,saas|teknologi|aplikasi
+Parenting & Baby Tracker,kesehatan|anak|aplikasi
+Scanner & Document Manager,aplikasi
+Calendar & Scheduling App,event|aplikasi
+Password Manager,aplikasi
+Expense Splitter / Bill Split,fintech|aplikasi
+Voice Recorder & Memo,aplikasi
+Bookmark & Read-Later,saas|aplikasi
+Translator App,edukasi|aplikasi
+Calculator & Unit Converter,aplikasi
+Alarm & World Clock,kesehatan|aplikasi
+File Manager & Transfer,aplikasi
+Email Client,media|aplikasi
+Casual Puzzle Game,game
+Trivia & Quiz Game,game
+Card & Board Game,game
+Idle & Clicker Game,game
+Word & Crossword Game,game
+Arcade & Retro Game,game
+Photo Editor & Filters,agensi
+Short Video Editor,travel|musik|media
+Drawing & Sketching Canvas,agensi
+Music Creation & Beat Maker,musik|media
+Meme & Sticker Maker,agensi
+AI Photo & Avatar Generator,teknologi
+Link-in-Bio Page Builder,agensi
+Wardrobe & Outfit Planner,fashion
+Plant Care Tracker,alam|aplikasi
+Book & Reading Tracker,media|aplikasi
+Couple & Relationship App,aplikasi|startup
+Family Calendar & Chores,anak|aplikasi
+Mood Tracker,kesehatan|media|aplikasi
+Gift & Wishlist,ecommerce
+Running & Cycling GPS,olahraga
+Yoga & Stretching Guide,kecantikan|kesehatan
+Sleep Tracker,kesehatan|aplikasi
+Calorie & Nutrition Counter,kuliner|olahraga
+Period & Cycle Tracker,kesehatan|aplikasi
+Medication & Pill Reminder,kesehatan
+Water & Hydration Reminder,kesehatan|aplikasi
+Fasting & Intermittent Timer,kesehatan|aplikasi
+Anonymous Community / Confession,ngo
+Local Events & Discovery,event|umkm|aplikasi
+Study Together / Virtual Coworking,properti|edukasi
+Coding Challenge & Practice,edukasi
+Kids Learning (ABC & Math),anak|edukasi|game
+Music Instrument Learning,edukasi|musik|media
+Parking Finder,saas|aplikasi
+Public Transit Guide,travel
+Road Trip Planner,travel
+VPN & Privacy Tool,ngo|aplikasi
+Emergency SOS & Safety,aplikasi
+Wallpaper & Theme App,aplikasi
+White Noise & Ambient Sound,kesehatan|musik
+Home Decoration & Interior Design,properti
+Academic Journal / Scholarly Publishing,edukasi|media|aplikasi
+API Developer Portal,saas|teknologi
+Forum / Discussion Board,media
+Directory / Listing Site,hospitality|ecommerce
+Status Page / Incident Management,saas|teknologi
+Wiki / Encyclopedia,media
+Auction Platform,ecommerce
+Changelog / Release Notes,saas|teknologi|aplikasi
+Citizen Science Platform,ngo
+Classifieds / Buy-Sell,ecommerce
+Conference / Symposium Landing Page,hospitality|event
+Crowdfunding Platform,ngo
+Digital Signage / Kiosk,saas|aplikasi
+E-signature / Document Workflow,saas|teknologi|aplikasi
+Feature Flag / Config Management,saas|teknologi
+Government Portal / Civic Services,pemerintah|fintech
+Grant / Funding Portal,ngo|aplikasi
+LMS (Learning Management System),kesehatan|edukasi
+No-code / Low-code Builder,saas|teknologi|aplikasi
+Open Source Project Landing,startup|saas|teknologi
+Patient Portal / Health Records,kesehatan
+Patent / IP Database,hukum|properti|agensi
+Q&A Community Platform,ngo|saas
+Research Lab / University Department,edukasi
+Resume / CV Builder,agensi
+Review Platform,media|saas|teknologi
+RPA / Automation Dashboard,saas|teknologi
+Survey / Form Builder,saas|teknologi
+Telemedicine Platform,kesehatan|media
+Testimonial & Social Proof Widget,edukasi|media|saas
+Ticketing / Box Office,hospitality|event
+GIS / Web Map Dashboard,saas|teknologi
+Earth Observation / Satellite Imagery Viewer,teknologi

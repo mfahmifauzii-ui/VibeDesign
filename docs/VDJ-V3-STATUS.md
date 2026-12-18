@@ -87,3 +87,10 @@ Cara menekan (belum dikerjakan, lihat backlog): jalur `menengah` (tanpa kritikus
 - Deskripsi 11 skill `dk-*` dipersempit (hanya terpicu bila diminta eksplisit atau motor dk), jadi tidak bersaing dengan `vdj` di sesi Claude Code biasa. Motor dk di aplikasi tetap jalan karena dipanggil lewat daftar wajib, bukan deskripsi.
 - Biaya: lihat docs/VDJ-BENCHMARK.md. Landing/portofolio ~US$0,95; CMS ~US$1,1-1,45 (belum < US$1). Alat bantu: `bench/run-build.mjs`, env `VDJ_USAGE_LOG`, `shots.mjs --max` dan `--hash` banyak rute, `capShots`, putaran perbaikan kritikus lewat sesi baru.
 - Benchmark head-to-head (5 peserta x 3 brief, juri buta): VDJ 6,67, Impeccable 6,40, UUPM 6,17, baseline 6,07, Awwwards 5,97. Selisih kecil, n=1; belum ada klaim "bersaing" yang kuat.
+
+## 11. Pembaruan 2026-12-18 (font, layout, tag industri)
+- Font: `vdj-ui/data/pasangan-font.csv` (116 pasangan bertag industri dan mood) dan `font.csv` (149 font tervalidasi, kolom `bobot`). Undian: `vdj-ui/scripts/font.mjs pair --brief ... --project <dir>`; pilihan disimpan di `.vdj/font.json`; font proyek lain di `workspace/` dihindari.
+- Layout: `vdj-research/data/layout-referensi.csv` (42 situs nyata; kolom `kelas` `awwwards` hanya bila terverifikasi) dan alat `vdj-research/scripts/struktur.mjs` (bedah kerangka situs + `full.png`). Undian: `vdj-research/scripts/layout.mjs`; pilihan di `.vdj/layout.json`. Pola layout acak di `territory.mjs` dihapus untuk persuade/experience (tetap ada untuk operate).
+- Server menolak proyek persuade/experience tanpa `.vdj/font.json` dan `.vdj/layout.json` (atau alasan "menyimpang" di design.md).
+- Tag industri: `vdj-research/data/industri-tag.csv` memetakan 385 industri ke 34 tag; `scripts/lib/industri-kw.mjs` mencocokkan brief ke baris industri (bobot kata langka) lalu ke tag; dipakai font.mjs dan layout.mjs.
+- Awwwards tidak bisa dibuka dari lingkungan cloud (koneksi di-reset); referensi dicari lewat pencarian web dan situsnya diamati langsung. Situs virtual-scroll atau pemblokir bot (Badrutt's, Six Senses, Obys, Active Theory, dll.) belum bisa dibedah otomatis.
