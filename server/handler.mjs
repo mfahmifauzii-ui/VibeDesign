@@ -778,6 +778,8 @@ export function chatHandler(req, res) {
     const off = all.filter((s) => !s.on || s.id.startsWith("dk-")).map((s) => s.id); // skill dk-* lama yang masih terpasang di mesin pengguna tidak dipakai
     const jalur = JALURS.includes(brain.jalur) ? brain.jalur : "penuh";
     const hasApp = /\b(?:app|react|cms|dashboard|admin|aplikasi)\b/i.test(prompt) || fs.existsSync(path.join(appRoot(dir), "package.json"));
+    // pustaka gerak (GSAP, ScrollTrigger, Lenis) disalin SERVER ke lib/ proyek HTML: brain hanya boleh node dan Write, tanpa cp
+    if (firstBuild && !grill && !hasApp) { try { const src = path.join(process.cwd(), ".claude", "skills", "vdj-ui", "kit", "lib"), dst = path.join(dir, "lib"); fs.mkdirSync(dst, { recursive: true }); for (const f of fs.readdirSync(src)) if (!fs.existsSync(path.join(dst, f))) fs.copyFileSync(path.join(src, f), path.join(dst, f)); } catch {} }
     const required = vdjRequired(hasApp).filter((id) => skills.some((s) => s.id === id));
     const called = new Set(), reads = new Set();
     let child = null, killed = false;
