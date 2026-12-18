@@ -33,7 +33,7 @@ console.log(`INDUSTRI: ${tags.length ? tags.join(', ') : 'tidak terdeteksi (beri
 const pick = draw(same.length ? same : refs, n);
 const wild = draw(other.filter((r) => !pick.includes(r)), 1);
 const show = (r, lab) => {
-  console.log(`${lab} ${r.id} | ${r.situs} (${r.kelas === 'awwwards' ? 'pemenang Awwwards' : 'brand ternama'}) | industri: ${r.industri.replace(/;/g, ', ')}`);
+  console.log(`${lab} ${r.id} | ${r.situs} (${r.kelas === 'awwwards-sotd' ? 'Awwwards SOTD' : r.kelas === 'awwwards-hm' ? 'Awwwards Honorable Mention' : r.kelas === 'awwwards' ? 'pemenang Awwwards' : 'brand ternama'}) | industri: ${r.industri.replace(/;/g, ', ')}`);
   console.log(`   hero: ${r.hero}\n   urutan: ${r.urutan_section}\n   ritme warna: ${r.ritme_warna}\n   tipografi: ${r.tipografi}\n   visual kunci: ${r.visual_kunci}\n   AMBIL: ${r.prinsip_diambil}\n   JANGAN: ${r.jangan_ditiru}\n`);
 };
 pick.forEach((r, i) => show(r, `${i + 1}. [industri]`));
