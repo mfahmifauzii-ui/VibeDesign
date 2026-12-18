@@ -720,8 +720,8 @@ function recordUsage(provider, model, u) {
 
 const allowedFor = (P, dir, grill = false) => vdjAllowed(P, dir, grill, posixAbs);
 
-function systemPrompt(skills, P = "workspace", grill = false, firstBuild = true, jalur = "penuh") {
-  if (!grill) return vdjSystemPrompt(skills, P, firstBuild, jalur, FEEDBACK_REL);
+function systemPrompt(skills, P = "workspace", grill = false, firstBuild = true, jalur = "penuh", tipe = "auto") {
+  if (!grill) return vdjSystemPrompt(skills, P, firstBuild, jalur, FEEDBACK_REL, tipe);
   return vdjGrillPatch([
     "Kamu adalah brain VibeDesign dalam MODE GRILL. Jangan membuat atau mengubah file apa pun dan jangan menjalankan skrip desain yang menulis file. Tugasmu mewawancarai pengguna tanpa henti sampai kamu dan pengguna punya pemahaman bersama yang utuh sebelum satu baris desain dibuat.",
     "SISTEM GRILL (pohon keputusan, per ronde):",
@@ -752,8 +752,8 @@ export function chatHandler(req, res) {
   if (origin && (origin === "null" || new URL(origin).host !== req.headers.host)) { res.statusCode = 403; return res.end(); } // "null" = iframe sandbox tanpa origin
   let body = ""; req.on("data", (c) => { if (body.length < 20000) body += c; });
   req.on("end", async () => {
-    let prompt = "", reset = false, project = "", dir = "", mode = "auto";
-    try { ({ prompt, reset, project, mode } = JSON.parse(body)); dir = projDir(project); } catch (e) { res.statusCode = 400; res.setHeader("content-type", "application/json"); return res.end(JSON.stringify({ error: e.message })); }
+    let prompt = "", reset = false, project = "", dir = "", mode = "auto", tipe = "auto";
+    try { ({ prompt, reset, project, mode, tipe } = JSON.parse(body)); dir = projDir(project); } catch (e) { res.statusCode = 400; res.setHeader("content-type", "application/json"); return res.end(JSON.stringify({ error: e.message })); }
     prompt = String(prompt || "").trim().slice(0, 4000);
     if (!prompt) { res.statusCode = 400; return res.end(); }
     const P = path.relative(process.cwd(), dir).split(path.sep).join("/"); // folder project relatif ke root repo
@@ -788,7 +788,7 @@ export function chatHandler(req, res) {
     // Satu putaran `claude -p`; mengembalikan teks akhir. Event dialirkan ke klien apa adanya.
     const runOnce = (text, fresh = false) => new Promise((resolve) => {
       const args = ["-p", "--output-format", "stream-json", "--verbose", "--model", brain.claudeModel, "--effort", brain.effort, "--allowedTools", ...allowedFor(P, dir, grill),
-        "--append-system-prompt", systemPrompt(skills.filter((s) => !off.includes(s.id)).map((s) => s.id), P, grill, fresh ? false : firstBuild, jalur)];
+        "--append-system-prompt", systemPrompt(skills.filter((s) => !off.includes(s.id)).map((s) => s.id), P, grill, fresh ? false : firstBuild, jalur, tipe)];
       if (off.length) args.push("--disallowedTools", ...off.flatMap((id) => [`Skill(${id})`, `Read(.claude/skills/${id}/**)`]));
       if (sessionId && !fresh) args.push("--resume", sessionId); // fresh = sesi baru berkonteks kecil (putaran perbaikan kritikus; menghindari mengirim ulang konteks build yang besar)
       child = spawn(claudeBin(), args, { cwd: process.cwd(), env: cleanEnv(), stdio: ["pipe", "pipe", "pipe"], windowsHide: true });

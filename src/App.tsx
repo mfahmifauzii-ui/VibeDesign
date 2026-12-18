@@ -8,6 +8,13 @@ import { FolderOpen, Search, Settings, Send, Monitor, Smartphone, ExternalLink, 
 type Skill = { id:string; name:string; version:string; source:string; on:boolean; core:boolean; description:string; removable:boolean; stats:{file:string; rows:number}[] };
 type Msg = { id:string; role:"user"|"ai"; text:string; tools?:string[]; steps?:Step[]; ask?:{questions:AskQuestionSpec[]; answered?:string; done?:boolean}; time:string; revisionNote?: string; refs?: string[] };
 type ChatMode = "auto"|"grill";
+const TIPES:{id:string;label:string;desc:string}[] = [
+  {id:"auto",label:"Tipe: Auto",desc:"AI menebak tipe dari brief"},
+  {id:"persuade",label:"Persuade",desc:"Landing, toko, SaaS, promo: tujuannya konversi"},
+  {id:"experience",label:"Experience",desc:"Portofolio, showcase, resor, brand: satu ajakan, bercerita"},
+  {id:"operate",label:"Operate",desc:"App, CMS, dashboard: alur kerja dan state"},
+  {id:"read",label:"Read",desc:"Docs, artikel, konten untuk dibaca"},
+];
 // Fitur voice (mic, balasan audio, setelan) disembunyikan sementara. Ubah ke true untuk menyalakan lagi.
 const VOICE_ENABLED = false;
 type VoiceState = "idle"|"listening"|"transcribing"|"speaking";
@@ -180,6 +187,8 @@ function Workspace({projectId, onHome}:{projectId:string; onHome:()=>void}){
   // --- Chat mode / Grill / Voice / Learning ---
   const [chatMode, setChatMode] = useState<ChatMode>("auto");
   const [modeOpen, setModeOpen] = useState(false);
+  const [tipe, setTipe] = useState("auto");
+  const [tipeOpen, setTipeOpen] = useState(false);
   const [voiceState, setVoiceState] = useState<VoiceState>("idle");
   const [voiceSeconds, setVoiceSeconds] = useState(0);
   const [voiceReply, setVoiceReply] = useState(false);
@@ -266,7 +275,7 @@ function Workspace({projectId, onHome}:{projectId:string; onHome:()=>void}){
     let finalText = ""; let failed = false;
     const ac = new AbortController(); abortRef.current = ac;
     try{
-      const res = await fetch("/api/chat",{method:"POST", signal:ac.signal, headers:{"content-type":"application/json"}, body:JSON.stringify({prompt:text, reset:resetNext.current, project:projectId, mode: grill ? "grill" : "auto"})}); resetNext.current = false;
+      const res = await fetch("/api/chat",{method:"POST", signal:ac.signal, headers:{"content-type":"application/json"}, body:JSON.stringify({prompt:text, reset:resetNext.current, project:projectId, mode: grill ? "grill" : "auto", tipe})}); resetNext.current = false;
       if(!res.ok || !res.body) throw new Error(res.status===409 ? "Brain masih bekerja." : `Server menolak (${res.status})`);
       const reader = res.body.getReader(); const dec = new TextDecoder(); let buf = "";
       const onLine = (l:string)=>{
@@ -477,10 +486,16 @@ function Workspace({projectId, onHome}:{projectId:string; onHome:()=>void}){
                     <input ref={chatFileInput} type="file" multiple accept="image/*,video/*,.pdf,.txt,.md,.html,.css,.json,.csv" hidden aria-hidden="true" tabIndex={-1} onChange={e=>attachFiles(e.target.files)} />
                   </div>
                   <div className="relative">
-                    <button onClick={()=>setModeOpen(v=>!v)} aria-label={`Mode chat ${chatMode}`} className="h-9 px-3 rounded-full bg-[var(--glass-strong)] border border-[var(--border)] flex items-center gap-1.5 text-[13px] font-semibold">{chatMode==="auto" ? "Auto" : "Grill"}<ChevronDown size={14}/></button>
+                    <button onClick={()=>{setModeOpen(v=>!v); setTipeOpen(false);}} aria-label={`Mode chat ${chatMode}`} className="h-9 px-3 rounded-full bg-[var(--glass-strong)] border border-[var(--border)] flex items-center gap-1.5 text-[13px] font-semibold">{chatMode==="auto" ? "Auto" : "Grill"}<ChevronDown size={14}/></button>
                     {modeOpen && <div className="absolute bottom-[calc(100%+8px)] left-0 w-[300px] max-w-[82vw] glass-strong p-2 z-20">
                       <button onClick={()=>{setChatMode("auto"); setModeOpen(false);}} className="w-full text-left p-3 rounded-xl flex items-start gap-2 hover:bg-[var(--glass)]"><span className="flex-1 min-w-0"><span className="block font-bold text-[13px]">Auto</span><span className="block text-[12px] text-[var(--muted)] leading-relaxed mt-0.5">AI mikir sendiri dari pesan lo, tanya konteks kalau kurang jelas</span></span>{chatMode==="auto" && <Check size={16} className="text-[var(--accent)] shrink-0 mt-0.5"/>}</button>
                       <button onClick={()=>{setChatMode("grill"); setModeOpen(false);}} className="w-full text-left p-3 rounded-xl flex items-start gap-2 hover:bg-[var(--glass)]"><span className="flex-1 min-w-0"><span className="block font-bold text-[13px]">Grill</span><span className="block text-[12px] text-[var(--muted)] leading-relaxed mt-0.5">Wawancara per ronde sampai semua keputusan beres, tiap pertanyaan ada rekomendasi. Baru membangun setelah kamu konfirmasi</span></span>{chatMode==="grill" && <Check size={16} className="text-[var(--accent)] shrink-0 mt-0.5"/>}</button>
+                    </div>}
+                  </div>
+                  <div className="relative">
+                    <button onClick={()=>{setTipeOpen(v=>!v); setModeOpen(false);}} aria-label={`Tipe desain ${tipe}`} className="h-9 px-3 rounded-full bg-[var(--glass-strong)] border border-[var(--border)] flex items-center gap-1.5 text-[13px] font-semibold">{tipe==="auto" ? "Tipe" : TIPES.find(t=>t.id===tipe)?.label}<ChevronDown size={14}/></button>
+                    {tipeOpen && <div className="absolute bottom-[calc(100%+8px)] left-0 w-[300px] max-w-[82vw] glass-strong p-2 z-20">
+                      {TIPES.map(t=><button key={t.id} onClick={()=>{setTipe(t.id); setTipeOpen(false);}} className="w-full text-left p-3 rounded-xl flex items-start gap-2 hover:bg-[var(--glass)]"><span className="flex-1 min-w-0"><span className="block font-bold text-[13px]">{t.id==="auto"?"Auto":t.label}</span><span className="block text-[12px] text-[var(--muted)] leading-relaxed mt-0.5">{t.desc}</span></span>{tipe===t.id && <Check size={16} className="text-[var(--accent)] shrink-0 mt-0.5"/>}</button>)}
                     </div>}
                   </div>
                   <div className="ml-auto flex items-center gap-2">
