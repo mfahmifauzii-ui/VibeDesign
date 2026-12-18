@@ -167,6 +167,15 @@ assert.equal(vdjFileProblems(vd, "menengah", true).length, 2);
 assert.equal(vdjFileProblems(vd, "penuh", false).length, 0, "revisi tidak menuntut berkas build pertama");
 fs.writeFileSync(path.join(vd, ".vdj", "research.md"), ["a","b","c","d","e","f"].join(String.fromCharCode(10))); fs.writeFileSync(path.join(vd, ".vdj", "design.md"), Array.from({ length: 12 }, (_, i) => "baris " + i).join(String.fromCharCode(10)));
 assert.deepEqual(vdjFileProblems(vd, "penuh", true), [], "berkas lengkap harus lolos");
+// gerbang pola beranda operate
+fs.writeFileSync(path.join(vd, ".vdj", "territory.json"), JSON.stringify({ mode: "operate", pola: "kunci" }));
+assert.equal(vdjFileProblems(vd, "penuh", true).length, 1, "pola undian yang tidak dipakai harus ditolak");
+fs.mkdirSync(path.join(vd, "css"), { recursive: true }); fs.writeFileSync(path.join(vd, "css", "pola.css"), ".p-kunci{}"); fs.writeFileSync(path.join(vd, "landing.html"), '<div class="p-kunci"></div>');
+assert.deepEqual(vdjFileProblems(vd, "penuh", true), [], "pola dipakai harus lolos");
+fs.rmSync(path.join(vd, "css"), { recursive: true }); fs.rmSync(path.join(vd, "landing.html"));
+fs.appendFileSync(path.join(vd, ".vdj", "design.md"), "\nPola undian: menyimpang karena isi spasial");
+assert.deepEqual(vdjFileProblems(vd, "penuh", true), [], "alasan menyimpang harus lolos");
+fs.rmSync(path.join(vd, ".vdj", "territory.json"));
 // pratinjau situs vdj: sajikan folder project, tolak folder titik dan ekstensi non-statis
 const vpj = (await act("projects.create", { name: "Situs Vdj" })).data.id; const vpdir = path.join(WS, vpj);
 fs.mkdirSync(path.join(vpdir, "img"), { recursive: true }); fs.mkdirSync(path.join(vpdir, ".vdj"), { recursive: true });

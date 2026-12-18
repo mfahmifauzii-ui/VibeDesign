@@ -59,6 +59,19 @@ export function vdjFileProblems(dir, jalur, firstBuild) {
   const nonEmpty = (f, minLines) => { try { return fs.readFileSync(path.join(dir, f), "utf8").split("\n").filter((l) => l.trim()).length >= minLines; } catch { return false; } };
   if (!nonEmpty(".vdj/research.md", 5)) out.push("Berkas .vdj/research.md belum ada atau terlalu kosong (vdj-research: industri, pengguna, isi wajib, referensi).");
   if (!nonEmpty(".vdj/design.md", 10)) out.push("Berkas .vdj/design.md belum ada atau terlalu kosong (vdj-ui: Concept Card, palet per peran, font, bentuk section).");
+  // Gerbang pola beranda operate: bila territory.mjs --mode operate mengundi pola, proyek HTML harus memakai kerangkanya
+  // (css/pola.css tersalin dan kelas p-<id> dipakai di HTML/JS) atau mencatat alasan menyimpang ("menyimpang") di design.md.
+  try {
+    const t = JSON.parse(fs.readFileSync(path.join(dir, ".vdj", "territory.json"), "utf8"));
+    if (t.mode === "operate" && /^[a-z]+$/.test(t.pola || "") && !fs.existsSync(path.join(dir, "app", "dist", "index.html"))) {
+      const read = (f) => { try { return fs.readFileSync(path.join(dir, f), "utf8"); } catch { return ""; } };
+      const jsDir = path.join(dir, "js");
+      const code = [read("landing.html"), ...(fs.existsSync(jsDir) ? fs.readdirSync(jsDir).filter((f) => f.endsWith(".js") && f !== "pola.js").map((f) => read("js/" + f)) : [])].join("\n");
+      const dipakai = fs.existsSync(path.join(dir, "css", "pola.css")) && new RegExp("\\bp-" + t.pola + "\\b").test(code);
+      const alasan = /menyimpang/i.test(read(".vdj/design.md"));
+      if (!dipakai && !alasan) out.push(`Beranda operate belum memakai kerangka pola undian "${t.pola}": salin kit/cms/pola/${t.pola}.html ke #view-daftar (css/pola.css dan kelas p-${t.pola} harus terpakai), atau tulis di .vdj/design.md satu baris alasan "menyimpang" dari pola undian.`);
+    }
+  } catch { /* tidak ada territory.json operate: gerbang tidak berlaku */ }
   return out;
 }
 
