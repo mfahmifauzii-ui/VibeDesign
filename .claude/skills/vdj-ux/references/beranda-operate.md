@@ -19,3 +19,8 @@ Menyimpang hanya bila isi brief menuntut; tulis satu baris alasannya di `design.
 
 ## Ritme dan satu momen (dari permukaan.md)
 Tiap pola tetap butuh ritme kepadatan dan satu momen gerak: `triase` baris hilang setelah diputuskan; `kunci` angka berganti; `papan` kartu pindah kolom; `jadwal` penanda "sekarang" bergeser; `terbelah` panel detail berganti; `editor` pratinjau mengikuti ketikan; `cari` hasil menyaring saat mengetik.
+
+## Aturan mobile 390 (dari temuan juri)
+- Judul layar dan aksi utama satu baris (tombol ringkas); jangan tombol selebar layar di atas isi.
+- Tab/filter yang bergulir wajib punya petunjuk (tepi memudar, sudah ada di kit); jangan memotong teks tab tanpa petunjuk.
+- Editor: judul maks 3 baris (`p-judul-edit`), pengaturan terbit di `<details>` tepat di bawah judul dengan alasan tombol nonaktif terlihat; tangkap layar editor di 390.

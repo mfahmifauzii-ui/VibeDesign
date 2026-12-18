@@ -1,5 +1,7 @@
-<!-- Beranda EDITOR: langsung bekerja. Desktop dua kolom isi + pratinjau; mobile saklar Isi | Pratinjau (pola.js). -->
+<!-- Beranda EDITOR (judul isi pakai class p-judul-edit: maks 3 baris di mobile; pengaturan terbit ada di <details> tepat di bawah judul, bukan di dasar halaman): langsung bekerja. Desktop dua kolom isi + pratinjau; mobile saklar Isi | Pratinjau (pola.js). -->
 <div class="p-editor">
+  <h2 class="p-judul-edit">[ISI judul naskah, boleh panjang]</h2>
   <div class="p-editor__bar"><div class="p-saklar" role="group" aria-label="Tampilan"><button class="btn btn--ghost" type="button" data-pane="isi">Isi</button><button class="btn btn--ghost" type="button" data-pane="pratinjau">Pratinjau</button></div><span class="p-meta">[ISI status simpan, mis. Draf tersimpan 10.42]</span></div>
+  <details class="p-pengaturan" open><summary>[ISI: Pengaturan terbit]</summary><div class="field"><label for="p-st">[ISI status]</label><select id="p-st"><option>[ISI]</option></select></div><div class="field"><label for="p-jd">[ISI jadwal]</label><input id="p-jd" type="datetime-local"></div></details>
   <div class="p-editor__kolom"><textarea aria-label="[ISI nama isian]">[ISI teks awal yang nyata dan panjang]</textarea><div class="p-pratinjau" aria-label="Pratinjau">[ISI teks awal yang sama]</div></div>
 </div>
