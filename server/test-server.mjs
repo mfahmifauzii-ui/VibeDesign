@@ -19,7 +19,7 @@ fs.writeFileSync(path.join(WS, "design-system", "lama", "tokens.css"), ":root{--
 fs.writeFileSync(path.join(WS, "design-system", "lama", "MASTER.md"), "- Project: Kopi Lama\n");
 fs.writeFileSync(path.join(WS, ".harness", "records.json"), JSON.stringify({ "designharness-messages": [{ id: "r1", value: { id: "m1", text: "halo lama" } }], "designharness-settings": [{ id: "r2", value: { key: "theme" } }] }));
 
-const { handler, chatHandler, parseFeedbackReply, systemPrompt, allowedFor, vdjRequired, vdjFileProblems, previewHandler, vdjTarget, parseCriticReply, criticProblems } = await import("./handler.mjs");
+const { handler, chatHandler, parseFeedbackReply, systemPrompt, allowedFor, vdjRequired, vdjFileProblems, vdjRescueStray, previewHandler, vdjTarget, parseCriticReply, criticProblems } = await import("./handler.mjs");
 const act = (action, args = {}) => new Promise((resolve) => {
   const req = { method: "POST", headers: { host: "x" }, on(e, f) { if (e === "data") f(JSON.stringify({ action, args })); if (e === "end") f(); } };
   handler(req, { setHeader() {}, end(b) { resolve(JSON.parse(b)); } });
@@ -167,6 +167,12 @@ assert.equal(vdjFileProblems(vd, "menengah", true).length, 2);
 assert.equal(vdjFileProblems(vd, "penuh", false).length, 0, "revisi tidak menuntut berkas build pertama");
 fs.writeFileSync(path.join(vd, ".vdj", "research.md"), ["a","b","c","d","e","f"].join(String.fromCharCode(10))); fs.writeFileSync(path.join(vd, ".vdj", "design.md"), Array.from({ length: 12 }, (_, i) => "baris " + i).join(String.fromCharCode(10)));
 assert.deepEqual(vdjFileProblems(vd, "penuh", true), [], "berkas lengkap harus lolos");
+// penyelamat berkas nyasar (brain cd ke research/ lalu menulis path relatif)
+const rs = path.join(WS, "rproj"); fs.mkdirSync(path.join(rs, "research", "workspace", "rproj", ".vdj"), { recursive: true });
+fs.writeFileSync(path.join(rs, "research", "workspace", "rproj", ".vdj", "research.md"), "isi");
+assert.deepEqual(vdjRescueStray(rs, "workspace/rproj"), [".vdj/research.md"], "berkas nyasar harus dipindah");
+assert.equal(fs.readFileSync(path.join(rs, ".vdj", "research.md"), "utf8"), "isi");
+assert.deepEqual(vdjRescueStray(rs, "workspace/rproj"), [], "tidak menimpa berkas yang sudah ada");
 // gerbang pola beranda operate
 fs.writeFileSync(path.join(vd, ".vdj", "territory.json"), JSON.stringify({ mode: "operate", pola: "kunci" }));
 assert.equal(vdjFileProblems(vd, "penuh", true).length, 1, "pola undian yang tidak dipakai harus ditolak");

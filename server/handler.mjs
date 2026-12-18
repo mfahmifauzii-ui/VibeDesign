@@ -5,7 +5,7 @@ import zlib from "node:zlib";
 import http from "node:http";
 import path from "node:path";
 import { spawn, execFile } from "node:child_process";
-import { isVdjSkill, vdjRequired, vdjAllowed, vdjGrillPatch, vdjSystemPrompt, vdjFileProblems, runVdjLint, vdjTarget, parseCriticReply, criticProblems, criticPrompt, collectCriticEvidence, criticCard } from "./vdj.mjs";
+import { isVdjSkill, vdjRequired, vdjAllowed, vdjGrillPatch, vdjSystemPrompt, vdjFileProblems, vdjRescueStray, runVdjLint, vdjTarget, parseCriticReply, criticProblems, criticPrompt, collectCriticEvidence, criticCard } from "./vdj.mjs";
 
 // VIBE_WORKSPACE hanya untuk tes: tes tidak boleh menyentuh workspace/ milik pengguna.
 export const WORKSPACE = path.resolve(process.env.VIBE_WORKSPACE || path.join(process.cwd(), "workspace"));
@@ -744,7 +744,7 @@ function toolLabel(name, input = {}) {
   return name;
 }
 
-export { parseFeedbackReply, posixAbs, systemPrompt, allowedFor, vdjRequired, vdjFileProblems, vdjTarget, parseCriticReply, criticProblems, ensureAppBuild, previewKind, appOutDir };
+export { parseFeedbackReply, posixAbs, systemPrompt, allowedFor, vdjRequired, vdjFileProblems, vdjRescueStray, vdjTarget, parseCriticReply, criticProblems, ensureAppBuild, previewKind, appOutDir };
 export function chatHandler(req, res) {
   const line = (obj) => res.write(JSON.stringify(obj) + "\n");
   if (req.method !== "POST") { res.statusCode = 405; return res.end(); }
@@ -792,7 +792,7 @@ export function chatHandler(req, res) {
       if (off.length) args.push("--disallowedTools", ...off.flatMap((id) => [`Skill(${id})`, `Read(.claude/skills/${id}/**)`]));
       if (sessionId && !fresh) args.push("--resume", sessionId); // fresh = sesi baru berkonteks kecil (putaran perbaikan kritikus; menghindari mengirim ulang konteks build yang besar)
       child = spawn(claudeBin(), args, { cwd: process.cwd(), env: cleanEnv(), stdio: ["pipe", "pipe", "pipe"], windowsHide: true });
-      const kill = setTimeout(() => child.kill(), 15 * 60 * 1000);
+      const kill = setTimeout(() => child.kill(), (jalur === "flagship" ? 30 : 15) * 60 * 1000);
       child.stdin.end(text);
       let buf = "", errText = "", finished = false, result = { text: "", isError: false };
       const handle = (raw) => {
@@ -832,6 +832,7 @@ export function chatHandler(req, res) {
       if (!firstBuild && !touched) return [];
       const out = [];
       if (motor === "vdj") {
+        vdjRescueStray(dir, P);
         if (firstBuild) {
           const miss = required.filter((id) => !called.has(id));
           if (miss.length) out.push(`Skill belum dipanggil lewat tool Skill: ${miss.join(", ")}. Panggil sekarang, baca isinya, lalu terapkan alurnya.`);

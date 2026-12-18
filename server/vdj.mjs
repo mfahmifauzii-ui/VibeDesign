@@ -46,10 +46,26 @@ export function vdjSystemPrompt(skills, P, firstBuild, jalur, feedbackRel) {
       `REVISI RINGAN: ${P}/landing.html sudah ada. Edit file yang ada, jangan ulang dari nol dan jangan riset ulang kecuali pengguna minta referensi atau arah baru. Baca ${P}/.vdj/design.md (Concept Card dan sistem seni) dan patuhi. Panggil tool Skill vdj-ui saja (vdj-ux bila menyangkut alur/state). Setelah mengubah: lint.mjs sampai 0 FAIL, shots.mjs lalu LIHAT tangkapannya. Keputusan yang berubah ditulis ulang di design.md. Brief yang menyebut gaya dengan kata yang bisa dikutip menang atas undian.`,
     ]),
     ...(skills.includes("vibe-feedback") ? [`PELAJARAN DARI PENGGUNA: baca ${feedbackRel} sebelum mendesain atau merevisi. Itu kumpulan revisi dan persetujuan pengguna dari project sebelumnya; terapkan "Lakukan", jauhi "Hindari".`] : []),
-    `Tulis HANYA di dalam ${P}/.`,
+    `Tulis HANYA di dalam ${P}/. JANGAN memakai cd ke subfolder: direktori kerja shell bertahan antar-perintah, dan berkas relatif jatuh di tempat salah. Selalu jalankan perintah dari akar repo dan tulis path lengkap ${P}/... (mis. ${P}/.vdj/research.md).`,
     "Jawab ringkas dalam Bahasa Indonesia santai (gue/lo): konsep satu kalimat, keputusan utama, hasil periksa (angka lint, skor bila ada), asumsi dan data karangan, dan apa yang belum dicek. Jangan tempel kode di jawaban.",
     `Skill yang boleh dipakai: ${skills.filter((s) => !s.startsWith("dk-")).join(", ") || "(tidak ada)"}.`,
   ].join("\n");
+}
+
+// Penyelamat: bila brain menulis dengan direktori kerja shell yang salah (mis. setelah cd research), berkas .vdj/ dan lainnya
+// jatuh di <proyek>/<subfolder>/<P>/... (P = workspace/<id>). Salin yang belum ada ke tempat benar. Mengembalikan daftar berkas yang dipindah.
+export function vdjRescueStray(dir, P) {
+  const moved = [];
+  try {
+    for (const sub of fs.readdirSync(dir, { withFileTypes: true })) {
+      if (!sub.isDirectory() || sub.name.startsWith(".")) continue;
+      const stray = path.join(dir, sub.name, ...P.split("/"));
+      if (!fs.existsSync(stray)) continue;
+      const walk = (d, rel) => { for (const e of fs.readdirSync(d, { withFileTypes: true })) { const r = path.join(rel, e.name), from = path.join(d, e.name); if (e.isDirectory()) walk(from, r); else { const to = path.join(dir, r); if (!fs.existsSync(to)) { fs.mkdirSync(path.dirname(to), { recursive: true }); fs.copyFileSync(from, to); moved.push(r.split(path.sep).join("/")); } } } };
+      walk(stray, "");
+    }
+  } catch { /* penyelamatan best-effort */ }
+  return moved;
 }
 
 // Pemeriksaan berkas (murni, bisa diuji): mengembalikan daftar masalah.
