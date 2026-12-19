@@ -24,9 +24,9 @@ T22,Bayangan lembut sama di semua elemen,MED,satu deklarasi elevasi: border atau
 T23,Gambar stok generik atau ilustrasi 3D membuat-buat,HIGH,gambar satu keluarga dari konsep
 T24,Kata isian (seamless elevate unleash solusi terbaik),HIGH,kalimat spesifik dari jangkar fakta
 T25,Semua section rata tengah dengan lebar container sama,HIGH,bentuk berbeda per section
-T27,"Krem atau sage-putih + serif ringan besar + hijau tua + tombol pil (slop generasi 2025-2026, pengganti gradien ungu)",P0,"palet dan huruf yang diturunkan dari referensi nyata sesuai industri; satu keputusan yang tidak lazim (warna, huruf, atau bidang)"
-T28,"Semua section memakai tata bahasa yang sama: judul serif besar di kiri atas + isi dipisah garis tipis (daftar baris, janji bertumpuk, tabel info, pita jadwal)",P0,"tiap section punya bentuk dan bidang sendiri; bentuknya turun dari konsep, bukan dari resep daftar bergaris"
-T29,Konsep hanya hidup di hero lalu hilang di section lain,P0,"konsep dipakai ulang sebagai perangkat di setiap section (alat, benda, atau aturan yang sama)"
-T30,Pernyataan tiga baris bernomor 'Janji 1/2/3' di blok gelap,P1,"bukti nyata (angka, foto, rekam) atau satu pernyataan"
-T31,Daftar layanan baris bergaris dengan lingkaran angka di kiri dan harga di kanan,P1,"bentuk daftar yang membawa konsep (denah, rekam, alat)"
-T32,Hero serif tipis kontras tinggi + satu objek mengambang + sub-copy abu hijau,P1,dipakai hanya bila objeknya milik subjek dan bagian lain halaman tidak menirunya
+T27,"Krem atau sage-putih + serif ringan besar + hijau tua + tombol pil (slop generasi 2025-2026, pengganti gradien ungu)",HIGH,"palet dan huruf yang diturunkan dari referensi nyata sesuai industri; satu keputusan yang tidak lazim (warna, huruf, atau bidang)"
+T28,"Semua section memakai tata bahasa yang sama: judul serif besar di kiri atas + isi dipisah garis tipis (daftar baris, janji bertumpuk, tabel info, pita jadwal)",HIGH,"tiap section punya bentuk dan bidang sendiri; bentuknya turun dari konsep, bukan dari resep daftar bergaris"
+T29,Konsep hanya hidup di hero lalu hilang di section lain,HIGH,"konsep dipakai ulang sebagai perangkat di setiap section (alat, benda, atau aturan yang sama)"
+T30,Pernyataan tiga baris bernomor 'Janji 1/2/3' di blok gelap,MED,"bukti nyata (angka, foto, rekam) atau satu pernyataan"
+T31,Daftar layanan baris bergaris dengan lingkaran angka di kiri dan harga di kanan,MED,"bentuk daftar yang membawa konsep (denah, rekam, alat)"
+T32,Hero serif tipis kontras tinggi + satu objek mengambang + sub-copy abu hijau,MED,dipakai hanya bila objeknya milik subjek dan bagian lain halaman tidak menirunya
