@@ -44,6 +44,8 @@ Masukan: `.vdj/research.md` (dari vdj-research), `.vdj/ux.md` (bila operate/app)
 - Tombol utama dan target sentuh minimal 44px. Fokus terlihat. Alt untuk setiap gambar bermakna.
 - Operate: state nyata (memuat, kosong, galat, sukses), satu aksi utama per layar.
 
+**Slop bergeser (jangan berpindah ke tetangganya):** menghindari ungu-biru lalu jatuh ke krem/sage + serif ringan + hijau tua + tombol pil + daftar bergaris adalah slop yang sama generasi berikutnya (data/tic-ai.csv T27-T32). Dua uji wajib sebelum menyerahkan: (1) tutup hero, apakah sisa halaman masih terlihat dari subjek ini, atau bisa ditempel ke industri lain? (2) tandai bentuk tiap section; bila tiga atau lebih memakai tata bahasa yang sama (judul serif kiri + garis tipis), ubah bentuknya dari konsep (konsep hanya di hero = gagal).
+
 **Yang dilarang dikerjakan di sini:** menyalin kode dari referensi lain tanpa memahami, menulis ulang fondasi tiap kali (pakai kit), membaca lebih dari tangkapan yang perlu.
 
 ## Peta referensi (baca sesuai langkah, bukan semuanya)
