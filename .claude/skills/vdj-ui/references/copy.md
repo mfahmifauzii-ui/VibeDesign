@@ -11,6 +11,15 @@ Kata yang spesifik membuat desain terasa dirancang; kata generik membuat desain 
 - Satu aksi, satu nama di seluruh halaman. Bila tombolnya "Ambil nomor", footer juga "Ambil nomor".
 - Jangan ulang kalimat antar section. Copy harus cocok dengan perangkat ("hover" salah di sentuh).
 
+## Bahasa Indonesia yang dipahami orang awam
+
+Copy ditulis untuk orang Indonesia yang membaca sambil lalu di ponsel, bukan untuk juri desain. Konsep boleh puitis di kepala pembuat; di halaman, kalimatnya harus langsung dimengerti.
+- **Uji awam**: bacakan setiap judul dan kalimat ke orang yang tidak tahu konsepnya. Bila ia bertanya "maksudnya apa?", tulis ulang dengan kata sehari-hari. Metafora desain ("pantulkan", "bingkai", "lapisan") tetap di perangkat visual, bukan di kalimat.
+- Jangan menerjemahkan istilah Inggris kata demi kata ke Indonesia yang tidak lazim. Bila istilah Inggris sudah dipakai sehari-hari (booking, scaling, rontgen, WhatsApp), pakai itu. Kata baku yang kaku (mis. "gawai", "unduh" untuk semua hal) hanya bila memang dipakai di industrinya.
+- Kalimat aktif, subjek jelas, kata kerja biasa: "Biaya dijelaskan dulu, baru kami mulai." bukan "Tiga hal yang kami pantulkan kembali kepada Anda."
+- Sapaan konsisten (Anda atau kamu) menurut suara merek dan audiensnya; jangan campur.
+- Janji harus bisa dibuktikan di halaman (rincian biaya, contoh pesan, jam buka), bukan hanya diucapkan.
+
 ## Kata dan pola yang dilarang
 
 seamless, unleash, elevate, next-gen, cutting-edge, solusi terbaik, premium experience, "bukan sekadar X, tapi Y", "di mana X bertemu Y", "dipercaya oleh ribuan", "pengalaman tak terlupakan". Hindari tanda pisah panjang di teks tampak (em/en dash); pakai titik, koma, titik dua.

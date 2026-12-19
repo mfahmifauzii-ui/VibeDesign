@@ -33,6 +33,18 @@ Nama sebagai gambar (nama mega dengan bingkai empat sudut); kerja dulu (hero ada
 
 Daftar indeks + pratinjau (banyak item, identitas berbasis tipe), pasangan bergeser (3 sampai 6 visual kuat), dinding grid layar asli, pita horizontal (berurutan), karusel 3D (hanya bila konsep spasial), kasus berjejer layar penuh (sedikit, sangat kuat).
 
+## Hirarki di dalam section (satu tingkat dominan)
+
+Tiap section punya urutan baca yang bisa disebut: apa yang dibaca pertama, kedua, ketiga. Uji: menyipit atau blur layar; masih terlihat satu bentuk dominan?
+- Satu elemen dominan per section (judul besar, benda besar, atau nama yang dipilih). Elemen lain jelas lebih kecil dan lebih redup; selisih ukuran minimal sekitar 1,5 kali, bukan 10 persen.
+- Daftar yang bisa dipilih: yang aktif besar dan gelap dengan penjelasannya terbuka; yang tidak aktif kecil dan redup tapi tetap terbaca (kontras AA). Info yang sama di tiap baris (harga, durasi) seragam, rata, dan konsisten.
+- Judul section tidak harus yang terbesar. Bila isi yang dipilih adalah bintangnya, judul boleh kecil dan redup.
+- Teks kecil yang menjadi satu-satunya pembeda hirarki (mis. hanya harga yang berbeda ukuran) bukan hirarki.
+
+## Bukti berwujud, bukan bentuk kosong
+
+Bentuk hias tanpa isi (tiga lingkaran dengan kalimat, tiga kotak bergaris) tidak menjelaskan apa pun. Bila sebuah janji atau fitur perlu ditunjukkan, gambar bendanya: lembar rincian biaya, layar alat, tangkapan percakapan, peta, formulir, struk. Tiap benda berbentuk berbeda dan bertingkat letaknya; kalimat di bawahnya ukuran jelas (kalimat utama besar, penjelasan kecil tapi terbaca). Tanpa foto, benda yang digambar dengan HTML/CSS/SVG dari dunia subjek lebih meyakinkan daripada bentuk geometris abstrak.
+
 ## Mobile 390
 
 - **Desain ulang, jangan kecilkan.** Tipe mega dituning ulang (cek tidak terpotong), grid jadi 1 atau 2 kolom dengan offset sengaja, bingkai tetap menyusut jadi bilah atas + aksi.

@@ -29,6 +29,14 @@ Periksa dengan mata. Minimal dua putaran. Kamu tahu apa yang kamu maksud sehingg
 
 Skor 0-10 per kriteria. Target 8 ke atas, tiap kriteria. Bila bacaan satu kalimatmu tentang halaman tidak cocok dengan Concept Card, konsepnya belum sampai ke layar: perbaiki halamannya, bukan skornya.
 
+## Uji tambahan sebelum menyerahkan
+
+1. **Uji awam bahasa**: bacakan semua judul ke orang yang tidak tahu konsepnya; yang membuatnya bertanya "maksudnya apa?" ditulis ulang.
+2. **Uji hirarki**: sipitkan mata pada tiap section; satu elemen dominan, urutan baca jelas, elemen setara hanya bila memang setara.
+3. **Uji bentuk kosong**: adakah bentuk (lingkaran, kotak, garis) yang hanya membungkus satu kalimat? Ganti dengan benda yang membuktikan kalimat itu.
+4. **Uji tukar subjek**: tutup hero; apakah sisa halaman masih milik subjek ini?
+5. **Uji tata bahasa section**: tiga section atau lebih dengan susunan yang sama (judul kiri + daftar bergaris) harus punya alasan isi yang sama; bila tidak, ubah bentuknya dari konsep.
+
 ## Yang paling sering terlewat
 
 - Ujung halaman dan keadaan akhir tiap latar (teks hilang di warna terakhir).
