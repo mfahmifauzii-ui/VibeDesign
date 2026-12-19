@@ -1,0 +1,28 @@
+pola,kapan_masuk_akal,kapan_tidak,cara_memakainya
+"Gradien (ungu-biru, biru-cyan, mesh)","bila menggambarkan cahaya atau materi nyata, atau bila merek memilikinya; bila hue-nya keputusan dari makna dan gambar",sebagai pengisi latar hero tanpa hubungan dengan subjek,turunkan dari gambar atau objek; batasi pada satu area; teks tidak bergradien kecuali merek memintanya
+Teks judul bergradien,bila merek memang memakai gradien sebagai tanda tangan,sebagai penanda 'ini AI/modern',bobot dan ukuran membawa hirarki; gradien hanya satu kata dan terbaca AA
+Glassmorphism (permukaan buram tembus),"bila ada isi nyata di belakang permukaan yang perlu tetap terlihat (peta, foto, UI produk)",sebagai satu-satunya ide visual,"satu lapisan, satu alasan, kontras teks tetap lolos"
+Tiga kartu fitur seragam,bila tiga hal memang setara dan berurutan,bila isi sebenarnya berbeda bobot atau berbeda bentuk,"bentuk mengikuti isi: daftar, tabel, atau satu besar dua kecil; ikon hanya bila membedakan"
+Kartu di dalam kartu,bila ada hierarki wadah yang nyata (panel berisi item bisa dipilih),untuk memisahkan teks dari teks,garis pemisah atau jarak
+Garis tebal di satu sisi kartu,"bila itu penanda status sistem (peringatan, aktif) yang konsisten",sebagai hiasan kartu,"border penuh, latar tipis, atau ikon di depan"
+Hero tengah di atas gumpalan warna,bila hero memang pernyataan tunggal tanpa gambar,"bila ada produk, foto, atau konsep yang bisa jadi hero","hero dari konsep: poster, foto, benda, atau pernyataan yang diberi ruang"
+Label kapital berjarak di atas judul (eyebrow),"bila kategori membantu orang menavigasi (majalah, dokumentasi, rubrik)",di setiap heading sebagai kebiasaan,"satu kalimat biasa, atau hilangkan; hanya di tempat kategori memang berguna"
+Nomor 01/02/03,"bila urutan memang bermakna (langkah, tahap, bab)",untuk isi yang tidak berurutan,jelaskan urutannya di copy; nomor sebagai bagian dari konsep (tahap proses)
+Label monospace untuk teks kecil,"bila isinya data, kode, waktu, atau konsep teknis",untuk semua teks kecil agar terlihat 'teknis',font teks biasa; mono untuk nilai yang sejajar dan diukur
+Panah di setiap tautan,di CTA utama dan tautan keluar,pada setiap tautan sebagai pemanis,panah hanya bila menambah makna arah
+"Font refleks (Inter, Fraunces, Playfair, Instrument Serif)","bila undian industri memilihnya, atau bila merek/brief meminta",karena sudah terbiasa,`font.mjs pair`: pasangan dari undian sesuai industri dan mood
+Krem hangat + serif kontras + terakota,"bila subjeknya artisanal, editorial, atau hospitality kecil dan palet diturunkan dari foto","pada subjek yang tidak membawa alasan itu (SaaS, klinik, fintech)",`palet.mjs`: hue dari makna industri atau gambar; tulis alasannya
+Krem/sage + serif ringan + hijau tua + tombol pil,"bila subjek tenang dan alamiah, dan konsep bertahan di semua section",bila itu cara termudah mencapai 'terlihat mahal',"uji tukar subjek: bila palet tetap cocok untuk industri lain, belum menjawab subjek"
+Hitam + satu aksen neon,"teknologi, game, musik, nightlife, produk bercahaya","kesehatan, anak, keuangan konsumen, layanan lokal",`palet.mjs --nilai terang` bila konteks siang dan dipercaya
+Gaya koran: garis rambut dan radius nol di mana-mana,untuk media dan editorial yang memang berformat kolom,untuk semua jenis halaman sebagai gaya,hirarki dari skala dan jarak; garis hanya di tempat memisahkan isi
+Satu kata judul di-italic atau diwarnai,bila kata itu benar-benar pusat makna kalimat dan dipakai sekali,sebagai satu-satunya ide tipografi,hirarki lewat ukuran dan struktur kalimat
+Fade-up di setiap section,tidak pernah sebagai default; reveal hanya bila urutan baca memang dibantu,di semua section sebagai kebiasaan,satu momen khas yang dikerjakan matang; sisanya diam
+Emoji sebagai ikon,bila konteks santai dan emoji bagian dari suara merek,pada antarmuka yang harus rapi dan seragam,satu keluarga ikon SVG
+Tombol pil di mana-mana,bila sistem bentuk merek bulat dan konsisten,bila bentuk lain (sudut tegas) lebih sesuai konsep,"radius dari sistem: satu keputusan, dipakai konsisten"
+Angka besar + label kecil tanpa fakta,bila angkanya nyata dan menjawab keraguan pengguna,bila angkanya hiasan,fakta sebagai kalimat; angka besar hanya untuk yang menentukan keputusan
+Bayangan lembut seragam,bila satu deklarasi elevasi dipakai untuk satu jenis permukaan,di semua elemen,border atau bayangan: satu keputusan
+Gambar stok generik atau 3D rekaan,"tidak pernah tanpa tugas; bila tidak ada gambar, bangun dari tipografi, SVG, atau data",sebagai pengisi slot,gambar satu keluarga dari konsep
+"Kata isian (seamless, elevate, unleash, solusi terbaik)",tidak ada kondisi,di mana pun,kalimat spesifik dari jangkar fakta
+Semua section rata tengah dengan container sama,"bila isi memang satu pesan simetris (pernyataan, penutup)",untuk seluruh halaman,bentuk mengikuti isi dan konsep; ritme jarak berubah
+Tata bahasa section seragam (judul besar kiri + garis tipis + daftar),"bila halaman memang dokumen berstruktur (docs, laporan)",pada landing yang harus terasa seperti subjeknya,"tiap section punya bentuk dari konsep (alat, benda, aturan yang sama dipakai ulang)"
+Konsep hanya di hero,tidak pernah ideal,bila section lain bisa ditempel ke industri lain,"konsep jadi perangkat di setiap section: bentuk, gerak, dan copy mengikuti alat atau benda yang sama"

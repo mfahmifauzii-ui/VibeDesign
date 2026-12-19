@@ -1,0 +1,35 @@
+tag,hue,hue_alt,harmoni,nilai,kroma,makna,kapan_beda
+kesehatan,195,240,analog,terang,rendah,"bersih, tenang, dipercaya; biru-hijau menurunkan kesan steril dan kecemasan",klinik anak: tambah kuning-hangat (h 85); kesehatan mental: lavender lembut (h 300); darurat/IGD: merah hanya untuk status mendesak
+kuliner,50,30;95,komplemen,terang,sedang,hangat dan merangsang selera (merah-oranye-kuning); hijau untuk segar dan sehat,fine dining: gelap pekat (burgundy/ink) dengan logam; kopi: cokelat berkroma rendah
+kopi,60,45;130,analog,gelap,rendah,"cokelat sangrai berkroma rendah, kuning krem; nilai gelap menyampaikan intensitas","sangrai terang/specialty: segar, jeruk (h 80) atau hijau (h 135) berkroma lebih tinggi"
+fintech,255,160,analog,terang,sedang,biru = stabil dan dipercaya; hijau tua = uang dan pertumbuhan,"neobank/crypto muda: kroma tinggi (lime, violet); bank tradisional: navy berkroma rendah"
+saas,262,150;300,komplemen,terang,sedang,"pilih satu hue yang mewakili sifat produk: biru = efisien, hijau = tumbuh, violet = kreatif/AI",developer tool dan infrastruktur: gelap; bedakan dari kompetitor satu kategori (cek pesaing dulu)
+teknologi,245,280,analog,gelap,sedang,dingin dan presisi; nilai gelap lazim untuk infrastruktur dan developer,konsumen: terang dan ramah; deep tech: monokrom + satu sinyal
+edukasi,250,95,komplemen,terang,sedang,biru = fokus dan percaya; kuning = perhatian dan optimisme,anak: multi-hue jenuh; kampus/universitas: warna institusi berkroma rendah
+properti,165,250;85,analog,terang,rendah,"netral hangat + hijau tua/biru tua = stabil, tahan lama",hunian mewah: hitam + emas (h 85); kost/murah: lebih cerah dan ramah
+fashion,25,,mono,terang,rendah,kanvas netral supaya produk dan foto berbicara; satu warna musiman,streetwear: kroma sangat tinggi dan kontras keras; heritage: palet bahan
+kecantikan,20,140;350,analog,terang,rendah,"warna kulit: blush, nude, sage; nilai tinggi dan kroma rendah terasa lembut",beauty mewah: hitam dan logam; skincare klinis: putih-biru bersih
+otomotif,250,25,komplemen,gelap,sedang,"grafit dan satu sinyal (merah = performa, biru = teknologi); nilai gelap = presisi",EV: putih dingin + teal; off-road/outdoor: tanah dan oranye; klasik: krem dan hijau racing
+travel,215,70,komplemen,terang,tinggi,langit-laut + matahari; foto destinasi sebaiknya menentukan palet,wisata budaya: tanah dan rempah; petualangan: hutan dan oranye
+hospitality,150,85;30,analog,terang,rendah,netral alami dan hijau; mewah lewat kroma rendah dan kontras nilai tinggi,resor tropis: lebih hangat dan jenuh; hotel kota: gelap dan logam
+hukum,255,20;155,mono,terang,rendah,"navy, oxblood, hijau hutan berkroma rendah = serius, berpengalaman",firma muda: satu aksen yang tidak lazim; notaris lokal: lebih hangat
+agensi,300,,komplemen,terang,tinggi,tidak ada warna 'milik industri': turunkan dari karya atau klien; satu hue berani dengan alasan,studio editorial: netral; studio motion: gelap dengan aksen
+anak,95,250;25;145,triad,terang,tinggi,primer jenuh: energi dan bermain; sudut bulat,bayi/newborn: pastel kroma rendah; edukasi serius: kurangi hue jadi dua
+olahraga,30,250;125,komplemen,gelap,tinggi,"energi: merah-oranye, biru listrik, lime; kontras tinggi","yoga/wellness: sebaliknya, lembut dan bumi; klub komunitas: warna tim"
+musik,300,,komplemen,gelap,tinggi,"ikut genre dan sampul; gelap + sinyal neon untuk elektronik, bumi untuk folk/jazz",label arsip: kertas dan satu warna tinta
+umkm,150,50,komplemen,terang,sedang,"ramah dan terjangkau: hijau (percaya, segar) atau oranye (hangat, lokal)","jasa teknis (AC, tukang): biru-kuning kontras tinggi agar mudah ditemukan"
+ngo,95,240;40,analog,terang,sedang,bumi hangat + satu warna harapan; hindari merah rasa bersalah kecuali mendesak,"kampanye darurat: merah/oranye boleh, dengan alasan; riset/ilmiah: biru dingin"
+industri,90,50,komplemen,terang,sedang,"baja abu + kuning keselamatan atau oranye: kontras tinggi, terbaca di lapangan",B2B bersih/teknologi tinggi: gelap dengan satu sinyal merah
+media,25,,mono,terang,rendah,hitam-putih dengan satu warna redaksi; tipografi membawa karakter,kanal anak muda/gaya hidup: warna berganti per rubrik
+game,290,150;30,triad,gelap,tinggi,ikut genre: gelap dengan aksen jenuh untuk aksi; pastel hangat untuk cozy,studio korporat: netral dan satu aksen
+ecommerce,50,250,komplemen,terang,sedang,kanvas netral agar warna produk menonjol; CTA satu warna kontras tinggi,"niche (organik, premium): ikut karakter merek"
+luxury,85,,mono,gelap,rendah,hitam/gading + logam atau warna permata berkroma rendah; kontras nilai tinggi,heritage: krem dan hijau tua; sangat modern: putih total
+alam,140,90;230,analog,terang,sedang,hijau dan bumi; foto lanskap menentukan palet,agritech: hijau segar + oranye hasil panen; konservasi: biru-hijau tua
+event,330,,komplemen,gelap,tinggi,identitas sementara: berani dan spesifik per acara; waktu terbatas membolehkan kroma tinggi,konferensi korporat: netral + satu aksen
+arsitektur,80,,mono,terang,rendah,"beton, putih, hitam; warna datang dari material pada foto",studio muda: satu aksen primer di titik interaksi
+startup,270,150;50,komplemen,terang,tinggi,pilih hue yang membedakan dari pesaing satu kategori; satu aksen keras,fintech/health startup: ikuti tag industrinya dulu lalu bedakan
+b2b,245,195,analog,terang,rendah,terkendali: biru/teal/grafit; satu aksen untuk CTA,vertikal kreatif: lebih berani
+crypto,150,300;125,komplemen,gelap,tinggi,dua kubu: gelap + neon (komunitas teknis) atau pastel ramah (pengguna baru); pilih sesuai audiens,institusional/bank: kroma rendah dan emas/navy
+pemerintah,255,150;25,analog,terang,rendah,warna identitas negara/instansi; kontras AA/AAA wajib; tenang dan resmi,kampanye publik: satu warna kampanye berani
+budaya,0,,mono,terang,rendah,dinding galeri netral agar karya yang berwarna; hitam untuk sinema,pameran bertema: warna era atau seniman
+aplikasi,230,50;150;290,komplemen,terang,sedang,"turunkan dari satu tugas aplikasi: tenang (biru-teal), energi (oranye-merah), uang (hijau), fokus (violet)","aplikasi gelap bila dipakai malam (tidur, meditasi, baca)"

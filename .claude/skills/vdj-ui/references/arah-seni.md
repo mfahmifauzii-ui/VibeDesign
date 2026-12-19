@@ -40,7 +40,7 @@
 7. Inter / Fraunces / Instrument Serif sebagai refleks.
 8. Satu kata judul diberi italic serif atau warna sebagai satu-satunya ide tipografi.
 
-Daftar terstruktur di `data/tic-ai.csv`.
+Ini pola yang sering terasa generik, bukan daftar larangan: tiap pola punya kondisi kapan masuk akal di `data/kapan-dipakai.csv`. Pakai bila kondisinya terpenuhi dan tulis alasannya; bila tidak, turunkan bentuk dari konsep. Warna: `references/warna.md`.
 
 ## Detail yang memisahkan 7 dari 8
 
