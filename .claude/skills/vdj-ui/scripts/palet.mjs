@@ -64,6 +64,8 @@ if (light) {
 }
 function aksen(h, c) { // cari L: tombol terbaca, teks di atasnya lolos 4.5
   const putih = '#FFFFFF', tinta = pal.teks;
+  // hue hangat (kuning-oranye) terlihat kusam bila digelapkan demi teks putih: pakai aksen terang dengan teks tinta
+  if (light && h >= 40 && h <= 130) { for (let L = 0.84; L >= 0.7; L -= 0.01) { const x = P(L, Math.min(c * 1.3, 0.19), h); if (cr(x, tinta) >= 7) return { x, on: tinta }; } }
   for (let L = light ? 0.58 : 0.8; light ? L >= 0.3 : L <= 0.9; L += light ? -0.01 : 0.01) { const x = P(L, c, h); const on = light ? putih : pal.bidang; if (cr(x, on) >= 4.5) return { x, on }; }
   const x = P(light ? 0.4 : 0.85, c, h); return { x, on: light ? putih : pal.bidang };
 }
@@ -83,7 +85,7 @@ for (const [k, v] of Object.entries(pal)) console.log(`  ${k.padEnd(10)} ${v}  $
 console.log('\nKONTRAS (WCAG)');
 const chk = (lbl, x, y, min) => { const r = cr(x, y); console.log(`  ${lbl.padEnd(26)} ${r.toFixed(1).padStart(5)}  ${r >= min ? 'lolos' : 'GAGAL (min ' + min + ')'}`); return r >= min; };
 chk('teks / bidang', pal.teks, pal.bidang, 4.5); chk('teks sekunder / bidang', pal.teksRedam, pal.bidang, 4.5); chk('teks / bidang kedua', pal.teks, pal.bidang2, 4.5);
-chk('teks jeda / jeda', pal.teksJeda, pal.jeda, 4.5); chk('teks aksen / aksen', pal.teksAksen, pal.aksen, 4.5); chk('aksen / bidang (UI)', pal.aksen, pal.bidang, 3);
+chk('teks jeda / jeda', pal.teksJeda, pal.jeda, 4.5); chk('teks aksen / aksen', pal.teksAksen, pal.aksen, 4.5); if (!chk('aksen / bidang (UI)', pal.aksen, pal.bidang, 3)) console.log('  catatan: aksen terang di bidang terang: beri tombol border tinta 1.5px (batas komponen jelas) atau letakkan aksen di bidang jeda yang gelap.');
 console.log('\nCSS');
 console.log(':root{' + Object.entries(pal).map(([k, v]) => `--${k.replace(/[A-Z]/g, (m) => '-' + m.toLowerCase())}:${v}`).join(';') + '}');
 console.log('\nCara pakai: 60% bidang, 30% bidang kedua/jeda, 10% aksen (aksen = aksi dan status, bukan hiasan). Ganti hue bila gambar yang lolos memberi hue lain; tulis alasan keputusan hue, harmoni, nilai, kroma di .vdj/design.md. Alternatif hue: --alt 1, 2. Referensi: references/warna.md.');
