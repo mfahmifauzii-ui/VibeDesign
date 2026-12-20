@@ -26,7 +26,7 @@ const IN_PAGE = `(async () => {
   const txt = document.body.innerText || '';
   if (/lorem ipsum|\\[ISI|TODO|FIXME/i.test(txt)) add('FAIL', 'placeholder', 'Sisa placeholder (lorem/[ISI/TODO) di teks.');
   // catatan pembuat dan data tiruan yang bocor ke halaman (juri menandainya sebagai cacat nyata)
-  const leak = txt.match(/ilustrasi untuk mockup|angka (?:ilustrasi|contoh|karangan)|data (?:contoh|dummy)|0000[- ]?0000|\\b0{3,}\\b|@[a-z0-9-]+\\.example|\\.example\\b|contoh@|nama@|your@|xxx+|placeholder|isi di sini|coming soon/i);
+  const leak = txt.match(/ilustrasi untuk mockup|angka (?:ilustrasi|contoh|karangan)|data (?:contoh|dummy)|0000[- ]?0000|(?<![\\d.,])0{3,}(?![\\d.,])|@[a-z0-9-]+\\.example|\\.example\\b|contoh@|nama@|your@|xxx+|placeholder|isi di sini|coming soon/i);
   if (leak) add('FAIL', 'catatan-bocor', 'Teks pembuat/placeholder terlihat di halaman: "' + leak[0] + '". Hapus catatan atau isi dengan nilai yang meyakinkan.');
   // foto yang sama dipakai berulang pada ukuran besar (karya terasa tipis)
   { const seenSrc = {}; for (const im of document.images) { const r = im.getBoundingClientRect(); if (r.width >= 200 && r.height >= 120 && vis(im)) (seenSrc[im.currentSrc || im.src] ||= []).push(Math.round(r.width) + 'x' + Math.round(r.height)); }
