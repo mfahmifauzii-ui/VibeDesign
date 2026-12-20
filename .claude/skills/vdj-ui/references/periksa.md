@@ -46,6 +46,7 @@ Skor 0-10 per kriteria. Target 8 ke atas, tiap kriteria. Bila bacaan satu kalima
    - Pita berjalan kata kunci.
    - Gelap dengan mono dan kicker Inggris; blok kode mini berisi data karangan.
    - Tiga kartu harga rata dengan satu "paling sering dipilih".
+   - Garis tebal dan bayangan keras di semua komponen, sorot stabilo di judul, tombol berborder tinta: sah bila bahasa tepi yang diundi memintanya, bukan sebagai gaya rumah.
    Pembeda yang dibaca manusiawi: bukti produk yang padat, ritme tidak simetris (jumlah dan lebar mengikuti isi), angka spesifik tidak bulat, satu keputusan visual berani, copy spesifik konteks lokal.
 
 ## Yang paling sering terlewat

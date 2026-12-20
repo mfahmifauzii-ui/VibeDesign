@@ -85,7 +85,7 @@ for (const [k, v] of Object.entries(pal)) console.log(`  ${k.padEnd(10)} ${v}  $
 console.log('\nKONTRAS (WCAG)');
 const chk = (lbl, x, y, min) => { const r = cr(x, y); console.log(`  ${lbl.padEnd(26)} ${r.toFixed(1).padStart(5)}  ${r >= min ? 'lolos' : 'GAGAL (min ' + min + ')'}`); return r >= min; };
 chk('teks / bidang', pal.teks, pal.bidang, 4.5); chk('teks sekunder / bidang', pal.teksRedam, pal.bidang, 4.5); chk('teks / bidang kedua', pal.teks, pal.bidang2, 4.5);
-chk('teks jeda / jeda', pal.teksJeda, pal.jeda, 4.5); chk('teks aksen / aksen', pal.teksAksen, pal.aksen, 4.5); if (!chk('aksen / bidang (UI)', pal.aksen, pal.bidang, 3)) console.log('  catatan: aksen terang di bidang terang: beri tombol border tinta 1.5px (batas komponen jelas) atau letakkan aksen di bidang jeda yang gelap.');
+chk('teks jeda / jeda', pal.teksJeda, pal.jeda, 4.5); chk('teks aksen / aksen', pal.teksAksen, pal.aksen, 4.5); if (!chk('aksen / bidang (UI)', pal.aksen, pal.bidang, 3)) console.log('  catatan: aksen terang di bidang terang: gelapkan teks tombol atau letakkan aksen di bidang jeda yang gelap; border 1px bila perlu batas komponen. Garis tebal dan bayangan keras hanya bila bahasa tepi halaman memintanya (scripts/tepi.mjs).');
 console.log('\nCSS');
 console.log(':root{' + Object.entries(pal).map(([k, v]) => `--${k.replace(/[A-Z]/g, (m) => '-' + m.toLowerCase())}:${v}`).join(';') + '}');
 console.log('\nCara pakai: 60% bidang, 30% bidang kedua/jeda, 10% aksen (aksen = aksi dan status, bukan hiasan). Ganti hue bila gambar yang lolos memberi hue lain; tulis alasan keputusan hue, harmoni, nilai, kroma di .vdj/design.md. Alternatif hue: --alt 1, 2. Referensi: references/warna.md.');
