@@ -17,7 +17,8 @@ Bukan afiliasi Awwwards. Bobot (Design 40, Usability 30, Creativity 20, Content 
 3. **Nilai.** (Di aplikasi VibeDesign langkah 2-4 dijalankan otomatis oleh server pada jalur penuh/flagship; kartunya `.jury/server/kartu-skor.md`.) Dengan subagent (disarankan, wajib bila kamu ikut membuat halaman ini di percakapan yang sama): beri subagent **baru** isi `references/brief-kritikus.md` dengan tiga jalurnya terisi (rubrik, folder bukti, tujuan kartu). Jangan beri apa pun lagi, dan **jangan pernah** `references/kalibrasi.md`. Satu kritikus baru tiap penilaian, supaya tidak terpaku pada skor sebelumnya. Tanpa subagent: nilai sendiri dengan brief yang sama hanya dari bukti, tandai "skor sendiri, tidak independen".
 4. **Kartu skor** di `.jury/<nama>/kartu-skor.md` dan ringkasannya di percakapan (format di `references/kartu-skor.md`). Gunakan `references/kalibrasi.md` hanya untuk menulis perkiraan akhir.
 5. **Bandingkan dengan niat** setelah skor jadi: tanya pengguna atau baca `design.md`. Bila bacaan satu kalimat kritikus tentang halaman tidak cocok dengan Concept Card, konsepnya belum sampai ke layar; itu perbaikan di halaman, bukan di skor.
-6. **Perbaikan** menjadi pekerjaan putaran berikut di `vdj-ui`. Jangan berdebat naik skor; bantah hanya dengan menunjuk tangkapan yang salah dibaca.
+6. **Uji terasa AI** (opsional, disarankan untuk landing page): jalankan `references/brief-terasa-ai.md` dengan versi lama dan pembanding nyata; skor rubrik dan skor ini bisa berlawanan, dan keduanya dilaporkan.
+7. **Perbaikan** menjadi pekerjaan putaran berikut di `vdj-ui`. Jangan berdebat naik skor; bantah hanya dengan menunjuk tangkapan yang salah dibaca.
 
 ## Aturan
 

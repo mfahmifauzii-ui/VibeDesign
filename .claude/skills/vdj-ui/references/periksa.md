@@ -37,6 +37,17 @@ Skor 0-10 per kriteria. Target 8 ke atas, tiap kriteria. Bila bacaan satu kalima
 4. **Uji tukar subjek**: tutup hero; apakah sisa halaman masih milik subjek ini?
 5. **Uji tata bahasa section**: tiga section atau lebih dengan susunan yang sama (judul kiri + daftar bergaris) harus punya alasan isi yang sama; bila tidak, ubah bentuknya dari konsep.
 
+6. **Uji terbaca AI** (pemeriksaan, bukan larangan): daftar ini muncul berulang di halaman yang oleh penguji buta ditebak buatan AI. Tiap yang dipakai harus punya alasan isi yang bisa ditulis di design.md; bila tidak, ganti bentuknya.
+   - Satu kata di headline diberi warna aksen.
+   - Lencana atau pil kecil di atas headline; eyebrow kapital di tiap section.
+   - Kartu dasbor atau mockup melayang, miring, menimpa foto.
+   - Ikon di kotak berwarna, tiga atau empat kartu setara berurutan.
+   - Baris tiga statistik; angka bulat atau kembar ("100+ / 100+").
+   - Pita berjalan kata kunci.
+   - Gelap dengan mono dan kicker Inggris; blok kode mini berisi data karangan.
+   - Tiga kartu harga rata dengan satu "paling sering dipilih".
+   Pembeda yang dibaca manusiawi: bukti produk yang padat, ritme tidak simetris (jumlah dan lebar mengikuti isi), angka spesifik tidak bulat, satu keputusan visual berani, copy spesifik konteks lokal.
+
 ## Yang paling sering terlewat
 
 - Ujung halaman dan keadaan akhir tiap latar (teks hilang di warna terakhir).
