@@ -33,6 +33,15 @@ Skor juri diambil dari halaman Awwwards (SOTD); kritikus menilai tangkapan 1280 
 - Artinya skor kritikus sekitar **6,8 setara dengan rata-rata situs pemenang Awwwards** (perkiraan juri sekitar 7,4). Skor kritikus 7,5 hampir tidak pernah dicapai oleh situs pemenang (satu dari sepuluh).
 - Batas: situs pemenang diuji dari tangkapan statis, hanya pemenang SOTD (tanpa situs lemah), n=10.
 
+### Putaran 2: bukti diperbaiki (`scripts/tangkap.mjs`)
+
+Banner cookie ditutup otomatis, gulir dengan roda mouse (memicu reveal), bingkai viewport per posisi gulir. Sembilan situs yang sama (Ctrl dikeluarkan karena kini hanya menampilkan modal layanan ditutup), kritikus baru per situs.
+
+- Rata-rata kritikus naik dari 6,83 ke **7,01** pada sembilan situs yang sama (juri: 7,43). Selisih rata-rata turun dari 0,60 ke **0,42**.
+- Korelasi dengan skor juri masih **negatif (-0,35)**; korelasi antara putaran 1 dan 2 hanya **0,1**, selisih per situs antarputaran simpangan 0,6.
+- Pemenang hanya tersebar 7,24 sampai 7,68 (lebar 0,44), lebih sempit dari derau satu kritikus (sekitar 0,4). Dalam pita sesempit itu kritikus tunggal tidak bisa membedakan urutan; uji korelasi memerlukan situs dengan rentang skor lebar dan rata-rata beberapa kritikus.
+- Yang dapat dipegang: tingkat (rata-rata), bukan urutan situs tunggal. Satu skor kritikus untuk satu halaman ber-simpangan sekitar ±0,4.
+
 ## Pemakaian untuk mockup vdj
 
 - Tidak ada kalibrasi sendiri untuk mockup. Sampai ada, tulis "perkiraan juri" sebagai total kritikus + ~0,6 (kalibrasi 10 situs di atas) dengan label perkiraan kasar, dan jangan menyebutnya "skor Awwwards".
