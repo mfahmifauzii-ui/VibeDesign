@@ -58,7 +58,11 @@ function ukurBingkai() {
       let n = top, tetap = null; while (n && n !== document.body) { const s = getComputedStyle(n); if (s.position === 'fixed' || s.position === 'sticky') { tetap = n; break; } n = n.parentElement; }
       const tr = top.getBoundingClientRect();
       // hanya bila penutup berukuran berarti dan bukan latar dekoratif tanpa teks
-      if (tetap && tr.width * tr.height > 900) res.teksTertutup.push({ teks: t.slice(0, 40), oleh: sel(tetap) });
+      if (tetap && tr.width * tr.height > 900) {
+        // header tetap berlatar solid menutupi isi yang sedang digulir adalah normal; yang bermasalah adalah penutup transparan/kaca (teks bertabrakan)
+        let solid = false, q = tetap, d = 0; while (q && d++ < 4) { const cs2 = getComputedStyle(q); const c2 = parse(cs2.backgroundColor); if (c2 && c2.a >= 0.9 && !(cs2.backdropFilter && cs2.backdropFilter !== 'none' && c2.a < 0.97)) { solid = true; break; } q = q.parentElement; }
+        res.teksTertutup.push({ teks: t.slice(0, 40), oleh: sel(tetap), solid });
+      }
     }
     const cs = getComputedStyle(e); const fs = parseFloat(cs.fontSize);
     if (fs < 12) res.tekskecil++;
@@ -79,7 +83,7 @@ function ukurBingkai() {
 async function ukurHalaman(p) {
   return await p.evaluate(async () => {
     const vis = (e) => { const r = e.getBoundingClientRect(); const s = getComputedStyle(e); return r.width > 1 && r.height > 1 && s.visibility !== 'hidden' && s.display !== 'none'; };
-    const nama = (e) => (e.innerText || e.getAttribute('aria-label') || e.getAttribute('title') || e.querySelector('img[alt]')?.getAttribute('alt') || '').trim();
+    const nama = (e) => (e.innerText || e.textContent || e.getAttribute('aria-label') || e.getAttribute('title') || e.querySelector('img[alt]')?.getAttribute('alt') || '').trim();
     const cls = await new Promise(res => { let v = 0; try { new PerformanceObserver(l => { for (const e of l.getEntries()) if (!e.hadRecentInput) v += e.value; }).observe({ type: 'layout-shift', buffered: true }); } catch {} setTimeout(() => res(v), 300); });
     const nav = performance.getEntriesByType('navigation')[0]; const fcp = performance.getEntriesByType('paint').find(x => x.name === 'first-contentful-paint');
     return {
@@ -137,17 +141,20 @@ async function lari(browser, nama, opts, n, mobile) {
     try {
       await p.mouse.wheel(0, -20000); await sleep(1500);
       const klik = await p.evaluate(() => {
-        const c = [...document.querySelectorAll('button,[role=button],a,summary,div[class*=menu i],div[class*=burger i]')].filter(e => { const r = e.getBoundingClientRect(); return r.top >= 0 && r.top < 130 && r.width > 16 && r.height > 16 && r.width < 200 && getComputedStyle(e).visibility !== 'hidden'; });
-        const m = c.find(e => /menu|nav|burger|toggle/i.test((e.getAttribute('aria-label') || '') + ' ' + (e.innerText || '') + ' ' + (e.className && e.className.toString ? e.className.toString() : '') + ' ' + (e.id || ''))) || c.find(e => !(e.innerText || '').trim() && e.querySelector('svg,span,i'));
-        if (!m) return null; const r = m.getBoundingClientRect(); return { x: r.left + r.width / 2, y: r.top + r.height / 2, t: (m.innerText || m.getAttribute('aria-label') || 'ikon').trim().slice(0, 20) };
+        const sem = /(hamburger|burger|menu|nav(igation)?|toggle|buka|open)/i, buang = /(quote|contact|kontak|cart|keranjang|bag|account|akun|login|masuk|search|cari|store|shop|book|buy|subscribe|get in touch|call|wa\b|whatsapp)/i;
+        const els = [...document.querySelectorAll('button,[role=button],summary,a,div,span,label')].filter(e => { const r = e.getBoundingClientRect(); const st = getComputedStyle(e); if (!(((r.top >= 0 && r.top < 130) || (r.bottom <= innerHeight && r.bottom > innerHeight - 130)) && r.width > 16 && r.height > 16 && r.width < 200 && st.visibility !== 'hidden' && +st.opacity > 0.05)) return false; if (['DIV', 'SPAN', 'LABEL'].includes(e.tagName) && st.cursor !== 'pointer') return false; return true; });
+        const skor = (e) => { const nama = ((e.getAttribute('aria-label') || '') + ' ' + (e.getAttribute('title') || '') + ' ' + (e.innerText || '')).trim(); const cl = (e.className && e.className.toString ? e.className.toString() : '') + ' ' + (e.id || ''); let n = 0; if (buang.test(nama)) return -1; if (sem.test(nama)) n += 6; if (sem.test(cl) && !buang.test(cl)) n += 3; if (e.tagName === 'BUTTON' || e.getAttribute('role') === 'button' || e.tagName === 'SUMMARY') n += 3; if (e.tagName === 'A') n -= 2; if (!nama && e.querySelector('svg,i,span,img') && e.getBoundingClientRect().right > innerWidth * 0.55) n += 2; if (e.getAttribute('aria-expanded') !== null || e.getAttribute('aria-controls')) n += 3; return n; };
+        const urut = els.map(e => ({ e, n: skor(e) })).filter(x => x.n >= 4).sort((x, y) => y.n - x.n);
+        const m = urut[0]?.e; if (!m) return null; const r = m.getBoundingClientRect();
+        return { x: r.left + r.width / 2, y: r.top + r.height / 2, t: (m.innerText || m.getAttribute('aria-label') || 'ikon').trim().replace(/\s+/g, ' ').slice(0, 20) };
       });
-      if (!klik) interaksi.push('menu mobile: tombol menu tidak ditemukan di 130px teratas');
+      if (!klik) interaksi.push('menu mobile: tombol menu tidak dapat dikenali di 130px teratas atau terbawah (mungkin tidak ada, atau bukan kontrol standar)');
       else {
-        const sebelum = await p.evaluate(() => document.body.innerText.length);
-        await p.mouse.click(klik.x, klik.y); await sleep(1000);
-        writeFileSync(join(out, 'shots', `${nama}-menu.png`), await p.screenshot());
-        const sesudah = await p.evaluate(() => document.body.innerText.length);
-        interaksi.push(`menu mobile: klik "${klik.t}" -> ${sesudah > sebelum + 20 ? 'menu terbuka (teks bertambah), lihat bingkai ' + nama + '-menu.png' : 'tidak ada perubahan yang terdeteksi, lihat ' + nama + '-menu.png'}`);
+        const urlAwal = p.url(); const sebelum = await p.screenshot();
+        await p.mouse.click(klik.x, klik.y); await sleep(1200);
+        const sesudah = await p.screenshot(); writeFileSync(join(out, 'shots', `${nama}-menu.png`), sesudah);
+        if (p.url() !== urlAwal) { interaksi.push(`menu mobile: klik "${klik.t}" membuka halaman lain, bukan menu (deteksi mungkin salah)`); await p.goBack().catch(() => {}); }
+        else interaksi.push(`menu mobile: klik "${klik.t}" -> ${sebelum.equals(sesudah) ? 'TIDAK ada perubahan visual (menu tidak terbukti terbuka)' : 'tampilan berubah, menu terbuka; lihat ' + nama + '-menu.png'}`);
       }
     } catch { interaksi.push('menu mobile: gagal dijalankan'); }
   }
@@ -158,8 +165,9 @@ async function lari(browser, nama, opts, n, mobile) {
 function ringkas(nama, r) {
   const L = []; const uniq = (arr, k) => { const s = new Map(); for (const x of arr) s.set(k(x), x); return [...s.values()]; };
   L.push(`## ${nama} (${r.n} bingkai)`);
-  const tutup = r.bingkai.filter(b => b.teksTertutup?.length);
-  if (tutup.length) { const semua = uniq(tutup.flatMap(b => b.teksTertutup), x => x.teks); L.push(`- Teks tertutup elemen tetap: pada ${tutup.length} dari ${r.n} bingkai (bingkai ${tutup.map(b => 's' + b.n).join(', ')}). Contoh: ${semua.slice(0, 5).map(x => `"${x.teks}" oleh ${x.oleh}`).join('; ')}`); } else L.push('- Teks tertutup elemen tetap: tidak ada terdeteksi');
+  const tab = r.bingkai.filter(b => b.teksTertutup?.some(x => !x.solid));
+  if (tab.length) { const semua = uniq(tab.flatMap(b => b.teksTertutup.filter(x => !x.solid)), x => x.teks); L.push(`- BERTABRAKAN: teks tembus/menimpa dengan elemen tetap berlatar transparan atau kaca di ${tab.length} dari ${r.n} bingkai (bingkai ${tab.map(b => 's' + b.n).join(', ')}). Contoh: ${semua.slice(0, 5).map(x => `"${x.teks}" oleh ${x.oleh}`).join('; ')}`); } else L.push('- Tabrakan teks dengan elemen tetap transparan: tidak terdeteksi');
+  const sol = r.bingkai.filter(b => b.teksTertutup?.some(x => x.solid)); if (sol.length) L.push(`- Catatan: pada ${sol.length} bingkai isi yang digulir tertutup elemen tetap berlatar solid (normal; abaikan kecuali judul penting terpotong di bingkai itu).`);
   const tetap = [...new Set(r.bingkai.flatMap(b => b.elemenTetap || []))]; if (tetap.length) L.push(`- Elemen tetap/sticky terlihat: ${tetap.join(', ')}`);
   const kon = uniq(r.bingkai.flatMap(b => b.kontrasGagal || []), x => x.teks); L.push(`- Kontras di bawah WCAG AA (terhitung): ${kon.length} teks unik${kon.length ? '; terburuk: ' + kon.sort((a, b) => a.rasio - b.rasio).slice(0, 5).map(x => `"${x.teks}" ${x.rasio}:1`).join('; ') : ''}`);
   const tk = uniq(r.bingkai.flatMap(b => b.targetKecil || []), x => x.teks + x.ukuran); L.push(`- Target sentuh/klik < 40px: ${tk.length}${tk.length ? '; contoh: ' + tk.slice(0, 5).map(x => `"${x.teks}" ${x.ukuran}`).join('; ') : ''}`);
