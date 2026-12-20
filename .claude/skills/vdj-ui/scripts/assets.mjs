@@ -57,7 +57,7 @@ for (const [n, ac] of accs.entries()) {
   const label = ac.label || `Akun ${n + 1}`;
   try {
     const res = await fetch(`https://api.cloudflare.com/client/v4/accounts/${ac.accountId}/ai/run/${model}`, {
-      method: 'POST', headers: { Authorization: `Bearer ${ac.token}`, 'Content-Type': 'application/json', 'User-Agent': 'vdj-assets/2' },
+      method: 'POST', headers: { ...(ac.token === 'proxy' ? {} : { Authorization: `Bearer ${ac.token}` }), 'Content-Type': 'application/json', 'User-Agent': 'vdj-assets/2' },
       body: JSON.stringify({ prompt: styled, steps }), signal: AbortSignal.timeout(90000),
     });
     const txt = await res.text();
