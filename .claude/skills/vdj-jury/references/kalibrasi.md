@@ -52,6 +52,16 @@ Banner cookie ditutup otomatis, gulir dengan roda mouse (memicu reveal), bingkai
 - Penyebab yang terlihat di laporan kritikus: situs WebGL atau gulir-virtual (Igloo: teks HUD tampil sebagai kotak; kritikus 6,2 vs juri 7,92), situs yang isinya baru muncul oleh animasi, nav tetap yang menimpa isi, dan gerak yang tidak terlihat. Juri Awwwards menilai pengalaman hidup, kritikus menilai bingkai.
 - Kesimpulan: skor vdj-jury **tidak boleh disebut "skor Awwwards"**. Yang bisa dinyatakan: skala kritikus, dengan situs pemenang Awwwards berkisar 6,2 sampai 7,95 (median sekitar 7,2). Skor di atas sekitar 7,0 berarti di atas median pemenang pada skala ini.
 
+### Putaran 4: bukti Playwright (pengukuran, hover/fokus/menu, bingkai transisi)
+
+`scripts/tangkap.mjs` kini menghasilkan `pengukuran.md`: teks tertutup elemen tetap (uji elementFromPoint), kontras terhitung, target sentuh, overflow, galat konsol, permintaan gagal, heading, gambar tanpa alt, teks di kanvas, FCP/CLS, hover, fokus keyboard, menu mobile, dan bingkai tengah transisi. 14 situs yang sama, satu kritikus baru per situs.
+
+- Korelasi dengan skor juri Awwwards: **0,15** (putaran lama: 0,09, 0,16, rata-rata dua kritikus 0,13). **Tidak ada peningkatan.**
+- Per kriteria (kritikus baru vs sub-skor Awwwards, n=14): Design 0,15; Usability 0,12; Creativity 0,33; Content -0,26.
+- Usability kritikus rata-rata **5,9** vs Awwwards 7,4: bukti terukur membuat kritikus jauh lebih keras pada Usability (target sentuh kecil, fokus tidak terlihat, teks tertutup nav tetap) daripada juri Awwwards, yang tidak mengukur itu.
+- Nilai tambah nyata: temuan lebih konkret dan dapat diverifikasi (h1=0 dan teks DOM kosong di situs kanvas, nav tetap menutup teks di 9 dari 9 bingkai, fokus keyboard tidak terlihat, layout shift 1,87). Cocok sebagai diagnosis perbaikan, bukan sebagai penyamaan dengan skor Awwwards.
+- Batas alat: deteksi tombol menu mobile gagal di sebagian situs ("menu tidak terbukti terbuka" mungkin salah deteksi); kontras pada situs kanvas/video tidak dapat ditentukan.
+
 ## Pemakaian untuk mockup vdj
 
 - Tidak ada kalibrasi sendiri untuk mockup. Sampai ada, tulis "perkiraan juri" sebagai total kritikus + ~0,6 (kalibrasi 10 situs di atas) dengan label perkiraan kasar, dan jangan menyebutnya "skor Awwwards".
