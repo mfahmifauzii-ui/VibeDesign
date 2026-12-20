@@ -62,6 +62,10 @@ Banner cookie ditutup otomatis, gulir dengan roda mouse (memicu reveal), bingkai
 - Nilai tambah nyata: temuan lebih konkret dan dapat diverifikasi (h1=0 dan teks DOM kosong di situs kanvas, nav tetap menutup teks di 9 dari 9 bingkai, fokus keyboard tidak terlihat, layout shift 1,87). Cocok sebagai diagnosis perbaikan, bukan sebagai penyamaan dengan skor Awwwards.
 - Batas alat: deteksi tombol menu mobile gagal di sebagian situs ("menu tidak terbukti terbuka" mungkin salah deteksi); kontras pada situs kanvas/video tidak dapat ditentukan.
 
+### Posisi nefatech v4 pada skala kritikus + Playwright
+
+Setelah perbaikan (bug kontras tombol di section gelap, target 44px, teks minimal 12px, tahap bayar sebagai batang, FAQ berisi): dua kritikus buta memberi **6,9** dan **7,1** (rata-rata 7,0), dibanding rata-rata 14 situs pemenang Awwwards pada skala yang sama **7,05**. Per kriteria v4 (rata-rata): Design 7, Usability 7,5, Creativity 7, Content 8; pemenang: Design 7,5, Usability 5,9, Creativity 7,5, Content 6,9. Artinya v4 setara rata-rata pemenang secara keseluruhan: lebih kuat di Usability dan Content (bukti terukur bersih), lebih lemah di Design dan Creativity.
+
 ## Pemakaian untuk mockup vdj
 
 - Tidak ada kalibrasi sendiri untuk mockup. Sampai ada, tulis "perkiraan juri" sebagai total kritikus + ~0,6 (kalibrasi 10 situs di atas) dengan label perkiraan kasar, dan jangan menyebutnya "skor Awwwards".
