@@ -10,8 +10,31 @@ Dari skill `jury` (juliobsz, MIT), dua Site of the Day dinilai satu minggu setel
 - Paling jauh pada hal yang hanya diukur kritikus (aksesibilitas, SEO, kinerja) dan pada Animations (juri menonton gerak, kritikus melihat bingkai).
 - Dua situs saja, keduanya pemenang; selisih pada situs lemah tidak terukur.
 
+## Kalibrasi 10 situs pemenang (Dec 2026, kritikus buta vdj-jury pada tangkapan statis)
+
+Skor juri diambil dari halaman Awwwards (SOTD); kritikus menilai tangkapan 1280 dan 390 tanpa tahu asalnya, satu agen per situs.
+
+| Situs | Juri Awwwards | Kritikus |
+|---|---|---|
+| hagisbarbershop | 7,68 | 6,2 |
+| terminal-industries | 7,68 | 6,4 |
+| qiqi | 7,55 | 6,8 |
+| truekind | 7,47 | 7,0 |
+| phive | 7,39 | 6,4 |
+| turn.io | 7,32 | 7,0 |
+| adovasio | 7,31 | 6,9 |
+| ctrl | 7,28 | 6,3 |
+| pxr-legal | 7,26 | 7,5 |
+| ahadi | 7,24 | 7,3 |
+
+- Rata-rata juri **7,42**, kritikus **6,78**; selisih rata-rata **+0,64** (simpangan 0,56).
+- Korelasi per situs **negatif (-0,6)**: kritikus tidak bisa membedakan urutan di antara pemenang. Seluruh pemenang berada pada pita sempit (7,24 sampai 7,68), jadi uji ini mengukur tingkat, bukan urutan.
+- Penyebab kritikus rendah: dialog cookie menutup bingkai pertama, blok kosong karena animasi reveal tidak terpicu, mobile menyusut di beberapa situs, dan gerak tidak terlihat.
+- Artinya skor kritikus sekitar **6,8 setara dengan rata-rata situs pemenang Awwwards** (perkiraan juri sekitar 7,4). Skor kritikus 7,5 hampir tidak pernah dicapai oleh situs pemenang (satu dari sepuluh).
+- Batas: situs pemenang diuji dari tangkapan statis, hanya pemenang SOTD (tanpa situs lemah), n=10.
+
 ## Pemakaian untuk mockup vdj
 
-- Tidak ada kalibrasi sendiri untuk mockup. Sampai ada, tulis "perkiraan juri" sebagai total kritikus + ~1,0 dengan label perkiraan kasar, dan jangan menyebutnya "skor Awwwards".
-- Pita kasar: di bawah 6,5 belum layak dipresentasikan sebagai karya; 6,5 sampai 7,2 layak dipresentasikan dengan perbaikan; 7,2 ke atas kuat.
+- Tidak ada kalibrasi sendiri untuk mockup. Sampai ada, tulis "perkiraan juri" sebagai total kritikus + ~0,6 (kalibrasi 10 situs di atas) dengan label perkiraan kasar, dan jangan menyebutnya "skor Awwwards".
+- Pita kasar (skala kritikus): di bawah 6,0 belum layak dipresentasikan; 6,0 sampai 6,7 layak dengan perbaikan; 6,8 setara rata-rata situs pemenang Awwwards; 7,2 ke atas jarang (situs pemenang terbaik pun mendapat 6,2 sampai 7,5).
 - Kumpulkan skor dari penilaian nyata di `.jury/kalibrasi.csv` (halaman, total kritikus, penilaian pengguna 1-10) agar kalibrasi mockup bisa dibangun.
