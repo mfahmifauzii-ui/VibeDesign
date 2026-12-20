@@ -30,14 +30,16 @@ async function lari(browser, nama, opts, n) {
   const ctx = await browser.newContext(opts); const p = await ctx.newPage();
   await p.goto(url, { waitUntil: 'domcontentloaded', timeout: 45000 }).catch(() => {});
   await sleep(5000); await tutupCookie(p); await sleep(800);
-  const h = opts.viewport.height; let i = 0, last = -1, sama = 0;
+  const h = opts.viewport.height; let i = 0, sama = 0, prev = null;
   await p.mouse.move(opts.viewport.width / 2, h / 2);
-  while (i < n) {
-    i++; await p.screenshot({ path: join(out, 'shots', `${nama}-s${i}.png`) });
+  let iter = 0;
+  while (i < n && iter++ < n * 3) {
+    const buf = await p.screenshot();
+    // berhenti bila tampilan tidak berubah dua kali (akhir halaman; situs gulir-virtual tidak mengubah scrollY, jadi pakai gambar)
+    if (prev && buf.equals(prev)) { if (++sama >= 2) break; continue; } else sama = 0;
+    prev = buf; i++; writeFileSync(join(out, 'shots', `${nama}-s${i}.png`), buf);
     for (let k = 0; k < 3; k++) { await p.mouse.wheel(0, Math.round(h * 0.34)); await sleep(350); }
-    await sleep(800); await tutupCookie(p);
-    const y = await p.evaluate(() => Math.round(scrollY));
-    if (y === last) { if (++sama >= 2) break; } else sama = 0; last = y;
+    await sleep(1200); await tutupCookie(p);
   }
   if (nama === '1280') writeFileSync(join(out, 'teks-terlihat.txt'), (await p.evaluate(() => document.body.innerText)).slice(0, 8000));
   await ctx.close(); return i;

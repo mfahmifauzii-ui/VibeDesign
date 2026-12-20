@@ -42,6 +42,16 @@ Banner cookie ditutup otomatis, gulir dengan roda mouse (memicu reveal), bingkai
 - Pemenang hanya tersebar 7,24 sampai 7,68 (lebar 0,44), lebih sempit dari derau satu kritikus (sekitar 0,4). Dalam pita sesempit itu kritikus tunggal tidak bisa membedakan urutan; uji korelasi memerlukan situs dengan rentang skor lebar dan rata-rata beberapa kritikus.
 - Yang dapat dipegang: tingkat (rata-rata), bukan urutan situs tunggal. Satu skor kritikus untuk satu halaman ber-simpangan sekitar ±0,4.
 
+### Putaran 3: 14 situs pemenang, dua kritikus per situs (rentang diperlebar)
+
+9 pemenang SOTD (juri 7,24 sampai 7,68) ditambah 5 Site of the Month/Year (juri 7,85 sampai 8,18: Oryzo, Messenger, Lando Norris, Igloo, MindMarket). Skor juri hanya tertulis di halaman situs pemenang; Honorable Mention dan Nominee tidak punya skor juri, jadi titik bawah (di bawah 7,2) tidak bisa diperoleh dari Awwwards.
+
+- Rata-rata juri **7,62**, rata-rata kritikus **7,07**; selisih **0,55**.
+- Kritikus konsisten dengan dirinya: korelasi dua kritikus pada situs yang sama **0,87** (selisih sd 0,28).
+- Tetapi korelasi dengan skor juri hanya **0,13** (0,32 tanpa Igloo). Kemiringan regresi hampir nol: skor kritikus tidak memprediksi urutan skor Awwwards.
+- Penyebab yang terlihat di laporan kritikus: situs WebGL atau gulir-virtual (Igloo: teks HUD tampil sebagai kotak; kritikus 6,2 vs juri 7,92), situs yang isinya baru muncul oleh animasi, nav tetap yang menimpa isi, dan gerak yang tidak terlihat. Juri Awwwards menilai pengalaman hidup, kritikus menilai bingkai.
+- Kesimpulan: skor vdj-jury **tidak boleh disebut "skor Awwwards"**. Yang bisa dinyatakan: skala kritikus, dengan situs pemenang Awwwards berkisar 6,2 sampai 7,95 (median sekitar 7,2). Skor di atas sekitar 7,0 berarti di atas median pemenang pada skala ini.
+
 ## Pemakaian untuk mockup vdj
 
 - Tidak ada kalibrasi sendiri untuk mockup. Sampai ada, tulis "perkiraan juri" sebagai total kritikus + ~0,6 (kalibrasi 10 situs di atas) dengan label perkiraan kasar, dan jangan menyebutnya "skor Awwwards".
