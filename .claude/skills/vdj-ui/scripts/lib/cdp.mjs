@@ -115,11 +115,12 @@ export async function launch({ chrome = findChrome() } = {}) {
         while (y < h && n++ < max) { await page.eval(`window.scrollTo(0, ${y})`); await sleep(delay); y += step; }
         await page.eval('window.scrollTo(0, 0)'); await sleep(250);
       },
-      async screenshot({ full = false, maxHeight = 16000 } = {}) {
+      async screenshot({ full = false, maxHeight = 16000, scale = 1 } = {}) {
         let params = { format: 'png', captureBeyondViewport: false };
+        if (scale !== 1) params = { format: 'png', captureBeyondViewport: false, clip: { x: 0, y: 0, width, height: await page.eval('window.innerHeight'), scale } };
         if (full) {
           const h = Math.min(await page.eval('Math.ceil(document.documentElement.scrollHeight)'), maxHeight);
-          params = { format: 'png', captureBeyondViewport: true, clip: { x: 0, y: 0, width, height: h, scale: 1 } };
+          params = { format: 'png', captureBeyondViewport: true, clip: { x: 0, y: 0, width, height: h, scale } };
         }
         const r = await call('Page.captureScreenshot', params);
         return Buffer.from(r.data, 'base64');

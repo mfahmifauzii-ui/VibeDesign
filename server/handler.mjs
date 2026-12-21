@@ -615,9 +615,9 @@ function parseFeedbackReply(result) {
   return { content: t.replace(/\s*$/, "\n"), summary: (note ? note[1] : "Feedback diperbarui").trim().slice(0, 400) };
 }
 // Satu panggilan claude -p untuk kritikus independen: folder kerja = folder bukti sementara (di luar repo), hanya alat baca, tanpa konteks desain.
-function runCriticClaude(stage, brain) {
+function runCriticClaude(stage, brain, jalur) {
   return new Promise((resolve) => {
-    const args = ["-p", "--output-format", "json", "--model", brain.claudeModel, "--effort", "medium", "--allowedTools", "Read", "Glob"];
+    const args = ["-p", "--output-format", "json", "--model", brain.claudeModel, "--effort", jalur === "flagship" ? "medium" : "low", "--allowedTools", "Read", "Glob"];
     const c = spawn(claudeBin(), args, { cwd: stage, env: cleanEnv(), stdio: ["pipe", "pipe", "pipe"], windowsHide: true });
     const kill = setTimeout(() => c.kill(), 8 * 60 * 1000);
     let out = "";
@@ -860,9 +860,9 @@ export function chatHandler(req, res) {
     // Kritikus independen (vdj-jury) dijalankan SERVER pada jalur penuh/flagship setelah gerbang lolos; satu putaran perbaikan bila skornya rendah.
     if (!killed && !grill && !r.isError && motor === "vdj" && jalur !== "menengah" && hasDeliverable()) {
       const critic = async () => {
-        const ev = await collectCriticEvidence(vdjTarget(P, dir), os);
+        const ev = await collectCriticEvidence(vdjTarget(P, dir), os, jalur === "flagship" ? { scale: 1, max: 16 } : { scale: 0.75, max: 12 });
         if (!ev.ok) { try { fs.rmSync(ev.stage, { recursive: true, force: true }); } catch {} return { ok: false, why: "bukti tidak bisa dikumpulkan (browser Chrome/Edge tidak ditemukan?)" }; }
-        const rep = await runCriticClaude(ev.stage, brain);
+        const rep = await runCriticClaude(ev.stage, brain, jalur);
         try { fs.rmSync(ev.stage, { recursive: true, force: true }); } catch {}
         const parsed = rep.ok ? parseCriticReply(rep.text) : null;
         return parsed ? { ok: true, parsed } : { ok: false, why: rep.ok ? "balasan kritikus tidak dikenali" : rep.text };

@@ -219,7 +219,7 @@ const pc = parseCriticReply(reply);
 assert.equal(pc.total, 6.2); assert.deepEqual(pc.scores, { design: 6, usability: 6, creativity: 6, content: 8 }); assert.equal(pc.fixes.length, 2);
 assert.equal(parseCriticReply("ngawur tanpa format"), null);
 { const { capShots } = await import("./vdj.mjs"); const mk = (rs, c) => rs.flatMap((r) => [1280, 390].flatMap((w) => Array.from({ length: c }, (_, i) => `${r}${w}-s${i + 1}.png`)));
-  assert.equal(capShots(mk([""], 7)).size, 14, "halaman tunggal tetap utuh"); const k = capShots(mk(["", "a-", "b-", "c-", "d-"], 4)); assert.equal(k.size, 16); assert.ok(k.has("a-1280-s1.png") && k.has("d-390-s1.png"), "tiap rute punya wakil"); }
+  assert.equal(capShots(mk([""], 7), 16).size, 14, "halaman tunggal tetap utuh"); const k = capShots(mk(["", "a-", "b-", "c-", "d-"], 4), 16); assert.equal(k.size, 16); assert.ok(k.has("a-1280-s1.png") && k.has("d-390-s1.png"), "tiap rute punya wakil"); }
 assert.equal(parseCriticReply(reply.replace("Total: 6.2", "**Total:** 7,4")).total, 7.4, "markdown tebal dan koma desimal harus terbaca");
 assert.ok(criticProblems(pc, "penuh").length > 0, "total 6.2 di bawah ambang penuh 6.5 harus memicu perbaikan");
 assert.ok(criticProblems({ ...pc, total: 7.0 }, "penuh").length === 0, "total 7.0 lolos jalur penuh");
