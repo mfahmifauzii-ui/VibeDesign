@@ -53,6 +53,16 @@ Verifikasi `kit.mjs` (CMS, effort low, n=1): **US$0,60** (build 0,49 + kritikus 
 
 Bug pencatatan biaya yang ditemukan di sini: `total_cost_usd` pada sesi `--resume` bersifat kumulatif (uji: 0,0395 lalu 0,0419 untuk dua pesan 4 token), sedangkan `recordUsage` menjumlahkannya utuh, jadi setiap putaran perbaikan lewat resume tercatat berisi seluruh biaya build lagi. Sudah diperbaiki di `server/handler.mjs` (yang dicatat hanya selisihnya; `cost` disimpan di `session.json`). Angka biaya lama yang memakai resume (build CMS lama, "US$1,4 sampai 1,6 per putaran perbaikan", run 1 di tabel atas) kemungkinan terlalu tinggi; baris baru di atas dikoreksi manual. Putaran perbaikan CMS ini dipicu gerbang (kerangka pola beranda operate tidak disalin), bukan kritikus.
 
+### A/B effort low vs medium (2026-12-22, 3 sampel per sel, jalur penuh, kit.mjs aktif)
+| Brief | Effort | Biaya per build (rata-rata; sampel) | Skor kritikus (rata-rata; sampel) | Sesi per build | Token keluar (rata-rata) |
+|---|---|---|---|---|---|
+| operate (CMS) | low | **US$0,66** (0,63; 0,62; 0,73) | 6,87 (6,6; 7,0; 7,0) | 2, 2, 3 | 25 rb |
+| operate (CMS) | medium | US$0,92 (0,86; 1,01; 0,89) | 7,00 (7,4; 6,9; 6,7) | 2, 2, 2 | 34,5 rb |
+| experience (portofolio) | low | US$0,86 (1,03; 1,00; 0,56) | 6,97 (6,9; 7,0; 7,0) | **4, 4, 2** | 29,6 rb |
+| experience (portofolio) | medium | **US$0,69** (0,63; 0,71; 0,74) | **7,27** (7,0; 7,6; 7,2) | 2, 2, 2 | 25 rb |
+
+Kesimpulan: pada operate, low 28% lebih murah dengan skor setara (selisih 0,13 di dalam derau sampel 6,6-7,4). Pada experience, low justru lebih mahal rata-rata karena 2 dari 3 build memicu putaran perbaikan kritikus (4 sesi), dan skornya 0,3 lebih rendah. Keputusan: effort low default, tetapi mode experience dan jalur flagship dinaikkan ke minimal medium (`server/handler.mjs`). Persuade (landing) tetap low: skor 7,4-7,6 pada 2 build low, 1 sampel medium tidak diukur (n kecil). Biaya dihitung dari log pemakaian per build (`VDJ_USAGE_LOG`, selisih resume sudah dikoreksi); kolom biayaUSD di output `run-build.mjs` tidak valid untuk build paralel karena memakai `usage.json` bersama. Build paralel memakai `VDJ_EFFORT=<low|medium>` per proses.
+
 ## Cara mengulang
 ```
 node bench/arena.mjs <persuade|operate|experience> <baseline|uupm|impeccable|awwwards>
@@ -64,5 +74,5 @@ node bench/run-judges.mjs                                           # edit dafta
 1. Ulangi dengan 3 sampel per sel dan 2 juri agar derau terukur.
 2. Samakan bukti operate (tangkap semua tab/view pembanding).
 3. Ukur biaya putaran perbaikan sesi baru. (Kritikus effort low sudah dipakai di luar flagship; skor stabil di dua build.)
-4. Effort low sudah diuji 1 sampel di CMS (7,2) dan portofolio (6,9); ulangi 3 sampel untuk memastikan skor tidak turun (portofolio 6,9 terendah dari semua uji low).
+4. Ukur persuade (landing) dengan 3 sampel low vs medium; operate dan experience sudah diukur.
 5. Pastikan brain menyalin kerangka `kit/cms/pola/<id>.html` pada build pertama (putaran gerbang CMS ini terbuang karena itu).
