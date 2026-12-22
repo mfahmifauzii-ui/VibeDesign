@@ -214,6 +214,12 @@ assert.equal(vdjTarget("workspace/vproj", vd), "workspace/vproj/app/dist", "proy
 assert.ok(systemPrompt(vs, "workspace/p", false, true, "penuh", "vdj").includes("app/dist") && systemPrompt(vs, "workspace/p", false, true, "penuh", "vdj").includes("jangan membuat landing.html tiruan"));
 
 { const { spawnSync } = await import("node:child_process"); const r = spawnSync(process.execPath, [".claude/skills/vdj/scripts/ref.mjs", "--lint"], { encoding: "utf8" }); assert.equal(r.status, 0, "tautan referensi skill harus utuh: " + r.stdout); }
+// --- kit.mjs: salinan kit tanpa cp, pola operate terpasang, app.js demo dibuang
+{ const { spawnSync } = await import("node:child_process"); const os = await import("node:os"); const d = fs.mkdtempSync(path.join(os.tmpdir(), "vdj-kit-")); fs.mkdirSync(path.join(d, ".vdj")); fs.writeFileSync(path.join(d, ".vdj", "territory.json"), JSON.stringify({ mode: "operate", pola: "kunci" }));
+  const r = spawnSync(process.execPath, [".claude/skills/vdj-ux/scripts/kit.mjs", "cms", d], { encoding: "utf8" }); assert.equal(r.status, 0, r.stderr);
+  const h = fs.readFileSync(path.join(d, "landing.html"), "utf8"); assert.ok(h.includes("p-kunci") && h.includes("view-pengaturan") && !h.includes('id="tabs"'), "kerangka pola terpasang, demo tabs dibuang");
+  assert.ok(fs.existsSync(path.join(d, "css", "pola.css")) && fs.existsSync(path.join(d, "js", "pola.js")) && !fs.existsSync(path.join(d, "pola")), "css/js pola ikut, folder pola tidak");
+  assert.ok(!fs.readFileSync(path.join(d, "js", "app.js"), "utf8").includes("UI.table"), "app.js tanpa tabel demo"); fs.rmSync(d, { recursive: true, force: true }); }
 // --- kritikus independen: parsing balasan, ambang, perbaikan
 const reply = ["Bacaan ide: CMS meja redaksi.", "Total: 6.2", "Design: 6 | a.png | x", "Usability: 6 | b.png | y", "Creativity: 6 | c.png | z", "Content: 8 | d.png | w", "Tes cepat: a) ya", "Perbaikan:", "1. [Usability] artikel-390-s1.png: tabel dipotong", "2. [Design] 1280-s1.png: kartu seragam"].join(String.fromCharCode(10));
 const pc = parseCriticReply(reply);
