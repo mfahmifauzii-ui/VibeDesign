@@ -124,6 +124,8 @@ export async function launch({ chrome = findChrome() } = {}) {
         const r = await call('Page.captureScreenshot', params);
         return Buffer.from(r.data, 'base64');
       },
+      // pointer: untuk mengamati keadaan hover (dipakai amati.mjs --gerak)
+      async move(x, y) { await call('Input.dispatchMouseEvent', { type: 'mouseMoved', x, y }); },
       async close() { try { await send('Target.closeTarget', { targetId }); } catch {} },
     };
     return page;

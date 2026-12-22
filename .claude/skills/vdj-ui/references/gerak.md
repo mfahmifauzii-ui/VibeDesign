@@ -48,3 +48,27 @@ Portofolio atau peluncuran merek layak mendapat loader, adegan, transisi khas. L
 - Chip tetap tak terlihat: opacity 0 dari intro yang belum selesai saat ditangkap; tunggu atau tangkap setelah jeda.
 - Tangkapan tinggi merusak `100svh`; selalu tangkap per layar (`shots.mjs`).
 - Latar berubah tapi teks tetap: pakai variabel `--ink` di `<html>`.
+
+## Angka gerak teramati (22 Des 2026, `amati.mjs --gerak`)
+
+Diukur dengan browser asli dari Transitions.dev, Arc UI, beUI, Liquid Glass UI, Kobra, EvilCharts, dan BoardUI (Web Animations dan CSS terhitung; gerak berbasis rAF/GSAP tidak terpantau). Pelajari angkanya, bukan kodenya.
+
+| Peran gerak | Durasi | Easing | Dilihat di |
+|---|---|---|---|
+| Hover warna atau latar | 150 ms | `ease` atau easing keluarga ease-out | Transitions.dev, Liquid Glass UI |
+| Masuk (opacity, transform, filter) | 180 sampai 220 ms | `cubic-bezier(.22,1,.36,1)` | Arc UI, BoardUI, Transitions.dev |
+| Keluar lebih cepat dari masuk | 160 ms | `cubic-bezier(.4,0,1,1)` (ease-in) | BoardUI (masuk 220 ms, keluar 160 ms) |
+| Angkat atau skala hover | 250 sampai 400 ms | `cubic-bezier(.22,1,.36,1)` | Transitions.dev (skala 1,02) |
+| Pop-in dengan pantulan | 200 ms | `cubic-bezier(.34,1.36,.64,1)` | Transitions.dev (badge, angka) |
+| Bayangan atau latar tenang | 500 ms | `cubic-bezier(.4,0,.2,1)` | EvilCharts (box-shadow) |
+| Kilau atau shimmer status | 2400 ms, berulang | linear | Arc UI (status agen) |
+| Spinner dan kursor | 700 sampai 1000 ms, berulang | linear | beberapa situs |
+| Dekoratif sangat pelan | 48 sampai 94 detik, berulang | linear | Liquid Glass (pita), BoardUI (orbit), Arc (strip 8,6 detik) |
+| Muncul kata per kata | 180 ms per kata, tunda sekitar 9 ms antar kata | linear | Arc UI |
+
+Pelajaran:
+- Satu easing keluarga dominan: `cubic-bezier(.22,1,.36,1)` untuk hampir semua masuk. Token `--ease-out` di kit sudah sama; pakai itu, jangan mencampur banyak kurva.
+- Hover itu cepat (150 ms); gerak yang diperhatikan pengguna (masuk, angkat) 180 sampai 400 ms. Di atas 500 ms hanya untuk momen khas atau perubahan bayangan.
+- Keluar lebih singkat dari masuk (kira-kira 70%) dan memakai ease-in.
+- Gerak dekoratif berulang sangat lambat (puluhan detik) atau kecil (shimmer); yang cepat dan berulang hanya penanda status (spinner, kursor).
+- Pantulan (overshoot) hanya untuk elemen kecil dan senang (badge, angka), 200 ms; bukan untuk panel.

@@ -1,13 +1,15 @@
 #!/usr/bin/env node
 // vdj-research amati: lihat situs nyata dengan browser asli dan tulis kartu ringkas + tangkapan per layar.
-//   node amati.mjs <url...> [--out research] [--shots 4]
+//   node amati.mjs <url...> [--out research] [--shots 4] [--gerak]
+// --gerak: rekam gerak nyata (durasi, easing, properti, selisih saat hover, 4 bingkai) ke <out>/<host>/gerak.md dan gerak-1..4.png.
 // Keluaran per situs di <out>/<host>/: obs.md (judul, h1, nav, heading section, font, warna, CTA, pustaka gerak) dan
 // d-1.png ... (tangkapan per layar desktop 1280x800) + m-1.png (390). Hanya halaman publik. Tidak menyimpan sumber.
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { launch } from './lib/cdp.mjs';
-const a = process.argv.slice(2); const urls = []; let out = 'research', nshots = 4;
-for (let i = 0; i < a.length; i++) { if (a[i] === '--out') out = a[++i]; else if (a[i] === '--shots') nshots = +a[++i]; else if (/^https?:/.test(a[i])) urls.push(a[i]); }
+import { mulaiGerak, selesaiGerak } from './lib/gerak.mjs';
+const a = process.argv.slice(2); const urls = []; let out = 'research', nshots = 4, gerak = false;
+for (let i = 0; i < a.length; i++) { if (a[i] === '--out') out = a[++i]; else if (a[i] === '--shots') nshots = +a[++i]; else if (a[i] === '--gerak') gerak = true; else if (/^https?:/.test(a[i])) urls.push(a[i]); }
 if (!urls.length) { console.error('Pemakaian: node amati.mjs <url...> [--out dir] [--shots 4]'); process.exit(2); }
 const EXTRACT = `(() => {
   const t = s => (s || '').replace(/\\s+/g, ' ').trim();
@@ -30,10 +32,12 @@ try {
     try {
       const p = await b.newPage({ width: 1280, height: 800, allowRemote: true });
       await p.goto(url, { settle: 3500 });
+      if (gerak) await mulaiGerak(p);
       await p.scrollThrough({ step: 500, delay: 200, max: 30 });
       const d = await p.eval(EXTRACT);
       const total = d.height; const n = Math.min(nshots, Math.ceil(total / 800));
       for (let i = 0; i < n; i++) { await p.eval(`window.scrollTo(0, ${Math.round(i * total / n)})`); await new Promise(r => setTimeout(r, 900)); writeFileSync(join(dir, `d-${i + 1}.png`), await p.screenshot()); }
+      if (gerak) { const g = await selesaiGerak(p, dir); lines.push(`gerak: ${g.anim} jenis animasi terpantau, ${g.hover} elemen berubah saat hover (lihat gerak.md)`); }
       await p.close();
       const m = await b.newPage({ width: 390, height: 844, mobile: true, allowRemote: true });
       await m.goto(url, { settle: 3000 }); writeFileSync(join(dir, 'm-1.png'), await m.screenshot()); await m.close();
