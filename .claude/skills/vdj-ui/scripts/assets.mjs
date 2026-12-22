@@ -5,6 +5,7 @@
 // read from the environment or the nearest .env (project folder, then the folders above this skill). Tokens are never printed.
 // One image per call. DRAFT = 1 step (fast, free tier friendly); --final = 4 steps, only after the user approves the draft.
 // The model outputs a square image (~1024px): place it in a figure.slot (object-fit: cover crops it to the slot).
+import { spawnSync } from 'node:child_process';
 import { appendFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -48,6 +49,10 @@ if (!o.raw) {
 }
 const accs = accounts();
 if (!accs.length) { console.error('BLOCKED: tidak ada akun Cloudflare. Isi CLOUDFLARE_ACCOUNTS (atau CLOUDFLARE_ACCOUNT_ID + CLOUDFLARE_API_TOKEN) di .env VibeDesign.'); process.exit(2); }
+// Token "proxy" = lingkungan cloud: proxy HTTPS mengganti placeholder dengan kredensial Cloudflare. fetch Node tidak memakai proxy kecuali NODE_USE_ENV_PROXY=1, jadi jalankan ulang sekali dengan itu.
+if (accs.some((a) => a.token === 'proxy') && process.env.HTTPS_PROXY && !process.env.NODE_USE_ENV_PROXY) {
+  const r = spawnSync(process.execPath, process.argv.slice(1), { stdio: 'inherit', env: { ...process.env, NODE_USE_ENV_PROXY: '1', NODE_NO_WARNINGS: '1' } }); process.exit(r.status ?? 2);
+}
 const steps = o.final ? 4 : Math.max(1, Math.min(o.steps ?? (parseInt(envVar('CLOUDFLARE_IMAGE_STEPS'), 10) || 1), 8));
 const model = '@cf/black-forest-labs/flux-1-schnell';
 const failover = envVar('CLOUDFLARE_FAILOVER') !== '0';
@@ -56,10 +61,11 @@ let img = null, used = '';
 for (const [n, ac] of accs.entries()) {
   const label = ac.label || `Akun ${n + 1}`;
   try {
-    const res = await fetch(`https://api.cloudflare.com/client/v4/accounts/${ac.accountId}/ai/run/${model}`, {
-      method: 'POST', headers: { ...(ac.token === 'proxy' ? {} : { Authorization: `Bearer ${ac.token}` }), 'Content-Type': 'application/json', 'User-Agent': 'vdj-assets/2' },
+    const call = (noAuth) => fetch(`https://api.cloudflare.com/client/v4/accounts/${ac.accountId}/ai/run/${model}`, {
+      method: 'POST', headers: { Authorization: `Bearer ${noAuth || ac.token === 'proxy' ? 'proxy-injected' : ac.token}`, 'Content-Type': 'application/json', 'User-Agent': 'vdj-assets/2' },
       body: JSON.stringify({ prompt: styled, steps }), signal: AbortSignal.timeout(90000),
     });
+    let res = await call(false);
     const txt = await res.text();
     if (!res.ok) {
       if (failover && n + 1 < accs.length && quotaHit(res.status, txt)) { console.error(`${label}: jatah habis (HTTP ${res.status}), pindah ke akun berikutnya`); continue; }
