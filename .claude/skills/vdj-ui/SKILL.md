@@ -44,7 +44,7 @@ Masukan: `.vdj/research.md` (dari vdj-research), `.vdj/ux.md` (bila operate/app)
 - Tombol utama dan target sentuh minimal 44px. Fokus terlihat. Alt untuk setiap gambar bermakna.
 - Operate: state nyata (memuat, kosong, galat, sukses), satu aksi utama per layar.
 
-**Uji sebelum menyerahkan** (menggantikan daftar larangan; larangan hanya memindahkan slop ke tetangganya): bahasa dimengerti orang awam, hirarki tiap section jelas, tidak ada bentuk kosong tanpa isi, sisa halaman masih milik subjek bila hero ditutup, dan bentuk section turun dari konsep, bukan dari resep daftar bergaris. Rincian tiap uji di `references/periksa.md` (Uji tambahan), `layout.md` (Hirarki, Bukti berwujud), dan `copy.md` (Bahasa Indonesia).
+**Uji sebelum menyerahkan** (menggantikan daftar larangan; larangan hanya memindahkan slop ke tetangganya): bahasa dimengerti orang awam, hirarki tiap section jelas, tidak ada bentuk kosong tanpa isi, sisa halaman masih milik subjek bila hero ditutup, dan bentuk section turun dari konsep, bukan dari resep daftar bergaris. Rincian tiap uji di `references/periksa.md` (Uji tambahan), `references/komponen.md` (pustaka luar), `layout.md` (Hirarki, Bukti berwujud), dan `copy.md` (Bahasa Indonesia).
 
 **Yang dilarang dikerjakan di sini:** menyalin kode dari referensi lain tanpa memahami, menulis ulang fondasi tiap kali (pakai kit), membaca lebih dari tangkapan yang perlu.
 
