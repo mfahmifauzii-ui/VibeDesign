@@ -49,6 +49,8 @@ Catatan: n=1, dua perubahan (effort low, isolasi) diuji bersamaan, halaman build
 | operate (CMS Suara Kampung) | US$1,69 (3 sesi) | **US$0,94** (build 0,75 + perbaikan gerbang 0,03 + kritikus 0,16) | 1,28 jt / 30,2 rb | 60 / 7,3 mnt | 7,2 | US$1,45 (build 1,09 + kritikus 0,36), kritikus 7,1 |
 | experience (portofolio Studio Lorong) | US$0,59 | **US$0,59** (build 0,49 + kritikus 0,10) | 1,11 jt / 16,2 rb | 42 / 9,6 mnt | 6,9 | US$0,95, juri buta tidak sebanding |
 
+Verifikasi `kit.mjs` (CMS, effort low, n=1): **US$0,60** (build 0,49 + kritikus 0,11), 2 sesi tanpa putaran perbaikan gerbang, 39 alat, 7 mnt, 1,01 jt token masuk / 16,9 rb keluar, skor kritikus 6,9. Brain memakai `kit.mjs` satu kali dan tidak mencoba `cp`/`mv`. Dibanding build CMS effort low sebelumnya (US$0,94 terkoreksi, 7,2) biaya turun 36%, skor turun 0,3 (masih derau di n=1, tetapi dua skor low terakhir 6,9 dan 6,9 di CMS dan portofolio patut diulang 3 sampel).
+
 Bug pencatatan biaya yang ditemukan di sini: `total_cost_usd` pada sesi `--resume` bersifat kumulatif (uji: 0,0395 lalu 0,0419 untuk dua pesan 4 token), sedangkan `recordUsage` menjumlahkannya utuh, jadi setiap putaran perbaikan lewat resume tercatat berisi seluruh biaya build lagi. Sudah diperbaiki di `server/handler.mjs` (yang dicatat hanya selisihnya; `cost` disimpan di `session.json`). Angka biaya lama yang memakai resume (build CMS lama, "US$1,4 sampai 1,6 per putaran perbaikan", run 1 di tabel atas) kemungkinan terlalu tinggi; baris baru di atas dikoreksi manual. Putaran perbaikan CMS ini dipicu gerbang (kerangka pola beranda operate tidak disalin), bukan kritikus.
 
 ## Cara mengulang
