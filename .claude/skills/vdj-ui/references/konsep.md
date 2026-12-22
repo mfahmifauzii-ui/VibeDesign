@@ -62,3 +62,7 @@ Jangan memakai ulang contoh ini. Bila idemu mirip (jam sebagai driver, dapur, dl
 ## Standar mutu konsep
 
 Spesifik (menyebut hal nyata), generatif (menghasilkan keputusan), tertahan (satu momen khas), terbaca (dipahami tanpa penjelasan dalam 10 detik), jujur (tidak memakai data palsu yang menyesatkan; angka contoh wajar untuk mockup boleh).
+
+## Undian layout dan referensi situs nyata
+
+`scripts/territory.mjs` menarik 2 dari 5 wilayah ide. Layout tidak diundi acak: `layout.mjs` memberi 2 referensi industri yang sama + 1 lintas industri dari situs nyata (data `vdj-research/data/layout-referensi.csv`). Pelajari urutan section, skala tipe, ritme warna, dan cara pakai media mereka (amati ulang dengan `struktur.mjs <url>`, lihat `full.png`). Tulis di design.md "Referensi layout": apa yang diambil, apa yang sengaja tidak, dan bagaimana halaman ini berbeda. Jangan menyalin palet, font, aset, atau teks. Satu ide boleh mundur ke gaya bila brief klien menuntutnya; tulis alasannya. Nilai tiap ide 1-5 (orisinal, cocok, bisa dikode, portabel: makin rendah makin baik) dengan jangkar fakta, variabel driver, momen khas, kata kerja gerak, dan frame yang akan di-screenshot orang. Lihat juga [[nyata#kapan]].

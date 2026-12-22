@@ -45,3 +45,10 @@ Ini pola yang sering terasa generik, bukan daftar larangan: tiap pola punya kond
 ## Detail yang memisahkan 7 dari 8
 
 Warna seleksi dan cincin fokus dari aksen sistem, hover yang milik konsep (bukan sekadar ganti warna), footer sebagai komposisi akhir (nama besar, tautan nyata, jam lokal bila bermakna), 404 yang membawa konsep, angka tabular, tanda kutip tipografis, spasi tak-putus antara angka dan satuan, tak ada kata yatim di judul, perlakuan gambar konsisten (satu rasio, satu cara terbuka, satu hover).
+
+## Alat sistem seni (alat)
+
+- Palet: `node scripts/palet.mjs --brief "<brief>" --project <dir>`, lalu sesuaikan dengan gambar dan tulis alasan hue, harmoni, nilai, kroma.
+- Bahasa tepi: `node scripts/tepi.mjs --brief "<brief>" --project <dir>`, simpan `--save <id>`. Satu bahasa per halaman; garis tebal dan bayangan keras hanya untuk merek playful atau indie, dengan alasan tertulis.
+- Font: `node scripts/font.mjs pair --brief "<brief>" --project <dir>` (116 pasangan bertag industri dan mood; 3 kandidat), pilih satu, `--save <id>`, unduh. Menyimpang hanya bila brief menyebut font atau gaya yang bisa dikutip; tulis alasannya. Font aksen: cari di `data/font.csv`.
+- Tulis juga skala tipe, grid, ritme spasi, bentuk tiap section, wireframe ASCII, dan jawab: "apakah model generik sampai ke sini?". Lihat [[warna#empat]], [[tipografi#memilih]], [[layout#keluarga]].
