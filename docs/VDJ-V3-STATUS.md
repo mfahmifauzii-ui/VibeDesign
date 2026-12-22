@@ -35,7 +35,7 @@ Prinsip yang terbukti di uji: konsep dan satu variabel driver dulu, bukan aturan
 
 ## 4. Dua lingkaran perbaikan (bagaimana sistem "jadi lebih baik")
 
-**Lingkaran dalam (otomatis, per proyek):** brain membangun -> gerbang server (skill trace, `.vdj/research.md`, `.vdj/design.md`, `lint.mjs` 0 FAIL termasuk 390 dan tiap rute #hash) -> kritikus independen dijalankan server (`claude -p` baru, hanya bukti, folder sementara di luar repo) -> bila total < ambang (penuh 7,2; flagship 7,5) atau ada kriteria < 5: satu putaran perbaikan oleh brain -> penilaian ulang. Kartu di `<proyek>/.jury/server/kartu-skor.md`. Ini memperbaiki **satu proyek**, tidak mengubah skill.
+**Lingkaran dalam (otomatis, per proyek):** brain membangun -> gerbang server (skill trace, `.vdj/research.md`, `.vdj/design.md`, `lint.mjs` 0 FAIL termasuk 390 dan tiap rute #hash) -> kritikus independen dijalankan server (`claude -p` baru, hanya bukti, folder sementara di luar repo) -> bila total < ambang (penuh 6,5; flagship 7,5) atau ada kriteria < 5: satu putaran perbaikan oleh brain -> penilaian ulang. Kartu di `<proyek>/.jury/server/kartu-skor.md`. Ini memperbaiki **satu proyek**, tidak mengubah skill.
 
 **Lingkaran luar (manual, belum otomatis):** temuan kritikus yang berulang diubah menjadi perubahan di skill. Contoh yang sudah terjadi: tabel terpotong di mobile -> kit `cms` dapat layout mobile + `lint.mjs` aturan `tabel-mobile`; garis samping tebal -> aturan `side-stripe`; skor sendiri terlalu tinggi 1,3 -> kritikus dipindah ke server; kerangka mirip antar proyek -> `territory.mjs` mengundi pola layout. Data pendukung: `.jury/kalibrasi.csv` (di proyek) dan tombol Setujui Desain (`learn.approve` -> `vibe-feedback`). **Belum ada** otomatisasi yang mengubah skill dari temuan kritikus; itu dikerjakan manual (lihat backlog).
 
@@ -64,8 +64,8 @@ Cara menekan (belum dikerjakan, lihat backlog): jalur `menengah` (tanpa kritikus
 
 ## 8. Belum teruji / backlog (berurutan)
 
-1. Perbaikan bagian 14 sudah diukur dan belum terbukti menaikkan skor (hasil di bagian 15). Belum dipisah mana yang menambah biaya; dugaan terkuat ambang 7,2 (lebih banyak putaran perbaikan).
-2. Biaya putaran perbaikan kritikus (lebih sering terpicu sejak ambang 7,2; kira-kira n=1 lama US$1,4-1,6 lewat resume, sesi baru belum diukur).
+1. Perbaikan bagian 14 sudah diukur dan belum terbukti menaikkan skor (hasil di bagian 15). Ambang kritikus dibalikin ke 6,5 (dugaan penyebab biaya naik: lebih banyak putaran perbaikan); versi ini belum diukur.
+2. Biaya putaran perbaikan kritikus (kira-kira n=1 lama US$1,4-1,6 lewat resume, sesi baru belum diukur).
 3. Lingkaran luar: ubah temuan kritikus berulang menjadi usulan perubahan skill (`.jury/kalibrasi.csv`).
 4. Operate: beranda desktop bisa masih terasa dasbor umum; pil status tiga warna menambah derau; halaman sekunder cenderung generik.
 5. Persuade dan experience lewat server sudah diuji sedikit (docs/VDJ-BENCHMARK.md); kalibrasi skor mockup masih tipis.
@@ -111,7 +111,7 @@ Cara menekan (belum dikerjakan, lihat backlog): jalur `menengah` (tanpa kritikus
 - `territory.mjs` mencetak "CATATAN POLA" (ringkasan `gerak` dan `mikro-interaksi`), karena brain jarang membuka `references/`.
 - `vdj-jury/scripts/keadaan.mjs` (dipanggil `bukti.mjs`): tangkapan dialog, menu mobile, detail item, galat form, `?state=kosong|galat`; maks 4 punya jatah sendiri di `capShots`. Hanya halaman lokal.
 - Kit cms: `UI.sheet` (detail = lembar bawah di mobile), sorotan `.p-acara--kini` tidak meluber.
-- Ambang kritikus jalur penuh 6,5 -> 7,2.
+- Ambang kritikus jalur penuh 6,5 -> 7,2 (lalu dibalikin ke 6,5, lihat bagian 15).
 - `bench/ab.mjs`: A/B beberapa sampel dengan vonis "dalam derau / lebih baik".
 - Dibuang: sisa motor lama di server (prompt perbaikan masih menyuruh `scan.py`, mode grill menyebut skrip dk), arsip vdj v2, dokumen dan tangkapan lama.
 
@@ -125,3 +125,5 @@ Cara menekan (belum dikerjakan, lihat backlog): jalur `menengah` (tanpa kritikus
 | experience | 6,30 (0,52) | 6,53 (0,12) | dalam derau |
 
 Gabungan +0,20 (SE 0,12): **dalam derau**, belum terbukti. Biaya build (termasuk kritikus server) US$6,81 -> US$9,48 per 9 build (+39%), waktu rerata 10,8 -> 14,5 menit. Batasan: n=3, satu model juri.
+
+Tindak lanjut: ambang jalur penuh dibalikin ke 6,5; perbaikan lain dipertahankan.

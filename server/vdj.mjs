@@ -124,7 +124,7 @@ export function runVdjLint(target) {
 }
 
 // ---------- Kritikus independen (vdj-jury) yang dijalankan SERVER, bukan brain pembuat ----------
-export const CRITIC_MIN = { penuh: 7.2, flagship: 7.5 }; // ambang total; kriteria apa pun < 5 juga memicu perbaikan
+export const CRITIC_MIN = { penuh: 6.5, flagship: 7.5 }; // ambang total; kriteria apa pun < 5 juga memicu perbaikan
 
 // Mengurai balasan kritikus ("Total: 6.2", "Design: 6 | berkas | bukti", ...). null bila format tidak dikenali.
 export function parseCriticReply(text) {

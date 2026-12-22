@@ -235,7 +235,7 @@ assert.equal(parseCriticReply("ngawur tanpa format"), null);
   assert.equal(capShots(mk([""], 7), 16).size, 14, "halaman tunggal tetap utuh"); const k = capShots(mk(["", "a-", "b-", "c-", "d-"], 4), 16); assert.equal(k.size, 16); assert.ok(k.has("a-1280-s1.png") && k.has("d-390-s1.png"), "tiap rute punya wakil"); }
 assert.equal(parseCriticReply(reply.replace("Total: 6.2", "**Total:** 7,4")).total, 7.4, "markdown tebal dan koma desimal harus terbaca");
 assert.ok(criticProblems(pc, "penuh").length > 0, "total 6.2 di bawah ambang penuh 6.5 harus memicu perbaikan");
-assert.ok(criticProblems({ ...pc, total: 7.0 }, "penuh").length > 0 && criticProblems({ ...pc, total: 7.3 }, "penuh").length === 0, "ambang penuh 7.2");
+assert.ok(criticProblems({ ...pc, total: 6.4 }, "penuh").length > 0 && criticProblems({ ...pc, total: 6.6 }, "penuh").length === 0, "ambang penuh 6.5");
 const po = criticProblems({ ...pc, total: 6.0, scores: { Design: 7, Usability: 5.5, Creativity: 8, Content: 7 }, fixes: ["1. [Design] a", "2. [Creativity] b", "3. [Usability] c"] }, "penuh");
 assert.ok(po.findIndex((x) => x.includes("[Usability]")) < po.findIndex((x) => x.includes("[Design]")), "temuan kriteria terendah harus diurut paling awal");
 assert.ok(criticProblems({ ...pc, total: 7.0 }, "flagship").length > 0, "total 7.0 belum cukup untuk flagship (7.5)");
