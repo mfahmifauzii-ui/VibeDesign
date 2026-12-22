@@ -38,5 +38,19 @@ console.log(`  Wajib dipakai. Menyimpang hanya bila isi brief menuntut; tulis sa
   console.log(`  node .claude/skills/vdj-research/scripts/layout.mjs --brief ${JSON.stringify(o.brief || '<brief>')} --project ${o.project || '<dir>'}`);
   console.log(`  Pilih referensi, tulis di .vdj/design.md apa yang diambil dan apa yang sengaja tidak, simpan dengan --save <id,id>.`);
 }
+// Catatan ringkas dari references/ (brain jarang membuka berkasnya, jadi intinya dicetak di sini).
+const CATATAN = [
+  'Gerak: masuk 180-220ms cubic-bezier(.22,1,.36,1); keluar lebih singkat (~160ms ease-in); hover warna 150ms; satu momen khas, bukan fade-up di tiap section.',
+  'Gerak: hanya transform/opacity/clip-path; reduced-motion menampilkan semua isi.',
+  'Keadaan tidak tersedia, kosong, dan gagal ditulis jelas, tidak disembunyikan.',
+  ...(OP ? [
+    'Konfirmasi ringan = toast; galat yang menghalangi = pesan di tempat. Detail baris = UI.sheet (lembar bawah di mobile), bukan ditumpuk di bawah daftar.',
+    'Pilihan 2-6 dengan rincian = kartu radio; grafik hanya bila menjawab satu pertanyaan; angka penentu besar dengan label kecil.',
+  ] : [
+    'Komponen ditunjukkan dengan data masuk akal (tarif, tanggal, status), bukan di atas latar kosong; bukti sosial hanya angka yang konsisten.',
+    'Satu atau dua pola khas yang turun dari konsep (mis. banding gambar sebelum-sesudah), bukan katalog efek.',
+  ]),
+];
+console.log(`\nCATATAN POLA (terapkan; rincian bila perlu: ref.mjs vdj-ui mikro-interaksi gerak):`); for (const c of CATATAN) console.log(`  - ${c}`);
 console.log(`\nIde ketiga: bebas, boleh dari ${free.join(', ')}. Tulis 3 ide, nilai, pilih satu, isi Concept Card di .vdj/design.md.`);
 try { const d = join(o.project, '.vdj'); mkdirSync(d, { recursive: true }); writeFileSync(join(d, 'territory.json'), JSON.stringify({ brief: o.brief, reroll: o.reroll, wilayah: pick, hero, fams, ...(OP ? { mode: 'operate', pola: HERO_ID[HEROES_OP.indexOf(hero)] } : {}) }, null, 1)); } catch {}

@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// vdj-jury bukti: kumpulkan bukti BUTA untuk kritikus: tangkapan per layar (1280 dan 390), keluaran lint, dan teks yang terlihat.
+// vdj-jury bukti: kumpulkan bukti BUTA untuk kritikus: tangkapan per layar (1280 dan 390) dan keadaan setelah interaksi, keluaran lint, dan teks yang terlihat.
 // Tanpa kode sumber, tanpa design.md. Kritikus hanya boleh membaca folder keluaran ini.
 //   node bukti.mjs <halaman.html|folder|URL> [--nama <nama>] [--out .jury] [--rute '#artikel,#jadwal']
 // --rute: rute hash tambahan untuk app/CMS satu halaman (tiap rute ditangkap di 1280 dan 390).
@@ -27,6 +27,8 @@ if (!rute.length) { // app satu halaman: rute hash dari nav/sidebar terdeteksi o
   catch { rute = []; } finally { await b0.close(); rt0.close(); }
 }
 for (const r of rute) { const x = run('shots.mjs', [page, '--out', join(dir, 'shots'), '--widths', '1280,390', '--scale', scale, '--hash', r]); console.log(r + ': ' + (x.stdout || x.stderr).trim().split(String.fromCharCode(10)).join(' / ')); }
+const k = run('keadaan.mjs', [page, '--out', join(dir, 'shots'), '--scale', scale]);
+console.log((k.stdout || k.stderr || '').trim());
 const l = run('lint.mjs', [page]);
 writeFileSync(join(dir, 'pagar-mekanis.txt'), (l.stdout || '') + (l.stderr || ''));
 const rt = await resolveTarget(page);

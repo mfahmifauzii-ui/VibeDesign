@@ -15,7 +15,7 @@
       { key: 'updated', header: '[ISI kolom 3]', sortable: true, align: 'right' }
     ],
     state: { status: 'loading' }, empty: '[ISI keadaan kosong: apa yang akan muncul dan cara mengisinya]',
-    onRow: function (r) { UI.toast('Membuka: ' + r.name); }
+    onRow: function (r) { UI.sheet(r.name, '<p>[ISI kolom 2]: ' + UI.esc(r.status) + '</p><p>[ISI kolom 3]: ' + UI.esc(r.updated) + '</p><div class="actions"><button class="btn" type="button" data-tutup>[ISI aksi detail]</button></div>'); }
   });
   function load() {
     tbl.set({ status: 'loading' }); if (forced === 'memuat') return;

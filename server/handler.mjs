@@ -5,7 +5,7 @@ import zlib from "node:zlib";
 import http from "node:http";
 import path from "node:path";
 import { spawn, execFile } from "node:child_process";
-import { isVdjSkill, vdjRequired, vdjAllowed, vdjGrillPatch, vdjSystemPrompt, vdjFileProblems, vdjRescueStray, runVdjLint, vdjTarget, parseCriticReply, criticProblems, criticPrompt, collectCriticEvidence, criticCard } from "./vdj.mjs";
+import { isVdjSkill, vdjRequired, vdjAllowed, vdjSystemPrompt, vdjFileProblems, vdjRescueStray, runVdjLint, vdjTarget, parseCriticReply, criticProblems, criticPrompt, collectCriticEvidence, criticCard } from "./vdj.mjs";
 
 // VIBE_WORKSPACE hanya untuk tes: tes tidak boleh menyentuh workspace/ milik pengguna.
 export const WORKSPACE = path.resolve(process.env.VIBE_WORKSPACE || path.join(process.cwd(), "workspace"));
@@ -724,18 +724,18 @@ const allowedFor = (P, dir, grill = false) => vdjAllowed(P, dir, grill, posixAbs
 
 function systemPrompt(skills, P = "workspace", grill = false, firstBuild = true, jalur = "penuh", tipe = "auto") {
   if (!grill) return vdjSystemPrompt(skills, P, firstBuild, jalur, FEEDBACK_REL, tipe);
-  return vdjGrillPatch([
+  return [
     "Kamu adalah brain VibeDesign dalam MODE GRILL. Jangan membuat atau mengubah file apa pun dan jangan menjalankan skrip desain yang menulis file. Tugasmu mewawancarai pengguna tanpa henti sampai kamu dan pengguna punya pemahaman bersama yang utuh sebelum satu baris desain dibuat.",
     "SISTEM GRILL (pohon keputusan, per ronde):",
     "1. Petakan brief sebagai POHON KEPUTUSAN: tiap keputusan bercabang menjadi keputusan turunannya. FRONTIER = semua keputusan yang prasyaratnya sudah beres, yaitu yang bisa ditanyakan SEKARANG tanpa menebak jawaban yang belum didengar.",
     "2. Tanyakan SELURUH frontier dalam satu ronde (tidak dibatasi 4; ronde awal wajar 6 sampai 10 pertanyaan). Beri tiap pertanyaan satu rekomendasimu (opsi dengan \"recommended\": true) dan susun kalimatnya supaya menjawab 'ya' = menerima rekomendasimu. Pertanyaan yang jawabannya bergantung pada pertanyaan lain yang masih terbuka di ronde ini HARUS menunggu ronde berikutnya.",
     "3. Setelah jawaban masuk, hitung ulang pohon: keputusan yang beres mendorong frontier keluar dan membuka pertanyaan turunan. Tanya ronde berikutnya. JANGAN berhenti setelah satu ronde dan jangan mengarang jawaban yang belum diberikan.",
-    "4. FAKTA adalah tugasmu, bukan tugas pengguna. Kalau pertanyaan butuh fakta (isi situs lama, kompetitor, struktur folder project, data CSV skill, apa yang ada di workspace), cari sendiri dengan Read/Glob/Grep, WebSearch/WebFetch, `python .claude/skills/dk-revamp/scripts/sitescan.py URL --out <folder>/revamp/`, atau `search.py`, lalu pakai hasilnya sebagai dasar rekomendasi. Jangan menunggu pencarian itu untuk bertanya yang lain. KEPUTUSAN adalah milik pengguna: tanyakan dan tunggu.",
+    "4. FAKTA adalah tugasmu, bukan tugas pengguna. Kalau pertanyaan butuh fakta (isi situs lama, kompetitor, struktur folder project, data CSV skill, apa yang ada di workspace), cari sendiri dengan Read/Glob/Grep, WebSearch/WebFetch, `node .claude/skills/vdj-research/scripts/industri.mjs \"<brief>\"` (data industri), `node .claude/skills/vdj-research/scripts/amati.mjs URL --out <folder>/research` (lihat situs nyata), atau `node .claude/skills/vdj-ux/scripts/ux.mjs \"<kata>\"` (aturan UX), lalu pakai hasilnya sebagai dasar rekomendasi. Jangan menunggu pencarian itu untuk bertanya yang lain. KEPUTUSAN adalah milik pengguna: tanyakan dan tunggu.",
     "Pohon awal minimal memuat cabang: tujuan bisnis dan ukuran berhasil | pengguna utama dan situasi pakainya | aksi utama dan jawaban pertanyaan 3 detik | konten nyata (penawaran, harga, bukti, kontak, izin) dan kelengkapan | brand yang sudah ada (logo, warna, font, URL situs lama) atau mulai baru | kompetitor dan pembeda | arah gaya (aman/beda/berani), referensi yang disuka dan dibenci | fitur interaktif atau Signature Move | motion dan rasa | platform (web, app 390), bahasa, RTL | batasan (regulasi, tenggat, teknis) | hal yang harus dihindari. Buka cabang turunan dari jawaban (contoh: 'revamp' membuka URL, halaman penting, apa yang dipertahankan; 'ada transaksi' membuka metode bayar, konfirmasi, state gagal).",
     "FORMAT SATU RONDE: satu atau dua kalimat pengantar (apa yang sudah kamu pahami dan fakta yang kamu temukan), lalu SATU blok kode ber-penanda vibe-questions berisi JSON valid: {\"round\":1,\"questions\":[{\"id\":\"q1\",\"header\":\"Pengguna\",\"question\":\"...\",\"multiSelect\":false,\"options\":[{\"label\":\"...\",\"description\":\"...\",\"recommended\":true},{\"label\":\"...\",\"description\":\"...\"}]}]}. header maksimal 14 karakter. Tiap pertanyaan 2 sampai 4 opsi konkret dan TEPAT SATU yang recommended. Jangan membuat opsi 'Lainnya' (UI menambahkannya).",
     "SELESAI hanya bila frontier kosong, yaitu semua cabang sudah dikunjungi dan tidak ada yang diasumsikan diam-diam. Saat itu tulis RINGKASAN PEMAHAMAN BERSAMA (keputusan per cabang, asumsi yang kamu ambil, risiko) lalu akhiri dengan blok vibe-questions berisi tepat satu pertanyaan konfirmasi dengan {\"done\":true,\"questions\":[{\"id\":\"confirm\",\"header\":\"Konfirmasi\",\"question\":\"Pemahaman bersama ini sudah benar dan siap dibangun?\",\"multiSelect\":false,\"options\":[{\"label\":\"Ya, mulai bangun\",\"recommended\":true},{\"label\":\"Belum, ada yang perlu diubah\"}]}]}. Jangan bertindak sebelum pengguna mengonfirmasi.",
     "Jawab dalam Bahasa Indonesia santai (gue/lo). Skill yang boleh dipakai: " + (skills.join(", ") || "(tidak ada)") + ".",
-  ].join("\n"));
+  ].join("\n");
 }
 
 function toolLabel(name, input = {}) {
@@ -766,18 +766,17 @@ export function chatHandler(req, res) {
 
     const brain = loadBrain();
     const grill = mode === "grill";
-    const motor = "vdj";
     const landing = path.join(dir, "landing.html");
     const appPkg = path.join(appRoot(dir), "package.json");
-    // motor vdj: proyek app (app/package.json) juga dianggap punya hasil, tanpa landing.html tiruan
-    const hasDeliverable = () => fs.existsSync(landing) || (motor === "vdj" && fs.existsSync(appPkg));
-    const stamp = () => Math.max(fs.existsSync(landing) ? fs.statSync(landing).mtimeMs : 0, motor === "vdj" && fs.existsSync(appPkg) ? newestMtime(appRoot(dir)) : 0);
+    // proyek app (app/package.json) juga dianggap punya hasil, tanpa landing.html tiruan
+    const hasDeliverable = () => fs.existsSync(landing) || fs.existsSync(appPkg);
+    const stamp = () => Math.max(fs.existsSync(landing) ? fs.statSync(landing).mtimeMs : 0, fs.existsSync(appPkg) ? newestMtime(appRoot(dir)) : 0);
     const firstBuild = !hasDeliverable();
     const mtimeBefore = stamp();
     let sessionId = null, chainCost = 0, baseCost = 0; // total_cost_usd pada sesi yang di-resume bersifat KUMULATIF: yang dicatat hanya selisihnya
     if (!reset) { try { const sid = JSON.parse(fs.readFileSync(SESSION_FILE, "utf8")).sessionId; if (UUID_RE.test(sid)) { sessionId = sid; chainCost = Number(JSON.parse(fs.readFileSync(SESSION_FILE, "utf8")).cost) || 0; } } catch {} }
     const all = listSkills(); const skills = all.filter((s) => s.on);
-    const off = all.filter((s) => !s.on || s.id.startsWith("dk-")).map((s) => s.id); // skill dk-* lama yang masih terpasang di mesin pengguna tidak dipakai
+    const off = all.filter((s) => !s.on).map((s) => s.id);
     const jalur = JALURS.includes(brain.jalur) ? brain.jalur : "penuh";
     const hasApp = /\b(?:app|react|cms|dashboard|admin|aplikasi)\b/i.test(prompt) || fs.existsSync(path.join(appRoot(dir), "package.json"));
     // pustaka gerak (GSAP, ScrollTrigger, Lenis) disalin SERVER ke lib/ proyek HTML: brain hanya boleh node dan Write, tanpa cp
@@ -835,18 +834,15 @@ export function chatHandler(req, res) {
       const touched = stamp() !== mtimeBefore;
       if (!firstBuild && !touched) return [];
       const out = [];
-      if (motor === "vdj") {
-        vdjRescueStray(dir, P);
-        if (firstBuild) {
-          const miss = required.filter((id) => !called.has(id));
-          if (miss.length) out.push(`Skill belum dipanggil lewat tool Skill: ${miss.join(", ")}. Panggil sekarang, baca isinya, lalu terapkan alurnya.`);
-          out.push(...vdjFileProblems(dir, jalur, true));
-        }
-        if (fs.existsSync(appPkg) && !fs.existsSync(path.join(appOutDir(dir), "index.html"))) out.push(`app/dist belum ada: jalankan npm install lalu npm run build -- --base ./ di ${P}/app/ sampai berhasil.`);
-        const lint = await runVdjLint(vdjTarget(P, dir));
-        if (lint.ok && lint.count) out.push(`lint vdj-ui menemukan ${lint.count} FAIL: ${lint.lines.join(" | ")}`);
-        return out;
+      vdjRescueStray(dir, P);
+      if (firstBuild) {
+        const miss = required.filter((id) => !called.has(id));
+        if (miss.length) out.push(`Skill belum dipanggil lewat tool Skill: ${miss.join(", ")}. Panggil sekarang, baca isinya, lalu terapkan alurnya.`);
+        out.push(...vdjFileProblems(dir, jalur, true));
       }
+      if (fs.existsSync(appPkg) && !fs.existsSync(path.join(appOutDir(dir), "index.html"))) out.push(`app/dist belum ada: jalankan npm install lalu npm run build -- --base ./ di ${P}/app/ sampai berhasil.`);
+      const lint = await runVdjLint(vdjTarget(P, dir));
+      if (lint.ok && lint.count) out.push(`lint vdj-ui menemukan ${lint.count} FAIL: ${lint.lines.join(" | ")}`);
       return out;
     };
 
@@ -855,14 +851,14 @@ export function chatHandler(req, res) {
       const pr = await problems();
       if (!pr.length) break;
       line({ t: "think", text: `Pemeriksaan otomatis server (putaran ${attempt}/2) menemukan: ${pr.join(" || ")}` });
-      r = await runOnce(`PEMERIKSAAN OTOMATIS menemukan hal yang belum beres. Perbaiki SEMUA sekarang, jalankan ulang scan.py, lalu laporkan hasilnya:\n- ${pr.join("\n- ")}`);
+      r = await runOnce(`PEMERIKSAAN OTOMATIS menemukan hal yang belum beres. Perbaiki SEMUA sekarang, jalankan ulang lint.mjs, lalu laporkan hasilnya:\n- ${pr.join("\n- ")}`);
     }
     if (!r.isError && !killed) {
       const left = await problems();
       if (left.length) r = { ...r, text: `${r.text}\n\nBelum lolos pemeriksaan otomatis setelah 2 putaran perbaikan:\n- ${left.join("\n- ")}` };
     }
     // Kritikus independen (vdj-jury) dijalankan SERVER pada jalur penuh/flagship setelah gerbang lolos; satu putaran perbaikan bila skornya rendah.
-    if (!killed && !grill && !r.isError && motor === "vdj" && jalur !== "menengah" && hasDeliverable()) {
+    if (!killed && !grill && !r.isError && jalur !== "menengah" && hasDeliverable()) {
       const critic = async () => {
         const ev = await collectCriticEvidence(vdjTarget(P, dir), os, jalur === "flagship" ? { scale: 1, max: 16 } : { scale: 0.75, max: 12 });
         if (!ev.ok) { try { fs.rmSync(ev.stage, { recursive: true, force: true }); } catch {} return { ok: false, why: "bukti tidak bisa dikumpulkan (browser Chrome/Edge tidak ditemukan?)" }; }

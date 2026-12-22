@@ -67,7 +67,7 @@ Kesimpulan: pada operate, low 28% lebih murah dengan skor setara (selisih 0,13 d
 ```
 node bench/arena.mjs <persuade|operate|experience> <baseline|uupm|impeccable|awwwards>
 VDJ_USAGE_LOG=x.log node bench/run-build.mjs "<nama>" "<brief>"      # VDJ lewat server
-node bench/run-judges.mjs                                           # edit daftar target di berkas ini
+node bench/ab.mjs jalankan <label> && node bench/ab.mjs banding <A> <B>
 ```
 
 ## Langkah berikutnya

@@ -1,5 +1,5 @@
 /* Kit CMS HTML biasa (tanpa framework, tanpa modul: jalan dari file:// dan server statis).
-   Menyediakan window.UI: esc, toast, dialog, tabs, table (state memuat/kosong/galat nyata, urut kolom). */
+   Menyediakan window.UI: esc, toast, dialog, sheet, tabs, table (state memuat/kosong/galat nyata, urut kolom). */
 (function () {
   var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
 
@@ -46,5 +46,17 @@
     draw(); return { set: function (st) { o.state = st; draw(); } };
   }
 
-  window.UI = { esc: esc, toast: toast, dialog: dialog, tabs: tabs, table: table };
+  // sheet(judul, html): detail item. Desktop = panel kanan, mobile = lembar bawah. html harus sudah di-esc.
+  function sheet(judul, html) {
+    var d = document.getElementById('ui-sheet');
+    if (!d) {
+      d = document.createElement('dialog'); d.id = 'ui-sheet'; d.className = 'sheet'; d.setAttribute('aria-labelledby', 'ui-sheet-judul');
+      d.addEventListener('click', function (e) { if (e.target === d || e.target.closest('[data-tutup]')) d.close(); });
+      document.body.appendChild(d);
+    }
+    d.innerHTML = '<header class="sheet__head"><h2 id="ui-sheet-judul">' + esc(judul) + '</h2><button class="btn btn--ghost" type="button" data-tutup>Tutup</button></header><div class="sheet__isi">' + html + '</div>';
+    d.showModal(); return d;
+  }
+
+  window.UI = { esc: esc, toast: toast, dialog: dialog, tabs: tabs, table: table, sheet: sheet };
 })();

@@ -57,6 +57,12 @@
 .dialog form{display:grid;gap:var(--space-4);margin-top:var(--space-3)}
 .dialog .actions{display:flex;justify-content:flex-end;gap:var(--space-2)}
 .view[hidden]{display:none}
+.sheet{position:fixed;inset:0 0 0 auto;margin:0;height:100%;max-height:100%;width:min(100%,420px);border:0;border-left:1px solid var(--color-line);background:var(--color-ground);color:var(--color-ink);padding:var(--space-5);overflow:auto}
+.sheet::backdrop{background:rgb(0 0 0 / .45)}
+.sheet__head{display:flex;justify-content:space-between;align-items:start;gap:var(--space-3);margin-bottom:var(--space-4)}
+.sheet__head h2{font-size:var(--step-2)}
+.sheet__isi{display:grid;gap:var(--space-3)}
+@media (max-width:640px){.sheet{inset:auto 0 0 0;width:100%;max-width:100%;height:auto;max-height:85svh;border-left:0;border-top:1px solid var(--color-line);border-radius:var(--radius-m) var(--radius-m) 0 0;padding:var(--space-4)}}
 @media (prefers-reduced-motion:reduce){.skeleton span{animation:none}}
 /* Komponen tambahan: strip angka (4 sel desktop, 2x2 mobile) */
 .stat-strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--space-3)}

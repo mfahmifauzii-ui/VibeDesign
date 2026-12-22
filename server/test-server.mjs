@@ -220,6 +220,11 @@ assert.ok(systemPrompt(vs, "workspace/p", false, true, "penuh", "vdj").includes(
   const h = fs.readFileSync(path.join(d, "landing.html"), "utf8"); assert.ok(h.includes("p-kunci") && h.includes("view-pengaturan") && !h.includes('id="tabs"'), "kerangka pola terpasang, demo tabs dibuang");
   assert.ok(fs.existsSync(path.join(d, "css", "pola.css")) && fs.existsSync(path.join(d, "js", "pola.js")) && !fs.existsSync(path.join(d, "pola")), "css/js pola ikut, folder pola tidak");
   assert.ok(!fs.readFileSync(path.join(d, "js", "app.js"), "utf8").includes("UI.table"), "app.js tanpa tabel demo"); fs.rmSync(d, { recursive: true, force: true }); }
+// --- tangkapan keadaan punya jatah sendiri; vonis A/B
+{ const { capShots } = await import("./vdj.mjs"); const biasa = ["", "a-", "b-"].flatMap((r) => [1280, 390].flatMap((w) => [1, 2, 3].map((i) => `${r}${w}-s${i}.png`)));
+  const k = capShots([...biasa, "keadaan-dialog-1280-s1.png", "keadaan-dialog-390-s1.png", "keadaan-kosong-390-s1.png"], 12); assert.ok(k.has("keadaan-dialog-390-s1.png") && k.has("keadaan-kosong-390-s1.png") && k.size === 14, "keadaan tidak boleh tergusur: " + [...k]); }
+{ const { ringkas, vonis } = await import("../bench/ab.mjs"); const mk = (v) => ringkas(v.map((total) => ({ brief: "x", total }))).x;
+  assert.equal(vonis(mk([6, 6.1, 5.9]), mk([7, 7.1, 6.9])), "B lebih baik"); assert.equal(vonis(mk([6, 7, 6.5]), mk([6.6, 7.1, 6.2])), "dalam derau"); assert.equal(vonis(mk([6]), mk([9])), "belum cukup sampel"); }
 // --- kritikus independen: parsing balasan, ambang, perbaikan
 const reply = ["Bacaan ide: CMS meja redaksi.", "Total: 6.2", "Design: 6 | a.png | x", "Usability: 6 | b.png | y", "Creativity: 6 | c.png | z", "Content: 8 | d.png | w", "Tes cepat: a) ya", "Perbaikan:", "1. [Usability] artikel-390-s1.png: tabel dipotong", "2. [Design] 1280-s1.png: kartu seragam"].join(String.fromCharCode(10));
 const pc = parseCriticReply(reply);
@@ -229,7 +234,7 @@ assert.equal(parseCriticReply("ngawur tanpa format"), null);
   assert.equal(capShots(mk([""], 7), 16).size, 14, "halaman tunggal tetap utuh"); const k = capShots(mk(["", "a-", "b-", "c-", "d-"], 4), 16); assert.equal(k.size, 16); assert.ok(k.has("a-1280-s1.png") && k.has("d-390-s1.png"), "tiap rute punya wakil"); }
 assert.equal(parseCriticReply(reply.replace("Total: 6.2", "**Total:** 7,4")).total, 7.4, "markdown tebal dan koma desimal harus terbaca");
 assert.ok(criticProblems(pc, "penuh").length > 0, "total 6.2 di bawah ambang penuh 6.5 harus memicu perbaikan");
-assert.ok(criticProblems({ ...pc, total: 7.0 }, "penuh").length === 0, "total 7.0 lolos jalur penuh");
+assert.ok(criticProblems({ ...pc, total: 7.0 }, "penuh").length > 0 && criticProblems({ ...pc, total: 7.3 }, "penuh").length === 0, "ambang penuh 7.2");
 const po = criticProblems({ ...pc, total: 6.0, scores: { Design: 7, Usability: 5.5, Creativity: 8, Content: 7 }, fixes: ["1. [Design] a", "2. [Creativity] b", "3. [Usability] c"] }, "penuh");
 assert.ok(po.findIndex((x) => x.includes("[Usability]")) < po.findIndex((x) => x.includes("[Design]")), "temuan kriteria terendah harus diurut paling awal");
 assert.ok(criticProblems({ ...pc, total: 7.0 }, "flagship").length > 0, "total 7.0 belum cukup untuk flagship (7.5)");

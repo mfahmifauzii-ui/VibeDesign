@@ -2,6 +2,8 @@
 
 # VDJ v3: riset skill UI/UX dan arah perbaikan
 
+Catatan riset historis: berkas dan motor lama yang disebut di sini (dk-*, arsip v2, benchmark lama) sudah dihapus dan hanya ada di riwayat git.
+
 Dibuat dari **membaca langsung repo aslinya** (di-clone, hanya dibaca, tidak dijalankan): pbakaus/impeccable, Leonxlnx/taste-skill, Vanszs/Anti-AI-UI, h3nryprod01/design-taste, anthropics/skills (frontend-design), nextlevelbuilder/ui-ux-pro-max-skill, plus dk-* dan vdj v2 lokal. Tidak membaca mockup/workspace lama.
 
 ## 1. Temuan inti

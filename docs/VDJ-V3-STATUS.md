@@ -1,6 +1,6 @@
-# VDJ v3: status dan serah-terima (2026-12-17)
+# VDJ v3: status dan serah-terima (2026-12-22)
 
-Dokumen ini ringkasan agar konteks tidak hilang. Riset dan alasan keputusan ada di `docs/VDJ-V3-RISET.md`. Branch: `vdj-v2` (isinya sekarang VDJ v3).
+Dokumen ini ringkasan agar konteks tidak hilang. Riset dan alasan keputusan ada di `docs/VDJ-V3-RISET.md`.
 
 ## 1. Tujuan
 
@@ -15,9 +15,8 @@ Skill untuk membuat **mockup klien** (website, landing, portofolio, web app, CMS
   vdj-ux/         layar, alur, state, aturan UX (378 aturan); kit cms (HTML/CSS/JS), mobile390, react-cms (hanya bila diminta) -> .vdj/ux.md
   vdj-ui/         konsep, copy, gambar lalu palet, tipografi, layout, gerak, bangun, periksa   -> .vdj/design.md + halaman
   vdj-jury/       kritikus buta: bukti (tangkapan, lint, teks) -> kartu skor
-.claude/_arsip/vdj-v2/   v2 lama (dipindah, bukan dihapus)
 server/vdj.mjs    motor vdj untuk brain (prompt, izin alat, gerbang, kritikus independen)
-server/handler.mjs  percabangan motor: brain.motor = vdj (default) | dk (motor lama)
+server/handler.mjs  server lokal, chat, gerbang, kritikus
 ```
 Berkas serah-terima antar skill: `.vdj/research.md`, `.vdj/ux.md`, `.vdj/design.md` (di folder proyek), `.jury/` (bukti dan kartu skor).
 
@@ -36,13 +35,12 @@ Prinsip yang terbukti di uji: konsep dan satu variabel driver dulu, bukan aturan
 
 ## 4. Dua lingkaran perbaikan (bagaimana sistem "jadi lebih baik")
 
-**Lingkaran dalam (otomatis, per proyek):** brain membangun -> gerbang server (skill trace, `.vdj/research.md`, `.vdj/design.md`, `lint.mjs` 0 FAIL termasuk 390 dan tiap rute #hash) -> kritikus independen dijalankan server (`claude -p` baru, hanya bukti, folder sementara di luar repo) -> bila total < ambang (penuh 6,5; flagship 7,5) atau ada kriteria < 5: satu putaran perbaikan oleh brain -> penilaian ulang. Kartu di `<proyek>/.jury/server/kartu-skor.md`. Ini memperbaiki **satu proyek**, tidak mengubah skill.
+**Lingkaran dalam (otomatis, per proyek):** brain membangun -> gerbang server (skill trace, `.vdj/research.md`, `.vdj/design.md`, `lint.mjs` 0 FAIL termasuk 390 dan tiap rute #hash) -> kritikus independen dijalankan server (`claude -p` baru, hanya bukti, folder sementara di luar repo) -> bila total < ambang (penuh 7,2; flagship 7,5) atau ada kriteria < 5: satu putaran perbaikan oleh brain -> penilaian ulang. Kartu di `<proyek>/.jury/server/kartu-skor.md`. Ini memperbaiki **satu proyek**, tidak mengubah skill.
 
 **Lingkaran luar (manual, belum otomatis):** temuan kritikus yang berulang diubah menjadi perubahan di skill. Contoh yang sudah terjadi: tabel terpotong di mobile -> kit `cms` dapat layout mobile + `lint.mjs` aturan `tabel-mobile`; garis samping tebal -> aturan `side-stripe`; skor sendiri terlalu tinggi 1,3 -> kritikus dipindah ke server; kerangka mirip antar proyek -> `territory.mjs` mengundi pola layout. Data pendukung: `.jury/kalibrasi.csv` (di proyek) dan tombol Setujui Desain (`learn.approve` -> `vibe-feedback`). **Belum ada** otomatisasi yang mengubah skill dari temuan kritikus; itu dikerjakan manual (lihat backlog).
 
 ## 5. Server dan aplikasi
 
-- `brain.motor`: `vdj` (default) atau `dk`; perintah chat `/motor`, pilihan di Pengaturan. Motor aktif menonaktifkan skill motor lain untuk brain.
 - Halaman vdj dipratinjau lewat server pratinjau di jalur `/site/` (JS dan berkas lokal jalan), bukan srcDoc tanpa script. App React: `app/dist`.
 - Proyek app (`app/package.json`) dihitung punya hasil jadi; lint memeriksa `app/dist` (disajikan otomatis oleh skrip).
 - CMS/dashboard default HTML/CSS/JS biasa (kit `vdj-ux/kit/cms`), React hanya bila pengguna menyebut React (terlalu boros token).
@@ -66,13 +64,12 @@ Cara menekan (belum dikerjakan, lihat backlog): jalur `menengah` (tanpa kritikus
 
 ## 8. Belum teruji / backlog (berurutan)
 
-1. Cabang perbaikan otomatis setelah kritikus belum pernah terpicu (skor 7,1 > 6,5). Uji dengan ambang buatan.
-2. Optimasi biaya (bagian 7), ukur sebelum dan sesudah.
-3. Lingkaran luar: ubah temuan kritikus yang berulang menjadi usulan perubahan skill secara semi-otomatis (agregasi `.jury/kalibrasi.csv`).
-4. Temuan kritikus build 3 yang belum ditangani di skill: beranda desktop masih "dasbor umum" (perlu resep komposisi operate yang lebih berani), detail naskah tertimbun di mobile (lembar bawah), tab filter terpotong tanpa petunjuk, bukti untuk state Papan dan form tidak ada (bukti.mjs hanya tangkap rute, bukan dialog/state).
-5. Mode persuade/experience belum diuji lewat server (hanya operate); kalibrasi skor mockup baru 2 titik.
-6. dk-core masih terpasang dan bersaing memicu di sesi Claude Code biasa (di luar aplikasi). Keputusan pengguna: persempit atau nonaktifkan.
-7. Tombol "Unduh HTML" hanya untuk halaman srcDoc lama; halaman vdj belum bisa diunduh.
+1. Ukur dengan `node bench/ab.mjs` (3 sampel per brief) apakah catatan pola, tangkapan keadaan, UI.sheet, dan ambang 7,2 menaikkan skor. Belum diukur.
+2. Biaya putaran perbaikan kritikus (lebih sering terpicu sejak ambang 7,2; kira-kira n=1 lama US$1,4-1,6 lewat resume, sesi baru belum diukur).
+3. Lingkaran luar: ubah temuan kritikus berulang menjadi usulan perubahan skill (`.jury/kalibrasi.csv`).
+4. Operate: beranda desktop bisa masih terasa dasbor umum; pil status tiga warna menambah derau; halaman sekunder cenderung generik.
+5. Persuade dan experience lewat server sudah diuji sedikit (docs/VDJ-BENCHMARK.md); kalibrasi skor mockup masih tipis.
+6. Tombol "Unduh HTML" hanya untuk halaman srcDoc lama; halaman vdj belum bisa diunduh.
 
 ## 9. Gotcha lingkungan (hemat waktu)
 
@@ -83,10 +80,8 @@ Cara menekan (belum dikerjakan, lihat backlog): jalur `menengah` (tanpa kritikus
 - Gambar AI: default `assets.mjs` 1 step (draf, hemat kuota); pakai `--steps 4` untuk mockup klien. Potong tulisan ngawai di gambar.
 - Chrome/Edge harus ada (`VDJ_CHROME` bila tidak terdeteksi).
 
-## 10. Pembaruan 2026-12-17 (tumpang tindih, biaya, benchmark)
-- Deskripsi 11 skill `dk-*` dipersempit (hanya terpicu bila diminta eksplisit atau motor dk), jadi tidak bersaing dengan `vdj` di sesi Claude Code biasa. Motor dk di aplikasi tetap jalan karena dipanggil lewat daftar wajib, bukan deskripsi.
-- Biaya: lihat docs/VDJ-BENCHMARK.md. Landing/portofolio ~US$0,95; CMS ~US$1,1-1,45 (belum < US$1). Alat bantu: `bench/run-build.mjs`, env `VDJ_USAGE_LOG`, `shots.mjs --max` dan `--hash` banyak rute, `capShots`, putaran perbaikan kritikus lewat sesi baru.
-- Benchmark head-to-head (5 peserta x 3 brief, juri buta): VDJ 6,67, Impeccable 6,40, UUPM 6,17, baseline 6,07, Awwwards 5,97. Selisih kecil, n=1; belum ada klaim "bersaing" yang kuat.
+## 10. Pembaruan 2026-12-17 (biaya, benchmark)
+- Biaya dan benchmark head-to-head: docs/VDJ-BENCHMARK.md. Selisih antarpeserta kecil, n=1; belum ada klaim "bersaing" yang kuat. Alat: `bench/run-build.mjs`, env `VDJ_USAGE_LOG`, `shots.mjs --max` dan `--hash`, `capShots`, putaran perbaikan kritikus lewat sesi baru.
 
 ## 11. Pembaruan 2026-12-18 (font, layout, tag industri)
 - Font: `vdj-ui/data/pasangan-font.csv` (116 pasangan bertag industri dan mood) dan `font.csv` (149 font tervalidasi, kolom `bobot`). Undian: `vdj-ui/scripts/font.mjs pair --brief ... --project <dir>`; pilihan disimpan di `.vdj/font.json`; font proyek lain di `workspace/` dihindari.
@@ -111,3 +106,11 @@ Cara menekan (belum dikerjakan, lihat backlog): jalur `menengah` (tanpa kritikus
 - Uji nyata: dasbor keuangan kedai kopi (operate, jalur menengah), tiga juri buta: 7,1 -> 6,8 -> 7,1. Selisih ada dalam variasi antar kritikus, jadi **manfaat referensi baru terhadap skor belum terbukti**. Perbaikan putaran 1 sendiri menambah dua masalah (panel `sticky` menimpa tabel, label grafik mobile bertabrakan).
 - Sisa dari uji (belum ditangani di skill): sorotan `.p-acara--kini` meluber melewati gutter karena margin negatif; halaman sekunder (Pengingat) cenderung generik; pil status tiga warna menambah derau.
 - Backlog baru: (a) uji A/B satu brief dengan dan tanpa referensi baru, kritikus yang sama; (b) selesai 22 Des: `amati.mjs --gerak` (modul `lib/gerak.mjs`, pointer di `lib/cdp.mjs`) merekam Web Animations, deklarasi transition, selisih gaya saat hover, dan 4 bingkai; angka dari 7 pustaka masuk `vdj-ui/references/gerak.md`. Batas: gerak rAF/GSAP/skrol tidak terpantau; (c) selesai 22 Des: `layout-referensi.csv` +4 situs brand (resend, plausible, cal, supabase; superhuman dilewati karena tangkapannya belum dilihat, posthog diblokir) dan pola dokumentasi komponen dicatat di `komponen.md`.
+
+## 14. Pembaruan 2026-12-22 (perbaikan dari tinjauan skill)
+- `territory.mjs` mencetak "CATATAN POLA" (ringkasan `gerak` dan `mikro-interaksi`), karena brain jarang membuka `references/`.
+- `vdj-jury/scripts/keadaan.mjs` (dipanggil `bukti.mjs`): tangkapan dialog, menu mobile, detail item, galat form, `?state=kosong|galat`; maks 4 punya jatah sendiri di `capShots`. Hanya halaman lokal.
+- Kit cms: `UI.sheet` (detail = lembar bawah di mobile), sorotan `.p-acara--kini` tidak meluber.
+- Ambang kritikus jalur penuh 6,5 -> 7,2.
+- `bench/ab.mjs`: A/B beberapa sampel dengan vonis "dalam derau / lebih baik".
+- Dibuang: sisa motor lama di server (prompt perbaikan masih menyuruh `scan.py`, mode grill menyebut skrip dk), arsip vdj v2, dokumen dan tangkapan lama.
