@@ -783,5 +783,957 @@
    ]
   },
   "file": "/tmp/vdj-arena/persuade/unslop-2/index.html"
+ },
+ {
+  "who": "frontend-design",
+  "brief": "operate",
+  "i": 2,
+  "biaya": 0.4,
+  "menit": 2.6,
+  "juri": {
+   "claude-opus-5-5": {
+    "total": 5.9,
+    "scores": {
+     "design": 6,
+     "usability": 6,
+     "creativity": 5,
+     "content": 8
+    },
+    "shots": 7,
+    "cost": 0.159
+   },
+   "claude-sonnet-5-6": {
+    "total": 5.4,
+    "scores": {
+     "design": 6,
+     "usability": 5,
+     "creativity": 4,
+     "content": 7
+    },
+    "shots": 7,
+    "cost": 0.088
+   }
+  },
+  "slop": {
+   "skor": 14,
+   "pola": [
+    "slop_fonts",
+    "accent_stripe"
+   ]
+  },
+  "file": "/tmp/vdj-arena/operate/frontend-design-2/index.html"
+ },
+ {
+  "who": "impeccable",
+  "brief": "operate",
+  "i": 2,
+  "biaya": 0.79,
+  "menit": 4.3,
+  "juri": {
+   "claude-opus-5-5": {
+    "total": 6,
+    "scores": {
+     "design": 6,
+     "usability": 6,
+     "creativity": 5,
+     "content": 8
+    },
+    "shots": 2,
+    "cost": 0.126
+   },
+   "claude-sonnet-5-6": {
+    "total": 5.7,
+    "scores": {
+     "design": 6,
+     "usability": 6,
+     "creativity": 4,
+     "content": 7
+    },
+    "shots": 2,
+    "cost": 0.083
+   }
+  },
+  "slop": {
+   "skor": 0,
+   "pola": []
+  },
+  "file": "/tmp/vdj-arena/operate/impeccable-2/index.html"
+ },
+ {
+  "who": "interface-design",
+  "brief": "operate",
+  "i": 2,
+  "biaya": 0.64,
+  "menit": 4.3,
+  "juri": {
+   "claude-opus-5-5": {
+    "total": 6.6,
+    "scores": {
+     "design": 7,
+     "usability": 6,
+     "creativity": 6,
+     "content": 9
+    },
+    "shots": 4,
+    "cost": 0.138
+   },
+   "claude-sonnet-5-6": {
+    "total": 6.1,
+    "scores": {
+     "design": 6.5,
+     "usability": 5.5,
+     "creativity": 5.5,
+     "content": 7.5
+    },
+    "shots": 4,
+    "cost": 0.088
+   }
+  },
+  "slop": {
+   "skor": 7,
+   "pola": [
+    "accent_stripe"
+   ]
+  },
+  "file": "/tmp/vdj-arena/operate/interface-design-2/index.html"
+ },
+ {
+  "who": "unslop",
+  "brief": "operate",
+  "i": 2,
+  "biaya": 0.74,
+  "menit": 3.7,
+  "juri": {
+   "claude-opus-5-5": {
+    "total": 5.9,
+    "scores": {
+     "design": 6,
+     "usability": 6,
+     "creativity": 5,
+     "content": 7
+    },
+    "shots": 13,
+    "cost": 0.211
+   },
+   "claude-sonnet-5-6": {
+    "total": 5.7,
+    "scores": {
+     "design": 6,
+     "usability": 6,
+     "creativity": 4,
+     "content": 7
+    },
+    "shots": 13,
+    "cost": 0.122
+   }
+  },
+  "slop": {
+   "skor": 0,
+   "pola": []
+  },
+  "file": "/tmp/vdj-arena/operate/unslop-2/index.html"
+ },
+ {
+  "who": "impeccable",
+  "brief": "experience",
+  "i": 2,
+  "biaya": 0.61,
+  "menit": 3.5,
+  "juri": {
+   "claude-opus-5-5": {
+    "total": 6.6,
+    "scores": {
+     "design": 6,
+     "usability": 6,
+     "creativity": 7,
+     "content": 8
+    },
+    "shots": 13,
+    "cost": 0.212
+   },
+   "claude-sonnet-5-6": {
+    "total": 5.7,
+    "scores": {
+     "design": 6,
+     "usability": 5,
+     "creativity": 6,
+     "content": 6
+    },
+    "shots": 13,
+    "cost": 0.11
+   }
+  },
+  "slop": {
+   "skor": 7,
+   "pola": [
+    "perma_dark_mode"
+   ]
+  },
+  "file": "/tmp/vdj-arena/experience/impeccable-2/index.html"
+ },
+ {
+  "who": "vdj",
+  "brief": "experience",
+  "i": 2,
+  "biaya": 0.602,
+  "menit": 6.4,
+  "juri": {
+   "claude-opus-5-5": {
+    "total": 5.8,
+    "scores": {
+     "design": 6,
+     "usability": 5,
+     "creativity": 7,
+     "content": 5
+    },
+    "shots": 12,
+    "cost": 0.211
+   },
+   "claude-sonnet-5-6": {
+    "total": 5.5,
+    "scores": {
+     "design": 6,
+     "usability": 4,
+     "creativity": 6,
+     "content": 7
+    },
+    "shots": 12,
+    "cost": 0.109
+   }
+  },
+  "slop": {
+   "skor": 14,
+   "pola": [
+    "hero_font_mix",
+    "perma_dark_mode"
+   ]
+  },
+  "file": "/home/user/VibeDesign/workspace/uji-experience-2-9sh4/landing.html"
+ },
+ {
+  "who": "frontend-design",
+  "brief": "experience",
+  "i": 2,
+  "biaya": 0.36,
+  "menit": 2.3,
+  "juri": {
+   "claude-opus-5-5": {
+    "total": 6.8,
+    "scores": {
+     "design": 7,
+     "usability": 6,
+     "creativity": 7,
+     "content": 8
+    },
+    "shots": 14,
+    "cost": 0.224
+   },
+   "claude-sonnet-5-6": {
+    "total": 5.7,
+    "scores": {
+     "design": 5,
+     "usability": 6,
+     "creativity": 6,
+     "content": 7
+    },
+    "shots": 14,
+    "cost": 0.116
+   }
+  },
+  "slop": {
+   "skor": 7,
+   "pola": [
+    "accent_stripe"
+   ]
+  },
+  "file": "/tmp/vdj-arena/experience/frontend-design-2/index.html"
+ },
+ {
+  "who": "vdj",
+  "brief": "operate",
+  "i": 2,
+  "biaya": 1.465,
+  "menit": 17.6,
+  "juri": {
+   "claude-opus-5-5": {
+    "total": 6.4,
+    "scores": {
+     "design": 6,
+     "usability": 7,
+     "creativity": 6,
+     "content": 8
+    },
+    "shots": 13,
+    "cost": 0.221
+   },
+   "claude-sonnet-5-6": {
+    "total": 5.9,
+    "scores": {
+     "design": 6,
+     "usability": 6,
+     "creativity": 5,
+     "content": 7
+    },
+    "shots": 13,
+    "cost": 0.12
+   }
+  },
+  "slop": {
+   "skor": 0,
+   "pola": []
+  },
+  "file": "/home/user/VibeDesign/workspace/uji-operate-2-sgdr/landing.html"
+ },
+ {
+  "who": "interface-design",
+  "brief": "experience",
+  "i": 2,
+  "biaya": 0.45,
+  "menit": 2.7,
+  "juri": {
+   "claude-opus-5-5": {
+    "total": 6.4,
+    "scores": {
+     "design": 7,
+     "usability": 6,
+     "creativity": 6,
+     "content": 8
+    },
+    "shots": 12,
+    "cost": 0.209
+   },
+   "claude-sonnet-5-6": {
+    "total": 6,
+    "scores": {
+     "design": 6,
+     "usability": 6,
+     "creativity": 6,
+     "content": 8
+    },
+    "shots": 12,
+    "cost": 0.107
+   }
+  },
+  "slop": {
+   "skor": 14,
+   "pola": [
+    "slop_fonts",
+    "hero_font_mix"
+   ]
+  },
+  "file": "/tmp/vdj-arena/experience/interface-design-2/index.html"
+ },
+ {
+  "who": "unslop",
+  "brief": "experience",
+  "i": 2,
+  "biaya": 0.45,
+  "menit": 2.9,
+  "juri": {
+   "claude-opus-5-5": {
+    "total": 5.3,
+    "scores": {
+     "design": 5,
+     "usability": 5,
+     "creativity": 6,
+     "content": 6
+    },
+    "shots": 12,
+    "cost": 0.209
+   },
+   "claude-sonnet-5-6": {
+    "total": 4.5,
+    "scores": {
+     "design": 4,
+     "usability": 5,
+     "creativity": 4,
+     "content": 6
+    },
+    "shots": 12,
+    "cost": 0.105
+   }
+  },
+  "slop": {
+   "skor": 0,
+   "pola": []
+  },
+  "file": "/tmp/vdj-arena/experience/unslop-2/index.html"
+ },
+ {
+  "who": "frontend-design",
+  "brief": "persuade",
+  "i": 3,
+  "biaya": 0.24,
+  "menit": 1.5,
+  "juri": {
+   "claude-opus-5-5": {
+    "total": 6.5,
+    "scores": {
+     "design": 7,
+     "usability": 6,
+     "creativity": 6,
+     "content": 8
+    },
+    "shots": 12,
+    "cost": 0.212
+   },
+   "claude-sonnet-5-6": {
+    "total": 6.1,
+    "scores": {
+     "design": 6,
+     "usability": 6,
+     "creativity": 6,
+     "content": 7
+    },
+    "shots": 12,
+    "cost": 0.111
+   }
+  },
+  "slop": {
+   "skor": 36,
+   "pola": [
+    "slop_fonts",
+    "accent_stripe",
+    "perma_dark_mode",
+    "stat_banner_row",
+    "faq_accordion"
+   ]
+  },
+  "file": "/tmp/vdj-arena/persuade/frontend-design-3/index.html"
+ },
+ {
+  "who": "impeccable",
+  "brief": "persuade",
+  "i": 3,
+  "biaya": 0.65,
+  "menit": 3.8,
+  "juri": {
+   "claude-opus-5-5": {
+    "total": 6.9,
+    "scores": {
+     "design": 7,
+     "usability": 7,
+     "creativity": 7,
+     "content": 8
+    },
+    "shots": 12,
+    "cost": 0.209
+   },
+   "claude-sonnet-5-6": {
+    "total": 6.7,
+    "scores": {
+     "design": 7,
+     "usability": 6,
+     "creativity": 7,
+     "content": 7
+    },
+    "shots": 12,
+    "cost": 0.113
+   }
+  },
+  "slop": {
+   "skor": 36,
+   "pola": [
+    "hero_font_mix",
+    "gradients",
+    "accent_stripe",
+    "perma_dark_mode",
+    "faq_accordion"
+   ]
+  },
+  "file": "/tmp/vdj-arena/persuade/impeccable-3/index.html"
+ },
+ {
+  "who": "interface-design",
+  "brief": "persuade",
+  "i": 3,
+  "biaya": 0.51,
+  "menit": 2.8,
+  "juri": {
+   "claude-opus-5-5": {
+    "total": 6.7,
+    "scores": {
+     "design": 7,
+     "usability": 6,
+     "creativity": 7,
+     "content": 7
+    },
+    "shots": 12,
+    "cost": 0.214
+   },
+   "claude-sonnet-5-6": {
+    "total": 6.5,
+    "scores": {
+     "design": 6.5,
+     "usability": 6.5,
+     "creativity": 6,
+     "content": 7
+    },
+    "shots": 12,
+    "cost": 0.113
+   }
+  },
+  "slop": {
+   "skor": 21,
+   "pola": [
+    "slop_fonts",
+    "hero_font_mix",
+    "faq_accordion"
+   ]
+  },
+  "file": "/tmp/vdj-arena/persuade/interface-design-3/index.html"
+ },
+ {
+  "who": "vdj",
+  "brief": "persuade",
+  "i": 3,
+  "biaya": 0.859,
+  "menit": 9.4,
+  "juri": {
+   "claude-opus-5-5": {
+    "total": 6.7,
+    "scores": {
+     "design": 7,
+     "usability": 6,
+     "creativity": 7,
+     "content": 7
+    },
+    "shots": 12,
+    "cost": 0.211
+   },
+   "claude-sonnet-5-6": {
+    "total": 6.1,
+    "scores": {
+     "design": 6,
+     "usability": 6,
+     "creativity": 6,
+     "content": 7
+    },
+    "shots": 12,
+    "cost": 0.112
+   }
+  },
+  "slop": {
+   "skor": 21,
+   "pola": [
+    "slop_fonts",
+    "hero_font_mix",
+    "faq_accordion"
+   ]
+  },
+  "file": "/home/user/VibeDesign/workspace/uji-persuade-3-vwys/landing.html"
+ },
+ {
+  "who": "unslop",
+  "brief": "persuade",
+  "i": 3,
+  "biaya": 0.39,
+  "menit": 2.1,
+  "juri": {
+   "claude-opus-5-5": {
+    "total": 6.2,
+    "scores": {
+     "design": 6,
+     "usability": 6,
+     "creativity": 5,
+     "content": 8
+    },
+    "shots": 12,
+    "cost": 0.212
+   },
+   "claude-sonnet-5-6": {
+    "total": 6.1,
+    "scores": {
+     "design": 6,
+     "usability": 7,
+     "creativity": 5,
+     "content": 7
+    },
+    "shots": 12,
+    "cost": 0.109
+   }
+  },
+  "slop": {
+   "skor": 21,
+   "pola": [
+    "slop_fonts",
+    "stat_banner_row",
+    "faq_accordion"
+   ]
+  },
+  "file": "/tmp/vdj-arena/persuade/unslop-3/index.html"
+ },
+ {
+  "who": "interface-design",
+  "brief": "operate",
+  "i": 3,
+  "biaya": 0.59,
+  "menit": 3.4,
+  "juri": {
+   "claude-opus-5-5": {
+    "total": 5.8,
+    "scores": {
+     "design": 6,
+     "usability": 5,
+     "creativity": 6,
+     "content": 7
+    },
+    "shots": 6,
+    "cost": 0.157
+   },
+   "claude-sonnet-5-6": {
+    "total": 4.9,
+    "scores": {
+     "design": 5,
+     "usability": 4,
+     "creativity": 5,
+     "content": 7
+    },
+    "shots": 6,
+    "cost": 0.097
+   }
+  },
+  "slop": {
+   "skor": 0,
+   "pola": []
+  },
+  "file": "/tmp/vdj-arena/operate/interface-design-3/index.html"
+ },
+ {
+  "who": "frontend-design",
+  "brief": "operate",
+  "i": 3,
+  "biaya": 0.45,
+  "menit": 2.6,
+  "juri": {
+   "claude-opus-5-5": {
+    "total": 6.2,
+    "scores": {
+     "design": 6,
+     "usability": 7,
+     "creativity": 5,
+     "content": 7
+    },
+    "shots": 12,
+    "cost": 0.216
+   },
+   "claude-sonnet-5-6": {
+    "total": 6.1,
+    "scores": {
+     "design": 6,
+     "usability": 6,
+     "creativity": 6,
+     "content": 7
+    },
+    "shots": 12,
+    "cost": 0.111
+   }
+  },
+  "slop": {
+   "skor": 14,
+   "pola": [
+    "slop_fonts",
+    "gradients"
+   ]
+  },
+  "file": "/tmp/vdj-arena/operate/frontend-design-3/index.html"
+ },
+ {
+  "who": "impeccable",
+  "brief": "operate",
+  "i": 3,
+  "biaya": 0.98,
+  "menit": 4.4,
+  "juri": {
+   "claude-opus-5-5": {
+    "total": 5.1,
+    "scores": {
+     "design": 6,
+     "usability": 4,
+     "creativity": 4,
+     "content": 7
+    },
+    "shots": 13,
+    "cost": 0.207
+   },
+   "claude-sonnet-5-6": {
+    "total": 5.1,
+    "scores": {
+     "design": 6,
+     "usability": 4,
+     "creativity": 4,
+     "content": 7
+    },
+    "shots": 13,
+    "cost": 0.126
+   }
+  },
+  "slop": {
+   "skor": 0,
+   "pola": []
+  },
+  "file": "/tmp/vdj-arena/operate/impeccable-3/index.html"
+ },
+ {
+  "who": "vdj",
+  "brief": "operate",
+  "i": 3,
+  "biaya": 0.666,
+  "menit": 8.2,
+  "juri": {
+   "claude-opus-5-5": {
+    "total": 6.3,
+    "scores": {
+     "design": 6,
+     "usability": 6,
+     "creativity": 6,
+     "content": 8
+    },
+    "shots": 13,
+    "cost": 0.201
+   },
+   "claude-sonnet-5-6": {
+    "total": 5.8,
+    "scores": {
+     "design": 6,
+     "usability": 6,
+     "creativity": 5,
+     "content": 6
+    },
+    "shots": 13,
+    "cost": 0.116
+   }
+  },
+  "slop": {
+   "skor": 7,
+   "pola": [
+    "accent_stripe"
+   ]
+  },
+  "file": "/home/user/VibeDesign/workspace/uji-operate-3-vr3f/landing.html"
+ },
+ {
+  "who": "unslop",
+  "brief": "operate",
+  "i": 3,
+  "biaya": 0.39,
+  "menit": 2,
+  "juri": {
+   "claude-opus-5-5": {
+    "total": 5.9,
+    "scores": {
+     "design": 6,
+     "usability": 6,
+     "creativity": 5,
+     "content": 8
+    },
+    "shots": 4,
+    "cost": 0.139
+   },
+   "claude-sonnet-5-6": {
+    "total": 4.7,
+    "scores": {
+     "design": 5,
+     "usability": 4,
+     "creativity": 4,
+     "content": 7
+    },
+    "shots": 4,
+    "cost": 0.078
+   }
+  },
+  "slop": {
+   "skor": 0,
+   "pola": []
+  },
+  "file": "/tmp/vdj-arena/operate/unslop-3/index.html"
+ },
+ {
+  "who": "impeccable",
+  "brief": "experience",
+  "i": 3,
+  "biaya": 0.64,
+  "menit": 3.9,
+  "juri": {
+   "claude-opus-5-5": {
+    "total": 6.6,
+    "scores": {
+     "design": 6.5,
+     "usability": 6,
+     "creativity": 6.5,
+     "content": 8
+    },
+    "shots": 13,
+    "cost": 0.213
+   },
+   "claude-sonnet-5-6": {
+    "total": 6.3,
+    "scores": {
+     "design": 6.5,
+     "usability": 6,
+     "creativity": 6,
+     "content": 7
+    },
+    "shots": 13,
+    "cost": 0.109
+   }
+  },
+  "slop": {
+   "skor": 7,
+   "pola": [
+    "perma_dark_mode"
+   ]
+  },
+  "file": "/tmp/vdj-arena/experience/impeccable-3/index.html"
+ },
+ {
+  "who": "frontend-design",
+  "brief": "experience",
+  "i": 3,
+  "biaya": 0.36,
+  "menit": 2.3,
+  "juri": {
+   "claude-opus-5-5": {
+    "total": 6,
+    "scores": {
+     "design": 6,
+     "usability": 6,
+     "creativity": 6,
+     "content": 6
+    },
+    "shots": 12,
+    "cost": 0.212
+   },
+   "claude-sonnet-5-6": {
+    "total": 5.2,
+    "scores": {
+     "design": 5,
+     "usability": 6,
+     "creativity": 5,
+     "content": 7
+    },
+    "shots": 12,
+    "cost": 0.106
+   }
+  },
+  "slop": {
+   "skor": 0,
+   "pola": []
+  },
+  "file": "/tmp/vdj-arena/experience/frontend-design-3/index.html"
+ },
+ {
+  "who": "interface-design",
+  "brief": "experience",
+  "i": 3,
+  "biaya": 0.63,
+  "menit": 4.8,
+  "juri": {
+   "claude-opus-5-5": {
+    "total": 6.7,
+    "scores": {
+     "design": 7,
+     "usability": 7,
+     "creativity": 7,
+     "content": 8
+    },
+    "shots": 13,
+    "cost": 0.216
+   },
+   "claude-sonnet-5-6": {
+    "total": 6.2,
+    "scores": {
+     "design": 6,
+     "usability": 6,
+     "creativity": 6.5,
+     "content": 7
+    },
+    "shots": 13,
+    "cost": 0.111
+   }
+  },
+  "slop": {
+   "skor": 14,
+   "pola": [
+    "slop_fonts",
+    "hero_font_mix"
+   ]
+  },
+  "file": "/tmp/vdj-arena/experience/interface-design-3/index.html"
+ },
+ {
+  "who": "vdj",
+  "brief": "experience",
+  "i": 3,
+  "biaya": 0.663,
+  "menit": 8.5,
+  "juri": {
+   "claude-opus-5-5": {
+    "total": 6.6,
+    "scores": {
+     "design": 7,
+     "usability": 6,
+     "creativity": 7,
+     "content": 7
+    },
+    "shots": 12,
+    "cost": 0.2
+   },
+   "claude-sonnet-5-6": {
+    "total": 6.1,
+    "scores": {
+     "design": 6,
+     "usability": 6,
+     "creativity": 6,
+     "content": 7
+    },
+    "shots": 12,
+    "cost": 0.108
+   }
+  },
+  "slop": {
+   "skor": 14,
+   "pola": [
+    "perma_dark_mode",
+    "stat_banner_row"
+   ]
+  },
+  "file": "/home/user/VibeDesign/workspace/uji-experience-3-2auu/landing.html"
+ },
+ {
+  "who": "unslop",
+  "brief": "experience",
+  "i": 3,
+  "biaya": 0.78,
+  "menit": 4.5,
+  "juri": {
+   "claude-opus-5-5": {
+    "total": 6.5,
+    "scores": {
+     "design": 7,
+     "usability": 6,
+     "creativity": 6,
+     "content": 8
+    },
+    "shots": 13,
+    "cost": 0.231
+   },
+   "claude-sonnet-5-6": {
+    "total": 6.4,
+    "scores": {
+     "design": 6,
+     "usability": 7,
+     "creativity": 6,
+     "content": 7
+    },
+    "shots": 13,
+    "cost": 0.116
+   }
+  },
+  "slop": {
+   "skor": 0,
+   "pola": []
+  },
+  "file": "/tmp/vdj-arena/experience/unslop-3/index.html"
  }
 ]

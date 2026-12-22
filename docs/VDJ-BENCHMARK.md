@@ -1,3 +1,21 @@
+# Uji ulang head-to-head (2026-12-22, n=3 per sel, 2 juri)
+
+45 build (`bench/uji.mjs`, data `bench/hasil/uji.json`): 3 brief x 3 sampel, pembuat Sonnet 5.5. VDJ memakai default produk (effort low, experience medium, jalur penuh); pembanding effort medium, dibangun di luar repo. Juri buta `claude-opus-5-5` dan `claude-sonnet-5-6` (rubrik netral), plus Design Slop Cop (tanda desain AI 0-100, makin kecil makin bagus).
+
+| Peserta | total | persuade | operate | experience | slop | US$/build | menit |
+|---|---|---|---|---|---|---|---|
+| interface-design | 6,21 | 6,57 | 5,87 | 6,20 | 15,0 | 0,50 | 3,1 |
+| VDJ | 6,14 | 6,50 | 6,03 | 5,90 | 14,1 | 0,76 | 9,5 |
+| frontend-design | 6,11 | 6,27 | 5,97 | 6,08 | 15,8 | 0,37 | 2,2 |
+| Impeccable | 6,11 | 6,50 | 5,57 | 6,27 | 15,1 | 0,67 | 3,6 |
+| unslop | 5,76 | 5,97 | 5,62 | 5,68 | 7,0 | 0,50 | 2,7 |
+
+- Empat teratas seri (selisih <= 0,10, galat baku ~0,1). VDJ tidak terbukti lebih baik, tetapi paling mahal dan paling lambat.
+- unslop terendah di juri (terutama creativity 4,9) tetapi tanda AI paling sedikit. Ia skill perbaikan, di sini dipakai sesudah membangun.
+- Batasan: juri sesama Claude; bukti tidak setara (rata-rata 12,2 tangkapan VDJ vs 9,8-11,2); VDJ punya gambar AI; 3 sampel.
+- Biaya sekitar US$39 (build 25 + juri 14). Sempat terhenti limit 5 jam; build yang terpotong dibuang dan diulang.
+- Benchmark 17 Des di bawah: folder pembanding berada di dalam repo sehingga memuat skill VDJ dan CLAUDE.md (terverifikasi 22 Des). Angkanya jangan dipakai.
+
 # Benchmark head-to-head (2026-12-17)
 
 Lima peserta membangun tiga brief yang sama dengan model dan effort yang sama (Sonnet 5.5; VDJ memakai effort low, pembanding medium). Pembanding dipasang nyata: ui-ux-pro-max 2.15.0 (cache plugin), Impeccable 4.13.16 (`pbakaus/impeccable`, `.claude/skills/impeccable`), Awwwards (`juliobsz/skills`, skill `awwwards`), plus baseline tanpa skill. Semua di `bench/` (`vendor/` dan `arena/` diabaikan git). Brief di `bench/briefs.json`: persuade (landing Kopi Lereng), operate (CMS Suara Kampung), experience (portofolio Studio Lorong). Keluaran dipaksa statis HTML/CSS/JS supaya sama.
