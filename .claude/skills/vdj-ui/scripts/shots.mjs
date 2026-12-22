@@ -23,10 +23,12 @@ try {
       const p = await b.newPage({ width: w, height: h, mobile });
       await p.goto(rt.target, { settle: 1800 });
       if (hs) { await p.eval(`location.hash = ${JSON.stringify(hs)}`); await new Promise(r => setTimeout(r, 900)); }
+      // scroll-behavior:smooth di CSS membuat scrollTo masih berjalan saat tangkapan; paksa instan dan mulai dari atas (rute baru)
+      await p.eval(`document.documentElement.style.scrollBehavior='auto'; window.scrollTo(0,0)`);
       await p.scrollThrough({ step: Math.round(h * .6), delay: 250 });
       const total = await p.eval('Math.ceil(document.documentElement.scrollHeight)');
       let n = 0;
-      for (let y = 0; y < total && n < max; y += h) { n++; await p.eval(`window.scrollTo(0,${y})`); await new Promise(r => setTimeout(r, 1300)); writeFileSync(join(out, `${pre}${w}-s${n}.png`), await p.screenshot({ scale: mobile ? 1 : scale })); }
+      for (let y = 0; y < total && n < max; y += h) { n++; await p.eval(`window.scrollTo({top:${y},behavior:'instant'})`); await new Promise(r => setTimeout(r, 1300)); writeFileSync(join(out, `${pre}${w}-s${n}.png`), await p.screenshot({ scale: mobile ? 1 : scale })); }
       console.log(`${hs || 'beranda'} ${w}: ${n} layar, tinggi ${total}px`); await p.close();
     }
   }

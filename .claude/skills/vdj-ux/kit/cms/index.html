@@ -16,9 +16,9 @@
     <nav><a href="#daftar" aria-current="page">[ISI menu 1]</a><a href="#pengaturan">[ISI menu 2]</a></nav>
   </aside>
   <div class="shell__main">
-    <header class="shell__top"><h1>[ISI judul layar]</h1><button class="btn" id="aksi-utama" type="button">[ISI aksi utama]</button></header>
+    <header class="shell__top"><h1 id="judul-layar">[ISI judul layar]</h1><button class="btn" id="aksi-utama" type="button">[ISI aksi utama]</button></header>
     <main>
-      <section class="view" id="view-daftar" aria-label="[ISI nama layar]">
+      <section class="view" id="view-daftar" data-judul="[ISI judul layar 1]" aria-label="[ISI nama layar]">
         <div id="tabs" class="tabs">
           <div role="tablist" class="tabs__list">
             <button role="tab" id="t-a" data-id="a" aria-controls="p-a" type="button">[ISI tab 1]</button>
@@ -30,7 +30,7 @@
           <div role="tabpanel" id="p-b" aria-labelledby="t-b" hidden><p class="state">[ISI layar tab 2]</p></div>
         </div>
       </section>
-      <section class="view" id="view-pengaturan" hidden aria-label="[ISI nama layar 2]"><p class="state">[ISI layar 2]</p></section>
+      <section class="view" id="view-pengaturan" hidden data-judul="[ISI judul layar 2]" aria-label="[ISI nama layar 2]"><p class="state">[ISI layar 2]</p></section>
     </main>
   </div>
 </div>

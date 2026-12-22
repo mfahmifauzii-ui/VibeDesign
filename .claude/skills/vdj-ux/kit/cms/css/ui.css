@@ -63,7 +63,7 @@
 .stat-strip>*{min-width:0}
 /* MOBILE (<=860px): bar atas ringkas + tab bawah, tabel jadi kartu bertumpuk, aksi lebar penuh. Dirancang untuk 390px, bukan menyusut. */
 @media (max-width:860px){
-  .shell{grid-template-columns:1fr;padding-bottom:calc(64px + env(safe-area-inset-bottom))}
+  .shell{grid-template-columns:1fr;grid-template-rows:auto 1fr;padding-bottom:calc(64px + env(safe-area-inset-bottom))}
   .shell__nav{position:sticky;top:0;z-index:10;height:56px;flex-direction:row;align-items:center;gap:var(--space-3);padding:0 var(--space-4);border-right:0;border-bottom:1px solid var(--color-line)}
   .shell__nav .brand{min-height:44px;font-size:var(--step-0)}
   .shell__nav nav{position:fixed;left:0;right:0;bottom:0;z-index:20;height:calc(64px + env(safe-area-inset-bottom));padding-bottom:env(safe-area-inset-bottom);grid-auto-flow:column;grid-auto-columns:1fr;gap:0;background:var(--color-surface);border-top:1px solid var(--color-line)}

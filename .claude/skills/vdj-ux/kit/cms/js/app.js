@@ -33,7 +33,15 @@
   document.getElementById('dlg-batal').onclick = dlg.close;
   document.getElementById('form-baru').addEventListener('submit', function (e) { e.preventDefault(); dlg.close(); UI.toast('[ISI pesan sukses]', 'good', function () { UI.toast('Dibatalkan'); }); });
 
-  // navigasi: tandai menu aktif menurut hash, tampilkan #view-<hash>
-  function route() { var h = (location.hash || '#daftar').slice(1); document.querySelectorAll('.view').forEach(function (v) { v.hidden = v.id !== 'view-' + h; }); document.querySelectorAll('.shell__nav nav a').forEach(function (a) { if (a.getAttribute('href') === '#' + h) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); }); }
+  // navigasi: tampilkan #view-<hash>, tandai menu aktif, ganti h1 dari data-judul (opsional data-sub) dan mulai dari atas.
+  // Tiap layar wajib punya judulnya sendiri; judul yang sama di semua rute membuat orang tidak tahu sedang di mana.
+  function route() {
+    var h = (location.hash || '#daftar').slice(1), views = document.querySelectorAll('.view'), cur = null;
+    views.forEach(function (v) { v.hidden = v.id !== 'view-' + h; if (!v.hidden) cur = v; });
+    if (!cur) { cur = views[0]; if (cur) cur.hidden = false; h = cur ? cur.id.replace('view-', '') : h; }
+    document.querySelectorAll('.shell__nav nav a').forEach(function (a) { if (a.getAttribute('href') === '#' + h) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
+    var t = document.getElementById('judul-layar'); if (t && cur && cur.dataset.judul) t.textContent = cur.dataset.judul;
+    window.scrollTo({ top: 0, behavior: 'instant' });
+  }
   addEventListener('hashchange', route); route();
 })();
