@@ -35,3 +35,24 @@ Semua yang berbayar mengizinkan proyek klien, tetapi melarang menyebarkan ulang 
 2. Pilih pola dari tabel; bila tidak ada yang cocok, bangun dari konsep.
 3. Amati bila perlu, tulis ulang dengan token proyek, uji dengan `scripts/lint.mjs`.
 4. Catat pustaka, pola, alasan, dan status lisensi di `design.md`.
+
+## Pola teramati (22 Des 2026, `amati.mjs`)
+
+Diamati dengan browser asli: hanya halaman publik, tanpa menyalin sumber.
+
+**Transitions.dev**
+- Pola: katalog ubin kecil, satu ubin satu transisi, ada tombol "Animate" untuk memutar ulang. Judul ubin dan satu kalimat kata kerja gerak ("angka bertukar di drum 3D dengan pantulan"). Nama yang bisa dipakai ulang: card resize, number pop-in, notification badge, menu bersubmenu.
+- Diambil: cara menamai gerak dengan kata kerja, tombol putar ulang untuk meninjau, satu kalimat per transisi.
+- Tidak ditiru: latar putih netral dan Inter sebagai tampilan; bagian "AI agents" dan promosinya.
+
+**EvilCharts**
+- Pola: hero kiri dengan teks, kolom kanan berisi grafik nyata yang memudar ke pinggir sebagai latar. Setiap grafik diberi label slug mono (`hatched-bar-chart`). Ragam bentuk: batang berarsir, donat, radial, sankey, garis putus-putus, batang mono dengan angka besar.
+- Diambil: bukti berwujud (grafik nyata sebagai hero, bukan ilustrasi), label slug, angka besar yang disetel dengan label kecil, batang berarsir sebagai pembeda tanpa warna.
+- Tidak ditiru: palet pastel berkontras rendah (cek AA); halaman hanya satu layar tanpa isi.
+
+**BoardUI**
+- Pola: UI produk utuh dalam bingkai sebagai hero, tinggi halaman sekitar 17.000px, tiap section menampilkan satu komponen dalam konteks nyata (chat multi-agen, loading state, grafik, template). Pemilih warna bulat di bawah mockup sebagai demo token. Maskot kecil sebagai identitas.
+- Diambil: komponen ditampilkan di dalam layar nyata dengan data masuk akal, bukan di atas latar kosong; demo token (ganti aksen langsung); heading yang menjelaskan manfaat ("Loading state yang layak ditatap").
+- Tidak ditiru: Inter 72px sebagai satu-satunya identitas, semua section memakai kartu putih serupa, maskot.
+
+Tangkapan dan kartu mentah ada di scratchpad sesi ini dan tidak disimpan di repo.
