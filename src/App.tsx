@@ -23,7 +23,7 @@ const EFFORT_HINT: Record<string,string> = { low:"Cepat dan hemat", medium:"Seim
 const SLASH_COMMANDS = [
   { name:"model", desc:"Ganti model Claude" },
   { name:"effort", desc:"Ganti tingkat effort/berpikir" },
-  { name:"jalur", desc:"Jalur build: penuh, menengah (riset ringan), atau flagship (sinematik)" },
+  { name:"jalur", desc:"Jalur build: menengah (default, riset ringan), penuh, atau flagship (sinematik)" },
   { name:"new", desc:"Mulai sesi baru (lupakan konteks chat)" },
   { name:"usage", desc:"Pemakaian token & biaya (hari ini, 7 hari, 30 hari)" },
   { name:"help", desc:"Daftar perintah" },
@@ -78,7 +78,7 @@ function Workspace({projectId, onHome}:{projectId:string; onHome:()=>void}){
   function stopBrain(){ abortRef.current?.abort(); }
   async function loadBrain(){ try{ setBrain(await api("brain.get",{})); }catch{} }
   async function applyBrain(patch:{model?:string; effort?:string; jalur?:string}, okMsg?:string){
-    try{ const v:BrainView = await api("brain.set",patch); setBrain(v); showToast(okMsg || `Brain: ${modelLabel(v.model)} • effort ${v.effort} • jalur ${v.jalur||"penuh"}`); return true; }
+    try{ const v:BrainView = await api("brain.set",patch); setBrain(v); showToast(okMsg || `Brain: ${modelLabel(v.model)} • effort ${v.effort} • jalur ${v.jalur||"menengah"}`); return true; }
     catch(e:any){ showToast(e.message); return false; }
   }
   function modelLabel(id:string){ return CLAUDE_MODELS.find(m=>m.id===id)?.label || id || "—"; }
@@ -100,7 +100,7 @@ function Workspace({projectId, onHome}:{projectId:string; onHome:()=>void}){
       return (brain?.efforts||["low","medium","high","xhigh","max"]).filter(e=>!arg||e.startsWith(arg)).map(e=>({ key:e, title:e, desc:EFFORT_HINT[e]||"", active: brain?.effort===e, run:()=>{ done(); applyBrain({effort:e}); } }));
     }
     if(hasArg && cmd==="jalur"){
-      return (brain?.jalurs||["penuh","menengah","flagship"]).filter(j=>!arg||j.startsWith(arg)).map(j=>({ key:j, title:j, desc:JALUR_HINT[j]||"", active: (brain?.jalur||"penuh")===j, run:()=>{ done(); applyBrain({jalur:j}); } }));
+      return (brain?.jalurs||["menengah","penuh","flagship"]).filter(j=>!arg||j.startsWith(arg)).map(j=>({ key:j, title:j, desc:JALUR_HINT[j]||"", active: (brain?.jalur||"menengah")===j, run:()=>{ done(); applyBrain({jalur:j}); } }));
     }
     if(hasArg) return [];
     return SLASH_COMMANDS.filter(c=>c.name.startsWith(cmd)).map(c=>({ key:c.name, title:`/${c.name}`, desc:c.desc, run:()=>{
@@ -517,7 +517,7 @@ function Workspace({projectId, onHome}:{projectId:string; onHome:()=>void}){
                   if(e.key==="Enter"&&!e.shiftKey){e.preventDefault();sendText();}}} rows={2} placeholder={chatMode==="grill" ? "Mode Grill: gue tanya dulu sampai konteks tajem…" : "Ceritain desain yang lo mau… coba: tambah pricing, ganti warna hijau, hero lebih besar"} className="w-full bg-transparent resize-none px-3 py-2 text-[14px] placeholder:text-[var(--muted2)]" />
               </div>
             </div>
-            <p className="mono text-[10px] text-[var(--muted)] mt-2">{brain ? `Claude • ${modelLabel(brain.model)} • effort ${brain.effort} • jalur ${brain.jalur||"penuh"}` : "…"} • ketik / untuk perintah</p>
+            <p className="mono text-[10px] text-[var(--muted)] mt-2">{brain ? `Claude • ${modelLabel(brain.model)} • effort ${brain.effort} • jalur ${brain.jalur||"menengah"}` : "…"} • ketik / untuk perintah</p>
           </div>
         </section>
 

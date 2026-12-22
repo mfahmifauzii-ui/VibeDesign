@@ -107,6 +107,36 @@ const IN_PAGE = `(async () => {
     for (const ps of ['::before', '::after']) { const pc = getComputedStyle(e, ps); if (pc.content === 'none' || pc.position !== 'absolute') continue; const w = pxv(pc.width), h = pxv(pc.height); if (w >= 2 && w <= 8 && h >= r.height * .5 && (pc.left === '0px' || pc.right === '0px')) stripes.push(nm + ps + ' ' + w + 'px'); }
   }
   if (stripes.length) add('FAIL', 'side-stripe', stripes.length + ' garis tebal di satu sisi kotak berradius (tic AI): ' + [...new Set(stripes)].slice(0, 4).join('; ') + '. Pakai border penuh, latar tipis, atau ikon di depan.');
+  // pola yang membuat halaman terbaca "buatan AI" (diadaptasi dari AdrianKrebs/design-slop-cop, MIT). WARN: kadang memang pas, asal beralasan.
+  if (!window.__light) {
+    const bawah = [...document.querySelectorAll('details')].filter(d => vis(d) && d.getBoundingClientRect().top + scrollY >= document.documentElement.scrollHeight / 2);
+    const judulFaq = [...document.querySelectorAll('h2,h3')].some(h => /^\\s*(faq|tanya[- ]jawab|pertanyaan (yang )?(sering|umum))/i.test(h.textContent || ''));
+    if (bawah.length >= 3 || judulFaq) add('WARN', 'faq-akordeon', 'FAQ/akordeon penutup khas template. Jawab keberatan di dekat keputusannya (harga, form), kecuali daftar tanya-jawab memang tugas halaman.');
+    let urut = 0, terpanjang = 0;
+    for (const e of document.querySelectorAll('body *')) {
+      if (e.children.length || !vis(e) || e.closest('table,select,svg,[class*=pagin]')) continue;
+      const m = (e.textContent || '').trim().match(/^0?([1-9])[.)]?$/); if (!m) continue;
+      urut = +m[1] === urut + 1 ? urut + 1 : (+m[1] === 1 ? 1 : 0); terpanjang = Math.max(terpanjang, urut);
+    }
+    if (terpanjang >= 3) add('WARN', 'langkah-bernomor', 'Deret langkah 1-2-3 khas template. Pakai penanda dari subjeknya (waktu, tempat, ukuran) atau tanpa nomor.');
+    const pasaran = [...new Set([...document.querySelectorAll('h1,h2')].filter(vis).map(h => getComputedStyle(h).fontFamily.split(',')[0].replace(/["']/g, '').trim()).filter(f => /^(Space Grotesk|Instrument Serif|Fraunces|Bricolage Grotesque|Sora|Young Serif|Syne|Bodoni)/i.test(f)))];
+    if (pasaran.length) add('WARN', 'font-pasaran', 'Font judul yang jadi default buatan AI: ' + pasaran.join(', ') + '. Pilih lain, atau tulis alasannya di design.md.');
+    let teks = 0, gelap = 0;
+    for (const e of document.querySelectorAll('p,li,dd,td')) {
+      if (!vis(e) || (e.textContent || '').trim().length < 4) continue;
+      let n = e, bg = null; while (n && !bg) { const c = getComputedStyle(n).backgroundColor.match(/[\\d.]+/g); if (c && (c.length < 4 || +c[3] > .9)) bg = c.map(Number); n = n.parentElement; }
+      teks++; if (bg && .2126 * bg[0] + .7152 * bg[1] + .0722 * bg[2] < 60) gelap++;
+    }
+    if (teks >= 5 && gelap / teks >= .7) add('WARN', 'gelap-penuh', 'Hampir semua teks di latar gelap (mode gelap bawaan). Pakai hanya bila subjek atau konteks pakainya meminta, dan tulis alasannya.');
+    const aksen = [...document.querySelectorAll('body *')].filter(e => {
+      if (!vis(e) || /^(TABLE|TR|TD|TH|BLOCKQUOTE|BUTTON|HR|FOOTER)$/.test(e.tagName) || !e.querySelector('h1,h2,h3,h4,strong,b,[class*=judul],[class*=title]')) return false;
+      const c = getComputedStyle(e), w = [c.borderTopWidth, c.borderLeftWidth, c.borderRightWidth, c.borderBottomWidth].map(parseFloat);
+      const i = w[0] >= 2 && !w[1] && !w[2] && !w[3] ? 0 : (w[1] >= 2 && !w[0] && !w[2] && !w[3] ? 1 : -1); if (i < 0) return false;
+      const k = ((i ? c.borderLeftColor : c.borderTopColor).match(/[\\d.]+/g) || []).slice(0, 3).map(Number);
+      return Math.max(...k) - Math.min(...k) > 40; // berwarna, bukan abu pemisah
+    });
+    if (aksen.length) add('WARN', 'garis-aksen', aksen.length + ' kartu/blok bergaris aksen di satu tepi (tic AI). Pakai latar, jarak, atau tipografi untuk memisahkan.');
+  }
   // teks terpotong horizontal oleh overflow hidden/clip (judul nowrap berukuran vw, papan nama, nama panjang)
   const clipped = [];
   for (const e of document.querySelectorAll('body *')) {

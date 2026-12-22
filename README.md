@@ -14,7 +14,7 @@ Rincian, biaya, hasil uji, dan backlog: [docs/VDJ-V3-STATUS.md](docs/VDJ-V3-STAT
 
 - Home berisi daftar project, workspace per project, Upload Folder, unduh `.zip` di HP.
 - Mode Grill: wawancara per ronde sebelum membangun, tanpa izin tulis.
-- Perintah chat: `/model`, `/effort`, `/jalur` (`penuh`, `menengah`, `flagship`), `/new`, `/usage`, `/help`.
+- Perintah chat: `/model`, `/effort`, `/jalur` (`menengah` default, `penuh`, `flagship`), `/new`, `/usage`, `/help`.
 - Tombol Setujui Desain menyaring revisi menjadi pelajaran (`vibe-feedback`).
 - Skill tambahan bisa dipasang dari GitHub (divalidasi, tidak dieksekusi).
 

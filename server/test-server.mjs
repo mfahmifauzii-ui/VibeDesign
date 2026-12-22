@@ -67,6 +67,7 @@ assert.equal(bg.model, "claude-sonnet-5-5"); assert.equal(bg.effort, "low"); ass
 assert.equal((await act("brain.set", { effort: "high", model: "claude-opus-5-5" })).data.model, "claude-opus-5-5");
 assert.match((await act("brain.set", { effort: "ultra" })).error, /Effort/);
 assert.match((await act("brain.set", { model: "model dengan spasi" })).error, /tidak valid/);
+assert.equal((await act("brain.get", {})).data.jalur, "menengah", "jalur default harus menengah");
 assert.equal((await act("brain.set", { jalur: "menengah" })).data.jalur, "menengah");
 assert.match((await act("brain.set", { jalur: "kilat" })).error, /Jalur/);
 assert.equal((await act("brain.set", { jalur: "penuh" })).data.jalur, "penuh");
@@ -241,5 +242,18 @@ assert.ok(po.findIndex((x) => x.includes("[Usability]")) < po.findIndex((x) => x
 assert.ok(criticProblems({ ...pc, total: 7.0 }, "flagship").length > 0, "total 7.0 belum cukup untuk flagship (7.5)");
 assert.ok(criticProblems({ ...pc, total: 8, scores: { ...pc.scores, content: 4 } }, "penuh").length > 0, "kriteria < 5 harus memicu perbaikan");
 await new Promise((r) => setTimeout(r, 400)); // biarkan aliran file pratinjau selesai sebelum workspace uji dihapus
+// --- lint: pola "buatan AI" (WARN, bukan FAIL). Butuh Chrome; dilewati bila tidak ada.
+{
+  const { spawnSync } = await import("node:child_process");
+  const dir = path.join(WS, "lint-pola"); fs.mkdirSync(dir, { recursive: true });
+  const lint = (nama, isi) => { const f = path.join(dir, nama); fs.writeFileSync(f, `<!doctype html><html lang="id"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><style>body{margin:0;font:16px sans-serif;background:#fff;color:#111}section{padding:24px}@media (prefers-reduced-motion:reduce){*{animation:none}}</style>${isi}`); const r = spawnSync(process.execPath, [".claude/skills/vdj-ui/scripts/lint.mjs", f, "--json"], { encoding: "utf8", timeout: 120000 }); try { return JSON.parse(r.stdout); } catch { return null; } };
+  const pola = ["faq-akordeon", "langkah-bernomor", "font-pasaran", "gelap-penuh", "garis-aksen"];
+  const kena = lint("kena.html", `<style>body{background:#0c0c0e;color:#bbb}h1{font-family:'Space Grotesk',sans-serif}.k{border-top:3px solid #c8f031;padding:12px}.sp{height:1200px}</style><h1>Judul</h1><section><p><span>01</span> Pilih</p><p><span>02</span> Bayar</p><p><span>03</span> Terima</p><p>Teks isi satu yang cukup panjang.</p><p>Teks isi dua yang cukup panjang.</p><p>Teks isi tiga yang cukup panjang.</p><div class="k"><h3>Kartu</h3><p>Isi kartu di sini.</p></div></section><div class="sp"></div><section><h2>Pertanyaan</h2><details><summary>Satu?</summary>a</details><details><summary>Dua?</summary>b</details><details><summary>Tiga?</summary>c</details></section>`);
+  if (kena) {
+    for (const c of pola) assert.ok(kena.some((x) => x.code === c && x.level === "WARN"), "lint harus WARN " + c);
+    const bersih = lint("bersih.html", `<h1>Judul</h1><section><p>Harga 3 kg kopi dan 2 bonus.</p><table><tr><td>1</td></tr><tr><td>2</td></tr><tr><td>3</td></tr></table><div style="border-top:2px solid #ddd"><h3>Pemisah abu</h3></div></section>`);
+    assert.deepEqual(bersih.filter((x) => pola.includes(x.code)).map((x) => x.code), [], "halaman bersih tidak boleh kena pola AI");
+  } else console.log("tes lint dilewati: Chrome tidak tersedia");
+}
 console.log("OK semua tes lolos");
 fs.rmSync(WS, { recursive: true, force: true });

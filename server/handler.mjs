@@ -313,12 +313,12 @@ const MODEL_RE = /^[\w.:-]{1,80}$/;
 // Brain/kritikus hanya memuat pengaturan proyek: tanpa skill, plugin, hook, dan MCP tingkat pengguna (~9 ribu token konteks tetap per putaran; terukur 32,4k -> 23,4k).
 const ISOLASI_CLAUDE = ["--setting-sources", "project,local", "--strict-mcp-config"];
 const JALURS = ["penuh", "menengah", "flagship"];
-const DEFAULT_BRAIN = { claudeModel: "claude-sonnet-5-5", effort: "low", jalur: "penuh" }; // low terukur ~29% lebih murah dengan skor kritikus setara (docs/VDJ-BENCHMARK.md); flagship dan mode experience (portofolio) memakai minimal medium
+const DEFAULT_BRAIN = { claudeModel: "claude-sonnet-5-5", effort: "low", jalur: "menengah" }; // low terukur ~29% lebih murah dengan skor kritikus setara (docs/VDJ-BENCHMARK.md); flagship dan mode experience (portofolio) memakai minimal medium
 const readJson = (f, d) => { try { return { ...d, ...JSON.parse(fs.readFileSync(f, "utf8")) }; } catch { return { ...d }; } };
 const loadBrain = () => { const b = readJson(BRAIN_FILE, DEFAULT_BRAIN); if (EFFORTS.includes(process.env.VDJ_EFFORT)) b.effort = process.env.VDJ_EFFORT; return b; }; // VDJ_EFFORT: penimpa per proses (benchmark paralel)
 function brainView() {
   const b = loadBrain();
-  return { effort: b.effort, claudeModel: b.claudeModel, model: b.claudeModel, efforts: EFFORTS, jalur: JALURS.includes(b.jalur) ? b.jalur : "penuh", jalurs: JALURS };
+  return { effort: b.effort, claudeModel: b.claudeModel, model: b.claudeModel, efforts: EFFORTS, jalur: JALURS.includes(b.jalur) ? b.jalur : DEFAULT_BRAIN.jalur, jalurs: JALURS };
 }
 
 // ---------- Gambar AI (Cloudflare Workers AI). Kunci disimpan di .env lokal (gitignore), dibaca assets.py gen. Token tidak pernah dikirim balik ke browser. ----------
@@ -777,7 +777,7 @@ export function chatHandler(req, res) {
     if (!reset) { try { const sid = JSON.parse(fs.readFileSync(SESSION_FILE, "utf8")).sessionId; if (UUID_RE.test(sid)) { sessionId = sid; chainCost = Number(JSON.parse(fs.readFileSync(SESSION_FILE, "utf8")).cost) || 0; } } catch {} }
     const all = listSkills(); const skills = all.filter((s) => s.on);
     const off = all.filter((s) => !s.on).map((s) => s.id);
-    const jalur = JALURS.includes(brain.jalur) ? brain.jalur : "penuh";
+    const jalur = JALURS.includes(brain.jalur) ? brain.jalur : DEFAULT_BRAIN.jalur;
     const hasApp = /\b(?:app|react|cms|dashboard|admin|aplikasi)\b/i.test(prompt) || fs.existsSync(path.join(appRoot(dir), "package.json"));
     // pustaka gerak (GSAP, ScrollTrigger, Lenis) disalin SERVER ke lib/ proyek HTML: brain hanya boleh node dan Write, tanpa cp
     if (firstBuild && !grill && !fs.existsSync(path.join(appRoot(dir), "package.json"))) { try { const src = path.join(process.cwd(), ".claude", "skills", "vdj-ui", "kit", "lib"), dst = path.join(dir, "lib"); fs.mkdirSync(dst, { recursive: true }); for (const f of fs.readdirSync(src)) if (!fs.existsSync(path.join(dst, f))) fs.copyFileSync(path.join(src, f), path.join(dst, f)); } catch {} }
