@@ -255,5 +255,16 @@ await new Promise((r) => setTimeout(r, 400)); // biarkan aliran file pratinjau s
     assert.deepEqual(bersih.filter((x) => pola.includes(x.code)).map((x) => x.code), [], "halaman bersih tidak boleh kena pola AI");
   } else console.log("tes lint dilewati: Chrome tidak tersedia");
 }
+// --- undian font tidak menawarkan font yang ditegur lint (font-pasaran)
+{
+  const { spawnSync } = await import("node:child_process");
+  const tags = ["kesehatan", "kuliner", "saas", "teknologi", "fintech", "agensi", "umkm", "alam", "fashion", "musik"];
+  for (const t of tags) for (let k = 0; k < 3; k++) {
+    const r = spawnSync(process.execPath, [".claude/skills/vdj-ui/scripts/font.mjs", "pair", "--brief", t, "--industri", t, "--n", "8", "--reroll", String(k)], { encoding: "utf8" });
+    assert.equal(r.status, 0, r.stderr);
+    const kena = r.stdout.split("\n").filter((l) => /^\s+display:/.test(l) && /Space Grotesk|Instrument Serif|Fraunces|Bricolage Grotesque|Sora|Young Serif|Syne|Bodoni/.test(l));
+    assert.deepEqual(kena, [], `undian font ${t} menawarkan font pasaran`);
+  }
+}
 console.log("OK semua tes lolos");
 fs.rmSync(WS, { recursive: true, force: true });

@@ -48,7 +48,9 @@ if (args[0] === 'pair') {
   let seed = 2166136261; for (const ch of brief + '|' + reroll) { seed ^= ch.charCodeAt(0); seed = Math.imul(seed, 16777619) >>> 0; }
   const rnd = () => { seed = (seed + 0x6D2B79F5) >>> 0; let t = seed; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
   const score = (p) => { const it = p.industri.split('|'), mo = p.mood.split('|'); return (tags.length ? tags.reduce((a, t, i) => a + (it.includes(t) ? (i === 0 ? 4 : 2) : 0), 0) : 1) + moods.filter((m) => mo.includes(m)).length; };
-  let pool = pairs.filter((p) => !excl.has(p.id) && !used.has(p.display));
+  // font yang jadi default buatan AI (sama dengan lint font-pasaran) tidak diundi
+  const PASARAN = /^(Space Grotesk|Instrument Serif|Fraunces|Bricolage Grotesque|Sora|Young Serif|Syne|Bodoni)/i;
+  let pool = pairs.filter((p) => !excl.has(p.id) && !used.has(p.display) && ![p.display, p.text, p.aksen].some((n) => PASARAN.test(n)));
   const matched = tags.length ? pool.filter((p) => score(p) >= 2) : pool;
   console.log(`INDUSTRI: ${tags.length ? tags.join(', ') : 'tidak terdeteksi (undian bebas; beri --industri)'}${moods.length ? ' | MOOD: ' + moods.join(', ') : ''}`);
   if (used.size) console.log(`Dihindari (dipakai proyek lain): ${[...used].join(', ')}`);

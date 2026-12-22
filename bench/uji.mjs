@@ -24,7 +24,7 @@ async function slop(file) {
 async function satu({ who, brief, i }) {
   let file, biaya, menit;
   const log = path.resolve(`bench/hasil/uji-${who}-${brief}-${i}-usage.log`);
-  if (who === "vdj") {
+  if (who.startsWith("vdj")) { // vdj-menengah dsb: jalur diambil dari brain.json saat dijalankan
     fs.rmSync(log, { force: true });
     const r = await jalan(["bench/run-build.mjs", `uji-${brief}-${i}`, briefs[brief]], { VDJ_USAGE_LOG: log });
     const j = barisJson(r.out, '{"id"'); if (!j || j.error) return console.error(`build gagal ${who} ${brief} #${i}: ${(r.err || r.out).slice(-800)}`);
