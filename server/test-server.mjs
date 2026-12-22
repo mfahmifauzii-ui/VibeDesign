@@ -223,8 +223,9 @@ assert.ok(systemPrompt(vs, "workspace/p", false, true, "penuh", "vdj").includes(
 // --- tangkapan keadaan punya jatah sendiri; vonis A/B
 { const { capShots } = await import("./vdj.mjs"); const biasa = ["", "a-", "b-"].flatMap((r) => [1280, 390].flatMap((w) => [1, 2, 3].map((i) => `${r}${w}-s${i}.png`)));
   const k = capShots([...biasa, "keadaan-dialog-1280-s1.png", "keadaan-dialog-390-s1.png", "keadaan-kosong-390-s1.png"], 12); assert.ok(k.has("keadaan-dialog-390-s1.png") && k.has("keadaan-kosong-390-s1.png") && k.size === 14, "keadaan tidak boleh tergusur: " + [...k]); }
-{ const { ringkas, vonis } = await import("../bench/ab.mjs"); const mk = (v) => ringkas(v.map((total) => ({ brief: "x", total }))).x;
-  assert.equal(vonis(mk([6, 6.1, 5.9]), mk([7, 7.1, 6.9])), "B lebih baik"); assert.equal(vonis(mk([6, 7, 6.5]), mk([6.6, 7.1, 6.2])), "dalam derau"); assert.equal(vonis(mk([6]), mk([9])), "belum cukup sampel"); }
+{ const { ringkas, vonis, gabung } = await import("../bench/ab.mjs"); const mk = (v) => ringkas(v.map((total) => ({ brief: "x", total }))).x;
+  assert.equal(vonis(mk([6, 6.1, 5.9]), mk([7, 7.1, 6.9])), "B lebih baik"); assert.equal(vonis(mk([6, 7, 6.5]), mk([6.6, 7.1, 6.2])), "dalam derau"); assert.equal(vonis(mk([6]), mk([9])), "belum cukup sampel");
+  assert.equal(gabung({ x: mk([6, 6.1, 5.9]), y: mk([7, 7.1, 6.9]) }, { x: mk([7, 7.1, 6.9]), y: mk([8, 8.1, 7.9]) }).vonis, "B lebih baik"); assert.equal(gabung({ x: mk([6]) }, { x: mk([9]) }).vonis, "belum cukup sampel"); }
 // --- kritikus independen: parsing balasan, ambang, perbaikan
 const reply = ["Bacaan ide: CMS meja redaksi.", "Total: 6.2", "Design: 6 | a.png | x", "Usability: 6 | b.png | y", "Creativity: 6 | c.png | z", "Content: 8 | d.png | w", "Tes cepat: a) ya", "Perbaikan:", "1. [Usability] artikel-390-s1.png: tabel dipotong", "2. [Design] 1280-s1.png: kartu seragam"].join(String.fromCharCode(10));
 const pc = parseCriticReply(reply);
