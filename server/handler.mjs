@@ -788,8 +788,9 @@ export function chatHandler(req, res) {
     res.on("close", () => { killed = true; if (child && child.exitCode === null) child.kill(); });
 
     // Satu putaran `claude -p`; mengembalikan teks akhir. Event dialirkan ke klien apa adanya.
+    let projMode = ""; try { projMode = JSON.parse(fs.readFileSync(path.join(dir, ".vdj", "territory.json"), "utf8")).mode || ""; } catch {} // mode proyek (experience butuh minimal medium)
     const runOnce = (text, fresh = false) => new Promise((resolve) => {
-      const args = ["-p", ...ISOLASI_CLAUDE, "--output-format", "stream-json", "--verbose", "--model", brain.claudeModel, "--effort", brain.effort === "low" && (jalur === "flagship" || tipe === "experience") ? "medium" : brain.effort, "--allowedTools", ...allowedFor(P, dir, grill),
+      const args = ["-p", ...ISOLASI_CLAUDE, "--output-format", "stream-json", "--verbose", "--model", brain.claudeModel, "--effort", brain.effort === "low" && (jalur === "flagship" || tipe === "experience" || (tipe === "auto" && (/portofolio|portfolio|showcase/i.test(prompt) || projMode === "experience"))) ? "medium" : brain.effort, "--allowedTools", ...allowedFor(P, dir, grill),
         "--append-system-prompt", systemPrompt(skills.filter((s) => !off.includes(s.id)).map((s) => s.id), P, grill, fresh ? false : firstBuild, jalur, tipe)];
       if (off.length) args.push("--disallowedTools", ...off.flatMap((id) => [`Skill(${id})`, `Read(.claude/skills/${id}/**)`]));
       baseCost = sessionId && !fresh ? chainCost : 0; if (sessionId && !fresh) args.push("--resume", sessionId); // fresh = sesi baru berkonteks kecil (putaran perbaikan kritikus; menghindari mengirim ulang konteks build yang besar)
