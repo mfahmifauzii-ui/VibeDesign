@@ -1,0 +1,28 @@
+{
+ "label": "sebelum-persuade-3",
+ "target": "/tmp/claude-0/s/298670012120/scratchpad/sebelum/workspace/ab-sebelum-persuade-3-nqkv/landing.html",
+ "shots": 12,
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "costUSD": 0.296,
+ "parsed": {
+  "total": 6.5,
+  "scores": {
+   "design": 6.5,
+   "usability": 6,
+   "creativity": 7,
+   "content": 8
+  },
+  "fixes": [
+   "1. [Usability] 390-s3: lencana altimeter menutupi teks paragraf; pindahkan ke header lengket atau beri ruang bebas di bawah konten.",
+   "2. [Design] 390-s1: \"Kopi Lereng\" menempel ke \"Petani\" dan nav terpotong; sembunyikan tautan di balik menu dan beri jarak pada logo.",
+   "3. [Design] 1280-s3: altimeter menimpa foto sehingga label tak terbaca; beri latar padat atau dorong foto ke kanan rel altimeter.",
+   "4. [Creativity] 1280-s4: split foto/teks kedua mengulang 1280-s3; ubah jadi bentuk lain, misalnya garis waktu sangrai atau foto penuh dengan stempel tanggal yang besar.",
+   "5. [Content] 1280-s5/1280-s6: label \"PINTU\" muncul dua kali; buat tiap angka punya tahap unik dan akhiri di 0 tepat di CTA penutup.",
+   "6. [Creativity] 1280-s6: testimoni dan FAQ terasa template; kaitkan kutipan dengan kebun atau bulan kiriman, dan tampilkan FAQ sebagai akordeon yang terlihat lengkap.",
+   "7. [Usability] 1280-s6: hanya satu pertanyaan FAQ yang terlihat dan tidak ada bukti state interaksi; sertakan keadaan terbuka/tertutup dan alur \"Pilih paket\".",
+   "8. [Design] 1280-s5: barisan centang kecil di bawah harga lemah kontrasnya; naikkan ukurannya atau gabungkan ke dalam kartu."
+  ]
+ },
+ "raw": "Bacaan ide: Ini halaman langganan kopi Kerinci, dibangun di atas satu gagasan: sebuah altimeter di tepi layar yang menghitung turun dari 1.580 mdpl ke \"pintu\" saat pengunjung menggulir, seolah biji kopinya ikut turun dari kebun ke rumah.\n\nTotal: 6.5\n\nDesign: 6.5 | 1280-s1, 1280-s5, 1280-s3, 390-s1 | Serif display yang tebal di atas foto lereng berkabut membuat bingkai pertama kuat (1280-s1). Kartu harga punya hierarki jelas: kartu tengah gelap, sedikit lebih tinggi, dengan label \"PALING DIPILIH\" (1280-s5). Warna krem, hijau tua dan merah ceri konsisten. Cacatnya nyata: di 1280-s3 altimeter menumpuk di atas foto buah, sehingga label \"MDPL\" tak terbaca dan angka 1.047 bertabrakan dengan ceri. Di 390-s1 teks \"Kopi Lereng\" menempel ke \"Petani\" tanpa jarak dan nav terpotong. Pola section foto kiri lalu teks kanan berulang dua kali (1280-s3, 1280-s4).\n\nUsability: 6 | 390-s1, 390-s3, 390-s5 | CTA harga terlihat sejak hero, tiga langkah mudah dipahami, dan di mobile paket \"Rutin\" diletakkan paling atas (390-s5), jadi mobile memang dirancang. Tetapi lencana angka altimeter di mobile menutupi isi paragraf: \"Lo tahu siapa\" tertutup di 390-s3. Header mobile rusak, hanya menampilkan \"Petani\" yang menempel ke logo (390-s1). FAQ hanya terlihat satu pertanyaan (1280-s6), dan tidak ada tangkapan keadaan interaksi, sehingga state lain tidak terbukti.\n\nCreativity: 7 | 1280-s1, 1280-s2, 1280-s4 | Altimeter yang turun dari 1.580 ke 1.314, 781, 515, lalu 249 dengan label KEBUN, SANGRAI, CANGKIR, PINTU adalah gagasan khas yang bisa disebut dalam satu kalimat. Stempel miring \"SANGRAI 14 DES · TIBA 17 DES\" (1280-s4) memberi momen kecil yang diingat. Di luar dua hal itu, susunan halamannya landing SaaS biasa: langkah, fitur, harga, testimoni, FAQ.\n\nContent: 8 | 1280-s3, 1280-s4, 1280-s5 | Copy-nya spesifik untuk subjeknya: \"Pak Sutan, Kayu Aro · Natural, dijemur 18 hari · Kakao, markisa, gula aren\" (1280-s3), \"Satu batch maksimal 12 kg… 5–21 hari setelah sangrai\" (1280-s4), dan takaran \"±17/±34/±68 cangkir\" serta \"Kirim 2× sebulan\" di kartu harga (1280-s5). Nada \"lo/gue\" konsisten. Angka altimeter berlabel \"PINTU\" muncul dua kali (515 dan 249), sehingga logika hitungannya tidak jelas.\n\nTes cepat: a) Ya. Judul serif besar di atas lereng berkabut dengan ceri merah kuat sebagai poster (1280-s1). b) Sebagian. Langkah, split hijau, harga dan kutipan besar berbeda bentuk, tetapi 1280-s3 dan 1280-s4 sama-sama split foto/teks. c) Dirancang: urutan paket diubah dan altimeter jadi lencana. Namun eksekusinya cacat karena lencana menutupi teks dan header mobile rusak (390-s1, 390-s3). d) Yang paling terasa AI/template: urutan section landing standar, foto stok tangan memetik ceri yang terlalu sempurna (1280-s3), dan barisan centang tiga poin di bawah harga (1280-s5). e) Sebagian besar tetap jalan. Yang membuatnya tidak bisa dipindahkan hanyalah altimeter, ketinggian 1.580 dan nama kebun.\n\nPerbaikan:\n1. [Usability] 390-s3: lencana altimeter menutupi teks paragraf; pindahkan ke header lengket atau beri ruang bebas di bawah konten.\n2. [Design] 390-s1: \"Kopi Lereng\" menempel ke \"Petani\" dan nav terpotong; sembunyikan tautan di balik menu dan beri jarak pada logo.\n3. [Design] 1280-s3: altimeter menimpa foto sehingga label tak terbaca; beri latar padat atau dorong foto ke kanan rel altimeter.\n4. [Creativity] 1280-s4: split foto/teks kedua mengulang 1280-s3; ubah jadi bentuk lain, misalnya garis waktu sangrai atau foto penuh dengan stempel tanggal yang besar.\n5. [Content] 1280-s5/1280-s6: label \"PINTU\" muncul dua kali; buat tiap angka punya tahap unik dan akhiri di 0 tepat di CTA penutup.\n6. [Creativity] 1280-s6: testimoni dan FAQ terasa template; kaitkan kutipan dengan kebun atau bulan kiriman, dan tampilkan FAQ sebagai akordeon yang terlihat lengkap.\n7. [Usability] 1280-s6: hanya satu pertanyaan FAQ yang terlihat dan tidak ada bukti state interaksi; sertakan keadaan terbuka/tertutup dan alur \"Pilih paket\".\n8. [Design] 1280-s5: barisan centang kecil di bawah harga lemah kontrasnya; naikkan ukurannya atau gabungkan ke dalam kartu."
+}

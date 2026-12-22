@@ -1,0 +1,74 @@
+[
+ {
+  "brief": "persuade",
+  "i": 1,
+  "id": "ab-sebelum-persuade-1-fd6f",
+  "total": 6.5,
+  "menit": 11.4,
+  "tools": 47
+ },
+ {
+  "brief": "persuade",
+  "i": 2,
+  "id": "ab-sebelum-persuade-2-co52",
+  "total": 6.5,
+  "menit": 13.4,
+  "tools": 33
+ },
+ {
+  "brief": "persuade",
+  "i": 3,
+  "id": "ab-sebelum-persuade-3-nqkv",
+  "total": 6.5,
+  "menit": 12.6,
+  "tools": 54
+ },
+ {
+  "brief": "operate",
+  "i": 1,
+  "id": "ab-sebelum-operate-1-li9a",
+  "total": 6.1,
+  "menit": 14.4,
+  "tools": 66
+ },
+ {
+  "brief": "operate",
+  "i": 2,
+  "id": "ab-sebelum-operate-2-0kaf",
+  "total": 6.6,
+  "menit": 9.1,
+  "tools": 43
+ },
+ {
+  "brief": "operate",
+  "i": 3,
+  "id": "ab-sebelum-operate-3-pinm",
+  "total": 6.3,
+  "menit": 9.3,
+  "tools": 57
+ },
+ {
+  "brief": "experience",
+  "i": 1,
+  "id": "ab-sebelum-experience-1-4vwh",
+  "total": 6.6,
+  "menit": 7.3,
+  "tools": 45
+ },
+ {
+  "brief": "experience",
+  "i": 2,
+  "id": "ab-sebelum-experience-2-emd2",
+  "total": 6.6,
+  "menit": 8.6,
+  "tools": 45
+ },
+ {
+  "brief": "experience",
+  "i": 3,
+  "id": "ab-sebelum-experience-3-lyt4",
+  "total": 5.7,
+  "menit": 11,
+  "tools": 41
+ }
+]

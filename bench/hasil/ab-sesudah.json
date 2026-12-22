@@ -6,5 +6,69 @@
   "total": 6.5,
   "menit": 10.7,
   "tools": 44
+ },
+ {
+  "brief": "persuade",
+  "i": 2,
+  "id": "ab-sesudah-persuade-2-k3j0",
+  "total": 6.5,
+  "menit": 11.2,
+  "tools": 45
+ },
+ {
+  "brief": "persuade",
+  "i": 1,
+  "id": "ab-sesudah-persuade-1-9d5k",
+  "total": 6.8,
+  "menit": 12.2,
+  "tools": 47
+ },
+ {
+  "brief": "persuade",
+  "i": 3,
+  "id": "ab-sesudah-persuade-3-rc6c",
+  "total": 6.7,
+  "menit": 7,
+  "tools": 39
+ },
+ {
+  "brief": "operate",
+  "i": 2,
+  "id": "ab-sesudah-operate-2-7xr9",
+  "total": 6.4,
+  "menit": 18.1,
+  "tools": 70
+ },
+ {
+  "brief": "operate",
+  "i": 3,
+  "id": "ab-sesudah-operate-3-5lq3",
+  "total": 6.7,
+  "menit": 21.5,
+  "tools": 79
+ },
+ {
+  "brief": "experience",
+  "i": 1,
+  "id": "ab-sesudah-experience-1-wi03",
+  "total": 6.6,
+  "menit": 9.7,
+  "tools": 52
+ },
+ {
+  "brief": "experience",
+  "i": 2,
+  "id": "ab-sesudah-experience-2-c4b2",
+  "total": 6.4,
+  "menit": 17.3,
+  "tools": 81
+ },
+ {
+  "brief": "experience",
+  "i": 3,
+  "id": "ab-sesudah-experience-3-ur4a",
+  "total": 6.6,
+  "menit": 23,
+  "tools": 84
  }
 ]

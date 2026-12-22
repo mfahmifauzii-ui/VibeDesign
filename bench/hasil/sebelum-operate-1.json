@@ -1,0 +1,28 @@
+{
+ "label": "sebelum-operate-1",
+ "target": "/tmp/claude-0/s/298670012120/scratchpad/sebelum/workspace/ab-sebelum-operate-1-li9a/landing.html",
+ "shots": 14,
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "costUSD": 0.308,
+ "parsed": {
+  "total": 6.1,
+  "scores": {
+   "design": 6,
+   "usability": 6,
+   "creativity": 6,
+   "content": 8
+  },
+  "fixes": [
+   "1. [Usability] 390-s1.png: tab \"Terjadwal\" terpotong dan \"Terbit\" tidak terlihat. Jadikan tab bisa digeser dengan tanda gradasi di tepi, atau ringkas jadi menu pilihan status.",
+   "2. [Usability] jadwal-390-s1.png: baris \"Menunggu jadwal\" tertutup navigasi bawah. Tambahkan padding bawah setinggi navigasi.",
+   "3. [Design] 1280-s1.png: setengah bawah layar kosong. Isi dengan antrean berikutnya atau ringkasan hari ini, atau buat panel detail setinggi layar.",
+   "4. [Design] penulis-1280-s1.png: header \"NASKAH\" berbeda gaya dan garis kolom pertama putus. Samakan tipografi header dan perbaiki border baris.",
+   "5. [Usability] editor-1280-s1.png: judul terpotong di kolom input. Ganti dengan textarea yang tingginya menyesuaikan isi.",
+   "6. [Design] penulis-390-s1.png: label \"4 AKTIF\" pecah dua baris. Cegah pemenggalan dan pindahkan label ke bawah judul.",
+   "7. [Usability] keadaan-dialog-390-s1.png: latar dialog tidak diredupkan dan tombol \"Naskah baru\" tidak ada di header mobile. Tambahkan overlay gelap dan tombol tambah yang mengambang (FAB).",
+   "8. [Creativity] jadwal-1280-s1.png: kalender masih generik. Bawa gaya stempel atau metafora halaman koran ke slot terbit supaya momen khasnya muncul di lebih dari satu layar."
+  ]
+ },
+ "raw": "Bacaan ide: Ini CMS redaksi untuk berita warga desa (\"Suara Kampung\"). Antrean naskah dibaca seperti meja redaksi koran: judul serif, label status bergaya cap stempel, dan daftar periksa fakta di samping setiap naskah.\n\nTotal: 6.1\n\nDesign: 6 | 1280-s1.png, penulis-1280-s1.png, penulis-390-s1.png | Paletnya kertas krem dengan biru tinta, judulnya serif, dan panel detail gelap yang kontras membuat hierarki bagian pembuka jelas. Kekurangannya: di desktop setengah bawah layar kosong (1280-s1, jadwal-1280-s1, penulis-1280-s1). Header kolom \"NASKAH\" di penulis-1280 memakai serif besar, beda sendiri dari header kolom lain yang sans kecil. Garis bawah kolom pertama tabel putus di baris Dedi/Bu Ratmi. Label \"4 AKTIF\" di penulis-390 pecah jadi dua baris.\n\nUsability: 6 | 390-s1.png, jadwal-390-s1.png, editor-390-s1.png | Ada navigasi bawah di mobile, detail naskah punya tombol \"← Kembali ke daftar\", dialog \"Naskah baru\" bisa dipakai, dan tombol simpan menempel di bawah layar editor. Masalahnya: tab \"Terjadwal\" terpotong di tepi kanan dan tab \"Terbit\" tidak terlihat sama sekali (390-s1). Judul \"Jembatan Kali Gede Diperbaiki\" tertutup navigasi bawah (jadwal-390-s1). Isi kolom judul terpotong (editor-1280-s1, editor-390-s1). Tombol \"Naskah baru\" hilang di mobile. Pada keadaan-dialog-390, latar di belakang dialog hampir tidak diredupkan.\n\nCreativity: 6 | 1280-s1.png, editor-1280-s1.png, jadwal-1280-s1.png | Momen khasnya adalah daftar periksa fakta redaksi (\"Konfirmasi angka biaya belum ada\" dengan garis bawah bergelombang seperti tanda koreksi), ditambah label bergaya cap stempel yang sedikit miring. Ritme dari antrean ke sunting ke jadwal masuk akal. Selebihnya pola dashboard umum: sidebar, tab, tabel.\n\nContent: 8 | teks-terlihat.txt, penulis-1280-s1.png, jadwal-1280-s1.png | Copy-nya spesifik dan masuk akal untuk berita desa: \"Jembatan Kali Gede… kas RT\", \"Ketua RT 03\", \"Jadwal Ronda Malam\", \"412 pembaca\". Keadaan kosongnya juga ditulis kontekstual: \"Belum ada naskah berstatus ini. Penulis warga mengirim lewat formulir kontributor.\" Tidak ada lorem atau placeholder.\n\nTes cepat: a) Cukup kuat. Panel gelap berjudul serif besar di 1280-s1 terbaca sebagai poster, tapi separuh bawah layarnya kosong. b) Sebagian besar ya: daftar dengan detail, formulir dengan pratinjau, kalender, dan tabel. Pola tombol header-nya saja yang selalu sama. c) Sebagian dirancang: tabel berubah jadi kartu, kalender jadi daftar vertikal, ada navigasi bawah. Tapi tab terpotong dan konten tertutup navigasi. d) Yang paling terasa template adalah kerangka sidebar, tab berangka, dan tombol ganda di header yang identik di semua layar (1280-s1, jadwal-1280-s1, penulis-1280-s1). e) Sebagian besar tetap jalan. Yang membedakan hanya konten kampung dan daftar periksa fakta; tata letaknya tidak.\n\nPerbaikan:\n1. [Usability] 390-s1.png: tab \"Terjadwal\" terpotong dan \"Terbit\" tidak terlihat. Jadikan tab bisa digeser dengan tanda gradasi di tepi, atau ringkas jadi menu pilihan status.\n2. [Usability] jadwal-390-s1.png: baris \"Menunggu jadwal\" tertutup navigasi bawah. Tambahkan padding bawah setinggi navigasi.\n3. [Design] 1280-s1.png: setengah bawah layar kosong. Isi dengan antrean berikutnya atau ringkasan hari ini, atau buat panel detail setinggi layar.\n4. [Design] penulis-1280-s1.png: header \"NASKAH\" berbeda gaya dan garis kolom pertama putus. Samakan tipografi header dan perbaiki border baris.\n5. [Usability] editor-1280-s1.png: judul terpotong di kolom input. Ganti dengan textarea yang tingginya menyesuaikan isi.\n6. [Design] penulis-390-s1.png: label \"4 AKTIF\" pecah dua baris. Cegah pemenggalan dan pindahkan label ke bawah judul.\n7. [Usability] keadaan-dialog-390-s1.png: latar dialog tidak diredupkan dan tombol \"Naskah baru\" tidak ada di header mobile. Tambahkan overlay gelap dan tombol tambah yang mengambang (FAB).\n8. [Creativity] jadwal-1280-s1.png: kalender masih generik. Bawa gaya stempel atau metafora halaman koran ke slot terbit supaya momen khasnya muncul di lebih dari satu layar."
+}

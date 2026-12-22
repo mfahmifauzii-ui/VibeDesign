@@ -64,7 +64,7 @@ Cara menekan (belum dikerjakan, lihat backlog): jalur `menengah` (tanpa kritikus
 
 ## 8. Belum teruji / backlog (berurutan)
 
-1. Ukur dengan `node bench/ab.mjs` (3 sampel per brief) apakah catatan pola, tangkapan keadaan, UI.sheet, dan ambang 7,2 menaikkan skor. Belum diukur.
+1. Perbaikan bagian 14 sudah diukur dan belum terbukti menaikkan skor (hasil di bagian 15). Belum dipisah mana yang menambah biaya; dugaan terkuat ambang 7,2 (lebih banyak putaran perbaikan).
 2. Biaya putaran perbaikan kritikus (lebih sering terpicu sejak ambang 7,2; kira-kira n=1 lama US$1,4-1,6 lewat resume, sesi baru belum diukur).
 3. Lingkaran luar: ubah temuan kritikus berulang menjadi usulan perubahan skill (`.jury/kalibrasi.csv`).
 4. Operate: beranda desktop bisa masih terasa dasbor umum; pil status tiga warna menambah derau; halaman sekunder cenderung generik.
@@ -114,3 +114,14 @@ Cara menekan (belum dikerjakan, lihat backlog): jalur `menengah` (tanpa kritikus
 - Ambang kritikus jalur penuh 6,5 -> 7,2.
 - `bench/ab.mjs`: A/B beberapa sampel dengan vonis "dalam derau / lebih baik".
 - Dibuang: sisa motor lama di server (prompt perbaikan masih menyuruh `scan.py`, mode grill menyebut skrip dk), arsip vdj v2, dokumen dan tangkapan lama.
+
+## 15. Hasil A/B perbaikan bagian 14 (2026-12-22)
+3 brief x 3 sampel, jalur penuh, juri buta yang sama (`bench/hasil/ab-*.json`).
+
+| Brief | Sebelum (rerata, sd) | Sesudah (rerata, sd) | Vonis |
+|---|---|---|---|
+| persuade | 6,50 (0) | 6,67 (0,15) | dalam derau |
+| operate | 6,33 (0,25) | 6,53 (0,15) | dalam derau |
+| experience | 6,30 (0,52) | 6,53 (0,12) | dalam derau |
+
+Gabungan +0,20 (SE 0,12): **dalam derau**, belum terbukti. Biaya build (termasuk kritikus server) US$6,81 -> US$9,48 per 9 build (+39%), waktu rerata 10,8 -> 14,5 menit. Batasan: n=3, satu model juri.

@@ -1,0 +1,28 @@
+{
+ "label": "sesudah-persuade-2",
+ "target": "/tmp/claude-0/s/298670012120/scratchpad/sesudah/workspace/ab-sesudah-persuade-2-k3j0/landing.html",
+ "shots": 12,
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "costUSD": 0.285,
+ "parsed": {
+  "total": 6.5,
+  "scores": {
+   "design": 7,
+   "usability": 6,
+   "creativity": 6,
+   "content": 8
+  },
+  "fixes": [
+   "1. [Design] 1280-s3.png: foto tangan sepanjang layar dengan kolom kanan kosong. Pendekkan fotonya atau buat sticky, lalu isi kolom kanan dengan visual ketinggian 0 (peta rute atau kemasan).",
+   "2. [Usability] 390-s3.png: foto ceri lebih tinggi dari layar dan menunda isi. Batasi sekitar 50vh, rasio 4:3.",
+   "3. [Creativity] 390-s4.png: gagasan turun lereng hilang di mobile. Tambahkan garis profil ketinggian vertikal atau jorokan bertahap di sisi kiri.",
+   "4. [Usability] 390-s1.png: navigasi mobile hanya \"Paket\". Sediakan menu ringkas berisi Asal kopi dan Tanya jawab.",
+   "5. [Design] 1280-s1.png: kartu \"Kiriman Januari\" terpotong di bawah bingkai. Naikkan agar utuh dalam viewport pertama.",
+   "6. [Design] 390-s2.png: \"1.200–1.600\" patah dua baris. Kecilkan ukurannya atau tumpuk label di bawah angka.",
+   "7. [Content] 1280-s6.png: testimoni \"(karangan)\". Ganti dengan kutipan pelanggan nyata atau hapus.",
+   "8. [Creativity] 1280-s4.png: kartu harga dan eyebrow terlalu template. Kaitkan harga dengan jumlah cangkir atau ketinggian lot supaya ada momen khas kedua."
+  ]
+ },
+ "raw": "Bacaan ide: Langganan kopi Kerinci yang menceritakan perjalanan biji sebagai turunnya ketinggian, dari 1.480 mdpl ke 0 di dapur pembeli.\nTotal: 6.5\nDesign: 7 | 1280-s1.png, 1280-s5.png, 1280-s3.png | Bingkai pembuka kuat: serif display besar dengan angka \"1.480\" berwarna salem, gambar terasering di kanan, palet hijau tua/krem/merah bata yang konsisten. Kartu \"Rutin\" berwarna krem dan dinaikkan, jadi hierarki harganya jelas. Ada cacat: di 1280-s3 foto tangan setinggi satu layar berdiri di samping ruang krem yang kosong setelah langkah \"0\", dan foto-fotonya terlihat seperti hasil generator (tangan dan ceri buram, \"terlalu sempurna\").\nUsability: 6 | 390-s1.png, 390-s5.png, 390-s3.png | Mobile sudah disesuaikan: CTA selebar layar, chip gilingan membungkus ke baris baru, dan kartu \"Rutin\" pindah ke urutan pertama. Tapi di mobile navigasi tinggal \"Paket\" tanpa menu. Foto ceri memakan sekitar 1,3 layar penuh (390-s3) sebelum isi tahapan, dan \"1.200–1.600\" patah jadi dua baris (390-s2). Di 1280 kartu \"Kiriman Januari\" terpotong di tepi bawah bingkai pertama. Tidak ada tangkapan setelah interaksi (form, galat, keadaan pemilihan).\nCreativity: 6 | 1280-s2.png, 390-s4.png, 1280-s5.png | Satu gagasan khas: label MDPL 1.480 → 1.100 → 820 → 0, dengan baris yang menjorok bertahap seperti turun lereng. Momen ini hanya terasa di desktop. Di mobile, jorokan itu hilang dan tinggal daftar biasa. Bagian lainnya (tiga kartu harga, FAQ akordeon, testimoni) pola umum.\nContent: 8 | teks-terlihat.txt, 1280-s5.png, 1280-s6.png | Copy-nya spesifik: 38 petani, mesin drum 5 kg, sangrai Senin dan Kamis, batas jeda tanggal 3, kirim tanggal 5. Tabel lot memuat Petani (Pak Rahmat), Proses, Sangrai 6 Januari, dan Catatan. Suara \"lo/gue\" konsisten. Minusnya, testimoni ditandai \"(karangan)\", jadi terbaca sebagai placeholder.\nTes cepat: a) Ya. Judul serif dengan angka ketinggian ditambah foto terasering sudah bisa jadi poster, walau kartu Januari terpotong di bawah. b) Sebagian besar ya (strip statistik, tahapan, kartu harga gelap, split lot, FAQ). Hanya pola eyebrow \"garis + kapital kecil\" yang diulang di setiap section. c) Dirancang: urutan kartu diubah dan CTA dibuat penuh. Tapi gagasan turunnya ketinggian dan proporsi foto hanya menyusut. d) Yang paling terasa buatan AI ada di 1280-s3.png/390-s3.png: foto tangan memegang ceri yang tampak hasil generator, ditambah eyebrow garis-kapital yang berulang. e) Sebagian besar tetap jalan, karena kekhasannya ada di data (Kerinci, MDPL, nama lot) dan bukan di bentuk visual.\nPerbaikan:\n1. [Design] 1280-s3.png: foto tangan sepanjang layar dengan kolom kanan kosong. Pendekkan fotonya atau buat sticky, lalu isi kolom kanan dengan visual ketinggian 0 (peta rute atau kemasan).\n2. [Usability] 390-s3.png: foto ceri lebih tinggi dari layar dan menunda isi. Batasi sekitar 50vh, rasio 4:3.\n3. [Creativity] 390-s4.png: gagasan turun lereng hilang di mobile. Tambahkan garis profil ketinggian vertikal atau jorokan bertahap di sisi kiri.\n4. [Usability] 390-s1.png: navigasi mobile hanya \"Paket\". Sediakan menu ringkas berisi Asal kopi dan Tanya jawab.\n5. [Design] 1280-s1.png: kartu \"Kiriman Januari\" terpotong di bawah bingkai. Naikkan agar utuh dalam viewport pertama.\n6. [Design] 390-s2.png: \"1.200–1.600\" patah dua baris. Kecilkan ukurannya atau tumpuk label di bawah angka.\n7. [Content] 1280-s6.png: testimoni \"(karangan)\". Ganti dengan kutipan pelanggan nyata atau hapus.\n8. [Creativity] 1280-s4.png: kartu harga dan eyebrow terlalu template. Kaitkan harga dengan jumlah cangkir atau ketinggian lot supaya ada momen khas kedua."
+}
