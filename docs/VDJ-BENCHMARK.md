@@ -43,6 +43,14 @@ Penyebab biaya sisa: ~60 putaran alat yang masing-masing mengirim ulang konteks 
 Temuan dari 62 panggilan build 3: hanya 28 putaran model (panggilan sudah digabung); konteks tetap awal 38 rb token x 28 putaran = 55% token masuk; output ~US$0,44 dari US$0,80 build, sebagian besar thinking dan satu Write halaman 25 KB; brain tidak membaca referensi skill sama sekali (hanya SKILL.md lewat `Skill`); tiga putaran terbuang menulis `style.txt` lewat Bash.
 Catatan: n=1, dua perubahan (effort low, isolasi) diuji bersamaan, halaman build 4 lebih pendek (15 KB vs 26,5 KB); selisih skor 7,4 vs 7,6 masih derau. Bug yang ditemukan lewat benchmark: klip `--scale` memakai y=0 (bukan posisi scroll) dan `assets.mjs` gagal 401 karena fetch Node tidak memakai proxy cloud.
 
+### Effort low pada CMS dan portofolio (2026-12-22, n=1 per baris, jalur penuh)
+| Brief | Biaya tercatat | Biaya terkoreksi | Token masuk / keluar (build) | Alat / waktu | Skor kritikus | Pembanding lama |
+|---|---|---|---|---|---|---|
+| operate (CMS Suara Kampung) | US$1,69 (3 sesi) | **US$0,94** (build 0,75 + perbaikan gerbang 0,03 + kritikus 0,16) | 1,28 jt / 30,2 rb | 60 / 7,3 mnt | 7,2 | US$1,45 (build 1,09 + kritikus 0,36), kritikus 7,1 |
+| experience (portofolio Studio Lorong) | US$0,59 | **US$0,59** (build 0,49 + kritikus 0,10) | 1,11 jt / 16,2 rb | 42 / 9,6 mnt | 6,9 | US$0,95, juri buta tidak sebanding |
+
+Bug pencatatan biaya yang ditemukan di sini: `total_cost_usd` pada sesi `--resume` bersifat kumulatif (uji: 0,0395 lalu 0,0419 untuk dua pesan 4 token), sedangkan `recordUsage` menjumlahkannya utuh, jadi setiap putaran perbaikan lewat resume tercatat berisi seluruh biaya build lagi. Sudah diperbaiki di `server/handler.mjs` (yang dicatat hanya selisihnya; `cost` disimpan di `session.json`). Angka biaya lama yang memakai resume (build CMS lama, "US$1,4 sampai 1,6 per putaran perbaikan", run 1 di tabel atas) kemungkinan terlalu tinggi; baris baru di atas dikoreksi manual. Putaran perbaikan CMS ini dipicu gerbang (kerangka pola beranda operate tidak disalin), bukan kritikus.
+
 ## Cara mengulang
 ```
 node bench/arena.mjs <persuade|operate|experience> <baseline|uupm|impeccable|awwwards>
@@ -54,4 +62,5 @@ node bench/run-judges.mjs                                           # edit dafta
 1. Ulangi dengan 3 sampel per sel dan 2 juri agar derau terukur.
 2. Samakan bukti operate (tangkap semua tab/view pembanding).
 3. Ukur biaya putaran perbaikan sesi baru. (Kritikus effort low sudah dipakai di luar flagship; skor stabil di dua build.)
-4. Ulangi build effort low pada CMS dan portofolio, 3 sampel, untuk memastikan skor tidak turun.
+4. Effort low sudah diuji 1 sampel di CMS (7,2) dan portofolio (6,9); ulangi 3 sampel untuk memastikan skor tidak turun (portofolio 6,9 terendah dari semua uji low).
+5. Pastikan brain menyalin kerangka `kit/cms/pola/<id>.html` pada build pertama (putaran gerbang CMS ini terbuang karena itu).

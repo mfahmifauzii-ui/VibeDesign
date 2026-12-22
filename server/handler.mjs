@@ -774,8 +774,8 @@ export function chatHandler(req, res) {
     const stamp = () => Math.max(fs.existsSync(landing) ? fs.statSync(landing).mtimeMs : 0, motor === "vdj" && fs.existsSync(appPkg) ? newestMtime(appRoot(dir)) : 0);
     const firstBuild = !hasDeliverable();
     const mtimeBefore = stamp();
-    let sessionId = null;
-    if (!reset) { try { const sid = JSON.parse(fs.readFileSync(SESSION_FILE, "utf8")).sessionId; if (UUID_RE.test(sid)) sessionId = sid; } catch {} }
+    let sessionId = null, chainCost = 0, baseCost = 0; // total_cost_usd pada sesi yang di-resume bersifat KUMULATIF: yang dicatat hanya selisihnya
+    if (!reset) { try { const sid = JSON.parse(fs.readFileSync(SESSION_FILE, "utf8")).sessionId; if (UUID_RE.test(sid)) { sessionId = sid; chainCost = Number(JSON.parse(fs.readFileSync(SESSION_FILE, "utf8")).cost) || 0; } } catch {} }
     const all = listSkills(); const skills = all.filter((s) => s.on);
     const off = all.filter((s) => !s.on || s.id.startsWith("dk-")).map((s) => s.id); // skill dk-* lama yang masih terpasang di mesin pengguna tidak dipakai
     const jalur = JALURS.includes(brain.jalur) ? brain.jalur : "penuh";
@@ -792,14 +792,14 @@ export function chatHandler(req, res) {
       const args = ["-p", ...ISOLASI_CLAUDE, "--output-format", "stream-json", "--verbose", "--model", brain.claudeModel, "--effort", jalur === "flagship" && brain.effort === "low" ? "medium" : brain.effort, "--allowedTools", ...allowedFor(P, dir, grill),
         "--append-system-prompt", systemPrompt(skills.filter((s) => !off.includes(s.id)).map((s) => s.id), P, grill, fresh ? false : firstBuild, jalur, tipe)];
       if (off.length) args.push("--disallowedTools", ...off.flatMap((id) => [`Skill(${id})`, `Read(.claude/skills/${id}/**)`]));
-      if (sessionId && !fresh) args.push("--resume", sessionId); // fresh = sesi baru berkonteks kecil (putaran perbaikan kritikus; menghindari mengirim ulang konteks build yang besar)
+      baseCost = sessionId && !fresh ? chainCost : 0; if (sessionId && !fresh) args.push("--resume", sessionId); // fresh = sesi baru berkonteks kecil (putaran perbaikan kritikus; menghindari mengirim ulang konteks build yang besar)
       child = spawn(claudeBin(), args, { cwd: process.cwd(), env: cleanEnv(), stdio: ["pipe", "pipe", "pipe"], windowsHide: true });
       const kill = setTimeout(() => child.kill(), (jalur === "flagship" ? 30 : 15) * 60 * 1000);
       child.stdin.end(text);
       let buf = "", errText = "", finished = false, result = { text: "", isError: false };
       const handle = (raw) => {
         let ev; try { ev = JSON.parse(raw); } catch { return; }
-        if (ev.type === "system" && ev.session_id && UUID_RE.test(ev.session_id)) { sessionId = ev.session_id; fs.writeFileSync(SESSION_FILE, JSON.stringify({ sessionId })); }
+        if (ev.type === "system" && ev.session_id && UUID_RE.test(ev.session_id)) { sessionId = ev.session_id; fs.writeFileSync(SESSION_FILE, JSON.stringify({ sessionId, cost: baseCost })); }
         else if (ev.type === "assistant") {
           for (const b of ev.message?.content || []) {
             if (b.type === "thinking" && b.thinking) line({ t: "think", text: b.thinking });
@@ -813,7 +813,8 @@ export function chatHandler(req, res) {
         } else if (ev.type === "result") {
           finished = true;
           const u = ev.usage || {};
-          recordUsage("claude", brain.claudeModel, { input: (u.input_tokens || 0) + (u.cache_creation_input_tokens || 0) + (u.cache_read_input_tokens || 0), output: u.output_tokens || 0, cost: ev.total_cost_usd || 0 });
+          recordUsage("claude", brain.claudeModel, { input: (u.input_tokens || 0) + (u.cache_creation_input_tokens || 0) + (u.cache_read_input_tokens || 0), output: u.output_tokens || 0, cost: Math.max(0, (ev.total_cost_usd || 0) - baseCost) });
+          chainCost = ev.total_cost_usd || 0; try { if (sessionId) fs.writeFileSync(SESSION_FILE, JSON.stringify({ sessionId, cost: chainCost })); } catch {}
           result = { text: /not logged in|\/login/i.test(ev.result || "") ? "Claude CLI belum login. Jalankan `claude auth login` di terminal, lalu kirim ulang prompt." : (ev.result || ""), isError: !!ev.is_error };
         }
       };
