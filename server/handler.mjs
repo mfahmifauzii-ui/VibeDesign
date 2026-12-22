@@ -315,7 +315,7 @@ const ISOLASI_CLAUDE = ["--setting-sources", "project,local", "--strict-mcp-conf
 const JALURS = ["penuh", "menengah", "flagship"];
 const DEFAULT_BRAIN = { claudeModel: "claude-sonnet-5-5", effort: "low", jalur: "penuh" }; // low terukur ~29% lebih murah dengan skor kritikus setara (docs/VDJ-BENCHMARK.md); flagship memakai minimal medium
 const readJson = (f, d) => { try { return { ...d, ...JSON.parse(fs.readFileSync(f, "utf8")) }; } catch { return { ...d }; } };
-const loadBrain = () => readJson(BRAIN_FILE, DEFAULT_BRAIN);
+const loadBrain = () => { const b = readJson(BRAIN_FILE, DEFAULT_BRAIN); if (EFFORTS.includes(process.env.VDJ_EFFORT)) b.effort = process.env.VDJ_EFFORT; return b; }; // VDJ_EFFORT: penimpa per proses (benchmark paralel)
 function brainView() {
   const b = loadBrain();
   return { effort: b.effort, claudeModel: b.claudeModel, model: b.claudeModel, efforts: EFFORTS, jalur: JALURS.includes(b.jalur) ? b.jalur : "penuh", jalurs: JALURS };
