@@ -310,6 +310,8 @@ function zipDir(root) {
 const BRAIN_FILE = path.join(WORKSPACE, ".harness", "brain.json");
 const EFFORTS = ["low", "medium", "high", "xhigh", "max"];
 const MODEL_RE = /^[\w.:-]{1,80}$/;
+// Brain/kritikus hanya memuat pengaturan proyek: tanpa skill, plugin, hook, dan MCP tingkat pengguna (~9 ribu token konteks tetap per putaran; terukur 32,4k -> 23,4k).
+const ISOLASI_CLAUDE = ["--setting-sources", "project,local", "--strict-mcp-config"];
 const JALURS = ["penuh", "menengah", "flagship"];
 const DEFAULT_BRAIN = { claudeModel: "claude-sonnet-5-5", effort: "medium", jalur: "penuh" };
 const readJson = (f, d) => { try { return { ...d, ...JSON.parse(fs.readFileSync(f, "utf8")) }; } catch { return { ...d }; } };
@@ -617,7 +619,7 @@ function parseFeedbackReply(result) {
 // Satu panggilan claude -p untuk kritikus independen: folder kerja = folder bukti sementara (di luar repo), hanya alat baca, tanpa konteks desain.
 function runCriticClaude(stage, brain, jalur) {
   return new Promise((resolve) => {
-    const args = ["-p", "--output-format", "json", "--model", brain.claudeModel, "--effort", jalur === "flagship" ? "medium" : "low", "--allowedTools", "Read", "Glob"];
+    const args = ["-p", ...ISOLASI_CLAUDE, "--output-format", "json", "--model", brain.claudeModel, "--effort", jalur === "flagship" ? "medium" : "low", "--allowedTools", "Read", "Glob"];
     const c = spawn(claudeBin(), args, { cwd: stage, env: cleanEnv(), stdio: ["pipe", "pipe", "pipe"], windowsHide: true });
     const kill = setTimeout(() => c.kill(), 8 * 60 * 1000);
     let out = "";
@@ -658,7 +660,7 @@ function learnFromApproval(project) {
   const brain = loadBrain();
   busy = true;
   return new Promise((resolve, reject) => {
-    const args = ["-p", "--output-format", "json", "--model", brain.claudeModel, "--effort", "low", "--allowedTools", "Read", "Glob", "Grep"];
+    const args = ["-p", ...ISOLASI_CLAUDE, "--output-format", "json", "--model", brain.claudeModel, "--effort", "low", "--allowedTools", "Read", "Glob", "Grep"];
     const c = spawn(claudeBin(), args, { cwd: process.cwd(), env: cleanEnv(), stdio: ["pipe", "pipe", "pipe"], windowsHide: true });
     const kill = setTimeout(() => c.kill(), 5 * 60 * 1000);
     let out = "";
@@ -787,7 +789,7 @@ export function chatHandler(req, res) {
 
     // Satu putaran `claude -p`; mengembalikan teks akhir. Event dialirkan ke klien apa adanya.
     const runOnce = (text, fresh = false) => new Promise((resolve) => {
-      const args = ["-p", "--output-format", "stream-json", "--verbose", "--model", brain.claudeModel, "--effort", brain.effort, "--allowedTools", ...allowedFor(P, dir, grill),
+      const args = ["-p", ...ISOLASI_CLAUDE, "--output-format", "stream-json", "--verbose", "--model", brain.claudeModel, "--effort", brain.effort, "--allowedTools", ...allowedFor(P, dir, grill),
         "--append-system-prompt", systemPrompt(skills.filter((s) => !off.includes(s.id)).map((s) => s.id), P, grill, fresh ? false : firstBuild, jalur, tipe)];
       if (off.length) args.push("--disallowedTools", ...off.flatMap((id) => [`Skill(${id})`, `Read(.claude/skills/${id}/**)`]));
       if (sessionId && !fresh) args.push("--resume", sessionId); // fresh = sesi baru berkonteks kecil (putaran perbaikan kritikus; menghindari mengirim ulang konteks build yang besar)
