@@ -63,7 +63,7 @@ assert.notEqual(pg1.projects[0].id, pg3.projects[0].id);
 assert.equal((await act("projects.get", { id: other.id })).data.name, "Lain");
 // --- brain (hanya Claude)
 const bg = (await act("brain.get")).data;
-assert.equal(bg.model, "claude-sonnet-5-5"); assert.equal(bg.effort, "medium"); assert.equal(bg.provider, undefined, "provider lain masih ada");
+assert.equal(bg.model, "claude-sonnet-5-5"); assert.equal(bg.effort, "low"); assert.equal(bg.provider, undefined, "provider lain masih ada");
 assert.equal((await act("brain.set", { effort: "high", model: "claude-opus-5-5" })).data.model, "claude-opus-5-5");
 assert.match((await act("brain.set", { effort: "ultra" })).error, /Effort/);
 assert.match((await act("brain.set", { model: "model dengan spasi" })).error, /tidak valid/);
