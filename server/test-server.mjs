@@ -213,6 +213,7 @@ fs.mkdirSync(path.join(vd, "app", "dist"), { recursive: true }); fs.writeFileSyn
 assert.equal(vdjTarget("workspace/vproj", vd), "workspace/vproj/app/dist", "proyek app harus diperiksa lewat app/dist");
 assert.ok(systemPrompt(vs, "workspace/p", false, true, "penuh", "vdj").includes("app/dist") && systemPrompt(vs, "workspace/p", false, true, "penuh", "vdj").includes("jangan membuat landing.html tiruan"));
 
+{ const { spawnSync } = await import("node:child_process"); const r = spawnSync(process.execPath, [".claude/skills/vdj/scripts/ref.mjs", "--lint"], { encoding: "utf8" }); assert.equal(r.status, 0, "tautan referensi skill harus utuh: " + r.stdout); }
 // --- kritikus independen: parsing balasan, ambang, perbaikan
 const reply = ["Bacaan ide: CMS meja redaksi.", "Total: 6.2", "Design: 6 | a.png | x", "Usability: 6 | b.png | y", "Creativity: 6 | c.png | z", "Content: 8 | d.png | w", "Tes cepat: a) ya", "Perbaikan:", "1. [Usability] artikel-390-s1.png: tabel dipotong", "2. [Design] 1280-s1.png: kartu seragam"].join(String.fromCharCode(10));
 const pc = parseCriticReply(reply);
