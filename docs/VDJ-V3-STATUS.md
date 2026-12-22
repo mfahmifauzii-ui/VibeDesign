@@ -6,7 +6,7 @@ Dokumen ini ringkasan agar konteks tidak hilang. Riset dan alasan keputusan ada 
 
 Skill untuk membuat **mockup klien** (website, landing, portofolio, web app, CMS, dashboard, layar mobile 390px) yang terlihat dibuat manusia, bukan AI. Gambar AI dan nama/angka karangan yang masuk akal diperbolehkan. Bukan situs produksi.
 
-Jalur default sejak 22 Des 2026: `menengah` (dasarnya baru 1 build landing: 6,45 vs 6,50, US$0,44 vs 0,72, 4,4 vs 9,8 menit; belum diukur di CMS dan portofolio). `penuh`/`flagship` untuk kerjaan yang butuh kritikus. `lint.mjs` memberi WARN pola "buatan AI" (faq-akordeon, langkah-bernomor, font-pasaran, gelap-penuh, garis-aksen); dampaknya ke skor belum diukur.
+Jalur default sejak 22 Des 2026: `menengah` (uji 9 build: skor 6,09 vs 6,14, tanda AI 9,4 vs 14,1, US$0,51 vs 0,76, 5,7 vs 9,5 menit; docs/VDJ-BENCHMARK.md). `penuh`/`flagship` untuk kerjaan yang butuh kritikus. `lint.mjs` memberi WARN pola "buatan AI" (faq-akordeon, langkah-bernomor, font-pasaran, gelap-penuh, garis-aksen); dampak terpisahnya ke skor belum diukur. Undian `font.mjs pair` tidak menawarkan font pasaran.
 
 ## 2. Struktur
 

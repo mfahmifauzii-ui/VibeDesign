@@ -1735,5 +1735,346 @@
    "pola": []
   },
   "file": "/tmp/vdj-arena/experience/unslop-3/index.html"
+ },
+ {
+  "who": "vdj-menengah",
+  "brief": "persuade",
+  "i": 1,
+  "biaya": 0.414,
+  "menit": 3.7,
+  "juri": {
+   "claude-opus-5-5": {
+    "total": 6.1,
+    "scores": {
+     "design": 6,
+     "usability": 6,
+     "creativity": 6,
+     "content": 7
+    },
+    "shots": 12,
+    "cost": 0.214
+   },
+   "claude-sonnet-5-6": {
+    "total": 6.1,
+    "scores": {
+     "design": 6,
+     "usability": 6,
+     "creativity": 6,
+     "content": 7
+    },
+    "shots": 12,
+    "cost": 0.106
+   }
+  },
+  "slop": {
+   "skor": 29,
+   "pola": [
+    "hero_font_mix",
+    "accent_stripe",
+    "stat_banner_row",
+    "faq_accordion"
+   ]
+  },
+  "file": "/home/user/VibeDesign/workspace/uji-persuade-1-6lgg/landing.html"
+ },
+ {
+  "who": "vdj-menengah",
+  "brief": "operate",
+  "i": 1,
+  "biaya": 0.556,
+  "menit": 4.7,
+  "juri": {
+   "claude-opus-5-5": {
+    "total": 6,
+    "scores": {
+     "design": 6,
+     "usability": 6,
+     "creativity": 5,
+     "content": 8
+    },
+    "shots": 13,
+    "cost": 0.218
+   },
+   "claude-sonnet-5-6": {
+    "total": 5.6,
+    "scores": {
+     "design": 6,
+     "usability": 5,
+     "creativity": 5,
+     "content": 7
+    },
+    "shots": 13,
+    "cost": 0.12
+   }
+  },
+  "slop": {
+   "skor": 0,
+   "pola": []
+  },
+  "file": "/home/user/VibeDesign/workspace/uji-operate-1-pul8/landing.html"
+ },
+ {
+  "who": "vdj-menengah",
+  "brief": "experience",
+  "i": 1,
+  "biaya": 0.623,
+  "menit": 9.4,
+  "juri": {
+   "claude-opus-5-5": {
+    "total": 6.2,
+    "scores": {
+     "design": 6,
+     "usability": 6,
+     "creativity": 7,
+     "content": 6
+    },
+    "shots": 12,
+    "cost": 0.206
+   },
+   "claude-sonnet-5-6": {
+    "total": 6.1,
+    "scores": {
+     "design": 6,
+     "usability": 6,
+     "creativity": 6,
+     "content": 7
+    },
+    "shots": 12,
+    "cost": 0.105
+   }
+  },
+  "slop": {
+   "skor": 7,
+   "pola": [
+    "stat_banner_row"
+   ]
+  },
+  "file": "/home/user/VibeDesign/workspace/uji-experience-1-jwok/landing.html"
+ },
+ {
+  "who": "vdj-menengah",
+  "brief": "persuade",
+  "i": 2,
+  "biaya": 0.455,
+  "menit": 5,
+  "juri": {
+   "claude-opus-5-5": {
+    "total": 6.7,
+    "scores": {
+     "design": 7,
+     "usability": 6,
+     "creativity": 7,
+     "content": 7
+    },
+    "shots": 12,
+    "cost": 0.207
+   },
+   "claude-sonnet-5-6": {
+    "total": 6.1,
+    "scores": {
+     "design": 6,
+     "usability": 6,
+     "creativity": 6,
+     "content": 7
+    },
+    "shots": 12,
+    "cost": 0.11
+   }
+  },
+  "slop": {
+   "skor": 21,
+   "pola": [
+    "hero_font_mix",
+    "perma_dark_mode",
+    "faq_accordion"
+   ]
+  },
+  "file": "/home/user/VibeDesign/workspace/uji-persuade-2-76vf/landing.html"
+ },
+ {
+  "who": "vdj-menengah",
+  "brief": "operate",
+  "i": 2,
+  "biaya": 0.582,
+  "menit": 6.4,
+  "juri": {
+   "claude-opus-5-5": {
+    "total": 6,
+    "scores": {
+     "design": 6,
+     "usability": 6,
+     "creativity": 6,
+     "content": 8
+    },
+    "shots": 13,
+    "cost": 0.214
+   },
+   "claude-sonnet-5-6": {
+    "total": 5.9,
+    "scores": {
+     "design": 6,
+     "usability": 6,
+     "creativity": 5,
+     "content": 7
+    },
+    "shots": 13,
+    "cost": 0.115
+   }
+  },
+  "slop": {
+   "skor": 0,
+   "pola": []
+  },
+  "file": "/home/user/VibeDesign/workspace/uji-operate-2-zfzj/landing.html"
+ },
+ {
+  "who": "vdj-menengah",
+  "brief": "persuade",
+  "i": 3,
+  "biaya": 0.4,
+  "menit": 3.8,
+  "juri": {
+   "claude-opus-5-5": {
+    "total": 6.4,
+    "scores": {
+     "design": 6.5,
+     "usability": 6.5,
+     "creativity": 6.5,
+     "content": 8
+    },
+    "shots": 12,
+    "cost": 0.205
+   },
+   "claude-sonnet-5-6": {
+    "total": 6.4,
+    "scores": {
+     "design": 6.5,
+     "usability": 6.5,
+     "creativity": 6,
+     "content": 7
+    },
+    "shots": 12,
+    "cost": 0.107
+   }
+  },
+  "slop": {
+   "skor": 21,
+   "pola": [
+    "hero_font_mix",
+    "accent_stripe",
+    "faq_accordion"
+   ]
+  },
+  "file": "/home/user/VibeDesign/workspace/uji-persuade-3-ykje/landing.html"
+ },
+ {
+  "who": "vdj-menengah",
+  "brief": "experience",
+  "i": 2,
+  "biaya": 0.514,
+  "menit": 8.2,
+  "juri": {
+   "claude-opus-5-5": {
+    "total": 6.2,
+    "scores": {
+     "design": 6,
+     "usability": 6,
+     "creativity": 7,
+     "content": 7
+    },
+    "shots": 12,
+    "cost": 0.205
+   },
+   "claude-sonnet-5-6": {
+    "total": 5.7,
+    "scores": {
+     "design": 5,
+     "usability": 6,
+     "creativity": 6,
+     "content": 7
+    },
+    "shots": 12,
+    "cost": 0.107
+   }
+  },
+  "slop": {
+   "skor": 7,
+   "pola": [
+    "stat_banner_row"
+   ]
+  },
+  "file": "/home/user/VibeDesign/workspace/uji-experience-2-5aox/landing.html"
+ },
+ {
+  "who": "vdj-menengah",
+  "brief": "operate",
+  "i": 3,
+  "biaya": 0.566,
+  "menit": 4.8,
+  "juri": {
+   "claude-opus-5-5": {
+    "total": 6,
+    "scores": {
+     "design": 6,
+     "usability": 6,
+     "creativity": 6,
+     "content": 8
+    },
+    "shots": 15,
+    "cost": 0.238
+   },
+   "claude-sonnet-5-6": {
+    "total": 6.1,
+    "scores": {
+     "design": 6,
+     "usability": 6,
+     "creativity": 6,
+     "content": 7
+    },
+    "shots": 15,
+    "cost": 0.119
+   }
+  },
+  "slop": {
+   "skor": 0,
+   "pola": []
+  },
+  "file": "/home/user/VibeDesign/workspace/uji-operate-3-wddh/landing.html"
+ },
+ {
+  "who": "vdj-menengah",
+  "brief": "experience",
+  "i": 3,
+  "biaya": 0.498,
+  "menit": 5.5,
+  "juri": {
+   "claude-opus-5-5": {
+    "total": 6.1,
+    "scores": {
+     "design": 6,
+     "usability": 6,
+     "creativity": 7,
+     "content": 5
+    },
+    "shots": 12,
+    "cost": 0.217
+   },
+   "claude-sonnet-5-6": {
+    "total": 5.9,
+    "scores": {
+     "design": 6,
+     "usability": 6,
+     "creativity": 6,
+     "content": 5
+    },
+    "shots": 12,
+    "cost": 0.111
+   }
+  },
+  "slop": {
+   "skor": 0,
+   "pola": []
+  },
+  "file": "/home/user/VibeDesign/workspace/uji-experience-3-sbm1/landing.html"
  }
 ]

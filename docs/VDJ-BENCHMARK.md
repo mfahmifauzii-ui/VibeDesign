@@ -1,3 +1,14 @@
+# Jalur menengah + cek anti-AI (2026-12-22, n=3 per brief)
+
+9 build (`vdj-menengah` di `bench/hasil/uji.json`), brief dan juri sama dengan uji di bawah. Sekaligus berisi lint pola AI dan undian font tanpa font pasaran.
+
+| VDJ | total | persuade | operate | experience | slop | US$/build | menit |
+|---|---|---|---|---|---|---|---|
+| penuh | 6,14 | 6,50 | 6,03 | 5,90 | 14,1 | 0,76 | 9,5 |
+| menengah | 6,09 | 6,30 | 5,93 | 6,03 | 9,4 | 0,51 | 5,7 |
+
+Skor setara (tidak ada brief yang turun >= 0,3), tanda AI turun, 33% lebih murah, 40% lebih cepat. Tiga perubahan diuji bersamaan dan dijalankan di waktu berbeda dari baris `penuh`.
+
 # Uji ulang head-to-head (2026-12-22, n=3 per sel, 2 juri)
 
 45 build (`bench/uji.mjs`, data `bench/hasil/uji.json`): 3 brief x 3 sampel, pembuat Sonnet 5.5. VDJ memakai default produk (effort low, experience medium, jalur penuh); pembanding effort medium, dibangun di luar repo. Juri buta `claude-opus-5-5` dan `claude-sonnet-5-6` (rubrik netral), plus Design Slop Cop (tanda desain AI 0-100, makin kecil makin bagus).
