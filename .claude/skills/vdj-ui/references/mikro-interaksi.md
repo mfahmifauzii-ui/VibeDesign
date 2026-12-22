@@ -51,7 +51,7 @@ Format: pola | bentuk | kapan masuk akal | kapan tidak.
 
 ## Antarmuka AI dan agen (Kobra, Arc, beUI, Bencho)
 
-Agent map, kartu produk dalam percakapan, composer, streaming text, kutipan inline, trace waterfall, daftar tugas agen. Masuk akal hanya untuk produk yang memang punya agen; jangan menempelkannya di situs biasa demi tampak modern.
+Agent map, kartu produk dalam percakapan, composer, streaming text, kutipan inline, trace waterfall, daftar tugas agen, approval card (persetujuan sebelum agen bertindak), context meter (sisa jendela konteks), file diff, agent activity dan agent loading states (tiga bentuk), message scroller. Masuk akal hanya untuk produk yang memang punya agen; jangan menempelkannya di situs biasa demi tampak modern.
 
 ## Presentasi dan tekstur (HorizonX gratis)
 

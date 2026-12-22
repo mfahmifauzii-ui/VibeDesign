@@ -101,3 +101,13 @@ Cara menekan (belum dikerjakan, lihat backlog): jalur `menengah` (tanpa kritikus
 - `vdj/scripts/ref.mjs`: referensi skill dibaca per bagian (`ref.mjs vdj-ui konsep#metode`), lint tautan di `npm test`. Pada build nyata brain tidak membaca referensi sama sekali, jadi dampaknya belum terukur.
 - `assets.mjs`: di lingkungan cloud (token `proxy`) dijalankan ulang dengan `NODE_USE_ENV_PROXY=1`; sebelumnya gambar AI gagal 401.
 - Hasil: landing Kopi Lereng US$0,96 -> US$0,68 (lihat docs/VDJ-BENCHMARK.md, bagian Hemat token). Sisa: kit landing (base.css, kerangka, fondasi.js) untuk memangkas output boilerplate, brief sekali di `.vdj/brief.txt`.
+
+## 13. Pembaruan 2026-12-22 (pustaka UI luar, referensi, kit CMS)
+- Ditambah `vdj-ui/references/komponen.md`: sembilan pustaka UI (beUI, Liquid Glass UI, Transitions.dev, EvilCharts, BoardUI, Bencho, Arc UI, Kobra, HorizonX) dengan lisensi dari halaman resmi (22 Des 2026), kapan masuk akal, kapan tidak, dan pola teramati. Pola dipelajari, kode tidak disalin. Bencho: lisensi tidak terbaca, hanya idenya. Berbayar atau tier personal-only tidak dipakai tanpa izin pengguna.
+- Ditambah `vdj-ui/references/mikro-interaksi.md`: katalog pola input, navigasi, data, kartu, UI agen, dan cara situs-situs itu menyajikan komponen.
+- `vdj-research/data/referensi.csv`: 9 baris industri `component-library` (diamati dengan `amati.mjs`).
+- Aturan glass/gradien tidak lagi dilarang mutlak (`CLAUDE.md`); `kapan-dipakai.csv` memuat kapan glass/liquid glass masuk akal.
+- Kit `vdj-ux/kit/cms`: `h1` per rute lewat `data-judul` pada `.view` dan halaman mulai dari atas; `.shell` mobile `grid-template-rows:auto 1fr` (sebelumnya sisa tinggi dibagi ke baris nav sehingga ada celah di bawah bilah atas). `shots.mjs` memaksa scroll instan.
+- Uji nyata: dasbor keuangan kedai kopi (operate, jalur menengah), tiga juri buta: 7,1 -> 6,8 -> 7,1. Selisih ada dalam variasi antar kritikus, jadi **manfaat referensi baru terhadap skor belum terbukti**. Perbaikan putaran 1 sendiri menambah dua masalah (panel `sticky` menimpa tabel, label grafik mobile bertabrakan).
+- Sisa dari uji (belum ditangani di skill): sorotan `.p-acara--kini` meluber melewati gutter karena margin negatif; halaman sekunder (Pengingat) cenderung generik; pil status tiga warna menambah derau.
+- Backlog baru: (a) uji A/B satu brief dengan dan tanpa referensi baru, kritikus yang sama; (b) rekam frame di `amati.mjs` untuk durasi dan easing nyata; (c) selesai 22 Des: `layout-referensi.csv` +4 situs brand (resend, plausible, cal, supabase; superhuman dilewati karena tangkapannya belum dilihat, posthog diblokir) dan pola dokumentasi komponen dicatat di `komponen.md`.

@@ -53,3 +53,12 @@ Kartu per situs ada di `vdj-research/data/referensi.csv` (industri `component-li
 | HorizonX | tekstur ditunjukkan di atas foto nyata dengan nama efek; nav pil melayang | pop-up cookie menutup isi; ubin blur sebelum termuat |
 
 Tangkapan dan kartu mentah ada di scratchpad sesi dan tidak disimpan di repo.
+
+## Dari dokumentasi komponen (Arc UI, beUI, Liquid Glass UI)
+
+Yang dipelajari adalah cara mereka **mendokumentasikan**, bukan komponennya.
+
+- **Arc UI.** Tiap komponen punya bagian tetap: When to use, When not to use, Installation, Usage, Examples, API, Keyboard, Accessibility, Motion, Responsive behavior, Performance, Notes for AI, Related. Ini sama dengan pendekatan `kapan-dipakai.csv` kita (kapan masuk akal, kapan tidak). Diambil: setiap pola di `mikro-interaksi.md` wajib punya kapan dan tidak bila; pola baru ikut menulis keyboard dan aksesibilitas bila interaktif.
+- **beUI.** Sidebar dikelompokkan per tugas (AI Agents 20, Charts, Interactions, Sounds, Icons). Kategori agen berisi: Agent Activity, Agent Loading States (3), AI Sidebar, Approval Card, Chat App, Citations, Code Block, Context Meter, File Diff, Message Bubble, Message Scroller, Prompt Input. Dicatat di `mikro-interaksi.md`.
+- **Liquid Glass UI.** Dokumentasi punya halaman "Building a screen" dan "The one rule" (satu aturan inti), plus "How it works" dan "Browser support". Diambil: tiap pustaka atau pola punya satu aturan inti yang bisa diucapkan dalam satu kalimat, dan dukungan peramban ditulis jujur (fallback CSS tanpa WebGL2).
+- **Pola umum ketiganya.** Tiap komponen ditampilkan hidup, dengan pintasan Ctrl K, tombol salin, dan keadaan kosong atau nonaktif ikut ditunjukkan.
