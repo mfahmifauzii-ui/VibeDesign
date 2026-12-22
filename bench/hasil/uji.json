@@ -1,0 +1,42 @@
+[
+ {
+  "who": "frontend-design",
+  "brief": "persuade",
+  "i": 1,
+  "biaya": 0.41,
+  "menit": 2.3,
+  "juri": {
+   "claude-opus-5-5": {
+    "total": 6.3,
+    "scores": {
+     "design": 6,
+     "usability": 6,
+     "creativity": 6,
+     "content": 8
+    },
+    "shots": 12,
+    "cost": 0.21
+   },
+   "claude-sonnet-5-6": {
+    "total": 6,
+    "scores": {
+     "design": 6,
+     "usability": 6,
+     "creativity": 6,
+     "content": 6
+    },
+    "shots": 12,
+    "cost": 0.117
+   }
+  },
+  "slop": {
+   "skor": 21,
+   "pola": [
+    "slop_fonts",
+    "accent_stripe",
+    "faq_accordion"
+   ]
+  },
+  "file": "/tmp/vdj-arena/persuade/frontend-design-1/index.html"
+ }
+]

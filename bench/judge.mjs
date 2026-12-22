@@ -11,7 +11,7 @@ fs.writeFileSync(path.join(ev.stage, "bukti", "pagar-mekanis.txt"), "(tidak ters
 const claude = process.env.CLAUDE_BIN || [path.join(process.env.APPDATA || "", "npm/node_modules/@anthropic-ai/claude-code/bin/claude.exe")].find((p) => fs.existsSync(p)) || "claude";
 const shots = fs.readdirSync(path.join(ev.stage, "bukti", "shots")).length;
 const res = await new Promise((resolve) => {
-  const c = spawn(claude, ["-p", "--output-format", "json", "--model", model, "--effort", effort, "--allowedTools", "Read", "Glob"], { cwd: ev.stage, stdio: ["pipe", "pipe", "pipe"], windowsHide: true });
+  const c = spawn(claude, ["-p", "--output-format", "json", "--model", model, "--effort", effort, "--setting-sources", "project,local", "--strict-mcp-config", "--allowedTools", "Read", "Glob"], { cwd: ev.stage, stdio: ["pipe", "pipe", "pipe"], windowsHide: true });
   let o = ""; c.stdout.on("data", (d) => (o += d)); c.stderr.on("data", () => {}); const k = setTimeout(() => c.kill(), 10 * 60 * 1000);
   c.on("close", () => { clearTimeout(k); try { resolve(JSON.parse(o)); } catch { resolve({}); } }); c.stdin.end(criticPrompt());
 });
