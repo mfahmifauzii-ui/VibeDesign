@@ -23,3 +23,4 @@ bench/arena/
 # keluaran sementara motor vdj bila dijalankan dari akar repo (di proyek, .vdj ada di dalam workspace/)
 /.vdj/
 .jury/
+shots/
