@@ -313,7 +313,7 @@ const MODEL_RE = /^[\w.:-]{1,80}$/;
 // Brain/kritikus hanya memuat pengaturan proyek: tanpa skill, plugin, hook, dan MCP tingkat pengguna (~9 ribu token konteks tetap per putaran; terukur 32,4k -> 23,4k).
 const ISOLASI_CLAUDE = ["--setting-sources", "project,local", "--strict-mcp-config"];
 const JALURS = ["penuh", "menengah", "flagship"];
-const DEFAULT_BRAIN = { claudeModel: "claude-sonnet-5-5", effort: "medium", jalur: "penuh" };
+const DEFAULT_BRAIN = { claudeModel: "claude-sonnet-5-5", effort: "low", jalur: "penuh" }; // low terukur ~29% lebih murah dengan skor kritikus setara (docs/VDJ-BENCHMARK.md); flagship memakai minimal medium
 const readJson = (f, d) => { try { return { ...d, ...JSON.parse(fs.readFileSync(f, "utf8")) }; } catch { return { ...d }; } };
 const loadBrain = () => readJson(BRAIN_FILE, DEFAULT_BRAIN);
 function brainView() {
@@ -789,7 +789,7 @@ export function chatHandler(req, res) {
 
     // Satu putaran `claude -p`; mengembalikan teks akhir. Event dialirkan ke klien apa adanya.
     const runOnce = (text, fresh = false) => new Promise((resolve) => {
-      const args = ["-p", ...ISOLASI_CLAUDE, "--output-format", "stream-json", "--verbose", "--model", brain.claudeModel, "--effort", brain.effort, "--allowedTools", ...allowedFor(P, dir, grill),
+      const args = ["-p", ...ISOLASI_CLAUDE, "--output-format", "stream-json", "--verbose", "--model", brain.claudeModel, "--effort", jalur === "flagship" && brain.effort === "low" ? "medium" : brain.effort, "--allowedTools", ...allowedFor(P, dir, grill),
         "--append-system-prompt", systemPrompt(skills.filter((s) => !off.includes(s.id)).map((s) => s.id), P, grill, fresh ? false : firstBuild, jalur, tipe)];
       if (off.length) args.push("--disallowedTools", ...off.flatMap((id) => [`Skill(${id})`, `Read(.claude/skills/${id}/**)`]));
       if (sessionId && !fresh) args.push("--resume", sessionId); // fresh = sesi baru berkonteks kecil (putaran perbaikan kritikus; menghindari mengirim ulang konteks build yang besar)

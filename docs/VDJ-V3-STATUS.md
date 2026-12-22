@@ -94,3 +94,10 @@ Cara menekan (belum dikerjakan, lihat backlog): jalur `menengah` (tanpa kritikus
 - Server menolak proyek persuade/experience tanpa `.vdj/font.json` dan `.vdj/layout.json` (atau alasan "menyimpang" di design.md).
 - Tag industri: `vdj-research/data/industri-tag.csv` memetakan 385 industri ke 34 tag; `scripts/lib/industri-kw.mjs` mencocokkan brief ke baris industri (bobot kata langka) lalu ke tag; dipakai font.mjs dan layout.mjs.
 - Awwwards tidak bisa dibuka dari lingkungan cloud (koneksi di-reset); referensi dicari lewat pencarian web dan situsnya diamati langsung. Situs virtual-scroll atau pemblokir bot (Badrutt's, Six Senses, Obys, Active Theory, dll.) belum bisa dibedah otomatis.
+
+## 12. Pembaruan 2026-12-22 (hemat token)
+- Default brain effort `low` (flagship minimal `medium`); kritikus `low` di luar flagship; brain, kritikus, dan jalur belajar dijalankan dengan `--setting-sources project,local --strict-mcp-config` (konteks tetap 32,4k -> 23,4k token).
+- `shots.mjs`/`bukti.mjs --scale 0.6` mengecilkan tangkapan desktop (mobile tetap penuh); jatah gambar kritikus 12 (flagship 16).
+- `vdj/scripts/ref.mjs`: referensi skill dibaca per bagian (`ref.mjs vdj-ui konsep#metode`), lint tautan di `npm test`. Pada build nyata brain tidak membaca referensi sama sekali, jadi dampaknya belum terukur.
+- `assets.mjs`: di lingkungan cloud (token `proxy`) dijalankan ulang dengan `NODE_USE_ENV_PROXY=1`; sebelumnya gambar AI gagal 401.
+- Hasil: landing Kopi Lereng US$0,96 -> US$0,68 (lihat docs/VDJ-BENCHMARK.md, bagian Hemat token). Sisa: kit landing (base.css, kerangka, fondasi.js) untuk memangkas output boilerplate, brief sekali di `.vdj/brief.txt`.

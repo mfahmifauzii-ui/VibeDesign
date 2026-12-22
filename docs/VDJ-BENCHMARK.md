@@ -31,6 +31,18 @@ Perubahan yang menurunkan biaya (CMS dari ~2,2 ke ~1,1-1,45):
 - putaran perbaikan kritikus memakai sesi baru berkonteks kecil (belum diukur biayanya; sebelumnya US$1,4 sampai 1,6 per putaran lewat resume).
 Penyebab biaya sisa: ~60 putaran alat yang masing-masing mengirim ulang konteks 50-100 ribu token, dan Edit CSS berulang.
 
+## Hemat token (2026-12-22): landing Kopi Lereng, jalur penuh, n=1 per baris
+| Build | Perubahan | Biaya (build + kritikus) | Token masuk / keluar (build) | Alat | Skor kritikus |
+|---|---|---|---|---|---|
+| Baseline | sebelum perubahan hemat | US$0,96 | tidak tercatat | tidak tercatat | tidak tercatat |
+| 1 | `--scale` (ada bug klip: layar 2+ kosong) | US$1,73, 4 sesi | tidak dipakai | 105 | tidak valid |
+| 2 | bug diperbaiki, gambar AI gagal (401) | US$0,80 | tidak dicatat | 43 | 7,4 |
+| 3 | gambar AI berfungsi, effort medium | US$0,95 (0,80 + 0,14) | 1,93 jt / 29,4 rb | 62 | 7,4 |
+| 4 | effort low + isolasi pengaturan | **US$0,68** (0,58 + 0,10) | 1,37 jt / 20,4 rb | 58 | 7,6 |
+
+Temuan dari 62 panggilan build 3: hanya 28 putaran model (panggilan sudah digabung); konteks tetap awal 38 rb token x 28 putaran = 55% token masuk; output ~US$0,44 dari US$0,80 build, sebagian besar thinking dan satu Write halaman 25 KB; brain tidak membaca referensi skill sama sekali (hanya SKILL.md lewat `Skill`); tiga putaran terbuang menulis `style.txt` lewat Bash.
+Catatan: n=1, dua perubahan (effort low, isolasi) diuji bersamaan, halaman build 4 lebih pendek (15 KB vs 26,5 KB); selisih skor 7,4 vs 7,6 masih derau. Bug yang ditemukan lewat benchmark: klip `--scale` memakai y=0 (bukan posisi scroll) dan `assets.mjs` gagal 401 karena fetch Node tidak memakai proxy cloud.
+
 ## Cara mengulang
 ```
 node bench/arena.mjs <persuade|operate|experience> <baseline|uupm|impeccable|awwwards>
@@ -41,4 +53,5 @@ node bench/run-judges.mjs                                           # edit dafta
 ## Langkah berikutnya
 1. Ulangi dengan 3 sampel per sel dan 2 juri agar derau terukur.
 2. Samakan bukti operate (tangkap semua tab/view pembanding).
-3. Ukur biaya putaran perbaikan sesi baru; kritikus ke effort low bila skornya tetap stabil.
+3. Ukur biaya putaran perbaikan sesi baru. (Kritikus effort low sudah dipakai di luar flagship; skor stabil di dua build.)
+4. Ulangi build effort low pada CMS dan portofolio, 3 sampel, untuk memastikan skor tidak turun.
