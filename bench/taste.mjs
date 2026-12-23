@@ -38,7 +38,7 @@ function build(skillSrc, brief) {
   delete env.ANTHROPIC_API_KEY; delete env.ANTHROPIC_AUTH_TOKEN; delete env.CLOUDFLARE_API_TOKEN; delete env.CLOUDFLARE_ACCOUNT_ID;
   const sys = `Ini mockup untuk presentasi klien. Panggil tool Skill \`${NAMA}\` lebih dulu dan ikuti alurnya, termasuk menjalankan skripnya. Tulis hasil sebagai index.html di direktori kerja ini. Jawab ringkas dalam Bahasa Indonesia.`;
   const t0 = Date.now();
-  const r = spawnSync("claude", ["-p", "--setting-sources", "project,local", "--strict-mcp-config", "--output-format", "json", "--model", "claude-sonnet-5-5", "--effort", "low",
+  const r = spawnSync("claude", ["-p", "--setting-sources", "project,local", "--strict-mcp-config", "--output-format", "json", "--model", "claude-sonnet-5-5", "--effort", JSON.parse(fs.readFileSync(new URL("../workspace/.harness/brain.json", import.meta.url), "utf8")).effort,
     "--allowedTools", "Skill", "Read", "Glob", "Grep", "Write", "Edit", "WebSearch", "WebFetch", "Bash(node:*)", "Bash(npm:*)", "Bash(npx:*)", "--append-system-prompt", sys],
     { cwd: dir, env, input: briefs[brief], encoding: "utf8", timeout: 30 * 60 * 1000, maxBuffer: 1 << 26 });
   let res = {}; try { res = JSON.parse(r.stdout); } catch {}
