@@ -3,9 +3,10 @@
 //   node assets.mjs gen "<English prompt>" --out img/hero.jpg [--final | --steps 1-8] [--raw] [--project <dir>]
 // Credentials: CLOUDFLARE_ACCOUNTS (JSON list of {label, accountId, token}) or CLOUDFLARE_ACCOUNT_ID + CLOUDFLARE_API_TOKEN,
 // read from the environment or the nearest .env (project folder, then the folders above this skill). Tokens are never printed.
-// One image per call. DRAFT = 1 step (fast, free tier friendly); --final = 4 steps, only after the user approves the draft.
+//   node assets.mjs batch [--steps N] [--project <dir>] "img/a.jpg=<prompt>" "img/b.jpg=<prompt>"   (semua gambar dibuat bersamaan)
+// DRAFT = 1 step (fast, free tier friendly); --final = 4 steps, only after the user approves the draft.
 // The model outputs a square image (~1024px): place it in a figure.slot (object-fit: cover crops it to the slot).
-import { spawnSync } from 'node:child_process';
+import { spawn, spawnSync } from 'node:child_process';
 import { appendFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -13,6 +14,13 @@ import { fileURLToPath } from 'node:url';
 const HERE = dirname(fileURLToPath(import.meta.url));
 const args = process.argv.slice(2);
 const cmd = args[0];
+if (cmd === 'batch') {
+  const opsi = [], item = [];
+  for (let i = 1; i < args.length; i++) { const a = args[i]; if (a === '--steps' || a === '--project') opsi.push(a, args[++i]); else if (a.startsWith('--')) opsi.push(a); else item.push(a); }
+  if (!item.length || item.some((x) => x.indexOf('=') < 1)) { console.error('Pemakaian: node assets.mjs batch [--steps N] [--project dir] "img/a.jpg=<prompt>" ...'); process.exit(2); }
+  const kode = await Promise.all(item.map((x) => new Promise((res) => { const i = x.indexOf('='); spawn(process.execPath, [fileURLToPath(import.meta.url), 'gen', x.slice(i + 1), '--out', x.slice(0, i), ...opsi], { stdio: 'inherit' }).on('close', res); })));
+  process.exit(kode.some((c) => c !== 0) ? 2 : 0);
+}
 const o = { out: null, steps: null, final: false, raw: false, project: process.cwd() };
 const prompt = args[1] && !args[1].startsWith('--') ? args[1] : null;
 for (let i = 2; i < args.length; i++) {

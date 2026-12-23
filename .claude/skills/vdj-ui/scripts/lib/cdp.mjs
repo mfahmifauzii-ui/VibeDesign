@@ -37,7 +37,9 @@ export async function launch({ chrome = findChrome() } = {}) {
   const proc = spawn(chrome, [
     '--headless=new', '--remote-debugging-port=0', `--user-data-dir=${profile}`,
     '--no-first-run', '--no-default-browser-check', '--disable-gpu', '--hide-scrollbars',
-    '--mute-audio', '--disable-extensions', '--force-color-profile=srgb', 'about:blank',
+    '--mute-audio', '--disable-extensions', '--force-color-profile=srgb',
+    // Chrome menolak start sebagai root (kontainer/CI) tanpa --no-sandbox
+    ...(process.getuid?.() === 0 ? ['--no-sandbox'] : []), 'about:blank',
   ], { stdio: 'ignore', windowsHide: true });
   let dead = false; proc.on('exit', () => { dead = true; });
   const portFile = join(profile, 'DevToolsActivePort');

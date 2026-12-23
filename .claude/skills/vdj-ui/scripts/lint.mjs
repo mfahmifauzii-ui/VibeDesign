@@ -185,10 +185,10 @@ const IN_PAGE = `(async () => {
 
 let nada = false; try { const d = statSync(resolve(target)).isDirectory() ? resolve(target) : dirname(resolve(target)); nada = /^\s*Nada:\s*cerita/im.test(readFileSync(join(d, '.vdj', 'design.md'), 'utf8')); } catch {}
 const rt = await resolveTarget(target); // URL, folder (mis. app/dist, disajikan otomatis), atau berkas
-const b = await launch();
 const all = [];
 try {
-  for (const w of [1280, 390]) {
+  // dua lebar diperiksa bersamaan, masing-masing di browser sendiri (tab latar menahan animasi)
+  const hasil = await Promise.all([1280, 390].map(async (w) => { const b = await launch(); const found = []; try {
     const mobile = w < 700; const p = await b.newPage({ width: w, height: mobile ? 844 : 800, mobile });
     await p.goto(rt.target, { settle: 2200 });
     await p.scrollThrough({ step: 400, delay: 160 });
@@ -208,11 +208,12 @@ try {
       for (const f of await p.eval(IN_PAGE)) res.push({ ...f, msg: '[rute ' + r + '] ' + f.msg });
     }
     await p.eval('window.__light = false; location.hash = ""');
-    for (const r of res) all.push({ ...r, w });
-    for (const e of p.errors) all.push({ level: 'FAIL', code: 'konsol', msg: e, w });
-    await p.close();
-  }
-} finally { await b.close(); rt.close(); }
+    for (const r of res) found.push({ ...r, w });
+    for (const e of p.errors) found.push({ level: 'FAIL', code: 'konsol', msg: e, w });
+  } finally { await b.close(); }
+  return found; }));
+  all.push(...hasil.flat());
+} finally { rt.close(); }
 
 // gabungkan temuan sama antar lebar
 const seen = new Map();

@@ -129,3 +129,8 @@ Cara menekan (belum dikerjakan, lihat backlog): jalur `menengah` (tanpa kritikus
 Gabungan +0,20 (SE 0,12): **dalam derau**, belum terbukti. Biaya build (termasuk kritikus server) US$6,81 -> US$9,48 per 9 build (+39%), waktu rerata 10,8 -> 14,5 menit. Batasan: n=3, satu model juri.
 
 Tindak lanjut: ambang jalur penuh dibalikin ke 6,5; perbaikan lain dipertahankan.
+
+## 16. Waktu build jalur menengah (2026-12-23)
+- Perubahan: `periksa.mjs` (lint + tangkapan paralel, dua lebar di browser terpisah), `assets.mjs batch` (gambar dibuat bersamaan), Chrome diberi `--no-sandbox` saat root, `menengah` cukup satu putaran periksa, dokumen `.vdj` dan laporan akhir dipersingkat.
+- Terukur (n=1 per brief, effort low): persuade 3,0, operate 2,7, experience 3,9 menit (experience termasuk ~1 menit putaran gerbang `layout --save`; prompt sudah ditambal, belum diukur ulang). Satu putaran periksa 61 -> 21-26 dtk dengan temuan yang sama.
+- Belum sah: kuota gambar harian habis, jadi build persuade dan experience di atas tanpa gambar AI (perkiraan +10-20 dtk bila paralel). Jalur sukses `batch` baru diuji dengan respons tiruan. Skor mutu setelah perubahan ini belum diukur.

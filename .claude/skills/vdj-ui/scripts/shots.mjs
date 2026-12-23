@@ -14,11 +14,11 @@ const routes = hash ? hash.split(',').map(x => x.trim()).filter(Boolean) : [''];
 if (!target) { console.error('Pemakaian: node shots.mjs <page> --out dir [--widths 1280,390]'); process.exit(2); }
 mkdirSync(out, { recursive: true });
 const rt = await resolveTarget(target);
-const b = await launch();
 try {
+  // tiap lebar punya browser sendiri dan berjalan bersamaan
+  await Promise.all(widths.map(async (w) => { const b = await launch(); try {
   for (const hs of routes) {
     const pre = hs ? hs.replace(/[^a-z0-9]+/gi, '') + '-' : '';
-    for (const w of widths) {
       const mobile = w < 700, h = mobile ? 844 : 800;
       const p = await b.newPage({ width: w, height: h, mobile });
       await p.goto(rt.target, { settle: 1800 });
@@ -28,8 +28,8 @@ try {
       await p.scrollThrough({ step: Math.round(h * .6), delay: 250 });
       const total = await p.eval('Math.ceil(document.documentElement.scrollHeight)');
       let n = 0;
-      for (let y = 0; y < total && n < max; y += h) { n++; await p.eval(`window.scrollTo({top:${y},behavior:'instant'})`); await new Promise(r => setTimeout(r, 1300)); writeFileSync(join(out, `${pre}${w}-s${n}.png`), await p.screenshot({ scale: mobile ? 1 : scale })); }
+      for (let y = 0; y < total && n < max; y += h) { n++; await p.eval(`window.scrollTo({top:${y},behavior:'instant'})`); await new Promise(r => setTimeout(r, 900)); writeFileSync(join(out, `${pre}${w}-s${n}.png`), await p.screenshot({ scale: mobile ? 1 : scale })); }
       console.log(`${hs || 'beranda'} ${w}: ${n} layar, tinggi ${total}px`); await p.close();
-    }
   }
-} finally { await b.close(); rt.close(); }
+  } finally { await b.close(); } }));
+} finally { rt.close(); }
